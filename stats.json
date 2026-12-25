@@ -1,0 +1,359 @@
+{
+ "generated": "2026-12-25T11:06:40+00:00",
+ "success_days": 180,
+ "min_group": 20,
+ "hosting_share": 0.005,
+ "limits": {
+  "max_bytes": 5242880,
+  "deadline_s": 7.0,
+  "connect_s": 3.0
+ },
+ "indexed": {
+  "oldest": "2026-12-19",
+  "newest": "2026-12-25"
+ },
+ "listed": 39308,
+ "topics": 2404,
+ "with_topic": 35836,
+ "searchable": 39053,
+ "tracked": 51653,
+ "checks_day": 6000,
+ "checks_week": 58068,
+ "active": [
+  {
+   "days": 7,
+   "feeds": 5773
+  },
+  {
+   "days": 30,
+   "feeds": 15666
+  },
+  {
+   "days": 90,
+   "feeds": 24316
+  },
+  {
+   "days": 365,
+   "feeds": 39308
+  }
+ ],
+ "growth": [
+  {
+   "month": "2026-11",
+   "inputs": 48173
+  },
+  {
+   "month": "2026-12",
+   "inputs": 3480
+  }
+ ],
+ "checks": {
+  "working": 49175,
+  "etag": 39224,
+  "last_modified": 32264,
+  "both_validators": 25590,
+  "no_validator": 3277,
+  "ttl": 2522,
+  "not_crawled": 47031,
+  "redirected": 1347,
+  "permanent_redirects": 1246,
+  "temporary_redirects": 101,
+  "bytes_p10": 6256,
+  "bytes_p25": 18443,
+  "bytes_p50": 67357,
+  "bytes_p75": 181146,
+  "bytes_p90": 433111,
+  "bytes_p99": 2094654,
+  "bytes_max": 5241733,
+  "items_p10": 4,
+  "items_p25": 10,
+  "items_p50": 10,
+  "items_p75": 22,
+  "items_p90": 50,
+  "items_p99": 313,
+  "items_max": 6208,
+  "image": 14056,
+  "rights": 3391,
+  "self_link": 41746,
+  "new_feed_url": 37
+ },
+ "last_checked": [
+  {
+   "ago": "1 day",
+   "urls": 6000
+  },
+  {
+   "ago": "7 days",
+   "urls": 45653
+  },
+  {
+   "ago": "30 days",
+   "urls": 0
+  },
+  {
+   "ago": "longer",
+   "urls": 0
+  },
+  {
+   "ago": "never",
+   "urls": 0
+  }
+ ],
+ "database": {
+  "bytes": 126719667,
+  "limit_bytes": 500000000,
+  "tables": [
+   {
+    "table": "health_checks",
+    "bytes": 76677120
+   },
+   {
+    "table": "feeds",
+    "bytes": 20824064
+   },
+   {
+    "table": "inputs",
+    "bytes": 17457152
+   },
+   {
+    "table": "runs",
+    "bytes": 57344
+   }
+  ]
+ },
+ "files": {
+  "output": {
+   "files": 47039,
+   "bytes": 178528127
+  },
+  "site": {
+   "files": 2918,
+   "bytes": 122938659
+  },
+  "site_limit_bytes": 300000000,
+  "posts": {
+   "files": 39136,
+   "bytes": 116858945
+  },
+  "search": {
+   "files": 501,
+   "bytes": 24289395
+  },
+  "fetched_limit_bytes": 100000,
+  "words": {
+   "files": 459,
+   "bytes": 21668304,
+   "min": 2538,
+   "median": 49120,
+   "mean": 47208,
+   "max": 81986,
+   "max_gzip": 35696
+  },
+  "ids": {
+   "files": 40,
+   "bytes": 2616591,
+   "min": 3552,
+   "median": 67001,
+   "mean": 65415,
+   "max": 67001,
+   "max_gzip": 38531
+  },
+  "shards": {
+   "files": 1,
+   "bytes": 4485,
+   "min": 4485,
+   "median": 4485,
+   "mean": 4485,
+   "max": 4485,
+   "max_gzip": 2205
+  }
+ },
+ "outcomes": [
+  {
+   "outcome": "ok",
+   "checks": 30956
+  },
+  {
+   "outcome": "not_modified",
+   "checks": 19240
+  },
+  {
+   "outcome": "http_4xx",
+   "checks": 2938
+  },
+  {
+   "outcome": "timeout",
+   "checks": 1347
+  },
+  {
+   "outcome": "not_a_feed",
+   "checks": 740
+  },
+  {
+   "outcome": "parse_error",
+   "checks": 685
+  },
+  {
+   "outcome": "dns_nxdomain",
+   "checks": 511
+  },
+  {
+   "outcome": "tls_error",
+   "checks": 497
+  },
+  {
+   "outcome": "robots_disallowed",
+   "checks": 382
+  },
+  {
+   "outcome": "too_large",
+   "checks": 241
+  },
+  {
+   "outcome": "http_5xx",
+   "checks": 229
+  },
+  {
+   "outcome": "rate_limited",
+   "checks": 117
+  },
+  {
+   "outcome": "connect_error",
+   "checks": 107
+  },
+  {
+   "outcome": "blocked_ip",
+   "checks": 33
+  },
+  {
+   "outcome": "dns_temporary",
+   "checks": 20
+  },
+  {
+   "outcome": "too_many_redirects",
+   "checks": 10
+  },
+  {
+   "outcome": "header_too_large",
+   "checks": 4
+  },
+  {
+   "outcome": "http_other",
+   "checks": 4
+  },
+  {
+   "outcome": "protocol_error",
+   "checks": 4
+  },
+  {
+   "outcome": "unsupported_encoding",
+   "checks": 3
+  }
+ ],
+ "rate_limited": {
+  "checks": 117,
+  "feeds": 94,
+  "named_over": 3,
+  "domains": [
+   {
+    "domain": "tumblr.com",
+    "checks": 17,
+    "feeds": 17
+   },
+   {
+    "domain": "quarter--mile.com",
+    "checks": 4,
+    "feeds": 2
+   },
+   {
+    "domain": "thedolentchronicle.com",
+    "checks": 4,
+    "feeds": 1
+   }
+  ]
+ },
+ "generators": [
+  {
+   "name": "WordPress",
+   "feeds": 6829
+  },
+  {
+   "name": "Hugo",
+   "feeds": 5305
+  },
+  {
+   "name": "WordPress.com",
+   "feeds": 3736
+  },
+  {
+   "name": "bear blog",
+   "feeds": 3702
+  },
+  {
+   "name": "Jekyll",
+   "feeds": 3541
+  },
+  {
+   "name": "Blogger",
+   "feeds": 2301
+  },
+  {
+   "name": "Ghost",
+   "feeds": 1420
+  },
+  {
+   "name": "zola",
+   "feeds": 829
+  },
+  {
+   "name": "rss for node",
+   "feeds": 805
+  },
+  {
+   "name": "github.com",
+   "feeds": 624
+  },
+  {
+   "name": "site",
+   "feeds": 534
+  },
+  {
+   "name": "tumblr",
+   "feeds": 300
+  },
+  {
+   "name": "quarto",
+   "feeds": 171
+  },
+  {
+   "name": "gatsbyjs",
+   "feeds": 162
+  },
+  {
+   "name": "python",
+   "feeds": 94
+  }
+ ],
+ "hosting": [
+  {
+   "domain": "bearblog.dev",
+   "feeds": 2364
+  },
+  {
+   "domain": "github.io",
+   "feeds": 1713
+  },
+  {
+   "domain": "blogspot.com",
+   "feeds": 1624
+  },
+  {
+   "domain": "wordpress.com",
+   "feeds": 1543
+  },
+  {
+   "domain": "neocities.org",
+   "feeds": 261
+  }
+ ]
+}

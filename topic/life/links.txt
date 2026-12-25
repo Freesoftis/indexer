@@ -1,0 +1,3 @@
+https://praval.com/feed/
+https://tldr.bearblog.dev/feed/
+https://0xgramajo.xyz/atom.xml
