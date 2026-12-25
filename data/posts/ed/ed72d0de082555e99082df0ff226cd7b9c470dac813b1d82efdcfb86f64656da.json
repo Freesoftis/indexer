@@ -1,0 +1,48 @@
+{
+  "url": "https://chrishubbs.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://chrishubbs.com/2026/12/18/friday-afternoon-work-call-wherein/",
+      "title": null,
+      "description": "Friday afternoon work call, wherein a co-worker for whom English is a…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Friday afternoon work call, wherein a co-worker for whom English is a…</p>",
+      "_words": "a english is kicking the afternoon and belatedly bucket call can co different for friday hard language mean remembers second someone that things two very wherein whom work worker",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://chrishubbs.com/2026/12/18/i-dont-know-why-youre/",
+      "title": "I Don't Know Why You're Listening to This #50: Sheesh, 50 Episodes?",
+      "description": "A little…",
+      "date": "2026-12-18",
+      "topics": [
+        "episodes",
+        "podcasts"
+      ],
+      "description_html": "<p>A little podca…</p>",
+      "_words": "a discussion little meta podcast transcript",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://chrishubbs.com/2026/12/17/got-our-first-snowfall-last/",
+      "title": null,
+      "description": "Got our first snowfall last night here in Eastern Iowa. Only an inch…",
+      "date": "2026-12-17",
+      "topics": [
+        "snow"
+      ],
+      "description_html": "<p>Got our first snowfall last night here in Eastern Iowa. Only an inch o…</p>",
+      "_words": "it makes a an and brighter but clean driveway eastern easy enough everything first got here immediately in inch iowa kinda last like little nice night off only or our seem snowfall so the to winter",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

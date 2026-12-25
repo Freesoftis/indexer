@@ -1,0 +1,60 @@
+{
+  "url": "https://sparsethought.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://sparsethought.com/2026/12/19/on-leaving-health/",
+      "title": "on leaving health (or: how i thought about what comes next?)",
+      "description": "i am a researcher. 1 and more broadly, the last 15 years of my life have revolved around health, medicine and biology. in November of 2023, a little over 3 years…",
+      "date": "2026-12-19",
+      "topics": [
+        "health"
+      ],
+      "description_html": "<p>i am a researcher.<a href=\"https://sparsethought.com/2026/12/19/on-leaving-health/#fn:1\">1</a> and more broadly, the last 15 years of my life have revolved around health, medicine and biology.</p> <p>in November of 2023, a little over 3 years ago,…</p>",
+      "_words": "of a i the and as began data in joined on project we years 1 15 2023 3 academia accumulated after ago am around aspects at biology biomedical broadly did different follows have health human last learning life little medicine more my november one over part phenotype potential recently research researcher revolved self short startup supervised that this thousa until utilizing way while worked working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://sparsethought.com/2026/12/15/neurips-2026-paris/",
+      "title": "personal reflections on NeurIPS 2026 (Paris)",
+      "description": "it is unusual for me to focus on this type of content, but it feels appropriate to the setting. the conference itself felt in many ways orthogonal/complementary to…",
+      "date": "2026-12-15",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p>it is unusual for me to focus on this type of content, but it feels appropriate to the setting.</p> <p>the conference itself felt in many ways orthogonal/complementary to th…</p>",
+      "_words": "the it a in of to but itself on was ai alone appropriate being besides chronically complementary conference content expe feed feel feels felt flood focus for from get good hardly i is laptop left many me news obviously once online orthogonal overload overwhelming people prefer put quite removed room sensory setting surprise their this thousands together type unusual usually vibe way ways we when who with would you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sparsethought.com/2026/11/19/in-the-image-of-their-tools/",
+      "title": "in the image of their tools",
+      "description": "first of all, what drew me in was probably the title. it gives off this whiff of anthropology. it’s probably just the context i live in now, rereading The Dawn of…",
+      "date": "2026-11-19",
+      "topics": [
+        "research",
+        "modernity"
+      ],
+      "description_html": "<p>first of all, what drew me in was probably the title. it gives off this whiff of anthropology. it’s probably just the context i live in now, rereading <em>The Dawn of Eve…</em></p>",
+      "_words": "the of in to and i it its pretty probably so this a advantage all anthropology are argument at c context correctly dawn drew essay everything extreme face first gives have if important institutions is just level live lot me new now off on processes radical redesign rereading science simple society take that them theres think title tools used validity valuable was we what whiff worthwhile",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

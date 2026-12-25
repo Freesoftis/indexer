@@ -1,0 +1,53 @@
+{
+  "url": "http://www.jaysmovieblog.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://www.jaysmovieblog.com/2026/12/next-week-in-tickets-films-playing_0639612623.html",
+      "title": "Next Week in Tickets: Films playing Boston 18 December 2026 - 24 December 2026",
+      "description": "Happy Dunesday to those who celebrate! If you don't, well, you've got plenty of time to finish your Christmas shopping! It's not…",
+      "date": "2026-12-18",
+      "topics": [
+        "dune"
+      ],
+      "description_html": "Happy Dunesday to those who celebrate! If you don't, well, you've got plenty of time to finish your Christmas shopping! It's not get…",
+      "_words": "the of and to absolute actually anya branded but by cast celebrate chalamet christmas dint dont dune dunesday finish format gets getting got happy if imax in is its jason joining joy momoa most not ones part pattinson plenty releases robert screens shooting shopping stacked taylor those three time timothee two well who wide with you your youve zendaya",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "http://www.jaysmovieblog.com/2026/12/next-week-in-tickets-films-playing_0653234861.html",
+      "title": "Next Week in Tickets: Films playing Boston 11 December 2026 - 17 December 2026",
+      "description": "So, nobody but Angel and Netflix particularly want to open anything a week before Dune and Doomsday take all the screens, huh? I…",
+      "date": "2026-12-11",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "So, nobody but Angel and Netflix particularly want to open anything a week before Dune and Doomsday take all the screens, huh? I kin…",
+      "_words": "the a and but is of to about all amusing angel anything avoid before birth cast caviezel christ christian d die doomsday dune either enough folks footnote good has hero herod huh i in jim kind king live long movies netflix nobody open opener or particularly playing posting propaganda screens so some take that try want week weeks widest you zero",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "http://www.jaysmovieblog.com/2026/12/next-week-in-tickets-films-playing.html",
+      "title": "Next Week in Tickets: Films playing Boston 4 December 2026 - 10 December 2026",
+      "description": "I should probably do more than see movies on this trip to NYC, but I should also definitely do that. Is Tony Gilroy's Behemoth!,…",
+      "date": "2026-12-04",
+      "topics": [],
+      "description_html": "I should probably do more than see movies on this trip to NYC, but I should also definitely do that. Is Tony Gilroy's Behemoth!, st…",
+      "_words": "an a and do i more should than the to all also angeles as atypical auteur because behemoth behind but cellist contender definitely did gilroy gilroys got he hes home is issues left like look looking los maybe movies now nyc of on oscar pascal pedro probably rather returns screenwriter see solid star starring that thing this tony trip wars who",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    }
+  ]
+}

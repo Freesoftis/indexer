@@ -1,0 +1,54 @@
+{
+  "url": "https://dsyme.net/feed/atom/",
+  "posts": [
+    {
+      "link": "https://dsyme.net/2026/10/27/agentic-automation-authorization-and-the-enterprise/",
+      "title": "“Agentics are Auth-Limited”",
+      "description": "An essay on intelligence, agentic automation, authorization and the enterprise. Let’s start with this: intelligence has its limits . This should not be…",
+      "date": "2026-10-30",
+      "topics": [
+        "ai-agents"
+      ],
+      "_words": "intelligence be its to and in is of possible should that the this about achieve agentic an as assuming authorization automation but can cant careful consider controversial effective enterprise enterprises essay estimate has human instead it lets limits mistaken needs not on organizations organized over role said situations somehow start such universally we what with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://dsyme.net/2026/05/14/the-impact-of-automated-repository-maintenance-assistance/",
+      "title": "The Impact of Automated Repository Maintenance Assistance",
+      "description": "We have a draft of new report from GitHub Next ! We analyze the impact of Repo Assist, a proactive AI repository agent, across 13 open source repositories that…",
+      "date": "2026-05-14",
+      "topics": [
+        "repositories",
+        "commit-stats",
+        "github"
+      ],
+      "_words": "a of across agent and by dormant issue largely median open repositories repository the velocity we 10 13 2026 578 8 activ adopted adoption after ai all analyze assist between closure counts draft every february from github have impact in increased into issues it march merge new next pr previously proactive projects reduced repo report source that total transforming were which",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://dsyme.net/2026/05/05/understanding-repositories-as-human-agent-knowledge-factories-%f0%9f%9a%80/",
+      "title": "Understanding Repositories as Human/Agent Knowledge Factories 🚀",
+      "description": "We have recently written a SIGPLAN PL Perspectives article: Repositories Are Human/Agent Knowledge Factories Here’s a simple example of what that means in practice:…",
+      "date": "2026-05-05",
+      "topics": [
+        "repositories"
+      ],
+      "_words": "you and have a ai are can code in large team that where 1 2 agent article as bad by choices down engineering example factories file files generated having heres human humans hurdles imagine is jump knowledge maintain means merge more of or perspectives pl practice practices problems produce recently repositories resulting review sigplan simple simplifier slow the them they this too two veloci we what written your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

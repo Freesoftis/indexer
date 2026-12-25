@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.melashri.net/atom",
+  "posts": [
+    {
+      "link": "https://blog.melashri.net/micro/dont-care/",
+      "title": "I don't want your cold reach",
+      "description": "I get many emails from people offering things or trying to phish/spam me. Sometimes I don't know or care what the original intent is or if it's either. And because…",
+      "date": "2026-12-16",
+      "topics": [
+        "spam",
+        "email"
+      ],
+      "description_html": "<p>I get many emails from people offering things or trying to phish/spam me. Sometimes I don't know or care what the original intent is or if it's either. And because mo…</p>",
+      "_words": "i and is or dont help not of to what are emails need things think want your a because business care clear cold course craft either even for from get here if im intent it its know llms looking making many me most no offer offering original people personal personalized phish reaching seo so sometimes spam the them there they this trying use website will would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "10": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://blog.melashri.net/posts/thunderbird-162-microsoft-365-sync-fix/",
+      "title": "Fixing Microsoft 365 mail sync in Thunderbird 162",
+      "description": "I use Thunderbird as my email client on Linux because it is the best one I can find. I keep it updated automatically and every thing was working fine until…",
+      "date": "2026-12-14",
+      "topics": [
+        "email",
+        "debugging"
+      ],
+      "description_html": "<p>I use Thunderbird as my email client on Linux because it is the best one I can find. I keep it updated automatically and every thing was working fine until yesterday.…</p>",
+      "_words": "i and thunderbird in inboxes is it messages my on updated what 0 161 162 after any as automatically because best both can cern cincinnati clicking client did do email every find fine for from get happened hate keep left linux looking much new of one person reasonable restarting stopped stuck syncing that the thing to too tried university until use was webmail which while worked working would yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.melashri.net/posts/mdiff-introduction/",
+      "title": "Introducing mdiff, a code review app",
+      "description": "I built mdiff because I wanted to open a repository from the Dock and read its diff in a window of its own. I use it for merge requests on CERN GitLab and for local…",
+      "date": "2026-11-05",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>I built mdiff because I wanted to open a repository from the Dock and read its diff in a window of its own. I use it for merge requests on CERN GitLab and for local w…</p>",
+      "_words": "the a and fix i in nida to diff for its local mdiff of on own an asking assets because blog builds built cern check css dock example file following font from gitlab gives go hash here html is it made merge my note open patch point preload program read real reopened repository requests rewritten same stylesheet test that this through tools use wanted window with work",
+      "_counts": {
+        "0": 11,
+        "1": 5,
+        "2": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

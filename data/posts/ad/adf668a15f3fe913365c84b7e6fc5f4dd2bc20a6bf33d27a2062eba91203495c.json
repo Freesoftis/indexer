@@ -1,0 +1,63 @@
+{
+  "url": "https://hannahis.online/feed/",
+  "posts": [
+    {
+      "link": "https://hannahis.online/books-buy-vs-read/",
+      "title": "the books i buy vs. the books i read",
+      "description": "I went to the 2-story Barnes & Noble yesterday — mostly for Christmas shopping purposes but also because I had a gift card I wanted to use. Recently, I've been…",
+      "date": "2026-12-17",
+      "topics": [
+        "books",
+        "book-sales",
+        "bookshops"
+      ],
+      "description_html": "<p>I went to the 2-story Barnes &amp; Noble yesterday — mostly for Christmas shopping purposes but also because I had a gift card I wanted to use. Recently, I've been trying…</p>",
+      "_words": "i my to a and because books couple it of story the 2 ago also an barnes been before between but buying card check christmas days discovering entirely erodes for friendly gift had hours interest interesting ive made magic make more mostly noble not on page piqued purchases purposes recen recently reviews screen shopping small spent succeeded that think this time trying updating use wanted went what yesterday",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://hannahis.online/2025/03/dumbphone-diaries/",
+      "title": "dumbphone diaries",
+      "description": "Note: This was originally posted on my Substack . I like my iPhone. It’s useful. It’s a decent enough pocket camera, it has GPS, and it has access to the internet…",
+      "date": "2026-11-30",
+      "topics": [
+        "smartphones",
+        "note-taking"
+      ],
+      "description_html": "<p><em>Note: This was originally posted on my <a href=\"https://unraveling.blog\">Substack</a>.</em></p> <p>I like my iPhone. It’s useful. It’s a decent enough pocket camera, it has GPS, and it has access to the internet whic…</p>",
+      "_words": "my i to can has it the and any app grocery its store with a access am an answer at camera complete completely connects current decent down enough fall find gps head id ideas in internet into iphone like list local me means note notes of on originally otherwise out people pocket pops posted prices question random substack that this thoughts time touch use useful was wherever which write",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://hannahis.online/2026/04/growing-into-knowing/",
+      "title": "growing into knowing",
+      "description": "Note: This was originally posted on my Substack . some things, only time can teach us. others, i’m still too young to know. I couldn’t tell you when it happened, but…",
+      "date": "2026-11-30",
+      "topics": [
+        "counterculture"
+      ],
+      "description_html": "<p><em>Note: This was originally posted on my <a href=\"https://unraveling.blog\">Substack</a>.</em></p> <h2>some things, only time can teach us. others, i’m still too young to know.</h2><p>I couldn’t tell you when it happened, but th…</p>",
+      "_words": "i and im it of on the creators in my still 19 a across ah black but by can chu clear click come complete couldnt course explains happened immediately instagram irked is know lack memory mind nature note nuance old only originally others political posted profile reel resoundingly scrolling some substack teach tell that then theyre things think thinking this time to too us was when white years you young",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "11": 1
+      }
+    }
+  ]
+}

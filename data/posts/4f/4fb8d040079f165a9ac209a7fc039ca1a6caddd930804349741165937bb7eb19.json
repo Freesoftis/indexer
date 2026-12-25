@@ -1,0 +1,59 @@
+{
+  "url": "https://gpanders.com/index.xml",
+  "posts": [
+    {
+      "link": "https://gpanders.com/blog/jig-a-lightweight-fast-extensible-and-featureful-coding-harness/",
+      "title": "jig: a lightweight, fast, extensible, and featureful coding harness",
+      "description": "Over the last couple of months I’ve been working on a new personal side project, a coding harness called jig . Now I know that writing a coding harness is one of the…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-agents",
+        "programming"
+      ],
+      "description_html": "<p>Over the last couple of months I’ve been working on a new personal side project, a coding harness called <a href=\"https://tangled.org/gpanders.com/jig\">jig</a>. Now I know that writing a coding harness is one of the l…</p>",
+      "_words": "the a of harness is ive on working been coding fun i it to all bit called couple days despite do doing everyone existi first had having here in jig know lack last least long make months more my new now one origin original originality others over own personal project quite satisfied setup side similar software story than that these things time wasnt why with writing",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://gpanders.com/blog/whats-new-in-neovim-0-11/",
+      "title": "What's New in Neovim 0.11",
+      "description": "Neovim 0.11 was just released. As in previous installments in this series, let’s talk a bit about some of the big highlights! As always, the full list of changes can…",
+      "date": "2025-03-26",
+      "topics": [
+        "neovim"
+      ],
+      "description_html": "<p><a href=\"https://github.com/neovim/neovim/releases/tag/stable\">Neovim 0.11</a> was just released. As in <a href=\"https://gpanders.com/blog/whats-new-in-neovim-0-7/\">previous</a> <a href=\"https://gpanders.com/blog/whats-new-in-neovim-0.10/\">installments</a> in this series, let’s talk a bit about some of the big highlights! As always, the full list of changes can…</p>",
+      "_words": "in of the as changes lsp neovim opt to virtual 0 11 a about all always and auto be big bit breaking builtin can changed completion configuration contents default defaults diagnostics documentation found from full h handler highlights hover improved inside installments it just lets lines list mappings more news notes out previous putting read release released series setup simpler some table talk ter text this together use was",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://gpanders.com/blog/ghostty-is-native-so-what/",
+      "title": "Ghostty Is Native—So What?",
+      "description": "Ghostty is a new terminal emulator by Mitchell Hashimoto. While a lot has been said about Ghostty’s performance , less discussed is its native platform 1 integration…",
+      "date": "2024-12-20",
+      "topics": [
+        "terminals"
+      ],
+      "description_html": "<p><a href=\"https://mitchellh.com/ghostty\">Ghostty</a> is a new terminal emulator by Mitchell Hashimoto. While a lot has been said about Ghostty’s <a href=\"https://www.youtube.com/watch?v=cPaGkEesw20&amp;t=3015s\">performance</a>, less discussed is its native platform<a href=\"https://gpanders.com/blog/ghostty-is-native-so-what/#fn:1\">1</a> integration wh…</p>",
+      "_words": "its a is about and ghostty in integration native 1 as been being by commenters despite discussed discussions distinctive do dont emulator factor feature ghosttys has hashimoto importance introduction key less listed lot many means mention mitchell mitchells most motivating my new online opinion or original over performance platform rarely remain said skeptical terminal that they underrated understand what when which while",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

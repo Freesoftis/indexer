@@ -1,0 +1,62 @@
+{
+  "url": "https://one.valeski.org/rss/",
+  "posts": [
+    {
+      "link": "https://one.valeski.org/the-great-software-reset/",
+      "title": "The Great Software Reset",
+      "description": "This post was written in plain-text in sublime, then copy/pasted into a GUI for posting. Software for consumers has taken a huge step backward into the primordial…",
+      "date": "2026-12-12",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p><em>This post was written in plain-text in sublime, then copy/pasted into a GUI for posting.</em></p><p>Software for consumers has taken a huge step backward into the primordial goo…</p>",
+      "_words": "a and has in into the for of software sublime text to we advent ago an around as back backward caused chat command connect consumers copy couple created decades earth editors ev every goo gui how huge i interact interface iterm2 its line manager me mess on pasted plain post posting primordial product recreating revamping revert spun step taken that then this tizzy unfortunately vi was were with written",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://one.valeski.org/ai/",
+      "title": "AI",
+      "description": "Thirty years ago I graduated with a Computer Science Applications degree from CU Boulder. CU was experimenting with a hybrid CS degree that spread across their…",
+      "date": "2026-02-23",
+      "topics": [
+        "cs-education",
+        "universities",
+        "university-degrees"
+      ],
+      "description_html": "<p>Thirty years ago I graduated with a Computer Science Applications degree from CU Boulder. CU was experimenting with a hybrid CS degree that spread across their Engine…</p>",
+      "_words": "and a the cu degree i of that was with across ago all application applications arts aside awareness bait be becoming boulder broader c computer corners cs engineering experimenting for foresaw from graduated how hybrid in increasingly it kept liberal lives longer my myself no others our part programs pursuing reasoning reconstituted science several should software spread their thirty took used wanted where years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://one.valeski.org/cold-plunge-update-2-5-yrs-later/",
+      "title": "Cold Plunge Update (2.5 yrs later)",
+      "description": "Approximately 2.5 yrs ago I installed a cold plunge pool at my house . Since then I have used the plunge for approximately four minutes per day, every day I've been…",
+      "date": "2025-01-18",
+      "topics": [
+        "cold-weather",
+        "weather"
+      ],
+      "description_html": "<p>Approximately 2.5 yrs ago I <a href=\"https://one.valeski.org/plunge-cold-water-exposure-review/\">installed a cold plunge pool at my house</a>. Since then I have used <a href=\"https://sovrn.co/16n0hua?ref=one.valeski.org\">the plunge</a> for approximately four minutes per day, every day I've been ho…</p>",
+      "_words": "i a cold plunge the for in 2 5 all approximately at been day f have minutes my water yrs 4 46 55 ago am body degree degrees either every everyday four haven health home hotel house installed is ive location nearby nearly of often or over past per pool resort say set since so then to traveling use used which while with would",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "4": 4,
+        "5": 3,
+        "7": 2,
+        "20": 1
+      }
+    }
+  ]
+}

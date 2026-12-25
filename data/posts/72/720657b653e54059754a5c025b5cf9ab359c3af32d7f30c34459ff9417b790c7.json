@@ -1,0 +1,61 @@
+{
+  "url": "https://flux.3o14.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://flux.3o14.com/vikirna-s-endgame/",
+      "title": "Faulty's Endgame",
+      "description": "my take i am just saying that considering programming as your life might just not be the best decision his answer I genuinely think as long as I can keep programming…",
+      "date": "2026-12-16",
+      "topics": [
+        "programming"
+      ],
+      "description_html": " <h2>my take</h2> <p>i am just saying that considering programming as your life might just not be the best decision</p> <h2>his answer</h2> <p>I genuinely think as long as I can keep programming…</p>",
+      "_words": "i the as kids programming be of will just my not on or real teach that to without a am answer anything best but by can come considering decision do far fight future genuinely group happy having his ill joy keep life like long marrying maybe might outlawed pro probably programmin saying school side small so some take think tho want war years your",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://flux.3o14.com/zombies-feeding-off-of-happiness/",
+      "title": "Zombies feeding off of Happiness",
+      "description": "There are some people who themselves cannot be happy and won't put effort into making themselves happy , who keep complaining about the state of things. They don't…",
+      "date": "2026-12-16",
+      "topics": [
+        "zombies"
+      ],
+      "description_html": " <p>There are some people who themselves cannot be happy <u><em>and won't put effort into making themselves happy</em></u>, who keep complaining about the state of things. They don't wan…</p>",
+      "_words": "they of the want are dont just people a and happy is state that their themselves who about be cannot choice complaining doing effort even fact feed for from hands happiness help ideas in into its justification justified keep making not nothing off other out own put sake solution some there these things though true wont you your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://flux.3o14.com/wildwood/",
+      "title": "Wildwood",
+      "description": "This film was hand made in Oregon. When seeing war, and the deaths of people due to it, I began thinking. Not all soldiers die during the big battle, some die doing…",
+      "date": "2026-12-07",
+      "topics": [
+        "military",
+        "meaning-of-life",
+        "movies"
+      ],
+      "description_html": " <p>This film was hand made in Oregon.</p> <p>When seeing war, and the deaths of people due to it, I began thinking. Not all soldiers die during the big battle, some die doing t…</p>",
+      "_words": "the and it purpose their to die for gives i in is life part that they war were you a after ahead all are assigned battle because began big case characters deaths destiny doing due during film had hand if its lived made needed never not of ones or oregon people see seeing soldiers some started stories these thinking this was when which who with wonder world",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "6": 2,
+        "19": 1
+      }
+    }
+  ]
+}

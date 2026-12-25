@@ -1,0 +1,59 @@
+{
+  "url": "https://www.maffulli.net/feed/",
+  "posts": [
+    {
+      "link": "https://www.maffulli.net/2026/12/06/152261/",
+      "title": null,
+      "description": "A summary of the impact of #AI on all sorts of creative works: “we will need to sort out the copyright…",
+      "date": "2026-12-06",
+      "topics": [
+        "ai-writing",
+        "ai-regulation"
+      ],
+      "description_html": " <p>A summary of the impact of <a href=\"https://www.maffulli.net/tag/ai/\">#AI</a> on all sorts of creative works: “we will need to sort out the copyright authorsh…</p>",
+      "_words": "of the ai that we copyright creative if works a all an and authorship be bigger co conclude decide effect even future has have http impact industries may need no on out protected question should some sort sorts summary technollama than to uk will work www",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.maffulli.net/2026/11/30/the-open-source-ai-definition-what-we-chose-what-we-didnt-and-where-we-go-now/",
+      "title": "The Open Source AI Definition: what we chose, what we didn’t, and where we go now",
+      "description": "This is the text of the talk I gave at the Global Open Source AI Summit in London on November 30, 2026. Opening Good morning. Everyone in this room develops AI…",
+      "date": "2026-11-30",
+      "topics": [
+        "open-source-ai",
+        "open-source"
+      ],
+      "description_html": " <p><em>This is the text of the talk I gave at the Global Open Source AI Summit in London on November 30, 2026.</em></p> <h2>Opening</h2> <p>Good morning. Everyone in this room develops AI system…</p>",
+      "_words": "the in we ai open source and at i ill this to took what 0 1 2024 2026 30 ago also avoided be by came definition develops director everyone executive follow gave global good how initiative is ive london looked morning november october of on ones opening protect released roads room seen share summit systems talk tell text that trying two version was were when which why years you",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.maffulli.net/2026/11/10/open-data-wont-tell-you-who-your-model-is-calling/",
+      "title": "Open data won’t tell you who your model is calling",
+      "description": "A former colleague shared the announcement of the K2 Horizon model a few days ago: every artifact, fully open. Weights, data, data tools, training and reinforcement…",
+      "date": "2026-11-10",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": " <p>A former colleague shared the announcement of the <a href=\"https://ifm.ai/k2/\">K2 Horizon</a> model a few days ago: every artifact, fully open. Weights, data, data tools, training and reinforcement l…</p>",
+      "_words": "the a data k2 all and as is it model my of open training was 0 1 ago ai announcement answer artifact cant checkpoints colleague days definition disclose does every far few first fits for former fully great horizon i infrastructure its know largest learning less like likely logs looks matter models more or question quite reaction reinforcement second shared six source tha that to tools v we weights why",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "http://smoothiex12.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://smoothiex12.blogspot.com/2026/12/french-on-their-way.html",
+      "title": "French On Their Way ...",
+      "description": "... to extinction. Well, they voted for that. Married couples in France are no longer legally required to have sex, under legislation adopted by the Senate on…",
+      "date": "2026-12-19",
+      "topics": [
+        "france",
+        "marriage"
+      ],
+      "description_html": "<p> ... to extinction. Well, they voted for that. </p><p><a href=\"https://rt-english.com/news/650326-france-scraps-marital-sex-obligation-lgbt/\"><i></i></a></p><blockquote><a href=\"https://rt-english.com/news/650326-france-scraps-marital-sex-obligation-lgbt/\"><i>Married couples in France are no longer legally required to have sex, under legislation adopted by the Senate on Thursda…</i></a></blockquote>",
+      "_words": "to the by for have in no that 2025 215 a adopted amends and are article bill center charlotte christophe civil code commitment couples creates december extinction first france frances garin green introduced its lawmaker legally legislation lgbtq life longer marie marital married measure obligation of on openly party paul politician relations required right senate sex sexual shared spouses state stated they thursday under voted was well",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "http://smoothiex12.blogspot.com/2026/12/this-is-how-i-imagined.html",
+      "title": "This Is How I Imagined ...",
+      "description": "... my dying years. That's what I…",
+      "date": "2026-12-18",
+      "topics": [
+        "villages",
+        "grandparents"
+      ],
+      "description_html": "<p> ... my dying years. That's what I wanted…</p>",
+      "_words": "i classics damn do doing dying envy grandfathers guys how immortal my thats these to village wanted what years",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "http://smoothiex12.blogspot.com/2026/12/about-lazers.html",
+      "title": "About Lazers.",
+      "description": "Everybody loves lasers, or laser cats and shit. Russian Army was using combat lasers for a long time now. Ah, what a bummer, a massive use in real…",
+      "date": "2026-12-18",
+      "topics": [
+        "lasers",
+        "military",
+        "russia"
+      ],
+      "description_html": "<p>Everybody loves lasers, or laser cats and shit. Russian Army was using combat lasers for a long time now. Ah, what a bummer, a massive use in real war…</p>",
+      "_words": "a and it be defense for in is lasers lot of russian the to war 1990s 2026 about against ah air army around arrows bows bummer but butthurt cats combat corps could everybody fight go grapes israeli laser late long loves massive miss nato not now or people real shareholders shit shoot sour time too us use using wants was west what who will with written",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

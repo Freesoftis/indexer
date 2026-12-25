@@ -1,0 +1,59 @@
+{
+  "url": "https://www.gisagents.org/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.gisagents.org/2026/12/using-llm-generated-survey-data-for.html",
+      "title": "Using LLM-Generated Survey Data for Geographically Explicit Population Synthesis",
+      "description": "Readers of this blog will know we have an interest in synthetic populations and also l arge language models (LLMs) but we have not combined them together until now.…",
+      "date": "2026-12-08",
+      "topics": [
+        "llms",
+        "simulations"
+      ],
+      "description_html": "<p><a href=\"https://scholar.google.com/citations?user=PW-1fBQAAAAJ&amp;hl=en\"></a></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho2QyGcoeA0j5ShrmztTZ2f3HPctQNNzjewOom9MvbcqBJCDFXsb-AUi7D43XnP9cfEgWBesKPRs_sGfH_soqHwKc3W9nDHH__NmGc6QQQ6qV4GV9RCoiIxDVyf0we3ibBJUH_Ua46czaw0DAB9eZNe72055yadMSdOowBtB9TPKCCuu9LExwe/s490/Screenshot%202026-10-27%20at%2012.58.58%E2%80%AFPM.png\"></a>Readers of this blog will know we have an interest in <a href=\"https://www.gisagents.org/search/label/synthetic%20populations\">synthetic populations</a> and also <a href=\"https://www.gisagents.org/search/label/Large%20Language%20Models\">l</a><a href=\"https://www.gisagents.org/search/label/Large%20Language%20Models\">arge language models</a> (LLMs) but we have not combined them together until now. In…",
+      "_words": "the we and for have hoene in paper this von 2026 a also amira an anderson arge at blog but cinar combined conference context data do emma explicit generated geographically had hamdi interest is just kavak know l language llm llms models mot myself new not now of orhan population populations presented readers roess sara shot simulation some survey synthesis synthetic taylor them titled together until using will winter zero",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.gisagents.org/2026/11/human-mobility-networks-and-covid-19.html",
+      "title": "Human Mobility Networks and COVID-19 Prediction",
+      "description": "In the past we have modeled the spread of COVID-19 and how it has been portrayed in both print and social media. We have also used human mobility data to explore the…",
+      "date": "2026-11-03",
+      "topics": [
+        "pandemics"
+      ],
+      "description_html": "<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtvOrkvTglMA_5Qidc5HumisCRfR3giQ_vM0RAl7ptQV2_s6gXzWLXfC9gxotsi0AeiQFgph13uTZnLAWbOsIxAcTPxPN1hAgxUwK01Xiur_f1QTsojp-f8YNLlg6WoAvTCk-8Uzslp1ggVlhi1aT0jDhAKTCgt0wGtz7DvHDz260fus6r-feG/s1708/Screenshot%202026-10-09%20at%201.28.33%E2%80%AFPM.png\"></a>In the past we have <a href=\"https://www.gisagents.org/2024/09/genomic-profiling-and-spatial-seir.html\">modeled the spread</a> of COVID-19 and how it has been portrayed in both <a href=\"https://www.gisagents.org/2025/02/from-print-to-perspective-mixed-method.html\">print</a> and <a href=\"https://www.gisagents.org/2022/05/analyzing-vaccination-debate-in-social.html\">social</a> media. We have also used human mobility data to explore the <a href=\"https://www.gisagents.org/2024/03/community-resilience-to-wildfires.html\">…</a>",
+      "_words": "and we 19 a covid have human in mobility the data explore new of to also approach attachment awareweighted be been both but case cases combined communities do entitled feature for has he how it jie just media modeled myself networks not now p paper past portrayed prediction preferential print resiliency social spread state study that until used which will york",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "10": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.gisagents.org/2026/10/llm-assisted-workflows-for-replicating.html",
+      "title": "LLM-Assisted Workflows for Replicating Agent-Based Models",
+      "description": "In a previous post we discussed how Large Language Models (LLMs) can be used in replicating models . Keeping with this theme but also taking advantage of the…",
+      "date": "2026-10-28",
+      "topics": [
+        "ai-agents",
+        "llms",
+        "ai-coding"
+      ],
+      "description_html": "<p> <a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpy2h4Qx9juljtvakWLNHVhFcdgGrlPDzcAO406EDZ80PUX7zUgpUbtw6h65NcvoXNrNdhuEy4jkawTnGmrNzGxII_RQ7VTMdPLAgb7cSyBZJjdRYKeGloh9Mb3QPdNcPTt_60Cy0qRzg6sif5KDcWbGZcTJm8EgEf4z6ntF7Vkdtrjikki0s/s1648/Screenshot%202026-10-09%20at%2010.48.38%E2%80%AFAM.png\"></a><br><br></p><p></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA9hCvOWaQhEKZQXUk19_GplrnN3BqJXPKi3HVIg6E93jmmShCKA1jGJAzNRYZFwpIE6g0mQt_cDq1q3NMhtx1p7HBZpYqAKsR2FcIOWCTClqUsnWFlxMVUsHh-AQw__AMjyC3QIIqAUpEz3gD9Br3SlcBnug6bdCAmZyibZca9DfhboV8EVca/s2666/Screenshot%202026-10-28%20at%203.28.09%E2%80%AFPM.png\"></a>In a previous post we <a href=\"https://www.gisagents.org/2026/08/a-dual-llm-supervised-workflow-for.html\">discussed how Large Language Models (LLMs) can be used in replicating models</a>. Keeping with this theme but also taking advantage of the developme…",
+      "_words": "in of the this we a be language large llms model models replicating which with 2026 advantage agent also americas and assisted at based boyu but can computational conference continued developments discussed entitled for has have how international keeping led line myself new paper post presenting previous research science social society taking theme to used wang will workflows",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

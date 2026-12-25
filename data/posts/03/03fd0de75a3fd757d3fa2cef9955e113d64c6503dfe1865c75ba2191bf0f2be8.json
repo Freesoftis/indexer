@@ -1,0 +1,62 @@
+{
+  "url": "https://sourceless.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://sourceless.org/posts/the-pen-is-mightier-than-the-keyboard.html",
+      "title": "The pen is mightier than the (key)board",
+      "description": "A recent reflection on my use of LLMs has been on effectively communicating with the machines; they are beasts of text and weights after all, so one would assume…",
+      "date": "2026-12-14",
+      "topics": [
+        "pens-and-pencils",
+        "ai-writing"
+      ],
+      "description_html": "<p>A recent reflection on my use of LLMs has been on effectively communicating with the machines; they are beasts of text and weights after all, so one would assume that…</p>",
+      "_words": "of my and the with a all has on text to after any are around assume back beasts been best career coloured communicating design disciplines during earlier effectively full glossy in indeed intense interact invited is it llms machines makes me mightiest most now one panel people perhaps periods recent reflection scribbles sitting so software some that them then they think tool use was way weights white whiteboard would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://sourceless.org/posts/informal-methods.html",
+      "title": "Informal Methods",
+      "description": "In my (unfinished) final year of university, I worked on a project to translate Alloy programs into equivalent Prolog programs. Now, I never finished that project,…",
+      "date": "2026-10-27",
+      "topics": [
+        "formal-verification",
+        "programming",
+        "logic"
+      ],
+      "description_html": "<p>In my (unfinished) final year of university, I worked on a project to translate Alloy programs into equivalent Prolog programs. Now, I never finished that project, bu…</p>",
+      "_words": "a of to formal methods my programs are be both i in project that alloy an and but can career decade equivalent final finished for gave have important into it later lightweight logic mathematically me much never now on out over programming prolog really set specifying surprise test they things those tools translate turned understanding unfinished university way what worked year",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://sourceless.org/posts/infrastructure-as-data.html",
+      "title": "Infrastructure as Data",
+      "description": "I gave this talk at DevOpsDays London 2026. I’m Laurence, I run SRE at Kevel. The idea I want to talk to you about today is that if you treat infrastructure as data,…",
+      "date": "2026-09-17",
+      "topics": [
+        "infrastructure",
+        "devops"
+      ],
+      "description_html": "<p>I gave this talk at DevOpsDays London 2026.</p> <p>I’m Laurence, I run SRE at Kevel. The idea I want to talk to you about today is that if you treat infrastructure as data,…</p>",
+      "_words": "the you i in is to a at infrastructure of talk that we 2026 about and api as before beyond blob calls can chances code data decent devopsdays dont even exercise exist gave get got hope idea if im it itll its json kevel laurence listing lives london make our p part plan plenty pre prod production put reason run software sre state test things this today treat want weve where wherever worthless yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

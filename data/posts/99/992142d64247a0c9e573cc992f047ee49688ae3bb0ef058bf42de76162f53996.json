@@ -1,0 +1,59 @@
+{
+  "url": "https://jeradhill.com/feed/",
+  "posts": [
+    {
+      "link": "https://jeradhill.com/stopped-trying-to-remember-everything/",
+      "title": "I Stopped Trying to Remember Everything. Claude Duet and Grok Bot Do It Now",
+      "description": "I stopped carrying every client detail in my mind. Now when I have an interaction with a client, I tell my executive assistant about it, and Claude Duet and Grok Bot…",
+      "date": "2026-12-19",
+      "topics": [
+        "client-work"
+      ],
+      "description_html": " <p><strong>I stopped carrying every client detail in my mind. Now when I have an interaction with a client, I tell my executive assistant about it, and Claude Duet and Grok Bot…</strong></p>",
+      "_words": "i my client a an and it that from ill is with about after assistant biggest bot call carrying claude clients cracks deadline detail disappoint done duet especially every everything executive fall fear gave get grok ha have here how if in interaction its me mind miss need now of on open project right something stay stopped take tell the there through to top update want when will wont works",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jeradhill.com/ai-setup-monthly-cost/",
+      "title": "What My AI Setup Actually Costs Me Every Month",
+      "description": "The question comes up a lot: what does it cost to have AI run my day, my client projects and my video edits? Here is my whole AI setup, what I pay for each tool, and…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": " <p><strong>The question comes up a lot: what does it cost to have AI run my day, my client projects and my video edits? Here is my whole AI setup, what I pay for each tool, and…</strong></p>",
+      "_words": "my the ai and to what about client comes have i im is of projects question run that up a all an assistant basically best conversations cost costing day different does each edits entire executive for had here how in it its ive level life lot me money much not often on organize pay runs setup so some spend subscription things this tool tools using video whole why",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://jeradhill.com/first-ai-assistant/",
+      "title": "The First AI Assistant I’d Set Up in Grok Bot",
+      "description": "If I had to start all over again, the first AI assistant I would set up is the executive assistant. Here’s what it does for me every morning, and why I’d start…",
+      "date": "2026-12-14",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <p><strong>If I had to start all over again, the first AI assistant I would set up is the executive assistant. Here’s what it does for me every morning, and why I’d start there.</strong></p>…",
+      "_words": "and i of assistant the a bot executive if is it lot my start there things to would again ai all another any been before both build but chief claude does easier every first for from gets grok had heres id into ive life makes me mind morning nothing one optimize others out over personal set staff starting system that up using vide vs was watch what whenever why work",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

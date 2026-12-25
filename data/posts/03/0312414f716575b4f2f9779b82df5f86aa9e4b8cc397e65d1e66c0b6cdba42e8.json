@@ -1,0 +1,58 @@
+{
+  "url": "https://cdharrison.com/feed/",
+  "posts": [
+    {
+      "link": "https://cdharrison.com/2026/08/25/breaking-wp/",
+      "title": "Breaking WP",
+      "description": "Ignoring this site for as long as I have has led to it being broken for a couple of months. If you’re seeing this post, great! It works again. What happened? Well,…",
+      "date": "2026-08-25",
+      "topics": [
+        "wordpress",
+        "databases"
+      ],
+      "description_html": " <p>Ignoring this site for as long as I have has led to it being broken for a couple of months. If you’re seeing this post, great! It works again.</p> <p>What happened? Well, my…</p>",
+      "_words": "and of all as been database for have i it led prefixes this to wordpress 1 6 a again any being broken changed cleanup couple discombobulated getting great had happened has hosts if ignoring installed internals ive kind kinds long merged months my never plugins post really running seeing since site sites tables themes then theres things think those various w well what works youre",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://cdharrison.com/2025/09/13/testing/",
+      "title": "Testing",
+      "description": "My site’s been broken for a while. And now, after three(?)+ years I think I’ve finally got it working correctly again. Part of my issue was my previous host —…",
+      "date": "2025-09-13",
+      "topics": [
+        "servers",
+        "databases"
+      ],
+      "description_html": " <p>My site’s been broken for a while. And now, after three(?)+ years I think I’ve finally got it working correctly again. </p> <p>Part of my issue was my previous host — (mediat…</p>",
+      "_words": "my of to i a broken different it tables the was with working able after again and been c chatgpt correctly currently did enabled etc finally for from godaddy got had have help host into issue iterate ive me mediatemple moved now part postmeta posts prefixes previous prompts read resides series sets site sites stopped that they things think those three through two whatever when where while years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://cdharrison.com/2022/02/14/worldle/",
+      "title": "Worldle",
+      "description": "Inspired by Wordle , the game Worldle gives you a map of a country/territory…",
+      "date": "2022-02-14",
+      "topics": [
+        "countries"
+      ],
+      "description_html": "<p>Inspired by <a href=\"https://www.nytimes.com/games/wordle/index.html\">Wordle</a>, the game <a href=\"https://worldle.teuteuf.fr/\">Worldle</a> gives you a map of a country/territory a…</p>",
+      "_words": "you and it the a answer are by chances close country direction distance from game get give gives guess how if inspired is map of right six tell territory to what will wordle worldle wrong",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "5": 1
+      }
+    }
+  ]
+}

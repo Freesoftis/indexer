@@ -1,0 +1,56 @@
+{
+  "url": "https://mcginniscommawill.com/index.xml",
+  "posts": [
+    {
+      "link": "https://mcginniscommawill.com/posts/2026-12-17-what-machine-distilled-skills-look-like/",
+      "title": "What Machine-Distilled Skills Look Like",
+      "description": "In July I described a loop that distills Claude skills out of a knowledge base my agents grow while they work. That post was the design. This one is the result.…",
+      "date": "2026-12-17",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>In July I described <a href=\"https://mcginniscommawill.com/posts/2026-07-20-distilling-skills-from-an-okf-knowledge-base/\">a loop that distills Claude skills out of a knowledge base</a> my agents grow while they work. That post was the design. This one is the result. <a href=\"https://github.com/wdm0006/python-skills\">pytho…</a></p>",
+      "_words": "a one guidance i of the and in is loop merged my out skills that this 125 156 agent agents base branches came change claude described design distilled distills each every focused from generated good grow hand has have july knowledge lot machine now opens post proposing pull python read requests result reviewed skill so specific stand them they things to two was way while work written year",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://mcginniscommawill.com/posts/2026-12-16-rampart-for-teams/",
+      "title": "Branch Protection as Code, Reviewed Like Code",
+      "description": "Most orgs set branch protection the same way they set everything else in GitHub: one person with admin access clicks through the settings UI, repo by repo, and…",
+      "date": "2026-12-16",
+      "topics": [
+        "privileges"
+      ],
+      "description_html": "<p>Most orgs set branch protection the same way they set everything else in GitHub: one person with admin access clicks through the settings UI, repo by repo, and everyo…</p>",
+      "_words": "a it repo the with admin and gets protection set that way access added admins an branch by c classic clicks contractor created current doesnt during else enforce everyone everything from github hopes in incident later months most never new nobody off one orgs person policy predates reconciled rights ruleset same settings sitting six stays template themselves they through to turns ui unblock underneath your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mcginniscommawill.com/posts/2026-12-14-python-skills-grew-up/",
+      "title": "python-skills Grew Up: 42 Skills, Seven Languages, One New Name",
+      "description": "In February I wrote about python-skills , a Claude Code plugin marketplace that packaged my Python library development guide into 12 installable skills. Ten months…",
+      "date": "2026-12-14",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>In February I wrote about <a href=\"https://mcginniscommawill.com/posts/2026-02-17-python-skills-marketplace/\">python-skills</a>, a Claude Code plugin marketplace that packaged my Python library development guide into 12 installable skills. Ten months lat…</p>",
+      "_words": "the a i python skills and how installable marketplace to 0 12 156 2 28 31 42 about agnostic also bundles ci claude code del development expected february got growth guard guide has holds in install into is it language later library locally manifest merged months more mostly my name new packaged part plugin procedure pull repo reproduce requests says surprising ten that version was went what where wrote",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

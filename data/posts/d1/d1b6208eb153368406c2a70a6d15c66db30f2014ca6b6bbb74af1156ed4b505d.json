@@ -1,0 +1,54 @@
+{
+  "url": "https://saurabh-kumar.com/index.xml",
+  "posts": [
+    {
+      "link": "https://saurabh-kumar.com/articles/2026/10/default-apps-2026/",
+      "title": "Default Apps 2026",
+      "description": "Apps I’ve been using regularly this year. This is my second year doing this. Here is last year’s list . Inspired by Jeff Triplett and catalogued by Robb Knight’s App…",
+      "date": "2026-10-21",
+      "topics": [
+        "apps"
+      ],
+      "_words": "my is pi this a and arc by for of year 2025 agents ai app apps been big bloat browsing catalogued changed chunk close control core day defaults do doing feature ghostty harness here i im in inspired iterm2 ive jeff knights last layer list live maintained most no now on over personal pocket regularly robb safari second side since stays the thin to too took triplett trying using version web well what work years zen",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://saurabh-kumar.com/articles/2026/07/three-things-that-bite-you-when-you-ship-grpc-to-production/",
+      "title": "Three Things That Bite You When You Ship gRPC to Production",
+      "description": "I recently spent some time going deeper into gRPC, past the quickstart and into HTTP/2 framing, Protobuf encoding, and the parts of the system that sit around the…",
+      "date": "2026-07-24",
+      "topics": [
+        "software"
+      ],
+      "_words": "the and i of are away came into not quickstart they 2 a also an apis argume around attached bugs class clients contract deeper encoding entire first framing generated going grpc had harder http is it itself later liking list made miss mistakes obscure part parts past protobuf protocol rather recently remove service sit some something spent streaming system than that things time to useful wish with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://saurabh-kumar.com/articles/2026/06/how-prompt-caching-works/",
+      "title": "How Prompt Caching Works",
+      "description": "Today I learned how prompt caching actually works under the hood in LLM APIs (Anthropic, OpenAI, Bedrock, etc.), and why it makes long agent loops 5–10× cheaper and…",
+      "date": "2026-06-21",
+      "topics": [
+        "caching"
+      ],
+      "_words": "the same tool agent and in it of prompt to 10 5 a actually almost an anthropic apis appended assistant at bedrock big caching chat cheaper definitions descriptions end etc every faster few history hood how i identical learned llm long looks loop loops makes messages model new noticeably one only openai past previous problem request rules set skills solves system today tokens under user why with works",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

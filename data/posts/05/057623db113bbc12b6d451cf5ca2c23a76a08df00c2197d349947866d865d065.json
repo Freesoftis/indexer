@@ -1,0 +1,48 @@
+{
+  "url": "https://asterfialla.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://asterfialla.com/blog/hot-takes",
+      "title": "how to start blogging the hottest takes imaginable",
+      "description": "don’t. seeing blogging as “hot takes” that people either agree or disagree with is a misstep. just write. write…",
+      "date": "2026-12-16",
+      "topics": [
+        "blogging",
+        "social-media"
+      ],
+      "description_html": "don’t. seeing blogging as “hot takes” that people either agree or disagree with is a misstep. just write. write you…",
+      "_words": "your a blogging is just limit the write advice agree and are as bc bluesky called character disagree dont either good hot intended like lord microblogging misstep musing observations of online or people platforms reviews seeing takes that thoughts twitter vomiting with without",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://asterfialla.com/blog/the-more-you-feed-it",
+      "title": "The more you feed it",
+      "description": "Another co-written game with my partner for ECTOCOMP…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "Another co-written game with my partner for ECTOCOMP 20…",
+      "_words": "it my on 2026 3rd an another category co ectocomp enjoy for game here honor in io itch la mort or partner petite placed play the website what with written",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://asterfialla.com/blog/taken-remaining-changeling",
+      "title": "The Taken, the Remaining, and the Changeling",
+      "description": "Me and my partner wrote this game at breakneck speed for Golden Cobra…",
+      "date": "2026-12-07",
+      "topics": [],
+      "description_html": "Me and my partner wrote this game at breakneck speed for Golden Cobra…",
+      "_words": "my on 2026 and anything at breakneck but cant challenge changeling cobra didnt enjoy enough for game get golden here io it itch me of ok or partner play speed thats this tropes we website win wrote",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

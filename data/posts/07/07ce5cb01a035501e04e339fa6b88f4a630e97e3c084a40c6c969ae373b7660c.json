@@ -1,0 +1,59 @@
+{
+  "url": "https://nuculabs.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://nuculabs.dev/life/3d%20printing/2026/12/19/printing-sheets.html",
+      "title": "3D Printing Sheets",
+      "description": "Hello everyone! 👋 I’m writing this article about 3D printing sheets mostly to remind myself how to use them properly. All the marketing around them and materials…",
+      "date": "2026-12-18",
+      "topics": [
+        "3d-printing",
+        "printing"
+      ],
+      "description_html": "Hello everyone! 👋 I’m writing this article about 3D printing sheets mostly to remind myself how to use them properly. All the marketing around them and materials make…",
+      "_words": "and are some them they materials sheets sticky the this to 3d a about all also around article as comes confusing consumable current desired effect everyone example flexible for from hello how im less make marketing mostly my myself once out printing printsheets produce properly remind represent require sheet smooth stickier stickyness such tpu tradeoffs understanding use very wear with wont writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://nuculabs.dev/projects/python/artificial%20intelligence/agents/self%20hosting/2026/12/18/meet-reviewbuddy.html",
+      "title": "Meet ReviewBuddy: a self-hosted AI code reviewer for GitLab",
+      "description": "Hello everyone! 👋 Earlier this year I started self-hosting GitLab on a MiniPC at home. Once all my repositories and CI pipelines moved there, I wanted an automated…",
+      "date": "2026-12-17",
+      "topics": [
+        "gitlab",
+        "ai-coding"
+      ],
+      "description_html": "<p>Hello everyone! 👋</p> <p>Earlier this year I started <a href=\"https://nuculabs.dev/posts/2026/self-hosting-gitlab/\">self-hosting GitLab</a> on a MiniPC at home. Once all my repositories and CI pipelines moved there, I wanted an automated co…</p>",
+      "_words": "a and gitlab i that at code merge my request reviewer self 15 3 all an any automated can ci control could earlier everyone executes from fully hello home hosted hosting in including instance into live local minipc model models moved never next ollama on once pipelines point power project provider python repositories reviewbuddy right side something started there this to turned untrusted wanted written year",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://nuculabs.dev/agents/artificial%20intelligence/agentic%20coding/2026/11/21/formal-verification.html",
+      "title": "Formal Verification and Agentic Coding",
+      "description": "Introduction Hello everyone! 👋 I learned about TLA+ and Lean from Boris Cherny when he tweeted about TLA+ and Lean used to verify the Claude Code SDK. TLA was…",
+      "date": "2026-11-20",
+      "topics": [
+        "ai-coding",
+        "formal-verification"
+      ],
+      "description_html": "Introduction Hello everyone! 👋 I learned about TLA+ and Lean from Boris Cherny when he tweeted about TLA+ and Lean used to verify the Claude Code SDK. TLA was invente…",
+      "_words": "to a and it of system the was about lean model now tla+ verify at be boris by cherny claude code codi create distributed everyone for formal from hard have he hello i if in introduction invented lamport learned least leslie lot me order pretty sdk should skilled spend systems target that they time tla tweeted unheard until used using verification very way when with work would you youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

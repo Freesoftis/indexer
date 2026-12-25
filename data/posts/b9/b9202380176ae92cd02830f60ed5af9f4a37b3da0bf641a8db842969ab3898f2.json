@@ -1,0 +1,55 @@
+{
+  "url": "https://mackow.ski/feed/",
+  "posts": [
+    {
+      "link": "https://mackow.ski/blog/cot-v08-lazily-transactional/",
+      "title": "Cot v0.8: Lazily Transactional",
+      "description": "Following up on our previous announcement , Cot v0.8 is here! This is one of the biggest releases so far: the ORM gets transactions, ordering, pattern matching, raw…",
+      "date": "2026-11-09",
+      "topics": [
+        "transactions",
+        "databases"
+      ],
+      "description_html": "<p>Following up on <a href=\"https://mackow.ski/blog/cot-v07-lazily-thorough/\">our previous announcement</a>, Cot v0.8 is here! This is one of the biggest releases so far: the ORM gets transactions, ordering, pattern matching, raw SQ…</p>",
+      "_words": "the and one transactions database here is of orm pass 8 a announcement anywhere been begin biggest call cli cot dig far features finally following from gets got has in insert it lets lot matching migration most new normally on ordering our pattern previous raw releases requested rewritten rollbacks router save scratch smarter so sql start then theyre this to up v0 were whats youd",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mackow.ski/blog/cot-v07-lazily-thorough/",
+      "title": "Cot v0.7: Lazily Thorough",
+      "description": "Following up on our previous announcement , Cot v0.7 is here! This release packs in a wide range of improvements across forms, the ORM, security, and developer…",
+      "date": "2026-07-13",
+      "topics": [],
+      "description_html": "<p>Following up on <a href=\"https://mackow.ski/blog/cot-v06-lazy-underneath/\">our previous announcement</a>, Cot v0.7 is here! This release packs in a wide range of improvements across forms, the ORM, security, and developer ergonom…</p>",
+      "_words": "and in 7 a attributes field form forms html of the v0 across all almost announcement app are can central configure cot cots developer dig email ergonomics every expose expressive fields float following here improvements is larger lets made major more much new now number o on orm our packs password previous range release richer security set string system that this through to types up url web weve whats wide you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mackow.ski/blog/cot-v06-lazy-underneath/",
+      "title": "Cot v0.6: Lazy Underneath",
+      "description": "Following up on our previous announcement , Cot v0.6 is finally here! This release is all about major “under the hood” improvements that set the stage for a more…",
+      "date": "2026-03-18",
+      "topics": [
+        "software-releases",
+        "cpu-cores"
+      ],
+      "description_html": "<p>Following up on <a href=\"https://mackow.ski/blog/cot-v05-new-features-for-lazy-web-developers/\">our previous announcement</a>, Cot v0.6 is finally here! This release is all about major “under the hood” improvements that set the stage for a more modul…</p>",
+      "_words": "the core cot is new this a and into our release whats 6 about all announcement architectural crate dedicated dive error essentials extraction extractors finally following for foundation fundamental future handles handling here hood http improvements in introducing lets logic major management modular more most of on other performant previous request set shift significant stage that under up v0",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

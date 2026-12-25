@@ -1,0 +1,58 @@
+{
+  "url": "https://loige.co/rss.xml",
+  "posts": [
+    {
+      "link": "https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/",
+      "title": "The SD card that was empty... except it wasn't",
+      "description": "What happened in Vegas didn’t stay in Vegas (thankfully)! 😅 It nearly did, though. I had less than an hour to get 44 minutes of podcast audio off an SD card that…",
+      "date": "2026-12-14",
+      "topics": [
+        "podcasts",
+        "sd-cards"
+      ],
+      "description_html": "<p>What happened in Vegas didn’t stay in Vegas (thankfully)! 😅</p> <p>It nearly did, though. I had less than an hour to get 44 minutes of podcast audio off an SD card that look…</p>",
+      "_words": "in of an to vegas i it me middy that the will 2020 44 april audio aws back been card completely did didnt empty farrell finally for get give got had happened have helping heres highlights hour how idea invent js just las less long looked mac maintainer meet minutes my nearly off on one out person podcast re sd stay than thankfully thanking this though together took us was we what with working years you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://loige.co/orchestrating-bedrock-batch-inference-with-lambda-durable-functions/",
+      "title": "Orchestrating Bedrock batch inference with Lambda durable functions",
+      "description": "Recently I worked on a project where I had to push 6,156 scanned PDF documents through a vision-capable LLM to extract 10 structured fields per document. The…",
+      "date": "2026-11-29",
+      "topics": [
+        "aws-lambda"
+      ],
+      "description_html": "<p>Recently I worked on a project where I had to push 6,156 scanned PDF documents through a vision-capable LLM to extract 10 structured fields per document. The interest…</p>",
+      "_words": "to a the i was be of process that this 10 156 6 accurately and browser capable didnt document documents done extract fast fields finish first for front had in instinct interactive interesting is it just llm lo my need needed nobody on or part particularly pdf per pile processed project push recently results saved scanned script simply sitting so somewhere structured task through vision waiting when where whole worked write",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://loige.co/hidden-design-compromises-of-docker-layers/",
+      "title": "The hidden design compromises of Docker layers",
+      "description": "The other week I was looking into some Docker shenanigans, specifically SOCI (Seekable OCI). In a nutshell, SOCI builds an index of the contents of your container…",
+      "date": "2026-09-30",
+      "topics": [
+        "docker"
+      ],
+      "description_html": " <p>The other week I was looking into some Docker shenanigans, specifically <a href=\"https://github.com/awslabs/soci-snapshotter\"><strong>SOCI</strong></a> (Seekable OCI). In a nutshell, SOCI builds an index of the contents of your container ima…</p>",
+      "_words": "the are soci a about an and container i image layers of so there accessed as aws be been before bites builds can compressed contents curious docker downloaded episode fetched files has if in index indexes into it lazily lazy loading looking needs nutshell oci other probably reading seekable shenanigans some soon specifically spoiler start starte stay that they tuned was week while whole will you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

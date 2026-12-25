@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bitdoze.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.bitdoze.com/apify-alternatives/",
+      "title": "Best Apify alternatives: pay-per-call and free options",
+      "description": "Apify alternatives checked on December 17, 2026:…",
+      "date": "2026-12-17",
+      "topics": [
+        "apis"
+      ],
+      "description_html": "Apify alternatives checked on December 17, 2026: M…",
+      "_words": "and 17 2026 alternatives apify call checked crawl4ai december firecrawl free jina monid on per prices reader scrapingbee tiers with zenrows",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.bitdoze.com/best-mcp-servers/",
+      "title": "Best MCP servers for AI agents",
+      "description": "Best MCP servers for AI agents by job, checked on…",
+      "date": "2026-12-17",
+      "topics": [
+        "mcp",
+        "ai-agents"
+      ],
+      "description_html": "Best MCP servers for AI agents by job, checked on De…",
+      "_words": "17 2026 agents ai and best by checked chrome composio context7 december devtools for github hindsight job mcp monid on playwright servers tinyfish",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.bitdoze.com/composio-alternatives/",
+      "title": "Best Composio alternatives for AI agents",
+      "description": "Composio alternatives checked on December 17,…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "Composio alternatives checked on December 17, 2…",
+      "_words": "and 17 2026 alternatives anythingmcp arcade checked composio december each fits free monid nango on pipedream prices tiers when with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

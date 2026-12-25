@@ -1,0 +1,60 @@
+{
+  "url": "https://personalinfocloud.com/feed/",
+  "posts": [
+    {
+      "link": "https://personalinfocloud.com/blog/2026/11/18/four-cornerstones-of-development/",
+      "title": "Four Cornerstones of Development",
+      "description": "In the late 1990s through 2010s when working with development and product teams the four cornerstones of development were always at the tip of the tongue or as a…",
+      "date": "2026-11-18",
+      "topics": [
+        "software-engineering",
+        "business-strategy"
+      ],
+      "description_html": " <p>In the late 1990s through 2010s when working with development and product teams the four cornerstones of development were always at the tip of the tongue or as a smal…</p>",
+      "_words": "the and in development 1990s a as cornerstones i late of or product somewhere up were working 2000s 2010s always at background basics before bring but dont early enterprise environments essential few four get have involved it know last likely m on people poster presented small teams these this through tip to tongue wall weeks when where with would wrote",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://personalinfocloud.com/blog/2026/10/20/developer-skill-maturity-matrix/",
+      "title": "Developer Skill Maturity Matrix",
+      "description": "Going back 25 plus years, the understanding of skill levels of people who work on code around technology projects from small automation scripts, up to building large…",
+      "date": "2026-10-20",
+      "topics": [
+        "skills"
+      ],
+      "description_html": " <p>Going back 25 plus years, the understanding of skill levels of people who work on code around technology projects from small automation scripts, up to building large…</p>",
+      "_words": "of the to understanding up back basic in large leading people projects this years 10 25 5 an anything around automation building code coding development dont elementary etc faceted for from gaps going have into is ive just lack last levels multi on one or organizations plus products related run scripts skill small start systems t teams technology that very was who work",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://personalinfocloud.com/blog/2026/10/01/overview-of-the-infoclouds/",
+      "title": "Overview of the InfoClouds",
+      "description": "The set of InfoClouds hasn’t had a written overview until now. The four InfoClouds relate to the Model of Attraction, which is the essential foundation for many…",
+      "date": "2026-10-01",
+      "topics": [
+        "information",
+        "data-platforms"
+      ],
+      "description_html": " <p>The set of InfoClouds hasn’t had a written overview until now. The four InfoClouds relate to the Model of Attraction, which is the essential foundation for many model…</p>",
+      "_words": "the a and of for foundation from have i infocloud infoclouds to used written 2002 400 about as attraction based been done essential four had has hasnt info internal is it ive know lectures local location lot many mentioned model models now organization over overview people personal perspective present presentations relate set similarly that thinking training until which workshops",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

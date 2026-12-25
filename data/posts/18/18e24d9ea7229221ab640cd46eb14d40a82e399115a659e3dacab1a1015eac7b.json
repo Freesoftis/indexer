@@ -1,0 +1,63 @@
+{
+  "url": "https://ipinak.gr/index.xml",
+  "posts": [
+    {
+      "link": "https://ipinak.gr/posts/2026/12/growing-mobile-apps-without-budget/",
+      "title": "Growing a Mobile App Without a Budget",
+      "description": "Building a mobile app has never been easier. AI can write code in minutes, which means the App Store is more crowded than ever, and making money from an app is…",
+      "date": "2026-12-10",
+      "topics": [
+        "app-development",
+        "apps",
+        "using-ai"
+      ],
+      "description_html": "<p>Building a mobile app has never been easier. AI can write code in minutes, which means the App Store is more crowded than ever, and making money from an app is harder…</p>",
+      "_words": "a app you and have an audience earn is make or than the to 000th 1 ai already are been big build building but can cleans code course crowded do dont easier ever facebook from harder has if in inflated influencers instagram it library look making means minutes mobile money mor more never numbers of on one photo really rich sell some store that their them they up usually well which wont write x your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ipinak.gr/posts/2026/11/disappointing-experience-of-apple-watch-11/",
+      "title": "Disappointing experience of Apple Watch 11",
+      "description": "I've worn a Garmin Forerunner 955 Solar for five years. About six months ago I switched to an Apple Watch, mostly for the health features. The ECG was the main…",
+      "date": "2026-11-30",
+      "topics": [
+        "watches",
+        "heart-health",
+        "gps"
+      ],
+      "description_html": "<p>I've worn a Garmin Forerunner 955 Solar for five years. About six months ago I switched to an Apple Watch, mostly for the health features. The ECG was the main reason…</p>",
+      "_words": "it the you a and i about an day do ecg features for garmin health read to watch wear 955 accuracy ago all apple are bought but cant carry charge didnt every few fine five forerunner glad go has im in ive main months most mostly my nothing of on one rain reason reviews run six solar switched that then there theyre time was well wh with worn years",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://ipinak.gr/posts/2026/11/starting-ios-again-what-has-changed/",
+      "title": "Starting iOS Again: What Has Changed",
+      "description": "I'm building iOS apps again, and coming back makes the differences easy to see. These are early impressions, not conclusions. What stands out is the split: almost…",
+      "date": "2026-11-22",
+      "topics": [
+        "ios",
+        "app-development",
+        "apps"
+      ],
+      "description_html": "<p>I'm building iOS apps again, and coming back makes the differences easy to see. These are early impressions, not conclusions. What stands out is the split: almost eve…</p>",
+      "_words": "the almost and got is a an building easier everything on side that what again agents anything api apps are back code coming conclusions differences early easy evening find forgot framework harder help holes i im implement impressions instead ios makes me minutes not now obviously of old out people quickly quirk rabbit see setting split stands swiftui take these to unfamiliar",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

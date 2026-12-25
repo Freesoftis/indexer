@@ -1,0 +1,59 @@
+{
+  "url": "https://staticthinking.wordpress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://staticthinking.wordpress.com/2026/05/23/simple_write_to_buffer-is-complicated/",
+      "title": "simple_write_to_buffer() is complicated",
+      "description": "People say that it’s a red flag when a function has “simple” in the name and that’s true for the simple_write_to_buffer() function, for sure. Kernel read/write…",
+      "date": "2026-05-23",
+      "topics": [
+        "buffers",
+        "filesystems"
+      ],
+      "_words": "the to write a file t we are buf buffer count for function has kernel simple that and bytes char const data driver flag functions going how in information its like loff look many member name our people pointer points ppos private read red say says size something ssize store struct sure thats this true user users variable vfs when where",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://staticthinking.wordpress.com/2026/01/27/no-ai-slop/",
+      "title": "No AI Slop",
+      "description": "You have probably been directed here because someone suspects you have sent AI Slop. AI is a powerful tool and the kernel community uses AI. However, if an AI writes…",
+      "date": "2026-01-27",
+      "topics": [
+        "ai-slop",
+        "using-ai",
+        "ai-writing"
+      ],
+      "_words": "ai you a and it slop the as delete dont email for have if question send someone then an are asks be because been bothered cant community conversations directed enter generator has here however into is just kernel no one people powerful probably read sending sent something soon suspect suspects text they thread time to tool us uses whole will writes",
+      "_counts": {
+        "0": 7,
+        "2": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://staticthinking.wordpress.com/2025/03/31/reviewing-magical-cleanup-functions/",
+      "title": "Reviewing Magical Cleanup Functions",
+      "description": "I’ve previously blogged about how to write error handling . In that blog I mention an anti-pattern called One Err Style cleanup which has just one vaguely named…",
+      "date": "2025-04-12",
+      "topics": [
+        "housework",
+        "error-handling",
+        "deletion"
+      ],
+      "_words": "cleanup the a err free one all called error function i in ret return style to which write about also an and anti bar based blog blogged category cod foo further handle handling has hides how is it ive just label magical me mention mentioned my name named of on p pattern previously re separate someone step stuff sub takes that this time told vaguely where",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

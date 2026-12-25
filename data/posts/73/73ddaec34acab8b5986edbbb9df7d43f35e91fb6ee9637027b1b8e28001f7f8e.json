@@ -1,0 +1,58 @@
+{
+  "url": "https://accidental-taxonomist.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://accidental-taxonomist.blogspot.com/2026/04/taxonomy-boot-camp-london-2026.html",
+      "title": "Taxonomy Boot Camp London 2026",
+      "description": "I was thrilled to participate in the Taxonomy Boot Camp London conference , which was in-person in London this past month for the first time since 2019. A sister…",
+      "date": "2026-11-30",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "I was thrilled to participate in the <a href=\"https://www.taxonomybootcamp.com/london/2026/default.aspx\">Taxonomy Boot Camp London conference</a>, which was in-person in London this past month for the first time since 2019. A sister confe…",
+      "_words": "in the a been boot camp london since taxonomy which conference had online running to was year 2005 2019 2020 bite continue continued day edition editions first for half has i last month now of once participate past per person scheduled sister sized so states successful that they this three thrilled through time times united will years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "10": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://accidental-taxonomist.blogspot.com/2026/10/how-large-should-taxonomy-be.html",
+      "title": "How Large Should a Taxonomy Be?",
+      "description": "When starting a project to create a new taxonomy or expand an existing taxonomy, there is always the question of how large, and thus how detailed, the taxonomy…",
+      "date": "2026-11-28",
+      "topics": [],
+      "description_html": "<p>When starting a project to create a new taxonomy or expand an existing taxonomy, there is always the question of how large, and thus how detailed, the taxonomy should…</p>",
+      "_words": "taxonomy the a of and should ask be content for how is its on question this to also always an are aspects both but client consider covering create designed detailed existing expand first growing guidance i intended large new not often one or project prospective questions size so starting suit sure tagged there these they thus users when",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://accidental-taxonomist.blogspot.com/2026/11/sparql-query-language-for-taxonomies.html",
+      "title": "SPARQL Query Language for Taxonomies",
+      "description": "One of the more technical skills that taxonomists may be asked to have is knowing how to construct SPARQL queries. As the QL at the end of the name suggests, SPARQL…",
+      "date": "2026-11-28",
+      "topics": [
+        "queries",
+        "semantic-web",
+        "graphql"
+      ],
+      "description_html": "<p>One of the more technical skills that taxonomists may be asked to have is knowing how to construct SPARQL queries. As the QL at the end of the name suggests, SPARQL i…</p>",
+      "_words": "is of sparql the databases for data graph in querying sql to which a and are as asked at based be but construct end especially getting have how information kind know knowing language like may more name one ontologies out ql queries query rdf relational skills specifically store suggests taxonomies taxonomists technical that traditional triple typically unlike upon useful",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

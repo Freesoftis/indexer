@@ -1,0 +1,55 @@
+{
+  "url": "https://sca.salemsattic.com/lwblog/rss.php?blogId=1&profile=atom",
+  "posts": [
+    {
+      "link": "https://sursumcorda.salemsattic.com/post/thank-you-senator-tom-cotton/",
+      "title": "Thank You, Senator Tom Cotton",
+      "description": "I know nothing about Arkansas' Senator Tom Cotton except that right now he is my favorite U. S. senator. Thank you, Senator Cotton, for stopping my own…",
+      "date": "2026-12-16",
+      "topics": [
+        "legislature"
+      ],
+      "description_html": "I know nothing about Arkansas' Senator Tom Cotton except that right now he is my favorite U. S. senator. Thank you, Senator Cotton, for stopping my own senato…",
+      "_words": "senator the i cotton for in my of time whom about agree and appreciate arkansas boston country daylight depressing early eastern edge except favorite forcing from generally he how huge im is it know lived making mistake not nothing now often on onto our own permanent rick right s saving scott see set stopping sun sympathy thank that those to tom u very was we when winter with without you zone",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sursumcorda.salemsattic.com/post/ecr-lessons-carols-music-video-2026/",
+      "title": "ECR Lessons & Carols Music Video 2026",
+      "description": "Last night was our annual Lessons & Carols service, and it was glorious! In addition to playing clarinet in the orchestra, Noah was…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "Last night was our annual Lessons &amp; Carols service, and it was glorious! In addition to playing clarinet in the orchestra, Noah was o…",
+      "_words": "the and in was he it our service this a addition afternoon annual audio both carols chief clarinet creating editing engineer for glorious had his last lessons livestream microphones more musical night noah of orchestra past playing portions set so software sound spent system than then to up used v video well weve with worked",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://sursumcorda.salemsattic.com/post/advent-is-anticipation/",
+      "title": "Advent Is Anticipation",
+      "description": "Advent is the season of waiting, marking both the Old Testament anticipation of the Incarnation (the birth of Christ) and the New Testament…",
+      "date": "2026-12-12",
+      "topics": [
+        "advent"
+      ],
+      "description_html": "Advent is the season of waiting, marking both the Old Testament anticipation of the Incarnation (the birth of Christ) and the New Testament antici…",
+      "_words": "the of about and advent anticipation being in testament think to an angels babies birth born both but christ churches days death even generally glory his important incarnation is it its judgement latter many marking more much new not old palatable parousia part popular return season singing than thats these too waiting",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

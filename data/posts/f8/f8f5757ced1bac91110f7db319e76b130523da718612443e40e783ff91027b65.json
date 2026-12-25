@@ -1,0 +1,61 @@
+{
+  "url": "https://www.designforweb.org/notes/feed/",
+  "posts": [
+    {
+      "link": "https://designmargins.com/drawing-a-line-under-the-day/",
+      "title": "Drawing a line under the day",
+      "description": "Right now, my brain feels like a browser with too many tabs open. A little too much floating around in my mind. A little bit of a messy overload. It is the end of…",
+      "date": "2026-12-10",
+      "topics": [
+        "productivity",
+        "browser-tabs",
+        "teaching"
+      ],
+      "description_html": " <p>Right now, my brain feels like a browser with too many tabs open. A little too much floating around in my mind. A little bit of a messy overload.</p> <p>It is the end of ter…</p>",
+      "_words": "a the of an for is little my to too about approach are around arriving as assessment at bit brain brief browser client end event expected fast feels floating forward has having i im in it launch like many me means messy mind more much new next now ongoing open out overload preparing project projects push remind right same section site somehow specifics stressed student students tabs talk term than time trying week which with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://designmargins.com/people-of-the-web/",
+      "title": "People of the web",
+      "description": "The last two weeks with these lovely events ( Brucefest & FFCONF ) reminded me of my People of the Web mini site ツ This site was created as an extension to a talk I…",
+      "date": "2026-11-17",
+      "topics": [
+        "the-web",
+        "personal-websites"
+      ],
+      "description_html": " <p>The last two weeks with these lovely events (<a href=\"https://designmargins.com/brucefest-2026/\">Brucefest</a> &amp; <a href=\"https://designmargins.com/ffconf-2026/\">FFCONF</a>) reminded me of my <a href=\"https://www.designforweb.org/people-of-the-web/people/\"><strong>People of the Web</strong></a> mini site ツ This site was created as an extension to a talk I gav…</p>",
+      "_words": "the a and people to in my of site was web were with ago aim an articles as at blog books brucefest core created days deck events experts extension few ffconf gave grew i important induction industry introduce last lovely many me mini needed our over point posts promoting reminded slide so standards started still students talk teaching these they this those time two weeks when who whose writ write years ツ",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://designmargins.com/ffconf-2026/",
+      "title": "ffconf 2026",
+      "description": "Let’s be honest: these are dark days for the web, and have been for a while. The pandemic disrupted meetups and conferences; some disappeared altogether. Now AI…",
+      "date": "2026-11-14",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": " <p>Let’s be honest: these are dark days for the web, and have been for a while. The pandemic disrupted meetups and conferences; some disappeared altogether. Now AI casts…</p>",
+      "_words": "the and of a an came conferences ffconf for have is to web ai altogether am another are be been brucefest casts dark days disappeared disrupted downs few first friday friends friendships get happily honest how i invitation lets many meetups now on one over pandemic recently reconnect reminder shadow so some such surprised survived t then these this those uplift ups while why with wonderful work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

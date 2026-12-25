@@ -1,0 +1,52 @@
+{
+  "url": "https://www.thomashanning.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.thomashanning.com/grok-build-mac-vms/",
+      "title": "Grok Build Adds Mac VMs: iOS Agents Work End to End in the Cloud",
+      "description": "Grok Build gives cloud agents Mac VMs with Xcode…",
+      "date": "2026-12-19",
+      "topics": [
+        "apple"
+      ],
+      "description_html": "Grok Build gives cloud agents Mac VMs with Xcode a…",
+      "_words": "a agents and build mac can cloud desk gives grok ios now on open pull request simulator the verify vms with without xcode your",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.thomashanning.com/xcode-agent-skills/",
+      "title": "Xcode Agent Skills: All 15 Apple Skills Explained",
+      "description": "Xcode agent skills explained: what Apple's 15 skills…",
+      "date": "2026-12-19",
+      "topics": [
+        "xcode"
+      ],
+      "description_html": "Xcode agent skills explained: what Apple's 15 skills…",
+      "_words": "xcode and skills what 15 about agent ai apples claude code codex do explained how in mcp need reveal the them they to use which",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.thomashanning.com/vibe-coding-vs-agentic-coding/",
+      "title": "Vibe Coding vs. Agentic Coding",
+      "description": "Vibe coding and agentic coding both let AI write the…",
+      "date": "2026-12-15",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "Vibe coding and agentic coding both let AI write the co…",
+      "_words": "the and coding is a agentic ai both code decide developer difference for four if let need production ready result steps that they vibe write",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

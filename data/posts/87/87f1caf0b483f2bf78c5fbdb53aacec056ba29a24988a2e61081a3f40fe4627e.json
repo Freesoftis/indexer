@@ -1,0 +1,59 @@
+{
+  "url": "https://robertbirming.com/feed/",
+  "posts": [
+    {
+      "link": "https://robertbirming.com/dedicember/",
+      "title": "Dedicember, a gift for your favorite blogger",
+      "description": "Junited was all about sharing each other's posts. JulyReply got us replying to them. AuguStory gave us the chance to tell the story of our blogs. And Knowember got…",
+      "date": "2026-12-19",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<p><a href=\"https://robertbirming.com/junited/\">Junited</a> was all about sharing each other's posts. <a href=\"https://robertbirming.com/julyreply/\">JulyReply</a> got us replying to them. <a href=\"https://robertbirming.com/augustory/\">AuguStory</a> gave us the chance to tell the story of our blogs. And <a href=\"https://robertbirming.com/knowember/\">Knowember</a> got 17…</p>",
+      "_words": "to a you of us and each got post say the 176 about admire all as augustory be better blog blogger blogs but chance costs december dedicated dedicember do enjoy from gave gifts hello heres it its julyreply junited know knowember little many might month more nothing now one other others our posts precious reading replying sharing someone story tell than thank that them think was way well when",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://robertbirming.com/knowember-2026-numbers/",
+      "title": "Knowember 2026 in numbers",
+      "description": "Knowember is over, but Dedicember is in full bloom. At the time of writing, 40 bloggers have joined Dedicember . There's still plenty of time, so I'm looking forward…",
+      "date": "2026-12-18",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<p><a href=\"https://robertbirming.com/knowember/\">Knowember</a> is over, but Dedicember is in full bloom. At the time of writing, <a href=\"https://robertbirming.com/dedicember/\">40 bloggers have joined Dedicember</a>. There's still plenty of time, so I'm looking forward t…</p>",
+      "_words": "bloggers in the of and blogs dedicember every for is joined knowember time to 176 33 40 almost ame an annual as at be bloom but continent countries day discover discovering event except forward from full have heres im looking more new november numbers over plenty recommended regions six so south still thats theres thing this where which will world writing wrote years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://robertbirming.com/observing-observers/",
+      "title": "Observing the observers",
+      "description": "Many of the places here in Chiang Mai have their regular customers. Restaurants, cafes, bars. Same faces each year I visit. It’s the same with regulars back home in…",
+      "date": "2026-12-17",
+      "topics": [
+        "china",
+        "thailand"
+      ],
+      "description_html": "<p></p> <p>Many of the places here in Chiang Mai have their regular customers. Restaurants, cafes, bars. Same faces each year I visit.</p> <p>It’s the same with regulars back home in S…</p>",
+      "_words": "in their year a at back but here of places regular same the after and any are bars cafes chiang come country course customers difference each exchanging faces few have home i its just least like little longer mai many mostly not observing one other people phones quiet regulars restaurants significant sit sitting sometimes stay surroundings sweden thailand theres they those too visit who with words",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

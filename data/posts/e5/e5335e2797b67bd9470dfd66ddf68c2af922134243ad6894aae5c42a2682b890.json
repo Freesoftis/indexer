@@ -1,0 +1,61 @@
+{
+  "url": "http://feeds2.feedburner.com/AndroidPhoneFans",
+  "posts": [
+    {
+      "link": "https://phandroid.com/2026/12/18/chatgpt-can-now-walk-you-through-tasks-using-your-phones-camera/",
+      "title": "ChatGPT can now walk you through tasks using your phone’s camera",
+      "description": "For the longest time ever, talking to an AI assistant meant waiting your turn. You ask a question, wait for the answer, and then ask the next one. Back in July,…",
+      "date": "2026-12-19",
+      "topics": [
+        "chatgpt",
+        "chatbots"
+      ],
+      "description_html": "<p>For the longest time ever, talking to an AI assistant meant waiting your turn. You ask a question, wait for the answer, and then ask the next one. Back in July, OpenA…</p>",
+      "_words": "the a gpt in live of your 1 2 and ask back camera chatgpt for its now openais that through you ai an announcement answer assistant can conversation could describes ever eyes fixed giving hear it july lets longest look meant middle model new next one openai pair phones question see simultaneously since some talk talking then time to turn voice wait waiting",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://phandroid.com/2026/12/18/gemini-helium-promises-cheaper-ai-by-doing-more-with-fewer-tokens/",
+      "title": "Gemini Helium promises cheaper AI by doing more with fewer tokens",
+      "description": "AI companies are releasing new models at a ridiculous pace these days. Take Gemini Hydrogen, which has only been around for about five weeks. Now, it’s already on…",
+      "date": "2026-12-19",
+      "topics": [
+        "gemini",
+        "ai-business",
+        "ai"
+      ],
+      "description_html": "<p>AI companies are releasing new models at a ridiculous pace these days. Take Gemini Hydrogen, which has only been around for about five weeks. Now, it’s already on its…</p>",
+      "_words": "helium a at gemini hydrogen its ai and for has now take that to about already announcement are around as been businesses cheaper companies days developers everyday faster five from google googles i is launched lot mainly matters model models more need new of on once only out over pace pitches place releasing replaces ridiculous run takes tasks these though users way weeks what which",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://phandroid.com/2026/12/18/your-pixels-lock-screen-shortcuts-are-no-longer-stuck-on-flashlight-duty/",
+      "title": "Your Pixel’s lock screen shortcuts are no longer stuck on flashlight duty",
+      "description": "Your lock screen is the first thing you see every time you pick up your phone. So it makes sense to put the things you use the most right there. Pixel phones already…",
+      "date": "2026-12-19",
+      "topics": [
+        "apps",
+        "keyboard-shortcuts"
+      ],
+      "description_html": "<p>Your lock screen is the first thing you see every time you pick up your phone. So it makes sense to put the things you use the most right there. Pixel phones already…</p>",
+      "_words": "you the lock screen 18 a android any app for in pick shortcuts that with your already at bottom but by can changing corners do droid every first folks google into is it let lets life list makes most of options phone phones picked pixel put right see sense short shortcut so spotted stuck thankfully thats there thing things this time to turn two up use was well youre",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

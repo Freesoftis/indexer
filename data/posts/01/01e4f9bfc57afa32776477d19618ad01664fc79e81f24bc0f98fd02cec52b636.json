@@ -1,0 +1,58 @@
+{
+  "url": "https://cantpwn.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://cantpwn.com/posts/ruler-release",
+      "title": "Ruler: A Webapp for Testing, Writing, and Sharing Suricata Rules",
+      "description": "At Merlon, we have started taking engineering network detection more seriously, and found detection rules hard to evaluate and share easily. What we wanted was a…",
+      "date": "2026-07-29",
+      "topics": [
+        "network-security"
+      ],
+      "description_html": "<p>At Merlon, we have started taking engineering network detection more seriously, and found detection rules hard to evaluate and share easily. What we wanted was a simp…</p>",
+      "_words": "and detection a to rules we against have of set simple snort suricata allows application at colleagues easily engineering evaluate evaluation for found hard let lightweight made merlon more network pcaps problem provided quickly results ruler running seriously share sharing solve started style super taking test that the this us user vet wanted was webapp what",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://cantpwn.com/posts/skill-issues",
+      "title": "Skill Issues: An OpenClaw Malware Campaign",
+      "description": "Introduction By now, its hard to have missed the OpenClaw (aka MoltBot aka ClawdBot) moment. For me, it started with a video from Theo and a crazy tweet . If you’ve…",
+      "date": "2026-02-02",
+      "topics": [
+        "openclaw",
+        "ai-agents"
+      ],
+      "description_html": "<h2>Introduction</h2><p>By now, its hard to have missed the OpenClaw (aka MoltBot aka ClawdBot) moment. For me, it started with <a href=\"https://www.youtube.com/watch?v=cTJbjM0T_Fs\">a video from Theo</a> and <a href=\"https://x.com/AlexFinn/status/2017305997212323887\">a crazy tweet</a>.</p><p>If you’ve some…</p>",
+      "_words": "a it the agent aka and is missed openclaw to behave browser but by can chatgpt clawdbot commands crazy execute files for from generally hard have hosted if in instead interacting introduction its like machine me messengers mil moltbot moment not now of often or own primarily read sandbox self similar somehow started style tab talk telegram theo through turn tweet ui users via video web whatsapp where with your youve",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://cantpwn.com/posts/you_know_0xdiablos",
+      "title": "Writeup: you_know_0xdiablos",
+      "description": "The challenge is one of the first pwn challenges in HTB and can be found here . Finding the Vulnerability First thing I do after downloading the challenge (unzip…",
+      "date": "2026-01-17",
+      "topics": [
+        "binary-encoding"
+      ],
+      "description_html": "<p>The challenge is one of the first <code>pwn</code> challenges in HTB and can be found <a href=\"https://app.hackthebox.com/challenges/You%2520know%25200xDiablos\">here</a>.</p> <h2>Finding the Vulnerability</h2> <p>First thing I do after downloading the challenge (unzip with…</p>",
+      "_words": "the v4 0 i after challenge char const first int it 0h 0xdiablos 2 and are argc argv be can cdecl ch challenges cool decompile do downloading ebp envp esp+ finding found getegid gid hackthebox here htb ida in is know main necessarily nothing of one password puts pwn return running setresgid setvbuf stdout t that thing to try unzip use vuln vulnerability who with you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://nicolas-hoizey.com/feeds/links.xml",
+  "posts": [
+    {
+      "link": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "title": "The Enshittification Index: every time big tech made it worse, dated and sourced",
+      "description": "https://enshittification.peng.ly/ A dated, sourced list of…",
+      "date": "2026-12-19",
+      "topics": [
+        "tech-industry"
+      ],
+      "description_html": " <p> <br> <a href=\"https://enshittification.peng.ly/\">https://enshittification.peng.ly/</a> </p> <blockquote> <p>A dated, sourced list of…</p></blockquote>",
+      "_words": "a the not big dated decisions enshittification for https just list ly made of peng people ranking rant receipts services sourced tech that them using worse",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "title": "Can You Ethically Return to X?",
+      "description": "Brennan Kenneth https://brennan.day/can-you-ethically-return-to-x/ No, of course. It's fairly clear when you read people announcing their returns to the platforms…",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": " <p> Brennan Kenneth<br> <a href=\"https://brennan.day/can-you-ethically-return-to-x/\">https://brennan.day/can-you-ethically-return-to-x/</a> </p> <p>No, of course.</p> <blockquote> <p>It's fairly clear when you read people announcing their returns to the platforms tha…</p></blockquote>",
+      "_words": "the people to is you an and are brennan charge in their this x across act announcing apologetics be blue but can che clear course day decision detestable effort ethically fact fairly for giving hate how https immoral inescapable isnt it its justify kenneth legitimizes made no of or paying performing platform platforms read return returns supporting that there they using when",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+      "title": "What Does “IMAX” Mean?",
+      "description": "Todd Vaziri https://fxrant.blogspot.com/2026/04/what-does-imax-mean.html We’ve all heard about movies filmed in IMAX, or…",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": " <p> Todd Vaziri<br> <a href=\"https://fxrant.blogspot.com/2026/04/what-does-imax-mean.html\">https://fxrant.blogspot.com/2026/04/what-does-imax-mean.html</a> </p> <blockquote> <p>We’ve all heard about movies filmed in IMAX, or h…</p></blockquote>",
+      "_words": "imax in and heard what 04 2026 a about all almost aspect at blogspot but by com confusing depicting diagrams do does exactly fans filmed fxrant html https it know looked made mean means movie movies nothing nowadays of or ratios screen see series sizes theater then todd trailers typically various vaziri weve you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

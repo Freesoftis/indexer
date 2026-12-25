@@ -1,0 +1,54 @@
+{
+  "url": "https://seanpedersen.github.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://seanpedersen.github.io/posts/juergen-schmidhuber-artificial-scientists",
+      "title": "Jürgen Schmidhuber on Artificial Scientists and the Future of AI",
+      "description": "Great scientists do more than answer questions - they also find new questions worth asking. In an interview with Leonard Schmedding, Jürgen Schmidhuber argues that…",
+      "date": "2026-12-10",
+      "topics": [
+        "ai",
+        "ai-and-math"
+      ],
+      "description_html": " <p>Great scientists do more than answer questions - they also find new questions worth asking. In an interview with Leonard Schmedding, Jürgen Schmidhuber argues that th…</p>",
+      "_words": "the a ai and he learn questions research schmidhuber that they 1 age also an answer argues asking at choose curiosity distinction do driven early expects experiments find for from future great his idsia improve in includes interview is jurgen learning leonard long matters models more networks neural new of on own presents researcher results schmedding scientists systems than their this time way with work world worth",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://seanpedersen.github.io/posts/periodic-table",
+      "title": "The Periodic Table and Its Orbitals",
+      "description": "The periodic table orders elements by atomic number , the number of protons in each atom. The interactive table…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": " <p>The <a href=\"https://en.wikipedia.org/wiki/Periodic_table\">periodic table</a> orders elements by <a href=\"https://en.wikipedia.org/wiki/Atomic_number\">atomic number</a>, the number of protons in each atom. The interactive table shows…</p>",
+      "_words": "the atomic number to element in orbital table 100 3d a an and atom by can computed details drag each electron elements equation hover interactive it its larger of orbitals orders outer over periodic protons rotate schrodinger see select shows spin using weight you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://seanpedersen.github.io/posts/knowledge-representation",
+      "title": "Knowledge Representation",
+      "description": "There are many ways to represent knowledge, the most obvious one is language (symbolic) of course. But there are other ways like in parameters of neural nets (weight…",
+      "date": "2026-12-01",
+      "topics": [
+        "knowledge",
+        "machine-learning"
+      ],
+      "description_html": " <p>There are many ways to represent knowledge, the most obvious one is language (symbolic) of course. But there are other ways like in parameters of neural nets (weight…</p>",
+      "_words": "knowledge of a about are i in is learned matrices nets neural since that the there to ways weight 2016 an as bags but classify complex course dag encode fascinated first graphs hidden image language like lot many more most mysterious numbers obvious one or other parameters properties relations repres represent structured symbolic them then these useful was we",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "19": 1
+      }
+    }
+  ]
+}

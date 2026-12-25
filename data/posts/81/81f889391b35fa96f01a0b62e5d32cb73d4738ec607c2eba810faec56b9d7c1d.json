@@ -1,0 +1,59 @@
+{
+  "url": "https://afnizarnur.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://afnizarnur.com/writing/building-the-singline-waitlist-page",
+      "title": "Building the Singline Waitlist Page",
+      "description": "For the past few weeks, I having so much fun tinkering with Singline , a macOS app that shows synchronized lyrics for whatever is playing on Spotify or Apple Music .…",
+      "date": "2026-08-27",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>For the past few weeks, I having so much fun tinkering with <a href=\"https://afnizarnur.com/singline\">Singline</a>, a macOS app that shows synchronized lyrics for whatever is playing on <a href=\"https://spotify.com/\">Spotify</a> or <a href=\"https://music.apple.com/us/new\">Apple Music</a>. Wh…</p>",
+      "_words": "the you a app floating for in me notch on or your active adapts apple as bar beneath design designs eventually expanded few follow full fun have having i if into is it karaoke lyrics macos menu much music nestled of other over panel past pill playing probably progress seen sharing shows singline so spotify synchronized that tinkering to tucked want weeks well whatever whether window with work workflow workspace x",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://afnizarnur.com/writing/a-beginner-designer-s-checklist-before-starting-a-web3-project",
+      "title": "A Beginner Designer’s Checklist Before Starting a Web3 Project",
+      "description": "Web3 is often described as the next generation of the internet: more decentralized, with users having greater control over their own data and digital assets. It…",
+      "date": "2026-06-06",
+      "topics": [
+        "web-development",
+        "the-web",
+        "design"
+      ],
+      "description_html": "<p>Web3 is often described as the next generation of the internet: more decentralized, with users having greater control over their own data and digital assets. It sound…</p>",
+      "_words": "a and it the as design for new we with all animal ask assets backgrou behind can challenge clear comes coming concepts confusing control data decentralized described designers digital do exciting experiences feels from generation greater having how huge in internet is jargon like make me more next non of often ordinary ourselves over own people safe sounds that their theres these through town understandable user users web2 web3 wild",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://afnizarnur.com/writing/fixing-openrouter-latency-with-cloudflare-worker-region-pinning",
+      "title": "Fixing OpenRouter Latency with Cloudflare Worker Region Pinning",
+      "description": "Welcome in another technical note where I write my problem of doing things, and write the solution to capture the trail! So basically, I ran into an issue when my…",
+      "date": "2026-04-09",
+      "topics": [
+        "cloudflare",
+        "bugs",
+        "network-troubleshooting"
+      ],
+      "description_html": "<p><em>Welcome in another technical note where I write my problem of doing things, and write the solution to capture the trail!</em></p> <p>So basically, I ran into an issue when my tea…</p>",
+      "_words": "i the was it my problem so that too write a affected after ajaib an and another at backend basically bug but capture debugging doing dropping enough failed first generating got in inspecting into issue limiter logs maybe not note of on or pensil placeholders ran rare rate realized reported requests solution sometimes started strict team technical tha there things thought to trail wasnt we welcome when where with",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

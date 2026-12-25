@@ -1,0 +1,56 @@
+{
+  "url": "https://chrisebert.net/rss/",
+  "posts": [
+    {
+      "link": "https://chrisebert.net/harden-your-github-actions-workflows-with-zizmor/",
+      "title": "Harden your GitHub Actions workflows with zizmor",
+      "description": "GitHub Actions workflows are popular automation and CI/CD primitives. Security has always mattered, but I think our workflows deserve closer scrutiny in an agentic…",
+      "date": "2026-12-14",
+      "topics": [
+        "github-actions",
+        "security",
+        "github"
+      ],
+      "description_html": "<p><a href=\"https://docs.github.com/en/actions/concepts/workflows-and-actions?ref=chrisebert.net\">GitHub Actions</a> workflows are popular automation and CI/CD primitives. Security has always mattered, but I think our workflows deserve closer scrutiny in an agentic wo…</p>",
+      "_words": "and i security workflows actions github in our a about agentic agents always an analysis are as automated automation been before but catch cd checks ci closer code coding configurations deserve free has have identifies infrastructure insecure learned mattered mistakes more need of open popular primitives production reach recently scrutiny source static that they think to tool us vulnerabilities we world write zizmor",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://chrisebert.net/aws-re-invent-2026-is-in-the-books/",
+      "title": "AWS re:Invent 2026 Is in the Books",
+      "description": "This year's AWS re:Invent conference brought more than 60,000 builders to Las Vegas from November 30 to December 4, 2026. I had the pleasure of attending this…",
+      "date": "2026-12-12",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p>This year's AWS re:Invent conference brought more than 60,000 builders to Las Vegas from November 30 to December 4, 2026. I had the pleasure of attending this confere…</p>",
+      "_words": "and i to a had post the this conference in invent my of re with 000 2026 30 4 60 across at attending aws brought bug builders business but came change company connecting coworkers december down earlier few fires from great having highlight ill las learning more networking november observations out partners person pleasure put scenery sessions summary than time vegas wanted work years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://chrisebert.net/see-what-your-ai-coding-agent-is-doing-with-datadog-lapdog/",
+      "title": "See what your AI coding agent is doing with Datadog Lapdog",
+      "description": "It’s important to have real-time visibility into what AI coding agents are doing. In May 2026, Datadog released Lapdog , a free local development tool that makes it…",
+      "date": "2026-06-11",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>It’s important to have real-time visibility into what AI coding agents are doing. In May 2026, Datadog released <a href=\"https://docs.datadoghq.com/llm_observability/lapdog/?tab=homebrewmacos&amp;ref=chrisebert.net\">Lapdog</a>, a <strong><em>free</em></strong> local development tool that makes it ea…</p>",
+      "_words": "and lapdog visibility you a agents are can datadog doing get in into it may the to tool what with your 2026 agent ai as be better browser calls claude code codex coding costs development easy free giving have if important insights its local makes or otel pair pi prompts real released runs sessions shows similar that these time token try want while worth",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "21": 1
+      }
+    }
+  ]
+}

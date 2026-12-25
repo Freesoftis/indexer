@@ -1,0 +1,55 @@
+{
+  "url": "https://ve3zsh.ca/til/index.xml",
+  "posts": [
+    {
+      "link": "https://ve3zsh.ca/til/2026/12/11.html",
+      "title": "Lecture Friday: Concatenative Programming and Stack-based Languages",
+      "description": "I love that this talk is that meme about drawing an owl: Draw some circles. Draw the rest of the owl. If you haven't spent time learning…",
+      "date": "2026-12-11",
+      "topics": [
+        "programming-languages",
+        "programming"
+      ],
+      "description_html": " <p> I love that this talk is that meme about drawing an owl: </p> <p> </p><ol><li>Draw some circles.</li><li>Draw the rest of the owl.</li></ol> <p></p> <p> If you haven't spent time learning other…</p>",
+      "_words": "that draw go if languages learning of owl programming some the to with you a about advent an array check circles code do dramatically drawing expand families havent heres i is language like link lisps logic love meme mind new one or other out paradigms play problems really rest solve spent stack talk them this time uxn wanted your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ve3zsh.ca/til/2026/12/04.html",
+      "title": "Lecture Friday: How to Think about Parallel Programming: Not!",
+      "description": "It's interesting when he mentions that this was before stacks. It may be before most programmers and machines had settled on stacks, but if I remember The Annotated…",
+      "date": "2026-12-04",
+      "topics": [
+        "parallel-computing",
+        "turing"
+      ],
+      "description_html": " <p> It's interesting when he mentions that this was before stacks. It may be before most programmers and machines had settled on stacks, but if I remember The Annotated T…</p>",
+      "_words": "the a before for had i if its most on remember stacks that this turing was about alan and annotated associativity basically be been being bit but compute computing correctly day enjoyed examples handling he his im in interesting invented it machines may mentions of one opening parallelism preserved pretty programmers provide reading settled stack subroutine sure t talk thats these though to what when youve",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ve3zsh.ca/til/2026/12/03.html",
+      "title": "What to Make of the NSA Advisory",
+      "description": "My TL;DR was if you're using ed25519 /…",
+      "date": "2026-12-03",
+      "topics": [
+        "national-security",
+        "pgp"
+      ],
+      "description_html": " <p> My TL;DRwas if you're using <code>ed25519</code>/<code>cv2…</code></p>",
+      "_words": "my a among cv25519 dr ed25519 good idea if its ive key move others pgp probably rotated tl to using was youre",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

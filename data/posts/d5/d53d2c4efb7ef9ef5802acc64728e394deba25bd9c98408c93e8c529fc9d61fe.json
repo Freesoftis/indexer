@@ -1,0 +1,55 @@
+{
+  "url": "https://walford.com/feed/",
+  "posts": [
+    {
+      "link": "https://walford.com/let-there-be-light-what-kind-of-light/",
+      "title": "“Let there be LIGHT”, what kind of light?",
+      "description": "Please sit tight, this is worth the next fifteen minutes of your time. It was…",
+      "date": "2025-12-27",
+      "topics": [
+        "light"
+      ],
+      "description_html": "Please sit tight, this is worth the next fifteen minutes of your time. It was wor…",
+      "_words": "it worth and b backlight candlelight continue daylight fifteen for is iyengar k light me meditate minutes moonlight next of please reading s shree sit starlight the this tight time to twilight was write wrote your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://walford.com/geetaji-iyengar/",
+      "title": "Geetaji Iyengar",
+      "description": "Today, December 7, I read that if Guruji is the soul of Iyengar yoga, then…",
+      "date": "2025-12-07",
+      "topics": [
+        "spirituality",
+        "india"
+      ],
+      "description_html": "Today, December 7, I read that if Guruji is the soul of Iyengar yoga, then Gee…",
+      "_words": "the i is of 7 ago become coming continue december first forty geetaji guruji heart if india iyengar january made many my pilgrimages pune read reading soul that then this to today what would year years yoga",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://walford.com/2993-2/",
+      "title": "On Leadership",
+      "description": "Leadership.. thoughts on receiving an award where I have done only what the…",
+      "date": "2025-11-16",
+      "topics": [
+        "leadership",
+        "mental-health"
+      ],
+      "description_html": "Leadership.. thoughts on receiving an award where I have done only what the univers…",
+      "_words": "the have i only an as asked award bliss cliche continue done except feel follow fully hollow is it leadership like lived me of on reading receiving sounds that thoughts to unapologetically universe way what where your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

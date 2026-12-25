@@ -1,0 +1,55 @@
+{
+  "url": "https://passingstrangeness.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://passingstrangeness.wordpress.com/2026/05/12/gillettes-metropolis/",
+      "title": "Gillette’s Metropolis",
+      "description": "One of the rules of thumb for architectural megalomania is that you want to be a success before developing your ideas. Looking at the examples we’ve seen already,…",
+      "date": "2026-05-12",
+      "topics": [
+        "architecture"
+      ],
+      "_words": "a before of the at but one was already anything architectural attempting backers be bi developing doomed edward examples for ford fordlandia generally got had henry his ideas if in is launching least like looking made megalomania men neither packet prestige railways richest rules seen sir speaking started starts stunning success successful talking that their them thumb to tower up visionary want watkin watkins weve while worlds you your",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://passingstrangeness.wordpress.com/2025/12/03/the-beardmore-relics/",
+      "title": "The Beardmore Relics",
+      "description": "A picture of the now-lost painting Vinland the Year 1127 (or possibly 1117, sources differ) by Albinus Hasselgren , the original being painted c. 1908. It most…",
+      "date": "2025-12-03",
+      "topics": [
+        "art-history"
+      ],
+      "_words": "the a hasselgren in norse of was 1117 1127 1492 1908 albinus and become being building by c colony convinced differ domain enter found head if image immigrants island it lost many most museum newport notably now on one ontario or original painted painting picture possibly prior public rhode right royal scandinavian shows sources substantial supposed that there to torontos tower u usa via vinland were what who wikipedia would year you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://passingstrangeness.wordpress.com/2025/11/06/the-mystery-tsunami/",
+      "title": "The Mystery Tsunami",
+      "description": "A section of Tokaido narabini Saigoku dochu ezu (1687) by Komaki Mino, showing a near-contemporary illustration of part of the coast along Sagami Bay where the…",
+      "date": "2025-11-06",
+      "topics": [
+        "earthquakes",
+        "seashore",
+        "japan"
+      ],
+      "_words": "of the a 1700 coast near on tsunami 1687 27th 28th along and around ashore bay by came catastrophic collection contemporary country david dochu domain east ezu five historical hitting illustration image in it january japan just kanto komaki m map meters midnight mino narabini nothing noticed observers part public puzzling region rise rumsey sagami saigoku section shore showing that tokaido tokyo two via was wave where",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "http://news.mit.edu/rss/topic/artificial-intelligence2",
+  "posts": [
+    {
+      "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "description": "To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation…",
+      "date": "2026-12-18",
+      "topics": [
+        "bacteria",
+        "biology"
+      ],
+      "description_html": "<p>To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation i…</p>",
+      "_words": "a of in to different microbes microbial the they act alone alumni and behave biosciences but by community concerto conditions create differently do droplet exist founded from function high how hundreds interactions into is isolate isolation lab mit nature ocean often or perf power produce rarely scientists see single skin slate startup strains study swab tap than them thousands trying under water which will your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "description": "Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like a smartphone or health wearable. It needs to…",
+      "date": "2026-12-17",
+      "topics": [
+        "machine-learning",
+        "using-ai"
+      ],
+      "description_html": "<p>Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like a smartphone or health wearable. It needs to respond…</p>",
+      "_words": "a it to of device efficient have in models on the training an artificial called cloud computing directly do engineers error fine fraction gbs gigabytes health imagine instead intelligence is like likely limited make many memory more needs often only or out para parameter peft power real respond result run smartphone so takes technique that time trying tuning tweaks up used very wearable where with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "description": "Dan Huttenlocher SM ’84, PhD ’88, the inaugural dean of the MIT Schwarzman College of Computing, will be stepping down at the end of June. Since arriving at MIT in…",
+      "date": "2026-12-14",
+      "topics": [
+        "leadership-changes",
+        "universities",
+        "academia"
+      ],
+      "description_html": "<p>Dan Huttenlocher SM ’84, PhD ’88, the inaugural dean of the MIT Schwarzman College of Computing, will be stepping down at the end of June. Since arriving at MIT in Au…</p>",
+      "_words": "the of in mit and at college computing has huttenlocher 2019 84 88 a across adv advances an are arriving artificial as august be colleges dan dean development down end era extended helping huttenlochers impact inaugural institute intelligence is its june leader leadership mission operation overseen phd position rapidly reshaping schwarzman since sm stepping through to twofold when will world",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

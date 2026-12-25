@@ -1,0 +1,54 @@
+{
+  "url": "https://seanmalstrom.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://seanmalstrom.wordpress.com/2026/12/18/2027-1983/",
+      "title": "2027 = 1983",
+      "description": "If you can’t…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "If you can’t ma…",
+      "_words": "you cant connection god help if make the",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://seanmalstrom.wordpress.com/2026/12/14/metroid-is-a-dead-franchise-at-this-point/",
+      "title": "Metroid is a dead franchise at this point",
+      "description": "With Metroid Prime 4 flopping as it did (which I blame the outgoing Japanese director), Metroid doesn’t exist anymore as a franchise. What we we have, instead, are…",
+      "date": "2026-12-14",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>With Metroid Prime 4 flopping as it did (which I blame the outgoing Japanese director), Metroid doesn’t exist anymore as a franchise. What we we have, instead, are Sa…</p>",
+      "_words": "games metroid are sakamoto the about and as we what 4 a all anime anymore ar aran arcs asked between blame creatures devour did difference director doesnt energy exist flopping flying franchise fusion glad have i im instead is it japanese jellyfish m metroids mission not other outgoing prime reader rest samus scary story that they which with you your zero",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://seanmalstrom.wordpress.com/2026/12/14/email-salamander-3/",
+      "title": "Email: Salamander 3",
+      "description": "I sent you this email in september 2025, just before you disappeared for some months. I suppose it got buried. Did you play Salamander 3 since then? A note about…",
+      "date": "2026-12-14",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <blockquote> <p>I sent you this email in september 2025, just before you disappeared for some months. I suppose it got buried. Did you play Salamander 3 since then?</p> <p>A note about Sala…</p></blockquote>",
+      "_words": "i it salamander the 3 a in is you about last like really this was what 1 1998 2025 and at been before blurb boss buried but by did didnt disappeared email enjoyed especially felt first for game good got graphical have if impressed just made months not note play proper reason say sent september should since some spoiling stage suppose that then they without",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "9": 2,
+        "16": 1
+      }
+    }
+  ]
+}

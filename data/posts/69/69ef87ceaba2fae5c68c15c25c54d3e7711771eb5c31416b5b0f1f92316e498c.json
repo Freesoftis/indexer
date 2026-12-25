@@ -1,0 +1,59 @@
+{
+  "url": "https://rickw.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://rickw.bearblog.dev/enigma/",
+      "title": "Enigma",
+      "description": "Retired Gas Pumps I can nap almost anywhere, anytime, but sleep is hard for me. Even with a sleep aid, I wake up four hours later wanting to do something. Not just…",
+      "date": "2026-12-17",
+      "topics": [
+        "sleep"
+      ],
+      "description_html": "<p> <em>Retired Gas Pumps</em></p> <p>I can nap almost anywhere, anytime, but sleep is hard for me. Even with a sleep aid, I wake up four hours later wanting to do something. Not just pe…</p>",
+      "_words": "i fine a and another do even for is its on sleep writing activity aid almost alone an anytime anywhere been blog brief but can chess cpr doing events everything four fridge gas hard has have hours if im just later like lot magnet me my nap not novel of old pee plan pumps reach relationship retired says social solo something that the theyre to trouble unnatural up wake wanting with work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://rickw.bearblog.dev/our-mental-illnesses-are-incompatible/",
+      "title": "Our Mental Illnesses are Incompatible",
+      "description": "Turquoise Doors I often end up at the center of a friend group where one friend doesn't like another, or used to and now doesn't. The best explanation I've ever…",
+      "date": "2026-12-17",
+      "topics": [
+        "mental-health"
+      ],
+      "description_html": "<p> <em>Turquoise Doors</em></p> <p>I often end up at the center of a friend group where one friend doesn't like another, or used to and now doesn't. The best explanation I've ever heard…</p>",
+      "_words": "a and bad i its that doesnt feeling for friend good or over the when an another are at best brain center chess child directions doors end ever explains explanation group happens hate have heard how idiot illnesses im in incompatible ive jackass like me mental my myself new now of often one our play pushes puzzle quit relationship start think time to turquoise up used where with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rickw.bearblog.dev/working-on-a-novel-with-claude/",
+      "title": "Working on a Novel with Claude",
+      "description": "Used Sporting Goods Store I've spent the last month working on a novel with Claude. I understand why very smart people say, \"It's a large language model. It's just…",
+      "date": "2026-12-17",
+      "topics": [
+        "claude",
+        "llms"
+      ],
+      "description_html": "<p> <em>Used Sporting Goods Store</em></p> <p>I've spent the last month working on a novel with Claude. I understand why very smart people say, \"It's a large language model. It's just pr…</p>",
+      "_words": "a it as i description its novel of on the word working 000 90 accurate at but can catching claude cleaning convincing crime does email find finishing goods how inco isnt ive just language large last longer model month next no one or people predicting prediction say scene see sentence short small smart spent sporting store sure that thats thinking time town understand up used very what why with works",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

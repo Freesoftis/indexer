@@ -1,0 +1,60 @@
+{
+  "url": "https://www.taiwanquest.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.taiwanquest.com/end-of-year-banquet/",
+      "title": "An office party, the likes of which I’ve never seen",
+      "description": "This past weekend, I was invited to a Taiwanese corporate banquet ( wěiyá ; 尾牙). It’s an end-of-year tradition that dates back several centuries in Chinese business…",
+      "date": "2026-12-14",
+      "topics": [
+        "taiwan",
+        "parties"
+      ],
+      "description_html": "<p>This past weekend, I was invited to a Taiwanese corporate banquet (<em>wěiyá</em>; 尾牙). It’s an end-of-year tradition that dates back several centuries in Chinese business cul…</p>",
+      "_words": "a the and as but in taiwanese to tradition worship year an are attendees back banquet banquets business centuries ceremony chinese corporate culture dates developed during earth employees end events exuberance flavor for god hard has i instead invited its major more nowadays of partying past recent reward several social started that them these this times tudigong un uniquely view was weekend weiya which work 土地公 尾牙",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.taiwanquest.com/reflections-on-elections/",
+      "title": "Reflections on elections",
+      "description": "It was in my lifetime that Taiwan transitioned from a brutal military dictatorship to the freest democracy in Asia. It now tops regional indices for political and…",
+      "date": "2026-12-05",
+      "topics": [
+        "taiwan",
+        "democracy"
+      ],
+      "description_html": "<p>It was in my lifetime that Taiwan transitioned from a brutal military dictatorship to the freest democracy in Asia. It now tops regional indices for political and med…</p>",
+      "_words": "a in and to be for it lot safety that the theres 2026 air am an anywhere as asia authoritarian brutal but can come could country democracy dictatorship economic education freedom freest from growth grueling healthcare here i improved indices info lifetime media memories military mind my now of on past political pollution regional rich so system taiwan thankful too tops traffic transitioned vibrant was where with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.taiwanquest.com/kaohsiung-municipal-elections-2026/",
+      "title": "Fist bumps, boxing gloves, and a golden baton",
+      "description": "Exhibit 1: The Golden Baton Exhibit 2: Man with Dumpling Face Exhibit 3: Caring for Pensioner Exhibit 4: Boxing Gloves Exhibit 5: Serene Expression Exhibit 6: OK…",
+      "date": "2026-11-28",
+      "topics": [
+        "gloves",
+        "exhibitions"
+      ],
+      "description_html": "<h2>Exhibit 1: The Golden Baton</h2><h2>Exhibit 2: Man with Dumpling Face</h2><h2>Exhibit 3: Caring for Pensioner</h2><h2>Exhibit 4: Boxing Gloves</h2><h2>Exhibit 5: Serene Expression</h2><h2>Exhibit 6: OK Gesture</h2><h2>Ex…</h2>",
+      "_words": "exhibit and fist the bump exhibits for lines speed with 1 10 11 12 13 2 3 4 5 6 7 8 9 a baton boxing caring coordinated dedicated districts dumpling expression face fights gesture gloves golden hardest hes in infrastructure man microphone most nanzi ok one ones pensioner provides pump rolling say serene service sleeves to up using who without zuoying",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

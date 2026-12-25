@@ -1,0 +1,64 @@
+{
+  "url": "http://xinmingtu.cn/feed",
+  "posts": [
+    {
+      "link": "https://xinmingtu.github.io/blog/2026/compressing-the-world/",
+      "title": "Compressing the World",
+      "description": "We call them language models because they started on language. But a model can learn from far more than language: code that draws a room, the sequence of a protein,…",
+      "date": "2026-12-04",
+      "topics": [
+        "llms",
+        "proteins",
+        "machine-learning"
+      ],
+      "description_html": " <p>We call them language models because they started on language. But a model can learn from far more than language: code that draws a room, the sequence of a protein, t…</p>",
+      "_words": "a the of language on protein and claude from has it model more read than that 2 5 at atom bacterial because been but call can code coordinates data draws every fable far first further given goes in into its kind learn little models moving out own people pretraining rather room scale sequence sequences start started studied them they to trained was we what work wrote",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://xinmingtu.github.io/blog/2026/claude-opus-5-5-protein-sequences/",
+      "title": "Claude was trained on protein sequences at scale",
+      "description": "The latest Claude models were trained on protein sequences, at scale. Give Claude Fable 5.2 or Claude Opus 5.5 the start of a little-studied bacterial protein and…",
+      "date": "2026-11-16",
+      "topics": [
+        "proteins",
+        "llms",
+        "claude"
+      ],
+      "description_html": " <p><strong>The latest Claude models were trained on protein sequences, at scale.</strong> Give Claude Fable 5.2 or Claude Opus 5.5 the start of a little-studied bacterial protein and the…</p>",
+      "_words": "5 protein and the they claude do model 2 a at fable families language no on opus we with 10b acid all amino bacterial beats better bigger can cant even every give in is it latest level like little models next of open or other papers predict protgpt3 ran scale sequences shuffle start studied t tested this trained were",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://xinmingtu.github.io/blog/2026/the-second-life-of-agent-evals/",
+      "title": "The Second Life of Agent Evals",
+      "description": "TL;DR Agent benchmarks produce thousands of graded runs and use each one once, for a score. Those runs can have a second life: hide the result, and each run becomes…",
+      "date": "2026-08-28",
+      "topics": [
+        "ai-agents",
+        "ai-evals"
+      ],
+      "description_html": " TL;DR <p>Agent benchmarks produce thousands of graded runs and use each one once, for a score. Those runs can have a second life: hide the result, and each run becomes a…</p>",
+      "_words": "5 and a runs the 3 6 agent can each flash glm gpt of one opus reviewer run sol 0 1 4 about another becomes bench benchmarks build deepseek dr even failed for from give graded half have hide is it judging life models once passes produce result score second six strictest task tasks tell terminal them these those thousands tl to unreliable use v4 verification we whether worked",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

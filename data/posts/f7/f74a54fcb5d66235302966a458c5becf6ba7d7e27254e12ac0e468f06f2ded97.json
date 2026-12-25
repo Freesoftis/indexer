@@ -1,0 +1,53 @@
+{
+  "url": "https://www.nngroup.com/feed/rss/",
+  "posts": [
+    {
+      "link": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "Top 10 UX Articles of 2026",
+      "description": "Summary: These 10 user-experience articles published in 2026 were the most popular at launch. The following user-experience articles published in 2026 were the…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p><strong>Summary:</strong> These 10 user-experience articles published in 2026 were the most popular at launch.</p><br><p> The following user-experience articles published in 2026 were the…</p>",
+      "_words": "the 2026 ai and articles at experience in launch most popular published user were work 10 are argument article as audience business but design designers differentiation experienced faced field following freezes from full hiring how hype impact instability is layoffs misrepresents now our out process read speeds stabilizing summary these throw to up ux vital with",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+      "description": "Summary: The study guides and glossaries that were most popular in 2026 Study guides and glossaries are meant to help readers get acquainted with a particular area…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "<p><strong>Summary:</strong> The study guides and glossaries that were most popular in 2026</p><br><p> Study guides and glossaries are meant to help readers get acquainted with a particular area of…</p>",
+      "_words": "and study glossaries guides the a that 2026 are area for in most popular to ux were 10 2025 about acquainted an articles certain collects content definitions edition format get glossary guide help here includes is last list meant of our particular readers see specific summary terms top topic videos vocabulary while with years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "description": "Summary: Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work. Most UX practitioners…",
+      "date": "2026-12-11",
+      "topics": [
+        "building-with-ai",
+        "using-ai"
+      ],
+      "description_html": "<p><strong>Summary:</strong> Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.</p><br><p> Most UX practitioners alr…</p>",
+      "_words": "6 ai in and proficiencies the use ux work get of to a about advice already applied are article building but changed context core covers doesnt engineering everyday explained few frequent from full guarantee harnesses have help here is language last like lot most much plain practitioners real skilled started summary terms their them these this tools using value will with years you your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "9": 2,
+        "12": 1
+      }
+    }
+  ]
+}

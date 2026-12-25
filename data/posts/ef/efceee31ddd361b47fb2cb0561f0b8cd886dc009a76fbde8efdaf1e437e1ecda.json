@@ -1,0 +1,50 @@
+{
+  "url": "https://wenhaochai.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://wenhaochai.com/blogs/swe-pretrain.html",
+      "title": "SWE-PreTrain: Solving SWE-bench Tasks with a 22.8M Model",
+      "description": "Agentic pre-training alone…",
+      "date": "2026-12-06",
+      "topics": [
+        "machine-learning",
+        "ai-coding"
+      ],
+      "description_html": "Agentic pre-training alone…",
+      "_words": "agentic alone bench lets models pre real small solve swe tasks training verified",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://wenhaochai.com/blogs/ddcm-video.html",
+      "title": "Vision Generators Are Super Compressors",
+      "description": "Turbo-DDCM on MiniMax H3, with the caption as free side information, reaches the LPIPS of x264, x265 and SVT-AV1 at their lowest rates with 88 to 99%…",
+      "date": "2026-12-03",
+      "topics": [],
+      "description_html": "Turbo-DDCM on MiniMax H3, with the caption as free side information, reaches the LPIPS of x264, x265 and SVT-AV1 at their lowest rates with 88 to 99% few…",
+      "_words": "and at to on the four of s with 1344 384 672 768 a av1 clips fewer lowest one psnr svt x264 x265 04 10 20 22 29 3 5 7 8 88 90 99 all as bits blender but caption clip ddcm decode for free h100 h3 information its keeps lpips min minimax more needs rate rates reaches side their turbo two",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "9": 2,
+        "23": 1
+      }
+    },
+    {
+      "link": "https://wenhaochai.com/blogs/agentic-ppl.html",
+      "title": "AgenticPPL: Perplexity (on what?) is intelligence",
+      "description": "This post proposes a way to find…",
+      "date": "2026-11-25",
+      "topics": [],
+      "description_html": "This post proposes a way to find t…",
+      "_words": "a data downstream find in performance perplexity post proposes raw the this to tokens tracks way whose",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

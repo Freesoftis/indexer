@@ -1,0 +1,49 @@
+{
+  "url": "https://rich.sh/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.richinfante.com/2026/12/01/james-bond-ps2-engine-re-implementation/",
+      "title": "Re-Implementing Playstation Game Engines",
+      "description": "Notes and progress on implementing an…",
+      "date": "2026-12-10",
+      "topics": [
+        "playstation",
+        "rust"
+      ],
+      "description_html": "Notes and progress on implementing an eng…",
+      "_words": "2 an and bond engine games implementing in james modes multiplayer notes of on playstation progress run rust some the to",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.richinfante.com/2026/11/01/traditional-glow-christmas-lights-review-2026/",
+      "title": "Retro Christmas Lights Reviews",
+      "description": "Comparing several…",
+      "date": "2026-11-01",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "Comparing several popu…",
+      "_words": "christmas comparing glow led lights popular retro several style",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.richinfante.com/2026/10/20/night-mode-on-pebble-and-apple-watch/",
+      "title": "The Quest for Night Mode",
+      "description": "Implementing a Pebble Watch…",
+      "date": "2026-10-20",
+      "topics": [
+        "watches"
+      ],
+      "description_html": "Implementing a Pebble Watch Ni…",
+      "_words": "watch a and app apple for hiking implementing my night on pebble quest similar the",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

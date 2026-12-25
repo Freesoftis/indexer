@@ -1,0 +1,60 @@
+{
+  "url": "https://www.madskristensen.net/feed/rss",
+  "posts": [
+    {
+      "link": "https://www.madskristensen.net/blog/moving-visual-studio-extension-publishing-to-oidc/",
+      "title": "Moving Visual Studio Extension Publishing to OIDC",
+      "description": "I recently switched Start Screen , my Visual Studio extension, to publish updates without a stored Marketplace Personal Access Token (PAT). The extension still…",
+      "date": "2026-11-24",
+      "topics": [
+        "extensions",
+        "publishing"
+      ],
+      "description_html": "<p>I recently switched <a href=\"https://marketplace.visualstudio.com/items?itemName=MadsKristensen.StartScreen\">Start Screen</a>, my Visual Studio extension, to publish updates without a stored Marketplace Personal Access Token (PAT). The extension still builds,…</p>",
+      "_words": "extension studio the visual a for i is marketplace publish publishing recently to access actions allowed already and announced builds change changed editorconfig especially github how if it its job made maintain my one pat personal proves runs same screen ships start still stored switched tests this through token too trusted updates uses we what which without workflow you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.madskristensen.net/blog/add-your-json-schema-to-schemastore-and-bring-editor-support-to-your-users/",
+      "title": "Add your JSON schema to SchemaStore and bring editor support to your users",
+      "description": "If you maintain a tool with a JSON configuration file, you’ve probably written documentation explaining its properties. Which ones are required? What values are…",
+      "date": "2026-11-10",
+      "topics": [
+        "json",
+        "semantic-web",
+        "data-modeling"
+      ],
+      "description_html": "<p>If you maintain a tool with a JSON configuration file, you’ve probably written documentation explaining its properties. Which ones are required? What values are allow…</p>",
+      "_words": "a you the and are json of schema schemastore that to add allowed an answers by configuration directly discoverable documentation earlier ecosystem editor editors entire explaining file happen if in into is it its journey just language lets maintain make my not number one ones or org post probably properties put quiet required revolution servers setting string those tool use values what which with written youve",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.madskristensen.net/blog/why-i-built-home-automation-cookbook-and-how-i-keep-it-useful/",
+      "title": "Why I built Home Automation Cookbook, and how I keep it useful",
+      "description": "Home Automation Cookbook collects practical patterns for making a home helpful without making it harder to use. I have written about home automation on this blog for…",
+      "date": "2026-09-17",
+      "topics": [
+        "smart-home",
+        "automation"
+      ],
+      "description_html": "<em>Home Automation Cookbook collects practical patterns for making a home helpful without making it harder to use.</em> <p>I have written about home automation on this blog for…</p>",
+      "_words": "a for home automation it i ideas in making my of that the was 2019 about and behind blog brand collection collects cookbook each easier everyday family growing harder have head helpful hub idea important inspir is kept life list logic long made never on or original part particular patterns post practical protocol published quietly this to use useful well whether without worked written years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

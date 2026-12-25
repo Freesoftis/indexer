@@ -1,0 +1,61 @@
+{
+  "url": "https://derek.broox.com/rss/blogs",
+  "posts": [
+    {
+      "link": "https://derek.broox.com/blog/digitizing-my-power-colors",
+      "title": "Digitizing my power colors",
+      "description": "This is going to be one of the most masculine and undorky things I've ever written. My sister recently gifted Kari and me a skin color analysis session with one of…",
+      "date": "2026-12-14",
+      "topics": [
+        "colors",
+        "digital-color"
+      ],
+      "description_html": "<p><a href=\"https://derek.broox.com/photos/56780\"></a>This is going to be one of the most masculine and undorky things I've ever written.</p> <p>My sister recently gifted Kari and me a skin color analysis session with <a href=\"https://derek.broox.com/photos/emmitt-weekend-2026/56671\">one of he…</a></p>",
+      "_words": "a and of to i is it look one season skin that the which your analysis analyzes are at be best but color colors colours curious determines doesnt ever expecting friends gifted going good her honestly house how idea into ive kari like lot masculine me mean most my not on recently right see session she sister skins so some stylist things this undertones undorky was went who whole wild with within written you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://derek.broox.com/blog/remembering-grandpa-john",
+      "title": "Remembering Grandpa John",
+      "description": "This morning, just a few months after losing my grandmother , we lost the great, kind and incredibly patient, Grandpa John. At 90 years old, he was the last of my…",
+      "date": "2026-10-15",
+      "topics": [
+        "grandparents",
+        "grief"
+      ],
+      "description_html": "<p><a href=\"https://derek.broox.com/photos/56419/tagged/john-brooks\"></a>This morning, just a few months after <a href=\"https://derek.broox.com/photos/55104/tagged/john-brooks\">losing my grandmother</a>, we lost the great, kind and incredibly patient, Grandpa John.</p> <p>At 90 years old, he was the last of my gran…</p>",
+      "_words": "and a he i the to was can grandpa his it john my of that 90 after always as at builder child did distinctly do down engineer family few fix fixer grandmother grandparents great guy him if incredibly just kind last losing lost loved matter me months morning much natural no old p pass passed patient remember same saying talents taught this thought too traits us we well what who years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://derek.broox.com/blog/winging-it-in-portugal",
+      "title": "Winging it in Portugal",
+      "description": "I'd been itching to get back across an ocean since the pandemic, so last winter we decided to finally make it happen and hired a travel agent to plan a trip to the…",
+      "date": "2026-07-14",
+      "topics": [
+        "travel",
+        "balkans"
+      ],
+      "description_html": "<p>I'd been itching to get back across an ocean since the pandemic, so last winter we decided to finally make it happen and hired a travel agent to plan a trip to the Me…</p>",
+      "_words": "and to a the we it of plan she across after agent an back been but copied croatia decided dont elses fans finally for game gave get got happen hired i id im itching itinerary just last make mean mediterranean months need no not nudge ocean over pandemic parameters pasted pretty provided really response rough seen sent show since so someone suggested super sure themed thrones travel trip waited were weve winter wtf",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

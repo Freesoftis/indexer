@@ -1,0 +1,59 @@
+{
+  "url": "https://mdickens.me/feed.xml",
+  "posts": [
+    {
+      "link": "http://mdickens.me/2026/12/14/econ_panel_quiz/",
+      "title": "Can you predict what economists believe? (Quiz)",
+      "description": "I had a great idea about eight years ago, which I’ve finally gotten around to doing. Here’s the idea. Fact 1: The Economic Experts Panel is a really cool panel that…",
+      "date": "2026-12-14",
+      "topics": [
+        "economics",
+        "predictions"
+      ],
+      "description_html": " <p>I had a great idea about eight years ago, which I’ve finally gotten around to doing. Here’s the idea.</p> <p>Fact 1: <a href=\"https://kentclarkcenter.org/us-economic-experts-panel/\">The Economic Experts Panel</a> is a really cool panel that s…</p>",
+      "_words": "a the idea panel to about economists fact great have is what you 1 2 ago and around at be believe conclusion consensus cool doing economic economics eight expert experts finally get gotten had heres i in ive later like looks more most no on people popular predict questions quiz reading really see should statement surveys that there this top tune universities us way wh where which with years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://mdickens.me/2026/12/07/prioritization_work_on_non-human_welfare_if_alignment_is_hard/",
+      "title": "We need more prioritization work on non-human welfare for worlds where alignment is hard",
+      "description": "If superintelligent AI controls the future, what kinds of work can we do today to realize a good future for non-humans? An answer some people give is: an aligned ASI…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai",
+        "ai-risks"
+      ],
+      "description_html": " <p>If superintelligent AI controls the future, what kinds of work can we do today to realize a good future for non-humans?</p> <p>An answer some people give is: an aligned ASI…</p>",
+      "_words": "an for future humans the a ai aligned as asi good is non of values we work would all almost and answer argument beings can concern controls convi do everyone extrapolate extrapolated from fully give human if im include just killing kinds make misaligned not on people preventing realize sentient should some superintelligent surely that therefore those to today welfare well what will",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "http://mdickens.me/2026/11/30/how_my_beliefs_changed_since_2024/",
+      "title": "How My Beliefs Have Changed Since My 2024 Donation Post",
+      "description": "In my 2024 donation post , I explained why my top priority was extinction risk from superintelligent AI. Under the headings “Man versus man” conflicts within AI…",
+      "date": "2026-11-30",
+      "topics": [
+        "ai",
+        "ai-regulation"
+      ],
+      "description_html": " <p>In my <a href=\"https://forum.effectivealtruism.org/posts/jAfhxWSzsw4pLypRt/where-i-am-donating-in-2024\">2024 donation post</a>, I explained why my top priority was extinction risk from superintelligent AI. Under the headings <a href=\"https://mdickens.me/2024/11/18/where_i_am_donating_in_2024/#man-versus-man-conflicts-within-ai-policy\">“Man versus man” conflicts within AI policy</a>…</p>",
+      "_words": "man i my the to why ai and conflicts contents explained from was 2024 2026 a an answer arent arguments asi but conflicting cross development disagreed donation ea extinction forum global goal going headings im in nonetheless of on other pause perspective policy post posted priority require review risk strategies superintelligent support that those today top under versus vs with within",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

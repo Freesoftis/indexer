@@ -1,0 +1,56 @@
+{
+  "url": "https://skywayhours.com/rss",
+  "posts": [
+    {
+      "link": "https://skywayhours.com/spyhouse-coffee-nicollet",
+      "title": "Nicollet Avenue: Spyhouse Coffee",
+      "description": "Spyhouse is a main stay for specialty coffee in…",
+      "date": "2026-12-19",
+      "topics": [
+        "coffee"
+      ],
+      "description_html": "<p></p><p>Spyhouse is a main stay for specialty coffee in Min…</p>",
+      "_words": "the coffee in is a and ave best city for location main minneapolis nicollet of one original shops specialty spyhouse stay still",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://skywayhours.com/john-hancock-tower",
+      "title": "John Hancock Tower",
+      "description": "This photo of the Hancock Tower is going to be on display at the Praxis Photo Arts Center starting tomorrow…",
+      "date": "2026-12-18",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<p></p><p>This photo of the Hancock Tower is going to be on display at the <a href=\"https://www.praxisphotocenter.org/\">Praxis Photo Arts Center</a> starting tomorrow throu…</p>",
+      "_words": "the of as exhibition is part photo this to 9th a along architecture arts at be been center display dope excited first going hancock hanging i im interpreted ive january juried on other photographers praxis see selected side something starting through time tomorrow took tower work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://skywayhours.com/nicollet-avenue-put-bovino-in-jail",
+      "title": "Nicollet Avenue: Put Bovino in Jail",
+      "description": "I've started a photo project where I walk major streets around Minneapolis to observe the everyday things that normally get overlooked. Nicollet Avenue, between Lake…",
+      "date": "2026-12-15",
+      "topics": [
+        "prisons"
+      ],
+      "description_html": "<p></p><p>I've started a photo project where I walk major streets around Minneapolis to observe the everyday things that normally get overlooked. Nicollet Avenue, between Lake…</p>",
+      "_words": "the that a of and around i nicollet 26th alex all alley along are avenue between bunch corner covered east effects everyday first franklin fresh from get good graffiti has in is ive just lake last little major metro minds minneapolis normally observe off on operation out overlooked part peoples photo pretti project renee stands started still street streets stretch surge tag tags things this to walk was where words",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

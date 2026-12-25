@@ -1,0 +1,56 @@
+{
+  "url": "https://devdutt.com/feed/",
+  "posts": [
+    {
+      "link": "https://devdutt.com/do-you-scroll-or-search/",
+      "title": "Do You Scroll or Search?",
+      "description": "When you are given a mobile phone, do you scroll or do you search? Scrolling is passive. Information flows towards us,…",
+      "date": "2026-12-19",
+      "topics": [
+        "scrolling",
+        "curiosity"
+      ],
+      "description_html": "<p>When you are given a mobile phone, do you scroll or do you search? Scrolling is passive. Information flows towards us, s…</p>",
+      "_words": "you do or the on scroll search a algorithms and appeared are by consumed curiosity desire devdutt effort first flows given hand information intention is it mobile other passive pattanaik phone post reflects scrolling searching selected signals to towards uncertainty understand urge us when without",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://devdutt.com/how-salty-are-you/",
+      "title": "How Salty Are You?",
+      "description": "Gen Z has found a gentle, almost playful way of talking about jealousy. They call it salty. Not jealous.…",
+      "date": "2026-12-17",
+      "topics": [
+        "word-meanings",
+        "emotions"
+      ],
+      "description_html": "<p>Gen Z has found a gentle, almost playful way of talking about jealousy. They call it salty. Not jealous. N…</p>",
+      "_words": "salty it not the a about acknowledge admitting allows almost appeared are call casual devdutt discomfort envious first found friendly gen gentle has how is jealous jealousy just meme non of on one pattanaik playful post talking they threatening to vulnerability way without word you z",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://devdutt.com/when-power-becomes-an-epic-political-spectacle/",
+      "title": "When Power Becomes an Epic Political Spectacle",
+      "description": "In 1980, American anthropologist Clifford Geertz published Negara, a short book about the kingdoms of 19th century Bali. These kingdoms…",
+      "date": "2026-12-15",
+      "topics": [
+        "monarchy"
+      ],
+      "description_html": "<p>In 1980, American anthropologist Clifford Geertz published Negara, a short book about the kingdoms of 19th century Bali. These kingdoms puzz…</p>",
+      "_words": "they had kingdoms no the 1980 19th a about actual american an and anthropologist appeared armies bali because becomes book century ceremony clifford cremations devdutt did epic first geertz governing great him in instead little machinery months negara of on pattanaik political post power prepare published puzzled royal serious short spectacle standing tax these to took very when",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

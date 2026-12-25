@@ -1,0 +1,58 @@
+{
+  "url": "https://micro.mjdescy.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.mjdescy.me/2026/12/18/i-wont-mince-words-the.html",
+      "title": "I won't mince words. The future of libjpeg-turbo is very uncertain.",
+      "description": "I have not thought much about how AI might be killing open source projects rather than helping them. The developer of libjpeg-turbo , an open-source JPEG library…",
+      "date": "2026-12-19",
+      "topics": [
+        "open-source-ai",
+        "ai-coding"
+      ],
+      "description_html": "<p>I have not thought much about how AI might be <em>killing</em> open source projects rather than helping them. The developer of <a href=\"https://github.com/libjpeg-turbo/libjpeg-turbo\">libjpeg-turbo</a>, an open-source JPEG library that…</p>",
+      "_words": "of i in the ai have he libjpeg not open source that to turbo a about an and as be being blame bug developer discussion finding follows for front future github goes hacker heard helping honestly how is jpeg killing library long might mince much nature news number obsc on opened opens overwhelming page pedantic posted projects rather reports structure than them thought today uncertain very was winded wont words",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.mjdescy.me/2026/12/18/the-rss-feed-list.html",
+      "title": "The RSS Feed List",
+      "description": "I found the RSS feed version of the iTunes podcast directory today: The…",
+      "date": "2026-12-19",
+      "topics": [
+        "rss",
+        "podcasts"
+      ],
+      "description_html": "<p>I found the RSS feed version of the iTunes podcast directory today: <a href=\"https://zetfeed.com/feeds\">The…</a></p>",
+      "_words": "rss the feed that a all assume can com directory feeds finding for found high i its itunes list longer no now of on podcast quality resource sites support today useful version we zetfeed",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://blog.mjdescy.me/2026/12/18/the-enshittification-index.html",
+      "title": "The Enshittification Index",
+      "description": "I stumbled upon an amusing/enraging website today that catalogs all the ways, large and small, that big companies make their products—and, by extension, their…",
+      "date": "2026-12-18",
+      "topics": [
+        "consumers"
+      ],
+      "description_html": "<p>I stumbled upon an amusing/enraging website today that catalogs all the ways, large and small, that big companies make their products—and, by extension, their custome…</p>",
+      "_words": "the their good to and customers enshittification page that then users about all amusing an at big business by catalogs companies cory doctorows enraging everyones expense extension first for go happen i index is it its large lives make mission nicely off only over platforms products sites small stumbled sums th themselves time today up upon watched way ways website word worse",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.nathaston.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.nathaston.com/content/how-i-manage-250-ai-agents-hedge-fund",
+      "title": "How I manage 250+ AI agents for a hedge fund",
+      "description": "I run about 250 active AI agent sessions for a hedge fund. No employees, no consultants, no agencies. The work is me plus a large set of agents. The same setup…",
+      "date": "2026-08-01",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I run about 250 active AI agent sessions for a hedge fund. No employees, no consultants, no agencies. The work is me plus a large set of agents.</p><p>The same setup covers…</p>",
+      "_words": "a i the no agent agents ai and engineering fund is job like treat 250 about active advertise agencies backtests chat consultants covers down each employees for hedge hire hires hiring hope inside interview it jobs large me monitoring months non not of on onboard person plus put research reviews run same sessions set setup someone spent stay takes there they thre windows work write you",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.nathaston.com/content/codex-mobile-app-ai-coding-workflows",
+      "title": "How I run Codex from my phone and 30 scheduled automations",
+      "description": "People argue about which wrapper is better this week. That is the wrong argument. The releases that actually change the work come from OpenAI and Anthropic — a new…",
+      "date": "2026-05-02",
+      "topics": [
+        "ai-coding",
+        "openai"
+      ],
+      "description_html": "<p>People argue about which wrapper is better this week. That is the wrong argument. The releases that actually change the work come from OpenAI and Anthropic — a new mo…</p>",
+      "_words": "a the is that and environment i it new on openai work about actually anthropic app apply argue argument better change codex come compounded couple daily file from hermes jobs keeps manager model months moving native not of official or people phone pipeline project releases roles scheduled server size solu spent still tests this tool traditional use useful was week which wrapper wrong",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.nathaston.com/content/new-ai-tools-openclaw-financial-manager",
+      "title": "New AI tools: OpenClaw financial manager, TikTok trend scraper, Notion life manager",
+      "description": "I asked an agent to turn my notes for this video into a site. I expected @excalidraw. I walked away and came back to a full page. That is the week: tools I am…",
+      "date": "2026-03-02",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p>I asked an agent to turn my notes for this video into a site. I expected @excalidraw. I walked away and came back to a full page. That is the week: tools I am actuall…</p>",
+      "_words": "i a the is to am claude excalidraw of on that this 000 1 200 actually agent an and asked at away back because buying came cap chat chatgpt codex each expected for full gemini have highest hit in into launches list mcp model month my not notes now over page plan pro rest right running seats site spend spending still subscriptions think tools top turn two up video visually walked week what window",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

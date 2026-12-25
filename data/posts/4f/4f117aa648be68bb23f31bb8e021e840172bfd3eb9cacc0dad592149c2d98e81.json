@@ -1,0 +1,55 @@
+{
+  "url": "https://blog.jordanurbs.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.jordanurbs.com/the-cost-of-being-free/",
+      "title": "The Cost of Being Free",
+      "description": "A lot has changed lately. I've moved to Argentina, took a full-time job, and we are settling into a sense of stability that feels earned rather than inherited. As I…",
+      "date": "2026-05-24",
+      "topics": [],
+      "description_html": "<p>A lot has changed lately. I've moved to Argentina, took a full-time job, and we are settling into a sense of stability that feels earned rather than inherited.</p><p>As I se…</p>",
+      "_words": "a the i and of that this to at into look sense 20 ai all are argentina as back bit brought changed chapter earned enjoy error feels felt full has here hope how inherited is its ive job lately long lot make me memoir moved need new no only path proofread rather read see settle settling shaped stability tech than time today took traveling trial used we wild world write years you",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.jordanurbs.com/trading-ac-for-ocean-breeze/",
+      "title": "Trading AC for Ocean Breeze",
+      "description": "reflections…",
+      "date": "2025-09-09",
+      "topics": [
+        "islands"
+      ],
+      "description_html": "reflections…",
+      "_words": "on an back being island reflections",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://blog.jordanurbs.com/from-bohemian-writer-to-ai-captain-my-journey-back-to-the-page/",
+      "title": "From Bohemian Writer to AI Captain: My Journey Back to the Page",
+      "description": "It's Friday morning so I'm finally taking a deep breath to sit down to write. Writing is one thing I no longer do. Like at all. In 2010, I graduated university with…",
+      "date": "2025-08-01",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>It's Friday morning so I'm finally taking a deep breath to sit down to write.</p><p>Writing is one thing I no longer do. Like at all. </p><p>In 2010, I graduated university with an…</p>",
+      "_words": "to i a and cigarettes finally its smoke until writing 2010 able after all an as at away be beers bohemian breath coffee continue could deep do down drink enthusiasm friday go graduated im in is laptop lifestyle like little live longer lunch more morning muc my no noon of on one out pounding practice read say sit so start taking tap the thing time too university unmatched up wake with work write writer yes yoga you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

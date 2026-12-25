@@ -1,0 +1,60 @@
+{
+  "url": "https://devblogs.microsoft.com/visualstudio/feed/",
+  "posts": [
+    {
+      "link": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
+      "title": "Anticipating complexity without overengineering your .NET applications",
+      "description": "Imagine building a new .NET application that will manage core business operations for a small but growing company. The initial requirements are straightforward…",
+      "date": "2026-12-10",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "<p><a href=\"https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2026/12/Blog_Syncfusion-Essential-Studio_banner-scaled.webp\"></a>Imagine building a new .NET application that will manage core business operations for a small but growing company. The initial requirements are straightforward enough…</p>",
+      "_words": "and a customer for manage multiple need records to across application appointments are building business but company coordinate core customers detailed edit employees enough few filter formats generate growing imagine in initial invoices kin later locations managers more net new of operations planning releases reports requirements resources schedule small staff straightforward that the these thousands time want will zones",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/",
+      "title": "Make your next learning decision count with Pluralsight",
+      "description": "Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning…",
+      "date": "2026-12-03",
+      "topics": [
+        "learning",
+        "skills",
+        "software-developers"
+      ],
+      "description_html": "<p><a href=\"https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2026/12/Blog_Pluralsight_choose-next-skill_banner-scaled.webp\"></a></p> <p>Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning investme…</p>",
+      "_words": "to and i a dont in know of we who an are at be can challenge changing consider developer dozens effectively face heard improve industry investments is it last learning lets limited midst more much next one orlando out overwhelming particularly position prioritizing rapidly skills so sometimes spoke stood studio subscribers tackle that the their themselves there theres thing time visual vslive wants was week what which while with working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+      "title": "Customize Visual Studio with our latest settings updates!",
+      "description": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and…",
+      "date": "2026-12-02",
+      "topics": [
+        "visual-studio-code",
+        "keyboard-shortcuts",
+        "customization"
+      ],
+      "description_html": "<p>With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and u…</p>",
+      "_words": "and the to a experience is it settings studio visual with 2026 all already available big biggest building can change colors consistent continued customization easier everyone excited find first fonts in insiders introduced its keyboard latest made more new next november now of on one rel share shortcuts since some that then try understand unified up update updates we were weve which within yet you your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

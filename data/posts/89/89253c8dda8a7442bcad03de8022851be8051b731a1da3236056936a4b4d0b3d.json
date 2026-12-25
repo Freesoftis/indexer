@@ -1,0 +1,61 @@
+{
+  "url": "https://thecloudlet.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/",
+      "title": "From MLIR Primitives to LLVM Commit Access",
+      "description": "Quick update first. I disappeared for over a month. Work was busy, I did some side programming, and I got my LLVM membership. I also went to Phu Quoc Island,…",
+      "date": "2026-12-12",
+      "topics": [
+        "open-source",
+        "using-ai"
+      ],
+      "description_html": "<p>Quick update first. I disappeared for over a month. Work was busy, I did some side programming, and I got my LLVM membership. I also went to Phu Quoc Island, Vietnam,…</p>",
+      "_words": "i to a and my but did first in llvm of some went with after also ambitious best busy chatted cs disappeared eager for friend get got have head interested into is island it learn list long membership month one open over phu picked programming quick quoc reason recently running side source specifically started students talk that the them they this topics training two update vietnam wanted was were work",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://thecloudlet.github.io/technical/refactor-with-ai/part-2-refactor/",
+      "title": "Pinning Both Ends: Letting AI Rewrite 15k Lines of Test Tooling",
+      "description": "Tool Y, an old test generator, shrank from about 15,000 lines to about 3,500 in 3.5 working days. Not one old golden file changed, except the ones the upstream…",
+      "date": "2026-10-23",
+      "topics": [
+        "ai-coding",
+        "testing"
+      ],
+      "description_html": "<p>Tool Y, an old test generator, shrank from about 15,000 lines to about 3,500 in 3.5 working days. Not one old golden file changed, except the ones the upstream specif…</p>",
+      "_words": "the tool is old 3 about byte end golden i in one was y 000 1 15 5 500 after ai ais an and as both changed check code data days ends engineers every except file files for from generator input itself let lines method middle not ones output parsed part personal pin problem read rewrite round same showed shrank specification test then to upstream were working wrong",
+      "_counts": {
+        "0": 14,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://thecloudlet.github.io/technical/refactor-with-ai/part-1-deletion/",
+      "title": "Deleting 19k Lines of Dead Compiler Code Without Trusting the LLM",
+      "description": "This is how I deleted ~19k lines of code in about a week. A month later: no reverts, no fix-up commits. Why deletion gets skipped Code accumulates, and nobody…",
+      "date": "2026-10-16",
+      "topics": [
+        "deletion"
+      ],
+      "description_html": "<p>This is how I deleted ~19k lines of code in about a week. A month later: no reverts, no fix-up commits.</p> <h2>Why deletion gets skipped</h2> <p>Code accumulates, and nobody removes…</p>",
+      "_words": "it a and code in nobody i no to 19k about accumulates advised alone as at cleanup commits count coupled deleted deletion di didnt disaster dont ended engineer eventually experience first fix for gets his how if is job later leave lines me month of previous reasons refactors removes reverted reverts rewarded saw second skipped someone spaghetti staff started the these this touch two up week where why work works",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "9": 1
+      }
+    }
+  ]
+}

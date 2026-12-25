@@ -1,0 +1,64 @@
+{
+  "url": "https://onyxmueller.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://onyxmueller.net/2026/07/05/counting-builds-with-git-tags/",
+      "title": "Counting Builds with Git Tags",
+      "description": "I’ve been writing here about leadership, technology, and mobile engineering for years, and somehow I’ve never written about my most popular open source project. It’s…",
+      "date": "2026-07-05",
+      "topics": [
+        "github-actions",
+        "git",
+        "github"
+      ],
+      "description_html": "<p>I’ve been writing here about leadership, technology, and mobile engineering for years, and somehow I’ve never written about my most popular open source project. It’s <a href=\"https://github.com/marketplace/actions/build-tag-number\">…</a></p>",
+      "_words": "mobile and github ive a about apps build for my the action an app as been built bundle career counts engineering gives go google have here higher is isnt its just leadership led most much n never number numbers of one only open organizations play popular previous problem project rejects rule run somehow source strict tag technology testflight than that up versioncode whose writing written years you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://onyxmueller.net/2026/05/31/unifi-ed/",
+      "title": "UniFi-ed",
+      "description": "My old router and I had a good run. It was the Google Nest Wifi lineup, the friendly mesh kit you set up quickly with an app. I liked it enough to put it in my…",
+      "date": "2026-05-31",
+      "topics": [
+        "routers",
+        "wifi"
+      ],
+      "description_html": "<p>My old router and I had a good run. It was the <a href=\"https://support.google.com/googlenest/answer/9583920?hl=en\">Google Nest Wifi</a> lineup, the friendly mesh kit you set up quickly with an app. I liked it enough to put it in my parent…</p>",
+      "_words": "the my and i it a to about for in mesh router you all an anyone app asked at bac brothers can could couple devices didnt drop enough find friendly garage good google had happening house is its kit liked lineup lost mysteries nest nicest no of old own parents point put quickly reason recommend reconnect run say set sisters started then thing think up was which who wifi with would years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://onyxmueller.net/2025/10/19/turning-a-chappelles-show-joke-into-a-real-app/",
+      "title": "Turning a Chappelle’s Show Joke Into a Real App (Thanks, AI)",
+      "description": "One of my favorite things about AI is how fast it collapses the gap between “wouldn’t that be funny” and “it’s live on the internet.” I’m a big Dave Chappelle fan.…",
+      "date": "2025-10-19",
+      "topics": [
+        "jokes",
+        "theatre"
+      ],
+      "description_html": "<p>One of my favorite things about AI is how fast it collapses the gap between “wouldn’t that be funny” and “it’s live on the internet.”</p> <p>I’m a big <a href=\"https://en.wikipedia.org/wiki/Dave_Chappelle\">Dave Chappelle</a> fan. An…</p>",
+      "_words": "the a of and chappelle fan it on one show version about added ai an award be between big bigger box build celebritys chappelles collapses dave digital even familiar fast favorite for from funny gag gap how hustled im internet is its ive live long moment my off orchestra playing portable riffs runs shows skits speech stage starts that theyre things to twist up wanted wouldnt wrap years",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://thomas-sanlis.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://thomas-sanlis.com/p/a-week-in-sofia",
+      "title": "A week in Bulgaria",
+      "description": "Hey 👋🏻 I just came back from a full week in Sofia, Bulgaria, and I wanted to share a bit of it with you before the holidays 😄 The reason for this trip is pretty…",
+      "date": "2026-12-16",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "<p>Hey 👋🏻</p> <p>I just came back from a full week in Sofia, Bulgaria, and I wanted to share a bit of it with you before the holidays 😄</p> <p>The reason for this trip is pretty simpl…</p>",
+      "_words": "i a the to this about and in is of trip was what you also back before bit blog bulgaria came come discuss elitza exactly for from full goal has hey holidays hoped invited it its just later lead love me meetup my needed organizing post pretty reason residencies residency resident residents second select share simple sofia some stuff tell that there uneed wanted we week when who will with would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://thomas-sanlis.com/p/sword-of-damocles",
+      "title": "The Sword hanging over every founder",
+      "description": "There's a sword of Damocles hanging over every tech founder, and it's called AI ⚔️ We're like mice caught in a trap, struggling for the sake of it while we wait for…",
+      "date": "2026-11-26",
+      "topics": [
+        "ai-risks",
+        "saas"
+      ],
+      "description_html": "<p>There's a sword of Damocles hanging over every tech founder, and it's called AI ⚔️</p> <p>We're like mice caught in a trap, struggling for the sake of it while we wait for t…</p>",
+      "_words": "the of for is saas a and at dead it its us while ai be believe but called callout can caught damocles days discourse dont end error every everything everywhere extr feel founder hanging i in inevitable least like makes mice might moves much not over overwhelmed pretty right sake some sometimes speed struggling sword tech thats theres these this trap true type usual wait we were which yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://thomas-sanlis.com/p/focus-is-becoming-a-superpower",
+      "title": "Focus as a superpower.",
+      "description": "Hey 👋🏻 This morning, during my 10 minutes of doing nothing (yes, I'm still doing it ), I realized something a bit embarrassing: during those 10 minutes, I kept…",
+      "date": "2026-11-20",
+      "topics": [
+        "stress",
+        "side-projects"
+      ],
+      "description_html": "<p>Hey 👋🏻</p> <p>This morning, during my 10 minutes of doing nothing (yes, <a href=\"https://thomas-sanlis.com/p/fight-brainrot-in-10-minutes-a-day\">I'm still doing it</a>), I realized something a bit embarrassing: during those 10 minutes, I kept thinkin…</p>",
+      "_words": "a of and app my 10 doing during i ive many minutes on the this to about alone an balcony be bit clone different embarrassing for got growing hey honest im it kept klibon lot macos manage month morning mostly multiplaye myself native nothing nutrition projects raspberries realized residency something started still strawberries them things thinking those todo top uneed writizzy yes",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

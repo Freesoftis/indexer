@@ -1,0 +1,57 @@
+{
+  "url": "https://www.theviennasecession.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.theviennasecession.com/die-quelle-a-sourcebook-of-vienna-secession-design/",
+      "title": "Die Quelle: A Sourcebook of Vienna Secession Design",
+      "description": "Carl Otto Czeschka- Die Quelle Max Benirschke- Die Quelle Published in Vienna at the beginning of the twentieth century, Die Quelle ( The Source ) is one of the most…",
+      "date": "2026-08-31",
+      "topics": [
+        "art"
+      ],
+      "description_html": "<a href=\"https://www.theviennasecession.com/wp-content/uploads/2016/01/H0132-L216493851.jpg\"></a><p>Carl Otto Czeschka- Die Quelle</p> <a href=\"https://www.theviennasecession.com/wp-content/uploads/2016/01/470-21.jpg\"></a><p>Max Benirschke- Die Quelle</p> <p>Published in Vienna at the beginning of the twentieth century, <em>Die Quelle</em> (<em>The Source</em>) is one of the most si…</p>",
+      "_words": "the of die and quelle a benirschke carl collection czeschka in max otto vienna an as at beginning brought century conceived decorative design designs graphic history illustrations important is koloman landmark more moser most one ornamental portfolios publication published quell secession significant source than three together twentieth volume work",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.theviennasecession.com/ver-sacrum-postcards-and-the-emergence-of-modern-graphic-design/",
+      "title": "Ver Sacrum Postcards and the Emergence of Modern Graphic Design",
+      "description": "The Vienna Secession postcards produced for the 1898 exhibition represented a new and progressive form of advertising. Unlike traditional picture postcards, which…",
+      "date": "2026-06-17",
+      "topics": [
+        "cardmaking"
+      ],
+      "description_html": "<p>The Vienna Secession postcards produced for the 1898 exhibition represented a new and progressive form of advertising. Unlike traditional picture postcards, which typ…</p>",
+      "_words": "a of the and postcards produced for secession vienna 1898 advertising ambitions attractions avant cards doing embodied exhibition featured form garde graphic ideas image in innovative integration into mass new object picture picturesque progressive represented so symbolism their these they thirteen through total tourist traditional transformed typically typography unlike vehicle views were which",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.theviennasecession.com/the-balls-and-redoutes-of-fin-de-siecle-vienna/",
+      "title": "The Balls and Redoutes of fin de siècle Vienna",
+      "description": "At the turn of the 20th century, Vienna stood as Europe’s unchallenged capital of grand social fêtes—especially its legendary balls and redoutes (Masked Balls).…",
+      "date": "2025-07-10",
+      "topics": [],
+      "description_html": "<p>At the turn of the 20th century, Vienna stood as Europe’s unchallenged capital of grand social fêtes—especially its legendary balls and redoutes (Masked Balls). These…</p>",
+      "_words": "the and balls in of social vienna 20th actively advertising alliances artistic artists as aspirations associated at building capital century citys cultural designing especially europes evenings fetes from gatherings grand hosting its keepsakes lavish legendary masked mat more museum participated political redoutes reflected revolutions secession stood than their them these they to turn unchallenged were werkstatte wiener with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    }
+  ]
+}

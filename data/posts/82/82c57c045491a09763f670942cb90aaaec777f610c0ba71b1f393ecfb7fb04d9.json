@@ -1,0 +1,59 @@
+{
+  "url": "https://newsletter.eng-leadership.com/feed",
+  "posts": [
+    {
+      "link": "https://newsletter.eng-leadership.com/p/how-to-become-a-credible-engineer",
+      "title": "How to Become a Credible Engineer",
+      "description": "This newsletter is sponsored by Cognition . Set AI token limits by efficiency, not blanket rules Cognition’s report shows how to set token limits based on productive…",
+      "date": "2026-12-19",
+      "topics": [
+        "engineering-teams",
+        "engineering-careers",
+        "ai-business"
+      ],
+      "description_html": "<a href=\"https://substackcdn.com/image/fetch/$s_!JfIi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e9edb41-b197-4be9-94bf-2645bed51a0a_1600x755.jpeg\"></a><p>This newsletter is sponsored by <strong><a href=\"https://devin.ai/paid/ai-efficiency-report?utm_source=engineering_leadership&amp;utm_medium=paid_email&amp;utm_campaign=ai_efficiency_report&amp;utm_content=newsletter_ai_efficiency&amp;utm_term=dec_2026-12-19&amp;1\">Cognition</a></strong>.</p><p><strong>Set AI token limits by efficiency, not blanket rules</strong></p><p><a href=\"https://devin.ai/paid/ai-efficiency-report?utm_source=engineering_leadership&amp;utm_medium=paid_email&amp;utm_campaign=ai_efficiency_report&amp;utm_content=newsletter_ai_efficiency&amp;utm_term=dec_2026-12-19&amp;2\">Cognition’s report</a> shows how to set token limits based on productive eng…</p>",
+      "_words": "to how a and by cognition devin get limits newsletter report set this token 30 80 ai automatically back based before blanket cap coach cognitions dollar efficiency engineer engineering expensive flags for from hours is lets merged modes nearly not on one per productive prompts prs raised rules runs see session shows sponsored sponsoring tasks thanks the their tod unrelated usage vague week went while",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://newsletter.eng-leadership.com/p/the-identity-shift-you-need-to-make",
+      "title": "The identity shift you need to make as a software engineer",
+      "description": "This newsletter is sponsored by Teleport . Unify access to all your infrastructure Speed that makes you more secure: one login for every server, cluster, and…",
+      "date": "2026-12-14",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<a href=\"https://substackcdn.com/image/fetch/$s_!G1V6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffce6b55d-7a5c-475c-8884-41008689527e_1600x852.jpeg\"></a><p>This newsletter is sponsored by <strong><a href=\"https://fandf.co/4ln8fq6?1\">Teleport</a></strong>.</p><p><strong>Unify access to all your infrastructure</strong></p><p>Speed that makes you more secure: one login for every server, cluster, and database, f…</p>",
+      "_words": "and in one every for get is teleport the to way you a access all also audit both builds by cluster database developers easiest fully governed hosted inbound infrastructure juggling keys kubeconfigs login makes managed minutes more newsletter no nobody of or platform ports ready rules running secure self server set sides speed sponsored stop team teams telepo that this trail unify vpns watch when with workaround your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://newsletter.eng-leadership.com/p/how-to-become-an-engineering-multiplier-b15",
+      "title": "How to Become an Engineering Multiplier",
+      "description": "This newsletter is sponsored by Cerbos . The Authorization Maturity Model, free eBook “Who can access what, and who gave which AI agent access to which system?” It…",
+      "date": "2026-12-10",
+      "topics": [
+        "ai-agents",
+        "engineering-careers",
+        "ai-security"
+      ],
+      "description_html": "<a href=\"https://substackcdn.com/image/fetch/$s_!qcil!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53933818-a973-40ee-bd10-84f8f900efca_1600x955.jpeg\"></a><p>This newsletter is sponsored by <strong><a href=\"https://solutions.cerbos.dev/authorization-maturity-model-a-cisos-benchmark?utm_campaign=eng_leadership_dec9_2026&amp;utm_source=newsletter&amp;utm_medium=email&amp;utm_content=&amp;utm_term=&amp;1\">Cerbos</a></strong>.</p><p><strong>The Authorization Maturity Model, free eBook</strong></p><p>“Who can access what, and who gave which AI agent access to which system?”</p><p>It can co…</p>",
+      "_words": "it the and access agent an by can ebook in is most this which who 56 a across acted added agents ai alex answer any at auditor authorization be cant cerbos checks come companies customers engineers every for free from gave harder incident later logs make maturity model newsletter not o or page permission person piece review security service show sponsored spread system that time to together what",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://theturingmachine.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://theturingmachine.net/the-proof-nobody-can-read",
+      "title": "The Proof Nobody Can Read",
+      "description": "\" The product of mathematics is clarity and understanding. Not theorems, by themselves. \" — William Thurston, On Proof and Progress in Mathematics , 1994 November…",
+      "date": "2026-12-11",
+      "topics": [
+        "math",
+        "riemann-hypothesis",
+        "math-proofs"
+      ],
+      "description_html": "<blockquote> <p>\"<em>The product of mathematics is clarity and understanding. Not theorems, by themselves.</em>\"</p> <p>— William Thurston, <em>On Proof and Progress in Mathematics</em>, 1994</p> </blockquote> <p>November 20, 20…</p>",
+      "_words": "a the of is proof and i it mathematics not note on 17 1994 20 2026 after alpoge anthropic appears archive at believe by clarity claude days discovered four happens have hypothesis in levent line long mathematician million november one page product progress refers riemann silence something themselves theorems those thurston to understanding unexpected was website when william with working",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://theturingmachine.net/everybody-wants-to-be-a-dev",
+      "title": "Everybody Wants to Be a Dev!",
+      "description": "For a while now, an idea has been gaining traction: with artificial intelligence, anyone can build an app without knowing how to code. The promise is incredibly…",
+      "date": "2026-07-19",
+      "topics": [
+        "devops",
+        "software-industry",
+        "software-developers"
+      ],
+      "description_html": "<p>For a while now, an idea has been gaining traction: with artificial intelligence, anyone can build an app without knowing how to code. The promise is incredibly seduc…</p>",
+      "_words": "an and a idea to can code new that the with anyone app artificial been between bolt build coincidence dev developers every evolution few for gaining gap gave generate has hold how incredibly instantly intelligence into is its just knowing like lovable make narrows no now others product promise prompts quickly rise seductive services so software technological tends this took traction turn v0 vision we while without",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://theturingmachine.net/generative-ai-and-non-determinism",
+      "title": "Generative AI and Non-Determinism",
+      "description": "“ The limits of my language are the limits of my world. ” – Ludwig Wittgenstein We often hear that generative AI is non-deterministic because it responds differently…",
+      "date": "2026-03-30",
+      "topics": [
+        "determinism",
+        "ai"
+      ],
+      "description_html": "<blockquote> <p>“<em>The limits of my language are the limits of my world.</em>”</p> <p>– Ludwig Wittgenstein</p> </blockquote> <p>We often hear that generative <strong>AI is non-deterministic</strong> because it responds differently ea…</p>",
+      "_words": "is non the because it of what and are determinism in limits my to a ai an behind both contexts control creative det deterministic differently each eludes essential fascinating generative hear language lies llm ludwig often our precision predictability problematic processing prompt quality really responds same sense so that this time understand we where wittgenstein world",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

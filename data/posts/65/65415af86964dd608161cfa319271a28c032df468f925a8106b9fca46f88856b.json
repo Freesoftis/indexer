@@ -1,0 +1,60 @@
+{
+  "url": "https://not-a-tech-bro.ghost.io/rss/",
+  "posts": [
+    {
+      "link": "https://not-a-tech-bro.ghost.io/tmtg-merger-with-tae-approved/",
+      "title": "TMTG merger with TAE approved",
+      "description": "Last week I predicted that TAE Technologies shareholders would vote against the company's planned merger with the Trump Media and Technology Group. (You can read my…",
+      "date": "2026-12-15",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Last week I <a href=\"https://not-a-tech-bro.ghost.io/the-tmtg-tae-merger/\">predicted</a> that TAE Technologies shareholders would vote against the company's planned merger with the Trump Media and Technology Group. (You can read my e…</p>",
+      "_words": "the of shareholders and here i 5 favor in merger tae to voted 1 98 a according against as both can companies companys did dont earlier from group id know last like link majority media meet my other pdf planned posts predicted press read release structure t technologies technology that tmtg tmtgs trump vote was week well with would wrong yesterday you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://not-a-tech-bro.ghost.io/the-tmtg-tae-merger/",
+      "title": "The TMTG/TAE merger",
+      "description": "I have written a couple of times about a weird financial deal: Trump Media and Technology Group (TMTG), the parent company of the Truth Social website, has proposed…",
+      "date": "2026-12-07",
+      "topics": [
+        "tech-industry"
+      ],
+      "description_html": "<p>I have written a <a href=\"https://not-a-tech-bro.ghost.io/truth-social-gets-into-the-fusion-energy-business/\">couple</a> of <a href=\"https://not-a-tech-bro.ghost.io/tmtg-again/\">times</a> about a weird financial deal: <a href=\"https://tmtgcorp.com/?ref=not-a-tech-bro.ghost.io\">Trump Media and Technology Group</a> (TMTG), the parent company of the Truth Social website, has proposed t…</p>",
+      "_words": "a to company that and of the tmtg website about advance anything ba because build business commercial couple deal desperately earlier enough financial fusion group has have hopes i into it itself make manufacturing media merge my nuclear other parent posts profitable proposed reactors science social someday speculated such systems tae technologies technology than times trump truth turn wanted was weird when with written",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://not-a-tech-bro.ghost.io/jensen/",
+      "title": "Jensen",
+      "description": "Plenty of electrons have already been spilled on this topic, but I want to weigh in on what I think is a likely scenario that I haven't seen described elsewhere.…",
+      "date": "2026-11-24",
+      "topics": [
+        "jensen-huang",
+        "nvidia"
+      ],
+      "description_html": "<p>Plenty of electrons have already been spilled on this topic, but I want to weigh in on what I think is a likely scenario that I haven't seen described elsewhere.</p><p>Recap…</p>",
+      "_words": "a of i was chinese huang in nvidia on she that the to already also an and as at be been bought but ceo claimed customer described electrons elsewhere executive for founder further government have havent is jensen large last le likely lots megaspeed national no plenty recapping relation relationship reported reporting romantic scenario seen spilled spy think this top topic two want weeks weigh what with working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

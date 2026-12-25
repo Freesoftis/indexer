@@ -1,0 +1,59 @@
+{
+  "url": "https://hackaday.com/feed/",
+  "posts": [
+    {
+      "link": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+      "title": "Neural Net Gives Plotter Personalized Penmanship",
+      "description": "Tired of having to move a pen with his hand like it’s still the 20th century, [Daniel Yordanov], decided to build a robot named Dactus to do it for him, and…",
+      "date": "2026-12-19",
+      "topics": [
+        "pens-and-pencils",
+        "drawing-tools",
+        "ocr"
+      ],
+      "description_html": "<p>Tired of having to move a pen with his hand like it’s still the 20th century, [Daniel Yordanov], decided to build a robot named <a href=\"https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting\">Dactus to do it for him, and perfectly…</a></p>",
+      "_words": "a the to its build daniel handwriting his is like pen plotter 20th an and boot but by cartesian century dactus decided do esp32 exactly executed fairly font for hand having here him isnt it just looks move named net neural not of on out perfectly physical real replicate revolutionary robot run s sauce scribbling secret side simple software still that tired trained using well with yordanov",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "title": "Your First Animatronics",
+      "description": "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains. There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]’s…",
+      "date": "2026-12-19",
+      "topics": [
+        "robotics"
+      ],
+      "description_html": "<p>People like to anthropomorphize, it’s hard-wired pretty deep down in our brains. There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]’s <a href=\"https://cyber-omelette.com/posts/building-robotic-jeff-probst.html\">Je…</a></p>",
+      "_words": "a to and talking the up we an animatronic animatronics anthropomorphize arduino ascribe ben better blood brains but by can covered deep desert down eagan else expectations front further hard head if in is island itll its jeffbot just lets like motors much not of on our out people pretty projects propped robots s servo set shitty someone speaker stranded style success than theres think this turn two uncanny volleyball well which wired with won you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+      "title": "Making an Electron Source for your DIY Electron Microscope",
+      "description": "Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted…",
+      "date": "2026-12-19",
+      "topics": [
+        "fusion-and-plasma",
+        "electronics"
+      ],
+      "description_html": "<p>Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted wi…</p>",
+      "_words": "a the electron and as electrons for is microscope of requiring source to vacuum achieve after an building chris controll controllable definitely details device devil diy doble first fundamentally gear have here his in interacted just levels like managed money part power pump requisite sample sensor simple specialty spending tackle they through turbomolecular well with",
+      "_counts": {
+        "0": 7,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://verne.sh/rss.xml",
+  "posts": [
+    {
+      "link": "https://verne.sh/2x-rig/",
+      "title": "2X Rig",
+      "description": "A V16 built from two banks of eight GPUs.…",
+      "date": "2026-12-15",
+      "topics": [
+        "gpu",
+        "pc-hardware"
+      ],
+      "description_html": "A V16 built from two banks of eight GPUs. Ta…",
+      "_words": "a of the and apart banks budget built card change eight four from gpus model one pcie power switches take to trace two v16",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://verne.sh/panopticon/",
+      "title": "I put my Linux desktop in orbit",
+      "description": "I built a Wayland compositor and a Rust renderer…",
+      "date": "2026-12-15",
+      "topics": [
+        "linux",
+        "rendering"
+      ],
+      "description_html": "I built a Wayland compositor and a Rust renderer th…",
+      "_words": "a the 6000s all alone and built compositor footstool four frame has i million on pro puts renderer rtx rust same that to triangles wayland work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://verne.sh/8x-rtx-pro-6000-rig/",
+      "title": "An eight-GPU rig, planned in a browser tab",
+      "description": "An interactive 3D plan of an open-frame 8x RTX PRO 6000 rig: 1.47 million…",
+      "date": "2026-12-07",
+      "topics": [
+        "gpu"
+      ],
+      "description_html": "An interactive 3D plan of an open-frame 8x RTX PRO 6000 rig: 1.47 million triangles…",
+      "_words": "of a an the 1 20 3d 47 6000 8x and bill by cables cad computed congestion does frame from gravity interactive list materials million model negotiated not open pcie plan pro prove rig routed rtx scene triangles vendor what with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

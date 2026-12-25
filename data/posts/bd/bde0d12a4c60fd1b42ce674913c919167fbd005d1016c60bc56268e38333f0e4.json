@@ -1,0 +1,58 @@
+{
+  "url": "https://frantic.im/feed.xml",
+  "posts": [
+    {
+      "link": "https://frantic.im/abstractions",
+      "title": "Abolish Abstractions",
+      "description": "Rewriting your app in Rust doesn’t magically make it fast. Try removing abstractions instead. I have a side project. It grew organically over the years, but there…",
+      "date": "2026-12-19",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <p>Rewriting your app in Rust doesn’t magically make it fast. Try removing abstractions instead.</p> <p>I have a side project. It grew organically over the years, but there was…</p>",
+      "_words": "a the it that but events from i in was abstracted abstractions actually always and annoying app applies are beginning billions can case change data doesnt edge except fast framework function grew have immutable important indexer instead live magically make mostly my of one organically over part produces project public pulls rare really removing rewriting rust side some source state systems there they try used where years your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://frantic.im/git",
+      "title": "Source Control From Hell",
+      "description": "My first office job was at an enterprise that built software for a big telecom: a massive Delphi help desk application on Windows. Let me tell you about how we…",
+      "date": "2026-11-27",
+      "topics": [
+        "software"
+      ],
+      "description_html": " <p>My first office job was at an enterprise that built software for a big telecom: a massive Delphi help desk application on Windows.</p> <p>Let me tell you about how we manage…</p>",
+      "_words": "a the windows you app at first folder in on shared ticket your about also an and application big build built changes code control create delphi desk download enterprise for from help hosted how internal it job let locally locked managed massive me my new office process room run server should software source task telecom tell test that then thing time to tracker trusted upload was we",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://frantic.im/mcp",
+      "title": "I Changed My Opinion On MCP",
+      "description": "I remember how it started. Late 2024, rumors of a hot new standard for exposing services to LLM models. What a stupid idea, I thought. OpenAPI (aka Swagger) is…",
+      "date": "2026-11-22",
+      "topics": [
+        "mcp",
+        "openapi"
+      ],
+      "description_html": " <p>I remember how it started. Late 2024, rumors of a hot new standard for exposing services to LLM models. What a stupid idea, I thought. OpenAPI (aka Swagger) is alread…</p>",
+      "_words": "a the and i of an how just mcp new standard started we 2024 actually ai aka already approach attention became big but chatgpt client companies enterprise exposing fine first for give have ho hot http hype idea invent is it its know late llm made model models on openapi pay quickly remember rethink rumors services side stupid swagger temporarily then they thing thought to understood value what why working",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

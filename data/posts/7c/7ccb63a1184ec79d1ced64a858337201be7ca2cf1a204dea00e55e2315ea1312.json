@@ -1,0 +1,56 @@
+{
+  "url": "https://forwardscattering.org/rss",
+  "posts": [
+    {
+      "link": "http://www.forwardscattering.org/post/77",
+      "title": "Showing Git changes in Visual Studio with a CMake solution.",
+      "description": "I finally figured out (with the help of Claude) how to get visual indicators of source control changes in Visual Studio, for a CMake project that does an out-of-tree…",
+      "date": "2026-11-19",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>I finally figured out (with the help of Claude) how to get visual indicators of source control changes in Visual Studio, for a CMake project that does an out-of-tree…</p>",
+      "_words": "the in of is a and change indicators out that this to visual you active also an bar build can changes characteristically claude cmake completely control course documentation does dummy figured finally for get have help here how i it left like look margin markers microsoft multiple need pro project regard repos repositories right scroll see showing source studio tree trick useless uses vs with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://www.forwardscattering.org/post/76",
+      "title": "Using a a single linearly interpolated sample to evaluate a weighted sum of two texels",
+      "description": "f(floor(x)) |-- f(x) f(floor(x)+1) | \\--*---| | | ---------------------------------------- floor(x) ^ floor(x) + 1 | x Bilinear sampling at point x in gives…",
+      "date": "2026-08-13",
+      "topics": [],
+      "description_html": "<pre>          f(floor(x))\n           |--   f(x)  f(floor(x)+1)\n           |   \\--*---|\n           |          |\n----------------------------------------\n         floor(x) ^  floor(x) + 1\n                  |\n                  x\n\n\nBilinear sampling at point x in gives\n\nf_bilinea…</pre>",
+      "_words": "x f floor 1 bilinear alpha 0 a b c 0+ at consider e evaluate for g gives in point sampling some suppose to v want we where",
+      "_counts": {
+        "0": 29,
+        "1": 15,
+        "3": 9,
+        "4": 4,
+        "5": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://www.forwardscattering.org/post/75",
+      "title": "Intuitive Quantum Electrodynamics",
+      "description": "New essay:…",
+      "date": "2026-07-04",
+      "topics": [
+        "quantum",
+        "physics"
+      ],
+      "description_html": "New essay: <a href=\"http://www.forwardscattering.org/page/Intuitive%20Quantum%20Electrodynamics\">Int…</a>",
+      "_words": "electrodynamics essay intuitive new quantum",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

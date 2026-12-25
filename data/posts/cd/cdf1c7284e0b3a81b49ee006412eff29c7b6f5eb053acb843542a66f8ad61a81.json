@@ -1,0 +1,66 @@
+{
+  "url": "https://pablo.fail/rss",
+  "posts": [
+    {
+      "link": "https://pablo.fail/note-xxxiii-what-the-hell-is-sysinternals-anyway",
+      "title": "Note XXXIII: What the hell is Sysinternals, anyway?",
+      "description": "Spend enough time fixing Windows machines and someone eventually says \"grab it from Sysinternals\". Then the confusion starts. There's a zip with everything, a…",
+      "date": "2026-12-19",
+      "topics": [
+        "executables",
+        "tools",
+        "reverse-engineering"
+      ],
+      "description_html": " <p>Spend enough time fixing Windows machines and someone eventually says \"grab it from Sysinternals\". Then the confusion starts. There's a zip with everything, a Microso…</p>",
+      "_words": "a it and with everything is microsoft of or sysinternals was all app assembled collection come confusion different download each enough eventually executables files fixing for free from grab in just less like list looks machines more most names over raw says separate slightly someone spend starts store thats the then theres thirty three time tool tools two utilitie website what windows years zip",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://pablo.fail/windows-god-mode",
+      "title": "QT #8: Windows God Mode, the Control Panel in one folder",
+      "description": "\"God Mode\" is the nickname people gave to a Windows folder trick that goes back to the Vista and Windows 7 days and still works on Windows 11. Create a folder, give…",
+      "date": "2026-12-19",
+      "topics": [
+        "windows"
+      ],
+      "description_html": " <p>\"God Mode\" is the nickname people gave to a Windows folder trick that goes back to the Vista and Windows 7 days and still works on Windows 11. Create a folder, give i…</p>",
+      "_words": "the and folder to a windows in it new one 11 465e 7 825c 8e54 99712043e01c admin all back click control create days desktop ed7ba470 gave give god godmode goes icon into is list long making mode name nickname of on panel part people pick rename right same searchable settings specific still switches system that then this tools trick turns vista window works",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://pablo.fail/steam-collections-json",
+      "title": "QT #7: Sorting a big Steam library by editing one JSON file",
+      "description": "My Steam library had turned into a mess. Finding a specific game meant scrolling for a while or remembering the exact name to type, and the collections I had were…",
+      "date": "2026-12-19",
+      "topics": [
+        "collecting",
+        "steam",
+        "json"
+      ],
+      "description_html": " <p>My Steam library had turned into a mess. Finding a specific game meant scrolling for a while or remembering the exact name to type, and the collections I had were hal…</p>",
+      "_words": "the a collections in steam and client for had i it keeps library sometimes where anything at by depressurizer done editing exact faster fil file find finding fixed game gram half hand inside into json least live me meant mess my name or plain remembering scrolling size specific straight than them this through to turned type was were what while with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://nicolalosito.it/feed/atom/",
+  "posts": [
+    {
+      "link": "https://nicolalosito.it/2026/12/15/the-macmini-ports-evolution/",
+      "title": "the MacMini ports evolution",
+      "description": "After 21 years of Apple’s computers usage I must say that the products I enjoy the most are the MacBook Air and the MacMini. While they seem poor options they never…",
+      "date": "2026-12-15",
+      "topics": [
+        "mac",
+        "macbooks"
+      ],
+      "description_html": " <p>After 21 years of Apple’s computers usage I must say that the products I enjoy the most are the MacBook Air and the MacMini. While they seem poor options they never f…</p>",
+      "_words": "the and i of their in is macmini they years 16gb 2 2011 21 3 750gb after air always an apples are bonus but choices clever collected computers core design drives during enjoy extra factor fail form give has have hdd hybris it library limitation macbook main model most must my needs never options owners poor products ram satisfy say seem ssd stored take tenures that them to two usage while with within",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://nicolalosito.it/2026/11/29/suggested-reads-for-november-29-2026/",
+      "title": "SUGGESTED READS FOR NOVEMBER 29, 2026",
+      "description": "We are all Product Engineers now The end of reading is here – a very long article, on reading habits Not everything I’ve ever…",
+      "date": "2026-11-29",
+      "topics": [],
+      "description_html": " <ul> <li><a href=\"https://seldo.com/posts/we-are-all-product-engineers-now/\">We are all Product Engineers now</a></li> <li><a href=\"https://archive.is/20260919171824/https://www.theatlantic.com/magazine/2026/08/reading-crisis-postliterate-age/687618/\">The end of reading is here</a> – a very long article, on reading habits</li> <li><a href=\"https://blog.jimgrey.net/2026/08/14/not-everything-ive-ever-published-online-needs-to-last/\">Not everything I’ve ever…</a></li></ul>",
+      "_words": "the of on reading software to a about ai all are article being buttons ciro develop down end engineers esposito ever everything for friend habits here im is ive last long my nay needs network newborn not now one online only or ourselves per person product published road share talks tired trend uno use very we with yay",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://nicolalosito.it/2026/11/22/suggested-reads-for-november-22-2026/",
+      "title": "SUGGESTED READS FOR NOVEMBER 22, 2026",
+      "description": "What It Would Take to Dismantle the Most Powerful Companies in the World – bypassing the NYT paywall Second complete map of a fruit fly brain completed A/I Chiude…",
+      "date": "2026-11-22",
+      "topics": [],
+      "description_html": " <ul> <li><a href=\"https://archive.is/Coyil\">What It Would Take to Dismantle the Most Powerful Companies in the World</a> – bypassing the NYT paywall</li> <li><a href=\"https://arstechnica.com/science/2026/09/brain-of-a-male-fly-completely-mapped-joins-earlier-map-of-a-female-brain/\">Second complete map of a fruit fly brain completed</a></li> <li><a href=\"https://keepitfree.ai/it/announcements/a/i-chiude-restare-umani/\">A/I Chiude Res…</a></li></ul>",
+      "_words": "a the to for you i if it read ai be brain built bypassing chiude companies complete completed consulting deeply dismantle dont every everything feel fly free fruit generated have horrible in internet keep map modernizing most must nyt of out paywall people please posters powerful psycologist ratex restare saying second somewhere take tex there translator typst umani use waiting want went what while why will wor world would your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

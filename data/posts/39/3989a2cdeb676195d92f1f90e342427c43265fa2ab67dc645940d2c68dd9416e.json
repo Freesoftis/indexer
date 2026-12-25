@@ -1,0 +1,62 @@
+{
+  "url": "https://dima.zhlobo.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://dima.zhlobo.net/entropy/10/",
+      "title": "Increasing Entropy #10",
+      "description": "Discoveries of the week, recovering torn documents, privacy in the AI era, AI factories, and a few thoughts on random topics. I saw an interesting video about…",
+      "date": "2026-12-18",
+      "topics": [
+        "entropy"
+      ],
+      "description_html": "<p><em>Discoveries of the week, recovering torn documents, privacy in the AI era, AI factories, and a few thoughts on random topics.</em></p> <p>I saw an <a href=\"https://x.com/WatcherGuru/status/2132960939938894127\">interesting video</a> about restori…</p>",
+      "_words": "a documents and i of the 3 6 ai astra dont gpt torn video with about an apart by could discoveries effort entropy era factories few for from hand have heres high in increasing instruction interesting issues last on out photo pieces please printed privacy random reconstruct recovering restoring saw search shredded shredder simple so th them thoughts to topics tore two week went you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://dima.zhlobo.net/entropy/9/",
+      "title": "Increasing Entropy #9",
+      "description": "Discoveries of the week, AI memory systems, freeing models, and a few thoughts on random topics. The bitter lesson for agent memory , a very good article about…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-agents",
+        "event-driven-architecture",
+        "using-ai"
+      ],
+      "description_html": "<p><em>Discoveries of the week, AI memory systems, freeing models, and a few thoughts on random topics.</em></p> <p><a href=\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\">The bitter lesson for agent memory</a>, a very good article about memory…</p>",
+      "_words": "for memory a agent the ai and bitter event lesson logs of systems to about achieves all an article be benchmarks curious diagram discoveries example few freeing from generate good human im in information intelligence it its kind letting major meta models on or own query random reaction scales sen some sota still thoughts topics users valuable very week whether with would",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://dima.zhlobo.net/entropy/8/",
+      "title": "Increasing Entropy #8",
+      "description": "Discoveries of the week, AI-native teams, software factories, the Bitter Lesson for agent harnesses, and a few thoughts on random topics. How to Become AI-Native? We…",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p><em>Discoveries of the week, AI-native teams, software factories, the Bitter Lesson for agent harnesses, and a few thoughts on random topics.</em></p> <h2>How to Become AI-Native?</h2> <p>We…</p>",
+      "_words": "the ai a and of code different how native software teams to agent agents an become bitter bottleneck calm causes completely developers development discoveries discuss engine experiences explains factories few first for generated harnesses have incremental lesson might moritz offers often on outcomes path quality random refactoring review same this thoughts topics volume we week why wilke with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.funkysi1701.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.funkysi1701.com/posts/2026/climate-change/",
+      "title": "What I am doing about climate change",
+      "description": "It has been a hot summer, with quite a few heatwaves pushing past 30°C. I am not an environmental campaigner, but the weather is increasingly making me think we need…",
+      "date": "2026-11-15",
+      "topics": [
+        "climate-change",
+        "disasters"
+      ],
+      "description_html": "<p>It has been a hot summer, with quite a few heatwaves pushing past 30°C. I am not an environmental campaigner, but the weather is increasingly making me think we need…</p>",
+      "_words": "i the is a who and better in it me with 30 about already am an bank been being briefing but c called campaigner care churches community company covers emergency energy environmental far few film for has have heatwaves hot increasingly issues levers making my national need not of our parliament past planet post pushing quite represents screened summer supplies take than that there think this to venues we weather work",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.funkysi1701.com/posts/2026/signal-diff-cli/",
+      "title": "Signal Diff CLI for coding agents",
+      "description": "This post is about the signaldiff CLI: how to install it, run a local sitemap crawl, and hand that to Cursor, Copilot, or Claude Code so the agent can spot SEO and…",
+      "date": "2026-09-23",
+      "topics": [
+        "web-crawlers"
+      ],
+      "description_html": "<p>This post is about the <code>signaldiff</code> CLI: how to install it, run a local sitemap crawl, and hand that to Cursor, Copilot, or Claude Code so the agent can spot SEO and cr…</p>",
+      "_words": "a and the crawl it can is on run seo sitemap so that to about agent already baseline behind changed checks claude cli code command compare copilot cursor dashboard deploy descriptions diff fetches hand health how i in install issues local meta more often opening or page post previous product redirects responses see signal signaldiff slow spot t this titles urls use what with without you",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.funkysi1701.com/posts/2026/gitops-with-flux-on-my-k3s-cluster/",
+      "title": "GitOps with Flux on my k3s cluster",
+      "description": "I already knew how to put things on a Kubernetes cluster. Helm packages the YAML. kubectl apply makes it exist. cert-manager mints the certificates. What I did not…",
+      "date": "2026-08-18",
+      "topics": [
+        "compute-clusters",
+        "kubernetes",
+        "git"
+      ],
+      "description_html": "<p>I already knew how to put things <em>on</em> a Kubernetes cluster. <a href=\"https://www.funkysi1701.com/posts/2025/deploying-hugo-with-helm/\">Helm</a> packages the YAML. <a href=\"https://www.funkysi1701.com/posts/2025/learning-kubernetes/\"><code>kubectl apply</code></a> makes it exist. <a href=\"https://www.funkysi1701.com/posts/2025/kubernetes-and-letsencrypt/\">cert-manager</a> mints the certificates. What I did not ha…</p>",
+      "_words": "cluster i the in that to a answer gitops have on state what already an and apply at back boring c cert certificates continuously controller desired did exist for forgotten from git happens having helm homelab how is it keeping knew kubectl kubernetes laptop least live makes manager means mints my next not packages platform practice put ran reconcile simon things was week when which yaml",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

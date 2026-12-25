@@ -1,0 +1,54 @@
+{
+  "url": "https://lonely-star.bearblog.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://lonely-star.bearblog.dev/paper-moon-masterpost/",
+      "title": "Paper Moon Masterpost",
+      "description": "Shortly after Hearts Aglow ended, WW began another campaign…",
+      "date": "2026-12-19",
+      "topics": [
+        "wargames"
+      ],
+      "description_html": "<p>Shortly after Hearts Aglow ended, WW began another campaign…</p>",
+      "_words": "2026 december play session 1 12 19 2 after aglow another are began called campaign ended hearts i in moon paper reports shortly the these which ww",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://lonely-star.bearblog.dev/low-conquers-high-retrospective/",
+      "title": "Low Conquers High Retrospective",
+      "description": "Low Conquers High ( rules here ) followed a structure where each day in real life represented half a season (~6 weeks) in-game. Thus, 8 turns made a year, and we…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <p>Low Conquers High (<a href=\"https://lonely-star.bearblog.dev/low-conquers-high-a-megagame/\">rules here</a>) followed a structure where each day in real life represented half a season (~6 weeks) in-game. Thus, 8 turns made a year, and we began…</p>",
+      "_words": "and a in of 8 each factions here the their we were with year 2 25 6 access all also began can characters coast confederacy conquers crow day followed game had half high iocari kingdoms late later life long low made most npc on parenthesis player players provinces real represented rules season sheets single smaller structure them these thus trailblazer turns weeks where which winter wisdom you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://lonely-star.bearblog.dev/shine-bright-hearts-aglow/",
+      "title": "Shine Bright, Hearts Aglow!",
+      "description": "I am not the same person I was when I started this game. Not because of it by any means, but it was with me through the entirety of my 26th year on this planet,…",
+      "date": "2026-12-08",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>I am not the same person I was when I started this game. Not <em>because</em> of it by any means, but it was with me through the entirety of my 26th year on this planet, throu…</p>",
+      "_words": "i the it not was but by even in of on same this through 15 26th a about actively aglow always am and any apartments because calling campaign didnt dislike do during entirety fester few first for friends gaining game gender hard hearts im into is january last let losing me means months moving my now person planet quits rather something started th than think time to want when with would year years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

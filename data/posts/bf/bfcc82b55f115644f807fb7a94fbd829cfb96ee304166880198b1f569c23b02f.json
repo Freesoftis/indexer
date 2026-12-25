@@ -1,0 +1,58 @@
+{
+  "url": "https://guptasudhir.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://guptasudhir.com/blog/decoding-khan-academy-mission-world-class-education",
+      "title": "Decoding Khan Academy's Mission: Free World-Class Education for Anyone, Anywhere",
+      "description": "Skills can help some buy a new yacht, a Tesla Model X Plaid, or a vacation in Hawaii. Skills can help some put food on their table, avoid malnutrition, and escape…",
+      "date": "2026-04-26",
+      "topics": [
+        "education"
+      ],
+      "description_html": "<p><em>Skills can help some buy a new yacht, a Tesla Model X Plaid, or a vacation in Hawaii.</em><br><em>Skills can help some put food on their table, avoid malnutrition, and escape the…</em></p>",
+      "_words": "a at the and can help in skills some that 12 2025 academy after avoid axway buy carnegie changed cognitive crime decade desperation drives edtech enablement end enterprise escape experience food for hawaii i interview interviewed k khan learning life malnutrition matter model my new of on or outcomes people perspective plaid platforms product put role scaling spanning table tesla their to toppr toward tutoring vacation x yacht",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://guptasudhir.com/blog/from-roadmap-to-reality-building-my-learning-engineer-agent-and-wrestling-with-web-research",
+      "title": "From Roadmap to Reality: Building My Learning Engineer Agent (and Wrestling with Web Research)",
+      "description": "~5 minute read · personal build diary entry I’m at an interesting point in my Learning Engineer Agent journey. On paper, the roadmap is clear. I know the product…",
+      "date": "2026-02-15",
+      "topics": [
+        "ai-agents",
+        "building-with-ai"
+      ],
+      "description_html": "<p><em>~5 minute read · personal build diary entry</em></p> <p>I’m at an interesting point in my <strong>Learning Engineer Agent</strong> journey.</p> <p>On paper, the roadmap is clear. I know the product visi…</p>",
+      "_words": "the build i im in is of roadmap 14 20 5 a agent agentic ai an and architecture at beautiful builder business but capabilities clear constraints days diary discovering engineer ent entry eventually every exact from hardest interesting its journey know learning learns making minute model my not on paper part personal point practice pricing product read real reliable sequence systems this to under vision want what world writing",
+      "_counts": {
+        "0": 7,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://guptasudhir.com/blog/behind-every-great-product",
+      "title": "Behind Every Great Product - Idea, Tech—or Both?",
+      "description": "Behind Every Great Product - Idea, Tech—or Both? When users open Google Maps, they aren’t thinking about how the app collects, processes, and renders raster or…",
+      "date": "2025-03-31",
+      "topics": [
+        "innovation"
+      ],
+      "description_html": "<h2>Behind Every Great Product - Idea, Tech—or Both?</h2> <p>When users open Google Maps, they aren’t thinking about how the app collects, processes, and renders raster or vector…</p>",
+      "_words": "the they or and care google maps most point that to trust users when works a about algorithms amazon app architecture arent at b behind both can collects data every from great help how idea infrastructure it marveling microservices navigate not of on open people processes product raster reliably renders shop similarly simply tech them theyre thinking time underlying vector what",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

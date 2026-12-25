@@ -1,0 +1,60 @@
+{
+  "url": "https://marcg.net/atom/",
+  "posts": [
+    {
+      "link": "https://marcg.net/ai-rules-of-engagement/",
+      "title": "AI Rules of Engagement",
+      "description": "Note before: I'm acutely aware that I've been writing a lot of complainy pieces about AI recently, but it's been on my (and probably everyone else's) mind recently,…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "using-ai"
+      ],
+      "description_html": "<p><em>Note before: I'm acutely aware that I've been writing a lot of complainy pieces about AI recently, but it's been on my (and probably everyone else's) mind recently, a…</em></p>",
+      "_words": "and a about to ai at been i of recently that the acutely aware before being bit but complainy do elses everyone forewarning gave getting ground hearing here if im instead is its ive just laying least lot mind my need new note now on our over overlords pieces point proactive probably recognised robotic rules said some something start still then thinking topic try venting wanted we were where work writing you youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://marcg.net/we-are-all-playing-the-lotto/",
+      "title": "We are all playing the lotto",
+      "description": "I'm listening to the Ezra Klein podcast and he's got Obama on chatting about AI, and at one point Obama says, \"…this is making a lot of people rich. Huge amounts of…",
+      "date": "2026-12-11",
+      "topics": [
+        "wealth",
+        "personal-finance"
+      ],
+      "description_html": "<p>I'm listening to the Ezra Klein podcast and he's got Obama on chatting about AI, and at one point Obama says, \"…this is making a lot of people rich. Huge amounts of e…</p>",
+      "_words": "and i of to we about all at have is it obama the think this were work a ai amounts answer are bills but chatting control degenerate destroy do doing driving electricity energy ezra fucking gamblers got hes huge humanity ill im inequality job just klein listening lose lot making mean might my not on one only our out people podcast point realised rich says sure up wealth why workin",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://marcg.net/nothing-is-better-than-cleaning/",
+      "title": "Nothing is better than cleaning",
+      "description": "Turns out I love cleaning. Trust me, I’m as surprised as you or anyone that knows me, as it’s always been pretty obvious that I’m not the tidiest person in the…",
+      "date": "2026-12-04",
+      "topics": [
+        "housework"
+      ],
+      "description_html": "<p>Turns out I love cleaning.</p> <p>Trust me, I’m as surprised as you or anyone that knows me, as it’s always been pretty obvious that I’m not the tidiest person in the world,…</p>",
+      "_words": "of the a as to out and enough eye far im in me not that was about always anyone aside b been behind bin cast certainly cheeky cleaning clothes corner darkest dirty dust ensure give here i ideally it its knows little love nestled nor obvious one or order orderliness overly pair pants person pile pretty recently room semblance si sight surprised tidiest trust turns world worry you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

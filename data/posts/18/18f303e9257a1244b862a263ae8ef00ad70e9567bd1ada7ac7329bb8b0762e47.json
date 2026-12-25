@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.ziade.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://tarekziade.github.io/2026/12/13/dont-replace-python-with-rust/",
+      "title": "Rust in Time! Don’t replace Python with Rust.",
+      "description": "It’s interesting how, over the last decade, people have repeatedly predicted the disappearance of Python in ML. At some point, we had the Julia trend. Now we have…",
+      "date": "2026-12-13",
+      "topics": [
+        "python",
+        "rust"
+      ],
+      "description_html": "<p></p> <p>It’s interesting how, over the last decade, people have repeatedly predicted the disappearance of Python in ML. At some point, we had the Julia trend. Now we have the…</p>",
+      "_words": "the is python use and at have i of over point read rust some that trend we will agents amazing anymore because but cases code could decade developers disappear disappearance dont even for get had happen how in interesting it its julia just last many me ml new nicer now people predicted prediction repeatedly this thought to truth version wont would write wrong",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://tarekziade.github.io/2026/12/02/hf-year-one/",
+      "title": "HF: Year One",
+      "description": "I joined Hugging Face last January after two years of building AI in Firefox at Mozilla. Moving from a browser vendor to the company that fights for OSS for AI was…",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>I joined Hugging Face last January after two years of building AI in Firefox at Mozilla. Moving from a browser vendor to the company that fights for OSS for AI was qu…</p>",
+      "_words": "i the a ai at for as building coding face hugging in is mozilla of two way years accelerator after ago almost assisted biggest browser change code company developer did dont exciting fights firefox from great it its january joined last launched me moving one or oss post quite recap rustnn started terrible that think this to tool vendor was when whether work write year you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://tarekziade.github.io/2026/02/18/running-smollm-135m-in-rustnn/",
+      "title": "Running SmolLM-135M in rustnn with flexible inputs",
+      "description": "WebNN is emerging as a portable, browser-friendly inference API. But LLMs hit a hard wall: dynamic inputs . Autoregressive transformers fundamentally mutate state at…",
+      "date": "2026-02-18",
+      "topics": [
+        "kv-cache",
+        "machine-learning"
+      ],
+      "description_html": "<p>WebNN is emerging as a portable, browser-friendly inference API. But LLMs hit a hard wall: <strong>dynamic inputs</strong>.</p> <p>Autoregressive transformers fundamentally mutate state at r…</p>",
+      "_words": "at is cache kv step 1 512 a and length not shape api as autoregressive browser but cleanly concat constraints does dynamic emerging every evolve expand expressions flow friendly fundamentally gather graph hard hit inference inputs lengths like llms map mutate operators portable prompts reshape runtime sequence state static tensors that this through to today transformers vary wall webnn webnns with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

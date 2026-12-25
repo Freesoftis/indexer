@@ -1,0 +1,57 @@
+{
+  "url": "https://briankeng.com/feed/",
+  "posts": [
+    {
+      "link": "https://briankeng.com/2025/12/2025-year-in-review/",
+      "title": "2025 Year-In-Review",
+      "description": "Personal Family: The big news this year was the birth of my second daughter at the beginning of the year! I was fortunate to be able to take a few months off to help with the baby. I experienced the usual things: sleep deprivation, explosive poops,…",
+      "date": "2025-12-25",
+      "topics": [
+        "parenting",
+        "year-in-review"
+      ],
+      "description_html": " <h2>Personal</h2> <p><strong>Family:</strong> The big news this year was the birth of my second daughter at the beginning of the year! I was fortunate to be able to take a few months off to help with the baby. I experienced the usual things: sleep deprivation, explosive poops, a…</p>",
+      "_words": "the to i of was year a able at baby be beginning big birth daughter deprivation experienced explosive family few fortunate help months my news off personal poops second sleep take things this usual with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://briankeng.com/2025/02/how-i-read-in-2025/",
+      "title": "How I Read in 2025",
+      "description": "As you may have seen in previous year-in-reviews , I’ve been on a lifelong quest to read more because I think it’s one of the most efficient ways to acquire knowledge. Unfortunately, in the modern age it’s hasn’t been so easy. When I was growing up,…",
+      "date": "2025-02-19",
+      "topics": [
+        "reading"
+      ],
+      "description_html": " <p>As you may have seen in previous <a href=\"https://briankeng.com/?s=year-in-review\">year-in-reviews</a>, I’ve been on a lifelong quest to read more because I think it’s one of the most efficient ways to acquire knowledge. Unfortunately, in the modern age it’s hasn’t been so easy. When I was growing up, i…</p>",
+      "_words": "in been i its the to a acquire age as because easy efficient growing hasnt have ive knowledge lifelong may modern more most of on one previous quest read reviews seen so think unfortunately up was ways when year you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://briankeng.com/2025/01/asking-an-ai-about-me/",
+      "title": "Asking an AI About Me",
+      "description": "After writing my latest year-in-review , I realized that I had already done eight of them! It feels like yesterday when I started writing them. Given that this body of writing is probably the most personal and raw prose about me on the Internet, I…",
+      "date": "2025-01-16",
+      "topics": [
+        "using-ai",
+        "ai-writing"
+      ],
+      "description_html": " <p>After writing my latest <a href=\"https://briankeng.com/tag/year-in-review/\">year-in-review</a>, I realized that I had already done eight of them! It feels like yesterday when I started writing them. Given that this body of writing is probably the most personal and raw prose about me on the Internet, I tho…</p>",
+      "_words": "i writing of that the them about after already and body done eight feels given had in internet is it latest like me most my on personal probably prose raw realized review started this when year yesterday",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

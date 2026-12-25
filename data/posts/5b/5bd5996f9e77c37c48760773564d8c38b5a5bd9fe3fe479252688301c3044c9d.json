@@ -1,0 +1,58 @@
+{
+  "url": "https://jasonbrownlee.me/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://jasonbrownlee.me/blog/posts/complement-detection/",
+      "title": "Complement Detection Book",
+      "description": "I’ve just finished another technical monograph . It’s another one of these “monograph for one”, e.g. something I wish existed in the world. As opposed to writing…",
+      "date": "2026-12-17",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>I’ve just finished another <a href=\"https://jasonbrownlee.me/ComplementDetection/\">technical monograph</a>.</p> <p>It’s another one of these “monograph for one”, e.g. something I wish existed in the world. As opposed to writing somet…</p>",
+      "_words": "i a and another by for in it monograph one something that 2 6 as astra be biological can complement computational constructed detection developed e existed explores finished g heres how inspired is its ive just knowledge known learning negative of opposed others out outside pretty project recognition recognizers respond se selecting summary systems technical terse the these think to well what wish with worked world writing",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jasonbrownlee.me/blog/posts/llm-research-project-workflow/",
+      "title": "A Workflow for Small Research Projects with ChatGPT",
+      "description": "I’ve been having good success using ChatGPT (GPT-6.2) to investigate small research questions and develop the results into technical reports or short monographs. The…",
+      "date": "2026-12-15",
+      "topics": [
+        "chatgpt",
+        "workflows"
+      ],
+      "description_html": "<p>I’ve been having good success using ChatGPT (GPT-6.2) to investigate small research questions and develop the results into technical reports or short monographs.</p> <p>The…</p>",
+      "_words": "the a and is its research workflow 2 6 approach artifacts as assists been can chatgpt control critical description develop direction essentially f following generalised good gpt having i in into investigate investigation iterative ive llm maintain monographs of or over planning point project questions reports results review serve short small starting structured success synthesis technical that to using which while with writing",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://jasonbrownlee.me/blog/posts/good-writing-from-bad-models/",
+      "title": "Good Writing From Bad Models",
+      "description": "LLMs used to be bad at writing and research. The prose was clumsy, the facts were wrong, and the hallucinations were confident. If you read…",
+      "date": "2026-12-15",
+      "topics": [
+        "writing",
+        "ai-writing"
+      ],
+      "description_html": "<p>LLMs used to be bad at writing and research.</p> <p>The prose was clumsy, the facts were wrong, and the hallucinations were confident. If you read genera…</p>",
+      "_words": "the and to a are far for prose were with you 1 2 ago at away bad be came catch clumsy confident days different easier errors especially excellent facts fiction from generated guidelines hallucinations if it llms match models modest non now rarer read reputation research slop some style technical text things those used was word write writing wrong years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

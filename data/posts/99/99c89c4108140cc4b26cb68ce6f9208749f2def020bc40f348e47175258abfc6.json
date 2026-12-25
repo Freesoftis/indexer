@@ -1,0 +1,58 @@
+{
+  "url": "https://jdamcd.blog/index.xml",
+  "posts": [
+    {
+      "link": "https://jdamcd.blog/posts/training-llms-2/",
+      "title": "Training lil' LLMs 2",
+      "description": "In part one , I set out to demystify large language models by training a 1.4B-parameter GPT-2 level model from scratch with nanochat . This post builds on that…",
+      "date": "2026-12-09",
+      "topics": [
+        "llms",
+        "reinforcement-learning",
+        "natural-language-processing"
+      ],
+      "description_html": "<p>In <a href=\"https://jdamcd.blog/posts/training-llms/\">part one</a>, I set out to demystify large language models by training a 1.4B-parameter GPT-2 level model from scratch with <a href=\"https://github.com/karpathy/nanochat\">nanochat</a>. This post builds on that process…</p>",
+      "_words": "model post to training tuning with a answers end i learning one preference reinforcement 1 2 4b after also and assistant base basic better builds by checkable conversations demystify example fine for from gpt in inside interp it language large level models more nanochat of on out parameter part peek process rewards scratch set supervised take that the this trained two",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://jdamcd.blog/posts/training-llms/",
+      "title": "Training lil' LLMs",
+      "description": "I’ve been an optimistic adopter of AI tools. Mostly for programming and research, but increasingly for life admin too. I’ve created an MCP server . I’ve formed a…",
+      "date": "2026-11-27",
+      "topics": [
+        "llms",
+        "using-ai"
+      ],
+      "description_html": "<p>I’ve been an optimistic adopter of AI tools. Mostly for programming and research, but increasingly for life admin too. I’ve <a href=\"https://jdamcd.blog/posts/mcp-by-example/\">created an MCP server</a>. I’ve formed a team…</p>",
+      "_words": "a how ive of ai an at been for to tools understanding work admin adopter anatomy and are assisted build but by can center created formed fun had has help however i ideas increasingly its language large learn learning level life llm llms mcp model mostly motivated my one only optimistic programming projects prototyping recently recurse research server surface team the things three too tool trained until works",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jdamcd.blog/posts/interpolating-gtfs/",
+      "title": "Interpolating GTFS",
+      "description": "Hundreds of public transit systems publish real-time GTFS data, but these feeds often lack vehicle co-ordinates (particularly for underground trains that can’t rely…",
+      "date": "2026-11-25",
+      "topics": [
+        "railways",
+        "public-transit"
+      ],
+      "description_html": "<p>Hundreds of public transit systems publish real-time <a href=\"https://jdamcd.blog/posts/gtfs-arrivals/\">GTFS</a> data, but these feeds often lack vehicle co-ordinates (particularly for underground trains that can’t rely o…</p>",
+      "_words": "a positions and feeds for gtfs nyc real subway time transit with animate api as at but cant center co contain data demo endpoint example go gps hundreds i id interpolator its lack lightweight live made maps messages of often on only ordinates particularly position project public publish recurse rely single small sometimes status stop systems that the these to trains ui underground vehicle vehicleposition w",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

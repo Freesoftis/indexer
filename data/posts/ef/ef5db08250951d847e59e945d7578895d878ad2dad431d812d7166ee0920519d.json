@@ -1,0 +1,53 @@
+{
+  "url": "https://www.noahhan.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.noahhan.com/engineering-ai/1797222370441",
+      "title": "Part 0 — Machine Learning Fundamentals Chapter 1: Learning Paradigms",
+      "description": "An intuitive and mathematical breakdown of the…",
+      "date": "2026-12-14",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "An intuitive and mathematical breakdown of the four…",
+      "_words": "and an anti breakdown core engineering four intuitive learning mathematical ml of paired paradigms patterns practical principles production the with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.noahhan.com/career-growth/1791126659682",
+      "title": "Attention Is All You Need - How to Thrive in the Age of AI",
+      "description": "A reflection on how AI amplifies execution but…",
+      "date": "2026-10-04",
+      "topics": [
+        "using-ai",
+        "ai-and-the-mind"
+      ],
+      "description_html": "A reflection on how AI amplifies execution but…",
+      "_words": "and on a ai amplifies attention but choice deliberate depends depth execution focus growth how human not now personal reflection why",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.noahhan.com/project/1781584447897",
+      "title": "Upgrading Your Kitchen: A Comprehensive Guide to Choosing and Installing a Built-In Dishwasher",
+      "description": "Upgrading your kitchen appliances is one of the most rewarding home improvement projects you can undertake. Among these upgrades, replacing an old built-in…",
+      "date": "2026-06-16",
+      "topics": [
+        "dishwashing",
+        "kitchens"
+      ],
+      "description_html": "Upgrading your kitchen appliances is one of the most rewarding home improvement projects you can undertake. Among these upgrades, replacing an old built-in dishwasher…",
+      "_words": "a in and dishwasher is kitchen the you advanced among an appliances article bills built can changer dishwas does drastically efficiency elevates energy far game high home hygiene i improvement insights it just model modern more most my near of old on one operates performance premium projects reduces replacing rewarding right save selecting share silence than these this through time true undertake upgrades upgrading utility water will with your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

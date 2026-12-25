@@ -1,0 +1,61 @@
+{
+  "url": "https://baeke.info/feed/",
+  "posts": [
+    {
+      "link": "https://baeke.info/2026/12/18/three-ways-to-show-a-tool-result-as-a-card/",
+      "title": "Three ways to show a tool result as a card",
+      "description": "An agent calls a tool, gets JSON back and writes an answer in text. That works, but in the real world you often want to present a UI to the user: a card to scan,…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>An agent calls a tool, gets JSON back and writes an answer in text. That works, but in the real world you often want to present a UI to the user: a card to scan, with…</p>",
+      "_words": "a to the weather and agent an as example get in one or tool you a2ui agents answer apps are back because but button calls can card click do forecast gets has it json lets mcp my of often on present real right runs scan screen separate service several should standard such take text that their there tools typical ui use user want ways with works world write writes yourself",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://baeke.info/2026/12/17/code-mode-let-your-agent-write-code-that-calls-its-tools/",
+      "title": "Code mode: let your agent write code that calls its tools",
+      "description": "An agent that needs the status of 40 orders makes 40 tool calls. Current models can ask for all 40 in one turn, but every result still goes back to the model: it…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": "<p>An agent that needs the status of 40 orders makes 40 tool calls. Current models can ask for all 40 in one turn, but every result still goes back to the model: it read…</p>",
+      "_words": "the 40 a model of that also call every for it on one result to tool after again agent all an and ask at back but called calling calls can code costs current deliveries depends documents each few goes how i in json late looked makes mode models most needs orders out pay pick previous programmatic reads removes round status step still suppo them through trip turn when who work works you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://baeke.info/2026/12/14/notes-of-the-week-agents-that-write-code-cheaper-model-mixes-and-widgets-in-teams/",
+      "title": "Notes of the week: agents that write code, cheaper model mixes and widgets in Teams",
+      "description": "This week’s Notes keep coming back to agents that write and run code. GitHub Copilot can now answer a task with a small program that chains its tool calls, and a…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>This week’s <a href=\"https://baeke.info/notes/\">Notes</a> keep coming back to agents that write and run code. GitHub Copilot can now answer a task with a small program that chains its tool calls, and a Micr…</p>",
+      "_words": "a and that agents can code copilot in keep microsoft notes of on task the to with answer apps are at azure back behind benchmarks built calls chains coding coming cost embedding fraction fusion github has how html isolated its kind live mcp mixes model models new now per preview program reply run sandboxes several shows small t teams these this tool tops two walkthrough weeks widgets write",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "17": 1
+      }
+    }
+  ]
+}

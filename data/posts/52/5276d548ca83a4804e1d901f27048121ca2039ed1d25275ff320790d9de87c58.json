@@ -1,0 +1,57 @@
+{
+  "url": "https://interplayoflight.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://interplayoflight.wordpress.com/2026/02/21/adventures-in-neural-rendering-part-2-cooperative-vectors/",
+      "title": "Adventures in Neural Rendering part 2: Cooperative vectors",
+      "description": "In the previous blog post we discussed a few potential neural network (MLP) applications in rendering and one of the conclusions was that although easy to implement,…",
+      "date": "2026-02-21",
+      "topics": [
+        "gpu",
+        "rendering",
+        "shaders"
+      ],
+      "_words": "for of a in the and been few has part that to accelerate already although applications be blog calls can cases compute conclusions cores cost designed discussed easy especially example gpus hardware high implement implementation impractical inference it larger makes many mlp network networks neural nvidia one operations post potential previous quite reason rendering shader specialised such tensor this was we which years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://interplayoflight.wordpress.com/2026/02/10/adventures-in-neural-rendering/",
+      "title": "Adventures in Neural Rendering",
+      "description": "In recent years, neural networks have started to find their way into many areas of rendering. While antialiasing and upscaling are probably the most well‑known uses,…",
+      "date": "2026-02-10",
+      "topics": [
+        "machine-learning",
+        "computer-graphics"
+      ],
+      "_words": "the and of are areas in networks neural rendering started to way with a active all antialiasing as compression context data development encode experimenting far find from have i indirect into known lighting many material mlps most multilayer ones only outlines perceptrons post pro probably recent recently representation research small texture their theyre this tinkering upscaling uses well while years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://interplayoflight.wordpress.com/2025/11/23/spatial-hashing-for-raytraced-ambient-occlusion/",
+      "title": "Spatial hashing for raytraced ambient occlusion",
+      "description": "Subdividing a 3D space into cells or voxels and using positional and/or directional information to directly index into it is a popular method to store and access…",
+      "date": "2025-11-23",
+      "topics": [
+        "ray-tracing",
+        "computer-graphics"
+      ],
+      "_words": "and to a it the 3d access as been data has into is of or store this using affect algorithms although approach basis cells decals directional directly disadvantage fast fog global illumination index information lar light lists local many method offers popular position positional probes requiring sometimes space specular subdividing textures that typically used very volumetric voxels well world",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

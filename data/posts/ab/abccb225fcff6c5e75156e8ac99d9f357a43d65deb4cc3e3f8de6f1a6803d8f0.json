@@ -1,0 +1,43 @@
+{
+  "url": "https://www.theage.com.au/rss/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.theage.com.au/national/mp-slams-reports-of-funding-cut-to-cyber-security-squad-amid-hacking-crisis-20261220-p61nrc.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "title": "MP slams reports of funding cut to cyber security squad amid hacking crisis",
+      "description": "Nationals MP David Littleproud has slammed…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Nationals MP David Littleproud has slammed report…",
+      "_words": "a amid australias crisis cut cyber david federal funding government hacking has littleproud mp nationals reports security slammed squad the to will",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.theage.com.au/national/thunder-win-sydney-smash-after-controversial-call-20261220-p61nra.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "title": "Thunder win Sydney Smash after controversial call",
+      "description": "The Sydney Thunder has broken its…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "The Sydney Thunder has broken its w…",
+      "_words": "sydney the against broken but controversy drought has it its sixers thunder wasnt win without",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.theage.com.au/national/head-explains-heart-sticker-20261220-p61nrb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "title": "Head explains heart sticker",
+      "description": "Travis Head has revealed the touching reason he…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Travis Head has revealed the touching reason he…",
+      "_words": "he the a adelaide another as bat century had handle has head heart his love of on reason revealed scored sticker test top touching travis",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

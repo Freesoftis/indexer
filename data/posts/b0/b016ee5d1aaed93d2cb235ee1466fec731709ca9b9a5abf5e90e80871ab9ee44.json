@@ -1,0 +1,60 @@
+{
+  "url": "https://bobmatyas.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://bobmatyas.com/blog/tables-framesets-and-image-based-rounded-corners-early-web-design-hacks/",
+      "title": "Tables, Framesets, and Image Based Rounded Corners: Early Web Design Hacks",
+      "description": "I recently listened to an episode of the HTML All the Things podcast titled “ Things We Used to Do as Web Developers (Part 1) ”. It was a nice reminder of how far…",
+      "date": "2026-12-19",
+      "topics": [
+        "web-development",
+        "the-web"
+      ],
+      "description_html": " <p>I recently listened to an episode of the HTML All the Things podcast titled “<a href=\"https://www.htmlallthethings.com/podcast/things-we-used-to-do-as-web-developers-part-1\">Things We Used to Do as Web Developers (Part 1)</a>”. It was a nice reminder of how far we’ve…</p>",
+      "_words": "to of the i things and as it listened used with 1 a all an be come commonplace could css custom definitely developers directories do element end episode explorer far fighting files for ftp get headers how html image in internet layout many me nice old on part podcast recently relate reminded reminder renaming replacement sites stories table that their titled uploading usin using via was we web weve",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://bobmatyas.com/blog/game-log-108-released/",
+      "title": "New Version of my Game Log Plugin Released",
+      "description": "I released a new version of my Mode7 Game Log plugin on WordPress.org. It fixes a bunch of small bugs I noticed while using it. The full list: WordPress 7.1 and PHP…",
+      "date": "2026-12-13",
+      "topics": [
+        "devlogs",
+        "bugs"
+      ],
+      "description_html": " <p>I released a new version of my <a href=\"https://wordpress.org/plugins/mode7-game-log\">Mode7 Game Log</a> plugin on WordPress.org. It fixes a bunch of small bugs I noticed while using it. The full list: </p> <ul> <li>WordPress 7.1 and PHP 8…</li></ul>",
+      "_words": "game the and a wordpress 2 7 are i is it of on plugin sidebar small 1 8 active block boxes bugs bunch colors cover covers date details editor fixes from full hover id igdb in lift list lists log longer mode7 my new no noticed now org pagination panel php rating release released remove required saves screens stat status tested themes titles to up use using version while",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://bobmatyas.com/blog/closing-pretty-rss-feeds/",
+      "title": "Closing the Pretty RSS Feeds WordPress Plugin",
+      "description": "I recently closed my Pretty RSS Feeds plugin after Google Chrome started displaying a notice that XSLT support would be removed in mid-November 2026. Many other…",
+      "date": "2026-12-06",
+      "topics": [
+        "plugins",
+        "rss"
+      ],
+      "description_html": " <p>I recently closed my <a href=\"https://wordpress.org/plugins/pretty-rss-feeds/\">Pretty RSS Feeds</a> plugin after Google Chrome started displaying a notice that <a href=\"https://developer.chrome.com/docs/web-platform/deprecating-xslt\">XSLT support would be removed</a> in mid-November 2026. Many other brows…</p>",
+      "_words": "a plugin support be i my notice the would xslt 2026 about after also announced approach before browsers centered chrome closed closure didnt displaying ending extensible feeds few followed for google have hear in is it language left many mid nobody november other plan pretty recently remove removed rss so started stylesheet technology that they to transformations underlying unfortunately until user uses was weeks which without",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

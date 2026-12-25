@@ -1,0 +1,42 @@
+{
+  "url": "https://www.observed.life/feed.xml",
+  "posts": [
+    {
+      "link": "https://observed.life/messy/",
+      "title": "Messy",
+      "description": "Messy I can't stand a messy desk, room, digital space, or mental space. At the same time, there are people who thrive in such environments. The second group can't comprehend the fact that tidying up i…",
+      "date": "2026-08-14",
+      "_words": "the cant i messy space a are at comprehend desk digital environments fact group in mental or people room same second stand such that there thrive tidying time up who",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://observed.life/time-to-go/",
+      "title": "Time to go - Observed Life",
+      "description": "Time to go It feels as if I’m tied to the shore. As if something - whatever it is that binds me - won't allow me to drift into the open, into the deep waters. Tied here, I've already found comfort. At…",
+      "date": "2026-05-05",
+      "_words": "the to as if into it me tied allow already at binds comfort deep drift feels found go here im is ive open shore something that time waters whatever wont",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://observed.life/playing/",
+      "title": "Playing to learn - Observed Life",
+      "description": "Playing to learn I learn by diving deep into whatever has my attention right now. I immerse myself fully. I read it, watch it, listen to it. And as soon as I feel comfortable, I start doing. I always …",
+      "date": "2025-05-29",
+      "_words": "i it as learn to always and attention by comfortable deep diving doing feel fully has immerse into listen my myself now playing read right soon start watch whatever",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

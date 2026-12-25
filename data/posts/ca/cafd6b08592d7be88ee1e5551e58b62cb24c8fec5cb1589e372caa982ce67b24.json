@@ -1,0 +1,57 @@
+{
+  "url": "https://www.yellowduck.be/posts/feed",
+  "posts": [
+    {
+      "link": "https://www.yellowduck.be/posts/the-genserver-is-a-cache-postgres-is-the-queue",
+      "title": "🔗 The GenServer is a cache, Postgres is the queue",
+      "description": "What should happen to work that is still waiting when an application deploys? Anton Shvein’s Camelot queue keeps the authoritative list of pending sessions in…",
+      "date": "2026-12-19",
+      "topics": [
+        "queues",
+        "postgresql"
+      ],
+      "description_html": "<blockquote> <p>What should happen to work that is still waiting when an application deploys? Anton Shvein’s Camelot queue keeps the authoritative list of pending sessions in Postgre…</p></blockquote>",
+      "_words": "a that in index of queue the to when work accepts an and anton application applying at authoritative boot camelot capacity control deploys design dispatch disposable does durable erase fast for from genserver global happen holds instead is keeps limits list makes memory not on pending per positi postgres queued rebuilds reconciler rejecting restart rows run session sessions should shveins so still tasks them they user waiting what while",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.yellowduck.be/posts/the-plugin-that-turns-your-claude-code-into-a-continuously-self-improving-monster",
+      "title": "🔗 The Plugin That Turns Your Claude Code into a Continuously Self-Improving Monster",
+      "description": "What if your Claude Code setup could learn from its own results instead of accumulating rules forever? Quartermaster first configures a project, proposing plugins,…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": "<blockquote> <p>What if your Claude Code setup could learn from its own results instead of accumulating rules forever? Quartermaster first configures a project, proposing plugins, pe…</p></blockquote>",
+      "_words": "and a as from it rules setup the accumulating after analyzes approval based bounded can capabilities change claude code codebase configures could developers every first forever friction identify if improvements instead its learn locally metrics missing not of on other own patterns periodically permissions plugins project proposing quartermaster raw recurring requires results session six suggest summary then to tracks transcripts well what work your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.yellowduck.be/posts/simple-feature-flags-in-elixir",
+      "title": "🔗 Simple feature flags in Elixir",
+      "description": "What if feature flags could be stable, predictable, and require no third-party service? Dan Schultzer shows how to build a lightweight flag system in Elixir using a…",
+      "date": "2026-12-19",
+      "topics": [
+        "feature-flags"
+      ],
+      "description_html": "<blockquote> <p>What if feature flags could be stable, predictable, and require no third-party service? Dan Schultzer shows how to build a lightweight flag system in Elixir using a u…</p></blockquote>",
+      "_words": "a the users in to an and flag flags 0 25 also application apply article as assign be behavior build by calculation can cohorts could covers dan database deterministically ecto elixir enabled feature filter from gating group hash how if lightweight md5 no of party postgresql predictable puts quarter queries ratio require returning rollout roughly same schultzer service shows so stable such system third using uuid what while",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

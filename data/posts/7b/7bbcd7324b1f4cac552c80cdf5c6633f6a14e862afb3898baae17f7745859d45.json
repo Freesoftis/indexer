@@ -1,0 +1,58 @@
+{
+  "url": "https://selfawarepatterns.com/feed/",
+  "posts": [
+    {
+      "link": "https://selfawarepatterns.com/2026/12/15/medieval-money/",
+      "title": "Medieval money",
+      "description": "This is the second in a series of posts on David McWilliams’ book: The History of Money: A Story of Humanity . The first post charted the history of money from its…",
+      "date": "2026-12-15",
+      "topics": [
+        "money",
+        "agrarian-history",
+        "coins"
+      ],
+      "description_html": " <p>This is the second in <a href=\"https://selfawarepatterns.com/tag/the-history-of-money/\">a series of posts</a> on David McWilliams’ book: <em>The History of Money: A Story of Humanity</em>. The first post charted the history of money from its pre…</p>",
+      "_words": "the of in money a and as early empire from history roman after ages book center charted coin coins commodities credit crises crops david disappeared economy europe fall first humanity invention is its local mcwilliams middle monastery mostly northwestern on origins paid post posts prehistoric second series soft story such this tithes to was were western wheat",
+      "_counts": {
+        "0": 13,
+        "1": 7,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://selfawarepatterns.com/2026/12/10/ancient-money/",
+      "title": "Ancient money",
+      "description": "I’m currently reading David McWilliams’ book: The History of Money: A Story of Humanity . Money is an interesting concept. I remember Yuval Noah Harari’s contention…",
+      "date": "2026-12-11",
+      "topics": [
+        "money"
+      ],
+      "description_html": " <p>I’m currently reading David McWilliams’ book: <em>The History of Money: A Story of Humanity</em>. </p> <p>Money is an interesting concept. I remember Yuval Noah Harari’s contention th…</p>",
+      "_words": "an i money of a as history in mcwilliams the to use we and at be book broadly but concept construed contention currently david early fact fiction fictions getting harari hararis humanity im instead interesting invention is it its make many me never noah one organizing principle reading remember right social society starts story struck takes technology that think understand useful very was what word work yuval",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://selfawarepatterns.com/2026/11/29/blade-runner-2099-and-other-tv-notes/",
+      "title": "Blade Runner 2099 and other TV notes",
+      "description": "Reacher I’m pretty late to the party on this one. Lots of people have recommended the Reacher TV show for years. I finally gave it a shot, and enjoyed it a great…",
+      "date": "2026-11-29",
+      "topics": [
+        "movie-reviews"
+      ],
+      "description_html": " Reacher <p>I’m pretty late to the party on this one. Lots of people have recommended the <em>Reacher</em> TV show for years. I finally gave it a shot, and enjoyed it a great deal…</p>",
+      "_words": "the for i it of a cruise felt have reacher to alan although and author barbarian being book books build but characters child closer comparison cona conan deal enjoyed enough fans finally fond gave great he im in is know late lee lots made many memories movies much not on one other part party people physique pretty recommended ritchsons shot show tall this tom tv type up was ways with wrong years",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

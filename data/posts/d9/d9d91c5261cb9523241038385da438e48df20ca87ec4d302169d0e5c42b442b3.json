@@ -1,0 +1,59 @@
+{
+  "url": "https://somehowmanage.com/feed/",
+  "posts": [
+    {
+      "link": "https://somehowmanage.com/2026/06/25/a-simple-managers-equation/",
+      "title": "A Simple Manager’s Equation",
+      "description": "There’s a lot that goes into great management, but one framework I’ve developed over time is a simple two-by-two about their team’s needs (short-term and long-term)…",
+      "date": "2026-06-26",
+      "topics": [
+        "management",
+        "teams"
+      ],
+      "_words": "term the and needs long short team a as each great in that to two what about an be but by company control could deeply developed entire framework goes here i individuals into is it ive lot management manager managers note of on one over person represent simple span teams their theres time understands use wide",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "4": 4,
+        "7": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://somehowmanage.com/2026/06/03/when-ai-does-the-work-who-owns-it/",
+      "title": "When AI Does the Work, Who Is Accountable?",
+      "description": "Everyday I find myself grappling with the rapid adoption of AI and what it means for human ownership over the work we deliver and accountability for that work. As I…",
+      "date": "2026-06-03",
+      "topics": [
+        "ai-regulation",
+        "ai-business"
+      ],
+      "_words": "the and i of as for from my we work about accountability adoption agile ai approaching at been boats canal deliver egyptian everyday family far fathers find grappling growing hear how human in is ismailia it massive means middle monarch more myself narrow navigated others over ownership rapid right share ships sits small so sped suez that think this thoughts to town up wanted watch waterway weve what which while with would",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://somehowmanage.com/2026/02/25/the-bottleneck-is-not-where-you-think/",
+      "title": "The Bottleneck is Not Where You Think",
+      "description": "(This post was written by a human. AI did no writing, only brainstorming) Something unprecedented is happening in software and how we build it. As a quick example,…",
+      "date": "2026-02-26",
+      "topics": [
+        "ai-coding"
+      ],
+      "_words": "written by a ai and code is was human of the this using we with 20 70 80 agentic ago as at auto brainstorming build claude complete cursor did etc example few hand happening heavy how huge in involvement it maybe methods monarch months more most no only our post primarily quick s shift software something today unprecedented were writing",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "6": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

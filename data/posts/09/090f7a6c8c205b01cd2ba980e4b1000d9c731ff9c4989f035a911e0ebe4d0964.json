@@ -1,0 +1,59 @@
+{
+  "url": "https://www.naturalborncoder.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.naturalborncoder.com/2026/03/getting-fund-price-data-in-google-sheets/",
+      "title": "Getting Fund Price Data in Google Sheets",
+      "description": "Getting ETF price data in Google Sheets is easy as it’s provided via the GOOGLEFINANCE command. Accessing fund prices is much tougher as they aren’t available via…",
+      "date": "2026-03-24",
+      "topics": [
+        "investing",
+        "trading"
+      ],
+      "description_html": " <p>Getting ETF price data in Google Sheets is easy as it’s provided via the GOOGLEFINANCE command. Accessing fund prices is much tougher as they aren’t available via thi…</p>",
+      "_words": "the a is as but command getting in price they use via website accessing ago all and any arent available best case ch come data doesnt easy etf finance financial for fund google googlefinance has i internet it its lot more much my need of off people prices provided removed scraping several sheets solution stopped structure that then this times tougher up updated was webpage were while with yahoo years you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.naturalborncoder.com/2026/01/maintaining-the-media-server/",
+      "title": "Maintaining the Media Server",
+      "description": "A while back I built a media server for the family and it’s been great. What’s not been great is maintaining it. For the most part it doesn’t need a lot of work, it…",
+      "date": "2026-01-10",
+      "topics": [
+        "servers"
+      ],
+      "description_html": " <p>A while back I built a media server for the family and it’s been great. What’s not been great is maintaining it. For the most part it doesn’t need a lot of work, it j…</p>",
+      "_words": "the it a for of to all and are been great is just server this about articles away back background below built but by corner do doesnt down enough every family forgetting hoping how hums i im in issue its long lot maintaining me media months most need needs not number on once ones part problem setup six software solve start thats there updating whats while work writing",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.naturalborncoder.com/2025/10/creating-a-typst-project-in-vscodium-vscode/",
+      "title": "Creating a Typst Project in VSCodium (VSCode)",
+      "description": "I’ve recently started exploring VSCodium and Typst at the same time. VSCodium is an interesting take on an IDE after using JetBrains tools for many years. Typst,…",
+      "date": "2025-10-07",
+      "topics": [
+        "visual-studio-code",
+        "side-projects"
+      ],
+      "description_html": " <p>I’ve recently started exploring VSCodium and Typst at the same time. VSCodium is an interesting take on an IDE after using JetBrains tools for many years. Typst, howe…</p>",
+      "_words": "and for is it the typst an at i ive started to vscodium with a after air be breath but document dont easy exploring feels fighting first fresh get having how however ide if interesting itll jetbrains know last latex least like many me method my non now of on project really recently recommended same scale set spent such take this thought time tools trivial up useful using well works would year years",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

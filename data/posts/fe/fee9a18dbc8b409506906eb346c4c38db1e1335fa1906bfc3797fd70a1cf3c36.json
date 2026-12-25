@@ -1,0 +1,58 @@
+{
+  "url": "https://raphael.computer/rss.xml",
+  "posts": [
+    {
+      "link": "https://raphaelkabo.com/blog/social-network-ideas",
+      "title": "Some ideas I've had for social networks",
+      "description": "My favourite kind of software to build is social software. In the age of AI-assisted coding I've been thinking a lot about motivation - namely, what kinds of things…",
+      "date": "2026-11-03",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>My favourite kind of software to build is social software. In the age of AI-assisted coding I've been thinking a lot about motivation - namely, what kinds of things m…</p>",
+      "_words": "of the a and ai been is me motivation my social software to what about age all assisted away build building built by called code coding coming conclusion during favourite for hard have i im in ive joy kind kinds lonely lot makes most motivate motivates namely network people phd problems quite seeing sense solving sweet taken that them things thinking this time tools used was when which writing",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://raphaelkabo.com/blog/lua-http-cve",
+      "title": "An infinite loop bug in lua-http version 0.4",
+      "description": "I recently rebuilt this website, including its blog, in Lua. Partly this was because I wanted my blog to appear on the Fediverse, which it now does! You'll find my…",
+      "date": "2026-09-08",
+      "topics": [
+        "lua",
+        "static-sites"
+      ],
+      "description_html": "<p>I recently rebuilt this website, including its blog, in Lua. Partly this was because I wanted my blog to appear on the Fediverse, which it now does! You'll find my po…</p>",
+      "_words": "a blog i its on the was and appear because fediverse for it my site static this to website any bit built but by com does dynamic easier eleventy example fair find generator here if impossible in including lovely lua make means more mostly not now partly posts previously raphaelkabo rebuilt recently search server some thoughts wanted which while with you youll",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://raphaelkabo.com/blog/pooky-lamp-home-assistant",
+      "title": "We Hate The Big Light: Adventures In Making a Dumb Lamp Smart",
+      "description": "My wife and I recently acquired a very fancy wall mounted lamp from a company called Pooky . Pooky have many things to recommend them, to whit, their attractive…",
+      "date": "2026-08-22",
+      "topics": [
+        "lighting"
+      ],
+      "description_html": "<p></p> <p>My wife and I recently acquired a very fancy wall mounted lamp from a company called <a href=\"https://www.pooky.com/\">Pooky</a>. Pooky have many things to recommend them, to whit, their attractive design…</p>",
+      "_words": "a their with and by called company of pooky recommend remote that the them to acquired amazon are attractive awful bright bulbs buttons came christmas controlled designs dinky does fancy firstly from have i is it lamp lamps lampshades lights like little looks many mounted my not on problems recently rechargeable set sold there things two usb variety very wall were what whit wide wife xyfungy",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

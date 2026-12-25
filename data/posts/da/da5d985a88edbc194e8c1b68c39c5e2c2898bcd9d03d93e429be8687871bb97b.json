@@ -1,0 +1,59 @@
+{
+  "url": "https://berens.co/feed",
+  "posts": [
+    {
+      "link": "https://berens.co/castaway.html",
+      "title": "Castaway",
+      "description": "A great song will come on the home speaker or car stereo, and I find myself asking: would this make the cut for my desert island? That question has been rattling…",
+      "date": "2026-11-20",
+      "topics": [
+        "music",
+        "albums"
+      ],
+      "description_html": "<p>A great song will come on the home speaker or car stereo, and I find myself asking: <em>would this make the cut for my desert island?</em></p> <p>That question has been rattling arou…</p>",
+      "_words": "the a and for i it album eight my of one so this also answer answering app around as asking at been book both built came can car case castaway come cut desert finally find great halves has home how im in is island its least little luxury made make myself on or post properly question rattling rebirth sequel some song sorts speaker stands stereo that then time today together too tracks web will would you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://berens.co/ebikes.html",
+      "title": "Going Acoustic",
+      "description": "An “e-bicyclist” in San Francisco, circa 2026. We’ve watched e-bikes go from novelty to fixture in a pretty short window. And yet I, for one, remain unconverted. My…",
+      "date": "2026-10-18",
+      "topics": [
+        "cycling"
+      ],
+      "description_html": "<p> An “e-bicyclist” in San Francisco, circa 2026.</p> <p>We’ve watched e-bikes go from novelty to fixture in a pretty short window. And yet I, for one, remain unconverted.</p> <p>My p…</p>",
+      "_words": "the in e an and at bike bikes get i if to you 2010s 2026 30 32 a acoustic arrived beautiful bicyclist but cant cases circa district fella fixture for francisco from go homeboy isnt lane late least machines many mission mph much my novelty of old one or out pretty problem quads recall remain ripping san say serenely short so technology theyre this through unconverted w watched weve window wont work year yet your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://berens.co/swarma-public.html",
+      "title": "Swarma, Pt. 2",
+      "description": "In our last episode , Dear Reader, I described my vibe-coding adventures that yielded a Wear OS Swarm client that I sideloaded it onto my own Pixel Watch, and it…",
+      "date": "2026-09-15",
+      "topics": [
+        "swarms",
+        "watches"
+      ],
+      "description_html": "<p><a href=\"https://berens.co/swarma-app.html\">In our last episode</a>, Dear Reader, I described my vibe-coding adventures that yielded a Wear OS Swarm client that I sideloaded it onto my own Pixel Watch, and it blood…</p>",
+      "_words": "i and in it my os r wear a be client of swarm that adventures at because bloody built but coding corners couple dear described episode for foursquare fun hand interested itd kotlin last looking native no one only onto our own pixel reader reddit sideloaded since so suspected swarma swarmapp testers the there this thought to try vibe wanted was wasnt watch wearos went whod worked yielded",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

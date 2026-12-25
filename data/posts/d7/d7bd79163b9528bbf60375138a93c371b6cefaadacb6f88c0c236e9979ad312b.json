@@ -1,0 +1,61 @@
+{
+  "url": "https://fnune.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://fnune.com/2026/07/26/the-product-function-in-the-age-of-ai/",
+      "title": "The product function in the age of AI",
+      "description": "I am motivated by a good technical challenge, and by working with friendly, knowledgeable people. But above all, my motivation is a function of the extent to which I…",
+      "date": "2026-07-26",
+      "topics": [
+        "product-management"
+      ],
+      "description_html": "<p>I am motivated by a good technical challenge, and by working with friendly, knowledgeable people. But above all, my motivation is a function of the extent to which I…</p>",
+      "_words": "the is a and i working by everyone function good in product above all am are believe benefits but can challenge company customers direction done else explain extent few for friendly happier have heading how if im involved knowledgeable llms mad motivated motivation my of on people predisposition so something technical that then this to user when which why with words work",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://fnune.com/collaboration/2025/10/16/faustos-code-review-process/",
+      "title": "Fausto’s code review process",
+      "description": "Guiding principles Unblock the author My goal in code review is not to be a gatekeeper, but to be a collaborative partner in improving code quality while maintaining…",
+      "date": "2025-10-16",
+      "topics": [
+        "code-review",
+        "pull-requests",
+        "reviewing"
+      ],
+      "description_html": "<h2>Guiding principles</h2> <h3>Unblock the author</h3> <p>My goal in code review is not to be a gatekeeper, but to be a collaborative partner in improving code quality while maintaining…</p>",
+      "_words": "to a and code in quality review be i is it my team trust work about address appropriately author better built but changes collaborative context decisions everyone feedback gatekeeper goal good guiding high higher improving keeps leads maintaining make motivated not on partner prevents principles process produces pull quick quicker teammates that the their this try unblock velocity while",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://fnune.com/hardware/2025/07/20/nixos-on-a-tuxedo-infinitybook-pro-14-gen9-amd/",
+      "title": "NixOS on a TUXEDO InfinityBook Pro 14 Gen9 AMD laptop",
+      "description": "I link to TUXEDO a lot in this blog post. These links are not affiliate links, and this post is not sponsored (duh). TUXEDO Computers is a laptop manufacturer based…",
+      "date": "2025-07-20",
+      "topics": [
+        "laptops",
+        "nix"
+      ],
+      "description_html": "<blockquote> <p>I link to TUXEDO a lot in this blog post. These links are not affiliate links, and this post is not sponsored (duh).</p> </blockquote> <p><a href=\"https://www.tuxedocomputers.com/\">TUXEDO Computers</a> is a laptop manufacturer based i…</p>",
+      "_words": "a for i tuxedo with are in is laptop links linux not of post they this to actually affiliate amd an and augsburg based because blog but by chip comes computers default developing duh few framework germany job kde link lot manufacturer manufacturers my new one opted os out own plasma ship so special specifically sponsored stock temporarily the their these theyre users wanted were which who",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

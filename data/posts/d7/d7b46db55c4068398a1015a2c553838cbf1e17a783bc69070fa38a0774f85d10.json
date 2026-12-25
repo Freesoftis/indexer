@@ -1,0 +1,53 @@
+{
+  "url": "https://seniormars.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://seniormars.com/posts/conflicted/",
+      "title": "I am conflicted by current Mathematics",
+      "description": "Motivation For the last three months, I’ve been preparing applications to graduate schools in Mathematics. The process has forced me to ask questions I’ve been avoiding: do I actually want to commit the next five to seven years of my life to this…",
+      "date": "2025-12-26",
+      "topics": [
+        "math"
+      ],
+      "description_html": "<h1><a href=\"https://seniormars.com/posts/conflicted/#motivation\">Motivation</a></h1> <p>For the last three months, I’ve been preparing applications to graduate schools in Mathematics. The process has forced me to ask questions I’ve been avoiding: do I actually want to commit the next five to seven years of my life to this fie…</p>",
+      "_words": "to the been ive actually applications ask avoiding commit do five for forced graduate has i in last life mathematics me months motivation my next of preparing process questions schools seven this three want years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://seniormars.com/posts/complexity/",
+      "title": "When “Complexity” Means Twelve Different Things: A Map of the Chaos",
+      "description": "Motivation For the last six months, I’ve been doing research on SAT solvers. More specifically, model counting. I’m a math major, so naturally I thought “let’s count things” sounded like a good summer project. The question was simple: does the phase…",
+      "date": "2025-12-24",
+      "topics": [
+        "solvers",
+        "complexity"
+      ],
+      "description_html": "<h2><a href=\"https://seniormars.com/posts/complexity/#motivation\">Motivation</a></h2> <p>For the last six months, I’ve been doing research on SAT solvers. More specifically, model counting. I’m a math major, so naturally I thought “let’s count things” sounded like a good summer project. The question was simple: does the phase…</p>",
+      "_words": "the a been count counting does doing for good i im ive last lets like major math model months more motivation naturally on phase project question research sat simple six so solvers sounded specifically summer things thought was",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://seniormars.com/posts/scrach-paper/",
+      "title": "Scratch Paper",
+      "description": "I submitted this to a math poetry contest a while back and got honorable mention! I figured I’d share it here too. Scratch Paper Each sheet, a battlefield of crossed-out lines, arrows veering nowhere, circles chasing dreams. Three hours deep,…",
+      "date": "2025-11-06",
+      "topics": [],
+      "description_html": "<p>I submitted this to a math poetry contest a while back and got honorable mention! I figured I’d share it here too.</p> <blockquote> <p>Scratch Paper</p> <p>Each sheet, a battlefield of crossed-out lines,</p> <p>arrows veering nowhere, circles chasing dreams.</p> <p>Three hours deep, sevente…</p></blockquote>",
+      "_words": "a i and arrows back battlefield chasing circles contest crossed deep dreams each figured got here honorable hours id it lines math mention nowhere of out paper poetry scratch share sheet submitted this three to too veering while",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

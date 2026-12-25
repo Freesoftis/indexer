@@ -1,0 +1,60 @@
+{
+  "url": "https://www.smays.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.smays.com/2026/12/three-books/",
+      "title": "Three Books",
+      "description": "If an imaginary someone told me they were only going to read three books in their…",
+      "date": "2026-12-18",
+      "topics": [
+        "books",
+        "reading"
+      ],
+      "description_html": "<p>If an imaginary someone told me they were only going to read three books in their lifet…</p>",
+      "_words": "by and in adams am an be block books debris gods going i if imaginary it lawrence lifetime maharaj me my nisargadatta no only order particular random read recommendation scott someone sri that their they three to told walk wanted were would",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.smays.com/2026/12/end-of-the-war/",
+      "title": "“At the end of the war”",
+      "description": "This post is part of a series based on letters and photos from Barb’s father (Paul C. Miltenberger) during WWII. I uploaded two letters that Dr. Miltenberger wrote…",
+      "date": "2026-12-16",
+      "topics": [
+        "military-history",
+        "military"
+      ],
+      "description_html": "This post is part of a series based on letters and photos from Barb’s father (Paul C. Miltenberger) during WWII. I uploaded <strong><a href=\"https://drive.google.com/file/d/18_woXt0aJDjPd38jfa4a7tdQYWagiWug/view?usp=share_link\">two</a> <a href=\"https://drive.google.com/file/d/1axOtq9dm3RCBciR9yrKDmHSgHOW17g4x/view?usp=share_link\">letters</a></strong> that Dr. Miltenberger wrote ne…",
+      "_words": "the of and in a he miltenberger was c for from letters medical paul two wrote 1945 27th army ask august barbs based better by capt corps detachment different dr during end fall father home i infantry is lack near november occupi on part perplexity philippines photos places post series summary summer that this to uploaded very war with word wwii",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.smays.com/2026/12/hoptimist/",
+      "title": "Hoptimist: “It is not a toy”",
+      "description": "https://www.smays.com/wp-content/uploads/2026/12/Hoptimist.mp4 Barb bought this for me on her recent trip to NYC. From the company website : At Hoptimist, our…",
+      "date": "2026-12-16",
+      "topics": [
+        "toys",
+        "textiles"
+      ],
+      "description_html": "<a href=\"https://www.smays.com/wp-content/uploads/2026/12/Hoptimist.mp4\">https://www.smays.com/wp-content/uploads/2026/12/Hoptimist.mp4</a> <p>Barb bought this for me on her recent trip to NYC. <strong><a href=\"https://us.hoptimist.com/pages/our-story\">From the company website</a></strong>:</p> <blockquote><p>At Hoptimist, our products…</p></blockquote>",
+      "_words": "our the to and are for hoptimist products 12 1960s 2026 a any at barb become began bimble bought brighten bring bumble by ch cheerful com company content creation day decoration designs ehrenreich first founder from have her home hoptimists https in joy just known late me more mp4 nyc of on optimistic prototypes recent reminder since smays story than that their then this trip up uploads website well with wp www your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

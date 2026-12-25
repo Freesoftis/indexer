@@ -1,0 +1,57 @@
+{
+  "url": "https://theproductmindedqa.com/rss/",
+  "posts": [
+    {
+      "link": "https://theproductmindedqa.com/still-thinking-about-motacon-and-are-we-training-the-robots-that-replace-us/",
+      "title": "Still Thinking About MoTaCon (and Are We Training the Robots That Replace Us?)",
+      "description": "I can't believe it's been four months since my last post, and more than two months (!!!) since MoTaCon 2026 and my first ever conference talk. Time flies when you're…",
+      "date": "2026-12-13",
+      "topics": [
+        "robotics",
+        "ai-business"
+      ],
+      "description_html": "<p>I can't believe it's been four months since my last post, and more than two months (!!!) since MoTaCon 2026 and my first ever conference talk. Time flies when you're…</p>",
+      "_words": "i and to been first fun its last months my since that them time 100 2026 a ai also anyone back because believe bonkers both boy but calendar cant come conference crazy dates does else ever feel flies four going guess has have having here im it just like more motacon of on post replace report robots some still straight talk than the theyre things times training two up was were when will yall youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://theproductmindedqa.com/what-a-difference-a-year-makes/",
+      "title": "What a Difference a Year Makes",
+      "description": "In September, I'm leading a masterclass on influence at MoT , covering what I've experienced as the leader being influenced rather than the person doing the…",
+      "date": "2026-08-12",
+      "topics": [],
+      "description_html": "<p>In September, I'm <a href=\"https://www.ministryoftesting.com/online-events/influence-from-the-other-side-of-the-table-100926?ref=theproductmindedqa.com\">leading a masterclass on influence at MoT</a>, covering what I've experienced as the leader being influenced rather than the person doing the influencin…</p>",
+      "_words": "a on the i are at both how im in ive my after ago alone and as being calendar countdown covering desktop doing double even experienced find giving got have id influence influenced influencing job leader leading leav left let long loved masterclass me mot motacon october of one ownership person quality rather real september share slides talk teams telling than that to unemployed was what whether wondering write year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://theproductmindedqa.com/mystery-bread/",
+      "title": "Mystery Bread",
+      "description": "There's a belief that, when I share it, will sometimes make other folks in software tilt their heads at me. The goal of QA teams isn't good testing. The goal isn't…",
+      "date": "2026-06-20",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>There's a belief that, when I share it, will sometimes make other folks in software tilt their heads at me.</p><p>The goal of QA teams isn't good testing. </p><p>The goal isn't eve…</p>",
+      "_words": "the testing and goal is one to at in isnt not right software teams that way a about belief best but certainly conversation coverage develop do does doing even folks get go good heads help i it its make many me of often only other our part places qa quality share sometimes still supposed testin their there theres things tilt we what when will yet",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

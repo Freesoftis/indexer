@@ -1,0 +1,58 @@
+{
+  "url": "https://www.devas.life/rss/",
+  "posts": [
+    {
+      "link": "https://www.devas.life/before-ai-i-learned-programming-by-crashing-my-apps-over-and-over/",
+      "title": "Want to learn programming in the AI era? Then crash your apps a lot",
+      "description": "Hey, what's up? It's Takuya here. I'm the solo developer of Inkdrop , a note-taking app for people who develop with AI. Now that you can just ask AI for code, it has…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding",
+        "using-ai",
+        "ai-in-education"
+      ],
+      "description_html": "<p>Hey, what's up? It's <a href=\"https://x.com/inkdrop_app?ref=devas.life\">Takuya</a> here. I'm the solo developer of <a href=\"https://www.inkdrop.app/?utm_source=devas.life&amp;utm_medium=blog&amp;utm_campaign=how-i-learned-programming-before-ai\">Inkdrop</a>, a note-taking app for people who develop with AI.</p><p>Now that you can just ask AI for code, it has be…</p>",
+      "_words": "the a ai for to who and are inkdrop just learn note of on people programming taking that app ask bec become beginners can code day develop developer discord down each everything find had hard hardest has he here hey his im is it its learning me much notes now other part reason relying solo started still takuya there told too trying up user whats with without writes you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.devas.life/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
+      "title": "How I auto-generate narrated feature videos for my app with Remotion and Claude Code",
+      "description": "Automate everything except your taste! Hi, it's Takuya here. As a solo developer, I sometimes film a video about a new version of my app called Inkdrop , where I…",
+      "date": "2026-12-11",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>Automate everything except your taste! Hi, it's <a href=\"https://x.com/inkdrop_app?ref=devas.life\">Takuya</a> here.</p><p>As a solo developer, I sometimes film a video about a new version of my app called <a href=\"https://www.inkdrop.app/?utm_source=devas.life&amp;utm_medium=blog&amp;utm_campaign=how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code\">Inkdrop</a>, where I explai…</p>",
+      "_words": "the a and i app for here it my new to video about an article as automate been bug called can claude code developer doing everything example except explain features film fixes generating great has hi how id im improvements in inkdrop is its jump just like manual mobile of ones or recently release remotion right share sk solo sometimes started takuya taste these this user version videos where with working you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.devas.life/how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant/",
+      "title": "How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant",
+      "description": "Hey, what's up? It's Takuya here. I'm an indie developer based in Japan, and I make a living by developing and selling an app called Inkdrop on my own. Over the past…",
+      "date": "2026-11-25",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "<p>Hey, what's up? It's <a href=\"https://x.com/craftzdog?ref=devas.life\">Takuya</a> here. I'm an indie developer based in Japan, and I make a living by developing and selling an app called <a href=\"https://www.inkdrop.app/?utm_source=devas.life&amp;utm_medium=blog&amp;utm_campaign=how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant\">Inkdrop</a> on my own.</p><p>Over the past 2…</p>",
+      "_words": "i my to a an and it automating bookkeeping by in is japan little of so the up 2 3 about admin ai all almost app as assistant based been business called can developer developing handle here hey how id im indie inkdrop its ive j like living lot make months on out outsource over own past proprietor run selling set share sole specific takuya that there this turned used whats work",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "18": 1
+      }
+    }
+  ]
+}

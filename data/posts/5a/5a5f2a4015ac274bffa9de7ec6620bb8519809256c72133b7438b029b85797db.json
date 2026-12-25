@@ -1,0 +1,60 @@
+{
+  "url": "https://www.petemillspaugh.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://petemillspaugh.com/request-for-books",
+      "title": "Request For Books",
+      "description": "This is a Request For Books, much like YC’s Request For Startups or a conference’s Call For Papers, except that I have no funding nor platform to offer. Really it’s…",
+      "date": "2026-12-18",
+      "topics": [
+        "books",
+        "business-books"
+      ],
+      "description_html": "<p>This is a Request For Books, much like YC’s <a href=\"https://www.ycombinator.com/rfs\">Request For Startups</a> or a conference’s Call For Papers, except that I have no funding nor platform to offer. Really it’s j…</p>",
+      "_words": "a for the book i or error is like of regret request that to we about aftermath at be books call come conferences could crisis dont except faceboo facebook funding good have im it its just list misinformation much no nor not occasionally offer papers platform proposed qualified really say something specific startups tackle think this title titles twitter up want what with would write ycs",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://petemillspaugh.com/1-in-100-americans-wrote-a-book-last-year",
+      "title": "1 in 100 Americans wrote a book last year",
+      "description": "I got that figure—1 in 100 Americans—and the below slide from Jane Friedman ’s talk at Books by the Banks in Cincinnati a few weeks ago. The underlying data is from…",
+      "date": "2026-12-03",
+      "topics": [
+        "books"
+      ],
+      "description_html": "<p>I got that figure—1 in 100 Americans—and the below slide from <a href=\"https://janefriedman.com\">Jane Friedman</a>’s talk at <a href=\"https://booksbythebanks.org\">Books by the Banks</a> in Cincinnati a few weeks ago. The underlying data is from a…</p>",
+      "_words": "the in a and books book by counted four from is isbn same so 1 100 2025 ago americans are article at audiobook author baity banks be because below cincinnati click could data each ebook few figure format friedman gets got hardcover here i its jane little million moreover multiple my output own paperback publish publishers s slide sorry talk that times title topped underlying weekly weeks would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://petemillspaugh.com/how-to-name-a-book",
+      "title": "How to name a book",
+      "description": "I don’t love the working title of my book . I think I can come up with a better one. Right now, I’m calling it dot com et al. , which I borrowed from a blog post I…",
+      "date": "2026-12-02",
+      "topics": [
+        "domain-names"
+      ],
+      "description_html": "<p>I don’t love the working title of my <a href=\"https://dotcom.press\">book</a>. I think I can come up with a better one.</p> <p>Right now, I’m calling it <em>dot com et al.</em>, which I borrowed from a <a href=\"https://petemillspaugh.com/dot-com\">blog post</a> I wrot…</p>",
+      "_words": "i a of the it now al com dot et lowercase moment right think title added against ago all as better blog book books borrowed but calling can cased certain come couple domains dont form from goes grain has hot im in internet is its ive life love my one panache plus post reading secret since so subtitle too traditionally up which with working written wrote years youre",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

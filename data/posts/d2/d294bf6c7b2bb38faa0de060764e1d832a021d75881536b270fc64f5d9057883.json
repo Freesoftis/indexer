@@ -1,0 +1,56 @@
+{
+  "url": "https://www.kadirkid.dev/rss/",
+  "posts": [
+    {
+      "link": "https://www.kadirkid.dev/exploring-mtls/",
+      "title": "Exploring mTLS",
+      "description": "Like most apps, we have some resources that need to be protected more carefully than others. In our case, this included sensitive data that should only be available…",
+      "date": "2026-05-07",
+      "topics": [
+        "apps",
+        "authentication"
+      ],
+      "description_html": "<p>Like most apps, we have some resources that need to be protected more carefully than others. In our case, this included sensitive data that should only be available t…</p>",
+      "_words": "a app that the access be data for our sensitive to us we actors and apps around at available bad based but carefully case differently eventually every flow forced from have in included like little look model more most mostly need not of only others part problem protected protection required resources scrape seeing should some started than them they this through token tokens trusted was were while without work would",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.kadirkid.dev/unleash-the-power-of-coil-3-crafting-custom-fetchers-and-mappers-for-image-loading-mastery/",
+      "title": "Unleash the Power of Coil 3: Crafting Custom Fetchers and Mappers for Image Loading Mastery",
+      "description": "Coil is a powerful image loading library for Android that has been around for a while now. It's known for its simplicity and ease of use, but it also has many…",
+      "date": "2024-06-02",
+      "topics": [
+        "images"
+      ],
+      "description_html": "<p><a href=\"https://coil-kt.github.io/coil/?ref=kadirkid.dev\">Coil</a> is a powerful image loading library for Android that has been around for a while now. It's known for its simplicity and ease of use, but it also has many advance…</p>",
+      "_words": "for of its use a advanced but coil features has i is it more powerful that alpha also an and android around be been box can cases coil3 currently dont ease ended enough even get good image in into known kotlin leveraged leveraging library loading looking make making many me most multiplatform my needs now out recently simplicity some started supports the to up using which while wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.kadirkid.dev/paging3-testing/",
+      "title": "Paging3: Testing",
+      "description": "Now that you've implemented Paging3, it's essential to pair it with a robust testing strategy. This involves testing data loading components ( PagingSource ) to…",
+      "date": "2024-06-02",
+      "topics": [],
+      "description_html": "<p>Now that you've implemented Paging3, it's essential to pair it with a robust testing strategy. This involves testing data loading components (<code>PagingSource</code>) to ensure…</p>",
+      "_words": "to as testing the this it artifact expected paging3 ui 0 2 3 a add alpha03 an at called can components correct data ensure essential facilitate find flow has here implemented in information involves its link loading luckily more now pager paging pagingsource pair passed passes process released robust states strategy th that they use verify was well with work you youve",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "5": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

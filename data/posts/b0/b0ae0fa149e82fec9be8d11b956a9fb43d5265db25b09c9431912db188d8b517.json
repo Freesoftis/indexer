@@ -1,0 +1,60 @@
+{
+  "url": "https://craigmonsen.com/feed/",
+  "posts": [
+    {
+      "link": "https://craigmonsen.com/2026/07/13/the-last-mile-to-clinic/",
+      "title": "The Last Mile to Clinic: Why Democratized Software Means Something Different in Healthcare",
+      "description": "Last Friday, as I left the house for clinic, I dictated two prompts into my phone as an experiment. The first: In a single shot, provide me a dashboard of the most…",
+      "date": "2026-07-13",
+      "topics": [
+        "healthcare"
+      ],
+      "_words": "a the as i of single and in my phone shot that an be can care characters clinic commission cost create dashboard data dictated elon experiment few fighter first for friday game has health house included industry into it last left mark massachusetts maybe me most musk on other play player policy prompts provide ran recent second selectable should street titans total two uh ums verbatim versus will zuckerberg",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://craigmonsen.com/2026/06/01/home-hub-building-the-household-assistant-i-couldnt-buy/",
+      "title": "Home Hub: Building the Household Assistant I Couldn’t Buy",
+      "description": "Running a home is not for the faint of heart. I have heard, seen, and in some cases tried to implement all manner of home productivity systems. Lately, our family…",
+      "date": "2026-06-01",
+      "topics": [
+        "smart-home",
+        "homes",
+        "calendars"
+      ],
+      "_words": "the and a of all calendar home in me on actually appointments arrive between bills but cases chores emails faint family for google grocery has have heard heart household i implement inboxes information is it its kitchen land lately list live lives manner maybe my not notices one our places productivity running school seen sends settled shipping six skylight some split systems to touchscreen tried where wife works",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://craigmonsen.com/2026/04/13/when-you-needed-to-pay-attention/",
+      "title": "When You Needed to Pay Attention",
+      "description": "Since ChatGPT launched in November 2022, there have been hundreds of AI releases. If you tried to follow all of it, you drowned. If you ignored all of it, you missed…",
+      "date": "2026-04-14",
+      "topics": [
+        "chatgpt",
+        "chatbots"
+      ],
+      "_words": "to of you the all chatgpt if it me my 2022 a ai and at been by capability ceiling changes count drowned eight experimentation find follow for genuine ground have hundreds i identify ignored important in jump launched least led lot ma mental middle missed model moments november personally possible qualify releases required roughly seemed since something step that there these tried update wanted was were what where",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.duy.dev/rss/",
+  "posts": [
+    {
+      "link": "https://blog.duy.dev/multi-tenant-llm-gateway-policy-contract/",
+      "title": "A Multi-Tenant LLM Gateway Needs More Than Model Routing",
+      "description": "A customer support product starts with one model and one API key. Later, one customer requires regional processing, another buys a larger context window, and a third…",
+      "date": "2026-12-18",
+      "topics": [
+        "networking"
+      ],
+      "description_html": " <p>A customer support product starts with one model and one API key. Later, one customer requires regional processing, another buys a larger context window, and a third…</p>",
+      "_words": "a and one customer for limits makes which adding another api buys capability configured constrained context correctness data decision deployment differences does every execution gateway how i it its key larger later llm long longer may model monthly not process processing product provider regional request requires resolve route second spend spending starts strict support table the third this those under useful wants window with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.duy.dev/soft-deletes-need-a-retention-contract/",
+      "title": "Soft Deletes Need a Retention Contract",
+      "description": "A user deletes a project, the interface removes it from the list, and support restores it a week later. That seems straightforward until the project name has been…",
+      "date": "2026-12-11",
+      "topics": [
+        "deletion"
+      ],
+      "description_html": " <p>A user deletes a project, the interface removes it from the list, and support restores it a week later. That seems straightforward until the project name has been reu…</p>",
+      "_words": "a the it an decision deleted is or project and at background been behaviors changing continues define deletes deletion does export from has how includes interface later lifecycle list long may modify name named not notifications object observe operations removes restores retain retained retention reused rows second seems sending soft still straightforward support that those timestamp until user week which while worker",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.duy.dev/api-retries-need-a-retry-budget/",
+      "title": "API Retries Need a Retry Budget",
+      "description": "A dependency becomes slow, so each caller retries twice. Its caller also retries twice. One user action can now produce nine downstream attempts, exactly when the…",
+      "date": "2026-12-04",
+      "topics": [
+        "retries"
+      ],
+      "description_html": " <p>A dependency becomes slow, so each caller retries twice. Its caller also retries twice. One user action can now produce nine downstream attempts, exactly when the dep…</p>",
+      "_words": "the a retries caller can dependency each retry to twice action also an attempts becomes budget capacity ch complements create designing downstream enough exactly extra handle has idempotency idempotent if in incident is isolation it its least limits looks make means modest nine now often one operation overload policy produce repeated service slow so still system them they together user when willing work worse",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

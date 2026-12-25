@@ -1,0 +1,55 @@
+{
+  "url": "https://www.computerweekly.com/rss/Latest-IT-news.xml",
+  "posts": [
+    {
+      "link": "https://www.computerweekly.com/news/366655871/Quantum-computing-puts-UAE-cyber-security-in-focus",
+      "title": "Quantum computing puts UAE cyber security in focus",
+      "description": "Quantum computing could transform drug discovery, artificial intelligence and scientific…",
+      "date": "2026-12-18",
+      "topics": [
+        "post-quantum"
+      ],
+      "description_html": "Quantum computing could transform drug discovery, artificial intelligence and scientific resea…",
+      "_words": "to for quantum a ability accelerating according and artificial but computing could cto discovery drug encryption era existing hirvimies intelligence is its janne methods need of organisations post prepare quantumgate research scientific the transform undermine",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control",
+      "title": "The agentic tightrope: balancing AI autonomy with enterprise control",
+      "description": "Amid ongoing debate over the security of artificial…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": "Amid ongoing debate over the security of artificial intelligence,…",
+      "_words": "the and of security agentic amid among artificial buyers considers debate develop end how in intelligence maintain ongoing over subject systems tank think to trust users",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
+      "title": "Hire AI agents like you hire staff members",
+      "description": "Amid ongoing debate over the security of artificial…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": "Amid ongoing debate over the security of artificial intelligence,…",
+      "_words": "the and of security agentic amid among artificial buyers considers debate develop end how in intelligence maintain ongoing over subject systems tank think to trust users",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

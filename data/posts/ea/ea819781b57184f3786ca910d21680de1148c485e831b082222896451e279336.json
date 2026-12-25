@@ -1,0 +1,61 @@
+{
+  "url": "https://eevis.codes/feed.xml",
+  "posts": [
+    {
+      "link": "https://eevis.codes/blog/2026-05-29/autofilling-in-the-blanks/",
+      "title": "Autofilling in the Blanks",
+      "description": "If you have forms in your app that collect user information, autofill is one of the easiest accessibility wins you can add. Autofill is both an accessibility and a…",
+      "date": "2026-05-29",
+      "topics": [
+        "autocomplete"
+      ],
+      "description_html": " <p>If you have forms in your app that collect user information, autofill is one of the easiest accessibility wins you can add. Autofill is both an accessibility and a us…</p>",
+      "_words": "a autofill is the to you accessibility and can data in of text that what add address an anyway app are both code collect coupl easiest email feature few fields fill forms full have having if information it its just lines mention name one or password previously related saved so support technique type types typically usability user users uses wins with without your",
+      "_counts": {
+        "0": 4,
+        "5": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://eevis.codes/blog/2026-04-30/more-accessible-focus-indicators-with-compose/",
+      "title": "More Accessible Focus Indicators with Compose",
+      "description": "Last summer, I wrote a blog post about focus management with Compose. Ever since, I’ve had drafts of this post, but I didn’t get to finalize it until now. The blog…",
+      "date": "2026-04-30",
+      "topics": [
+        "keyboards",
+        "accessibility"
+      ],
+      "description_html": " <p>Last summer, I wrote a blog post about focus management with Compose. Ever since, I’ve had drafts of this post, but I didn’t get to finalize it until now. The blog po…</p>",
+      "_words": "focus indicators about post blog compose in and but i the this to with a accessibility accessible all are as available didnt drafts ever finalize first general get had how is it its ive keyboard last lets make management more name now of show since so suggests summer talk talking that them until were where wrote",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://eevis.codes/blog/2026-03-07/about-invisibility-propaganda-and-assumptions-of-incompetence/",
+      "title": "About Invisibility, Propaganda, and Assumptions of Incompetence",
+      "description": "This is a submission for the 2026 WeCoded Challenge : Echoes of Experience It’s the time of the year when I feel most conflicted. Tomorrow’s International Women’s…",
+      "date": "2026-03-07",
+      "topics": [
+        "women"
+      ],
+      "description_html": " <p><em>This is a submission for the <a href=\"https://dev.to/challenges/wecoded-2026\">2026 WeCoded Challenge</a>: Echoes of Experience</em></p> <p>It’s the time of the year when I feel most conflicted. Tomorrow’s International Women’s Day,…</p>",
+      "_words": "the of and day in when a equality international is its men time usually 19th 2026 about all also as asking between but canths challenge conflicted course dat days echoes experience far feel finland for gone has have how i ive man march mens minna most not on past start submission telling these this tomorrows too we wecoded witnessed womens year years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

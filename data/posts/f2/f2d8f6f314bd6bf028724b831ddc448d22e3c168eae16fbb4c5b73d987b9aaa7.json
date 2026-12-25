@@ -1,0 +1,58 @@
+{
+  "url": "https://thelittlelettersmith.com/feed/",
+  "posts": [
+    {
+      "link": "https://thelittlelettersmith.com/shortcut-for-finding-squares-of-numbers-ending-with-five/",
+      "title": "Shortcut for Finding Squares of Numbers Ending With Five",
+      "description": "The last two digits would be 25 (since 5*5=25) The digits before this 25 will be the product of the number before five in the question and…",
+      "date": "2026-12-15",
+      "topics": [
+        "numbers"
+      ],
+      "description_html": "<p>The last two digits would be 25 (since 5*5=25)<br> The digits before this 25 will be the product of the number before five in the question and t…</p>",
+      "_words": "the 25 digits of by is last two 5 answer are be before find have hence if out preceded square to we 2 3 56 5625 6 625 7 75 8 and five in multiplied number product question same since so successor this which will would",
+      "_counts": {
+        "0": 13,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "22": 1
+      }
+    },
+    {
+      "link": "https://thelittlelettersmith.com/the-dance-in-the-pond/",
+      "title": "The Dance in the Pond",
+      "description": "Painting by ©…",
+      "date": "2026-12-13",
+      "topics": [
+        "ponds",
+        "painting"
+      ],
+      "description_html": "<p><br> <em>Painting by © H…</em></p>",
+      "_words": "acrylic by canvas hasan on painting wadud",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://thelittlelettersmith.com/separation-techniques-grade-9-chemistry/",
+      "title": "Separation Techniques: Grade 9 Chemistry",
+      "description": "We are going to lightly take a look at the ways we can separate a mixture, as taught in grade 9 NCERT / CBSE. We will look at: Coagulation Distillation…",
+      "date": "2026-11-22",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>We are going to lightly take a look at the ways we can separate a mixture, as taught in grade 9 NCERT / CBSE. We will look at:</p> <ol> <li>Coagulation</li> <li>Distillation</li> <li>Centrifugation</li>…</ol>",
+      "_words": "a to the coagulation is mixture separate we at in look of two used 9 adding allowing alum an and are as by can cbse centrifugation chromatography clog clump clumps coagulant component components distillation example fitkari forming fun going grade have lightly method mud ncert one or other reading same says take taught this us water ways while will फिटकरी",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

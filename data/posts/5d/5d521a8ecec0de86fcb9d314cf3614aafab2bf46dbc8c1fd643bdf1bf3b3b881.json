@@ -1,0 +1,55 @@
+{
+  "url": "https://www.deepfocusreview.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.deepfocusreview.com/kare-11-dunesday-reviewed/",
+      "title": "KARE 11: “Dunesday” Reviewed",
+      "description": "Dear readers, This morning, I visited KARE 11 Saturday, the weekend morning show of Minnesota’s local NBC affiliate, to review the two…",
+      "date": "2026-12-19",
+      "topics": [
+        "dune"
+      ],
+      "description_html": "<p>Dear readers, This morning, I visited KARE 11 Saturday, the weekend morning show of Minnesota’s local NBC affiliate, to review the two big…</p>",
+      "_words": "the first to 11 dunesday i kare morning review this two weekend affiliate appeared at battling big box but dear deep disappointing discussed dune engrossing films focus is it local masterful minnesotas nbc next of office on out part post readers releases reviewed saturday show still thanks three visited which",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.deepfocusreview.com/best-films-of-2026-with-gorman-in-the-morning/",
+      "title": "Best Films of 2026 with Gorman in the Morning",
+      "description": "Dear readers, I paid an early visit to Gorman in the Morning on KQRS (92.5 FM), Minnesota’s rock radio station, to once again talk about…",
+      "date": "2026-12-18",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p>Dear readers, I paid an early visit to Gorman in the Morning on KQRS (92.5 FM), Minnesota’s rock radio station, to once again talk about n…</p>",
+      "_words": "gorman of the 2026 and films in morning on to with 5 92 about again an appeared best dear deep each early favorite first fm focus from guest host hosts hyden i including kqrs minnesotas movies my new once our paid post published radio readers recently review rock ryder selections several shared some station steve steven talk visit we",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.deepfocusreview.com/reviews/avengers-doomsday/",
+      "title": "Avengers: Doomsday",
+      "description": "Over the past several years, Kevin Feige and his Marvel Cinematic Universe writers have backed themselves into a corner with increasingly…",
+      "date": "2026-12-18",
+      "topics": [
+        "superheroes"
+      ],
+      "description_html": "<p>Over the past several years, Kevin Feige and his Marvel Cinematic Universe writers have backed themselves into a corner with increasingly head-spinnin…</p>",
+      "_words": "and the avengers doomsday first that to a aims america appeared backed captain cinematic corner correct course deep feige focus had have head hero his increasingly interconnectivity into introductions iron kevin lack leading man marvel movies multiverse off on one over past post power review several spinning staying storylines themselves thor universe up with writers years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    }
+  ]
+}

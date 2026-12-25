@@ -1,0 +1,53 @@
+{
+  "url": "https://lactobacto.com/feed/",
+  "posts": [
+    {
+      "link": "https://lactobacto.com/2026/12/16/almost-all-research-papers-defending-ultraprocessed-foods-have-ties-to-food-industry/",
+      "title": "Almost All Research Papers Defending Ultraprocessed Foods Have Ties to Food Industry",
+      "description": "Ultraprocessed foods Credit: Wikipedia. Ultraprocessed foods have been under attack because of all the chemicals added to make these prepared food products . They…",
+      "date": "2026-12-16",
+      "topics": [
+        "nutrition"
+      ],
+      "description_html": "Ultraprocessed foods Credit: Wikipedia. <p><strong>Ultraprocessed foods</strong> have been under attack because of all the <strong>chemicals added to make these prepared food products</strong>. They cont…</p>",
+      "_words": "foods of research ultraprocessed and chemicals effects found health problems that 3 91 a added all any are artificial as attack because been colors contain credit disputes finding flavors food from funded have in independent industry j keeps kitchens make not or ordinary prepared preservatives products recent review such the these they to under whatsoever while wikipedia",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://lactobacto.com/2026/12/15/marigolds-in-december/",
+      "title": "Marigolds in December!",
+      "description": "Marigolds in December! Today is December 15, 2016.…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "Marigolds in December! <p>Today is December 15, 2016. Meteorologi…</p>",
+      "_words": "december in marigolds is today 15 2016 66 and area blooming degrees found it meteorological metro nyc some still the winter yet",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://lactobacto.com/2026/12/12/microplastics-detected-in-kidney-and-bladder-stones/",
+      "title": "Microplastics Detected In Kidney and Bladder Stones",
+      "description": "Microplastics Credit: Wikipedia Microplastics are everywhere, including in all of us. A recent study found that every kidney and bladder stone collected from 13…",
+      "date": "2026-12-13",
+      "topics": [
+        "plastics",
+        "poisoning"
+      ],
+      "description_html": "Microplastics Credit: Wikipedia <p><strong>Microplastics</strong> are everywhere, including in all of us. A recent <a href=\"https://www.auajournals.org/doi/abs/10.1097/JU.0000000000005237\">study</a> found that every <strong>kidney and bladder stone</strong> collected from 13 patie…</p>",
+      "_words": "and the all in microplastics of bladder kidney polyethylene stones 13 6 a albuquerque are at butadiene chloride collected consistently conta contained credit detected even every everywhere found from hospital including mexico nanoplastics new nylon patients pieces plastic plastics polyvinyl recent rubber smaller stone study styrene terephthalate that university us were wikipedia",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

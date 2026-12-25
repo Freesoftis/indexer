@@ -1,0 +1,48 @@
+{
+  "url": "https://blog.dark.ca/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.dark.ca/posts/16-years-of-devopsdays/",
+      "title": "16 Years of DevOpsDays: A Look at the Numbers",
+      "description": "Since the first DevOpsDays in Ghent in 2009, the community has organised well over 700 events across every populated continent.…",
+      "date": null,
+      "topics": [
+        "devops"
+      ],
+      "_words": "the in no 2009 a events of to 2020 2026 700 81 across arc barrier bord community continent costs devopsdays early entry every first format from ghent grew handful has heres history like logistics long looks lowered organised over pandemic peak populated shape since steadily that travel venue virtual well what year years yes",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.dark.ca/posts/building-a-mostly-reliable-ai-research-assistant/",
+      "title": "Building a (mostly) reliable research assistant",
+      "description": "If you install software from a public package registry (npm, PyPI, Crates, etc.), every security decision that registry makes sits…",
+      "date": null,
+      "_words": "you dont registry the a your and boundary build crates decide decision enforce etc every fails from if infrastructure inside install into is m makes means npm package policies public publisher pypi run security set sits software sonatype straight studied surface that this to tracked travels trust verified well what whatever",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://blog.dark.ca/posts/easily-keep-you-local-git-repo-up-to-date/",
+      "title": "Easily keep your local git repo up to date",
+      "description": "(This post originally appeared on dev.to ) Here's how to keep your clone of a Git repository current with upstream quickly and…",
+      "date": null,
+      "_words": "git to upstream and checkout fetch of refs this your a alias appeared assembly clone config current dev efficiently go good heads heres how http into just keep l local main on originally pop post quickly refresh remote remotes repository required snippet some the ur url with youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

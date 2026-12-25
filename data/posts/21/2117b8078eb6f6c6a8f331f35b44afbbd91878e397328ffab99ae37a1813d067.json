@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.danieltanfh.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.danieltanfh.com/2026/12/a-soft-approach-to-quantum-mechanics-basics-part-2",
+      "title": "A Soft Approach to Quantum Mechanics Basics (Part 2): Spacetime and Electromagnetism",
+      "description": "A Soft Approach to Quantum Mechanics Basics (Part 2): Spacetime and Electromagnetism Before we continue exploring the quantum nature of reality, we would need to…",
+      "date": "2026-12-13",
+      "topics": [
+        "quantum"
+      ],
+      "description_html": " <h1>A Soft Approach to Quantum Mechanics Basics (Part 2): Spacetime and Electromagnetism</h1> <p>Before we continue exploring the quantum nature of reality, we would need to take…</p>",
+      "_words": "to of quantum the in a and electromagnetism mechanics spacetime that we 2 affects approach are basics before brings continue describing detour discovery due earliest electrons exploring historical how interactions is know led lives matter more nature need one part particular reality small soft strangeness structure take theory this ultimately us which would",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.danieltanfh.com/2026/11/papers",
+      "title": "Papers",
+      "description": "Papers Quantum Observers 1. Observers in quantum field theory cannot be fundamental excitations Fundamental Standard Model excitations cannot carry the observer…",
+      "date": "2026-11-28",
+      "topics": [
+        "quantum",
+        "math-physics",
+        "particle-physics"
+      ],
+      "description_html": " <h1>Papers</h1> <h2>Quantum Observers</h2> <a href=\"https://blog.danieltanfh.com/2026/11/observers-in-qft-cannot-be-fundamental-excitations\"><strong>1. Observers in quantum field theory cannot be fundamental excitations</strong></a><br> Fundamental Standard Model excitations cannot carry the observer role.…",
+      "_words": "the pointer quantum and cannot excitations fermionic field fundamental lack matter observers theory 1 2 2026 a are be bosons carry composite composites current currents detectors dirac doi i ijqf in is lived long macroscopic massive massless model observable observables observer of on only papers pdf persistence quanta read role standard survive tetrad worldline",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.danieltanfh.com/2026/11/deriving-standard-model-gauge-group-from-internal-bundle",
+      "title": "Deriving the Standard Model gauge group from the internal bundle of one matter field",
+      "description": "Deriving the Standard Model gauge group from the internal bundle of one matter field Matter-Wave Field · Paper 1 of 2 1. Deriving the Standard Model gauge group (you…",
+      "date": "2026-11-28",
+      "topics": [
+        "math-physics"
+      ],
+      "description_html": " <h1>Deriving the Standard Model gauge group from the internal bundle of one matter field</h1> Matter-Wave Field · Paper 1 of 2 <strong>1. Deriving the Standard Model gauge group</strong> (you…",
+      "_words": "the model of standard 1 2 deriving field gauge group in matter progress 2026 a are bundle coming current daniel doi draft drafting fook for from go hao here i independent institute internal international journal mills modern no november one only paper pdf pending physics preprint primary ronin scholarship show soon source status submission tan target that wave work yang you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

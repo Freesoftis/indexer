@@ -1,0 +1,56 @@
+{
+  "url": "https://erik.thauvin.net/blog/feed",
+  "posts": [
+    {
+      "link": "https://erik.thauvin.net/blog/posts/11576/toots-du-jour-dec-17",
+      "title": "Toots du Jour (Dec 17)",
+      "description": "Java and Kotlin by IntelliJ IDEA Comes to Neovim: An Early Holiday Gift #ide #intellij #intellijidea #java #jetbrains #kotlin #lazyvim #neovim…",
+      "date": "2026-12-18",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<ul><li>Java and Kotlin by IntelliJ IDEA Comes to Neovim: An Early Holiday Gift <a href=\"https://mastodon.social/tags/ide\">#ide</a> <a href=\"https://mastodon.social/tags/intellij\">#intellij</a> <a href=\"https://mastodon.social/tags/intellijidea\">#intellijidea</a> <a href=\"https://mastodon.social/tags/java\">#java</a> <a href=\"https://mastodon.social/tags/jetbrains\">#jetbrains</a> <a href=\"https://mastodon.social/tags/kotlin\">#kotlin</a> <a href=\"https://mastodon.social/tags/lazyvim\">#lazyvim</a> <a href=\"https://mastodon.social/tags/neovim\">#neovim</a> <a href=\"https://blog.jetbrains.com/idea/2026/12/java-and-kotlin-by-intellij-idea-comes-to-neovim-an-early-holiday-gift/\">blog.jetbrains.com/idea…</a></li></ul>",
+      "_words": "1 2026 jetbrains blog com java php rust 6 8 and idea intellij kotlin neovim rustlang 12 17 29 4 a an announcing api by comes critical decades developer early ecosystem finally fixes gets gift holiday ide in intellijidea it json lang latest lazyvim news of org phoronix released rustup security state the to took two why with www",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://erik.thauvin.net/blog/posts/11575/toots-du-jour-dec-16",
+      "title": "Toots du Jour (Dec 16)",
+      "description": "Introducing Kotlin Long-Term Security Support #java #jetbrains #kotlin #lts blog.jetbrains.com/kotlin/2026… # How…",
+      "date": "2026-12-17",
+      "topics": [
+        "kotlin"
+      ],
+      "description_html": "<ul><li>Introducing Kotlin Long-Term Security Support <a href=\"https://mastodon.social/tags/java\">#java</a> <a href=\"https://mastodon.social/tags/jetbrains\">#jetbrains</a> <a href=\"https://mastodon.social/tags/kotlin\">#kotlin</a> <a href=\"https://mastodon.social/tags/lts\">#lts</a> <a href=\"https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/\">blog.jetbrains.com/kotlin/2026…</a> <a href=\"https://mastodon.social/@ethauvin/117796097821254631\">#</a></li><li>How Kotlin…</li></ul>",
+      "_words": "kotlin java jetbrains ai com 2026 adk blog developers for jvm 0 2 agent agents anno announcing are based google googleblog graph how introducing long lts production security support term today using workflows",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://erik.thauvin.net/blog/posts/11574/karoshi",
+      "title": "Karōshi",
+      "description": "There’s no going back after this. KARŌSHI is an action-thriller set in a near-future Manhattan, where…",
+      "date": "2026-12-16",
+      "topics": [
+        "horror"
+      ],
+      "description_html": "<p></p> <p><em>There’s no going back after this. </em></p><p><em>KARŌSHI is an action-thriller set in a near-future Manhattan, where corp…</em></p>",
+      "_words": "a after action an and back beneath company corporate cultural death everyday exposes future going have he hidden in infiltrates is its karoshi life loyalty manhattan mysterious near no outsider polished powerful reshaped set surface system the theres this thriller tradition violent when where workers",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

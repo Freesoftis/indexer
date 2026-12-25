@@ -1,0 +1,59 @@
+{
+  "url": "https://www.taiuru.co.nz/feed/",
+  "posts": [
+    {
+      "link": "https://www.taiuru.co.nz/xmas-break-cyber-attack-readiness/?utm_source=rss&utm_medium=rss&utm_campaign=xmas-break-cyber-attack-readiness",
+      "title": "Xmas break – Cyber attack readiness",
+      "description": "Two timely reads before the summer break: cyber and technology outage readiness Two pieces published this week are worth reading for whānau, Māori organisations, iwi…",
+      "date": "2026-12-16",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": "<p>Two timely reads before the summer break: cyber and technology outage readiness</p> <p>Two pieces published this week are worth reading for whānau, Māori organisations, iwi…</p>",
+      "_words": "and the are ai before break cyber maori risk summer this two 1 369 anyone attackers because bell counted data decisions distracted driven entities favour for further gully holding holiday in incidents it iwi longer national ncsc of organisations outage period pieces potential published raise readiness reading reads significance staff t take teams technology thin threats timely week whanau worth year",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.taiuru.co.nz/colonisation-of-tv-of-tuvalu/?utm_source=rss&utm_medium=rss&utm_campaign=colonisation-of-tv-of-tuvalu",
+      "title": "Colonisation of .tv of Tuvalu",
+      "description": "Most people who use .tv have never heard of the Pacific country Tuvalu. To them .tv means ‘television’. The Tuvaluan people are invisible in the identifier that…",
+      "date": "2026-12-14",
+      "topics": [
+        "television"
+      ],
+      "description_html": "<p>Most people who use .tv have never heard of the Pacific country Tuvalu. To them .tv means ‘television’. The Tuvaluan people are invisible in the identifier that carri…</p>",
+      "_words": "the and of tv a domain history in internet is names on people another are articles by carries colonial colonisation contracts country countrys current digital foreign governance have heard historical identifier impacts indigenous invisible jurisdiction means most name never offshore pacific peop series standards tag technical television that their them this to tuvalu tuvaluan under use who",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.taiuru.co.nz/ai-music-chart-rules/?utm_source=rss&utm_medium=rss&utm_campaign=ai-music-chart-rules",
+      "title": "AI Music Chart Rules put Maori at risk",
+      "description": "Recorded Music NZ’s new AI rules leave Māori music more exposed than any other part of the Official Aotearoa Music Charts. The rules set eligibility criteria for…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-music",
+        "music"
+      ],
+      "description_html": "<p>Recorded Music NZ’s new AI rules leave Māori music more exposed than any other part of the Official Aotearoa Music Charts. The rules set eligibility criteria for AI-g…</p>",
+      "_words": "music rules the they ai for human is maori recorded recording a adapted and any aotearoa apply are article artistry asks at charts commentary criteria drawn eligibility exposed first from generated hard have industry international leave looks made mean more new nz nzs of official online only other part principles put recordings rightly set substantially test than that this to what whether wide",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

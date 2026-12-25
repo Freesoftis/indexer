@@ -1,0 +1,59 @@
+{
+  "url": "https://notes.seantaylor.work/feed/",
+  "posts": [
+    {
+      "link": "https://notes.seantaylor.work/ship-the-creator-kit/",
+      "title": "Ship The Creator Kit",
+      "description": "Hannah Walker, MIDiA Research, on how Prime Video is tapping into obsession : TikTok's UK press briefing in October noted that the official trailer for The Hunger…",
+      "date": "2026-12-18",
+      "topics": [
+        "hunger-games",
+        "tiktok"
+      ],
+      "description_html": "<p>Hannah Walker, MIDiA Research, on <a href=\"https://www.midiaresearch.com/blog/the-democratisation-of-fandom-how-prime-video-is-tapping-into-obsession\">how Prime Video is tapping into obsession</a>:</p> <blockquote> TikTok's UK press briefing in October noted that the official trailer for The Hunger Game…</blockquote>",
+      "_words": "the on creator in 000 227 4 8 a account amplifier amplifiers and are audience becomes beyond briefing but campaigns can de edit engine even fan fandom for games garnered go group hannah here how hunger into investments is its levers marketing midia million most noted obsession october official own powerful press prime reached reaping research small successful sunrise tapping target that tiktoks to trailer uk video views walker where",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://notes.seantaylor.work/automated-clearing-house/",
+      "title": "Automated Clearing House",
+      "description": "Justin Michael on the people who keep ACH running: The reason there's a mismatch between the technical reality of the ACH system and how it functions in practice is…",
+      "date": "2026-12-17",
+      "topics": [
+        "systems-thinking",
+        "automation"
+      ],
+      "description_html": "<p><a href=\"https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/\">Justin Michael</a> on the people who keep <a href=\"https://en.wikipedia.org/wiki/Automated_clearing_house\">ACH</a> running:</p> <blockquote> The reason there's a mismatch between the technical reality of the ACH system and how it functions in practice is d…</blockquote>",
+      "_words": "the to a ach people system who and have is of things two about around between by bypassed care determination drive due each every factor feed fixed force functions give handled how in intimate into it justin keep knowledge manually michael mismatch on or other overridden patched practice problem reality reason routed running shit single smart technical theres those with work you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://notes.seantaylor.work/nyt-in-the-age-of-amusement/",
+      "title": "NYT in the Age of Amusement",
+      "description": "The New York Times buying Letterboxd sent Ben Thompson back to his early-2026 Stratechery Interview with New York Times CEO Meredith Kopit Levien : I actually think…",
+      "date": "2026-12-16",
+      "topics": [
+        "journalism"
+      ],
+      "description_html": "<p>The New York Times buying Letterboxd sent Ben Thompson back to his early-2026 <a href=\"https://stratechery.com/2026/an-interview-with-new-york-times-ceo-meredith-kopit-levien-about-betting-on-humans-with-expertise/\">Stratechery Interview with New York Times CEO Meredith Kopit Levien</a>:</p> <blockquote> I actually think th…</blockquote>",
+      "_words": "of are the in millions new news products these times york 2026 a about actually and back becoming ben broadly but buying cases categories category ceo class coverage defined early either essence giant having his hundreds i interview is it just kopit leaders letterboxd levien lot meredith not or people portfolio sent some spaces spend stratechery tens that their then think this thompson time to where with world",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

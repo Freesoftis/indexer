@@ -1,0 +1,50 @@
+{
+  "url": "http://www.kirupa.com/modular/kirupa.xml",
+  "posts": [
+    {
+      "link": "https://www.kirupa.com/human_behavior/high_agency.htm",
+      "title": "High Agency: The Skill Nobody Teaches You",
+      "description": "High agency is the habit of finding a way around…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "High agency is the habit of finding a way around wh…",
+      "_words": "is it the way a agency and around build cant coach doesnt finding habit here high how in managers of school so teach to whatever",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.kirupa.com/ai_fundamentals/neoclouds.htm",
+      "title": "What Are Neoclouds?",
+      "description": "Neoclouds like CoreWeave rent GPUs by the hour to…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "Neoclouds like CoreWeave rent GPUs by the hour to AI…",
+      "_words": "and they to why ai by coreweave debt even fast gpus grew hour how labs like microsoft neoclouds people rent see so the their work worries",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.kirupa.chat/p/live-on-dec-18-startups-jobs-and",
+      "title": "Live on Dec 18: Startups, Jobs, and AI!",
+      "description": "Daniil Andreev and I go…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "ai-business"
+      ],
+      "description_html": "Daniil Andreev and I go live…",
+      "_words": "and 18 about ai andreev daniil dec go i job live market on startups talk the to",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

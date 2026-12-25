@@ -1,0 +1,60 @@
+{
+  "url": "https://4s.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://4s.bearblog.dev/re-if-you-can-have-dinner-with-anyone-in-the-world/",
+      "title": "Re: If you can have dinner with anyone in the world",
+      "description": "After I published my Bye, Bye, Bear Blog! post, Khoaly mailed me and invited me to participate in their Bearblog Carnival . I couldn't resist... If you can have…",
+      "date": "2026-12-14",
+      "topics": [
+        "drums",
+        "musicians"
+      ],
+      "description_html": "<p>After I published my <a href=\"https://4s.bearblog.dev/bye-bye-bear-blog/\">Bye, Bye, Bear Blog!</a> post, Khoaly mailed me and invited me to participate in their <a href=\"https://khoaly.xyz/if-you-can-have-dinner-with-anyone-in-the-world/\">Bearblog Carnival</a>. I couldn't resist...</p> <h3>If you can have dinner…</h3>",
+      "_words": "i in the a and bye his me or that them to was you 1980s after anyone as be bear bearblog best blog blunderyear call can carnival couldnt dinner dressed drummer even few for had have he heroes if invited khoaly known leftist like looked loved lyrics mailed mid models music my of one participate period post published queens r resist roger role taylor their want way whatever when who with world would younger",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://4s.bearblog.dev/pet-peeve-book-reviews/",
+      "title": "Pet Peeve: Book Reviews",
+      "description": "Imagine being the author of a book. You put a great deal of time, effort, and passion into writing it. You eagerly await the reviews, only to find that people give…",
+      "date": "2026-12-14",
+      "topics": [
+        "reviews",
+        "criticism"
+      ],
+      "description_html": "<p>Imagine being the author of a book. You put a great deal of time, effort, and passion into writing it. You eagerly await the reviews, only to find that people give yo…</p>",
+      "_words": "the a is of that and because book great it or time to you your also at author await b being but buyers content copy criticism deal does eagerly effort fault find five give hardly if imagine instead into last legitimate not one only other passion people poor print prospective put quality really received relevant reviewers reviews same say solely star they used was well which worth writing",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://4s.bearblog.dev/hell-yeah-i-miss-being-a-beginner/",
+      "title": "Hell Yeah, I Miss Being a Beginner",
+      "description": "Introduction A new friend recommended the book Hell Yeah or No by Derek Sivers 1 to me. The book is essentially a collection of very short chapters on the subject of…",
+      "date": "2026-12-14",
+      "topics": [
+        "learning",
+        "programming"
+      ],
+      "description_html": "<h3>Introduction</h3><p>A new friend recommended the book <em>Hell Yeah or No</em> by Derek Sivers<a href=\"https://4s.bearblog.dev/hell-yeah-i-miss-being-a-beginner/#fn-1\">1</a> to me. The book is essentially a collection of very short chapters on the subject of de…</p>",
+      "_words": "the of a i 1980s book early first it me on 1 6k acorn after an and atom began but by chapters collection computer currently derek determining doing entries essentially even few friend games got have hell im in introduction is ive just lost mere months my mysel new no or playing probably ram reading recommended reminded several short sivers something subject teaching that to very wasted weeks whats with worth yeah",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

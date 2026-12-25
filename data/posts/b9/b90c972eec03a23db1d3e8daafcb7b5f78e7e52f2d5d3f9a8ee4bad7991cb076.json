@@ -1,0 +1,51 @@
+{
+  "url": "https://karlosmid.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://karlosmid.com/2026/12/my-learning-bits-for-saturday-19th-december-2026/",
+      "title": "My learning bits from Testival meetup #85",
+      "description": "Thanks to Zeljko’s paid sabbatical , we have scheduled Testival meetups up to June 2027, which is the end of this season. We only need a topic, so I jumped in for…",
+      "date": "2026-12-19",
+      "topics": [
+        "testing",
+        "meetup"
+      ],
+      "description_html": "<p>Thanks to <a href=\"https://filipin.eu/sabbatical-2026\">Zeljko’s paid sabbatical</a>, we have scheduled Testival meetups up to June 2027, which is the end of this season. We only need a topic, so I jumped in for this…</p>",
+      "_words": "is the we a on to ai for got so testival thanks this where you zeljkos 2027 85 acceptance an and are did eight end enough free git hands have here honeymoon i in intro introductions jumped june last left meetups need of only paid pogon presentation proper report right sabbatical scale scepticism scheduled season stacks t testers there time topic up using venue were what which with",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://karlosmid.com/2026/12/my-learning-bits-for-friday-18th-december-2026/",
+      "title": "My learning bits for Friday of 18th December 2026",
+      "description": "Here are my learning bits for today: How to select people the wrong way:…",
+      "date": "2026-12-18",
+      "topics": [
+        "password-managers"
+      ],
+      "description_html": "<p>Here are my learning bits for today:</p> <ul> <li>How to select people the wrong way: <a href=\"https://read.perspectiveship.com/p/mcnamara-fallacy\">h…</a></li></ul>",
+      "_words": "1password https security 1leak another are autofill bits blog bug com fallacy for here how leak learning mcnamara my p people perspectiveship read select terra the to today way wrong www",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://karlosmid.com/2026/12/my-learning-bits-for-tuesday-15th-december-2026/",
+      "title": "My learning bits for Tuesday of 15th December 2026",
+      "description": "Here are my learning bits for today: Testival meetup report:…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>Here are my learning bits for today:</p> <ul> <li>Testival meetup report: <a href=\"https://filipin.eu/testival-85\">…</a></li></ul>",
+      "_words": "for https testival 12 2026 85 agent ai are bits coding com dotfiles elixir eu filipin here learning meetup mikezornek my notes posts report today workflow",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

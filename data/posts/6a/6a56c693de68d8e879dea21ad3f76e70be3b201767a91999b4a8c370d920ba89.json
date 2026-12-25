@@ -1,0 +1,61 @@
+{
+  "url": "https://ajaychavda.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://ajaychavda.com/blog/banned-em-dash-claude-found-other-habits",
+      "title": "I banned em dashes in Claude's replies. It resorted to bold labels.",
+      "description": "I don't like emdashes. I told claude that they were banned and never to use them. It followed directions but only if it knew I was reading. More on that below.…",
+      "date": "2026-12-19",
+      "topics": [
+        "em-dashes",
+        "llms"
+      ],
+      "description_html": "<p>I don't like emdashes. I told claude that they were banned and never to use them. It followed directions but only if it knew I was reading. More on that below.</p><p><strong>Claude…</strong></p>",
+      "_words": "5 and i the bold claude labels from in it more on opus sonnet that to use words 4 8 about as banned below but change changed colons comes directions dont emdashes far five fold followed if is jump knew like many model models most moved never newer of one only other own reading same so their them then they thing three times told used was week were which write",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://ajaychavda.com/blog/downvote-this-post",
+      "title": "AI made you vanilla. Congratulations.",
+      "description": "Today - I wrote about the Hacker News field sabotage manual . It showed how the voting-ring defence can be pointed at someone else's link and used to bury it…",
+      "date": "2026-12-18",
+      "topics": [
+        "using-ai",
+        "hacker-news"
+      ],
+      "description_html": "<p>Today - I wrote about the <a href=\"https://ajaychavda.com/blog/hacker-news-field-sabotage-manual\">Hacker News field sabotage manual</a>. It showed how the voting-ring defence can be pointed at someone else's link and used to bury it quietly.</p><p>I…</p>",
+      "_words": "it the this you and downvote flagged how i if one post said that a about at be being bury can defence elses field flag for got growth hack hacker heres im ironic is isnt ive lets link manual mean middle my news not now obvious of part point pointed probably prove quietly reasons replies ring sabotage showed skip so someone though to today used voting was without works wrote",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+      "title": "The Hacker News Field Sabotage Manual",
+      "description": "In 1944 the OSS printed the Simple Sabotage Field Manual, a booklet for ordinary people who wanted to slow an enemy factory without explosives. Insist on proper…",
+      "date": "2026-12-18",
+      "topics": [
+        "hacker-news"
+      ],
+      "description_html": "<p>In 1944 the OSS printed the Simple Sabotage Field Manual, a booklet for ordinary people who wanted to slow an enemy factory without explosives. Insist on proper chann…</p>",
+      "_words": "a the in of has it to 1944 accounts against an and assumes booklet by can channels committee coordinated damage detection do enemy everything explosives factory feed field for general group hacker hn homepage insist lot manual misfile news on ordinary oss own paperwork pattern people printed problem proper refer ring rules sabotage same simple slow someon submission systems this turning upvotes version voting wanted when who without you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

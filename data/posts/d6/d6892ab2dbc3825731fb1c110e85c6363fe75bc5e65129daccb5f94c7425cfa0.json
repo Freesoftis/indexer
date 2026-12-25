@@ -1,0 +1,48 @@
+{
+  "url": "https://www.anoteonarainynight.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.anoteonarainynight.com/november-reading/",
+      "title": "November Reading",
+      "description": "A wrap-up of November's reading.…",
+      "date": "2026-12-12",
+      "topics": [
+        "reading"
+      ],
+      "description_html": "A wrap-up of November's reading.…",
+      "_words": "i two up a and book enjoyed fine gave novembers of on one reading really that were wrap",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.anoteonarainynight.com/pressbaum/",
+      "title": "Pressbaum",
+      "description": "Pressbaum is a small commuter village near Vienna that has a…",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": "Pressbaum is a small commuter village near Vienna that has a…",
+      "_words": "a actual bus but by campus children come commuter every has hordes huge in is live many morning multi near not of or people pressbaum school small that there train vienna village",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.anoteonarainynight.com/krems-an-der-donau/",
+      "title": "Krems an der Donau",
+      "description": "Here's a few more photos from the…",
+      "date": "2026-12-01",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "Here's a few more photos from the…",
+      "_words": "a austria from in about ago an der donau few heres krems more photos the vault year",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

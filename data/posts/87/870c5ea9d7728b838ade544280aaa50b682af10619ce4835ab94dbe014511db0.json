@@ -1,0 +1,54 @@
+{
+  "url": "https://gavinray97.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "description": "Lean gets the headlines for AI math. But if what you want is \"make…",
+      "date": "2026-12-11",
+      "topics": [
+        "lean-prover",
+        "ai-agents"
+      ],
+      "description_html": "Lean gets the headlines for AI math. But if what you want is \"make s…",
+      "_words": "the for it what a agent ai and are at been better but code dafny decade does doing gets has headlines if is lean llms make math much on over says sure that tin want wrote you",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://gavinray97.github.io/blog/optimize-languages-for-verifying-code-not-writing-it",
+      "title": "Optimize Programming Languages for Verifying Code, Not Writing It",
+      "description": "If writing code is now the cheap part and establishing its correctness is the…",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-coding",
+        "programming-languages"
+      ],
+      "description_html": "If writing code is now the cheap part and establishing its correctness is the…",
+      "_words": "the code is language longer no of part a and are authors cheap correctness design establishing expensive humans ideal if its make many now primary sense sketch tradeoffs when writing",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://gavinray97.github.io/blog/undiscovered-public-knowledge",
+      "title": "Quasi-Riemann, Biologic Discovery, and Swanson's \"Undiscovered Public Knowledge\"",
+      "description": "From mathematical proofs to biological discoveries,…",
+      "date": "2026-10-21",
+      "topics": [
+        "ai-and-math"
+      ],
+      "description_html": "From mathematical proofs to biological discoveries, AI…",
+      "_words": "to across ai biological bringing connecting disciplines discoveries don from ideas is knowledge mathematical new proofs public scale swansons undiscovered",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

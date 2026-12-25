@@ -1,0 +1,49 @@
+{
+  "url": "https://joebakcoleman.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://joebakcoleman.com/news/",
+      "title": "What can experiments tell us about social media?",
+      "description": "Nature Communications published our paper on combining experiments…",
+      "date": "2026-12-16",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "Nature Communications published our paper on combining experiments wi…",
+      "_words": "of on social a about can combining communications community effects experiments feed media nature networks observations off one our paper persons published switching tell the us what whole with",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://joebakcoleman.com/blog/2026-12-03-manufacturing-independence-in-ai-evaluation-pt-2/",
+      "title": "Manufacturing Independence in AI Evaluation Pt. 2",
+      "description": "You apparently can't…",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "You apparently can't…",
+      "_words": "apparently cant coi glaring loopholes policy spell without you",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://joebakcoleman.com/blog/2026-11-28-manufacturing-independence-in-ai-evaluation/",
+      "title": "Manufacturing Independence in AI Evaluation",
+      "description": "Forget who…",
+      "date": "2026-11-28",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "Forget who watch…",
+      "_words": "who forget funds the them watchers watches",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

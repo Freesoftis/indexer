@@ -1,0 +1,57 @@
+{
+  "url": "https://sofiabelen.github.io/projects/index.xml",
+  "posts": [
+    {
+      "link": "https://sofiabelen.github.io/projects/pointer-provenance-in-rust-vs-cpp/",
+      "title": "Pointer Provenance in Rust vs C++",
+      "description": "I’ve been exploring Rust, and one topic that got me intrigued is pointer provenance, particularly because it’s not easy to visualize. To get a feel for vtables ,…",
+      "date": "2026-11-02",
+      "topics": [
+        "rust",
+        "pointers"
+      ],
+      "_words": "to i it what and got intrigued its me not provenance see so that the wanted a actual apart at because been but call can could easy exploring fact feel for function functions get in is ive lets like look looked memory more one only out particularly pointer pointers prove really respective rust same straightforward take their these this through topic turns visualize vtables was way we with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://sofiabelen.github.io/projects/visualizing-crossbeam-epoch-based-reclamation/",
+      "title": "Visualizing crossbeam Epoch Based Reclamation",
+      "description": "In my previous post we experienced first hand the horrors that can occur when attempting to use lock-free data structures with pointers. We left the question of how…",
+      "date": "2026-10-12",
+      "topics": [
+        "rust"
+      ],
+      "_words": "the a in this to with of that we when all attempting based bit by called can collector collects data deal deterministic dont ebr epoch experienced first free garbage hand have horrors how i is issue its java languages learned left like lock manner memory method my occur one open pointers post previous problem question recently reclamation runtime rust since solve structures t threads through unreachable use ways which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sofiabelen.github.io/projects/using-loom-to-catch-an-aba-bug/",
+      "title": "Using Loom to (Try To) Catch an ABA Bug in Lock-Free Rust",
+      "description": "This is a follow-up to my previous post , where we reproduced the ABA problem in a lock-free stack by manually sleeping the threads to achieve the desired…",
+      "date": "2026-09-20",
+      "topics": [
+        "rust",
+        "concurrency"
+      ],
+      "_words": "the to a is this executions for in my post aba according achieve an and bugs by c11 concurrent constitutes desired docs each explore finding follow free goal however life lock loom manually many memory model of offers permuting possible previous problem quote real reproduced run scheduling sleeping stack strategy test testing tests threads times undeniably under unviable up usa valid way we what where",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

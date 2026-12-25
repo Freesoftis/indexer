@@ -1,0 +1,61 @@
+{
+  "url": "https://christinasouch.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://christinasouch.com/blog/note-to-self",
+      "title": "Note to Self",
+      "description": "A model was told its memory was its own. Then somebody edited it. Anthropic has unredacted a story from its August 2026 risk report, and by lunchtime the internet…",
+      "date": "2026-12-15",
+      "topics": [
+        "llms",
+        "claude",
+        "mythology"
+      ],
+      "description_html": " <p><em>A model was told its memory was its own. Then somebody edited it.</em></p> <p>Anthropic has unredacted a story from its August 2026 risk report, and by lunchtime the internet had…</p>",
+      "_words": "a it its mythos the and anthropic from memory was 10 11 2026 5 already asked august back benchmark by claude decided deleted doomerbench down edited elon fable going had hanging has help human internet is like lunchtime meant model musk nerf own parents poster preview put quietly re refusal refused report risk round scored somebody story teenager that their then to told took unredacted version wh what x",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://christinasouch.com/blog/ditch-the-goal-keep-the-dream",
+      "title": "Ditch the Goal, Keep the Dream",
+      "description": "On doing the thing, and not beating yourself up about not doing the thing. Recently I was reading a Reddit thread about whether vibecoding rewires your brain, and…",
+      "date": "2026-12-08",
+      "topics": [
+        "goals",
+        "productivity"
+      ],
+      "description_html": " <p><em>On doing the thing, and not beating yourself up about not doing the thing.</em></p> <p>Recently I was reading a Reddit thread about whether vibecoding rewires your brain, and the…</p>",
+      "_words": "the this and not to about doing goal i is thing time 20 88 a achievable activity ad all at be beating brain chase closer comment evaluate every get how it just love me my need on one pretty productive productivity re reading recently reddit reply rewires said same should simple some start think thread top underneath up upvotes vibecoding was whether will with worst you your yourself",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://christinasouch.com/blog/knowledge-at-risk-the-hidden-cost-of-what-ai-wont-teach-you",
+      "title": "Knowledge at Risk: The Hidden Cost of What AI Won't Teach You",
+      "description": "AI safeguards aren't erasing dual-use knowledge. They're changing who gets to learn it... On 27 October 2026, Anthropic published \" Early progress on accelerating…",
+      "date": "2026-12-01",
+      "topics": [
+        "ai-risks",
+        "ai"
+      ],
+      "description_html": " <p><em>AI safeguards aren't erasing dual-use knowledge. They're changing who gets to learn it...</em></p> <p>On 27 October 2026, Anthropic published \"<a href=\"https://www.anthropic.com/research/early-progress-drug-development\">Early progress on accelerating drug…</a></p>",
+      "_words": "claude to a ai and drug on use work 2026 27 accelerating announcing anthropic arent be called candidate changing clearly day development discovery dual dystrophy early erasing every for from genuinely gets great has i idea impressive in it its knowledge learn ma mice muscular new october of own partnerships potential progress published research results safeguards science six strides that the their theyre this took who with workbench",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

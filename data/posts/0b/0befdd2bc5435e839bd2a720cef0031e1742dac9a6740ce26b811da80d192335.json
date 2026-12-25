@@ -1,0 +1,61 @@
+{
+  "url": "https://www.johndcook.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+      "title": "Fermat’s Latest Theorem",
+      "description": "Pierre de Fermat stated sometime around 1637 that the equation x n + y n = z n has no positive integer solutions for n ≥ 3. This conjecture became known as Fermat’s…",
+      "date": "2026-12-19",
+      "topics": [
+        "numbers",
+        "math-conjectures",
+        "math-proofs"
+      ],
+      "description_html": "<p>Pierre de Fermat stated sometime around 1637 that the equation</p> <p><em>x</em><em>n</em> + <em>y</em><em>n</em> = <em>z</em><em>n</em></p> <p>has no positive integer solutions for <em>n</em> ≥ 3. This conjecture became known as Fermat’s Last…</p>",
+      "_words": "n a flt in that around be fermat fermats integer is k last number polygonal positive problem proved stated the 1637 1641 1995 3 andrew any arranged as became can conjecture de dots equation exactly find following for given has however if into known many no not or pierre polygon posed regular solutions sometime t theorem this to was ways wiles x y z",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+      "title": "Connecting statistics and complex analysis",
+      "description": "Teng Zhang just posted a paper [1] on Hexagon that connects basic statistics and new results in complex analysis. The paper begins by defining the r -variance of a…",
+      "date": "2026-12-19",
+      "topics": [
+        "statistics"
+      ],
+      "description_html": "<p>Teng Zhang just posted a paper [1] on Hexagon that connects basic statistics and new results in complex analysis.</p> <p>The paper begins by defining the <em>r</em>-variance of a pol…</p>",
+      "_words": "the r z a of and by c 1 2 are for i is n p paper real vector 0 above analysis basic begins case complex connects constant defining degree distance from here hexagon in infimum just listed minimum multiplicity new norm numbers on over polynomial posted results statistics suppose taken teng that then to value variance with zeros zhang σ",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
+      "title": "Stumbling into an interesting problem",
+      "description": "Yesterday I wrote a post about Pell’s equation x ² − n y ² = 1 and wanted to include an example of solving the equation. Naturally my first thought was to choose n =…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p><a href=\"https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/\">Yesterday</a> I wrote a post about Pell’s equation</p> <p><em>x</em>² − <em>n</em> <em>y</em>² = 1</p> <p>and wanted to include an example of solving the equation. Naturally my first thought was to choose <em>n</em> = 20…</p>",
+      "_words": "a the to is equation n of 2 as choice current first in my pells solving that year 1 2026 about an and choose chosen equal example expand i implying include informal longstanding mathematical natural naturally nothing number parameter post set sleeve sort specially step there thought tradition up wanted was wasnt way why writing wrote x y yesterday",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "18": 1
+      }
+    }
+  ]
+}

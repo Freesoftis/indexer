@@ -1,0 +1,55 @@
+{
+  "url": "https://securitysandman.com/feed/",
+  "posts": [
+    {
+      "link": "https://securitysandman.com/2026/04/10/%f0%9f%90%9d-%f0%9f%90%9c-%f0%9f%a6%8bthe-secret-internet-of-insects/",
+      "title": "🐝 🐜 🦋 The Secret Internet of Insects",
+      "description": "How Six-Legged Creatures Communicate, Collaborate & Make Decisions Research Notes in Accessible Science Entomology · Collective Intelligence · Behavioral Ecology…",
+      "date": "2026-04-10",
+      "topics": [
+        "insects"
+      ],
+      "_words": "and insects make the 2026 400 a abstract accessible ants april been bees behavioral bending bizarre collaborate collective communicate communication creatures decisions ecology efficient entomology explores fireflies for have how in information intelligence legged million mind miraculous most networks notes often oldest or other over paper research router running science server share single six smartphone termites that this ways without worlds years",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://securitysandman.com/2026/04/04/the-structural-conditions-for-collective-intelligence/",
+      "title": "The Structural Conditions for Collective Intelligence",
+      "description": "What Ants, Economists, and Sociologists Agree On: These are working notes pulled together for a system design. The central question is whether the research on how…",
+      "date": "2026-04-04",
+      "topics": [
+        "intelligence",
+        "systems-thinking",
+        "collaboration"
+      ],
+      "_words": "and the a economic how on about across agree ants are better biological build can central cognitive collaborative colonies complexity concrete design disciplines economists entomology for here human including information is network networks notes of organize pulled question research science set skills societies sociologists sociology something st surprisingly surveyed system systems tell their theory these tight to together us what whether working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://securitysandman.com/2026/04/02/building-enterprise-sso-for-my-multi-tenant-saas-ai-agent-platform/",
+      "title": "Building Enterprise SSO for my multi-tenant SaaS AI Agent platform",
+      "description": "Overview Most security failures in multi-tenant SaaS aren’t dramatic. They’re quiet. A recycled database connection carries the wrong tenant’s context into the next…",
+      "date": "2026-04-02",
+      "topics": [
+        "single-sign-on",
+        "authentication"
+      ],
+      "_words": "the a in session these wrong and architecture are arent article attacker building built carries clears connection context database documents dramatic endpoint enterprise exactly failure failures feder header i iam identity into jwt leaves local logout look mitigate most multi next none of overview provider quiet recycled request running saas security sso supplied tenant tenants they theyre this to token trusts until url validator when",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

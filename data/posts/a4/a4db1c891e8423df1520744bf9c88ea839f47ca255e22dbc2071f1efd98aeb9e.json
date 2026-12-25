@@ -1,0 +1,61 @@
+{
+  "url": "https://www.seangoedecke.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "title": "The internet didn't get worse, you just got old",
+      "description": "The internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was no…",
+      "date": "2026-12-18",
+      "topics": [
+        "internet",
+        "social-media"
+      ],
+      "description_html": "<p>The internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was no re…</p>",
+      "_words": "internet was a and different friends of online remember there very when 1 2005 as before by channels chatting comic communities could discussion exciting for forums fresh happened has in irc labor livejournal love make media munroes myspace new no nostalgia old people place randall random real run seemed social the this to todays triggered usually wave were what which with you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+      "title": "Software bugs are socially constructed",
+      "description": "Software bugs are socially constructed. They’re not “real” in the sense that speed and memory usage are. The speed of a software program is a brute fact about that…",
+      "date": "2026-12-13",
+      "topics": [
+        "bugs",
+        "software-engineering"
+      ],
+      "description_html": "<p>Software bugs are socially constructed. They’re not “real” in the sense that speed and memory usage are. The speed of a software program is a brute fact about that pr…</p>",
+      "_words": "the a program software about and are bugs fact but features in is not speed that 1 any between brute bug constructed encountered enough feat from has have human humans if independent it judgement long maintain memory of real relationship sense socially some theyre totally usage use whether who will worked you youve",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "9": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+      "title": "AI cyberattacks will be good for software engineers",
+      "description": "The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "<p>The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and rebui…</p>",
+      "_words": "the of and a artillery be that to was were 1500s 1520s 1550s absorb advent amount apart bastions between cannon completely could defensive earth europe existing expenses fortification fortifications good gunpowder had hundred impact in increased made meant money not on ramparts rebuilt recoil redesigned replaced seven so spent squat staggering stone stonemason strong tear them thick thin this time walls with work would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

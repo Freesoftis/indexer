@@ -1,0 +1,23 @@
+{
+  "url": "https://fippi.io/rss/",
+  "posts": [
+    {
+      "link": "https://fippi.io/reverse-engineering-adventure-canoe/",
+      "title": "Reverse-engineering the forgotten 80's game \"Adventure Canoe\"",
+      "description": "On October 12th, 2024, a few friends and I met at our buddy Taggsta's home arcade, where he was eager to show off his gorgeous Afterburner cabinet that had been…",
+      "date": "2026-04-03",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>On October 12th, 2024, a few friends and I met at our buddy Taggsta's home arcade, where he was eager to show off his gorgeous Afterburner cabinet that had been recen…</p>",
+      "_words": "a it had to was and at been couple his of our 12th 2024 afterburner always an appreciate arcad arcade as awaiting beside boys buddy cab cabinet cute eager eyes few friends gorgeous guys harness have he heart home however i in lai low make meet met my new october off on only outrun place playable recently refurbished seeing show since special taggstas that these times typically we wed where which while with year",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

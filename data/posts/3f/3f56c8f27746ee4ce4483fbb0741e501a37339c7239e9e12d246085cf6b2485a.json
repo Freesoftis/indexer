@@ -1,0 +1,60 @@
+{
+  "url": "https://jodie.website/feed.xml",
+  "posts": [
+    {
+      "link": "https://jodie.website#confession",
+      "title": "I Confess",
+      "description": "I have to come clean. I used Claude extensively for \"We Have Inkhaven at Home\". I wasn't sure if I should be honest or if I should just hope that nobody notices. I'm…",
+      "date": "2026-11-29",
+      "topics": [
+        "claude",
+        "writing"
+      ],
+      "description_html": "<p>I have to come clean. I used Claude extensively for \"We Have Inkhaven at Home\". I wasn't sure if I should be honest or if I should just hope that nobody notices. I'm…</p>",
+      "_words": "i for my to a ai at be have if should sure was almost and are best block but case claude clean come conscience crutch days deleted extensively home honest hope ide im inkhaven ive just like missing much nobody not notices now or perfect posts process psychosis reputation seemed simply some still stopped that thats the this those time too transparent use used using wants wasnt way we whats when why writers writing",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jodie.website#suffering",
+      "title": "The world isn't fine, but you can be",
+      "description": "People living comfortably in the first world complain about how hard it is to see so much suffering in the world. They aren't starving. They aren't being bombed.…",
+      "date": "2026-07-23",
+      "topics": [
+        "suffering",
+        "ethics"
+      ],
+      "description_html": "<p>People living comfortably in the first world complain about how hard it is to see so much suffering in the world. They aren't starving. They aren't being bombed. They…</p>",
+      "_words": "suffering the in they you an arent empathy for it more not of on people to world about air apartment are as because being big bombed but comfortably complain conditioned delicious deserving doesnt dont eating empathetic first frame hard how is living make much need pizza screen see selfish so starving than that their theyre tv watching while your youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://jodie.website#awesome",
+      "title": "Everything is Awesome",
+      "description": "— Written as part of We Have Inkhaven at Home We tend to focus on not feeling bad, but the goal isn't feeling nothing. The goal is to feel good. Right? Nothing…",
+      "date": "2026-07-22",
+      "topics": [
+        "desire"
+      ],
+      "description_html": "<p>— Written as part of <a href=\"https://jodie.website/#inkhaven\">We Have Inkhaven at Home</a></p> <p>We tend to focus on not feeling bad, but the goal isn't feeling nothing. The goal is to feel good. Right?</p> <p>Nothing should…</p>",
+      "_words": "a to for the we and but feeling goal have imagine is nothing on seeing you about adults are as at aw bad basically be bored by child feel first focus fun good grocery gym hamsters home in inkhaven isnt it make mundane not of overjoyed part playground right run running should so stop store tend that their them things think those time too treadmill tv watch were wheel when which written",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

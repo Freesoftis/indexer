@@ -1,0 +1,56 @@
+{
+  "url": "https://erkansaka.net/feed/",
+  "posts": [
+    {
+      "link": "https://erkansaka.net/2026/12/19/annas-archive-alternatives/",
+      "title": "The Afterlife of Anna’s Archive: From Shadow Libraries to Distributed Knowledge Infrastructures",
+      "description": "Anna’s Archive Alternatives: A Comparative Overview The following table brings together the emerging projects, established shadow libraries, decentralized…",
+      "date": "2026-12-19",
+      "topics": [
+        "archiving"
+      ],
+      "description_html": "<p></p> <h2>Anna’s Archive Alternatives: A Comparative Overview</h2> <p>The following table brings together the emerging projects, established shadow libraries, decentralized preservatio…</p>",
+      "_words": "the annas archive platform 2026 a access alternatives and applications architecture are article as brings by comparative december decentralized discussed emerging engine established following function functions hosted in initiatives libraries main of offline open others overview performed platforms potential preservation previously project projects replace se search self shadow some specific status successors swarmholler table this to together type while",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://erkansaka.net/2026/12/19/made-in-europe-rules-turkiye-automotive/",
+      "title": "As of 19 December 2026- The “Made in Europe” debate and Türkiye",
+      "description": "The “Made in Europe” debate is about who should benefit from Europe’s industrial subsidies and public spending: only producers inside the EU, or also closely…",
+      "date": "2026-12-19",
+      "topics": [
+        "europe",
+        "turkey"
+      ],
+      "description_html": "<p>The “Made in Europe” debate is about who should benefit from Europe’s industrial subsidies and public spending: only producers inside the EU, or also closely integrat…</p>",
+      "_words": "the and is to as europe losing public turkiye 19 a about access also automotive ban benefit but certain closely contracts countries debate december eu euronews europes exports flashpoint for from hurriyetdailynews immediate in incentives industrial industry inside integrated investment made main manufacturing new not of on only or over partners producers qualify risk should spending subsidies such that time who",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://erkansaka.net/2026/12/16/mailchimp-decline/",
+      "title": "A video: “The $12 Billion Acquisition That Killed Mailchimp”",
+      "description": "This video traces how Mailchimp grew from a bootstrapped side project into the dominant email marketing tool of the 2010s—reaching 16 million users and a record $12…",
+      "date": "2026-12-16",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p></p> <p>This video traces how Mailchimp grew from a bootstrapped side project into the dominant email marketing tool of the 2010s—reaching 16 million users and a record $12 b…</p>",
+      "_words": "a and from 00 email in into its the tool 04 09 11 12 16 2010s 2021 47 acquisition alienating all before billion bloated bootstrapped by capt commerce competitors decline developers dominant e focused forever free grew ground how intuit losing mailchimp marketing merchants million of one pivoting plan platform project reaching record repeatedly side signature slashing specialized steadily stemmed this traces users video while",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

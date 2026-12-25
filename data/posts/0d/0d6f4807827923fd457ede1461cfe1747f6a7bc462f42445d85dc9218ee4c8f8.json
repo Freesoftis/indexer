@@ -1,0 +1,52 @@
+{
+  "url": "https://www.manton.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.manton.org/2026/12/19/the-notebooks-have-arrived-the.html",
+      "title": null,
+      "description": "The notebooks have arrived! The…",
+      "date": "2026-12-19",
+      "topics": [
+        "notebooks",
+        "logos"
+      ],
+      "description_html": "<p>The notebooks have arrived! The embossed…</p>",
+      "_words": "is the arrived blog embossed happy have i logo micro notebooks pretty subtle them very wanted what which with",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.manton.org/2026/12/19/rolling-out-a-new-page.html",
+      "title": null,
+      "description": "Rolling out a new page today we’re calling “post status”, which visually shows…",
+      "date": "2026-12-19",
+      "topics": [
+        "rss"
+      ],
+      "description_html": "<p>Rolling out a new page today we’re calling “post status”, which visually shows Micro.blog’s…</p>",
+      "_words": "a the activity all also and as background blogs button calling cross during each enabled feeds have in link micro new out page post posting posts publish publishing rolling service show shows status through to today up update visually way were which will you",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.manton.org/2026/12/19/for-day-of-the-photo.html",
+      "title": null,
+      "description": "For day 11 of the photo challenge, “tradition”. Watching Christmas…",
+      "date": "2026-12-19",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "<p>For day 11 of the photo challenge, “tradition”. Watching Christmas movies…</p>",
+      "_words": "the christmas for is movies on tradition 11 7 a and at challenge day fun holidays im lazarus list morning my of photo playing projector theyre this vacation watching",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

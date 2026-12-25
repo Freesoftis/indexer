@@ -1,0 +1,57 @@
+{
+  "url": "https://plurrrr.com/feed.rss",
+  "posts": [
+    {
+      "link": "https://plurrrr.com/archive/2026/12/16.html",
+      "title": "Modern Dictionaries by Raymond Hettinger (2016)",
+      "description": "Modern Dictionaries by Raymond Hettinger (2016) In the afternoon I read a Usenet reply by Stefan Ram which mentioned a video about Python dictionaries: Video…",
+      "date": "2026-12-16",
+      "topics": [
+        "dictionaries",
+        "python"
+      ],
+      "description_html": " <h2><a href=\"https://plurrrr.com/archive/2026/12/16.html#modern-dictionaries-by-raymond-hettinger-(2016)\">Modern Dictionaries by Raymond Hettinger (2016)</a></h2> <p>In the afternoon I read a Usenet reply by Stefan Ram which mentioned a video about Python dictionaries:</p> <blockquote> <p>Video</p> <p>\"M…</p></blockquote>",
+      "_words": "a dictionaries i raymond and by hettinger modern python the video great talk which 2016 2017 about afternoon confluence did dozen enjoyed found googled had his how ideas in learned link lot mentioned movie no of on post ram read really recommended reply so stefan usenet was watched youtube",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "11": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://plurrrr.com/archive/2026/12/12.html",
+      "title": "The Chalk Line (2022)",
+      "description": "The Chalk Line (2022) A couple temporarily adopts a young girl that they found wandering…",
+      "date": "2026-12-12",
+      "topics": [
+        "movie-reviews"
+      ],
+      "description_html": " <h2><a href=\"https://plurrrr.com/archive/2026/12/12.html#the-chalk-line-(2022)\">The Chalk Line (2022)</a></h2> <blockquote> <p>A couple temporarily adopts a young girl that they found wandering…</p></blockquote>",
+      "_words": "the a and chalk i in line movie 10 2022 7 adopts alice alone around boyfriend couple esme evening found franco girl her high it jaula liked mystery of out rate road temporarily that they wandering watched young",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://plurrrr.com/archive/2026/12/08.html",
+      "title": "The Collateral Heart: Good, and Cyrion",
+      "description": "The Collateral Heart: Good In the early afternoon I finished The Collateral Heart , Lincoln Rhyme book 17 by Jeffery Deaver. I liked the story. Not one of Deaver's…",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": " <h2><a href=\"https://plurrrr.com/archive/2026/12/08.html#the-collateral-heart:-good\">The Collateral Heart: Good</a></h2> <p>In the early afternoon I finished <a href=\"https://www.amazon.com/Collateral-Heart-Lincoln-Rhyme-Novel-ebook/dp/B0GNYJKFT2\">The Collateral Heart</a>, Lincoln Rhyme book 17 by Jeffery Deaver. I liked the story. Not one of Deaver's bes…</p>",
+      "_words": "the a in of book but collateral eliset family good heart his i roilant to 17 afternoon agreement an and behind best betrothed branches by cousin crime cyrion deaths deaver deavers destitute early fast fiction finished has hell help her hero hes if is it jeffery liked lincoln line made many meet needs not one read rhyme rumor s still story that their trapped villainess weds witch",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

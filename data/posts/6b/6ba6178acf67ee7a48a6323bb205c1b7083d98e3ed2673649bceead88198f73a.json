@@ -1,0 +1,61 @@
+{
+  "url": "https://alieniloquy.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://alieniloquy.bearblog.dev/toast-yourself/",
+      "title": "Toast yourself",
+      "description": "A quick one before I head to bed, as I have to be up early tomorrow for a quick morning of over time at work. I was just skimming through a few of my older blog…",
+      "date": "2026-12-13",
+      "topics": [
+        "bear-blog"
+      ],
+      "description_html": "<p>A quick one before I head to bed, as I have to be up early tomorrow for a quick morning of over time at work. I was just skimming through a few of my older blog posts…</p>",
+      "_words": "to and a i at my year do in just look of posts quick you your 2027 about almost already as be bear bed before blog blogging continuing done early few for forward have head how im ive journey mark maybe moment more morning much next older on one or over past pretty realized say self skimming soon take think this through time toast tomorrow up w wanted was well where work yourself",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://alieniloquy.bearblog.dev/i-cried-while-writing-this/",
+      "title": "I cried while writing this.",
+      "description": "I'm not an ordinary person. After a decade of trying to fit into the various boxes this world has tried to make available to me, I've realized this. Social media…",
+      "date": "2026-12-13",
+      "topics": [
+        "social-media",
+        "instagram"
+      ],
+      "description_html": "<p>I'm not an ordinary person.</p> <p>After a decade of trying to fit into the various boxes this world has tried to make available to me, I've realized this. Social media does…</p>",
+      "_words": "i to a not or doesnt dont me social the this those value after allow am an available believe boxes brand business connection contrary decade do facebook feel fit followers gardens good has im in instagram into ive linkedin make mean media more networking of ordinary participate person platforms quite realized structured than that their things though tried trying various walled want within world",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://alieniloquy.bearblog.dev/dedicember/",
+      "title": "Dedicember: Véronique",
+      "description": "I love all these monthly posts Robert has been starting, and glad to be a part of this one! The indieweb, and specifically bearblog, has been so beneficial to my…",
+      "date": "2026-12-06",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<p>I love all these monthly posts <a href=\"https://robertbirming.com/dedicember/\">Robert</a> has been starting, and glad to be a part of this one!</p> <p>The indieweb, and specifically bearblog, has been so beneficial to my ment…</p>",
+      "_words": "and my has of been i the to year 1 a all anniversary in on since across also approach apps as be bear bearblog beginning beneficial blog bookmarks close ever glad health here indieweb instagram it ive journey lived lot love mental metas monthly one part past posts quitting reflecting robert s she so sometime specifically starting stumbled that these this veronique",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "16": 1
+      }
+    }
+  ]
+}

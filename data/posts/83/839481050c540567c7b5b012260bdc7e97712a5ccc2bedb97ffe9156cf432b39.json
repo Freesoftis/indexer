@@ -1,0 +1,54 @@
+{
+  "url": "https://jtobin.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://jtobin.io/runtime-analysis-fixed",
+      "title": "Runtime Analysis (ppad-fixed)",
+      "description": "As noted in my last post , I recently released ppad-fixed , a high-performance fixed-width word library meant for use in cryptographic applications. At present I use this library to drive elliptic curve arithmetic in ppad-secp256k1 , as well as…",
+      "date": "2025-12-25",
+      "topics": [
+        "static-analysis",
+        "compilers"
+      ],
+      "description_html": "<p>As noted in <a href=\"https://jtobin.io/much-faster-signatures-on-secp256k1\">my last post</a>, I recently released <a href=\"https://github.com/ppad-tech/fixed\">ppad-fixed</a>, a high-performance fixed-width word library meant for use in cryptographic applications.</p> <p>At present I use this library to drive elliptic curve arithmetic in <a href=\"https://github.com/ppad-tech/secp256k1\">ppad-secp256k1</a>, as well as stuff th…</p>",
+      "_words": "as in fixed i library ppad use a applications arithmetic at cryptographic curve drive elliptic for high last meant my noted performance post present recently released secp256k1 this to well width word",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://jtobin.io/much-faster-signatures-on-secp256k1",
+      "title": "Much Faster Signatures on secp256k1",
+      "description": "I’ve just released a new version of ppad-secp256k1 that supports dramatically faster Schnorr and ECDSA signature schemes, powered by faster elliptic curve arithmetic under the hood. This follows on my previous posts in what are starting to…",
+      "date": "2025-12-21",
+      "topics": [
+        "performance",
+        "elliptic-curves"
+      ],
+      "description_html": "<p>I’ve just released a new version of <a href=\"https://github.com/ppad-tech/secp256k1\">ppad-secp256k1</a> that supports dramatically faster Schnorr and ECDSA signature schemes, powered by faster elliptic curve arithmetic under the hood.</p> <p>This follows on my <a href=\"https://jtobin.io/signatures-on-secp256k1\">previous</a> <a href=\"https://jtobin.io/faster-signatures-on-secp256k1\">posts</a> in what are starting to constitute…</p>",
+      "_words": "faster a and are arithmetic by curve dramatically ecdsa elliptic follows hood in ive just my new of on posts powered ppad previous released schemes schnorr secp256k1 signature starting supports that the this to under version what",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://jtobin.io/reproducible-build-artifacts",
+      "title": "Reproducible Build Artifacts",
+      "description": "Taproot Assets endeavours to provide completely reproducible and verifiable build artifacts for all releases. These include binaries for a number of target architectures/platforms, along with source code and vendored dependencies, all packaged up in…",
+      "date": "2025-11-27",
+      "topics": [
+        "build-times",
+        "packaging"
+      ],
+      "description_html": "<p><a href=\"https://github.com/lightninglabs/taproot-assets\">Taproot Assets</a> endeavours to provide completely reproducible and verifiable build artifacts for all releases. These include binaries for a number of target architectures/platforms, along with source code and vendored dependencies, all packaged up in…</p>",
+      "_words": "all and for a along architectures artifacts assets binaries build code completely dependencies endeavours in include number of packaged platforms provide releases reproducible source taproot target these to up vendored verifiable with",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

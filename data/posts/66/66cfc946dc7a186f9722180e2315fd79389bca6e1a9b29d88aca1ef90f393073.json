@@ -1,0 +1,37 @@
+{
+  "url": "https://tailrecursion.com/~alan/updates.xml",
+  "posts": [
+    {
+      "link": "https://tailrecursion.com/~alan/Lisp/MutableLocals.html",
+      "title": "Mutable Locals in Clojure, the Hard Way: compiling mutable locals and jumps back into ordinary Clojure.",
+      "description": "Mutable Locals in Clojure, the…",
+      "date": "2026-11-11",
+      "_words": "clojure locals mutable and back compiling hard in into jumps ordinary the way",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://tailrecursion.com/~alan/TechWorks.html",
+      "title": "Refined TechWorks and Open Source around current work and evidence-backed history.",
+      "description": "Refined TechWorks and Open…",
+      "date": "2026-08-10",
+      "_words": "and around backed current evidence history open refined source techworks work",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://tailrecursion.com/~alan/OpenSource.html",
+      "title": "Added Open Source, an evidence-backed catalog of software I created, maintained, revived, and contributed to.",
+      "description": "Added Open Source , an…",
+      "date": "2026-08-09",
+      "_words": "added an and backed catalog contributed created evidence i maintained of open revived software source to",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

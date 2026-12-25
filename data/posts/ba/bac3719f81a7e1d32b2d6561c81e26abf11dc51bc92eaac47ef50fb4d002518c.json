@@ -1,0 +1,59 @@
+{
+  "url": "https://www.jeremyutley.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.jeremyutley.com/blog/plan-to-fail-with-ai",
+      "title": "Plan to Fail (with AI)",
+      "description": "An AI agent I was using for an in-class demonstration announced the class's margins and net income during the live class, in front of every participant at the…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>An AI agent I was using for an in-class demonstration announced the class's margins and net income during the live class, in front of every participant at the weekend…</p>",
+      "_words": "the i it was agent ai an and class had in to we a allowed announced arent at been but classs co context demonstration didnt during every feeding for from front have income keep l laughed leading limit live margins moment most needed net nobody of off our participant pen people preferred quiet realize recording room set share shared something thankfully that told transcripts until using weekend what workshop would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.jeremyutley.com/blog/the-tired-brain-behind-the-ai-wheel",
+      "title": "The Tired Brain Behind the AI Wheel",
+      "description": "A note from Jeremy before I hand over the blog to Dr. Els van der Helm. Back in the 200th edition , I wrote about four of the most sophisticated AI users I know: a…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-and-the-mind",
+        "ai-business"
+      ],
+      "description_html": "<p><em>A note from Jeremy before I hand over the blog to Dr. Els van der Helm.</em></p><p>Back in the <a href=\"https://www.jeremyutley.com/blog/hit-reset\">200th edition</a>, I wrote about four of the most sophisticated AI users I know: a biot…</p>",
+      "_words": "a the i in ai der dr els four helm they to van wrote 200th about an and back before biotech blog call can ceo confessed conversations each edition edtech embarrassing equity fashion founder from habit hand investor it jeremy know leader me meditation most mostly nap neuroscientist note nsdr of on one or over private purpose regularly same secret separate sleep sophisticated t transcendental unless users",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.jeremyutley.com/blog/you-bought-the-ai-then-you-scared-everyone-off-it",
+      "title": "You Bought the AI. Then You Scared Everyone Off It.",
+      "description": "Originally published by Section on November 27, 2026. Picture the CEO of a large financial services company. She has signed a seven-figure contract for AI tools.…",
+      "date": "2026-11-29",
+      "topics": [
+        "ai-business",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p><em>Originally published by </em><a href=\"https://www.sectionai.com/blog/you-bought-the-ai-then-you-scared-everyone-off-it\"><em>Section</em></a><em> on November 27, 2026.</em></p><p>Picture the CEO of a large financial services company. She has signed a seven-figure contract for AI tools. She’s…</p>",
+      "_words": "the ai and a at her she shes they 2026 27 achieving all announced below board breath by ceo company contract did efficiency everyone experimenting figure financial for from hands has headcount home in is it large last math means not november of on originally own picture promised published quiet reason reduction replacement same section services seven signed so strategy t target their tools training use went with",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

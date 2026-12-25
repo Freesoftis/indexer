@@ -1,0 +1,57 @@
+{
+  "url": "https://kwm.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://kwm.me/notes/nfl-streaming-cheat-sheet-2026-2027/",
+      "title": "NFL streaming cheat sheet for 2026-2027",
+      "description": "NFL season is upon us, and the number of standalone, prime time, and international games that require a…",
+      "date": "2026-08-31",
+      "topics": [
+        "sports"
+      ],
+      "description_html": "<p>NFL season is upon us, and the number of standalone, prime time, and international games that require a s…</p>",
+      "_words": "a the and is of prime 16 2 20 43 5 amazon as at available breakdown doc game games github google international months netflix nfl number or paramount+ peacock per plus provider require required schedule season service standalone stands streaming that time upon us via",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://kwm.me/notes/intrusion-observations-mid-2026/",
+      "title": "Intrusion observations mid-2026",
+      "description": "Two trends have persisted for 2–3 years and are now fully reflected in everything from industry and breach reporting to the market for cybersecurity talent and…",
+      "date": "2026-08-18",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<p>Two trends have persisted for 2–3 years and are now fully reflected in everything from industry and breach reporting to the market for cybersecurity talent and soluti…</p>",
+      "_words": "and are is a faster for in than the 2 3 access adversaries any as at breach changing comparable cybersecurity defenders devices e ecosystem edge engineering everything evolved evolving exploitation far from fully g happening has have how industry initial innovation innovative insofar market now of only operate over pace particular patching persisted reflected reporting social solutions talent their they to trends two vector where window years",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://kwm.me/posts/regulatory-capture-of-frontier-ai/",
+      "title": "Frontier AI models and regulatory capture",
+      "description": "Regulatory capture of frontier AI models would be an absolute gift to the ecosystem of companies blessed to use them. Here’s a directly related prediction from Steve…",
+      "date": "2026-06-26",
+      "topics": [
+        "ai",
+        "ai-business",
+        "ai-risks"
+      ],
+      "description_html": "<p>Regulatory capture of frontier AI models would be an absolute gift to the ecosystem of companies blessed to use them. Here’s a <a href=\"https://steve-yegge.medium.com/the-flat-curve-society-36c8b01eb33b\">directly related prediction from Steve…</a></p>",
+      "_words": "to ai of the from going in most 18 2026 a absolute am an and anymore are arent at away be being believe blessed camp capability capture companies continue controlled directly down ecosystem exponentially finally frontier generations gift grow heres i isnt it june like model models now nuclear on only or prediction progress race regulatory related see slow steve that them three two unfortunately use we weapo who will would yegge you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://john-steppling.com/feed/",
+  "posts": [
+    {
+      "link": "https://john-steppling.com/2026/12/the-sacrificial-attitude/?utm_source=rss&utm_medium=rss&utm_campaign=the-sacrificial-attitude",
+      "title": "The Sacrificial Attitude",
+      "description": "“The sacrifice is a journey—linked to a destruction. A journey from a visible place to an invisible place,…",
+      "date": "2026-12-06",
+      "topics": [
+        "psychology"
+      ],
+      "description_html": "“The sacrifice is a journey—linked to a destruction. A journey from a visible place to an invisible place, a…",
+      "_words": "the a is to an and from journey of place point also anywhere ardor arrival as back be by calasso can crisis departure destruction divine inability inhabited invisible it linked long psychosis resulting roberto sacrifice sacrificial so visible",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://john-steppling.com/2026/11/rolling-thunder/?utm_source=rss&utm_medium=rss&utm_campaign=rolling-thunder",
+      "title": "Rolling Thunder",
+      "description": "“Like a wave of heavy rocks crashing onto a pebbly beach, the roll of thunder rises muffled and threatening…",
+      "date": "2026-11-23",
+      "topics": [
+        "storms"
+      ],
+      "description_html": "“Like a wave of heavy rocks crashing onto a pebbly beach, the roll of thunder rises muffled and threatening…",
+      "_words": "the a in that of an and as beach builds clouds crashing dark distance electrical enormous erupt gathers ground heavy instant is it lightning like muffled onto pebbly rises rocks roll soon storm strikes suddenly then threatening thunder thunderstorm voltage warning wave will",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://john-steppling.com/2026/11/curiouser-and-curiouser/?utm_source=rss&utm_medium=rss&utm_campaign=curiouser-and-curiouser",
+      "title": "Curiouser and Curiouser",
+      "description": "“Curiosity is better described as risk, with all that implies; and that implies not knowing what it implies.” Adam…",
+      "date": "2026-11-10",
+      "topics": [
+        "curiosity"
+      ],
+      "description_html": "“Curiosity is better described as risk, with all that implies; and that implies not knowing what it implies.” Adam Ph…",
+      "_words": "that implies are as curiosity is the time 2026 a adam all and better certain compose described dream dreams elements enacted expressed for good human in it knowing lrb mental network not phillips resnik rhythm risk salomon space spatial theatre these what which with you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

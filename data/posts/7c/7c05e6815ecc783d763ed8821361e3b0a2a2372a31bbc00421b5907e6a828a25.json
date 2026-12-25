@@ -1,0 +1,62 @@
+{
+  "url": "https://zozoo.io/rss/",
+  "posts": [
+    {
+      "link": "https://zozoo.io/aether-platform-is-now-norkeel/",
+      "title": "Aether Platform is now Norkeel",
+      "description": "Aether Platform is now Norkeel. The managed Kubernetes service I have been writing about on this blog since April has a new name and a new address: norkeel.com . It…",
+      "date": "2026-11-29",
+      "topics": [
+        "kubernetes",
+        "cloud"
+      ],
+      "description_html": "<p><strong>Aether Platform is now Norkeel.</strong> The managed Kubernetes service I have been writing about on this blog since April has a new name and a new address: <a href=\"https://norkeel.com/?ref=zozoo.io\">norkeel.com</a>. It is…</p>",
+      "_words": "the and aether name norkeel same a com i is it new now platform service you about address aetherplatform april are at been between blog by came changed cloud company could domains early find for has have here if in its kubernetes late lives managed nobody novemb on only or place prices product renamed right searching september since this why writing",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://zozoo.io/i-got-tired-of-cloud-pricing-surprises-so-i-built-my-own-kubernetes-platform/",
+      "title": "I got tired of cloud pricing surprises, so I built my own Kubernetes platform",
+      "description": "Reason I have been using different cloud providers along the years and each and every one of them comes with its own frustration. Either the documentation is not…",
+      "date": "2026-09-09",
+      "topics": [
+        "kubernetes",
+        "cloud"
+      ],
+      "description_html": "<p><strong>Reason</strong></p><p>I have been using different cloud providers along the years and each and every one of them comes with its own frustration. Either the documentation is not clear…</p>",
+      "_words": "i the a and every of one there was against along also always asking because been billing calculator can catch clear cloud cluster comes configurations different do documentation down each either end fast frustration had have hidden hole is its kubernetes lots more not on other own paying people platform provider providers quite rabbit reason recommend run show struggling suggesting take than that them to up using what with would years you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://zozoo.io/aether-shared-filesystem-faster-than-block-storage/",
+      "title": "Why Aether's shared filesystem commits writes faster than its block storage",
+      "description": "Aether is live, which means I finally have a cluster I can point fio at without apologising for the numbers. So I did the obvious thing and benchmarked both storage…",
+      "date": "2026-09-01",
+      "topics": [
+        "storage-writes",
+        "filesystems",
+        "data-storage"
+      ],
+      "description_html": "<p>Aether is live, which means I finally have a cluster I can point fio at without apologising for the numbers. So I did the obvious thing and benchmarked both storage c…</p>",
+      "_words": "the i is aether and shared which you a at block for mounted on to ability apologising be benchmarked both can ceph cephfs classes cluster did everything except expected ext4 filesystem finally fio from have in it latency live means need nodes numbers obvious once pay point rbd readwritemany so standard storage take that thing top trade two volume when win with without",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

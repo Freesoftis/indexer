@@ -1,0 +1,59 @@
+{
+  "url": "https://articles.zimetic.com/rss/",
+  "posts": [
+    {
+      "link": "https://articles.zimetic.com/review-gates-where-humans-belong-where-ai-reviewers-belong/",
+      "title": "Review Gates: Where Humans Belong, Where AI Reviewers Belong",
+      "description": "*This is Article 11 of Beyond the Coding Assistant , a multi-part series on AI-assisted software engineering at enterprise scale. The full series is available free…",
+      "date": "2026-06-05",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>*This is Article 11 of <em>Beyond the Coding Assistant</em>, a multi-part series on AI-assisted software engineering at enterprise scale. The full series is available free of…</p>",
+      "_words": "a the of is ai article assistant at coding human series 10 11 answer any articles as assisted available beyond com compliance context doesnt engineer engineering enterprise era four free full https in infrastructure it loop lot manager mean most multi on one over part paywall previously product questions really reviewer scale security senior slogans software this until used which you zimetic",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://articles.zimetic.com/context-as-infrastructure-agents-need-more-than-code/",
+      "title": "Context as Infrastructure: Agents Need More Than Code",
+      "description": "This is Article 10 of Beyond the Coding Assistant, a multi-part series on AI-assisted software engineering at enterprise scale. The full series is available free of…",
+      "date": "2026-06-03",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p><em>This is Article 10 of Beyond the Coding Assistant, a multi-part series on AI-assisted software engineering at enterprise scale. The full series is available free of a…</em></p>",
+      "_words": "a article of the ai at belong is review series they where 10 11 9 account addition any articles as assistant assisted available beyond class code coding com coming compl constraint cost does engineering enterprise first free full gates have https human humans in information into lot models multi next often on part paywall previously reviewers scale security software take this threat to when zimetic",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://articles.zimetic.com/9-cost-as-a-first-class-constraint/",
+      "title": "Cost as a First-Class Constraint",
+      "description": "*This is Article 9 of Beyond the Coding Assistant , a multi-part series on AI-assisted software engineering at enterprise scale. The full series is available free of…",
+      "date": "2026-06-01",
+      "topics": [
+        "ai-coding",
+        "ai-business"
+      ],
+      "description_html": "<p>*This is Article 9 of <em>Beyond the Coding Assistant</em>, a multi-part series on AI-assisted software engineering at enterprise scale. The full series is available free of a…</p>",
+      "_words": "a article never ai and at engineering infrastructure is of series the 10 8 9 against any articles as assistant assisted available beyond coding com coming context database enforced enterprise explain for free full https imagine multi next on only part paywall pools previously query reservations scale shared showed slow software sql statement surfaced that this timeout writing you zimetic",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

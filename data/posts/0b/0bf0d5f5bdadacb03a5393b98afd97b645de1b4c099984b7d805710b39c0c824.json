@@ -1,0 +1,58 @@
+{
+  "url": "https://greenido.dev/feed/",
+  "posts": [
+    {
+      "link": "https://greenido.dev/2026/12/15/the-future-of-cybersecurity-is-not-finding-vulnerabilities-its-making-them-disappear/",
+      "title": "The Future of Cybersecurity Is Not Finding Vulnerabilities. It’s Making Them Disappear.",
+      "description": "How AI is changing security from reactive monitoring into continuous, autonomous security engineering. For years, the cybersecurity industry has operated on a…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-security",
+        "security"
+      ],
+      "description_html": " <p><em>How AI is changing security from reactive monitoring into continuous, autonomous security engineering.</em></p> <p>For years, the cybersecurity industry has operated on a relativ…</p>",
+      "_words": "is security the them ai and changing of to vulnerabilities a always assumption attackers automate autonomous both break can codebases continuous cybersecurity discover engineering equation eventually exist exploits faster find fix for from generate has how industry into job model monitoring on operated prioritize reactive relatively sides simple so starting teams that understand unfamiliar will years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://greenido.dev/2026/12/12/wish-whatsapp-had-scheduled-messages-meet-this-free-local-first-desktop-tool/",
+      "title": "WhatsApp Best Web UI",
+      "description": "What if you could turn WhatsApp into a proper desktop command center without handing your conversations to another cloud service? That’s the idea behind wacli-ui .…",
+      "date": "2026-12-12",
+      "topics": [
+        "whatsapp"
+      ],
+      "description_html": " <p>What if you could turn WhatsApp into a proper desktop command center without handing your conversations to another cloud service?<br>That’s the idea behind <strong><a href=\"https://github.com/greenido/wacli-ui\">wacli-ui</a></strong>.</p> <p>It c…</p>",
+      "_words": "the a no to whatsapp and cloud conversations ui wacli you your account another approach based behind browser center cli combines command computer control could create desktop everything explore from handing idea if interesting interface into isnt it its just lets lightweight locally maintain manage messages mission part proper runs search server service that thats thir turn what with without",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://greenido.dev/2026/12/07/every-system-defends-itself-why-ai-agents-will-make-continuous-security-testing-the-new-standard-by-2027/",
+      "title": "Every System Defends Itself: Why AI Agents Will Make Continuous Security Testing the New Standard by 2027",
+      "description": "AI-powered cybersecurity is changing the economics of vulnerability discovery. The next generation of software won’t merely be tested for security. It will be…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": " <blockquote> <p><em>AI-powered cybersecurity is changing the economics of vulnerability discovery. </em><br><em>The next generation of software won’t merely be tested for security. </em><br><em>It will be expecte…</em></p></blockquote>",
+      "_words": "a of it security the be for software vulnerability actively after ai and been changing code cybersecurity defend discover discovery economics engineering eventually existence expected finding finds generation has history industrys introduced is its merely monitor most next opens own powered priorit problems process researcher ship something team tested that they ticket to was we were will wont write wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

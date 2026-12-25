@@ -1,0 +1,58 @@
+{
+  "url": "https://bikesafeboston.com/rss",
+  "posts": [
+    {
+      "link": "https://bikesafeboston.com/post/815890556905455616",
+      "title": "Your Next Bike Light Should Have a Camera",
+      "description": "Recorded this morning on my way to GBH for a Morning Edition interview . I forgot to bring up cameras during the interview, so I wrote this instead. It’s time to…",
+      "date": "2026-05-06",
+      "topics": [
+        "cameras",
+        "recording",
+        "surveillance"
+      ],
+      "description_html": "<p><i>Recorded this morning on my way to GBH for a <a href=\"https://www.wgbh.org/news/local/2026-05-07/bike-law-lawyer-explains-why-boston-is-fantastic-for-bike-safety\">Morning Edition interview</a>. I forgot to bring up cameras during the interview, so I wrote this instead.</i></p><p>It’s time to start…</p>",
+      "_words": "a and for i the to are cameras have interview morning riding since this 2010 all been bike bring capturing case cheaper clearer compelling cyclists dashcam does dramatically during edition forgot gbh has images improved in instead it its much my on our pretty put recorded recording representing rides smaller so start technology then time together traffic up video way while why with wrote you",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bikesafeboston.com/post/756813360632299520",
+      "title": "Wait for an Ambulance (So You Won’t Need One)",
+      "description": "Shitty AI-generated image of the average Boston commute, very high accuracy. Thanks to our many hospitals, encountering ambulances running code 3 is super common in…",
+      "date": "2024-07-23",
+      "topics": [
+        "driving",
+        "hospitals"
+      ],
+      "description_html": "<p><i>Shitty AI-generated image of the average Boston commute, very high accuracy.</i></p><p>Thanks to our many hospitals, encountering ambulances <a href=\"https://en.wikipedia.org/wiki/Emergency_service_response_codes\">running code 3</a> is super common in Bo…</p>",
+      "_words": "you a in and boston is many of should the to 3 accuracy ai ambulances anywhere are areas ave average basically behind cambridge code common commute day do encountering end few generated happens hear high hospitals if im image it lane longwood mass might name necessary our over plenty pull really riding running separate shitty siren so south stop street super thanks that there times very what where wonder youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://bikesafeboston.com/post/752367082352558080",
+      "title": "I’ve been noticing more and more delivery workers riding motorcycles in the bike lanes here. When I try to politely point out to them that they should be using the usual traffic lanes they seem surpri",
+      "description": "Just because it has two wheels and a motor/engine, does not make it a motorcycle. I have a feeling that the…",
+      "date": "2024-06-04",
+      "topics": [
+        "cycling"
+      ],
+      "description_html": "<p>Just because it has two wheels and a motor/engine, does not make it a motorcycle. I have a feeling that the vehicl…</p>",
+      "_words": "a the are as engine in is it motorized not that 50ccs actually and because bicycles bike but case describing displacement does fact feeling has have i if just lanes long make motor motorcycle motorcycles permitted rather ride scooters they to true two under vehicles wheels youre",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

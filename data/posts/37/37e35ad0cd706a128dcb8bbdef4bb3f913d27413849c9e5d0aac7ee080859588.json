@@ -1,0 +1,62 @@
+{
+  "url": "https://glyndewis.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://glyndewis.com/blog/turn-off-generative-ai-photoshop-lightroom",
+      "title": "Adobe's New AI Off Switch: 4 Things It Doesn't Do",
+      "description": "Adobe has just added a setting to Photoshop and Lightroom that turns off all the generative AI features in one go. It's in Photoshop, Lightroom Classic and Lightroom…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-art",
+        "ai",
+        "using-ai"
+      ],
+      "description_html": "<p>Adobe has just added a setting to Photoshop and Lightroom that turns off all the generative AI features in one go. It's in Photoshop, Lightroom Classic and Lightroom…</p>",
+      "_words": "a and lightroom the ai i in it to few generative one photoshop that when with about added adobe affects ago all as at box classic desktop did do doesnt each edit features find follows found from go has heres its just know labelling list looked of off on photos remove setting so things this ticked tiny tool tools turns want weeks what where youll your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://glyndewis.com/blog/how-to-print-rocky-nook-best-sellers-2026",
+      "title": "How to Print Is Number 3 in Rocky Nook's Best Sellers of 2026",
+      "description": "Rocky Nook, my publishers, have just released their best selling books of 2026, and How to Print is number 3 on the list 😃 The book only came out in February, so to…",
+      "date": "2026-12-16",
+      "topics": [
+        "book-releases"
+      ],
+      "description_html": "<p>Rocky Nook, my publishers, have just released their best selling books of 2026, and <a href=\"https://glyndewis.com/books\">How to Print</a> is number 3 on the list 😃</p> <a href=\"https://rockynook.com/shop/photography/how-to-print/\"> </a> <p>The book only came out in February, so to s…</p>",
+      "_words": "the books in it to 2026 a and best by is its of so their 3 alberto alongside been book came camera december digital february finish for ghizzi have how included just kelby list long lovely magazine me month my nook not number on only out panizza photo pleased print printing publishers quite reading really released rocky scott sean see selling since that though three too top tucker wa was way what year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://glyndewis.com/blog/keyword-lightroom-library-claude-ai",
+      "title": "AI Just Keyworded My Lightroom Library",
+      "description": "In my last video I showed how my Lightroom library had, over the years and without me really meaning it to, become disorganised and disjointed, and how I used Claude…",
+      "date": "2026-12-15",
+      "topics": [
+        "folders",
+        "using-ai",
+        "home-organizing"
+      ],
+      "description_html": "<p>In my last video I showed how my Lightroom library had, over the years and without me really meaning it to, become disorganised and disjointed, and how I used Claude…</p>",
+      "_words": "the and to but have i in it my of all folders how me a admit ai another are at become been claude disjointed disorganised few finding get great had im images inside ive keywords last lazy library lightroom lots majority meaning nothing now once one out over part photos place quickly really right shape showed sort thats them theres this used vast video where with without years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "10": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://charlie.fish/feed.rss",
+  "posts": [
+    {
+      "link": "https://charlie.fish/posts/2026/11/what-cloudflare-doesnt-tell-you",
+      "title": "What Cloudflare Doesn't Tell You",
+      "description": "What Cloudflare Doesn't Tell You Cloudflare has arguably done more to push modern internet technologies than any other company. The work they have done to enable…",
+      "date": "2026-11-23",
+      "topics": [
+        "cloudflare"
+      ],
+      "description_html": "<h1><a></a>What Cloudflare Doesn't Tell You</h1><p>Cloudflare has arguably done more to push modern internet technologies than any other company. The work they have done to enable TLS,…</p>",
+      "_words": "cloudflare of and the to a done for ipv6 modern other website you allow also amount any arguably both can company connect credit deserves doesnt enable encryption from great has have hides infrastructure internet is itll many millions more owners po post push quantum shortcomings standards technologies tell than they this tls tremendous underlying users websites what while work yes",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://charlie.fish/posts/2026/07/introducing-signalhaven",
+      "title": "Introducing SignalHaven: A self-hosted live TV and DVR server",
+      "description": "Introducing SignalHaven Overview I'm excited to introduce SignalHaven , an open-source, self-hosted live TV and DVR server for HDHomeRun, IPTV, and HLS sources.…",
+      "date": "2026-07-26",
+      "topics": [
+        "smart-tvs",
+        "livestreams"
+      ],
+      "description_html": "<h1><a></a>Introducing SignalHaven</h1><h2><a></a>Overview</h2><p>I'm excited to introduce <a href=\"https://github.com/rrainn/SignalHaven\">SignalHaven</a>, an open-source, self-hosted live TV and DVR server for HDHomeRun, IPTV, and HLS sources.</p><p>SignalHav…</p>",
+      "_words": "and signalhaven live dvr i tv an application applications around as based because brings broader browser bui built created data excited experience for guide hdhomerun hls hosted im in introduce introducing iptv is jellyfin library media one open overview playback plex purpose recording responsive schedules self server something source sources specifically such television the to together unlike wanted",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://charlie.fish/posts/2026/05/how-to-work-with-multiple-projects-in-github-copilot",
+      "title": "How to work with multiple projects in GitHub Copilot?",
+      "description": "How to work with multiple projects in GitHub Copilot? It's very common in software engineering to have multiple projects that combine to create one cohesive product…",
+      "date": "2026-05-26",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<h1><a></a>How to work with multiple projects in GitHub Copilot?</h1><p>It's very common in software engineering to have multiple projects that combine to create one cohesive product fo…</p>",
+      "_words": "to a have multiple account and authenticate for in might product projects service system that users you across also an both cohesive combine common concerns copilot create easier elements engineering example game github how is it its job l makes matchmaking one or products reuse separates services software talk the this user very whose with within work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://mjwrightnz.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://mjwrightnz.wordpress.com/2026/12/19/coping-with-the-new-normal-of-daily-hacking/",
+      "title": "Coping with the new normal of daily data breaches",
+      "description": "As we roll into Christmas 2026 the news feeds are full of reports of data breaches. One after another. Governments are warning of possible disruptions to basic…",
+      "date": "2026-12-18",
+      "topics": [
+        "data-breaches",
+        "ai-security",
+        "cryptography"
+      ],
+      "description_html": " <p><strong>As we roll into Christmas 2026</strong> the news feeds are full of reports of data breaches. One after another. Governments are warning of possible disruptions to basic infras…</p>",
+      "_words": "the of that are as christmas has problem to 2026 actor adleman after ai another basic because breaches cheer come controlling cracked data disruptions encryption exactly feeds full gone governments ha hack infrastructure into is isnt it its malign maths might news nor not one online possible reports rivest rogue roll secures shamir software some such supply suspects thats todays traffic underlying usual warning water we",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://mjwrightnz.wordpress.com/2026/11/14/the-importance-of-human-designed-book-covers/",
+      "title": "The importance of human-designed book covers",
+      "description": "All the covers for my books are human-designed. That’s partly because I’ve been a published author for more than 40 years and until very recently the only way to…",
+      "date": "2026-11-13",
+      "topics": [
+        "cover-art",
+        "books"
+      ],
+      "description_html": " <p><strong>All the covers</strong> for my books are human-designed. That’s partly because I’ve been a published author for more than 40 years and until <em>very </em>recently the only way to desi…</p>",
+      "_words": "the a my human i and books by covers for of thats way 14 40 age ai all always are as author because been book but can check computer conveniently cover design designed designers do edit endeavour even good in ive last main material months more new only out over partly publications published publishers r recently than these thing this to typewriter until use using very was where without wrote years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mjwrightnz.wordpress.com/2026/10/31/publishers-now-requiring-author-warranties-that-books-are-human-written/",
+      "title": "Publishers now requiring author warranties that books are human-written",
+      "description": "Of late I’ve noticed a couple of new trends in commercial publishing. One is that recent publishing contracts require authors to legally warrant that they haven’t…",
+      "date": "2026-10-30",
+      "topics": [
+        "writing",
+        "authors",
+        "ai-writing"
+      ],
+      "description_html": " <p><strong>Of late I’ve noticed</strong> a couple of new trends in commercial publishing. One is that recent publishing contracts require authors to legally warrant that they haven’t use…</p>",
+      "_words": "i to of that the a ai as for is ive publishing write writing adding agree almost are authors because been both but can commercial contracts couple do generative ghost hard havent imprint in it its late legally like living long material new noticed one other page prohibiting published publishers recent remember require stuff their they train trends unreservedly use used warrant why with wording",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

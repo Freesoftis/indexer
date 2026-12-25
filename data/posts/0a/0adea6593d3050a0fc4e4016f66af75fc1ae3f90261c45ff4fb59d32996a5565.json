@@ -1,0 +1,38 @@
+{
+  "url": "https://robsaric.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://robsaric.com/writing/what-should-a-dashboard-do/",
+      "title": "What should a dashboard do?",
+      "description": "A dashboard should remember what you…",
+      "date": "2026-10-19",
+      "_words": "you a and at dashboard decided follow from give help learn next remember review should something the through to what",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://robsaric.com/writing/i-want-my-analog-life-back/",
+      "title": "I want my analog life back.",
+      "description": "I want a conversation without a…",
+      "date": "2026-10-18",
+      "_words": "a i of the want analog competing conversation front in is life me more notification person that with without",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://robsaric.com/writing/help-me-know-what-to-ask-next/",
+      "title": "Help me know what to ask next.",
+      "description": "An early Caretrics tool let people ask questions…",
+      "date": "2026-10-18",
+      "_words": "ask to about an and caretrics data early harder helping job know let next people question questions start the their them tool was where which",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

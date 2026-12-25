@@ -1,0 +1,57 @@
+{
+  "url": "https://www.uxtigers.com/blog-feed.xml",
+  "posts": [
+    {
+      "link": "https://www.uxtigers.com/post/ux-roundup-20261218",
+      "title": "UX Roundup: Depressed by AI? | Me vs. Others | Fast AI Seen as Lazy | Regular AI Phone Calls for Seniors | Numbers Need Units | AI Resource Use Dropping",
+      "description": "Heavy AI use showed no link to lower wellbeing, and intentional use mattered more than time spent | Survey says AI helped “me” but hurt…",
+      "date": "2026-12-18",
+      "topics": [
+        "using-ai",
+        "chatbots",
+        "ai-and-jobs"
+      ],
+      "description_html": "Heavy AI use showed no link to lower wellbeing, and intentional use mattered more than time spent | Survey says AI helped “me” but hurt “pe…",
+      "_words": "ai and than their use users about always an answers ask but companion eased fell for heavy helped hurt identical illusion instant intentional its labor link loneliness lower mattered me measurement more no numbers on ones only own people phoned rated says seniors show showed so spent streamed survey that the themselves time to together units voice wellbeing with worse",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.uxtigers.com/post/feedback",
+      "title": "Feedback: Closing the Loop from 0.1 Seconds to Always-On",
+      "description": "Answer every user action, and make the answer fast, focal, fitting, faithful, and final. Graphical user interfaces (GUIs)…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "Answer every user action, and make the answer fast, focal, fitting, faithful, and final. Graphical user interfaces (GUIs)…",
+      "_words": "and on the agents ai answer for user action always answers be because behind closed designed designers differently doors every faithful fast feedback final fitting focal free gave graphical guis interfaces its make most must of purpose right screen so taking task there those turn unfolded work works",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.uxtigers.com/post/ux-roundup-20261214",
+      "title": "UX Roundup: Ragnarök | New AI Heuristics | AI Still Early | Stated vs. Revealed Preferences for AI Features | AI Simulating Users as Practice | Nano Banana 3 | GPT-6.3 Astra",
+      "description": "New video on Ragnarök, the Norse apocalypse | A new set of AI usability heuristics mainly recycles the 1994 classics | New Zealand data…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai",
+        "ai-games"
+      ],
+      "description_html": "New video on Ragnarök, the Norse apocalypse | A new set of AI usability heuristics mainly recycles the 1994 classics | New Zealand data s…",
+      "_words": "new ai the but to 1994 25 3 67 a apocalypse at banana claim classics cut data disappoints early edits exam failures from game generating googles helpfulness heuristics image images is language mainly model nano norse nurses of on patients prize ragnarok ratings recycles reward safety set shows simulated still that their usability users video well zealand",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "5": 1
+      }
+    }
+  ]
+}

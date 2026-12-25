@@ -1,0 +1,59 @@
+{
+  "url": "https://barnoldlaw.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://barnoldlaw.blogspot.com/2026/12/deepfakes.html",
+      "title": "Deepfakes",
+      "description": "The Australian Human Rights Commission on 'synthetic media' (aka deep fakes) states Democracy and human rights are inseparable foundations of a free society.…",
+      "date": "2026-12-17",
+      "topics": [
+        "media"
+      ],
+      "description_html": "<p>The Australian Human Rights Commission on 'synthetic media' (aka deep fakes) states </p><blockquote><p> Democracy and human rights are inseparable foundations of a free society. Democrac…</p></blockquote>",
+      "_words": "rights human democracy are of the to and for media synthetic a aka australian becomes commission conditions creates creation deep e examines expression fakes flourish foundations free freedom function g growing has hollow how if inseparable necessary not on participation potential protected public report society states this undermine use while",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://barnoldlaw.blogspot.com/2026/12/integrity.html",
+      "title": "Integrity",
+      "description": "The National Anti-Corruption Commission has released overall results from its Commonwealth Integrity Survey. More than 32,000 Commonwealth public officials had their…",
+      "date": "2026-12-08",
+      "topics": [
+        "corruption"
+      ],
+      "description_html": "<p>The National Anti-Corruption Commission has released overall results from its Commonwealth Integrity Survey. </p><blockquote><p>More than 32,000 Commonwealth public officials had their…</p></blockquote>",
+      "_words": "the in survey their and commonwealth corruption from integrity of 000 2024 2026 32 92 anti area as august by can commission conduct confident corrupt edition findings following had has identify inaugural include its key maturity more nacc national o officials on organisation overall part public released respondents results risks run say second september than they vulnerabilities were",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://barnoldlaw.blogspot.com/2026/11/surrogacy.html",
+      "title": "ALRC Surrogacy Report",
+      "description": "The ALRC's final report An Effective Regulatory Framework for Surrogacy features the following recommendations Recommendation 1 . Legislation should provide that…",
+      "date": "2026-11-19",
+      "topics": [
+        "legal",
+        "regulation"
+      ],
+      "description_html": "<p>The ALRC's final report <i>An Effective Regulatory Framework for Surrogacy</i> features the following recommendations </p><blockquote><p> <b>Recommendation 1</b> . Legislation should provide that inte…</p></blockquote>",
+      "_words": "in surrogacy that the 1 a arrangement domestic for legislation prohibited provide should alrcs an and are civil com compliance criminal effective engaging existing features final following framework from intended liability non offences or paragraph parents penalty profit prohibit prohibition recommendation recommendations regulatory report result reward surrogates to will with",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

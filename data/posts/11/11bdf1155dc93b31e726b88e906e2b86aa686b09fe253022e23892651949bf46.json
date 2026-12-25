@@ -1,0 +1,62 @@
+{
+  "url": "http://johnredwoodsdiary.com/feed/",
+  "posts": [
+    {
+      "link": "http://johnredwoodsdiary.com/2026/12/19/the-house-of-lords-advises-warns-informs-and-revises-at-low-cost/",
+      "title": "The House of Lords advises, warns, informs and revises at low cost",
+      "description": "The UK is governed by a democratic government elected by the people. Every part of the country is represented by a single MP with an equal vote in the affairs of the…",
+      "date": "2026-12-19",
+      "topics": [
+        "democracy",
+        "local-government",
+        "ministers"
+      ],
+      "description_html": "<p>The UK is governed by a democratic government elected by the people. Every part of the country is represented by a single MP with an equal vote in the affairs of the…</p>",
+      "_words": "the of a by is and country every mp part single to accountable affairs all an areas attention best between can change cities collective command commons concerns democratic elected ensure equal given governed government huge impose in laws local mone mps nation people place regions relationship represented represents resources rural spend strong taxes towns uk vote votes way with",
+      "_counts": {
+        "0": 12,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://johnredwoodsdiary.com/2026/12/18/the-collapse-of-public-sector-productivity/",
+      "title": "The collapse of public sector productivity",
+      "description": "My Lords, I am grateful for the opportunity to address your Lordships’ House on how we can improve productivity and quality in a range of services. I do so in the…",
+      "date": "2026-12-18",
+      "topics": [
+        "consumerism"
+      ],
+      "description_html": "<p>My Lords, I am grateful for the opportunity to address your Lordships’ House on how we can improve productivity and quality in a range of services. I do so in the bel…</p>",
+      "_words": "the and in of that to a aim better can every for i is people we achieving address advancing afford am as at belief but cost country do further generates grateful greater house how improve income life lord lords lordships lower means more my noble on opportunity out party pay present proceeds productivity quality range serve services so their wages way wealth welcome who will work your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "http://johnredwoodsdiary.com/2026/12/17/my-iea-article-on-national-plans/",
+      "title": "My IEA article on national plans",
+      "description": "Five year plans have a poor record. They were a feature of communist societies where government allocated most of the income and controlled most of the economic…",
+      "date": "2026-12-17",
+      "topics": [
+        "public-policy"
+      ],
+      "description_html": "Five year plans have a poor record. They were a feature of communist societies where government allocated most of the income and controlled most of the economic activ…",
+      "_words": "the a and of government most they year economic or plans to 1960s 5 activity allocated are balancing be because budgetary cannot communist controlled convincing demand expected feature five framework gave general governments grounded have in income labour means out override p poor prices realistic record set societies supplant supply ten their tried unusual was were what where",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "12": 1
+      }
+    }
+  ]
+}

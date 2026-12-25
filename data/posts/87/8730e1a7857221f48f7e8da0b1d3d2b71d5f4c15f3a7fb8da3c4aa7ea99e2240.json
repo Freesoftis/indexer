@@ -1,0 +1,56 @@
+{
+  "url": "https://neis-one.org/feed/",
+  "posts": [
+    {
+      "link": "https://neis-one.org/2026/06/checking-osm-notes-for-potentially-problematic-language/",
+      "title": "Checking OpenStreetMap Notes for Potentially Problematic Language",
+      "description": "Over the past few months, I have been experimenting with various open-source language models. I often use Ollama for this, as it is easy to install and can be…",
+      "date": "2026-06-28",
+      "topics": [
+        "openstreetmap",
+        "programming-languages",
+        "llms"
+      ],
+      "description_html": "<p>Over the past few months, I have been experimenting with various open-source language models. I often use <a href=\"https://ollama.com/\">Ollama</a> for this, as it is easy to install and can be integra…</p>",
+      "_words": "osm and i to as be for language models notes quality the allow also analysing analysis around assurance been can contributors could custom easy errors experimenting explore few have helpful ideas in information install integrated into is issues it large missing months of often ollama open openstreetmap or other over part past project report several source this use users various wanted well whether with workflows",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://neis-one.org/2026/04/beyond-mapping-new-osm-activity-calendar/",
+      "title": "Beyond Mapping with the OSM Activity Calendar",
+      "description": "In 2010, I started “ How did you contribute to OpenStreetMap? ” (HDYC) as a fun side project . Even after more than 15 years, it is still great to see that this…",
+      "date": "2026-04-21",
+      "topics": [
+        "openstreetmap",
+        "personal-websites"
+      ],
+      "description_html": "<p>In 2010, I started “<a href=\"https://hdyc.neis-one.org\">How did you contribute to OpenStreetMap?</a>” (HDYC) as a <a href=\"https://neis-one.org/2010/09/how-did-you-contribute-to-openstreetmap-update/\">fun side project</a>. Even after more than 15 years, it is still great to see that this website…</p>",
+      "_words": "i to from and community even features in is so time were 15 2010 a academic after also an as based be being built by contribute deployed did discussion draw feedback fun github great hdyc how implemented inspiration it just like many might more much on openstreetmap osm others people prior project research see side simply some started still than that the them this thought used useful website without years you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://neis-one.org/2026/03/abenteuer-kinderfeuerwehr-vermisstensuche/",
+      "title": "Ein Abenteuer mit der Thermaldrohne: Kinderfeuerwehr auf Vermisstensuche",
+      "description": "Drohnen sind aktuell in aller Munde. Leider allerdings eher im Kontext weltweiter Konflikte und geopolitischer Spannungen. Auch wenn ihr Ursprung in der…",
+      "date": "2026-03-30",
+      "topics": [],
+      "description_html": "<p>Drohnen sind aktuell in aller Munde. Leider allerdings eher im Kontext weltweiter Konflikte und geopolitischer Spannungen. Auch wenn ihr Ursprung in der militärischen…</p>",
+      "_words": "in der ich aktuell aller allerdings anknupfen auch auf bei bis die drohnen drohnensysteme durch eher eingesetzt enterprise entwicklung fluggeraten freizeitgestaltung fur genau geopolitischer habe heute hier hilfsaktionen hin hochschule ihr im influencer konflikte kontext leider liegt m mainz militarischen mochte modellen munde selbstbaudrohnen sie sind sowie spannungen uber und unterschiedliche ursprung vermessung vielseitig von weltweiter wenn werden youtube zu zugriff zur",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://caffeineforge.com/feed/",
+  "posts": [
+    {
+      "link": "https://caffeineforge.com/2025/12/31/happy-new-year/",
+      "title": "Happy New Year!",
+      "description": "Well, the bad news is that my posting didn’t become as regular as I’d hoped. The good news, is that it’s slowly getting better on that front. 2025 has been a very…",
+      "date": "2025-12-31",
+      "topics": [
+        "year-in-review"
+      ],
+      "_words": "a i my that the and as in is its news of to van 2 2020 2025 after america back bad become been belongings beloved better but did didnt ever few for from front full germany getting good had half has hectic hoped house id improvement less life lot me months needed okay on pallet posting reduced regular shipped showing signs single slowly sold spending stuff than thats thought ton very well whole year years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://caffeineforge.com/2025/04/18/a-short-post-on-short-stories/",
+      "title": "A Short Post on Short Stories",
+      "description": "Recently, my 6th short story was accepted for publication in an upcoming anthology. Sound’s pretty good, right? Well, that’s 6 stories out of 37 that I’ve written.…",
+      "date": "2025-04-18",
+      "topics": [
+        "short-stories",
+        "story"
+      ],
+      "_words": "in times 2 37 a and rejected stories submitted thats those to well 1 120 155 6 6th acceptance accepted actually an anthology are arent average bad been before better closer date find for good have home i ive most much multiple my not odds of one out people pretty publication rate reality recently right see short six so sounds still stores story than that the they too upcoming was were written you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://caffeineforge.com/2025/03/30/what-happened-to-february/",
+      "title": "What Happened to February?",
+      "description": "Well, I had a simple goal. A chapter a month, and apparently, that was too complicated. In fairness to past-me, I was pretty sure that I wrote a February post and…",
+      "date": "2025-03-30",
+      "topics": [],
+      "_words": "i a was and that to well as going had in me of the we when anyone apartment apparently are believe best but came chapter cheaper complete complexities complicated doing dont everything failed fairness february find germany get goal grea here intentions is it keep month mostly must oh on otherwise past post pretty simple slacker started sure surprised things too tried write wrote",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

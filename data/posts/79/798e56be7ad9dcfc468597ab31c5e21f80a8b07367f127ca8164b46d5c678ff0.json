@@ -1,0 +1,60 @@
+{
+  "url": "https://slashmisc.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://slashmisc.dev/posts/lets-abandon-obsolete-languages/",
+      "title": "Let's abandon obsolete languages",
+      "description": "When people talk about obsolete languages, everyone thinks of COBOL, of Fortran, or of that old Perl project nobody has dared to open since 2011. I'm thinking of the…",
+      "date": "2026-12-19",
+      "topics": [
+        "programming-languages",
+        "ai-coding"
+      ],
+      "description_html": "<p>When people talk about obsolete languages, everyone thinks of COBOL, of Fortran, or of that old Perl project nobody has dared to open since 2011.</p> <p>I'm thinking of the…</p>",
+      "_words": "of the a is an and audience code designed for high languages level that when 2011 about ai cobol dared day every everyone family fortran has humans im interface it its javascript language nobody obsolete old on one ones open or out people perl php probably project python read ruby since specific still talk thinking thinks to typing us use very way were whats who whole worth write you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://slashmisc.dev/posts/you-never-understood-your-code/",
+      "title": "You never understood your code",
+      "description": "Among the arguments against vibecoding, one comes back with the regularity of a badly configured cron job: a developer must understand their code, otherwise they are…",
+      "date": "2026-12-18",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<p>Among the arguments against vibecoding, one comes back with the regularity of a badly configured cron job: a developer must understand their code, otherwise they are…</p>",
+      "_words": "the a code it of has to your against always among an are argument arguments assumption back badly bothers but check comes configured conscience cron developer edge even ever faint first good got had holds in job just looking looks must nobody not on one open otherwise our place praying professional regularity rests simply somewhere stopped that their they understand understanding understood used vibecoding we where whiff with yo you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://slashmisc.dev/posts/my-imaginary-turnover/",
+      "title": "My imaginary turnover",
+      "description": "I have a micro-business. It exists for occasional freelance work, which in practice means it doesn't get much use. Set up last summer, it brought in €4,414 by…",
+      "date": "2026-12-17",
+      "topics": [
+        "small-business",
+        "business",
+        "taxes"
+      ],
+      "description_html": "<p>I have a micro-business. It exists for occasional freelance work, which in practice means it doesn't get much use. Set up last summer, it brought in €4,414 by Decembe…</p>",
+      "_words": "a the business in it tax all as its that 4 414 be best brought businesses by cfe concerned cotisation december des doesnt doing entreprises every exists far fonciere for freelance french get got have i involved is last local means micro much must occasional of office pay possible practice property set sleep sleeps something summer then threshold to until up use was well went which work worlds year",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

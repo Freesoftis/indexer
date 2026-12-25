@@ -1,0 +1,58 @@
+{
+  "url": "https://edrls.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://edrls.wordpress.com/2026/12/06/new-edinburgh-edition-short-stories-i-published/",
+      "title": "New Edinburgh Edition: Short Stories I published",
+      "description": "Robert Louis Stevenson, Short Stories I: The Pavilion on the Links and Other Early Stories ed. Burkhard Niederhoff, The New Edinburgh Edition of the Works of Robert…",
+      "date": "2026-12-06",
+      "topics": [
+        "short-stories",
+        "book-reviews"
+      ],
+      "_words": "the edinburgh of in new stevenson stories 2026 early edition eup louis on robert short volume 110 55 a and arabian are at authors burkhard by career collects ed first for four handsome his i included latest links niederhoff oct other pavilion press price published site six this those two university works written",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://edrls.wordpress.com/2026/07/20/venice-picturesque-notes-part-2/",
+      "title": "Venice, Picturesque Notes, part 2",
+      "description": "RLS 2026 (Venice, 11–12 May 2026) Day 2 Tuesday, a fine morning after the storm, looking along Fondamenta Girardini outside the Hotel Pausania towards the campanile…",
+      "date": "2026-07-20",
+      "topics": [
+        "italy"
+      ],
+      "_words": "the of a s 2026 and is outside venice 11 12 2 after along at barge bridges campanile campo carmine corner day del do fine fondamenta for found from fruit girardini going hotel houses in just looking margherita maria may maze morning never not odd opening pausania picturesque pleasure quiet re rls simple storm streets take themes then towards tuesday variations views w waking walk way workshops you",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://edrls.wordpress.com/2026/07/09/8507/",
+      "title": "Venice, Picturesque Notes",
+      "description": "RLS 2026 (Venice, 11–12 May 2026) Day 1 Arriving in Venice—is any city arrival more memorable? The Venetian lagoon persuades you—despite the striped posts marking…",
+      "date": "2026-07-09",
+      "topics": [
+        "italy"
+      ],
+      "_words": "the of you is 2026 and first sea venice 1 11 12 a after always an any archipelago are arrival arriving at bell bridge brief canopy causeway channels city concourse crossing crowded day despite end enter get in indeed inlanders islands lagoon long magical marking may memorable more navigation open ou persuades posts rls roofs sight station striped that then this to towers under us venetian view with",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://engineering.kenmazaika.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://notesfromtheloop.com/blog/how-useful-is-holographic-memory-in-hermes/",
+      "title": "How useful is Holographic Memory in Hermes?",
+      "description": "I opened the memory database my Hermes agent had been…",
+      "date": "2026-12-18",
+      "topics": [
+        "computer-memory"
+      ],
+      "description_html": "I opened the memory database my Hermes agent had been…",
+      "_words": "memory 106 4 555 8 about agent an and been building database facts for had hermes i injections llm months my of opened rated review that the them useful",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://notesfromtheloop.com/blog/how-do-you-throw-something-at-an-agent-for-nine-hours/",
+      "title": "How do you throw something at an agent for nine hours?",
+      "description": "A 26-hour coding sprint that ran on a Hermes…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-agents",
+        "card-games"
+      ],
+      "description_html": "A 26-hour coding sprint that ran on a Hermes Kanba…",
+      "_words": "a that 26 29 42 59 67 7 and bill board cards clean coding deepseek defects found hermes hour kanban on ran room sessions sprint worker",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://notesfromtheloop.com/blog/how-to-upgrade-openclaw-without-getting-locked-out/",
+      "title": "How I Upgrade My Agent Without Getting Locked Out",
+      "description": "My agent's only way in was a chat channel on the same box it was about to replace. Here is…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "My agent's only way in was a chat channel on the same box it was about to replace. Here is t…",
+      "_words": "the a my on same to was about agent agents and box channel chat cron filesystem fix from had here i in is it job made morning next only phone plus prompts real replace run second setup survivable that timeline upgrade way",
+      "_counts": {
+        "0": 8,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

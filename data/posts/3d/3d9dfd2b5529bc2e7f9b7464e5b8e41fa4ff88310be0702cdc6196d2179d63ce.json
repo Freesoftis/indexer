@@ -1,0 +1,60 @@
+{
+  "url": "https://www.fraknoi.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.fraknoi.com/astronomy/winter-solstice-dec-21/",
+      "title": "Monday, Dec. 21 is the Winter Solstice with its Shortest Day: Why?",
+      "description": "The Solstice, on Monday, December 21, 2026 at 7:03 am PST, is the shortest day, longest night in the Northern Hemisphere. Many cultures in the Northern Hemisphere…",
+      "date": "2026-12-18",
+      "topics": [
+        "seasons",
+        "astronomy"
+      ],
+      "description_html": "<p>The Solstice, on Monday, December 21, 2026 at 7:03 am PST, is the shortest day, longest night in the Northern Hemisphere. Many cultures in the Northern Hemisphere hav…</p>",
+      "_words": "the and in is on by day earth have hemisphere night northern of we 03 2026 21 23 7 a about am around at because celebration celebrations changes cheer cultures darkness december degrees depressed feel head held high int it its lean leaning length longest many monday need not one orbit orbiting our over people pst seasons shortest side so solstice sun them this time to up with",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.fraknoi.com/astronomy/60-million-stars-on-one-picture/",
+      "title": "The Most Detailed Photo Ever of Stars Crowding Together (Plus a Story)",
+      "description": "The European Space Agency just released: The most detailed photo ever made of the central region of our Milky Way galaxy in visible light (taken with the Euclid…",
+      "date": "2026-11-18",
+      "topics": [
+        "astronomy"
+      ],
+      "description_html": "<p>The European Space Agency just released:</p> <p>The most detailed photo ever made of the central region of our Milky Way galaxy in visible light (taken with the Euclid Space…</p>",
+      "_words": "the in and more of image space stars 60 a about agency articles background can central detail detailed diagrams directorates esa eucli euclid european ever explanatory galaxy good greater has https information int inward it just light linked lot made milky million most move news one our photo picture plus region release released reveal science shows some taken telescope than us visible way with www you zoomable",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.fraknoi.com/astronomy/life-out-there/",
+      "title": "A Course on Aliens in Science & Science Fiction for People Over 50",
+      "description": "I am teaching a fun, 6-week, non-credit course on the search for intelligent life among the stars, offered (by zoom or in person) through the San Francisco State…",
+      "date": "2026-09-23",
+      "topics": [
+        "aliens",
+        "courses",
+        "science-fiction"
+      ],
+      "description_html": "I am teaching a fun, 6-week, non-credit course on the search for intelligent life among the stars, offered (by zoom or in person) through the San Francisco State Univ…",
+      "_words": "the a you course for of on person retired to 30 6 am among and any anyone are background by can courses credit discuss does exciting experiments francisco fun i if illustrated in institute intelligent is its know learning life lifelong non not now offered open or osher part pass people perhaps program require richly san science search sept so stars starting state teaching this through un university we week will younger zoom",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

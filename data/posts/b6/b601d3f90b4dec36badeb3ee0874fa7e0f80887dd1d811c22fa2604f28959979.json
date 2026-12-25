@@ -1,0 +1,54 @@
+{
+  "url": "https://k9zw.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://k9zw.wordpress.com/2026/12/19/clubs-successes-with-isr-ishareradio-leading-to-whether-a-personal-isr-setup-would-work/",
+      "title": "Club’s successes with iSR (iShareRadio) leading to whether a Personal iSR setup would work?",
+      "description": "I have been hearing a number of small group/club successes with iSR (iShareRadio). LARSC, my local club, is…",
+      "date": "2026-12-19",
+      "topics": [
+        "software-defined-radio"
+      ],
+      "description_html": "I have been hearing a number of small group/club successes with iSR (iShareRadio). LARSC, my local club, is…",
+      "_words": "club 6700 flex i isr on their using when with a air are attended be been great group have having hearing hf is ishareradio larsc local log members my none number of otherwise own possible qsos setup small stations success successes the time to without would yes",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://k9zw.wordpress.com/2026/12/18/lazarus-for-free-pascal/",
+      "title": "Lazarus for Free Pascal",
+      "description": "The task of setting up Free Pascal and the neat IDE (Integrated Development Environment) Lazarus is…",
+      "date": "2026-12-18",
+      "topics": [
+        "software"
+      ],
+      "description_html": "The task of setting up Free Pascal and the neat IDE (Integrated Development Environment) Lazarus is non-trivial…",
+      "_words": "and ide is lazarus that the to a as can cases development does doing environment everything figuring free has in install integrated many neat non of operating out own pascal possible programs rash scripts setting so something system task their this thwart trivial up user website worth you your",
+      "_counts": {
+        "0": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://k9zw.wordpress.com/2026/12/17/end-of-the-classic-car-season-for-2026/",
+      "title": "End of the Classic Car Season for 2026",
+      "description": "Well winter has started in a more tangible way. Snow and the salting of roads. Snow isn’t a big…",
+      "date": "2026-12-17",
+      "topics": [
+        "snow",
+        "winter"
+      ],
+      "description_html": "Well winter has started in a more tangible way. Snow and the salting of roads. Snow isn’t a big…",
+      "_words": "a has and snow the to 80 already become been big but classic company deal gmc if in is isnt it more of old outside parade parked reflect road roads salt salting started subject survivor tangible truck vehicle way well why winter would year you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

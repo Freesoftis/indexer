@@ -1,0 +1,57 @@
+{
+  "url": "https://theexceptioncatcher.com/feed",
+  "posts": [
+    {
+      "link": "https://theexceptioncatcher.com/2026/12/open-source-contributions-in-2026/",
+      "title": "Open Source Contributions in 2026",
+      "description": "Last week, I shared the projects I built and explored in 2026. This post continues that look back with the open-source contributions I made during the year. Some…",
+      "date": "2026-12-07",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": "<p>Last week, I shared the projects I built and explored in 2026. This post continues that look back with the open-source contributions I made during the year. Some grew…</p>",
+      "_words": "i the and fork in model projects scala to 2026 8 are awesome back became built changed code configuration contents continue continues contributed contributions during encountered explored firefox forks gaps generator giter grew grpc here kafka last local look made maintain of open opencode others out plugin post running sample shared some source stew steward support that this tools up use wallabagger week what with year",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://theexceptioncatcher.com/2026/11/what-i-ve-been-building-2026-edition/",
+      "title": "What I’ve Been Building: 2026 Edition",
+      "description": "As the year comes to a close, I figured it would be a good time to reflect on the personal projects I’ve been working on throughout 2026. Not all of these projects…",
+      "date": "2026-11-30",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p>As the year comes to a close, I figured it would be a good time to reflect on the personal projects I’ve been working on throughout 2026. Not all of these projects ha…</p>",
+      "_words": "i a been development the to as of on projects was year 2026 active adopted ai all an and are assisted be but changes close comes each experiment extensively figured good has have how however in initially interesting it ive learn more my not one opportunity or personal problem published refined reflect resistant significant solve some still these this throughout time under very workflow working would",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://theexceptioncatcher.com/2026/06/movie-night-vibe-coding-experience/",
+      "title": "My AI Movie Night Disaster",
+      "description": "A New Blog Series This is the start of a new series where I’ll be documenting my (previous) adventures in ‘vibe coding.’ These experiments happened a while ago (over…",
+      "date": "2026-06-23",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<h2>A New Blog Series</h2> <p>This is the start of a new series where I’ll be documenting my (previous) adventures in ‘vibe coding.’ These experiments happened a while ago (over…</p>",
+      "_words": "what a is the ill in my new series this adventures agents ago ai all and be blog but can coding coming cover didnt differently do documenting effectively experiments failed for get goal goals happened heres how i introduction it lets models months more movie nights of over posts previous problem reflection results seem share six start started succeeded that these to tools use vibe we where while worked would",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

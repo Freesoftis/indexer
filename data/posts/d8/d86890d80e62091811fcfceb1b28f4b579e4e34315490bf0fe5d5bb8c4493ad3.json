@@ -1,0 +1,57 @@
+{
+  "url": "https://madelinemiller.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://madelinemiller.dev/blog/large-plugins-vs-small-plugins/",
+      "title": "Should you use Large Plugins or Multiple Small Plugins?",
+      "description": "The choice between small or large plugins for a Minecraft server is one that’s fraught with misinformation throughout the community. Most of this relates to the…",
+      "date": "2026-12-15",
+      "topics": [
+        "plugins"
+      ],
+      "description_html": "<p>The choice between small or large plugins for a Minecraft server is one that’s fraught with misinformation throughout the community. Most of this relates to the alleg…</p>",
+      "_words": "a of is plugins the this to features for independent throughout which alleged allowing are article as assortment be between brevity broad choice community conf contain containing downsides fraught ill individual large larger minecraft misinformation monoplugin most multiple one ones or plugin referred relates server small sometimes specifically term thats these type typically use with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://madelinemiller.dev/blog/i-grew-up-with-a-different-internet/",
+      "title": "I grew up with a different internet",
+      "description": "I’ve started a bit of a tradition where I write an article every December that’s more reflective on technology than usual. As I wasn’t particularly inspired to write…",
+      "date": "2026-12-11",
+      "topics": [
+        "internet"
+      ],
+      "description_html": "<p>I’ve started a bit of a tradition where I write an article every December that’s more reflective on technology than usual. As I wasn’t particularly inspired to write…</p>",
+      "_words": "i a the and bit is longer no up with write 2026 algorithmic an article as attention culture december different discovery ended every everything exists falling feel felt focal for fragmented fundamentally grew human id idea in inspired internet ive love loved more of on organic oriented particularly point reflection reflective si something started technology than that thats this to tradition try usual vying wasnt where your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://madelinemiller.dev/blog/pangram-said-my-writing-was-ai/",
+      "title": "Pangram said my writing was AI",
+      "description": "As part of my final publishing process for my past few articles, I’ve been putting each one through Pangram and saving the results as what I thought of as a form of…",
+      "date": "2026-12-06",
+      "topics": [
+        "provenance"
+      ],
+      "description_html": "<p>As part of my final publishing process for my past few articles, I’ve been putting each one through Pangram and saving the results as what I thought of as a form of w…</p>",
+      "_words": "as of i a my the to dismissals me this was what about ai and are articles authenticity averse been clearly described dont each effort en equivalent few final for form get im is it ive just know like low modern one pangram part past process provenance providing publishing putting rebut recently results saving sometimes statement suggested that those thought through type typically way weak while writing",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

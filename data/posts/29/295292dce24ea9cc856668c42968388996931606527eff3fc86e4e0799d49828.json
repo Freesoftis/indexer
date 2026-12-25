@@ -1,0 +1,54 @@
+{
+  "url": "https://radiojayallen.com/feed/",
+  "posts": [
+    {
+      "link": "https://radiojayallen.com/2026/12/11/sangean-ats-909x2se-has-arrived/",
+      "title": "Sangean ATS-909X2SE Has Arrived!",
+      "description": "Last February (2026) Sangean invited me to evaluate an upgrade to their flagship multiband portable radio, the ATS-909X2, a radio I have favorably reviewed. They…",
+      "date": "2026-12-11",
+      "topics": [
+        "radio"
+      ],
+      "_words": "the and radio 909x2 an ats early in me model of prototype to 2026 3 a addition advised are as bandwidths biggest but current evaluate every favorably february firmware fix flagship has have i identical improvements indeed invited it last looks lower mode multiband one only original portable reviewed same sangean sent sideband single somewhat that their they upgrade upgraded vo was way with",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://radiojayallen.com/2026/10/17/uniden-cr-2021/",
+      "title": "Uniden CR-2021",
+      "description": "The Uniden CR-2021 is an early digital radio introduced in 1983 and, although it is a solid and impressive, it is one of the…",
+      "date": "2026-10-17",
+      "topics": [
+        "radio"
+      ],
+      "_words": "the in is uniden 2021 and digital early it one radio seen 1983 a allen although an another by category characteristics cr had have i impressive introduced ive jay leads many models never of quirkiest r radios read review solid some standards strangeness this todays unusual weirdness while with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://radiojayallen.com/2026/09/04/sangean-ats-909x2se-upcoming-model/",
+      "title": "Sangean ATS-909X2SE (Upcoming Model)",
+      "description": "Last February (2026) Sangean invited me to evaluate an upgrade to their flagship multiband portable radio ATS-909X2, a radio I have favorably reviewed, and of course…",
+      "date": "2026-09-04",
+      "topics": [
+        "radio"
+      ],
+      "_words": "the and radio to 909x2 an ats early i in me model of prototype was 2026 3 a addition advised aree as bandwidths biggest but course current do eager evaluate every f favorably february firmware flagship has have identical improvements indeed invited it last looks mode multiband one only original portable reviewed same sangean sent sideband single so their they upgrade upgraded way with",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

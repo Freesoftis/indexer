@@ -1,0 +1,55 @@
+{
+  "url": "https://gyptazy.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://gyptazy.com/blog/monrustic-lightweight-open-source-monitoring-rust-debian-howto/",
+      "title": "Monrustic: Lightweight Open-Source Monitoring in Rust – Setup on Debian in Minutes",
+      "description": "Every infrastructure needs monitoring. It does not matter whether you run a large Proxmox VE cluster, a…",
+      "date": "2026-12-14",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <p> Every infrastructure needs monitoring. It does not matter whether you run a large Proxmox VE cluster, a handful…</p>",
+      "_words": "a is that before it to you about and at certificate cluster complain disk does every expire few filling freebsd full handful home infrastructure jails know lab large matter monitoring more needs not of or point proxmox read run servers small some up users ve want whether windows",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://gyptazy.com/blog/freebsd-bhyve-live-migration-support-rfc/",
+      "title": "FreeBSD bhyve Live Migration: Moving VMs Between Hosts",
+      "description": "This project presents a first working state for live migration of bhyve guests on FreeBSD 15.1. A running amd64 guest can…",
+      "date": "2026-11-13",
+      "topics": [
+        "bsd"
+      ],
+      "description_html": " <p> This project presents a first working state for live migration of bhyve guests on FreeBSD 15.1. A running amd64 guest can mo…</p>",
+      "_words": "a the and for on 1 15 adds amd64 between bhyve bhyves builds can continuing copy dirty experimental final first freebsd guest guests hosts in is it kernel live migration module more move of only over page paused phase presents project read run running snapshot state stop support tcp this to together tracking two vmm while with work working",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://gyptazy.com/blog/proxmox-shared-lvm-thick-shared-thin-cetrafs-benchmark-overview/",
+      "title": "Proxmox VE 9 Storage Benchmark: Shared LVM Thin/Thick vs CetraFS",
+      "description": "Shared storage remains one of the recurring topics when evaluating Proxmox VE as an alternative to VMware. In particular,…",
+      "date": "2026-11-02",
+      "topics": [
+        "proxmox",
+        "data-storage"
+      ],
+      "description_html": " <p> Shared storage remains one of the recurring topics when evaluating Proxmox VE as an alternative to VMware. In particular, administr…</p>",
+      "_words": "in of storage the to are as proxmox shared ve 2026 a administrators alternative an approaches backend clustered discussed evaluating existing flexibility gaining infrastructure keep landscape late more my often one overview particular read recurring remains san several their topics used vmfs vmware want when while who",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

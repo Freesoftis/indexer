@@ -1,0 +1,55 @@
+{
+  "url": "https://varoa.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://varoa.net/2026/12/07/are-your-tests-slop.html",
+      "title": "Are your tests slop?",
+      "description": "Engineers worried about bugs hiding in AI-generated code can always prompt the agents to include tests. The LLMs seem good at it. Prolific with happy and unhappy…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-coding",
+        "testing",
+        "llms"
+      ],
+      "_words": "the ai and at generated it tests to tokens a about actually agents all always are as bugs but can cases code crunching definitive doesnt doubles effective engineers feel fixtures frameworks good happy hiding if immune in include indust like llms lot mistrusting mocks of our problem programming prolific prompt question quite seem solution soul stands team tedium testing those throwing tireless unhappy was with worried writing your",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://varoa.net/2026/11/17/the-risks-are-the-roadmap.html",
+      "title": "The risks are the roadmap",
+      "description": "Several people in my network messaged me about the piece on automating our code reviews with a common theme: “ my team has reached similar conclusions, but doesn’t…",
+      "date": "2026-11-17",
+      "topics": [
+        "risk-management",
+        "software-industry"
+      ],
+      "_words": "the to a automated in less my of on reviews with about and applied argument automating but cano cloud code common complex computing conclusions confident continuous delivery deploys doesnt enough familiar fantasies feel fridays has heard is it ive me merge messaged mitigate network now once only or our people piece prs reached ready reckless risks several shape similar sit system team testing that theme this understanding",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://varoa.net/2026/11/03/we-review-every-pr-with-a-27b-model-on-self-hosted-infra.html",
+      "title": "We review every PR with a 27B model on self-hosted infra",
+      "description": "The MVP of our automated review system is now monitoring every repository in the main project. In its first month 75% of PRs received feedback within 8 minutes.…",
+      "date": "2026-11-03",
+      "topics": [
+        "code-review"
+      ],
+      "_words": "of the our first hosted in reviews 75 8 a anthropic aspects automated because benefit boost code come concern cost delivery e early enough every evident fallback feedback from fundamental g is item its llms main minutes model monitoring month mvp now processes productivity project providers prs questioning received repository review self software started system team that this to tradeoff transparent was were with within year",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://www.perivision.net/wordpress/feed/",
+  "posts": [
+    {
+      "link": "https://www.perivision.net/wordpress/2026/08/tesla-14-lite-phantom-breaking-poor-lane-selection-and-more/",
+      "title": "Tesla 14 lite phantom breaking, poor lane selection and more.",
+      "description": "There have been a lot of reports about issues with FSD v14 Lite on Hardware 3 (HW3), and I’ve been experiencing them firsthand. Beyond classic phantom braking, I…",
+      "date": "2026-08-01",
+      "topics": [
+        "hardware-troubleshooting"
+      ],
+      "description_html": " <p>There have been a lot of reports about issues with FSD v14 Lite on Hardware 3 (HW3), and I’ve been experiencing them firsthand. Beyond classic phantom braking, I noti…</p>",
+      "_words": "a to and on been ive the them v14 3 500ms about almost also apply at be because beyond brakes braking bug car causing classic could dedicated every experiencing failed few firsthand fsd get going guess had hardware have here hw3 i into is issues it lane later light lite lot momentarily my noticed of oncoming over phantom re recognize red release reports seconds steered take there this traffic turn twice weird what whats with would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.perivision.net/wordpress/2026/07/its-been-a-long-time-now-im-coming-back-homepage/",
+      "title": "It’s been a long time, now I’m, coming back home(page)",
+      "description": "A little Beatles reference for you. Hello gentle readers. Its been a LONG time since I’ve written. I have been working at Samsung for 11+ years and finally the fully…",
+      "date": "2026-07-30",
+      "topics": [
+        "ai-and-jobs"
+      ],
+      "description_html": " <p>A little Beatles reference for you. Hello gentle readers. Its been a LONG time since I’ve written. I have been working at Samsung for 11+ years and finally the fully…</p>",
+      "_words": "i the a on and at been for have is time to working xr 11+ ai already beatles but causing div enjoyed enou expected few finally force fully gentle good happened hello in industry its ive like little llms long major most much my never news no now of pretty projects readers really reduction reference regrets related right samsung scales seemed shifts side since starting that there topics vlms was work written years you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.perivision.net/wordpress/2022/05/perivision-loops/",
+      "title": "PeriVision Loops",
+      "description": "Welcome to PeriVision Loops, currently home of Looping The Smiths, but hopefully that will expand to other artist as well in time. tl:dr for the last two years, just…",
+      "date": "2022-05-01",
+      "topics": [
+        "feedback-loops",
+        "music"
+      ],
+      "description_html": " <p>Welcome to PeriVision Loops, currently home of Looping The Smiths, but hopefully that will expand to other artist as well in time.</p> <p>tl:dr for the last two years, just…</p>",
+      "_words": "and the a looping then more of or over playing smiths started there to up adding after again artist as basically but corona creating currently device digital dr expand finished for guitar hobby home hopefully i in is it just last loops mostly on other pattern patterns perivision repeat riff riffs sampling sept song that time tl took top two update using welcome well will years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

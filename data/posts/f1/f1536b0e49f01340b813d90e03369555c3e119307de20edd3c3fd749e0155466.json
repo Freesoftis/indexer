@@ -1,0 +1,59 @@
+{
+  "url": "https://amyhoy.com/rss/",
+  "posts": [
+    {
+      "link": "https://amyhoy.com/allergy-tips-from-a-giant-anthropomorphized-allergy/",
+      "title": "Allergy tips from a giant anthropomorphized allergy",
+      "description": "I have mast cell activation syndrome (MCAS), aka \"randomly allergic to everything\" including heat, vibration, pain and, at times, — most fucked of all — water. So…",
+      "date": "2026-03-29",
+      "topics": [
+        "noses",
+        "medications",
+        "immune-system"
+      ],
+      "description_html": "<p>I have mast cell activation syndrome (MCAS), aka \"randomly allergic to everything\" including heat, vibration, pain and, at times, — most fucked of all — water. So I'v…</p>",
+      "_words": "and of about them all allergies have know regular system a activation aka allergic allergists allergy an are at because but cell doctors dont either elaborate elements everything for fucked got hear heat i including ive lot management mast mcas most normal not pain people prevention randomly rarely really seasonal so syndrome the this times to useful vibration water well with you youll",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://amyhoy.com/what-are-my-productivity-challenges/",
+      "title": "What are my productivity challenges?",
+      "description": "At least, what are my productivity challenges where tools can help (or hurt)? I thought it would be useful to make a list. Can't tackle problems if you don't know…",
+      "date": "2025-03-19",
+      "topics": [
+        "productivity"
+      ],
+      "description_html": "<p>At least, what are my productivity challenges where <em>tools</em> can help (or hurt)?</p><p>I thought it would be useful to make a list. Can't tackle problems if you don't know what…</p>",
+      "_words": "many to too a are distractions etc my nuff problems said what apps at be between browser can cant challenges clutter contacts different dont emails files get help hurt i if inefficient into it know least list make messaging no of on open or personal productivity project screen separation specific st steps tabs tackle tasks the thought tools twitch use useful visual where windows work working would you",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://amyhoy.com/setting-up-a-mac-like-ive-never-done-it-before/",
+      "title": "Setting up a Mac like I've never done it before",
+      "description": "Back in the day, I used to be a true power user — I had a highly specific setup, tuned over the years, with lots of specialized productivity tools. I had a highly…",
+      "date": "2025-03-19",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>Back in the day, I used to be a true power user — I had a highly specific setup, tuned over the years, with lots of specialized productivity tools. I had a highly cus…</p>",
+      "_words": "i a had the all to any highly of used with abo app around at back barely be because before brain capacity cool could customized day desktops do drawing exclusively get hand happened in ive jump launcher less lots mac mental metacognitive much my one over power productivity screen setup specialized specific stuff tablet then they those tools true tuned use user virtual was waves were work yeah years",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    }
+  ]
+}

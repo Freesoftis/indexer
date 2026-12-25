@@ -1,0 +1,58 @@
+{
+  "url": "https://blog.jim-nielsen.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+      "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "description": "Here’s Dave Rupert on episode 744 of The ShopTalk Show : I landed 30 PRs in one week with agents. Sounds like a huge flex, right? It was stressful dude! I’m so wiped…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>Here’s Dave Rupert on <a href=\"https://shoptalkshow.com/744/\">episode 744 of <em>The ShopTalk Show</em></a>:</p> <blockquote> <p>I landed 30 PRs in one week with agents. Sounds like a huge flex, right? It was stressful dude! I’m so wiped b…</p></blockquote>",
+      "_words": "the it and if were a about dave episode honest i in is just not stupid that thing to whole 30 744 agents articulation as being by cost doing dude endeavors flex generalizable heres honesty huge im landed like love most of on one out points prs right rupert seems shoptalk show so sounds stressful then theres think transparent was week whatever wiped with y",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
+      "title": "re: Motivated Explanations",
+      "description": "I really enjoyed “ If math is more than proof, we need to better celebrate the rest of it ” by Grant Sanderson. The thrust of his idea is that the work of a…",
+      "date": "2026-12-15",
+      "topics": [
+        "math",
+        "math-proofs"
+      ],
+      "description_html": "<p>I really enjoyed “<a href=\"https://terrytao.wordpress.com/2026/09/18/if-math-is-more-than-proof-we-need-to-better-celebrate-the-rest-of-it/\">If math is more than proof, we need to better celebrate the rest of it</a>” by Grant Sanderson.</p> <p>The thrust of his idea is that the work of a mathematici…</p>",
+      "_words": "of the is work just more so than to a as be can i much software something writing an and applies because better by celebrate code do engineer enjoyed explaining getting good grant his how idea if important in it job llm making math mathematician need or proof proofs really rest sanderson short that think this thrust understanding we works",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://blog.jim-nielsen.com/2026/absorbing-friction/",
+      "title": "Absorbing Friction For Others",
+      "description": "The idea I was trying to get at in my post “Sanding UI” was that building interfaces is akin to sanding wood: Run your hands all over the wood. Get slivers. Sand…",
+      "date": "2026-12-13",
+      "topics": [
+        "friction"
+      ],
+      "description_html": "<p>The idea I was trying to get at in <a href=\"https://blog.jim-nielsen.com/2024/sanding-ui/\">my post “Sanding UI”</a> was that building interfaces is akin to sanding wood:</p> <ul> <li>Run your hands all over the wood.</li> <li>Get slivers.</li> <li>Sand thos…</li></ul>",
+      "_words": "the a i of in to was and built get post sanding that used wood absorb akin all anyone at between building control dead designer dont doubt example friction hands have idea interactivity interface interfaces is it its label my not over points quite radio real repeat right role run sand sense shipped slivers so spots thats them tho those trying ui unnecessary users when yet your zone",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

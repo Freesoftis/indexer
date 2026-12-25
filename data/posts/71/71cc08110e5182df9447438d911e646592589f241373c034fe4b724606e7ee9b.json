@@ -1,0 +1,61 @@
+{
+  "url": "https://www.molsonhart.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.molsonhart.com/blog/brainwashing-for-confidence",
+      "title": "Brainwashing for Confidence",
+      "description": "My mom brainwashed me to be confident. She told me over and over that I was great and destined for great things. And it worked. To this day, when I lose or make a…",
+      "date": "2026-04-15",
+      "topics": [
+        "practice",
+        "confidence"
+      ],
+      "_words": "and you great i it me more a get my over practice to youre achieve all always be become becomes better brainwashed builds but confidence confident couldnt day destined for fulfilling if is left lose mad make mistake mom mother need not often or out prophecy self she so than that thats things think this told true turns up was wh what when where which wind worked",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.molsonhart.com/blog/its-time-to-build-assets",
+      "title": "It’s Time to Build… Assets?",
+      "description": "One of the main reasons for the decline in goods and services in the United States, and to a lesser extent, the world, is the financialization of our economies by…",
+      "date": "2026-03-28",
+      "topics": [
+        "personal-finance",
+        "money"
+      ],
+      "_words": "the and in is money of services because doing it no there things those why worse 10 20 a ago are break buy by decline down economies excessive extent financialization for generally goods gotten has i into language lesser lets main making one ones our people printing quality reasons simpler states than that to today united were who world years you",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.molsonhart.com/blog/what-happens-after-crossing-the-finish-line",
+      "title": "What Happens after Crossing the Finish Line",
+      "description": "When a seasoned founder sells their company, they are transformed from a highly productive member of society into a depressed money manager. Meanwhile, the goods and…",
+      "date": "2026-02-15",
+      "topics": [
+        "startups",
+        "organizational-failure"
+      ],
+      "_words": "the by a of founder their are business company former from is money new and cash created degraded depressed deterred dwarf effective employee flows for generated goods high highly into its loss manager meanwhile member most only out productive rea returns seasoned seemingly sells services snapped society starting stupor they this transformed when which will years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

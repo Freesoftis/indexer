@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.nandan.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.nandan.dev/mystery-aocr-org-traffic-is-likely-crawlers",
+      "title": "Mystery aocr.org Traffic Is Likely Crawlers",
+      "description": "If you have noticed a burst of visits with the referrer www.aocr.org in GA4, PostHog, Plausible, Umami, Fathom, or Cloudflare, you are not alone. The short version:…",
+      "date": "2026-11-11",
+      "topics": [
+        "website-security"
+      ],
+      "description_html": "<p>If you have noticed a burst of visits with the referrer <code>www.aocr.org</code> in GA4, PostHog, Plausible, Umami, Fathom, or Cloudflare, you are not alone. The short version: <strong>t…</strong></p>",
+      "_words": "the aocr is not 2026 a are bytedance of org referrer you 24 29 about adapts alone analytics and burst cloudflare crawler crawling fathom findings fingerprint forged from ga4 getting have if in involved it likely many noticed oct operates or people plausible points post posthog proven seeing sep short since sites stack thats this tin to traffic umami version visits website what who with www your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.nandan.dev/i-added-a-cdn-and-my-cloud-bill-went-up-15x",
+      "title": "I Added a CDN, and My Cloud Bill Went Up 15x",
+      "description": "A couple of days back, we were working on a website and wanted to add a CDN. It sounded like a small change, and in engineering terms it was. On the bill, it wasn't.…",
+      "date": "2026-11-04",
+      "topics": [
+        "cdn",
+        "cloud",
+        "hosting-costs"
+      ],
+      "description_html": "<p>A couple of days back, we were working on a website and wanted to add a CDN. It sounded like a small change, and in engineering terms it was. On the bill, it wasn't.</p> <h2>…</h2>",
+      "_words": "a the it and on based bill like of request run site was we website with actually add already around back billing cdn change cloud couple days doesnt dollar engineering fine for get google hits in instances is month much noth now only pay result right setup small something sounded spot sweet terms that thats this to traffic usually wanted wasnt were when working yet you",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.nandan.dev/what-i-built-in-the-last-year-a-list-of-failures",
+      "title": "What I Built in the Last Year: A List of Failures",
+      "description": "A list of failures. That's the most accurate title I could come up with. Here's the summary: In the last year or so, I have built 4 web apps, 3 open-source tools,…",
+      "date": "2026-10-05",
+      "topics": [
+        "side-projects"
+      ],
+      "description_html": "<p><em>A list of failures.</em></p> <p>That's the most accurate title I could come up with. Here's the summary:</p> <p>In the last year or so, I have built 4 web apps, 3 open-source tools, wro…</p>",
+      "_words": "a the and or 25 250+ dollars i in number of overall that to users 3 4 accurate all apps ask book built came come could eight experience failures few for have heres im isnt it its last learning list made monthly most not onboarded one open out per pretend project projects read sentence so some source summary sympathy thats this times title tools total up was web went with writing wrote year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

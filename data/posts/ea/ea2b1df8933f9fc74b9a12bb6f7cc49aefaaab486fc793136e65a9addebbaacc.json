@@ -1,0 +1,60 @@
+{
+  "url": "https://www.tobiasreithmeier.de/en/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.tobiasreithmeier.de/en/blog/gapless-playback-explained",
+      "title": "Gapless Playback Explained: Why Live Albums Have Gaps",
+      "description": "On a live album or a concept album, the tracks run into each other. Play it from your own server and you sometimes get a click or a short silence at the joins.…",
+      "date": "2026-12-18",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>On a live album or a concept album, the tracks run into each other. Play it from your own server and you sometimes get a click or a short silence at the joins. People…</p>",
+      "_words": "the and a or server album at from gapless in it play short silence aac about add answer audio cause click codecs come concept each end every exactly file for gaps get have how into is jellyfin joins know lies live lossy mp3 navidrome of on only other own package padding people playback player problem rarely run search sometimes start t this tracks usually whether who you your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.tobiasreithmeier.de/en/blog/ai-chatbot-memory-privacy",
+      "title": "What AI Chatbots Remember About You: How to Switch Off Memory in ChatGPT, Claude, Gemini and Copilot",
+      "description": "Four big chatbots now remember things from earlier conversations: ChatGPT, Claude, Gemini and Copilot. That is convenient, because you do not have to explain your…",
+      "date": "2026-12-16",
+      "topics": [
+        "chatbots",
+        "llms"
+      ],
+      "description_html": "<p>Four big chatbots now remember things from earlier conversations: ChatGPT, Claude, Gemini and Copilot. That is convenient, because you do not have to explain your con…</p>",
+      "_words": "your and do have is that to you a all an answer app because big builds can change chatbots chatgpt check claude collects context convenient conversations copilot earlier entry every explain family fou four from gemini health help if in job memory menu missing model names not nothing now off often or over pages post profile providers remember say settings short switch the them things this though time touch training up weeks what where which with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.tobiasreithmeier.de/en/blog/ai-search-public-services",
+      "title": "AI Search for Public Services: What a Search Bar Can't Fix",
+      "description": "\"I want to build a house.\" That is now something you can say to a public authority. North Rhine-Westphalia, Germany's most populous state, is launching a citizen…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-search",
+        "search"
+      ],
+      "description_html": "<p>\"I want to build a house.\" That is now something you can say to a public authority. North Rhine-Westphalia, Germany's most populous state, is launching a citizen port…</p>",
+      "_words": "a to is and i it search that the you according ai applications as at authority bank bar behind build calls can citizen digital everyday first germanys good house language launching leads links lists milestone minister most my north now of over owner populous portal product progress public question reading real rhine right say sits something state states suddeutsche understands want was westphalia what where while work zeitung",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

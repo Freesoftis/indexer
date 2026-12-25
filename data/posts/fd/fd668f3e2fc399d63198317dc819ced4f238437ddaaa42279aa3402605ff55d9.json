@@ -1,0 +1,58 @@
+{
+  "url": "https://alanwizemann.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://alanwizemann.com/articles/ab-test-the-company-not-just-the-website",
+      "title": "A/B Test the Company, Not Just the Website",
+      "description": "I have spent most of my career around digital teams, and one of the habits they take completely for granted is testing. Nobody on a good product team would ship a…",
+      "date": "2026-12-17",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>I have spent most of my career around digital teams, and one of the habits they take completely for granted is testing. Nobody on a good product team would ship a new…</p>",
+      "_words": "a of is it the what and as on they would against always anymore around at barely before career checkout completely customer decide digital discipline every flow for front good granted habits happens has have how i in let me measure meeting most my new nobody normal once one practice product put quickly registers result ship slice spent strange strength struck such take team teams testing tha that there to traffic was",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://alanwizemann.com/articles/your-support-team-knows-more-than-your-marketing-team",
+      "title": "Your Support Team Knows More Than Your Marketing Team",
+      "description": "In almost every company I have worked with, customer support lives on the spreadsheet as a cost center, and it is managed like one. The goals are about handle time,…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>In almost every company I have worked with, customer support lives on the spreadsheet as a cost center, and it is managed like one. The goals are about handle time, c…</p>",
+      "_words": "the to a i and believe is on support with you about almost are as away before being call calls came can center certain close club company cost customer dollar embarrassing every few gets go goals got handle happening have how if in it kind like lives made makes managed of one only opposite people problem queue sense shave something spreadsheet staff team that thing those time volume wait was when which worked",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://alanwizemann.com/articles/send-the-team-to-the-store",
+      "title": "Send the Team to the Store",
+      "description": "One of the things that happens as a company grows, slowly enough that nobody quite notices it, is that the people making decisions about the customer stop talking to…",
+      "date": "2026-12-03",
+      "topics": [
+        "teams",
+        "customers"
+      ],
+      "description_html": "<p>One of the things that happens as a company grows, slowly enough that nobody quite notices it, is that the people making decisions about the customer stop talking to…</p>",
+      "_words": "a is the it of that about and calendars customer failure long not who with as before can character company conversation customers decisions designing enough fairly fill for get grows had happens has have in making meetings more mostly nobody nonetheless notices one people person quite real responsible roles senior slowly specialized stop talking things time to very what work you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

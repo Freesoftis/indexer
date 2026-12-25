@@ -1,0 +1,63 @@
+{
+  "url": "https://tigerabrodi.blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://tigerabrodi.blog/become-a-cracked-product-engineer-today",
+      "title": "Become a cracked product engineer today",
+      "description": "Ship fast. Fix fast. Speed is everything. Someone reports a bug. You fix it in 2 minutes. Not 2 hours. Not tomorrow. Right now. This is not about talent. This is…",
+      "date": "2026-06-01",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<h1>Ship fast. Fix fast.</h1> <p>Speed is everything. Someone reports a bug. You fix it in 2 minutes. Not 2 hours. Not tomorrow. Right now. This is not about talent. This is abou…</p>",
+      "_words": "the you is not about it this 2 a bug code fast feel fix like own reports someone thinking and biggest breaks care costs everything fixed founder have hours in its just mindset minutes moment now of outcome right shift ship should something speed start stop talent to tomorrow uncomfortable until urgency whatever who writes",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://tigerabrodi.blog/bipedal-humanoid-and-the-words-for-creature-shapes-in-games",
+      "title": "Bipedal, humanoid, and the words for creature shapes in games",
+      "description": "Bipedal vs quadrupedal: how many legs This is about the number of legs the creature walks on. Bipedal. Two legs. Humans, ostriches, T-rex, kangaroos, most fantasy…",
+      "date": "2026-05-18",
+      "topics": [
+        "animals",
+        "spiders"
+      ],
+      "description_html": "<h1>Bipedal vs quadrupedal: how many legs</h1> <p>This is about the number of legs the creature walks on.</p> <p><strong>Bipedal.</strong> Two legs. Humans, ostriches, T-rex, kangaroos, most fantasy hum…</p>",
+      "_words": "legs the bipedal is a how most on quadrupedal spiders two about and balance beast because changes character count cousins cows creature cycle dev dogs eight enemies falls fantasy four game hexapodal horses humanoids humans in insects it kangaroos leg lizards locomotion many matters number octopodal of ostriches problem rex six t this upright vs walk walks weird works",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://tigerabrodi.blog/lerp-and-smoothstep-what-they-actually-do",
+      "title": "Lerp and smoothstep, what they actually do",
+      "description": "Intro You hear \"lerp\" and \"smoothstep\" everywhere in game dev. They sound like math jargon. They're not. Both are small tools that do the same job: smoothly move…",
+      "date": "2026-05-18",
+      "topics": [
+        "animation",
+        "numerical-methods"
+      ],
+      "description_html": "<h1>Intro</h1> <p>You hear \"lerp\" and \"smoothstep\" everywhere in game dev. They sound like math jargon. They're not. Both are small tools that do the same job: smoothly move from…</p>",
+      "_words": "lerp a you b the and are at between do for from in is it math smoothstep they to value all animating annoying another bad blend blends both dev everywhere game have hear interpolation intro jargon job like linear looks manually move not one problem same short simpler small smoothly snapping sound t that thats theyre tools two values want word",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "20": 1
+      }
+    }
+  ]
+}

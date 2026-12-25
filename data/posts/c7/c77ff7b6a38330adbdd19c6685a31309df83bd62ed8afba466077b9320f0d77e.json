@@ -1,0 +1,49 @@
+{
+  "url": "https://dahaotang.com/feed/",
+  "posts": [
+    {
+      "link": "https://dahaotang.com/claude-rainbow/",
+      "title": "Claude Rainbow: every Claude account open at once, each in its own colour",
+      "description": "I have two Claude accounts. One is for work, tied to my work email; the other is personal, tied to my Gmail. They have different chats, different projects, different…",
+      "date": "2026-12-09",
+      "topics": [
+        "email",
+        "claude",
+        "online-accounts"
+      ],
+      "description_html": "<p>I have two Claude accounts. One is for work, tied to my work email; the other is personal, tied to my Gmail. They have different chats, different projects, different…</p>",
+      "_words": "the email for my to different is other a have in it sign tied wait work accounts address again all and back both chats claude click code connectors copy direction do everything forty gmail i inbox initials later load long mac meant minutes on one out part paste personal projects same step switch they this time two type using worst",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://dahaotang.com/诗歌幻想曲/",
+      "title": "诗歌幻想曲（一）",
+      "description": "词语是翻飞的彩蝶 无论是否在夜里。 纷繁的振翅中…",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": "<p>词语是翻飞的彩蝶<br> 无论是否在夜里。<br> 纷繁的振翅中<br> 享受着挣扎——<br>…</p>",
+      "_words": "2021年3月14日 享受着挣扎 作于亚东 你竟醒了 凌晨 手指即将触 拉长的一点 无论是否在夜里 水波静止着诗的激荡 碰水面之际 纷繁的振翅中 词语是翻飞的彩蝶 跪在一片靛蓝延展的湖面",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://dahaotang.com/晨/",
+      "title": "晨",
+      "description": "那是海吗？ 晓光中，云雾是浩渺的涌浪…",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": "<p>那是海吗？<br> 晓光中，云雾是浩渺的涌浪<br>…</p>",
+      "_words": "2026年4月8日 云雾是浩渺的涌浪 思绪便漫过连绵的叶峦 晓光中 沁一口鸟鸣 熙熙然 膺受晨曦的馈赠了 那是海吗",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://technicallyshane.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://technicallyshane.com/2026/12/15/managing-dns-records-with-version-control.html",
+      "title": "Managing DNS records with version control",
+      "description": "I’ve started using a combination of dnscontrol and good, old-fashioned git repos to manage my DNS. That means all the DNS records (including nameserver and txt ones)…",
+      "date": "2026-12-15",
+      "topics": [
+        "dns",
+        "git"
+      ],
+      "description_html": "<p>I’ve started using a combination of dnscontrol and good, old-fashioned git repos to manage my DNS. That means all the DNS records (including nameserver and txt ones)…</p>",
+      "_words": "and can dns a all dnscontrol git is my to access accessible apps are aside away be broke by change ci clone combination common controlled define deploy easily fashioned figure for from good i including it ive just kick lets manage means nameserver of off old ones other out overflow processes reading rec records repos so stack started systems tested that the those txt under using version what which with writing you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://technicallyshane.com/2026/09/26/using-1password-to-store-secret-environment-variables.html",
+      "title": "Using 1Password to store secret environment variables",
+      "description": "Huge breakthrough: I’ve finally discovered how to get my database passwords out of plaintext .env files and into an actual password manager. The industry way of…",
+      "date": "2026-09-26",
+      "topics": [
+        "password-managers",
+        "passwords",
+        "environment-variables"
+      ],
+      "description_html": "<p><em>Huge breakthrough:</em> I’ve finally discovered how to get my database passwords out of plaintext .env files and into an actual password manager.</p> <p>The industry way of doing…</p>",
+      "_words": "a is the this to an and into of sensitive system with 1password actual as breakthrough can data database discovered disk do doing env environment few fewer files finally for get handy has have hit hob how huge ideal industry inject ive key kms like machines management manager me moving my never orchestration out parts password passwords plaintext runs same someone then thing use values variables way which who you",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://technicallyshane.com/2026/09/15/fancy-fonts.html",
+      "title": "Fancy fonts",
+      "description": "I’ve been migrating repos from Github to my privately hosted Foregjo server. One of the recent moves was this very blog. It also meant I could rip out github-pages…",
+      "date": "2026-09-15",
+      "topics": [
+        "fonts",
+        "jekyll"
+      ],
+      "description_html": "<p>I’ve been migrating repos from Github to my privately hosted Foregjo server. One of the recent moves was this very blog.</p> <p>It also meant I could rip out <code>github-pages</code> wh…</p>",
+      "_words": "the i to look of this blog but fonts github it ive pages theme very was 322 ages also been changed control could default exciting feel font foregjo from fully gems generally hosted however in is jekyll jum kb less load make me meant migrating moves my now odd one out pinned privately recent repos rip server sites so some stuck terrible them think took wanted web when which with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

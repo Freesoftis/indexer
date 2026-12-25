@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.dhavaltanna.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.dhavaltanna.com/how-the-work-gets-done",
+      "title": "How the Work Gets Done",
+      "description": "In the previous note, we looked at how to distinguish an AI assistant from an AI agent. An assistant helps us do something. An agent is entrusted with doing…",
+      "date": "2026-12-06",
+      "topics": [
+        "chatbots",
+        "ai-agents"
+      ],
+      "description_html": "<p>In the previous note, we looked at how to distinguish an AI assistant from an AI agent.</p> <p>An assistant helps us do something. An agent is entrusted with doing something…</p>",
+      "_words": "a an something the to agent ai and assistant at happens how we what actually are as back but closely collect come completed decide developer distinguish do doesnt doing entrusted execution from go hand has helps i in inside into is look looked looking loop manage model more next note once operations over previous request result results run simply task their this tools us wanted with works",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.dhavaltanna.com/who-is-doing-the-work",
+      "title": "Who Is Doing the Work?",
+      "description": "In the previous post, we looked at what happens when the company providing a service no longer controls the interface through which its customers interact with it.…",
+      "date": "2026-11-26",
+      "topics": [
+        "chatbots",
+        "ai-agents",
+        "ai-business"
+      ],
+      "description_html": "<p>In the previous post, we looked at what happens when the company providing a service no longer controls the interface through which its customers interact with it.</p> <p>As…</p>",
+      "_words": "the ai as a and at described product sometimes we agents an another assistant assistants became being both by capabilities companies company considera controls customers difficult distinction experiences happens has ignore in interact interface introduced is it its longer look looked looking marketed no post previous products providing same seeing service started terms that these through to using were what when which with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.dhavaltanna.com/when-the-interface-and-the-service-separate",
+      "title": "When the Interface and the Service Separate",
+      "description": "Think about how we use Amazon. Amazon provides the marketplace, but it also controls the interface through which customers discover products, compare sellers, read…",
+      "date": "2026-11-05",
+      "topics": [
+        "amazon"
+      ],
+      "description_html": "<p>Think about how we use Amazon.</p> <p>Amazon provides the marketplace, but it also controls the interface through which customers discover products, compare sellers, read re…</p>",
+      "_words": "and the amazon agent it products you your a about all also alternatives an approve asking available behalf but compare compares controls customers describe discover do evaluates explain for han how imagine independent interface let looking make marketplace now of on options preferences presents provides purchase purchases read recommendation research reviews sellers shopping that think through to use we what which youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://mertbulan.com/rss/",
+  "posts": [
+    {
+      "link": "https://mertbulan.com/more-german-than-many-germans/",
+      "title": "More German than many Germans",
+      "description": "In 2017, after I finished the third year of my Computer Science studies, I decided to do an internship in Europe. So while I was applying for the Erasmus…",
+      "date": "2026-08-02",
+      "topics": [
+        "germany",
+        "germany-history"
+      ],
+      "_words": "i the in also a an for from had internship never of scholarship so to 2017 about after and applying at been before came company computer countries decided do end erasmus europe finished found germans got hamburg helped internships knew looking lot mostly my other outside people process really science started studies talked third turkey turki visa was what which while with year",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://mertbulan.com/how-to-declare-taxes-in-germany-as-an-app-developer/",
+      "title": "How to declare taxes in Germany as an App Developer",
+      "description": "I released my first app in April 2023. Since then, I published 10 more apps. Before I started my app development journey, I had so many questions about having an app…",
+      "date": "2026-05-28",
+      "topics": [
+        "taxes",
+        "germany"
+      ],
+      "_words": "i app in my to a it so blog had post similar taxes 10 2023 about an any apps april be before business can comes developers development do especially file first german germany having how issues ive journey many more nice other over point published questions released returns share since started starting submitted successfully tax thanks that the then thought way when without would years",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mertbulan.com/einbuergerungsantragsjubilaeum/",
+      "title": "Einbürgerungsantragsjubiläum",
+      "description": "As you may know, German is a very flexible language. It lets you create your own words. So I wanted to make my own small contribution and came up with this word:…",
+      "date": "2026-05-19",
+      "topics": [
+        "germany"
+      ],
+      "_words": "you to a citizenship german the at for have it least own 5 after and anniversary application apply are as b1 came contribution create current einburgerungsantragsjubilaum eligible flexible g germany get i if in is know language law lets level make may means my need of pass permanent permit residence small so test that this under up usually very want wanted with word words work years your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

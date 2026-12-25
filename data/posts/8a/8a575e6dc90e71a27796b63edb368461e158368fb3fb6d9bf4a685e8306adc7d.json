@@ -1,0 +1,59 @@
+{
+  "url": "https://www.eldagsen.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.eldagsen.com/chatonsky/",
+      "title": "Responses to “A Necessary Critique Of Fontcuberta’s Algorithmic Photography”",
+      "description": "Published on chatonsky.net on April 13th: “The arguments made by Eldagsen and Astray against Fontcuberta’s hypotheses seem to rest on an ontological conservatism…",
+      "date": "2026-05-02",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p> </p> <p>Published on <a href=\"https://chatonsky.net/fontcuberta/\">chatonsky.net</a> on April 13th:</p> <p></p> <p></p> <p><a href=\"https://petapixel.com/2026/04/12/a-necessary-critique-of-fontcubertas-algorithmic-photography/\">“The arguments made by Eldagsen and Astray against Fontcuberta’s hypotheses</a> seem to rest on an ontological conservatism that…</p>",
+      "_words": "a by on to ai an and the they 13th according against april arguments as astray between binary calculation category chatonsky clinging code commit conservatism distinction eldagsen epistemological error established executing fontcubertas fundamental generative have hypotheses informatics instruction light made misses model net of ongoing ontological perceive photography pre published rest revolution rules seem shift software that we whereas",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.eldagsen.com/fontcuberta/",
+      "title": "A Necessary Critique of Fontcuberta’s Algorithmic Photography",
+      "description": "This article was first published on PetaPixel , April 12, 2026: This March, Spanish conceptual artist and photographer Joan Fontcuberta published a new book in…",
+      "date": "2026-04-23",
+      "topics": [
+        "ai-art",
+        "photography"
+      ],
+      "description_html": "<p></p><p></p> <p> </p> <p> </p><p></p> <h5>This article was first published on <strong><a href=\"https://petapixel.com/2026/04/12/a-necessary-critique-of-fontcubertas-algorithmic-photography/\">PetaPixel</a></strong>, April 12, 2026:</h5> <p> </p><p></p> <p>This March, Spanish conceptual artist and photographer Joan Fontcuberta published a new book in Italy. <a href=\"https://www.mimesisedizioni.it/libro/9791222326344\"><em>…</em></a></p>",
+      "_words": "in the a ai and of on photography published submission this we 12 1839 2023 2024 2026 an april article artist astrays award awards book boris category chapter conceptual concludes copies debates eldagsens first fontcuberta generated image immagini italy joan latenti march miles new our petapixel photograph photographer received referencing sony spanish stru surrounding to was were when with world",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.eldagsen.com/ianhaig/",
+      "title": "WHY WE NEED UGLINESS! An Essay on Ian Haig’s Work",
+      "description": "People keep asking the same museum-shop question, the one that arrives wearing perfume and a lanyard: Why do you need to make such an ugly image? Why this horror?…",
+      "date": "2026-04-15",
+      "topics": [
+        "appearance",
+        "images"
+      ],
+      "description_html": " <p></p> <p> </p> <p>People keep asking the same museum-shop question, the one that arrives wearing perfume and a lanyard: Why do you need to make such an ugly image? Why this horror? It’…</p>",
+      "_words": "the and that is question to why a an assumes but do it need you almost are arrives asking asks basically be beauty bodies decorate default deviation ethical fine has horror image images its keep lanyard make moral museum nobody one opposite our people perfume pretends reassure same setting shop should soothe such superficial teeth this ugliness ugly us wearing world",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

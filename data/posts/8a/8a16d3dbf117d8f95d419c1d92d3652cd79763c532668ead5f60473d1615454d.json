@@ -1,0 +1,57 @@
+{
+  "url": "https://minimaxir.com/index.xml",
+  "posts": [
+    {
+      "link": "https://minimaxir.com/2026/11/opus-fable/",
+      "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
+      "description": "I like fast software. I like very fast software. A couple months ago, I published a blog post titled Writing Rust code that’s faster than state-of-the-art libraries…",
+      "date": "2026-11-27",
+      "topics": [
+        "rust"
+      ],
+      "_words": "the i code fast of rust software to a and by faster libraries like llms after agentic agents ago are art asking avoid balances blog cheating checks couple course enough ensure execution extensive for good in iterations listed make mitigate months post published quality regressions resulting runtime speed state techniques than thats titled up using very which with writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://minimaxir.com/2026/10/cheap-llms/",
+      "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
+      "description": "Let’s look at a quick timeline of the major LLM model announcements from both OpenAI and Anthropic over the past few months. All pricing numbers provided are input…",
+      "date": "2026-10-25",
+      "topics": [
+        "openai",
+        "pricing"
+      ],
+      "_words": "5 the a at model mtok 0 6 and announced gpt is luna of openai sol 1 10 2026 26 30 50 all also announcements anthropic are between both bu cache cases cheaper designed direct few for from in input june lets llm look major models months numbers output over past price pricing provided quick read same small specifically successor terra thats they those timeline to two use while",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://minimaxir.com/2026/09/agentic-iteration/",
+      "title": "Writing Rust code that's faster than state-of-the-art libraries by asking agents to make the code faster",
+      "description": "In January 2025, I had a fun hypothesis for a blog post : can LLMs write better code if you keep asking them to “write better code”? That was prior to the advent of…",
+      "date": "2026-09-21",
+      "topics": [
+        "rust",
+        "ai-coding"
+      ],
+      "_words": "to code the a better of was agentic but llms sonnet that write 2025 3 5 able abused add advent algorithmic ambiguity asking be blog can claude coding ed even faster features for fun had handl hypothesis i if improve in indeed instead instruction iteratively january keep on out post prior python rise rlhf robust specifically still them ton turned underspecified useless with you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://stevemunro.ca/feed/",
+  "posts": [
+    {
+      "link": "https://stevemunro.ca/2026/12/18/goodbye-mr-lali/",
+      "title": "Goodbye Mr. Lali",
+      "description": "At a special meeting of the TTC Board on December 18, Mandeep S. Lali’s role as TTC CEO ended. Reports of the exact circumstances vary with some media saying he was…",
+      "date": "2026-12-18",
+      "topics": [
+        "leadership-changes",
+        "ceos"
+      ],
+      "description_html": " <p>At a special meeting of the TTC Board on December 18, Mandeep S. Lali’s role as TTC CEO ended. Reports of the exact circumstances vary with some media saying he was “…</p>",
+      "_words": "the ttc and is of a board ceo he now on operating saying with 18 acting as at capit challenge chief circumstances constraints council december employed ended exact financial fired for fort lalis limitations longer management mandeep mayor media meeting monaco navigate no officer official period potential reports role s senior severe some special statements through to ttcs vary was",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://stevemunro.ca/2026/12/16/ttcs-enterprise-asset-management-system-saga/",
+      "title": "TTC’s Enterprise Asset Management System Saga",
+      "description": "The Toronto Transit Commission’s Enterprise Asset Management System (EAMS) is the centre of an unlikely controversy over contract procurement, management and…",
+      "date": "2026-12-16",
+      "topics": [
+        "enterprise-it"
+      ],
+      "description_html": " <p>The Toronto Transit Commission’s Enterprise Asset Management System (EAMS) is the centre of an unlikely controversy over contract procurement, management and amendmen…</p>",
+      "_words": "a and system the is management of project all alleged amendment an asset assets become billion can centralized centre commissions complex contract controversy database deadly disparate dollar dull eams enterprise from giving have hoped in information into it itself lasting like long manual many more multi operation originally over procurement pulling seem systems tangled than this to together toronto transit unlikely view wide",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://stevemunro.ca/2026/12/08/6-vs-36-how-many-people-ride-the-finch-corridor/",
+      "title": "6 vs 36: How Many People Ride The Finch Corridor?",
+      "description": "This post is a response to a discussion that has been running on BlueSky and elsewhere about just what the ridership was/is in the Finch LRT corridor before and…",
+      "date": "2026-12-08",
+      "topics": [
+        "transportation",
+        "public-transit"
+      ],
+      "description_html": " <p>This post is a response to a discussion that has been running on BlueSky and elsewhere about just what the ridership was/is in the Finch LRT corridor before and after…</p>",
+      "_words": "a and is the by from in ttc 2025 6 about after ago an annually apc at automatic been before bluesky business corridor counter counts data discussion elsewhere finch for has here histor important information just less level line looking lrt metrolinx more november obtained on opened or passenger point post posts published reports response riders ridership riding rocket route running stop taken thanks that this to uoft via was weekday what with year",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://hamradio.my/feed/",
+  "posts": [
+    {
+      "link": "https://hamradio.my/onair-sdr-5-3-ui-overhaul/",
+      "title": "OnAir SDR 5.3: A Cleaner Interface, Lighter Receiver and New Transmit Modes",
+      "description": "TL;DR: OnAir SDR 5.3 is the 18 December 2026 release of Kristijonas Adomaitis’s free, open-source software-defined radio receiver for macOS, Windows, Linux, Android…",
+      "date": "2026-12-19",
+      "topics": [
+        "software-defined-radio"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> OnAir SDR 5.3 is the 18 December 2026 release of Kristijonas Adomaitis’s free, open-source software-defined radio receiver for macOS, Windows, Linux, Android a…</p>",
+      "_words": "and the transmit android it radio windows with 18 2026 3 5 a adds adomaitiss also am amateur amss app browser december defined dr drawing five flat fm for free hd interface into is kristijonas layout linux list lowers macos memory menus mode of onair one open rds2 real rebuilds receiver release sdr searchable single software soun sound source speeds submenus tabbed television tl tool tv up use wide without",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://hamradio.my/mercurychat-open-source-hf-radio-messaging/",
+      "title": "MercuryChat: Open-Source HF Radio Messaging Built on the Mercury Modem",
+      "description": "TL;DR: MercuryChat is a free, open-source GPL-3.0 desktop messaging app for Windows and Linux from ZS6SHZ, built with Rust, Tauri 2, Vue 3 and SQLite on top of…",
+      "date": "2026-12-19",
+      "topics": [
+        "software",
+        "messaging-apps"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> MercuryChat is a free, open-source GPL-3.0 desktop messaging app for Windows and Linux from ZS6SHZ, built with Rust, Tauri 2, Vue 3 and SQLite on top of Rhizom…</p>",
+      "_words": "and 0 with 3 a beta is on open source the 2 4 5 air app based beacons been build built cat chat control cq current delivery desktop dr encryption feedback files for free from games gpl hamlib handles has hf it linux logging maps mercury mercurychat messages messaging modem of one only optional public qso radio receipts rhizomaticas rig rust signed so sqlite tauri tested testers that tl top turn vue windows zs6shz",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://hamradio.my/qsa-dashboard-digital-mode-propagation-tracker/",
+      "title": "QSA Dashboard: Real-Time Digital Mode Propagation Tracker",
+      "description": "TL;DR: QSA Dashboard is a free, MIT-licensed web and desktop dashboard by Mike Chambers, W6MSH, for tracking real-time digital mode signal propagation. It pulls live…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><strong>TL;DR:</strong> QSA Dashboard is a free, MIT-licensed web and desktop dashboard by Mike Chambers, W6MSH, for tracking real-time digital mode signal propagation. It pulls live…</p>",
+      "_words": "and dashboard on 0 a cq desktop for qsa who you 17 2026 86 adif automatic by calls chambers connects contact december decodes digital directly does dr feed free from grids hear hears imports is it itu licensed live logging logs maidenhead map mike mit mode mqtt overlays plots propagation pskreporters pulls real released replies signal spots time tl to tracking version w6msh was web what world wsjt x zones",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

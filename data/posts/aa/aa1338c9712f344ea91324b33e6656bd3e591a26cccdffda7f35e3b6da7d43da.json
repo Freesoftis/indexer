@@ -1,0 +1,60 @@
+{
+  "url": "https://www.robimoller.com/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "title": "Visualizing code helps a lot",
+      "description": "Claude artifacts only work well when I steer the LLM toward something concise and familiar, like ERDs or UMLs. Even then, they tend to pack in so much that I'm left…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-coding",
+        "llms",
+        "claude"
+      ],
+      "description_html": "<p>Claude artifacts only work well when I steer the LLM toward something concise and familiar, like ERDs or UMLs. Even then, they tend to pack in so much that I'm left c…</p>",
+      "_words": "i the to and left llm my or see that artifacts atlas been between checkout choosing claude clone code concise containers decided energy erds even eventually familiar finding found giving harness how im in into it ive lets like local machine much myself of on only open out pack parsing pi please relationships so something source spending steer tend then they toward umls understanding up usi wanted was well what whats when work works",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.robimoller.com/blog/article/2023/08/the-franklin-syndrome",
+      "title": "The Franklin syndrome",
+      "description": "In the ever-evolving landscape of the digital age, where emails have become a ubiquitous means of communication, a new phenomenon has emerged, albeit a fictitious…",
+      "date": "2023-09-17",
+      "topics": [
+        "email",
+        "phishing"
+      ],
+      "description_html": "<p>In the ever-evolving landscape of the digital age, where emails have become a ubiquitous means of communication, a new phenomenon has emerged, albeit a fictitious one…</p>",
+      "_words": "a the franklin syndrome of emails fictitious in named after age albeit and attacks become character communication concerns conditio department digital due emerged encapsulates ever evolving fear has have imaginary is it landscape means medical new not one opening or over phenomenon phishing psychological recognized spam this to ubiquitous understanding viruses where who works",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.robimoller.com/blog/article/2022/06/minimal-react-starter-for-beginners",
+      "title": "Minimal react starter for beginners",
+      "description": "If you are a control freak like me, you are going to like this post! Devs generally favor create-react-app when bootstrapping a new react project, and this is…",
+      "date": "2022-07-05",
+      "topics": [
+        "react"
+      ],
+      "description_html": "<p>If you are a control freak like me, you are going to like this post!</p><p>Devs generally favor <a href=\"https://create-react-app.dev/\"><strong>create-react-app</strong></a> when bootstrapping a new react project, and this is because…</p>",
+      "_words": "a are and react app apps components create is like that this to when you also amount backed base because big bootstrapping building but by control devs dont embedded extendable facebook family favor for freak generally global going great if in it made management me need new of or page post project projects redux reliable scope simple single small spas state the there tool use using works",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

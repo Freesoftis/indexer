@@ -1,0 +1,55 @@
+{
+  "url": "https://scummywatertower.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://scummywatertower.com/features/singles-spotlight/singles-spotlight-hello-june-everything/",
+      "title": "Singles Spotlight: Hello June – “Everything”",
+      "description": "Hello reader, How are you today? Today, we’re excited to revisit an artist we’ve covered before: Hello June , the fantastic indie/alt-rock band based in West…",
+      "date": "2026-12-18",
+      "topics": [
+        "music",
+        "albums"
+      ],
+      "description_html": "<p>Hello reader,</p> <p>How are you today? Today, we’re excited to revisit an artist we’ve covered before: <a href=\"https://www.wearehellojune.com/\">Hello June</a>, the fantastic indie/alt-rock band based in West Virginia…</p>",
+      "_words": "and in you band check debut hello out sarah the their today 2017 2018 after al albums alexs alt an are artist based before by can covered dance ep excellent excited fantastic feature guitarist her here his how indie interview june led m my on reader recommend released releasing remix revisit rock rudy self singer single singles songwriter spotlight spruce titled to two virginia walker we were west weve with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://scummywatertower.com/artist-essays/marra-a-series-of-accidents-by-scott-baucan-artist-essay/",
+      "title": "Marra: A Series Of Accidents By Scott Baucan (Artist Essay)",
+      "description": "Editor’s Note: SWT recently highlighted Hello June’s single “Everything” via our Singles Spotlight series . Today, we’re excited to highlight Morgantown, West…",
+      "date": "2026-12-18",
+      "topics": [
+        "actors"
+      ],
+      "description_html": "<p>Editor’s Note: SWT recently highlighted Hello June’s single <a href=\"https://scummywatertower.com/features/singles-spotlight/singles-spotlight-hello-june-everything/\">“Everything” via our Singles Spotlight series</a>. Today, we’re excited to highlight Morgantown, West Virginia…</p>",
+      "_words": "a the and baucan film marra scott to according animated animator artist as began between climax collaboration confronting editors emotional everything excited features filmmaker follows have hel hello her highlight highlighted in independent its junes life morgantown musician note our press quiet recently release rudy sarah series shaped short single singles song spotlight swt that today traumas via virginia were west whose woman young",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://scummywatertower.com/artist-essays/two-kinds-of-places-by-ruby-alexander-artist-essay/",
+      "title": "Two Kinds of Places By Ruby Alexander (Artist Essay)",
+      "description": "Editor Note: This week, Sydney-born Australian folk and soul singer-songwriter and classically trained guitarist Ruby Alexander will release her new EP, Undertow .…",
+      "date": "2026-12-17",
+      "topics": [
+        "singing"
+      ],
+      "description_html": "<p>Editor Note: This week, Sydney-born Australian folk and soul singer-songwriter and classically trained guitarist <a href=\"https://www.instagram.com/_rubyalexander/\">Ruby Alexander</a> will release her new EP, <em><strong>Undertow</strong></em>. Acc…</p>",
+      "_words": "and for her to a alexander his it release according are australian born brittany can classically drake editor electric emotional energy ep folk go grit guitar guitarist hopes howard imagination influences intri is like listeners lyrical melancholy memory musical new nick note of place press provide rest rodriguez ruby she singer some somewhere songwriter soul strives sydney tell this through trained undertow week will",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

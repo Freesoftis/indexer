@@ -1,0 +1,59 @@
+{
+  "url": "https://haseebmajid.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://haseebmajid.dev/posts/2026-12-18-how-i-setup-renovate-to-update-my-nix-flake-inputs-on-releases/",
+      "title": "How I Setup Renovate to Update My Nix Flake Inputs on Releases",
+      "description": "My nixicle config is a flake, so every dependency is pinned somewhere. Most inputs just float on a branch, like nixpkgs on nixos-unstable , and flake.lock decides…",
+      "date": "2026-12-18",
+      "topics": [
+        "nix",
+        "git"
+      ],
+      "description_html": "<p>My <a href=\"https://gitlab.com/hmajid2301/nixicle\">nixicle</a> config is a flake, so every dependency is pinned somewhere. Most inputs just float on a branch, like nixpkgs on <code>nixos-unstable</code>, and <code>flake.lock</code> decides exac…</p>",
+      "_words": "a my flake is nix tuios and are for github like on pinned snippet 1 13 1l 3 branch build but commit config decides dependency desktop editor every exactly few float gaurav gosain handful i in inpu inputs it itself just line lock more most multiplexer nixicle nixos nixpkgs noctalia one pi release session so somewhere source specific terminal the there to unstable url v0 vim which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://haseebmajid.dev/posts/2026-12-15-how-i-setup-my-gitlab-runners-with-nix/",
+      "title": "How I Setup My GitLab Runners With Nix",
+      "description": "notes.md WARNING warning: Only Run Your Own Code This setup is not safe for running other people’s code. Jobs run in privileged containers and can talk to the host’s…",
+      "date": "2026-12-15",
+      "topics": [
+        "nix",
+        "gitlab"
+      ],
+      "description_html": " notes.mdWARNING warning: Only Run Your Own Code This setup is not safe for running other people’s code. Jobs run in privileged containers and can talk to the host’s N…",
+      "_words": "the on only run to warning a can code dev i in md my nix notes own projects runners same shell so these tools use all and anyone are at background ci containers daemon define end for has host hosts is job jobs more much need not of other peoples pretty privileged read register root running safe setup talk that they this ve who your",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "6": 2,
+        "25": 1
+      }
+    },
+    {
+      "link": "https://haseebmajid.dev/posts/2026-12-09-learning-notes-why-eight-floats-at-a-time/",
+      "title": "Learning Notes: Why Eight Floats at a Time?",
+      "description": "Learning Notes are short posts about the bit I got stuck on, the example I tried, and what made it click. While working on my Go SIMD talk , I kept coming back to…",
+      "date": "2026-12-09",
+      "topics": [],
+      "description_html": "<p><em>Learning Notes are short posts about the bit I got stuck on, the example I tried, and what made it click.</em></p> <p>While working on <a href=\"https://haseebmajid.dev/talks/go-simd/\">my Go SIMD talk</a>, I kept coming back to one…</p>",
+      "_words": "i the what loop one to adding on tried values 19 a about actually and are at back bit but click coming corresponding could data did does each eight everything example float32 floats go got had happe heres in input instruction it kept learning load made multiple my not notes number posts question repeat short simd slice still stuck talk through time traced up were while why with work working",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

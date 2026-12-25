@@ -1,0 +1,59 @@
+{
+  "url": "https://herve.bzh/feed/",
+  "posts": [
+    {
+      "link": "https://herve.bzh/hello-internet-friends/",
+      "title": "Hello, internet friends",
+      "description": "So many feelings in today’s xkcd , and a good reminder about how much of my life I owe to…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": " <p>So many feelings in <a href=\"https://xkcd.com/3338/\">today’s xkcd</a>, and a good reminder about how much of my life I owe to t…</p>",
+      "_words": "how ive much good i internet many so a about and are around broken but everything feelings friends hello here in is know learnt life met my of owe people reminder spent still the time to todays xkcd yall",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://herve.bzh/a-kagi-search-bar-for-my-iphone/",
+      "title": "A Kagi search bar for my iPhone",
+      "description": "After more than 20 years on Android, I recently switched to a refurbished iPhone. In the process, I lost a few of the apps and widgets I used all the time. One of…",
+      "date": "2026-12-11",
+      "topics": [
+        "search",
+        "apps"
+      ],
+      "description_html": " <p>After more than 20 years on Android, I recently switched to a refurbished iPhone. In the process, I lost a few of the apps and widgets I used all the time. One of tho…</p>",
+      "_words": "of the a i and kagi more was after android im in it on search than their using 20 all also always apps bar be big easy ecosy fan few good googles happy idea importantly iphone like living lost maybe mission one process quality really recently refurbished reminder results should switched that those time to used wasnt what widgets with year years",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "4": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://herve.bzh/doomsday-prep-checklist/",
+      "title": "Doomsday Prep Checklist",
+      "description": "With all the videos going around, I really want to go see Avengers: Doomsday. Problem is, I know I’ve missed a few movies and series in the past few years. I wanted…",
+      "date": "2026-12-09",
+      "topics": [
+        "movies",
+        "superheroes"
+      ],
+      "description_html": " <p>With all the videos going around, I really want to go see Avengers: Doomsday. Problem is, I know I’ve missed a few movies and series in the past few years. I wanted t…</p>",
+      "_words": "i to see what a and the videos few go ive missed of recaps should watch all am around at available avengers before big check create dashboard doomsday fan get going had have help how if in is know least left link man me movies much off on or past problem ready really recap release seen series set theyre wan want wanted when with years you youtube",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

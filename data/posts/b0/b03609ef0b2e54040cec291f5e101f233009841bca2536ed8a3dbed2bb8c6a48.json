@@ -1,0 +1,52 @@
+{
+  "url": "https://peterfalkingham.com/feed/",
+  "posts": [
+    {
+      "link": "https://peterfalkingham.com/2026/12/18/gaussian-splatting-from-360-video-with-spirula-studio-slam-masks-and-a-walk-up-some-stairs-part-2/",
+      "title": "Gaussian splatting from 360 video with Spirula Studio — SLAM, masks, and a walk up some stairs (part 2)",
+      "description": "Turning DJI Osmo 360 II footage into a gaussian splat:…",
+      "date": "2026-12-18",
+      "topics": [
+        "gaussians",
+        "photography"
+      ],
+      "description_html": "Turning DJI Osmo 360 II footage into a gaussian splat: SL…",
+      "_words": "a 360 splat and camera dji every footage frame from future gaussian ii into masking me of osmo prompt remove sam site slam text to track tracking turning",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://peterfalkingham.com/2026/12/18/gaussian-splatting-from-photos-with-spirula-studio-a-full-walkthrough-part-1/",
+      "title": "Gaussian splatting from photos with Spirula Studio — a full walkthrough (part 1)",
+      "description": "From photos to a trained gaussian splat with…",
+      "date": "2026-12-18",
+      "topics": [
+        "gaussians"
+      ],
+      "description_html": "From photos to a trained gaussian splat with Spir…",
+      "_words": "a and 2 31 4090 ai an depth from gaussian masking minute normals on photos prompt rtx run spirula splat studio text to trained training with",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://peterfalkingham.com/2026/12/11/now-gaussian-splats-can-load-in-blender-are-they-more-useful/",
+      "title": "Now gaussian splats can load in Blender, are they more useful?",
+      "description": "Gaussian splats now load natively into Blender 5.3. Can they…",
+      "date": "2026-12-11",
+      "topics": [
+        "gaussians"
+      ],
+      "description_html": "Gaussian splats now load natively into Blender 5.3. Can they actua…",
+      "_words": "and can splats they 3 5 actually be blender errors finally for from gaussian hide into load measuring natively now reflective science specimens the transparent used why work",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

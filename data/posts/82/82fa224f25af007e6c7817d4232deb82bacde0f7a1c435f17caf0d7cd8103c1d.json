@@ -1,0 +1,57 @@
+{
+  "url": "https://www.georgewalkley.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.georgewalkley.com/Context-Window-106/",
+      "title": "Context Window 106",
+      "description": "Decades ago, the screenwriter William Goldman summed up Hollywood’s ability to pick winners by saying: “Nobody knows anything. Not one person in the entire motion…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>Decades ago, the screenwriter William Goldman summed up Hollywood’s ability to pick winners by saying: “Nobody knows anything. Not one person in the entire motion pic…</p>",
+      "_words": "a to an anything for its knows one the ability able afford ago ai and audience be been books by certainty decades educated entire every familiar field going goldman guess have hollywoods if in includes lucky major motion news nobody not of other out partners person pick picture publishers research saying screenwriter seldom sentiment serious small subset summed than that this time up weeks whats who will william winners work youre",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.georgewalkley.com/Context-Window-105/",
+      "title": "Context Window 105",
+      "description": "A slightly shorter and later newsletter today as it’s been an especially busy week. The major AI developments this week have been shocking, from Jensen Huang’s…",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-and-jobs",
+        "ai-business"
+      ],
+      "description_html": "<p>A slightly shorter and later newsletter today as it’s been an especially busy week. The major AI developments this week have been shocking, from Jensen Huang’s testim…</p>",
+      "_words": "ai the and of on a an been developments in that to week about against as backdrop backseat bubble busy concentrated congress education encryption especially fears from have hbr huangs impact improves its jensen later major media my new newsletter perspectives published reading renewed research security shocking shorter slightly society suggests technology testimony this today took warnings which workplaces",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.georgewalkley.com/Context-Window-104/",
+      "title": "Context Window 104",
+      "description": "This week I learned that the world’s biggest image software no longer works for the world’s most famous newspaper, that personal agents ignore publisher…",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-writing",
+        "ai-art"
+      ],
+      "description_html": "<p>This week I learned that the world’s biggest image software no longer works for the world’s most famous newspaper, that personal agents ignore publisher instructions,…</p>",
+      "_words": "the that 0 a ai and for i is this week worlds 2027 28 adobe agents applies assignment banning be behind belated biggest cant famous from happy ignore image in instructions it joke later learned longer may most new newspaper no not on paper personal photographers photoshop publisher read readers reason scenes software take thanksgiving thing times to us using versions was ways wildest working works york",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

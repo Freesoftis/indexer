@@ -1,0 +1,58 @@
+{
+  "url": "https://ecodiv.earth/posts.xml",
+  "posts": [
+    {
+      "link": "https://ecodiv.earth/post/rhistogram/",
+      "title": "From raster to histogram",
+      "description": "From raster to histogram Visualisation is a key part of any analysis. It is useful not only at the end, when presenting the results, but also throughout the analysis…",
+      "date": "2026-10-30",
+      "topics": [
+        "visualization",
+        "data-analysis",
+        "grass"
+      ],
+      "description_html": " <h2>From raster to histogram</h2> <p>Visualisation is a key part of any analysis. It is useful not only at the end, when presenting the results, but also throughout the analysis…</p>",
+      "_words": "the to a or analysis and do i is not results when also always any at but can code create creating data decide end excellent export figure for from grass have help histogram however in intermediate interpret it itself just key look needed next of offer only part plot presenting python quick r raster remember reshape simple sometimes throughout tools up useful visualisation visualisations want what working you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ecodiv.earth/post/printmap/",
+      "title": "m.printmap, a new addon to create maps in GRASS",
+      "description": "For reports, presentations, and websites, I regularly need maps: a raster layer, contextual boundaries, a legend, and maybe a logo. Nothing requiring an elaborate…",
+      "date": "2026-08-06",
+      "topics": [],
+      "description_html": " <p>For reports, presentations, and websites, I regularly need maps: a raster layer, contextual boundaries, a legend, and maybe a logo. Nothing requiring an elaborate pag…</p>",
+      "_words": "the and a for i boundaries legend logo maps need over raster an area automating by change combined contextual create elaborate exactly example extent file in its kind layer layout map maybe more new nothing of often once one only p page presentations project put regularly repetition reports requiring rotterdam same spec stay study than then updating websites worth write",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ecodiv.earth/post/Trilium_time_tracker/",
+      "title": "Keeping track of project hours in Trilium",
+      "description": "Introduction If I have to be honest, keeping project hours is not really my thing. Then again, for whom is it? Still, it is important to keep track, certainly when…",
+      "date": "2026-06-05",
+      "topics": [
+        "side-projects"
+      ],
+      "description_html": " <h2>Introduction</h2> <p>If I have to be honest, keeping project hours is not really my thing. Then again, for whom is it? Still, it is important to keep track, certainly when wo…</p>",
+      "_words": "a i and is on at each hours it not project to track was actually again against application be blown budget categories certainly could for full glance have honest how if important introduction just keep keeping many my needed of once place projects really record reports running see set several simple so something spent still then thing time timeline timers tracking week what when whether whom with working",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

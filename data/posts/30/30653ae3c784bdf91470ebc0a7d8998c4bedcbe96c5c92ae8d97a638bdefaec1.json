@@ -1,0 +1,49 @@
+{
+  "url": "https://dragosroua.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://dragosroua.com//local-ai-on-a-pine-a64-2-liquid-foundation-models-tested/",
+      "title": "Local AI on a Pine A64: 2 Liquid Foundation Models Tested",
+      "description": "I ran 2 Liquid Foundation models on a…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "I ran 2 Liquid Foundation models on a 2GB…",
+      "_words": "3 all 2 2gb 4t a a64 an around board experience foundation getting i in interesting liquid models on pine ran s",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://dragosroua.com//always-on-local-ai-with-a-raspberry-pi-zero/",
+      "title": "Always On Local Ai with a Raspberry Pi Zero",
+      "description": "Always On Local AI (AOLAI) is a type of…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "Always On Local AI (AOLAI) is a type of inferen…",
+      "_words": "a ai always an aolai api can completely disconnected do from grid inference is it local of on or power provider raspberry the type zero",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://dragosroua.com//running-local-ai-on-a-10-year-old-odroid-xu4/",
+      "title": "Running Local AI on a 10 Year Old Odroid XU4",
+      "description": "I tested 2 modern models on a 10 year old…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "I tested 2 modern models on a 10 year old…",
+      "_words": "on 10 2 a ai computers even i is kind local models modern odroid of old pocket possible takeaway tested the this xu4 year",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

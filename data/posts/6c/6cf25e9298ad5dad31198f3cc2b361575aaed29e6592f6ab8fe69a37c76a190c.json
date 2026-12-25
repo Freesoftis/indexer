@@ -1,0 +1,45 @@
+{
+  "url": "https://gregmankiw.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://gregmankiw.blogspot.com/2026/12/two-views-of-estate-tax.html",
+      "title": "Two views of the estate tax",
+      "description": null,
+      "date": "2026-12-11",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://gregmankiw.blogspot.com/2026/09/economics-teaching-conference.html",
+      "title": "Economics Teaching Conference",
+      "description": "If you might be…",
+      "date": "2026-09-08",
+      "topics": [
+        "economics",
+        "conferences"
+      ],
+      "_words": "attending be click for here if in information interested might more you",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://gregmankiw.blogspot.com/2026/09/my-reading-list.html",
+      "title": "My Reading List",
+      "description": "Tomorrow is the first meeting of my freshman seminar at Harvard . Here are the books we are reading this year: The Worldly Philosophers: The Lives, Times and Ideas…",
+      "date": "2026-09-07",
+      "topics": [
+        "reading"
+      ],
+      "_words": "the by and of are about alvin arthur at big books capitalism choos controversial democracies economic economics efficiency equality first freedom freshman friedman from great harvard heilbroner here how ideas is lives markets meeting milton moral my myth okun organ philosophers prostitution rational reading reveal robert roth sales seminar thinkers this times to tomorrow tradeoff transactions voter we what why work worldly year",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "5": 1
+      }
+    }
+  ]
+}

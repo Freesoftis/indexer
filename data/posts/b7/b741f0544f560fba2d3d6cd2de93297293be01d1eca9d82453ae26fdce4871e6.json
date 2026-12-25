@@ -1,0 +1,42 @@
+{
+  "url": "https://pinchen.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://pinchen.me/blog/tacit-knowledge",
+      "title": "Tacit Knowledge",
+      "description": "Within 6 months, three of…",
+      "date": "2026-11-22",
+      "_words": "6 ai ever fell hardest have humans months of posed problems the three to within",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://pinchen.me/blog/alysa-liu-joy-wins",
+      "title": "Alysa Liu: Joy wins",
+      "description": "“That’s what I am fucking talking about!” Alysa Liu yelled into the camera, with a smile that…",
+      "date": "2026-02-21",
+      "topics": [],
+      "_words": "the that a her i program 2026 about alysa am at camera completed cortina free from fucking gold had into invincible is just kind liu me medal milano of olympics reminded she show skate smile talking thats truman trumans what winter with won yelled",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://pinchen.me/blog/lessons-from-my-first-startup",
+      "title": "Lessons from my first startup",
+      "description": "500 days ago, I saw a video of a woman in her 30s talking about having used dating apps for a…",
+      "date": "2026-02-03",
+      "_words": "a and in ago days i 1 30s 311 500 about apps beijing connection dating decade essays for friends genuine have having he her loneliness make may modern myself noticed of read related saw singapore still struggling talking the three to used video woman you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://languagehat.com/feed/",
+  "posts": [
+    {
+      "link": "https://languagehat.com/gesta-septentrionalis/",
+      "title": "Gesta Septentrionalis.",
+      "description": "I got an e-mail from the estimable ktschwarz, who wrote: I’m very impressed with a blog called Gesta Septentrionalis […] It’s about historical sources in the…",
+      "date": "2026-12-19",
+      "topics": [
+        "linguistics"
+      ],
+      "description_html": "<p>I got an e-mail from the estimable ktschwarz, who wrote:</p> <blockquote><p>I’m very impressed with a blog called <a href=\"https://gestaseptentrionalis.blogspot.com/\">Gesta Septentrionalis</a> […]</p> <p>It’s about historical sources in the coloniza…</p></blockquote>",
+      "_words": "the and of are e in it to very a about america an blog but called careful cat colonization compared erie especially estimable even fairly from g general gesta got great greek hes historical huron i im impressed interest is its jesuits ktschwarz language languagehat lat learned linguistic mail maps material much north not people posts rigorous septentrionalis so some sources speak they well who why with write wrote",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://languagehat.com/two-troublesome-words/",
+      "title": "Two Troublesome Words.",
+      "description": "Two words I have questions about: 1) In the superb new Sergei Loznitsa movie Two Prosecutors , a couple of jovial guys in a train sing a catchy ditty to the…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Two words I have questions about:</p> <p>1) In the superb new Sergei Loznitsa movie <a href=\"https://en.wikipedia.org/wiki/Two_Prosecutors\"><em>Two Prosecutors</em></a>, a couple of jovial guys in a train sing a catchy ditty to the strumming…</p>",
+      "_words": "the a in of to and counterplan i it song two 1 about according arguably be best catchy certainly composition couple ditty during end from full googled guitar guys have his its jovial k known later lifetime loznitsa lyrics most mov movie new orchestral out over prosecutors questions recurs sergei shostakovichs sing site splendor strumming successful superb this titles train turned when words",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://languagehat.com/the-language-of-the-esiris/",
+      "title": "The Language of the Esiris.",
+      "description": "I’m quite excited about the new movie Clarissa , directed and produced by the twin brothers Arie and Chuko Esiri: “A modern-day reimagining of the 1925 novel Mrs…",
+      "date": "2026-12-17",
+      "topics": [
+        "languages"
+      ],
+      "description_html": "<p>I’m quite excited about the new movie <a href=\"https://en.wikipedia.org/wiki/Clarissa_(2026_film)\"><em>Clarissa</em></a>, directed and produced by the twin brothers Arie and Chuko Esiri: “A modern-day reimagining of the 1925 novel <em>Mrs Dallo…</em></p>",
+      "_words": "and the a by it about is new 1925 answered archived arie back backgroun brothers chuko clarissa contemporary dalloway day directed esiri esiris excited finds follows former friends had her herself high i im in lagos looking lovers makes mead modern movie mrs nigeria novel of on past produced profile question quite rebecca reimagining reunited set she society sound this twin virginia when who with woman wonderful woolf yorker",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "8": 1
+      }
+    }
+  ]
+}

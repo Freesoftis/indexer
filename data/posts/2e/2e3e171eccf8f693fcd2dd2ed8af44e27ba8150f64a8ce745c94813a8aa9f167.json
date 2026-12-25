@@ -1,0 +1,59 @@
+{
+  "url": "https://software-success-consultant.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://software-success-consultant.com/the-super-developer",
+      "title": "The Super Developer",
+      "description": "Imagine we hired a super developer ten years ago. One of those people who seem to know every programming language, get up to speed on an unfamiliar codebase in a few…",
+      "date": "2026-12-08",
+      "topics": [
+        "software-developers",
+        "programming",
+        "software-engineering"
+      ],
+      "description_html": " <p>Imagine we hired a super developer ten years ago. One of those people who seem to know every programming language, get up to speed on an unfamiliar codebase in a few…</p>",
+      "_words": "a to we would and automated have up ago an analysis any architecture at been ch checks codebase come deploy developer discussing else every everyone few for get has hired hours imagine in know language least let linting lunch make mistakes no none notice of on one over people practically problem production programming seem skipped solution speed static super ten testing that them they those unfamiliar weeks who with without years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://software-success-consultant.com/digitalisation-2-0",
+      "title": "Digitalisation 2.0",
+      "description": "The current AI revolution in businesses is more than just a passing trend. It is the second wave of digitalisation. And this second wave is exposing the reasons why…",
+      "date": "2026-11-29",
+      "topics": [
+        "ai-business",
+        "technology"
+      ],
+      "description_html": " <p>The current AI revolution in businesses is more than just a passing trend. It is the second wave of digitalisation. And this second wave is exposing the reasons why t…</p>",
+      "_words": "the is it more of and revolution second technology to wave why a ai also an another are beginning business businesses consider current departments digitalisation exposing failed first for get good has however in itself just news often one outside passing people potential problem question raises rarely reasons so taken technological than that their there this trend uncomfortable us was",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://software-success-consultant.com/what-is-domain-driven-architecture",
+      "title": "What Is Domain-Driven Architecture?",
+      "description": "Michael Dowden asked me what I meant by Domain-Driven Architecture. About twenty minutes later, I was still answering. I coined the term, and it’s the title of the…",
+      "date": "2026-11-25",
+      "topics": [],
+      "description_html": " <p>Michael Dowden asked me what I meant by Domain-Driven Architecture. About twenty minutes later, I was still answering.</p> <p>I coined the term, and it’s the title of the bo…</p>",
+      "_words": "the i of a and architecture book by domain driven id on still was what about answer answering asked business coined conversation design do dowden explain explained felt find hard have help helps idea im it its keeps later me meant michael minutes new now one parts questions ready short should signals team term that think times title to turning twenty up well working writing youd",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

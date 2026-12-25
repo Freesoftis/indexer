@@ -1,0 +1,40 @@
+{
+  "url": "https://kaumnen.com/feed/",
+  "posts": [
+    {
+      "link": "https://kaumnen.com/p/how-to-configure-verified-github-commits/",
+      "title": "How to configure verified GitHub commits?",
+      "description": "Step-by-step guide on configuring verified…",
+      "date": null,
+      "_words": "commits on step to and authenticity by code configuring ensure github gpg guide keys learn security sign using verified windows",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://kaumnen.com/p/introduction-to-data-structures/",
+      "title": "Introduction to Data Structures",
+      "description": "You will hear about them no matter in what stage of…",
+      "date": null,
+      "_words": "you them a about are at become career essential good hear how if in is matter no of programmer se stage they to understanding want what will work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://kaumnen.com/p/dont-fully-trust-ai-in-dev-work-yet/",
+      "title": "Don’t fully trust AI in dev work! /yet",
+      "description": "Explore the limitations of AI in coding with…",
+      "date": null,
+      "topics": [],
+      "_words": "ai of the a bot challenges coding creating debugging explore faced in learn life limitations on over real relying risks tools twitter while with",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

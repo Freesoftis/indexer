@@ -1,0 +1,62 @@
+{
+  "url": "https://hackmusictheory.com/blogs/theory.atom",
+  "posts": [
+    {
+      "link": "http://hackmusictheory.com/home/blog/a-cure-for-sleep",
+      "title": "A Cure for Sleep.",
+      "description": "A Cure for Sleep . Content* If you’re tired of sleeping your nights away and wasting a third of your life, then I’ve got just the solution for you! Content. Content…",
+      "date": "2026-12-11",
+      "topics": [
+        "sleep",
+        "content-creation"
+      ],
+      "description_html": "<h2> <strong>A Cure for </strong><strong>Sleep</strong><strong>.</strong> </h2><p><i><strong>Content*</strong></i></p><p> </p><p> </p><p>If you’re tired of sleeping your nights away and wasting a third of your life, then I’ve got just the solution for you! Content. Content is…</p>",
+      "_words": "content a for of your and sleep the wasting you as cure is life third about all are away bad be can consume disposable essay free friend from got grab habit i if in ive junk just known music my nights phone previous sick sleeping solution some t that then time tired titled today tonight too ultimate waiting wrote yes youre yourself",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "10": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "http://hackmusictheory.com/home/blog/what-s-in-your-music-hall-of-fame",
+      "title": "What’s in Your Music Hall of Fame?",
+      "description": "What’s in Your Music Hall of Fame ? The smaller the library, the bigger the joy! We’re drowning in choice nowadays. This makes us feel overwhelmed and exhausted, all…",
+      "date": "2026-12-04",
+      "topics": [
+        "music",
+        "albums"
+      ],
+      "description_html": "<h2> <strong>What’s in Your Music </strong><strong>Hall of Fame</strong><strong>?</strong> </h2><p> </p><p><i>The smaller the library, the bigger the joy!</i></p><p> </p><p> </p><p>We’re drowning in choice nowadays. This makes us feel overwhelmed and exhausted, all d…</p>",
+      "_words": "the a in all and day have i its music of to were 80s access alive are as back be because bigger bucks but choice crazy drowning e ever every exhausted fame feel few for future hall hand here id if joy kid liar library lunatic makes me month my nowadays obviously only or overwhelmed palm rea recorded smaller spotify that this though thought time told us we whats would you youd your",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://hackmusictheory.com/home/blog/did-you-really-choose-your-musical-preferences",
+      "title": "Did You Really Choose Your Musical Preferences?",
+      "description": "Did You Really Choose Your Musical Preferences ? The hidden guides of Circumstance and Temperament. When I was a kid, my favourite band was The Beach Boys. This was…",
+      "date": "2026-11-19",
+      "topics": [
+        "music",
+        "bands"
+      ],
+      "description_html": "<p></p><h2> <strong>Did You Really Choose </strong><strong>Your Musical Preferences</strong><strong>?</strong> </h2><p> </p><p><i><strong>The hidden guides of Circumstance and Temperament.</strong></i></p><p> </p><p> </p><p>When I was a kid, my favourite band was The Beach Boys. This was up…</p>",
+      "_words": "the was a band favourite my pestilence and beach boys but from of still theyre you 1989 actually are around as bands because can choose circumstance death did explore going guess guides hidden i kid lets metal musical name one or par preferences probably quite really temperament that thats then this to transition two until up when within year your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

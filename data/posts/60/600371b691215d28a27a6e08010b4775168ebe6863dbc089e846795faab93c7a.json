@@ -1,0 +1,60 @@
+{
+  "url": "https://protesilaos.com/news.xml",
+  "posts": [
+    {
+      "link": "https://protesilaos.com/news/2026-09-27-updated-about-page-guest-appearances/",
+      "title": "I updated my ‘About me’ page with a ‘guest appearances’ section",
+      "description": "This year I had the luck to participate in plenty of video calls with other people who wanted to publish the recording on their platform. I am always happy to be a…",
+      "date": "2026-09-27",
+      "topics": [
+        "live-shows",
+        "guestbooks",
+        "site-updates"
+      ],
+      "description_html": "<p>This year I had the luck to participate in plenty of video calls with other people who wanted to publish the recording on their platform. I am always happy to be a te…</p>",
+      "_words": "i about to be in the page that this updating will a always am an and announcement appearances are below blog calls chat com general generally guest had happy hobbies however https is it just life luck me my not note of on or other participate people platform player plenty post protesilaos publish recording reproduce shared specific team their these video videos wanted what who with wrote year",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://protesilaos.com/news/2026-07-27-ethnic-greek-rite-attendance/",
+      "title": "About the ethnic Greek rite I attended",
+      "description": "Yesterday I attended an ethnic Greek (i.e. polytheistic) rite. The event took place at the outskirts of Lemessos (Limassol), on a hill overlooking the Mediterranean.…",
+      "date": "2026-07-27",
+      "topics": [
+        "greek-language",
+        "churches"
+      ],
+      "description_html": "<p>Yesterday I attended an ethnic Greek (i.e. polytheistic) rite. The event took place at the outskirts of Lemessos (Limassol), on a hill overlooking the Mediterranean.…</p>",
+      "_words": "i the for not of there a that took about an another archive are ask at attended because consent could cyprus did different e ethnic event greek have hill https in is join lemessos limassol many mediterranean my on one only or others outskirts overlooking p parts personal photos place polytheistic practitioners present published reason rite selfie share those told twenty us was were which while who will yesterday",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://protesilaos.com/news/2026-07-22-attending-dioskouri-rite/",
+      "title": "Attending a rite related to Dioskouri",
+      "description": "When you act, strange things happen. Yesterday I wrote Religion and theology in light of the Greek gods and now I have the chance to meet relevant people. This…",
+      "date": "2026-07-22",
+      "topics": [],
+      "description_html": "<p>When you act, strange things happen. Yesterday I wrote <a href=\"https://protesilaos.com/politics/2026-07-21-religion-theology-greek-gods/\">Religion and theology in light of the Greek gods</a> and now I have the chance to meet relevant people.</p> <p>This Sunday…</p>",
+      "_words": "a i the to greek of and from in is my religion act anything at chance community cyprus dioskouri ethnic event for form gods group happen have immediate join knit light long meet might not now objective other out overlooking people peoples plan polytheists privacy record related relevant respect rite sea selfie strange sunday take temple term theology things this though tightly when will wrote yesterday you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

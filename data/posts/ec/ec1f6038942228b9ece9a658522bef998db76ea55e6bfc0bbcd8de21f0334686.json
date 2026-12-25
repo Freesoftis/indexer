@@ -1,0 +1,58 @@
+{
+  "url": "https://www.gokhanmergen.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.gokhanmergen.com/blog-continual-learning.html",
+      "title": "Continual Learning: AI’s Biggest Flaw & Next-level Unlock",
+      "description": "Two revolutions, and a third waiting AI has had two real revolutions so far, and they were different in kind. The first was chat. When GPT-4 arrived in 2023,…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<h2>Two revolutions, and a third waiting</h2> <p>AI has had two real revolutions so far, and they were different in kind.</p> <p>The first was chat. When GPT-4 arrived in 2023, machines…</p>",
+      "_words": "the in and to 4 answer claude of revolutions they two when you 2023 2025 5 a ai answered arrived asked but came changed chat code decided different do draft enough explain far first gpt had has how human hundreds inside it kind late learned like look loop loud m machines millions models opus out people real reason running second so stayed talk that things third up waiting was well were what with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.gokhanmergen.com/blog-ai-is-a-mirror.html",
+      "title": "AI Is a Mirror",
+      "description": "Five years ago, few would have predicted that artificial intelligence would set off a stampede into pure mathematics. Yet here we are. Students are flocking to…",
+      "date": "2026-12-13",
+      "topics": [
+        "math",
+        "ai",
+        "ai-and-math"
+      ],
+      "description_html": "<p>Five years ago, few would have predicted that artificial intelligence would set off a stampede into pure mathematics. Yet here we are. Students are flocking to math—H…</p>",
+      "_words": "a are it math ago at decades students would 11 55 70 ai and arent artificial as astonishingly brutal closer complete conjectures crack dizzying enrollment even famously few five flocking from getting good hard harvards have help here hit intelligence into just like look looks machines makes mathematics models of off old pace paradox predicted pure record sense set stampede study that these this to two up we when why years yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.gokhanmergen.com/blog-math-of-the-foothills.html",
+      "title": "The Math of the Foothills: Unpacking Anthropic's Model of Recursive Self-Improvement",
+      "description": "If you have been paying attention to frontier AI over the last few months, it has been hard to shake the feeling that the slope of the curve changed. Two years ago,…",
+      "date": "2026-12-11",
+      "topics": [
+        "llms",
+        "ai-and-math"
+      ],
+      "description_html": "<p>If you have been paying attention to frontier AI over the last few months, it has been hard to shake the feeling that the slope of the curve changed.</p> <p>Two years ago, t…</p>",
+      "_words": "the to ai been frontier in is models of 2026 90 about added advances ago an analog and anthropics are as attention best biology by changed claude clock code codebase count curve earth failed famously feeling few fundamental hard has have helping i if it last late level make math millennium months more now on or over own paying prize r read recently s shake slope solving strawberry than that two writing wrote years you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

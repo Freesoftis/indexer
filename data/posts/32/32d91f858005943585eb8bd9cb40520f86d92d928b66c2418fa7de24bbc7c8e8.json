@@ -1,0 +1,57 @@
+{
+  "url": "https://www.newsbtc.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.newsbtc.com/altcoin-news/world-liberty-justin-sun-wlfi-lawsuit/",
+      "title": "World Liberty’s $36,523 Fee Deal Won’t End Justin Sun’s WLFI Fight",
+      "description": "Key takeaways World Liberty agreed to pay $36,523.26 in legal costs within seven days of entry of the proposed court order. The parties jointly requested dismissal…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " Key takeaways <ul> <li>World Liberty agreed to pay $36,523.26 in legal costs within seven days of entry of the proposed court order.</li> <li>The parties jointly requested dismissal of…</li></ul>",
+      "_words": "the of agreed case court has in not requested world 13 20 26 263 36 523 8 821 agreement amount been california claims costs days dismissal dispute does entry federal frozen he his independently is jointly key legal lib liberty new or order originally over parties pay prejudice proposed refiled resolve restore rights says seven side state sun suns takeaways to tokens verified voting within without wlfi",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/",
+      "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+      "description": "Key takeaways Citi’s 12 month Bitcoin price target is $72,597, with Ethereum projected at $2,453. The bank’s 2027 outlook assumes zero net crypto ETF inflows. US…",
+      "date": "2026-12-18",
+      "topics": [
+        "financial-markets",
+        "investing"
+      ],
+      "description_html": " Key takeaways <ul> <li>Citi’s 12 month Bitcoin price target is $72,597, with Ethereum projected at $2,453.</li> <li>The bank’s 2027 outlook assumes zero net crypto ETF inflows.</li> <li>US spot…</li></ul>",
+      "_words": "bitcoin net the 17 2027 597 72 at december outflows price recorded target 09 12 14 2 453 5 915 across aim as asset assumes banks btc by citigroups citis crypto developers draft end etf etfs ethereum even fund ibits in inflows is january key million month ne new of on outlook over per post projected proposals publish puts quantum rose share spot takeaways to us value with zero",
+      "_counts": {
+        "0": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/",
+      "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
+      "description": "Key takeaways Forward Industries reported a preliminary net loss of $548 million for fiscal 2026. The company held 8.48 million SOL and SOL equivalents on December…",
+      "date": "2026-12-18",
+      "topics": [
+        "financial-losses",
+        "financial-markets",
+        "markets"
+      ],
+      "description_html": " Key takeaways <ul> <li>Forward Industries reported a preliminary net loss of $548 million for fiscal 2026.</li> <li>The company held 8.48 million SOL and SOL equivalents on December 11…</li></ul>",
+      "_words": "sol million 0 11 a december from of on the to 0779 0806 1 2026 3 30 48 485 518 548 6 8 and at but by call cap company declined diluted dropped equivalents exposure fell fiscal for forward forwards fully gains gross held hol holdings industries its just key loans loss margin net new over per period preliminary price reduce reference reported roughly same september share takeaways third treasury value while worth",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

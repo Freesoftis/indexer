@@ -1,0 +1,57 @@
+{
+  "url": "https://mereconomics.com/feed/",
+  "posts": [
+    {
+      "link": "https://mereconomics.com/2026/10/04/nature-living-apart-together/",
+      "title": "Nature: Living apart together",
+      "description": "In another century I started at the programme forest and nature conservation at Wageningen University. Admittedly it was the last year of the previous century (I’m…",
+      "date": "2026-10-04",
+      "topics": [
+        "nature",
+        "forests"
+      ],
+      "_words": "the of and at nature that was a century in is it programme time what admittedly ago another as betekenis bos but by chunk conservation course courses dedicated earliest en forest forests freerk i im large last long maatschappelijke natuur not old one previous question relevance roughly social started still taught to translated university van wageningen wiersum year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://mereconomics.com/2026/10/02/nothing-to-hunt-here/",
+      "title": "Nothing to hunt here…?",
+      "description": "Amidst all the other recent news about places where Lisbeth Salander ‘s talents may be needed, one is potentially in her own back yard. Alex Carp, Palantir, has just…",
+      "date": "2026-10-02",
+      "topics": [
+        "scandinavia",
+        "forests"
+      ],
+      "_words": "the about forest from in lisbeth abruptly alex all also amidst and area back be borders bought can carp cast first generation giving has have her how hunters i information is it just land leases liechtenstein local many map may needed news norway of on one other out own palantir places potentially questions ranging real recent s salander see size so spanning sweden talents thats this transaction us using were where with yard you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://mereconomics.com/2026/09/18/can-immersive-theatre-experience-shift-environmental-policy-preferences/",
+      "title": "Can Immersive Theatre Experience Shift Environmental Policy Preferences?",
+      "description": "Here’s an update on how things are going with the ARE BEST NBS project. Swimmingly, I must say!…",
+      "date": "2026-09-18",
+      "topics": [
+        "theatre",
+        "climate-change"
+      ],
+      "_words": "the are an and of theatre university with after based before best coastal company comparing danish denmark dk en ere findings for forskning forskningsenheder from going heres hotel how https i immersive investigating mere must nature nbs news ny on performance project protection public researchers responses samf say sdu secret shifts show southern stavanger support survey swimmingly things together update whether wil working www",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

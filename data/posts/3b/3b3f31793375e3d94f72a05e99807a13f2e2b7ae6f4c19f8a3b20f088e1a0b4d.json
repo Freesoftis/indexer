@@ -1,0 +1,62 @@
+{
+  "url": "https://ftrc.blog/feed/",
+  "posts": [
+    {
+      "link": "https://ftrc.blog/allied-museum-berlin/",
+      "title": "Exploring the Allied Museum Berlin: Spy Tunnels, Planes, and Cold War History",
+      "description": "If you spend all your time in the central part of Berlin, you’ll only see a part of the city’s Cold War history. For a more profound understanding of that era, you…",
+      "date": "2026-11-17",
+      "topics": [
+        "germany",
+        "germany-history",
+        "museums"
+      ],
+      "description_html": " <p>If you spend all your time in the central part of Berlin, you’ll only see a part of the city’s Cold War history. For a more profound understanding of that era, you ne…</p>",
+      "_words": "the of berlin to you a allied and in museum part this united 1945 1994 all alliertenmuseum also american are as central citys cold dahlem era find fo for forces former france free from going head history how if is kingdom known leafy more need neighborhood only profound sector see shaped south spend states tells that time towards turned understanding war west where youll your",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ftrc.blog/himmel-unter-berlin/",
+      "title": "Himmel unter Berlin: Uncovering Berlin’s Most Elusive Underground Art Experience",
+      "description": "For those looking for something beyond the standard art exhibitions and museums, there is a hidden layer being displayed now. Himmel unter Berlin is an exhibition…",
+      "date": "2026-10-12",
+      "topics": [
+        "germany",
+        "exhibitions"
+      ],
+      "description_html": " <p>For those looking for something beyond the standard art exhibitions and museums, there is a hidden layer being displayed now. <strong>Himmel unter Berlin is an exhibition ser…</strong></p>",
+      "_words": "a and berlin of abandoned for himmel industrial is that unter ad always an anxiety areas art being beyond called carried cellars contemporary cultural damp different displayed encourages energy evocative exhibition exhibitions halls has hidden intervention into kind layer light looking machine museums now old portals pulse raw reeked series some something sound spaces standard the there those transient turns",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ftrc.blog/climbing-the-dome-of-st-pauls-cathedral/",
+      "title": "Climbing the Dome of St. Paul’s Cathedral: The Ultimate London Skyline Experience",
+      "description": "There is something almost magical about seeing the city of London from above. And only a few vantage points match the historical thrill of conquering the city’s most…",
+      "date": "2026-09-23",
+      "topics": [
+        "london",
+        "churches"
+      ],
+      "description_html": " <p>There is something almost magical about seeing the city of London from above. <strong>And only a few vantage points match the historical thrill of conquering the city’s most…</strong></p>",
+      "_words": "the of a to above cathedral dome is london pauls st trip about almost an and baroque below busy city citys climbing conquering district elevates experience famous few financial for from historical incredible invites legendary magical masterpiece match most only panoramic people pinnacle points reward rising seeing sightseeing something streets that there thrill trade typical vantage",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

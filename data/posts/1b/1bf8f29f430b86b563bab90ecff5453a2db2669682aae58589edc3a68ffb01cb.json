@@ -1,0 +1,60 @@
+{
+  "url": "https://en.zhgchg.li/feed.xml",
+  "posts": [
+    {
+      "link": "https://en.zhgchg.li/posts/zrealm-dev/ios-development-embracing-the-joy-of-coding-in-modern-times-0dfba5fca724/",
+      "title": "iOS Development: Embracing the Joy of Coding in Modern Times",
+      "description": "To iOS Developers Missing the good old days of programming. 100+ 職缺數量的年代 In early 2017, I entered the workforce and, by chance, switched from web development to iOS…",
+      "date": "2026-12-06",
+      "topics": [
+        "ios",
+        "apps",
+        "app-development"
+      ],
+      "description_html": "<h3>To iOS Developers</h3> <p>Missing the good old days of programming.</p> <h3>100+ 職缺數量的年代</h3> <p>In early 2017, I entered the workforce and, by chance, switched from web development to iOS a…</p>",
+      "_words": "i the and development to a app from ios it web 100+ 2017 an any as be by chance classes days developers early entered experience for formal gave good guidance happened in interesting jianshu launched learning missing my needed of old on or overflow previous produc product programming relying resources responsible same sounded stack successfully switched that thinking try went without workforce year 職缺數量的年代",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://en.zhgchg.li/posts/zrealm-dev/tripezgo-simplify-travel-planning-and-essentials-in-one-app-ac297c511520/",
+      "title": "TripEZGo｜Simplify Travel Planning and Essentials in One App",
+      "description": "TripEZGo Made Easy: Travel Planning and Essentials All in One Starting from the pain points of independent travel, building a travel app with native iOS technology:…",
+      "date": "2026-10-25",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "<h3>TripEZGo Made Easy: Travel Planning and Essentials All in One</h3> <p>Starting from the pain points of independent travel, building a travel app with native iOS technology: T…</p>",
+      "_words": "and travel tripezgo your app backup data icloud no of sync with a across all available building collaborate collection com devices easy edit essentials even first from group https in independent internet ios itineraries itinerary made native official offline on one own pain planning points privacy servers starting stays technology the to trip view w website without you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://en.zhgchg.li/posts/zrealm-dev/ai-white-label-software-development-enhancing-tool-software-and-engineer-productivity-b7dff6220119/",
+      "title": "AI White-Label Software Development｜Enhancing Tool Software and Engineer Productivity",
+      "description": "White-label Software Development with AI Some Thoughts on AI for Tool Software and Engineers’ Work. Saw an expert create an open-source version of the Adobe suite…",
+      "date": "2026-10-09",
+      "topics": [
+        "ai-coding",
+        "using-ai",
+        "ai-business"
+      ],
+      "description_html": "<h3>White-label Software Development with AI</h3> <p>Some Thoughts on AI for Tool Software and Engineers’ Work.</p> <p></p> <p>Saw an expert create an open-source version of the Adobe suite usi…</p>",
+      "_words": "ai an and computer create i monitoring software the a adobe amphetamine app apps assistant battery bluetooth calendar claude code development device engineers every expert for in installed itsycal label macos magnet management monitors not of on open other past personal prevents product recently saw sleep small some source stats status suite thoughts to tool usage used using utility version white window with work",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "9": 1
+      }
+    }
+  ]
+}

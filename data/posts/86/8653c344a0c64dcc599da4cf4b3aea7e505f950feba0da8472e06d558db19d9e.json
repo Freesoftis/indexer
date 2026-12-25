@@ -1,0 +1,58 @@
+{
+  "url": "https://www.timothychambers.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.timothychambers.net/2026/12/18/my-open-social-web-prediction.html",
+      "title": "My 2026 Open Social Web Prediction Score Card",
+      "description": "A year ago, I continued a yearly tradition and made 25 predictions for the open social web in 2026 , from mild to spicy. Like every year , before I write my 2027…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>A year ago, I continued a yearly tradition and made <a href=\"https://www.timothychambers.net/2025/12/23/my-open-social-web-predictions.html\">25 predictions for the open social web in 2026</a>, from mild to spicy. Like every <a href=\"https://www.timothychambers.net/2025/12/20/my-open-social-web-prediction.html\">year</a>, before I write my 2027 predic…</p>",
+      "_words": "i to predictions 2026 a and the year but every in my of open social want web with 15 2027 25 about ago as at before continued current december discussion do for from goal got grade hits honestly isnt it lack like made mild mis note numbers off on or prowess public show sober spark spicy still take tech these tradition trends where write yearly",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html",
+      "title": "For 2027: Organizers Shouldn’t Necessarily Quit the Big Platforms but Add One They Can’t Switch Off.",
+      "description": "Europe just launched a campaign asking public institutions to post on at least one open social network. Progressives here have the same reasons to do it, and fewer…",
+      "date": "2026-12-14",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p><em>Europe just launched a campaign asking public institutions to post on at least one open social network. Progressives here have the same reasons to do it, and fewer ex…</em></p>",
+      "_words": "to it a and on the 1 argument have in leave not or same stay 2024 anyone anything ask asking asks at austria away been called campaign coalition cost do does election europe every excuses fewer found germany groups has here institutions is just launched least meta network of one open option out post progressive progressives public reasons seems since social something stuck that walk way what x",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.timothychambers.net/2026/12/04/weve-been-warned-todays-private.html",
+      "title": "We've Been Warned. Today's Private Email Could Be the October Surprise of 2028.",
+      "description": "Eight tech companies are urging stronger encryption as AI advances. Campaigns and public officials should understand the political stakes. Think about a school bus…",
+      "date": "2026-12-04",
+      "topics": [
+        "email",
+        "cryptography"
+      ],
+      "description_html": "<p><em>Eight tech companies are urging stronger encryption as AI advances. Campaigns and public officials should understand the political stakes.</em></p> <p>Think about a school bus dr…</p>",
+      "_words": "the a campaign about and email family her in of she ad advances ai are as at bill bus but campaigns can check comes companies copy day decides driver eight election encryption end for goes health honors how insurance is keep least months much numbers officials out pays political public rather school sends shed should six so stakes still stronger systems talks tech that think to two understand urging who",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

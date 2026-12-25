@@ -1,0 +1,52 @@
+{
+  "url": "https://www.corsac.net/rss.php",
+  "posts": [
+    {
+      "link": "http://www.corsac.net/?rub=blog&post=1617",
+      "title": "IKEv1 protocol disabled in strongSwan package for Debian unstable",
+      "description": "Heads up, Debian IKE/IPsec users. Starting with strongSwan 6.1.0-1 (currently in Debian unstable and targeted at Debian 14 Forky), the IKEv1 protocol has been…",
+      "date": "2026-09-15",
+      "topics": [
+        "linux-networking"
+      ],
+      "description_html": "<p>Heads up, Debian IKE/IPsec users.</p> <p>Starting with strongSwan <a href=\"https://tracker.debian.org/pkg/strongswan\">6.1.0-1</a> (currently in Debian unstable and targeted at Debian 14 Forky), the IKEv1 protocol has been disable…</p>",
+      "_words": "is the to debian in 1 and at has ikev1 this upstream will with 0 14 21 4306 6 aligned already amd been code considering currently december decision disabled disabling drink enough forky good heads ike ikev ikev2 ipsec long migrate nearly next no not old overdue permit point protocol reason remove rfc some starting strongswan targeted there turn unstable up upcoming usa users weaknesses years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://www.corsac.net/?rub=blog&post=1616",
+      "title": "Films 2025",
+      "description": "La liste rituelle, qui s'est un peu élargie cette année: Emilia Pérez: 15 janvier 2025, MK2 Bibliothèque Babygirl: 16 janvier 2025, MK2 Bibliothèque 5 septembre: 11…",
+      "date": "2026-01-01",
+      "topics": [],
+      "description_html": "<p>La liste rituelle, qui s'est un peu élargie cette année:</p> <ul> <li>Emilia Pérez: 15 janvier 2025, MK2 Bibliothèque</li> <li>Babygirl: 16 janvier 2025, MK2 Bibliothèque</li> <li>5 septembre: 11 f…</li></ul>",
+      "_words": "2025 mk2 de bibliotheque mai 9 avril janvier la quai 11 15 16 17 22 25 28 5 6 7 annee at babygirl bastille cette elargie emilia fevrier fils floyd insider lart lavenir les liste live loire mars mickey montparnasse pathe perez peu pink pompeii qui regles rennes rituelle seine septe septembre sest the thunderbolts ugc un venue",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://www.corsac.net/?rub=blog&post=1615",
+      "title": "Hiver",
+      "description": "Aujourd'hui…",
+      "date": "2025-12-21",
+      "topics": [],
+      "description_html": "Aujourd'hui…",
+      "_words": "aujourdhui jours les o rallongent",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

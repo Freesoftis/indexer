@@ -1,0 +1,61 @@
+{
+  "url": "https://rey.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://rey.bearblog.dev/just-as-impressive/",
+      "title": "Just as impressive",
+      "description": "To improve my running form, my physiotherapist sent me to the scary part of the gym. The place where the strong girls and guys move heavy iron. I was terrified of…",
+      "date": "2025-12-26",
+      "topics": [
+        "fitness",
+        "embarrassment",
+        "strength-training"
+      ],
+      "description_html": "<p>To improve my running form, my physiotherapist sent me to the scary part of the gym. The place where the strong girls and guys move heavy iron. I was terrified of loo…</p>",
+      "_words": "my the of and to gym i nobody were with a all anyway at barbell busy courage course did do even exaggerated fears fool form girls greatly guys heavy how humiliation improve iron knowing laughed lifting like looking me modest move not own part people physiotherapist place plate properly really running scary sent squats stared strong terrified that their there thing tiny today took was weights went when where",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://rey.bearblog.dev/my-favorite-psychological-theory/",
+      "title": "My favorite psychological theory",
+      "description": "This blog post came from a title trade with Ava ; she suggested the topic, I wrote about it. More info here . The Berger family is going through a rough time. The…",
+      "date": "2025-07-09",
+      "topics": [
+        "mental-health"
+      ],
+      "description_html": "<blockquote> <p>This blog post came from a title trade with <a href=\"https://blog.avas.space/\">Ava</a>; she suggested the topic, I wrote about it. More info <a href=\"https://blog.avas.space/trading-blog-post-titles/\">here</a>.</p> </blockquote> <p>The Berger family is going through a rough time. The paren…</p>",
+      "_words": "her the to a has their and been daughter had it on parents so that about anorexia ava bad berger blog came cook drive eat family fighting for from going gotten have here i in info intensifying is lately lot more motivate of one post rally relationship rough she some suggested support teenage therapist they this through time title together top topic trade troubles which with wrote",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rey.bearblog.dev/the-blog-is-dead-long-live-the-blog/",
+      "title": "The blog is dead, long live the blog",
+      "description": "Just like there's a neverending debate wether punk is dead or not 1 , we can't seem to agree wether the blog as an impactful medium is over. So it amused me to read…",
+      "date": "2025-06-19",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<p>Just like there's a neverending debate wether punk is dead or not<a href=\"https://rey.bearblog.dev/the-blog-is-dead-long-live-the-blog/#fn-1\">1</a>, we can't seem to agree wether the blog as an impactful medium is over. So it amused me to read two…</p>",
+      "_words": "the is it blog blogosphere i in of over really that this to wether 1 17 a agree amused an and announced as autumn bloggers cant dead debate declarations different do downs end follow for he here his impactful influential ive just last like many me medium my neverending not opposing or punk rao read retirement ribbonfarm seem so theres think though time two ups venkatesh we weathered when wrote years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

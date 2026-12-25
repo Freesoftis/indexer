@@ -1,0 +1,60 @@
+{
+  "url": "https://e-mats.org/feed/",
+  "posts": [
+    {
+      "link": "https://e-mats.org/2026/03/only-applying-wtforms-validations-if-another-field-has-a-specific-value/",
+      "title": "Only applying WTForms validations if another field has a specific value",
+      "description": "When you have a WTForms field that have a radio button that can change between different field types, you might want to only apply certain validators if the field…",
+      "date": "2026-03-30",
+      "topics": [],
+      "description_html": " <p>When you have a WTForms field that have a radio button that can change between different field types, you might want to only apply certain validators if the field has…</p>",
+      "_words": "field a the that have if to types be between can is of present require specific validator value you also and apply assumed button cant cars certain change custom def different doesnt empty etc even example for has just left might only other radio so stops swap this users validation validators want when wtforms",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://e-mats.org/2026/02/checking-out-a-private-submodule-in-a-github-action-pipeline-with-a-limited-deploy-key/",
+      "title": "Checking out a private submodule in a GitHub Action pipeline with a limited deploy key",
+      "description": "I prefer to have any authentication identifiers be as narrow as possible when they’re defined in a pipeline or similar, and this proved to be a challenge when it…",
+      "date": "2026-02-16",
+      "topics": [
+        "github-actions",
+        "credentials",
+        "git"
+      ],
+      "description_html": " <p>I prefer to have any authentication identifiers be as narrow as possible when they’re defined in a pipeline or similar, and this proved to be a challenge when it come…</p>",
+      "_words": "a to it the this access and as be but pat pipeline that when action any authentication because both by cant challenge comes common configure defined defining deploying does external git github has have i identifiers in inside is limitation matter means narrow needs or personal possible prefer private project proved severe similar solve submodule submodules theyre token under way why you youre",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://e-mats.org/2025/11/django-initial-or-submitted-values-in-manual-form-rendering/",
+      "title": "django: initial or submitted values in manual Form rendering",
+      "description": "After defining a form with initial values, we want the values to be shown to the user – but we don’t want to use Django’s built-in form rendering (.. for various…",
+      "date": "2025-11-03",
+      "topics": [
+        "django"
+      ],
+      "description_html": " <p>After defining a form with initial values, we want the values to be shown to the user – but we don’t want to use Django’s built-in form rendering (.. for various reas…</p>",
+      "_words": "the to want we form initial submitted been but data for get has if show user value values a after be built datetime defined defining django djangos dont exportform first in instead iteration like no reasons rendering request self shown so something start templates this use using utcnow various was when with",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "18": 1
+      }
+    }
+  ]
+}

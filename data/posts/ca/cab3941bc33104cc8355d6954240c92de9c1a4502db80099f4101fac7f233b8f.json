@@ -1,0 +1,40 @@
+{
+  "url": "https://zytkow.ski/feed/",
+  "posts": [
+    {
+      "link": "https://zytkow.ski/the-best-engineer-you-know-thinks-platform-first/",
+      "title": "The best engineer you know thinks \"platform-first\"",
+      "description": "Some thoughts on the characteristic of the best among us. TL;DR at the bottom. The Situation You've just joined the XYZ Finance…",
+      "date": null,
+      "_words": "the customers investment maintenance their always among at best bottom c can cards characteristic charge company credit deploy design develop down dr et fee fees finance first from handle is joined just now of on pay payments sit situation solution some task team them thoughts tl to us using via voila xyz you your youve",
+      "_counts": {
+        "0": 8,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://zytkow.ski/writing-parquet-files-with-rust-to-save-on-cloud-storage-costs/",
+      "title": "Writing Parquet files with Rust to save on cloud storage costs",
+      "description": "How to write parquet…",
+      "date": null,
+      "_words": "and cloud costs files how lower parquet rust storage to with write",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://zytkow.ski/advent-of-code-2023-day-15/",
+      "title": "Advent of Code 2023 - Day 15",
+      "description": "Solution for…",
+      "date": null,
+      "topics": [
+        "rust"
+      ],
+      "_words": "15 2023 advent code day for of rust solution using",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

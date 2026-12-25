@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.minimal.app/rss/",
+  "posts": [
+    {
+      "link": "https://blog.minimal.app/designing-import-export/",
+      "title": "Text Flowing Like Liquid",
+      "description": "Writers are constantly moving text between apps, and rarely do the various apps honor each others’ formatting quirks. We solved this problem in Minimal. Now, when…",
+      "date": "2026-06-16",
+      "topics": [
+        "note-taking"
+      ],
+      "description_html": "<p>Writers are constantly moving text between apps, and rarely do the various apps honor each others’ formatting quirks. We solved this problem in Minimal. Now, when wri…</p>",
+      "_words": "and apps the this a between formatting intended minimal notes other we writers all apple are arrive big built c clients constantly depart destination do docs each email files for formed fully google happens honor in invisibly is markdown moving now of originally others pages persists problem quirks rarely ready seamlessly share solved structure text texts they update various when",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.minimal.app/conversion-engine/",
+      "title": "Architecting a Conversion Engine in Swift",
+      "description": "Minimal now supports importing and exporting across Markdown, Rich Text, HTML, PDF, plain text, and our proprietary format MNML. The following essay describes how we…",
+      "date": "2026-06-16",
+      "topics": [
+        "swift",
+        "apple"
+      ],
+      "description_html": "<i><em>Minimal now supports importing and exporting across Markdown, Rich Text, HTML, PDF, plain text, and our proprietary format MNML. The following essay describes how we…</em></i>",
+      "_words": "and the more design essay file format how into our read text this to we about accomplished across adding another app centered centric coerce complex describes easy ever exporting fit following for formats gets here html human importing in ios its language macos markdown minimal mnml new not now one pdf plain programming proprietary rich right support supports swift system technology",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blog.minimal.app/ai-writing-tools/",
+      "title": "Writing Tools + Apple Intelligence",
+      "description": "At Minimal we deliberately took our time to decide how we would integrate generative AI. There is a lot of hype, and we wanted to let the dust settle before building…",
+      "date": "2025-11-15",
+      "topics": [
+        "ai-writing",
+        "writing"
+      ],
+      "description_html": "<p>At Minimal we deliberately took our time to decide how we would integrate generative AI. There is a lot of hype, and we wanted to let the dust settle before building…</p>",
+      "_words": "a is our we of and that to active ai app at before building can critical decide deliberately dust embracing endless execution generative handful have higher how hype integrate into iterations just language large less let llms lot lower minimal models more necessitates not notes often one philosophy pollute quality refined settle som something standards the there time took values volume wanted when while with would writers writing",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "8": 1
+      }
+    }
+  ]
+}

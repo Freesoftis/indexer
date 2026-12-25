@@ -1,0 +1,57 @@
+{
+  "url": "https://ldstephens.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://ldstephens.net/posts/let-me-drive-my-own-computer/",
+      "title": "Let me drive my own computer",
+      "description": "December 15, 2026 Part of the fun of using a computer is using it. Tech is something I genuinely enjoy tinkering with and learning about, and it's a major pastime…",
+      "date": "2026-12-15",
+      "topics": [
+        "using-ai",
+        "ai",
+        "chatbots"
+      ],
+      "description_html": "<p>December 15, 2026</p> <p>Part of the fun of using a computer is using it. Tech is something I genuinely enjoy tinkering with and learning about, and it's a major pastime for…</p>",
+      "_words": "the ai and computer for i is of a its that to using 15 2026 about an appea around be can chatgpt clicking controlling december enjoy exactly example finding fun genuinely get good in it just latest learning mac major me my not now one operate part pastime saves settings shortcut skydive something steps stuff take tech thats three tinkering tweaking want wants wheel why with you your",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ldstephens.net/posts/link-post-quoting-bruce-schneier/",
+      "title": "Link post: Quoting Bruce Schneier",
+      "description": "December 12, 2026 It’s been a crazy week for cryptography and AI. Bruce Schneier , For those who aren’t following the details, cryptography is the complex…",
+      "date": "2026-12-12",
+      "topics": [
+        "cryptography",
+        "ai"
+      ],
+      "description_html": "<p>December 12, 2026</p> <p>It’s been a crazy week for cryptography and AI.</p> <p><a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">Bruce Schneier</a>,</p> <blockquote> <p>For those who aren’t following the details, cryptography is the complex mathematics…</p></blockquote>",
+      "_words": "and of the ai been cryptography for in its our that 12 2026 a advances affects all arent aspect banking be bruce codes complex computer crazy december details digital do email every following fundamental getting have intercepted is knowing lets lives ma math mathematics messages modern much other pretty producing right same schneier secret security systems those transactions transit underpins us week what which who wont",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ldstephens.net/posts/how-i-migrated-from-things-to-reminders/",
+      "title": "How I migrated from Things to Reminders",
+      "description": "December 12, 2026 I recently switched from Things to Reminders. Reminders doesn't offer an import option, and I didn't want to move everything by hand, so I asked AI…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "<p>December 12, 2026</p> <p>I recently switched from Things to Reminders. Reminders doesn't offer an import option, and I didn't want to move everything by hand, so I asked AI…</p>",
+      "_words": "to and the a an i reminders things copies if in is it me script tasks 12 2026 3 ai applescript area asked automate by carries date dates deadline december didnt doesnt due everything few from hand help import into its know lets list matching move not notes offer one only open option over pick recently result scheduled so switched that there titles using want write",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

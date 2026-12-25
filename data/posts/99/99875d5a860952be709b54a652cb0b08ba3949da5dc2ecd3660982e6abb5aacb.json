@@ -1,0 +1,60 @@
+{
+  "url": "https://lqlang.org/index.xml",
+  "posts": [
+    {
+      "link": "https://lqlang.org/blog/bicycle-works/",
+      "title": "LQ Graphics Coda: A Picture Is Worth a Thousand Words",
+      "description": "In See the Graphics in Your Code , graphic nodes drew a light bulb as a light bulb. That works because a graphic is a picture. But what about the rest of a program,…",
+      "date": "2026-12-10",
+      "topics": [
+        "images",
+        "programming"
+      ],
+      "description_html": "<p>In <a href=\"https://lqlang.org/blog/light-bulb/\">See the Graphics in Your Code</a>, graphic nodes drew a light bulb as a light bulb. That works because a graphic <em>is</em> a picture. But what about the rest of a program, th…</p>",
+      "_words": "the a and in main that bicycles bulb can graphic is light of without about add any as at be because builds but buys che code come company count drew graphics here icons inspection knowing left lq makes method methods nodes one orders parts picture pictures program purchasing read rest same see shop small sort them they too up what with works workshop you your",
+      "_counts": {
+        "0": 10,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://lqlang.org/blog/light-bulb/",
+      "title": "See the Graphics in Your Code",
+      "description": "Here is a small program: a light bulb and two buttons. Press On…",
+      "date": "2026-12-10",
+      "topics": [
+        "lighting"
+      ],
+      "description_html": "<p>Here is a small program: a light bulb and two buttons. Press <strong>On</strong>…</p>",
+      "_words": "and bulb the a here is off on press program buttons dark decides goes it light lights method show small that to two which",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://lqlang.org/blog/try-it/",
+      "title": "Try It: LQ in Your Browser",
+      "description": "There is a new item in the menu at the top of this site: Try It . Click it, and the full LQ IDE opens in your browser. There is nothing to download and nothing to…",
+      "date": "2026-12-08",
+      "topics": [
+        "diagrams"
+      ],
+      "description_html": "<p>There is a new item in the menu at the top of this site: <strong>Try It</strong>. Click it, and the full LQ IDE opens in your browser. There is nothing to download and nothing to in…</p>",
+      "_words": "the and it is you diagram ide in new nothing on runs there to try your a add an as at browser can canvas change click console details download edit everywhere exactly example full get has install item its linux liquidweb lq machine menu nodes of one ones opens own palette pane pick rewire run same see site that them this top what windows would",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

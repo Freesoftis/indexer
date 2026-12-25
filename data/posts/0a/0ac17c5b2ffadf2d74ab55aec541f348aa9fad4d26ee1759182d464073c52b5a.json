@@ -1,0 +1,59 @@
+{
+  "url": "https://hooda.xyz/rss/",
+  "posts": [
+    {
+      "link": "https://hooda.xyz/blog/success-metric-is-the-hammer/",
+      "title": "Success metric is the hammer",
+      "description": "If you need just one metric to judge anything in your professional life, it's the success metric. Let's define the term so that we are on the same page: A success…",
+      "date": "2026-05-11",
+      "topics": [
+        "metrics",
+        "success"
+      ],
+      "description_html": "<p>If you need just one metric to judge anything in your professional life, it's the success metric.</p> <p>Let's define the term so that we are on the same page: A success met…</p>",
+      "_words": "a metric success the to its you in measure metrics need achieved additional advance an and anything are as aspects assess but choose define defined effort few goal has if is judge just keep lets life not note on one other page plural pre primar professional quantifiable same singular so supporting term that things timeline we whether will within your",
+      "_counts": {
+        "0": 5,
+        "4": 4,
+        "5": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://hooda.xyz/blog/humans-trust-and-ai-job-replacement/",
+      "title": "Humans, Trust, and AI Job Replacement",
+      "description": "I was reading an article 1 where the author says AI will not replace financial advisors, and one of the arguments was, \"Trust is a big part of it. Humans like…",
+      "date": "2026-03-31",
+      "topics": [
+        "ai-business",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p>I was reading an article<a></a><a href=\"https://hooda.xyz/blog/humans-trust-and-ai-job-replacement/#one\">1</a> where the author says AI will not replace financial advisors, and one of the arguments was, \"Trust is a big part of it. Humans like working…</p>",
+      "_words": "the ai human of to trust advisors and arguments article but buy has humans i was we will 1 a additional agents an author automation big brokers call completely era financial focus for in insurance is it job like mov not now on one online other part policies reading replace replacement role says stocks sustain these tickets travel used want where why with working",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://hooda.xyz/blog/write/",
+      "title": "Write",
+      "description": "I understand the power of writing. It clears your thinking. Some say that it's the only form of thinking. I've been thinking for decades that I should write more.…",
+      "date": "2025-03-09",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>I understand the power of writing. It clears your thinking. Some say that it's the only form of thinking. I've been thinking for decades that I should write more.</p> <p>Eve…</p>",
+      "_words": "the i of that thinking is it more thing to very write a actually an and articles be been below blog but clears created decades do doing every everyone exercise for form had have interlinking its ive knows l like link may might nearly one only or other point post posthog power reading realized right say screenshot seo should some strategy their they this today tough understand was what writing your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

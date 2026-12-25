@@ -1,0 +1,63 @@
+{
+  "url": "https://mattvanbird.co.uk/rss.xml",
+  "posts": [
+    {
+      "link": "https://mattvanbird.co.uk/article/what-is-knowledge",
+      "title": "What Is Knowledge?",
+      "description": "Four pages On 20 November a mathematician at Anthropic, Levent Alpöge, posted a four page note saying he believed he had, working with Claude, found a proof of the…",
+      "date": "2026-12-16",
+      "topics": [
+        "riemann-hypothesis",
+        "knowledge",
+        "math"
+      ],
+      "description_html": "<h3>Four pages</h3> <p>On 20 November a mathematician at Anthropic, Levent Alpöge, posted a four page note saying he believed he had, working with Claude, found a proof of the Ri…</p>",
+      "_words": "the a proof note alpoge and four he is lean of on since 1 17 175 1859 187 2 20 about anthropic archive at been believed checker childhood claude computer contain doesnt every files found goes grows had has his hypothesis in it its levent lines mathematician million november number one open page pages posted question riemann saying says so that theorist through up was with working",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mattvanbird.co.uk/article/thats-not-a-requirement",
+      "title": "That’s Not a Requirement",
+      "description": "Premise The art of software engineering right now seems to be getting a decision maker to tell you what they want to achieve, not how they think you should achieve…",
+      "date": "2026-12-06",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<h3>Premise</h3> <p>The art of software engineering right now seems to be getting a decision maker to tell you what they want to achieve, not how they think you should achieve it…</p>",
+      "_words": "a the to is want achieve aws because decision how i they use you already and art be behind between claim constraint contract decent developer difference engineering faster for getting good has have im import in intuition isnt it its maker makers meant more not now of often out part place premise reasonable right seems should software solution statement tell think we what work",
+      "_counts": {
+        "0": 6,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://mattvanbird.co.uk/article/the-mortgage-industry-is-rigged",
+      "title": "The Mortgage Industry Is Rigged, and Sprive Is Unrigging It",
+      "description": "My Sprive referral code is 2GVQ0QAA . Double-click it to select it, then paste it in when you sign up to Sprive. If you join with it and do your first shop through…",
+      "date": "2026-11-30",
+      "topics": [
+        "mortgages",
+        "payments",
+        "affiliate-links"
+      ],
+      "description_html": "<p><strong>My Sprive referral code is <code>2GVQ0QAA</code>.</strong></p> <p>Double-click it to select it, then paste it in when you sign up to Sprive. If you join with it and do your first shop through the…</p>",
+      "_words": "it sprive the my to an and bank i in overpayment referral when you 1 2gvq0qaa app balance click code didnt disclosure do double draw either entry first for from full get have id if ill im is join likely mortgage most nothing off only overpay paste prize put reached saying select shop sign so sprives take then this through towards up use way weekly win with written your",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

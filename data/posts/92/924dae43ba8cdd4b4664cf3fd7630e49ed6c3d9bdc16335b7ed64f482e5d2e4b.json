@@ -1,0 +1,57 @@
+{
+  "url": "https://www.savageevan.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.savageevan.com/a-challenger-appears-theta/",
+      "title": "a challenger appears: Theta",
+      "description": "A quick one as I head out on winter vacation: this will most likely be my last post for a few weeks (so look forward to the next one in January, and look through the…",
+      "date": "2026-12-15",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>A quick one as I head out on winter vacation: this will most likely be my last post for a few weeks (so look forward to the next one in January, and look through the…</p>",
+      "_words": "a the and called in look of on one out so social theta to abo archives as be cooperative denmark economy essentially exciting facebook fascinating few for forward from functionality group groups head i is january kooperativisme last likely me meantime most movement my network new next og perspective post quick screenshot socialøkonomi theres thing this through user vacation weeks what which will winter",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.savageevan.com/what-survives-the-slopocalypse/",
+      "title": "what survives the slopocalypse?",
+      "description": "Back in what feels like three past lives ago, I lived in the North Berkeley hills with a handful of others in a ramshackle Arts and Crafts house which, if not for…",
+      "date": "2026-12-09",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "<p>Back in what feels like three past lives ago, I lived in the North Berkeley hills with a handful of others in a ramshackle Arts and Crafts house which, if not for the…</p>",
+      "_words": "in of the a which have i with ago and arts back bay beautiful been beer berkeley climbing codornices crafts diligent fact feels fond for francisco handful hills homebrewing house if impossible inattentions is its landlord like lived lives many memories morning next north not offered on others over park past peril place quite ramshackle rooftop san side stunning successfully sunsets that three to up vertiginous walks what would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.savageevan.com/fun-sticks-boring-doesnt/",
+      "title": "fun sticks, boring doesn't",
+      "description": "TIL about Ram Mig Ej (Don't Hit Me), a Frogger clone out of Denmark: Ram Mig Ej: a Frogger-style game about traffic safety. You might be forgiven for thinking this…",
+      "date": "2026-11-28",
+      "topics": [
+        "scandinavia"
+      ],
+      "description_html": "<p>TIL about <a href=\"https://cases.opendata.dk/RamMigEj/?ref=savageevan.com\">Ram Mig Ej</a> (Don't Hit Me), a Frogger clone out of Denmark:</p>Ram Mig Ej: a Frogger-style game about traffic safety.<p>You might be forgiven for thinking this is s…</p>",
+      "_words": "a of about danish data and by dk ej for frogger game mig open out ram the this you actual authority be between business but clone course denmark die dont forgiven found gem getting hit i incorporates instance is its jam kl me might o on or over partnership project regions result run safety serious something speeding student style that thinking til traffic very when",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

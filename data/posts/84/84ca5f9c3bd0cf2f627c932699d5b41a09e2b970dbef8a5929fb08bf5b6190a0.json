@@ -1,0 +1,60 @@
+{
+  "url": "http://shkspr.mobi/blog/feed/",
+  "posts": [
+    {
+      "link": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
+      "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+      "description": "This is such a disappointing book. It feels like the work of someone who has vaguely heard of science fiction, decided to regurgitate some of its worst clichés, and…",
+      "date": "2026-12-19",
+      "topics": [
+        "book-reviews",
+        "fiction"
+      ],
+      "description_html": " <p>This is <em>such</em> a disappointing book. It feels like the work of someone who has vaguely heard of science fiction, decided to regurgitate some of its worst clichés, and w…</p>",
+      "_words": "to without and it of the a any in is about anything as asking atmospheric audience barbarism be being believe book care casual child cliches decided deployed desperately disappointing engaged feels fiction giving has heard interesting interminable its like make narrati pacey ponderous prose questions regurgitate science service some someone staccato such theres this tries vaguely violence who work worst would wrap",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/",
+      "title": "Crossing the unread book event horizon",
+      "description": "When I was about seven, I decided that I would one day read every single book in our local library. This seemed to me an eminently achievable goal. Our library…",
+      "date": "2026-12-18",
+      "topics": [
+        "books"
+      ],
+      "description_html": "<p>When I was about seven, I decided that I would one day read every single book in our local library. This seemed to me an eminently achievable goal. Our library wasn't…</p>",
+      "_words": "i the all and books that to big day library one our read was a about achievable adult already an book caterpillar children could decided devoured didnt diminish easily eminently every fairly figured for get goal had hundred hungry id in kids like local look me mother my nearly of per seemed seven short single them this through too very wasnt were when wishing without would years young",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+      "title": "Theatre Review: Choir of Man ★★☆☆☆",
+      "description": "There's a a part in every pantomime where the cast throw out sweeties in order to buy the juvenile audience's waning affections. The Choir of Man throw out packets…",
+      "date": "2026-12-17",
+      "topics": [
+        "theatre"
+      ],
+      "description_html": " <p>There's a a part in every pantomime where the cast throw out sweeties in order to buy the juvenile audience's waning affections. The Choir of Man throw out packets of…</p>",
+      "_words": "the a of to out by cast desperately in is throw act affections all and audiences away being butlins buy choir close corporate crisps day dull e enlivened enough every for forced free front fun glass hand has hrs it jollity juvenile lager led like man much only order packets pantomime part pints prospect reason redcoats row same show squad sweeties theres this trying waning where which win",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

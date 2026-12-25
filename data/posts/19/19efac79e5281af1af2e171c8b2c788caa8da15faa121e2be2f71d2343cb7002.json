@@ -1,0 +1,60 @@
+{
+  "url": "http://githubengineering.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "description": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient,…",
+      "date": "2026-12-18",
+      "topics": [
+        "static-analysis"
+      ],
+      "description_html": "<p>CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s <a href=\"https://docs.github.com/en/code-security/concepts/code-scanning/code-scanning\">Code Scanning</a>. In most cases, the default setting is sufficient, b…</p>",
+      "_words": "code a codeql is to and database finds for in into of source that the vulnerabilities your about analysis be beneficial bug built but by cases catch classes codebase could custom default example facts githubs it like most others parsing project queries running scanning set setting specialized specific static sufficient taking then tool up when would you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "description": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": "<p><a href=\"https://github.com/events/github-copilot-day/2026-12?utm_source=day-qa-blog-day-website&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\">GitHub Copilot Day streamed live on December 15, 2026</a> to discuss the latest and greatest from the people building it and the developers putting it to work.</p> <p>If you mis…</p>",
+      "_words": "the and copilot 5 energy for from fusion github it lower to we with you 15 2026 41 58 ai also announced at building choose claude code combination cost covered day december developers discuss each effort event good greatest heres if lab latest level live max microsoft missed model models new of on opus or partnered people picks putting savings software streamed task than what work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "description": "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-coding",
+        "ai-evals"
+      ],
+      "description_html": "<p>You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and…</p>",
+      "_words": "the to a and use you youll your an copilot different eval github skill task what actually build but checks compares decide do evals every example expect expectations from get gets good handle how in inputs into it job know like looks models of or our own part pick recurring result results right run runs skills tasks that then this those turn walkthrough with work",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

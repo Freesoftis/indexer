@@ -1,0 +1,44 @@
+{
+  "url": "http://feeds.bbci.co.uk/sport/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+      "title": "Match of the Day",
+      "description": "Five games from the Premier…",
+      "date": "2026-12-19",
+      "topics": [
+        "football"
+      ],
+      "description_html": "Five games from the Premier L…",
+      "_words": "city five flying from games high hulls including league manchester premier the to trip",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "description": "Ollie Watkins might be handed a route back to the Premier…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Ollie Watkins might be handed a route back to the Premier Lea…",
+      "_words": "back a are assessing be considering dominik future handed his is league left liverpool manchester might more ollie options plus premier route szoboszlai the to united watkins",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "description": "After yet another disappointing result at…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "After yet another disappointing result at East…",
+      "_words": "after another at bemoans by coach disappointing easter easy head hibernian his made marink mistakes players reedijk result road the yet",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

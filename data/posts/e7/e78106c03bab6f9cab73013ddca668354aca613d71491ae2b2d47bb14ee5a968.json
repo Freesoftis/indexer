@@ -1,0 +1,57 @@
+{
+  "url": "https://yuki-nakamura.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://yuki-nakamura.com/2026/10/27/from-japan-to-finland-a-new-chapter/",
+      "title": "From Japan to Finland: A New Chapter",
+      "description": "It’s been a while since my last post. There’s been a big change in my life: in June, I relocated from Japan to Finland. Living in Europe has been a goal of mine…",
+      "date": "2026-10-26",
+      "topics": [
+        "japan",
+        "europe",
+        "travel"
+      ],
+      "_words": "a and are been europe in as i my since there to 1 also at big career change childhood closely cncf ecosystem engineer every finally finland follow for from goal happened happy has im it its japan june kubecon kubernetes last life living local main maintainer many meetings meetups mine of oss place platform post reasons relocated say scheduled takes that the theres times two usually well while why work year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://yuki-nakamura.com/2025/09/20/built-a-falco-plugin-for-aws-elb-access-logs/",
+      "title": "Built a Falco Plugin for AWS ELB Access Logs",
+      "description": "Ever wished you could monitor your AWS load balancer logs in real-time? AWS ELB access logs are packed with security gold, but they’re usually just sitting in S3 as…",
+      "date": "2025-09-20",
+      "topics": [
+        "aws",
+        "monitoring"
+      ],
+      "_words": "falco aws is what your an are elb in logs security that with a access and as available balancer barks but conclusion could ever example eye fields files fix friendly gold its just keeps lets load monitor neighborhood on open packed plugin plugins problem quick real rule rust s3 sitting solution someth source start static systems the theyre time tool usually watchdog when why wished you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://yuki-nakamura.com/2025/06/18/from-kernel-to-kubernetes-kubecon-cloudnativecon-japan-2025/",
+      "title": "From Kernel to Kubernetes: KubeCon + CloudNativeCon Japan 2025",
+      "description": "On June 16, 2025, I gave a Lightning Talk at KubeCon + CloudNativeCon Japan 2025 . The title of my talk was: “From Kernel To Kubernetes: Mapping eBPF-Detected…",
+      "date": "2025-06-27",
+      "topics": [
+        "kubernetes"
+      ],
+      "_words": "the i kubernetes talk to was 2025 at detected ebpf kernel on slides this 16 a also biggest but by can check cloudnativecon conference connects data enjoyed enriching ever explored from full gave here how in ive japan june kubecon lightning linux mapping metadata my nervous of opport out pods process processes really session spoken super tetragon title with you youtube",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

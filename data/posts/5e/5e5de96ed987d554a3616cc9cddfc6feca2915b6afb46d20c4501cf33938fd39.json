@@ -1,0 +1,60 @@
+{
+  "url": "https://dennmart.com/index.xml",
+  "posts": [
+    {
+      "link": "https://dev-tester.com/from-0-to-1-300-automated-tests-revisited-building-with-ai/",
+      "title": "From 0 to 1,300 Automated Tests, Revisited: Building With AI",
+      "description": "Back in 2021, I wrote about how I went from zero to over 1,300 automated tests at a pre-launch startup. To recap, I had joined a project as a part-time backend…",
+      "date": "2026-12-14",
+      "topics": [
+        "testing",
+        "ai-coding"
+      ],
+      "description_html": "<p>Back in 2021, I wrote about <a href=\"https://dev-tester.com/how-to-go-from-0-to-1-300-automated-tests/\">how I went from zero to over 1,300 automated tests</a> at a pre-launch startup. To recap, I had joined a project as a part-time backend engine…</p>",
+      "_words": "the i of a and was about app backend engineer freelancers from had how in over project to 1 2021 300 alpha as at automated back brittle built documentation head his instead joined knowledge last launch left lived most none on one out part pre recap some startup tests that there things time took unstable version way web went which worked written wrote zero",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://dev-tester.com/only-39-of-developers-always-check-their-ai-generated-code/",
+      "title": "Only 39% of Developers Always Check Their AI-Generated Code",
+      "description": "It's crazy to think how fast the world of software development and testing has changed with AI thrown into our daily workflow. Just a year ago, the number of…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>It's crazy to think how fast the world of software development and testing has changed with AI thrown into our daily workflow. Just a year ago, the number of develope…</p>",
+      "_words": "the a ai has of to code i number since that with according ago always amount and at be before but careful changed check committing completely crazy daily decline developers development down expected fast further generated gon gone had helped how into its itself just more myself on or our recent reviewer said same software survey tend testing than their then they think thrown time was who workflow world wrote year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://dev-tester.com/did-your-ai-agent-skip-or-delete-tests-to-pass-ci/",
+      "title": "Did Your AI Agent Skip or Delete Tests to Pass CI?",
+      "description": "With more organizations using AI to generate code for their applications, we're seeing more pull requests opened on our codebase every single day. If you're a…",
+      "date": "2026-11-30",
+      "topics": [
+        "ai-coding",
+        "pull-requests",
+        "ai-agents"
+      ],
+      "description_html": "<p>With more organizations using AI to generate code for their applications, we're seeing more pull requests opened on our codebase every single day. If you're a develop…</p>",
+      "_words": "a pull requests these ai an and in more the 32 added agent applications arent as changes code codebase coding coming day deleted developer either every example felt files finished for generate handful have i if increase just likely maybe modified new of off on one opened or organizations our request seeing session single spawned tester that their through times tiny to using we wed were where with youre youve",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

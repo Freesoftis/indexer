@@ -1,0 +1,58 @@
+{
+  "url": "https://parisera.ro/rss/",
+  "posts": [
+    {
+      "link": "https://parisera.ro/ai-on-rs-in-strawberry/",
+      "title": "The r's in strawberry",
+      "description": "AI agents will take your skills, or lack of, and x100 them. False. Not so hard news for the blissfully ignorant, but devastating for the unaware profesional. Agentic…",
+      "date": "2026-12-05",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<blockquote>AI agents will take your skills, or lack of, and x100 them.</blockquote><p>False. Not so hard news for the blissfully ignorant, but devastating for the unaware profesional. </p><p>Agentic c…</p>",
+      "_words": "and is the a of for in it this to 10 20 agentic agents ai alignment all as better between blissfully but by chasing coders coding commits definition devastating everyone false find hallucinate hard ignorant its lack later matter mean mitigate models news not or out profesional professionals prompts regression same see skills so somewhere strategy take that them thousands timing true truth try unaware vibe will x100 your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://parisera.ro/a-daccess-model-for-hedera-dapps/",
+      "title": "A dAccess model for Hedera dApps",
+      "description": "In this article we will discuss and design a ledger-backed authentication model for interacting with Hedera dApps. We will be using HashPack , the Hedera community…",
+      "date": "2023-04-21",
+      "topics": [
+        "security",
+        "authentication",
+        "aws"
+      ],
+      "description_html": "<p>In this article we will discuss and design a ledger-backed authentication model for interacting with Hedera dApps. We will be <a href=\"https://www.hashpack.app/?ref=parisera.ro\">using HashPack</a>, the Hedera community wal…</p>",
+      "_words": "a to will authentication be dapps for hedera in of the this we amazons and any article as aws backed bundle business client community concrete constructs context d design details discuss expression hashpack higher implementation interacting javascript jsx language ledger leveraged likely logic mean model most on order prompts run semantics sign some sort speed such up uses using wallet website with word written",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://parisera.ro/rest-is-bad-for-dialogue-a-critique-on-conversation-apis/",
+      "title": "REST is bad for dialogue. A critique on conversation APIs",
+      "description": "TL;DR What’s ugly with modern conversation API design such as Google’s DialogFlow or Amazon’s Alexa. The REST web-transport paradigm is not only not suitable for…",
+      "date": "2020-09-12",
+      "topics": [
+        "chatbots",
+        "llms"
+      ],
+      "description_html": "<p><strong>TL;DR</strong> What’s ugly with modern conversation API design such as Google’s DialogFlow or Amazon’s Alexa. The REST web-transport paradigm is not only not suitable for deve…</p>",
+      "_words": "a in is not only 1 agent alexa also amazons api as assistant by chatbot chatbots code conversation core design developer developing dialogflow dialogue discussed dr enoug experience fact far for from github good googles hard im implementations it its let material me modern my no of or paradigm possible production professional prohibiting rest saying solution start such suitable that the this tl to totals transport ugly up was way web whats with writing year yet",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    }
+  ]
+}

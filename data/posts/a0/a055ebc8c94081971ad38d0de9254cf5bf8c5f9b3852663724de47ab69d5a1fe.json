@@ -1,0 +1,62 @@
+{
+  "url": "https://virtuallyfun.com/feed/",
+  "posts": [
+    {
+      "link": "https://virtuallyfun.com/2026/12/17/solaris-7-8-9-and-10-on-qemu-with-64-bit-ultrasparc-sun-ultra-5/",
+      "title": "Solaris 7, 8, 9 and 10 on QEMU with 64-bit UltraSPARC (Sun Ultra 5)",
+      "description": "(This is a guest post by Tenox) Solaris on QEMU is nothing new, as long as it is 32-bit. The SPARCstation 5 (sun4m) has run it for years, and recently I did SunOS…",
+      "date": "2026-12-17",
+      "topics": [
+        "virtualization",
+        "cpu-architectures"
+      ],
+      "description_html": " <p><em>(This is a guest post by Tenox)</em></p> <p>Solaris on QEMU is nothing new, as long as it is 32-bit. The SPARCstation 5 (sun4m) has run it for years, and recently I did <a href=\"https://virtuallyfun.com/2026/11/18/sunos-4-1-4-on-qemu-w-hi-res-graphics-and-apps/\">SunOS 4.1…</a></p>",
+      "_words": "and it on the 5 bit is solaris 4 64 a an as by has i qemu ultra with 1 10 32 7 8 9 added also are boot but christian did early emulated few fixes for graphics guest hans hi in kernel long machine more netbsd new nothing now openbios openbsd panicked post ran recently res run sparcstation sun sun4m sun4u sunos sørensen tenox tha this ultrasparc until winther years",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://virtuallyfun.com/2026/12/15/hp-ux-9-10-on-qemu-emulated-hp-9000-370-68k-w-apps/",
+      "title": "HP-UX 9.10 on QEMU emulated HP 9000/370 68k w/Apps!",
+      "description": "(This is a guest post by Tenox) HP-UX on PA-RISC runs great in QEMU, I covered 9.x and 10.20 recently. But HP-UX also ran on Motorola 68k, on the HP 9000 Series 300…",
+      "date": "2026-12-15",
+      "topics": [
+        "virtualization",
+        "hardware-troubleshooting",
+        "pc-hardware"
+      ],
+      "description_html": " <p><em>(This is a guest post by Tenox)</em></p> <p>HP-UX on PA-RISC runs great in QEMU, I covered <a href=\"https://virtuallyfun.com/2026/11/13/hp-ux-9-x-and-10-20-on-qemu-w-apps/\">9.x and 10.20</a> recently. But HP-UX also ran on Motorola 68k, on the HP 9000 Series 300 a…</p>",
+      "_words": "on and hp the 0 300 9000 a also from in is it now qemu ran runs ux 10 20 228 229 3xx 400 68k 9 archive as bug bus but by came covered dio discord disk driver error for fork great guest have hp9k hp9k3xx i installed its later legacy lemu mame mames motorola my ones only or org our pa pawlick3r ported post posted pre recently risc series systems tenox this until versions was x",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://virtuallyfun.com/2026/12/14/a-ux-3-1-1-on-qemu-in-portrait-and-high-resolution/",
+      "title": "A/UX 3.1.1 on QEMU in Portrait and High Resolution!",
+      "description": "(This is a guest post by Tenox) A/UX on QEMU’s Quadra 800 is not news. Neozeed ran it back in 2021 , thanks to Laurent Vivier’s and Mark Cave-Ayland’s Quadra 800…",
+      "date": "2026-12-14",
+      "topics": [
+        "virtualization",
+        "screen-resolution"
+      ],
+      "description_html": " <p><em>(This is a guest post by Tenox)</em></p> <p>A/UX on QEMU’s Quadra 800 is not news. <a href=\"https://virtuallyfun.com/2021/09/02/qemus-macintosh-quadra-in-alpha-usability-runs-a-ux/\">Neozeed ran it back in 2021</a>, thanks to Laurent Vivier’s and Mark Cave-Ayland’s Quadra 800 work,…</p>",
+      "_words": "a 800 display is portrait quadra the and apple i in it now on qemu this to ux with 0 1 1152 2021 21 256 3 480 600 640 700 870 an at aylands back by cave colors emulates for fork guest had have however laurent legacy lemu mark my neozeed news not of or photo post qemus ran saw screen stuck systems tall tenox thanks then uprig upstream viviers was which work",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "19": 1
+      }
+    }
+  ]
+}

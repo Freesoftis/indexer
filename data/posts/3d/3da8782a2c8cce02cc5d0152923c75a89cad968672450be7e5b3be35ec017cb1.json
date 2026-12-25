@@ -1,0 +1,55 @@
+{
+  "url": "https://perrotta.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://perrotta.dev/2026/12/socks/",
+      "title": "Socks",
+      "description": "♠ Not these SOCKS . Even in 35°C of Rio de Janeiro one…",
+      "date": "2026-12-17",
+      "topics": [
+        "shoes"
+      ],
+      "description_html": "<p>♠ Not these <a href=\"https://en.wikipedia.org/wiki/SOCKS\">SOCKS</a>.</p> <p>Even in 35°C of Rio de Janeiro one mus…</p>",
+      "_words": "socks 35 bite c de email even in indoors janeiro mosquitoes must not of one otherwise relentlessly reply rio serenity still the these use via will you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://perrotta.dev/2026/12/prompt.md-a-per-repo-prompt-queue-for-llm-sessions/",
+      "title": "PROMPT.md: a per-repo prompt queue for LLM sessions",
+      "description": "♠ Problem statement : where do we park prompts and ideas for future LLM sessions, before they are forgotten? My answer: a PROMPT.md at the root of the repo. One file…",
+      "date": "2026-12-13",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>♠ <strong>Problem statement</strong>: where do we park prompts and ideas for future LLM sessions, before they are forgotten?</p> <p>My answer: a <code>PROMPT.md</code> at the root of the repo. One file p…</p>",
+      "_words": "the to a version and of one prompts repo 01a26bd8 2822 71f9 8eb8 agent an answer app are at be before bumped bumping do ever every feature file for forgotten future git hand holding id ideas later lets like llm major md minor my new no now park per pi plain problem prompt pushing questions queue real required right root session sessions start statement structure text they todos upon we were where without",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://perrotta.dev/2026/11/postgresql-from-18-to-19-on-alpine-linux/",
+      "title": "postgresql: from 18 to 19 on alpine linux",
+      "description": "♠ Human voice : does it even make sense to keep posting here? Everything is Gen AI now. I didn’t have to bother to manually fix this DB upgrade. I just pointed out…",
+      "date": "2026-11-30",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p>♠ <strong>Human voice</strong>: does it even make sense to keep posting here? Everything is Gen AI now. I didn’t have to bother to manually fix this DB upgrade. I just pointed out <code>pi</code>…</p>",
+      "_words": "to i 18 postgresql postgresql19 side the 19 2 6 a active add ai alpine alpines and apk as beloved bother by cluster contrib db didnt do does even everything fix from gen gpt have here how human installed is it just keep left linux make manually miniflux move my now out packages pg pi pointed posting previously problem replacing root running sense shell sol statement this upgrade v version versioned voice vps we with without",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

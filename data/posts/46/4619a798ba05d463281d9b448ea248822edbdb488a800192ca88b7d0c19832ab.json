@@ -1,0 +1,52 @@
+{
+  "url": "https://www.arnorehn.de/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-once-run-it-everywhere/",
+      "title": "CosmoQt: Compile a GUI app once, run it everywhere",
+      "description": "tl;dr Made a Cosmopolitan build of Qt with SDL as a backend for actually portable GUI apps on Linux and Windows. Source: https://gitlab.com/pumphaus/cosmoqt Slate…",
+      "date": "2026-12-12",
+      "topics": [
+        "gui"
+      ],
+      "description_html": " <h2>tl;dr</h2> <p>Made a Cosmopolitan build of Qt with SDL as a backend for actually portable GUI apps on Linux and Windows.<br>Source: <a href=\"https://gitlab.com/pumphaus/cosmoqt\">https://gitlab.com/pumphaus/cosmoqt</a><br><a href=\"https://github.com/mitchcurtis/slate\">Slate</a> examp…</p>",
+      "_words": "cosmopolitan on was 0 a and for i qt saw that the to 2025 actually adam already always ape apes apps as at backend been binary build bundled but by com cool cosmoqt cristian demo dr example getting gitlab gui here his hn https intrigued it ive linux long made of only portable present pretty pumphaus qpa qtcs released restricted run sdl slate source still tl today v5 version vnc windows with work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.arnorehn.de/blog/2026/02/09/qfuture-c-coroutines/",
+      "title": "QFuture ❤️ C++ coroutines",
+      "description": "Ever since C++20 introduced coroutine support, I was wondering how this could integrate with Qt. Apparently I wasn’t the only one: before long, QCoro popped up. A…",
+      "date": "2026-02-09",
+      "topics": [],
+      "description_html": " <p>Ever since C++20 introduced coroutine support, I was wondering how this could integrate with Qt. Apparently I wasn’t the only one: before long, <a href=\"https://qcoro.dev/\">QCoro</a> popped up. A rea…</p>",
+      "_words": "a and i it one qt support the types with wondering 20 apparently at be before being but c++ certainly compatible cool coroutine coroutines could doesnt ever existing future gargantuan how in instead integrate introduced introduces its just kept library lightweight long made me mechanisms more no only own popped project promise qcoro qfuture qpromise really recent since then this to up use was wasnt why work would wrapper",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.arnorehn.de/blog/2023/10/31/qtgamepad-ported-to-qt-6/",
+      "title": "QtGamepad ported to Qt 6",
+      "description": "For a project of mine I need gamepad support. In the past, I’ve happily used QtGamepad, but that has not been ported to Qt 6. It’s not dead, but Andy (QtGamepad’s…",
+      "date": "2023-10-31",
+      "topics": [],
+      "description_html": " <p>For a <a href=\"https://gitlab.com/pumphaus/coptercontrol\">project of mine</a> I need gamepad support. In the past, I’ve happily used QtGamepad, but that has not been ported to Qt 6. It’s not dead, but Andy (QtGamepad’s mai…</p>",
+      "_words": "a to it ive not qtgamepad the 6 and but for i its need of ported qt so whole andy architecting be been breeze code dead do gamepad github happily has however in is lot made maintainer mine myself namin no now official past pro2cmake project pushed py qtgamepadlegacy qtgamepads qts re release released renamed should some support that there thing used wants whenever",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "19": 1
+      }
+    }
+  ]
+}

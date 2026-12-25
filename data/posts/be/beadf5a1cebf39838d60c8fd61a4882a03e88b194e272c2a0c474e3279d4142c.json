@@ -1,0 +1,60 @@
+{
+  "url": "https://sagarsoni.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://sagarsoni.dev/collegeadviser",
+      "title": "Chapter in Life: CollegeAdviser",
+      "description": "Why I started CollegeAdviser For a long time, I believed something without questioning it. I believed that everyone knows what they want to become in life. Doctor.…",
+      "date": "2026-01-26",
+      "topics": [
+        "universities",
+        "careers"
+      ],
+      "description_html": "<h2>Why I started CollegeAdviser</h2> <p>For a long time, I believed something without questioning it. I believed that everyone knows what they want to become in life. Doctor. En…</p>",
+      "_words": "i the to believed class everyone in it life time well 10 a about all around become big board ca came careers collegeadviser did doctor engineer event exams fairly felt for from had head idea ideas if is knows lawyer linear long me move my never next obvious others people pre questioning score some something started stopped study surely talked that these they think those too until want were what where why without",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://sagarsoni.dev/why-i-chose-bca-over-btech",
+      "title": "Why I chose BCA over BTech",
+      "description": "Since my childhood, I have been interested in tech — not just computers, but also solving the problems of everyone around me. I always dreamt of becoming a software…",
+      "date": "2026-01-09",
+      "topics": [
+        "engineering-careers"
+      ],
+      "description_html": "<p>Since my childhood, I have been interested in tech — not just computers, but also solving the problems of everyone around me. I always dreamt of becoming a software e…</p>",
+      "_words": "the i of a in my was always at becoming but engineer for me 10 4 6pm 9pm all also an and around became been building career childhood class computers dad day default designing dreamt every everyone fa five focus from have interested just microsoft next not path problems school session since slowly software solving strict studies tech to top topper until up us version very wasnt windows with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://sagarsoni.dev/creating-your-first-aws-ec2-instance",
+      "title": "Creating your first AWS EC2 Instance",
+      "description": "EC2 is an Infrastructure as a Service (IaaS) offering from AWS that provides compute capacity in the AWS cloud. Think of it like renting a virtual computer on the…",
+      "date": "2020-11-20",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>EC2 is an Infrastructure as a Service (IaaS) offering from AWS that provides compute capacity in the AWS cloud. Think of it like renting a virtual computer on the Int…</p>",
+      "_words": "the a aws ec2 of to you an create from get instance is up account and apps as capacity choose cloud compute computer for free here iaas in infrastructure internet it like limited login menu method new offering on one or our payment product products provides put region renting right run service setting sign some started such that think top trial verify virtual want when where year your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

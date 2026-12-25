@@ -1,0 +1,60 @@
+{
+  "url": "https://thenexusofprivacy.net/rss/",
+  "posts": [
+    {
+      "link": "https://thenexusofprivacy.net/ndaa-2026-privacy-civil-liberties/",
+      "title": "Take action now: 4 ways to tell Congress to protect privacy and civil liberties in this week's votes",
+      "description": "Updated, December 11 \"The next Congress will be very different ... but this year's Congress isn't done yet. While leadership battles in both parties and the need to…",
+      "date": "2026-12-05",
+      "topics": [
+        "national-security"
+      ],
+      "description_html": "<p><em>Updated, December 11</em></p><blockquote>\"The next Congress will be very different ... but this year's Congress isn't done yet. While leadership battles in both parties and the need to pa…</blockquote>",
+      "_words": "a and are congress to 11 december of the 9 acronym also attention avoid baaja back battles be bills both bunch but continuing corca different done fisa for getting government important in is isnt its justice kosa leaders leadership more most ndaa need next november on parties pass preparing privacy related resolution senate shutdown soup surveillance tech there this time updated very while will years yet",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://thenexusofprivacy.net/giving-tuesday-2026/",
+      "title": "Ten organizations to support on #GivingTuesday 2026",
+      "description": "Giving Tuesday is a non-profit whose supporters include the Bill and Melinda Gates Foundation, Amazon's aws non-profits, Google.org ... so unsurprisingly, a lot of…",
+      "date": "2026-12-01",
+      "topics": [
+        "nonprofits",
+        "fundraising"
+      ],
+      "description_html": "<p>Giving Tuesday is a non-profit whose supporters include the Bill and Melinda Gates Foundation, Amazon's aws non-profits, Google.org ... so unsurprisingly, a lot of th…</p>",
+      "_words": "non a profits the are for giving is lot of so 3 501 amazons and aws bang big bill buck budgets but c challenging foundation funding gates gets goes google grassroots have here huge i impact include incredibly indeed mainstream many melinda money more offer often on org organizations profit raised shoestring situation smaller support supporters ten that them to tuesday unsurprisingly who whose your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://thenexusofprivacy.net/congress-is-back-acronym-soup/",
+      "title": "Congress is back and it's time for acronym soup: FISA, CORCA, BAAJA, KOSA, NDAA and more (UPDATED)",
+      "description": "Originally published November 9. Last updated December 5. The next Congress will be very different ... but this year's Congress isn't done yet. While leadership…",
+      "date": "2026-11-09",
+      "topics": [
+        "national-security",
+        "legislation",
+        "us-congress"
+      ],
+      "description_html": "<p><em>Originally published November 9. Last updated December 5.</em></p><p>The next Congress will be very different ... but this year's Congress isn't done yet. While leadership battle…</p>",
+      "_words": "a to of and are bills congress december the there this very 11 5 9 also arent at attention avoid battles be both bunch but challenging continuing days different done for getting government important in isnt its justice last leadership left legislating lot most need next november on originally pa parties pass point privacy published related resolution shutdown so surveillance tech updated while will years yet",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

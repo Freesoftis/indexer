@@ -1,0 +1,47 @@
+{
+  "url": "https://softsolder.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://softsolder.com/2026/12/18/micro-mark-cutoff-saw-screw-length-setting/",
+      "title": "Micro-Mark Cutoff Saw: Screw Length Setting",
+      "description": "The fixed jaw is,…",
+      "date": "2026-12-18",
+      "topics": [
+        "diy-fabrication"
+      ],
+      "description_html": "The fixed jaw is, u…",
+      "_words": "fixed hollow is its jaw on the underside unsurprisingly",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://softsolder.com/2026/12/17/glow-in-the-dark-snowflakes/",
+      "title": "Glow-In-The-Dark Snowflakes",
+      "description": "If…",
+      "date": "2026-12-17",
+      "topics": [
+        "snow"
+      ],
+      "description_html": "If Chernoby…",
+      "_words": "chernobyl enough for if wasnt you",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://softsolder.com/2026/12/16/hw-1-5-v-aa-lithium-first-charge/",
+      "title": "HW 1.5 V AA Lithium: First Charge",
+      "description": "Maybe they'll…",
+      "date": "2026-12-16",
+      "topics": [
+        "batteries"
+      ],
+      "description_html": "Maybe they'll i…",
+      "_words": "age charges improve maybe more theyll with",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

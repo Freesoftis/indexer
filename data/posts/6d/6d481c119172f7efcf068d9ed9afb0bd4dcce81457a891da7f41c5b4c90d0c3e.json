@@ -1,0 +1,60 @@
+{
+  "url": "https://pehar.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://pehar.dev/blog/the-calligraphy-of-code/",
+      "title": "The Calligraphy of Code",
+      "description": "Something I find interesting about Prince Myshkin in Dostoevsky’s The Idiot is how good he is at handwriting. When he demonstrates his calligraphy to General…",
+      "date": "2026-12-13",
+      "topics": [
+        "art"
+      ],
+      "description_html": "<p>Something I find interesting about Prince Myshkin in Dostoevsky’s <em>The Idiot</em> is how good he is at handwriting. When he demonstrates his calligraphy to General Epanchin…</p>",
+      "_words": "the is general handwriting he his how in to at calligraphy dostoevskys idiot myshkin prince about an artist beautiful beauty but call conversation could demonstrates earn enough epanchin even find from good him history i impressed interesting interests it me money more much of point quickly shows something that turns what when with yepanchin",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "9": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://pehar.dev/blog/not-every-question-has-a-yes-or-no/",
+      "title": "Not Every Question Has a Yes or No",
+      "description": "Software engineers are good at arguing about the right way to build things. Lately the argument is about AI: should agents write, test, and deploy our code, or…",
+      "date": "2026-11-23",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "<p>Software engineers are good at arguing about the right way to build things. Lately the argument is about AI: should agents write, test, and deploy our code, or should…</p>",
+      "_words": "the and it to a about are at calls one other right should software we with agents ai an answer arguing argument as be blue build button camp can code debate deploy developers disagreements dont engineers frame good helps human if imagine in is kind know lately like looking must or others our process questions red some start stay tend test that things two way which work write wrong you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://pehar.dev/blog/packing-the-infinite-truck/",
+      "title": "Packing the infinite truck",
+      "description": "Imagine that everything needed for a move must travel in one truck. Capacity and correction # It is an ordinary truck, and it can return if something is forgotten.…",
+      "date": "2026-07-04",
+      "topics": [
+        "trucks",
+        "transportation",
+        "travel"
+      ],
+      "description_html": "<p>Imagine that everything needed for a move must travel in one truck.</p> <h2>Capacity and correction <a href=\"https://pehar.dev/blog/packing-the-infinite-truck/#capacity-and-correction\">#</a></h2> <p>It is an ordinary truck, and it can return if something is forgotten.</p> <p>Be…</p>",
+      "_words": "a can is the it not return truck and be does forgotten more second that to trip ability an another arrive because box but capacity corrected correction cost disaster driving everything for free fuel has if imagine in make mistake move must need needed of one or ordinary packing perfect punishment regular simply something still stretch time travel useful",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "17": 1
+      }
+    }
+  ]
+}

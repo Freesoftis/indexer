@@ -1,0 +1,60 @@
+{
+  "url": "https://digitalnigel.com/wordpress/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://digitalnigel.com/wordpress/?p=3707",
+      "title": "Stratum 1 NTP Rubidium Holdover",
+      "description": "I’ve posted a number of times about building NTP Stratum 1 systems based on GPS receivers outputting PPS signals. Sometimes, however, GPS signals aren’t always…",
+      "date": "2026-06-20",
+      "topics": [
+        "time-sync",
+        "gps",
+        "clocks"
+      ],
+      "description_html": " <p>I’ve posted a <a href=\"https://digitalnigel.com/wordpress/?p=3003\">number</a> of <a href=\"https://digitalnigel.com/wordpress/?p=3413\">times</a> about <a href=\"https://digitalnigel.com/wordpress/?p=3639\">building</a> NTP Stratum 1 systems based on GPS receivers outputting PPS signals.</p> <p>Sometimes, however, GPS signals aren’t always reliab…</p>",
+      "_words": "a to gps signals an based holdover ive on the when with would 1 about access always and antenna arent atmega328 available been board build building but carry created custom dont drop external handle have high however i if ntp number of out outputting over posted pps precision receivers reliable rubidium so sometimes standard started stratum sync system systems that timebase times timing wanting you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://digitalnigel.com/wordpress/?p=3699",
+      "title": "FCIX Coins",
+      "description": "Back in 2018, a group of friends and I with the bad habit of letting hobbies grow beyond any reasonable measure, founded an internet exchange in the datacenter where…",
+      "date": "2026-04-22",
+      "topics": [],
+      "description_html": " <p>Back in 2018, a group of friends and I with the bad habit of letting hobbies grow beyond any reasonable measure, founded an internet exchange in the datacenter where…</p>",
+      "_words": "the of a in and any as beyond founded group had mesh racks was we with 2018 actual all an back bad but cables datacenter eachothers ethernet exchange exponentially fcix friends full gear grew grow growing grown habit hardwar has hobbies i internet ix just kenneths letting life measure on or originally reasonable reasonableness run sanity sense since started switch then to ultimately vlan where",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://digitalnigel.com/wordpress/?p=3690",
+      "title": "Stained Glass",
+      "description": "I recently felt the urge to try my hand at some stained glass work. I remember my mom doing it when I was a kid, and recall having pieces on display in the windows…",
+      "date": "2025-12-23",
+      "topics": [
+        "liquid-glass",
+        "crafts"
+      ],
+      "description_html": " <p>I recently felt the urge to try my hand at some stained glass work. I remember my mom doing it when I was a kid, and recall having pieces on display in the windows in…</p>",
+      "_words": "and glass i some the my a all at in it of patterns remember store to beautiful came colors cutting definitely display doing electronics feel felt fortunately going grabbed grinding hand having home kid like looking mom nearby on our particularly pieces recall recently seems small so sold stained supplies supply theres try up urge varied was when windows with work",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

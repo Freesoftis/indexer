@@ -1,0 +1,61 @@
+{
+  "url": "https://militaryfamilies.com/feed/",
+  "posts": [
+    {
+      "link": "https://militaryfamilies.com/entertainment/band-of-brothers-legacy-and-the-stories-we-pass-on/",
+      "title": "‘Band of Brothers: Legacy’ and the stories we pass on",
+      "description": "“Mom, I’m never gonna be able to serve in the military like Dad,” my then 9-year-old lamented. “Why do you say that buddy?” “Because I have red hair. I’m easy to…",
+      "date": "2026-12-19",
+      "topics": [
+        "bands",
+        "military",
+        "siblings"
+      ],
+      "description_html": "<p>“Mom, I’m never gonna be able to serve in the military like Dad,” my then 9-year-old lamented.</p> <p>“Why do you say that buddy?”</p> <p>“Because I have red hair. I’m easy to spot…</p>",
+      "_words": "the of to easy hair i im in military my old red serve then was 101st 506th 9 able airborne band be because brothers buddy company convincing dad day decided division do dont enough gonna have hbo he him husband infantry lamented let like men miniseries mom never no one otherwise parachute parts people regiment say ser spot stories that there they think told watch which why with year you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://militaryfamilies.com/military-health/the-life-changing-gift-of-living-organ-donation/",
+      "title": "The life-changing gift of living organ donation",
+      "description": "While 1 in 7 Americans suffer from chronic kidney disease, veterans represent a 34% higher likelihood for the disease. Diabetes and high blood pressure are the two…",
+      "date": "2026-12-18",
+      "topics": [
+        "illness"
+      ],
+      "description_html": "<p>While <a href=\"https://www.kidneyfund.org/get-assistance/veterans-and-kidney-disease\">1 in 7</a> Americans suffer from chronic kidney disease, veterans represent a <a href=\"https://www.va.gov/HEALTHPARTNERSHIPS/updates/impact/Support_for_Veterans_with_kidney_disease.asp\">34% higher likelihood</a> for the disease. Diabetes and high blood pressure are the two le…</p>",
+      "_words": "the disease a and for kidney at higher in is of veterans 1 34 7 americans are as bleak blood both causes chronic deceased diabetes diagnosed dialysis discomfort donor endure from general high intense leading likelihood many multiple occur once outcome patients percentages population pressure progresses putting represent ri so suffer than them time times two wait week while years",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://militaryfamilies.com/military-travel/6-travel-tips-for-a-happy-holiday/",
+      "title": "6 travel tips for a happy holiday",
+      "description": "When does your holiday actually start? For years, if you asked my kids their favorite part of any trip , whether it was a family visit or exploring another country,…",
+      "date": "2026-12-17",
+      "topics": [
+        "travel",
+        "holidays"
+      ],
+      "description_html": "<p>When does your holiday actually start? For years, if you asked my kids their favorite part of any <a href=\"https://militaryfamilies.com/military-life/traveling-with-young-kids/\">trip</a>, whether it was a family visit or exploring another country, th…</p>",
+      "_words": "or they whether and are flying holiday it loved of the trip was you a actually always another any asked at be can carrying chaotic country course does driving exploring family favorite for here if kids landing layovers luggage make more my nothing on our packing part plane planning say short some start takeoff than their there times travel visit wed werent when worrying would years your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.meiermovies.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.meiermovies.com/2026/08/25/worst-movie-credits/",
+      "title": "Worst movie credits?",
+      "description": "In May 2025, I wrote about weird movie credits , specifically two of the oddest closing-credit sequences in film history: Harry Nilsson singing the credits at the…",
+      "date": "2026-12-08",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p><a href=\"https://www.meiermovies.com/wp-content/uploads/2026/08/Double-Down-end-credits.jpg\"></a>In May 2025, I wrote about <a href=\"https://www.meiermovies.com/2025/05/13/strangest-closing-credits-ever/\">weird movie credits</a>, specifically two of the oddest closing-credit sequences in film history: Harry Nilsson singing the credits at the end…</p>",
+      "_words": "the credits of a about end in to 1966 1968 1981 2025 an and ape at bad beat bo but by car closing credit derek during except fate feature few film first for getting groped half hands harry history i its lack little man manos may minutes movie moving naked nilsson oddest openers or orangutan sequences set singing skidoo slow specifically tarzan thereof tough two weird what worst wrote",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.meiermovies.com/2026/12/06/the-best-and-worst-holiday-films/",
+      "title": "The best and worst holiday films",
+      "description": "It’s a Wonderful Life You didn’t request it. You don’t need it. But, as I do each year, I am subjecting you…",
+      "date": "2026-12-06",
+      "topics": [
+        "christmas",
+        "movies"
+      ],
+      "description_html": "<a href=\"https://www.meiermovies.com/wp-content/uploads/2018/12/its_a_wonderful_life.jpg\"></a><p><em>It’s a Wonderful Life</em></p> <p>You didn’t request it. You don’t need it. But, as I do each year, I am subjecting you t…</p>",
+      "_words": "the you and worst best for here i it of 12 a all am appeared as but christmas click dare didnt do dont each films first four go greatest holiday if its life meiermovies movies my need on post rankings request subjecting time to wonderful year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.meiermovies.com/2026/12/01/farewell-michael-caine/",
+      "title": "Farewell, Michael Caine",
+      "description": "Caine in Sleuth (1972) Michael Caine, one of the best and most prolific actors of his generation, has died at age 93. The six-time Oscar nominee and two-time winner…",
+      "date": "2026-12-01",
+      "topics": [
+        "michael-caine",
+        "movies",
+        "actors"
+      ],
+      "description_html": "<a href=\"https://www.meiermovies.com/wp-content/uploads/2026/12/Sleuth.png\"></a><p>Caine in <em>Sleuth</em> (1972)</p> <p>Michael Caine, one of the best and most prolific actors of his generation, has died at age 93.</p> <p>The six-time Oscar nominee and two-time winner a…</p>",
+      "_words": "and of the his caine films in most sleuth time to with 1972 200 93 a actors age alfie almost always any appeared as associated at be best breakthrough british but christopher cockney coming critics dialect died film generation has he host masterpieces mention michael mind more nolan nominee not one oscar other particularly performer prestige prolific six such than this top trademark two will winner wo",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

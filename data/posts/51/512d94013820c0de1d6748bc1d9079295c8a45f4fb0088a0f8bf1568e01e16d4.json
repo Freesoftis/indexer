@@ -1,0 +1,54 @@
+{
+  "url": "https://logicface.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://logicface.co.uk/let-rust-and-python-coexist-for-the-love-of-god/",
+      "title": "Let Rust and Python coexist for the love of God",
+      "description": "Following the people I follow and watching the YouTube videos I have watch means exposure to all the lukewarm takes that don’t need to be made. Thanks to tech’s need…",
+      "date": "2026-11-22",
+      "topics": [
+        "rust",
+        "python"
+      ],
+      "description_html": " <p>Following the people I follow and watching the YouTube videos I have watch means exposure to all the lukewarm takes that don’t need to be made.</p> <p>Thanks to tech’s need…</p>",
+      "_words": "the to and be is i its need python slow accessible all anyone becau because can code despite disadvantages dont efficiencies even everyone exposure follow following for hand have higher how it learning lukewarm made means memory more most notice of omg on other people performance regular rust safety should so speed takes techs thanks that thing type users using videos wanting watch watching which wont youtube",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://logicface.co.uk/stupid-units-by-delphitools-lets-you-measure-things-in-bananas/",
+      "title": "Stupid Units by delphitools lets you measure things in bananas",
+      "description": "Stupid Units by delphitools lets you measure things in bananas and another silly but…",
+      "date": "2026-11-19",
+      "topics": [
+        "measurement"
+      ],
+      "description_html": "<p>Stupid Units by delphitools lets you measure things in bananas and another silly but mo…</p>",
+      "_words": "things bananas by delphitools in lets measure on stupid the units you 3 4 a and another appeared based but comparable data file first logicface mb more mp3 of post silly size sizes",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://logicface.co.uk/janelle-wellons-on-her-aerospace-engineering-experiences/",
+      "title": "Janelle Wellons on her aerospace engineering experiences",
+      "description": "Janelle Wellons is a MIT graduate and currently works as a flight director in Tokyo. For Hackaday Europe 2026 , she shared her…",
+      "date": "2026-11-08",
+      "topics": [],
+      "description_html": "<a href=\"https://logicface.co.uk/janelle-wellons-on-her-aerospace-engineering-experiences/\"></a><br><br> <p>Janelle Wellons is a MIT graduate and currently works as a flight director in Tokyo. For <a href=\"https://hackaday.io/europe2026/\">Hackaday Europe 2026</a>, she shared her experie…</p>",
+      "_words": "and a aerospace engineering experiences for hackaday her janelle on the wellons 2026 about all appeared artemis as currently director europe first fixing flight graduate gravity ii in is issues its landings logicface mission mit moon not post selfies shared she space systems toilet tokyo via works zero",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    }
+  ]
+}

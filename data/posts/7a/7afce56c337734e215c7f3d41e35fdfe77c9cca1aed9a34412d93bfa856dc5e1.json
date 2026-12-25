@@ -1,0 +1,47 @@
+{
+  "url": "https://tech-couch.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://tech-couch.com/post/importing-vm-disk-files-into-incus-instances",
+      "title": "Importing VM disk files into incus instances",
+      "description": "From disk…",
+      "date": "2026-12-19",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": "From disk imag…",
+      "_words": "confidence disk from image instance to with",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tech-couch.com/post/advanced-linux-terminal-shortcuts",
+      "title": "Advanced linux terminal shortcuts",
+      "description": "Saving a few…",
+      "date": "2026-12-12",
+      "topics": [
+        "terminals"
+      ],
+      "description_html": "Saving a few se…",
+      "_words": "a day few hundreds of per saving seconds times",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tech-couch.com/post/git-history-strategies-for-developers-and-operators",
+      "title": "Git history strategies for developers and operators",
+      "description": "Same…",
+      "date": "2026-12-05",
+      "topics": [
+        "git"
+      ],
+      "description_html": "Same history…",
+      "_words": "different history requirements same",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

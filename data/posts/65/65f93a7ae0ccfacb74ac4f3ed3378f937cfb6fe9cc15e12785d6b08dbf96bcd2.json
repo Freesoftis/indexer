@@ -1,0 +1,61 @@
+{
+  "url": "https://lisdorf.com/feed/",
+  "posts": [
+    {
+      "link": "https://lisdorf.com/2026/12/14/agi-is-based-on-the-wrong-assumption-that-there-is-a-general-intelligence/",
+      "title": "AGI is based on the wrong assumption that there is a general intelligence",
+      "description": "The idea underlying Artificial General Inteligence is that there is a thing like General Intelligence. It it is literally the G in AGI. But when we look at human…",
+      "date": "2026-12-14",
+      "topics": [
+        "intelligence",
+        "agi"
+      ],
+      "description_html": " <p>The idea underlying Artificial General Inteligence is that there is a thing like General Intelligence. It it is literally the G in AGI. But when we look at human inte…</p>",
+      "_words": "the intelligence is general a human in it neurological of specific to with agi and appearance artificial at but called do does domain evidence example existence existing fact functions g good has how humans idea inteligence like literally look more not point rather reappropriate start structure that there thing toward underlying we when",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://lisdorf.com/2026/12/12/there-is-no-human-like-agi/",
+      "title": "There is no “human like” AGI",
+      "description": "Artificial General Intelligence is commonly understood as humanlike intelligence implemented in a machine (hence the artificial part). In an interview , Demis…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai"
+      ],
+      "description_html": " <p>Artificial General Intelligence is commonly understood as humanlike intelligence implemented in a machine (hence the artificial part). In an <a href=\"https://officechai.com/ai/a-test-of-agi-could-be-if-a-system-trained-till-1911-data-could-discover-general-relativity-google-deepmind-ceo-demis-hassabis/\">interview</a>, Demis Hassabis…</p>",
+      "_words": "artificial cognitive general intelligence the a and capabilities have in is of that we about according agi all an are as at behavioral called commonly deepmind demis economists expectation f google hassabis hence humanlike humans if implemented interview look machine out part people psychologists specifically take these thinking to understood what would",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://lisdorf.com/2026/12/06/agi-is-not-a-scientific-hypothesis/",
+      "title": "AGI is not a Scientific Hypothesis",
+      "description": "The possibility of Artificial General Intelligence is a hypothesis. If we were to ever get it, and many think it is just around the corner, we would have to have…",
+      "date": "2026-12-06",
+      "topics": [
+        "ai",
+        "agi"
+      ],
+      "description_html": " <p>The possibility of Artificial General Intelligence is a hypothesis. If we were to ever get it, and many think it is just around the corner, we would have to have some…</p>",
+      "_words": "it to is a if not that the be can does have hypothesis just observations of scientific we would according agreed and around artificial claim corner discovery ever exist false general get identify intelligence intersubjectively karl logic made many mean means no only poppers possibility say show some such testable think upon way were which",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "19": 1
+      }
+    }
+  ]
+}

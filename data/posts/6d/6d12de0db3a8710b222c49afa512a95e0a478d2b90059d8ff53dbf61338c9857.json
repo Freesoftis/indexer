@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ancientrails.com/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://www.ancientrails.com/?p=64293",
+      "title": "Christmassy",
+      "description": "Santa Claus goes to work. Christmas Eve. If the weather delivers what it promises, we’ll have a white Christmas.…",
+      "date": "2026-12-19",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "Santa Claus goes to work. Christmas Eve. If the weather delivers what it promises, we’ll have a white Christmas. Thoug…",
+      "_words": "christmas i it a eve have if memories santa the bring by capitalisms childhood christmassy claus continue delivers desire goes guy hanukah im might mythology not now of ponder promises reading reinforced sweet that though tingle to want weather well were what white will work",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.ancientrails.com/?p=64291",
+      "title": "Visits and Swearing In",
+      "description": "Ruth and Gabe came up Saturday night. First time I’ve seen Gabe in a while. They’re both on Winter break.…",
+      "date": "2026-12-14",
+      "topics": [
+        "live-shows"
+      ],
+      "description_html": "Ruth and Gabe came up Saturday night. First time I’ve seen Gabe in a while. They’re both on Winter break. Gab…",
+      "_words": "and first gabe ruth in of semester up 18 20 a all at both break came come continue finished for good grateful has her his im ive junior me night on reading regis saturday see seen swearing that the they theyre time to us visits want while winter year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.ancientrails.com/?p=64287",
+      "title": "Special",
+      "description": "The month wears on, as it does; Hannukah recedes. The Winter Solstice and Yule come forward, as does Christmas.…",
+      "date": "2026-12-12",
+      "topics": [
+        "hanukkah",
+        "christmas"
+      ],
+      "description_html": "The month wears on, as it does; Hannukah recedes. The Winter Solstice and Yule come forward, as does Christmas. This…",
+      "_words": "the of and as does in a all between christmas come continue deep depictions familiar feasting fire forward hannukah heart high holiseason i id if is it journey longest many mind month night nostalgia on reading recedes revel santa so solstice songs special this time wears werent winter yule",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

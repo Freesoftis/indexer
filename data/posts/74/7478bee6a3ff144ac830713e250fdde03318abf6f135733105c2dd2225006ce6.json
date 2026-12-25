@@ -1,0 +1,56 @@
+{
+  "url": "https://www.theguardian.com/us/environment/rss",
+  "posts": [
+    {
+      "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+      "description": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent…",
+      "date": "2026-12-19",
+      "topics": [
+        "trees"
+      ],
+      "description_html": "<p>Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increa…</p>",
+      "_words": "of the they and news or tasmanian years 000 2 about ago allen an app as billy breaking but care daily dead dr email even fell free from get growing growth have held hundreds huon increase its kathryn king knew logical long lying our out pines podcast rainfall recent reconstruct revealing rings scientists secrets she some still summer temperatures there theyre thousands through to tramped trees unprecedented used were where wilderness",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "description": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding…",
+      "date": "2026-12-19",
+      "topics": [
+        "el-nino",
+        "floods"
+      ],
+      "description_html": "<p>Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay</p><p>A landslide has killed more than 20 people in Peru while flooding has…</p>",
+      "_words": "in more than the 000 30 a and flooding has households paraguay 11 20 also american as at but causing centuries climate come countries decades devastating displaces eastern ecuador el every f few forced from grip historic homes increasingly is its killed kills landslide latin naturally nino occurs of pacific people peru phenomenon possibly separate strongest their this under warms which while year years",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "description": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land…",
+      "date": "2026-12-18",
+      "topics": [
+        "animals"
+      ],
+      "description_html": "<p>Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains</p><p>Scientists have discovered the first new US land mamma…</p>",
+      "_words": "the and in shrew tiny colorado is mammal mountains of scientists than 3in 5g 76mm 80 a after around be been biology called cont discovered era first for has have juan just land less long me measuring miipuvuchi miipʉvʉchi more new or pleistocene poo previously probably pronounced remote san say since sorex south species thriving to unknown us ute vooch weighing west will word years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

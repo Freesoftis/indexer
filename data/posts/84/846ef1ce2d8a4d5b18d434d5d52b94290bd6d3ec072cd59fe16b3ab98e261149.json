@@ -1,0 +1,52 @@
+{
+  "url": "https://bigmacadmin.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://bigmacadmin.wordpress.com/2026/04/17/baseline-v-3-0-release/",
+      "title": "Baseline v.3.0 Release",
+      "description": "Baseline 3.0 is Out — Here’s What’s New If you’re not already familiar with Baseline, it’s an MDM-agnostic zero-touch (or light-touch) onboarding solution for macOS…",
+      "date": "2026-04-17",
+      "topics": [],
+      "_words": "and as baseline or an for is the to touch 0 3 a agnostic all already applications be by can configuration consulting display driven familiar file flexible from heres highly hood if install installomator it its light macos maintenance mdm new not onboarding optionally orchestration out plist profile progress run script scripts second solution son swiftdialog tasks under updates used user uses well whats with youre zero",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://bigmacadmin.wordpress.com/2025/02/13/renew-v1-3-new-features-and-improvements/",
+      "title": "Renew v1.3 – New Features and Improvements",
+      "description": "This week Second Son Consulting has published a much overdue update to our open-source macOS project Renew . Renew is a shell script that utilizes swiftDialog to…",
+      "date": "2025-02-13",
+      "topics": [
+        "restarts",
+        "software-releases"
+      ],
+      "_words": "to a this is renew and in new of project the accomplished autonomous be built by community completely computers configurable configuration consulting contributions every features from goal has highly includes launchagent macos much once open our overdue profile published remind restart script second shell significant son source swiftdialog thanks that their update users using utilizes version week whats while your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://bigmacadmin.wordpress.com/2024/08/12/pinning-application-versions-with-installomator/",
+      "title": "Using Installomator with a Pinned Application Version",
+      "description": "Installomator is a very robust and configurable tool intended to install the latest version of a given application directly from the official source. Latest is…",
+      "date": "2024-08-12",
+      "topics": [
+        "software-installation",
+        "software-releases"
+      ],
+      "_words": "a latest and greatest if is new of some the to version with you 0 2 after all also an application awesome been but computers configurable default directly enabled erik features for from given gomez have install installomator intended it last may month more need nudge official older on one or particular ready released right robust settings sof software source stay surprises there title tool very werent what yolo",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "14": 1
+      }
+    }
+  ]
+}

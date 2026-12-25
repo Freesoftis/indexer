@@ -1,0 +1,55 @@
+{
+  "url": "https://512pixels.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://512pixels.net/2026/12/thanks-loopback/",
+      "title": "Loopback",
+      "description": "My thanks to Rogue Amoeba for sponsoring 512 Pixels this week with their excellent app Loopback . It lets you easily combine apps and audio input devices to route…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>My thanks to <a href=\"https://rogueamoeba.com/?utm_source=512px&amp;utm_medium=web&amp;utm_campaign=512PIXELS-2612\">Rogue Amoeba</a> for sponsoring 512 Pixels this week with their excellent app <a href=\"https://rogueamoeba.com/loopback/?utm_source=512px&amp;utm_medium=web&amp;utm_campaign=512PIXELS-2612\">Loopback</a>. It lets you easily combine apps and audio input devices to route audi…</p>",
+      "_words": "you a apps their amoeba and as audio can devices for is it loopback on rogue software to together with 512 about adding app available back based bundles buy combine deals easily excellent fit free good great input its lets mac make making my new nicely other pixels play plus route so sponsoring sure thanks that they this thoughtful trial up use very week when your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://512pixels.net/2026/12/connected-633/",
+      "title": "Connected 633: Alive, but Empty",
+      "description": "This week on the show , we discuss the…",
+      "date": "2026-12-17",
+      "topics": [
+        "siri"
+      ],
+      "description_html": "<p><a href=\"https://relay.fm/connected/633\">This week on the show</a>, we discuss the po…</p>",
+      "_words": "of siri the ai and discuss federico on our postponement recap reviews show skydive then this use we week",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://512pixels.net/2026/12/winners-losers-apple-2026/",
+      "title": "Three Winners & Two Losers of Apple’s 2026",
+      "description": "Apple’s year is just about done, so it’s time to pick some high and low points. Winners: Most Mac Aficionados 2026 saw a range of desktop Mac updates, and in a world…",
+      "date": "2026-12-16",
+      "topics": [
+        "mac",
+        "apple",
+        "macbooks"
+      ],
+      "description_html": "<p>Apple’s year is just about done, so it’s time to pick some high and low points.</p> <h2>Winners: Most Mac Aficionados</h2> <p>2026 saw a range of desktop Mac updates, and in a world…</p>",
+      "_words": "mac the and pro a are macbook machines of 2026 about aficionados agents an apples be being both desktop despite different done even ever faithful got heck high imac important in incredible incredibly inevitable is it its just kill like llms losers low mini more most neo new notebooks pick points range saw so some studio than that then theres time to update updates was winners world would year",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

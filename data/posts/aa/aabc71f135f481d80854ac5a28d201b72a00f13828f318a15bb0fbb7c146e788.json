@@ -1,0 +1,57 @@
+{
+  "url": "https://avas.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://blog.avas.space/human-rights-privacy/",
+      "title": "your fundamental rights rely on privacy rights!",
+      "description": "Data protection and privacy rights often get reduced to simply having or not having data, or using one service over another. With a very short-sighted attitude,…",
+      "date": "2026-12-18",
+      "topics": [
+        "data",
+        "eu-policy",
+        "privacy"
+      ],
+      "description_html": "<p>Data protection and privacy rights often get reduced to simply having or not having data, or using one service over another. With a very short-sighted attitude, peopl…</p>",
+      "_words": "data of rights and having not or the to a fundamental privacy 7 8 another articles attitude boring brokers charter conclude do eu from get government hacker imagine important is its like most often one only originate outcomes over people possible protection really reduced relevant service short sighted simply sources that their them they underestimate using very what with",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "9": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.avas.space/conjectures-chronic-illness/",
+      "title": "anthropic's conjectures & complicated feelings",
+      "description": "Usually, what you see from people described as \"AI bros\", the ex-crypto hypers, Elon Musk lovers, SI sayers and AGI believers, are tweets about how fast a task is…",
+      "date": "2026-12-18",
+      "topics": [
+        "claude",
+        "ai-and-math"
+      ],
+      "description_html": "<p>Usually, what you see from people described as \"AI bros\", the ex-crypto hypers, Elon Musk lovers, SI sayers and AGI believers, are tweets about how fast a task is don…</p>",
+      "_words": "about and a ai are for how is now of agi also an anthropics as be been before believers biological bros but can claude coming conjectures course crypto described discoveries done dont elon ex explosion fast from gains has have hype hypers in lovers math maybe model much musk new news people problems productivity research sayers scientific see si some task the there they this tweets understand used useful usually well what with you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.avas.space/drawing-the-line/",
+      "title": "drawing the line",
+      "description": "Via Yee Chie’s reply that I appreciate, I came across Rishi’s post asking interesting questions to the reader about where they draw the line with morality and…",
+      "date": "2026-12-17",
+      "topics": [
+        "elon-musk"
+      ],
+      "description_html": "<p>Via Yee Chie’s reply that I appreciate, I came across <a href=\"https://rishidass.net/posts/question-for-you\">Rishi’s post</a> asking interesting questions to the reader about where they draw the line with morality and service…</p>",
+      "_words": "and i the to a about as interesting reply this you across answering appreciate asking be because billionaire blog but came chies direct do documenting draw even fascist feed felt find for fun go his if in know lets like line me morality more my not of on otherwise personal post questions reader readers rishi rishis services simply stances stop supporting that them they things using via views way where with x yee youd your",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://makiroll.space/updates.xml",
+  "posts": [
+    {
+      "link": "https://makiroll.space/links",
+      "title": "updated links and about page!",
+      "description": "updated links page and about page! cleaned up both pages and also added a…",
+      "date": "2026-08-26",
+      "_words": "a page to and both can links me my right you about add added also as button cleaned contact easy form from i link message now pages peasy send sending site so such up updated your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://makiroll.space/blog/birthday-and-ANYC-082426",
+      "title": "new blog post",
+      "description": "new blog post about what i've been up to…",
+      "date": "2026-08-25",
+      "_words": "my about and animenyc art been birthday blog convention couple fight first in ive last months new post the to up what",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://makiroll.space/gallery",
+      "title": "art dump in my gallery",
+      "description": "thanks to those who left recent doodles in my drawbox! love…",
+      "date": "2026-06-29",
+      "_words": "i the and anyway art but cat cute d did doodles drawbox dumped face here in it left love mostly my on putting recent recently silly smiley some stuff thanks those to who",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

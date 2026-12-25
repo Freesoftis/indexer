@@ -1,0 +1,61 @@
+{
+  "url": "https://api.paragraph.com/blogs/rss/@jaredhecht",
+  "posts": [
+    {
+      "link": "https://jared.xyz/the-biographer-wiki",
+      "title": "The Biographer Wiki",
+      "description": "Everyone deserves their own Wikipedia page. Unfortunately, Wikipedia says that only people who are “notable” can have one. I think that is BS. Everyone is notable.…",
+      "date": "2026-07-30",
+      "topics": [
+        "wikis",
+        "writing"
+      ],
+      "description_html": "<p>Everyone deserves their own Wikipedia page. Unfortunately, Wikipedia says that only people who are “notable” can have one. </p><p>I think that is BS. Everyone is notable. Ev…</p>",
+      "_words": "is of that the everyone life notable one or people stories theyve wikipedia a and are biographer bs can crazy deserves done dont early everyones experiences facebook had has have i ideas instagram its linkedin lives living made only our own page relegated rest says show tha their theyre things think those to touched unfortunately uniqueness up we who with world",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jared.xyz/ai-and-the-energy-transition",
+      "title": "AI and the Energy Transition",
+      "description": "This weekend my wife Carrie asked if I ever think about the environmental impact of AI, and whether that influences how I feel about the products I am building that…",
+      "date": "2026-07-21",
+      "topics": [
+        "ai-risks",
+        "ai",
+        "energy-transition"
+      ],
+      "description_html": "<p>This weekend my wife Carrie asked if I ever think about the environmental impact of AI, and whether that influences how I feel about the products I am building that w…</p>",
+      "_words": "the that i of ai and about am building energy for is products a amounts asked bad because by carrie climate comes consumes contributing crisis demand environment environmental ever exist feel fossil from fuels how if impact implicit in increase influences it llms massive much my powerful production small subtext think this to very way weekend whether wife without wouldnt",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jared.xyz/biographer",
+      "title": "Biographer",
+      "description": "I’m working on a project called Biographer . I started building it last year as a gift to my parents. I wanted to design something that would help capture their life…",
+      "date": "2026-07-13",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>I’m working on a project called <a href=\"https://thebiographer.com/\">Biographer</a>. I started building it last year as a gift to my parents. I wanted to design something that would help capture their life s…</p>",
+      "_words": "a i to away biographer is it my project something that this would year actually after all and as at back building but called capture core create dad design down earlier enjoy experience for found gift help him how im important its ive last life losing made me meaningful myself of on only parents passed pulled put realize really shared some started stories the their theyd time us using wanted when working",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

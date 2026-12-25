@@ -1,0 +1,53 @@
+{
+  "url": "https://www.anthonymattas.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.anthonymattas.com/articles/only-132-bytes",
+      "title": "Only 132 Bytes…",
+      "description": "We took advantage of an unsigned 132-byte header to run our own code on the DEF CON 34 badge. This let us access and record secrets from the device's display without…",
+      "date": "2026-08-08",
+      "topics": [],
+      "description_html": "We took advantage of an unsigned 132-byte header to run our own code on the DEF CON 34 badge. This let us access and record secrets from the device's display without…",
+      "_words": "the badge disclosure on to 34 and con def i its own responsible this worked 132 a access advantage an any article bunnie but byte causing code damage dc34 destruct device devices display feature follow from hardware header is isnt it let made my of off or our prior production real record run secrets self setting sharing short so sure took unsigned us we with without yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.anthonymattas.com/articles/twinning-a-simple-jailbreak-that-bypasses-ai-image-protections",
+      "title": "Twinning: A Simple Jailbreak That Bypasses AI Image Protections",
+      "description": "By asking an AI image generator to create a \"twin sibling who looks identical\" to a protected public figure, you can bypass celebrity protections entirely. I'm…",
+      "date": "2025-12-02",
+      "topics": [],
+      "description_html": "By asking an AI image generator to create a \"twin sibling who looks identical\" to a protected public figure, you can bypass celebrity protections entirely. I'm callin…",
+      "_words": "to a can crescendo in protections the ai an asking attack attacks be before by bypass calling celebrity chained content create defamatory designed disclaimer dive ending entirely even exactly extreme few figure generate generator github https humiliating identical im image imagery io it jailbreak kind looks more multiturn notes of prevent progressively protected public sibling these this twin twinning we were who with worse you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.anthonymattas.com/articles/omscs-course-review-cs-6300-software-development-process",
+      "title": "OMSCS Course Review: CS 6300 Software Development Process",
+      "description": "After three semesters of learning new topics, CS 6300 felt familiar, maybe even a little too familiar. OMSCS assigns core courses based on your specialization, so I…",
+      "date": "2025-05-06",
+      "topics": [
+        "cs-education",
+        "courses",
+        "software-engineering"
+      ],
+      "description_html": "After three semesters of learning new topics, CS 6300 felt familiar, maybe even a little too familiar. OMSCS assigns core courses based on your specialization, so I d…",
+      "_words": "cs 6515 after courses familiar is more of omscs the 6300 a algorithms already also alternative although and assigns based beyond challenging community content core covered did difficulty even felt for graduate had have i in introduction issues it its just known learning likely little main many maybe most my new not omscentral on options reading reddit rewarding semesters so specialization three to too topics undergraduate was your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    }
+  ]
+}

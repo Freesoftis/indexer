@@ -1,0 +1,60 @@
+{
+  "url": "https://interconnected.org/home/feed",
+  "posts": [
+    {
+      "link": "https://interconnected.org/home/2026/12/19/fangshai-yi",
+      "title": "New fashion for new threats",
+      "description": "At a party last night, I sat next to a person launching a new fashion brand. It made me think: what would I launch, if I were her? Well I’ve been waiting for sun…",
+      "date": "2026-12-19",
+      "topics": [
+        "clothing",
+        "fashion"
+      ],
+      "description_html": " <p>At a party last night, I sat next to a person launching a new fashion brand.</p> <p>It made me think: what would I launch, if I were her?</p> <p>Well I’ve been waiting for sun prot…</p>",
+      "_words": "i a but for sun the to and clothing fashion in made protection 50+ always as asia at athleisure been blacks brand east everyday fleeces gear gleaming gorpcore greens her if is it its ive jackets know last launch launching lightweight like make me new next night outdoor party person popular rainwear ruggedised sat saw silver spf street that think waiting way well were west what white would you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://interconnected.org/home/2026/12/12/quake",
+      "title": "Identityquake and what to do in the aftermath",
+      "description": "Stand back lads I’m gonna talk about my feelings. And AI. I had a glimpse of that extremely personal, identity-shaking emotional response that a lot of people have…",
+      "date": "2026-12-12",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": " <p>Stand back lads I’m gonna talk about my <em>feelings.</em></p> <p>And AI.</p> <p>I had a glimpse of that extremely personal, identity-shaking emotional response that a lot of people have wi…</p>",
+      "_words": "and a i of ai feelings my result that the this 10 about amazed back chatgpt combination delighted dissertation dont dropped emotional evening extremely feeling gave get glimpse gonna had happened have heres identity im in into it know lads last like lot me minutes odd old on one people personal physics response shaking sick sitting sofa stand talk to undergrad unsuccessful wanted week what with worthless",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://interconnected.org/home/2026/12/04/tea",
+      "title": "A new map of tea",
+      "description": "Two things I love: Tea Ternary diagrams. Ternary diagrams are those triangular plots you see for showing soil mixes, or citrus cultivars, or chocolate. I collected…",
+      "date": "2026-12-04",
+      "topics": [
+        "tea",
+        "diagrams"
+      ],
+      "description_html": " <p>Two things I love:</p> <ul> <li>Tea</li> <li>Ternary diagrams.</li> </ul> <p>Ternary diagrams are those triangular plots you see for showing soil mixes, or citrus cultivars, or chocolate. <a href=\"https://interconnected.org/home/2024/01/05/triangles\">I collected so…</a></p>",
+      "_words": "or tea 100 i of ternary the diagrams to you 2024 a able and are behold being chatgpt chocolate citrus collected corners cultivars far faves for frivolous help here in indulge investigations is it iterating joys landscape like long love making milk mixes one original other plot plots read represent see showing soil some spent spirit tapioca tearnary things this those too triangular two which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://fingerprintjs.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://fingerprint.com/blog/browser-fingerprinting-node/",
+      "title": "How to integrate fingerprinting into your Node.js application",
+      "description": "Rate limiting by IP address is one of the first protections most Node.js apps add, and one of the first that abusers get around. A residential proxy service hands…",
+      "date": "2026-12-18",
+      "topics": [
+        "proxies"
+      ],
+      "description_html": "<p>Rate limiting by IP address is one of the first protections most Node.js apps add, and one of the first that abusers get around. </p><p>A residential proxy service hands out…</p>",
+      "_words": "and the a of one device address as browser first ip many on your abusers add apps around between by can cellular day ends every examines fi fingerprinting for get hands instead is js key keying limiting most moves network new node out people phone properties protections proxy rate request residential rules s server service several sometimes that them times treating up wi you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://fingerprint.com/blog/ai-agent-detection-to-prevent-chargebacks/",
+      "title": "AI agent chargebacks: When agents check out, who pays for the dispute?",
+      "description": "This holiday season, many marketplace buyers won't click \"Buy\" themselves. They'll ask an AI agent to find a gift, compare a dozen sellers' listings, and check out.…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "ai-business"
+      ],
+      "description_html": "<p>This holiday season, many marketplace buyers won't click \"Buy\" themselves. They'll ask an AI agent to find a gift, compare a dozen sellers' listings, and check out. </p><p>T…</p>",
+      "_words": "the and a buyer marketplace agent ai buy did in their they an arrive ask bank buyers calls change charge check click compare didnt dont dozen faith find gift good holiday i is januarys listings many middle min my never now or order out placed regret remember saying says season sees seller sellers send shipped statements stuck that themselves then theyll this to wont",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://fingerprint.com/blog/black-friday-cyber-monday-ecommerce-fraud-trends/",
+      "title": "Black Friday and Cyber Monday 2026: E-commerce traffic trends, risky activity, and key tips for fraud teams",
+      "description": "After Black Friday, a few of us at Fingerprint started wondering what the holiday weekend actually looked like from our side. Over 6,000 businesses use Fingerprint…",
+      "date": "2026-12-17",
+      "topics": [
+        "black-friday"
+      ],
+      "description_html": "<p>After Black Friday, a few of us at Fingerprint started wondering what the holiday weekend actually looked like from our side. Over 6,000 businesses use Fingerprint on…</p>",
+      "_words": "and a black fingerprint friday in of our so there up was we what 000 6 actually after alert analysts apps at bunch businesses compared cyber data days few found from holiday how i ill including interesting like looked monday much normal numbers on over post pulled showed side sitting something spoiler started surely teamed that the their this through to together traffic us use walk websites weekend with wondering",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "14": 1
+      }
+    }
+  ]
+}

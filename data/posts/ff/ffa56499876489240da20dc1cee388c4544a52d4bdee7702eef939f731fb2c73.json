@@ -1,0 +1,58 @@
+{
+  "url": "https://benbrown.com/txt/feed",
+  "posts": [
+    {
+      "link": "http://benbrown.com/txt/read/2026-12-16",
+      "title": "More MNKYS",
+      "description": "I released an update to MNKYS that adds an ADOPT A MONKEY feature where you can have your very own angry pal to play with. Your monkey will live in a beautiful…",
+      "date": "2026-12-16",
+      "topics": [
+        "monkeys"
+      ],
+      "description_html": "<p><a href=\"https://photos.benbrown.com/zoom/827\"></a></p> <p>I <a href=\"https://benbrown.com/releases/mnkys/1.1.0/\">released an update to MNKYS</a> that adds an ADOPT A MONKEY feature where you can have your very own angry pal to play with. Your monkey will live in a beautiful cleari…</p>",
+      "_words": "a an and the i with angry can have in monkey of ostrich to will you your 3d adds adopt also armadillo army band beautiful brave bring bugs but clearing clown dont down feature filled fish forest from game giant gibbons him irl is live mnkys models my occasional oh on own pal play printer printing released riding soon started that them there took update very warning where worry yeah",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "http://benbrown.com/txt/read/2026-12-14",
+      "title": "It's Happening",
+      "description": "Just one month ago, I predicted we would soon see app generation hit the phone home screen . And so I predict, in the not too distant future, major operating systems…",
+      "date": "2026-12-14",
+      "topics": [
+        "apps",
+        "app-development"
+      ],
+      "description_html": "<p>Just one month ago, <a href=\"https://benbrown.com/txt/read/2026-11-09\">I predicted we would soon see app generation hit the phone home screen</a>.</p> <blockquote> <p>And so I predict, in the not too distant future, major operating systems -…</p></blockquote>",
+      "_words": "the it you and can home i just operating screen ago all an anthropic app apps claude distant feature fly for future games generate generation hasnt hit in including instantly interactive introduce launched level likely made major make mobile month not on one os own phone predict predicted quite see so soon starting sys systems tell to today too want way we what where widget widgets will with would your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://benbrown.com/txt/read/2026-12-12",
+      "title": "NEW: MNKYS.FUN",
+      "description": "DEAR INTERNET, Today I launched a game called MNKYS . It is easy to play - you control a group of monkeys as they roam the countryside. I did a live stream of the…",
+      "date": "2026-12-12",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>DEAR INTERNET,</p> <p>Today I launched a game called <a href=\"https://mnkys.fun\">MNKYS</a>. It is easy to play - you control a group of monkeys as they roam the countryside.</p> <p><a href=\"https://mnkys.fun\"></a></p> <p><a href=\"https://www.twitch.tv/videos/2957017238\">I did a live stream of the game</a>…</p>",
+      "_words": "i a of the and it to game is mnkys mom my on play about already an as been build called control countryside dear did easy features for from fun got group hand has have her here hooked hurting ideas incredibly internet launched list live me monkeys more motivations much page playing post roam say she site so some stream talked texted thanks that they thing things this today updates was where will you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

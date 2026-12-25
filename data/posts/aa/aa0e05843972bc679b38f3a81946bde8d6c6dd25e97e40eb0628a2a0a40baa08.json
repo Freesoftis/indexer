@@ -1,0 +1,59 @@
+{
+  "url": "https://kmad.ai/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Removing Refusal by Editing 0.04% of a 26B Model",
+      "description": "Standard refusal removal - usually called abliteration - finds a single refusal direction in a language model’s activations and projects it out of every weight…",
+      "date": "2026-12-08",
+      "topics": [
+        "llms",
+        "machine-learning"
+      ],
+      "description_html": "<p>Standard refusal removal - usually called <em>abliteration</em> - finds a single refusal direction in a language model’s activations and projects it out of every weight matrix…</p>",
+      "_words": "a every it and of refusal that the weight 2 26 4b 79 8 abliteration across activations attention billion blunt but called direction edit edited embedding entries expert experts finds harmful i in inkling instrument is labs language looped machines matrix mini mixture model models not on or out outputs passes projects prompt removal residual single standard stream thinking through to touches usually weights what works writes",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Testing Image Grounding Capabilities of Qwen3.8-Max",
+      "description": "Qwen3.8-Max arrived with strong multimodal results, so I wanted to try something more concrete than visual Q&A: give it an image, ask for structured bounding boxes,…",
+      "date": "2026-08-04",
+      "topics": [
+        "llms",
+        "images"
+      ],
+      "description_html": "<p>Qwen3.8-Max arrived with strong multimodal results, so I wanted to try something more concrete than visual Q&amp;A: give it an image, ask for structured bounding boxes, a…</p>",
+      "_words": "the a and each image is with 8 also an answer arrived ask back ball bounding boxes common concrete counting coverage defensive draw example expanded experiment football for give i in into it jersey like max models more multimodal names numbers of on onto pixels players predict previous q quickly qwen3 read results s side so something started strong structured supported than things this to traffic try trying visual wanted workflow",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Token Capital Efficiency",
+      "description": "Satya Nadella recently published an excellent article on what a future firm looks like in an AI-driven economy. He also introduces the concept of “token capital”…",
+      "date": "2026-06-23",
+      "topics": [
+        "llm-tokens",
+        "ai-business"
+      ],
+      "description_html": "<p><a href=\"https://x.com/ainativefirm/status/2066243834208784656\">Satya Nadella recently published an excellent article</a> on what a future firm looks like in an AI-driven economy. He also introduces the concept of “token capital” whic…</p>",
+      "_words": "capital an the a and in of token tokens value which across ai alongside also article as be business by can captures concept consumed defined divided dollar driven e economy efficiency excellent execution exists extension financial firm future generated he human i introduces invested is lear like looks nadella natural now on organization per price published reasoning recently satya task their times volume what",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

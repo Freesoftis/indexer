@@ -1,0 +1,56 @@
+{
+  "url": "https://zxq9.com/feed",
+  "posts": [
+    {
+      "link": "https://zxq9.com/archives/3230",
+      "title": "there are boobs in this article",
+      "description": "Concrete Motivation Craig and I work at a company called QPQ , where we work on the Gajumaru blockchain . Sometimes we need to share confidential information back…",
+      "date": "2026-10-21",
+      "topics": [
+        "cryptography"
+      ],
+      "description_html": "<h2>Concrete Motivation</h2> <p>Craig and I work at a company called <a href=\"https://qpq.swiss/\">QPQ</a>, where we work on <a href=\"https://gajumaru.io/\">the Gajumaru blockchain</a>. Sometimes we need to share confidential information back and f…</p>",
+      "_words": "and attorneys company to all dont it know or our the we work a an as at attachment attachments back blockchain called concrete confidential craig decrypt email emails encrypt encrypted even forth gajudesk gajumaru gui has have how however i if information just motivation need non obviously of on out people qpq send share sometimes such technical that them they turns wallet where which with you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://zxq9.com/archives/3191",
+      "title": "Ref: Installing Erlang with man pages on Devuan Excalibur",
+      "description": "tl;dr specifically for OTP 29 Follow normal Erlang/zx install procedure outlined below. After installation : Download the manpages from erlang.org Screenshot…",
+      "date": "2026-07-22",
+      "topics": [],
+      "description_html": "<h3>tl;dr <em>specifically for OTP 29</em></h3> <p>Follow normal Erlang/zx install procedure outlined below. <strong>After installation</strong>:</p> <ol> <li> <p>Download <a href=\"https://www.erlang.org/downloads\">the manpages from erlang.org</a></p> Screenshot 2026-07-1…</li></ol>",
+      "_words": "29 0 3 otp man to erlang erts tar build doc download eman gz the 07 17 2026 after bashrc below cd com copy dr edit everything extract extracts follow for from github https install installation manpages mkdir mv need normal or org outlined p procedure releases screenshot specifically tarball tl version wget whatever which xzvf you your zx",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "4": 4,
+        "6": 3,
+        "9": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://zxq9.com/archives/3155",
+      "title": "The Matrix can MULTIPLY?! The SHOCKING truth Big Data doesn’t want you to know (pt 1) (HEARTBREAKING)",
+      "description": "This post is lecture notes for this lecture I gave on zxq9’s stream on 2026-07-13 Our plan is to do a stream every week on American Monday at 8:00 PM Eastern Time…",
+      "date": "2026-07-14",
+      "topics": [
+        "matrices",
+        "data"
+      ],
+      "description_html": "<p>This post is lecture notes for <a href=\"https://www.youtube.com/watch?v=xFqAf02RYWQ\">this lecture</a> I gave on zxq9’s stream on 2026-07-13</p> <p></p> <p>Our plan is to do a stream every week on American Monday at 8:00 PM Eastern Time (9:…</p>",
+      "_words": "is i on 00 a but every his how lecture plan pm stream this time to week 07 13 2026 8 9 about american and ask at background be changed do eastern economy finance for gave going him im investment it jeff lasts long mind monday money my next not notes or our post probably realistic rotate see so something speaker speaking sure that the thomson topic weeks well were what whos will works would zxq9s",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "17": 1
+      }
+    }
+  ]
+}

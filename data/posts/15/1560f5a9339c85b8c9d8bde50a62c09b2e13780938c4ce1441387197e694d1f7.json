@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.archive.org/feed/",
+  "posts": [
+    {
+      "link": "https://blog.archive.org/2026/12/14/coming-january-1/",
+      "title": "Coming January 1: A Culinary Classic Enters the Public Domain",
+      "description": "Cover courtesy Public Domain Review . When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the…",
+      "date": "2026-12-14",
+      "topics": [
+        "cooking"
+      ],
+      "description_html": " <a href=\"https://blog.archive.org/wp-content/uploads/2026/12/JoyofCooking-cover-crop-scaled.jpg\"></a>Cover courtesy <a href=\"https://publicdomainreview.org/features/entering-the-public-domain/2027/\">Public Domain Review</a>. <p>When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public…</p>",
+      "_words": "of the and a cooking domain home public 1 1931 2027 abou accessible american americans americas an became beloved bringing by classic clock cookbooks cooks courtesy cover culinary decades enter experimentation first generations helped how in influential inspiring instruction into irma it january joy kitchens midnight most on one over practical published review rombauer s shaping spirit strikes think transform voice when will",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/",
+      "title": "Celebrate “The Joy of the Public Domain” with the Internet Archive in January",
+      "description": "Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse.…",
+      "date": "2026-12-09",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<a href=\"https://blog.archive.org/wp-content/uploads/2026/12/TJOTPD_16_9_UPDATED-1600.png\"></a> <p>Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In…</p>",
+      "_words": "of the and in creative january new works 1926 1931 2027 a among are classic collection commons cooking copyright creativity cultural discovery domain edition enduring enters every featu film first for frankenstein free from highlights hollywoods join joy monsters most opening our pictures possibilities public published recordings restrictions reuse shared sound states this two united universal up versions years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/",
+      "title": "Are Frankenstein and Dracula in the Public Domain?",
+      "description": "In 2027, the films Frankenstein and Dracula (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in…",
+      "date": "2026-12-07",
+      "topics": [
+        "movies",
+        "vampires",
+        "copyright"
+      ],
+      "description_html": "<p>In 2027, the films <em>Frankenstein</em> and <em>Dracula</em> (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in th…</p>",
+      "_words": "the in domain public a dracula films frankenstein 1818 1897 1931 2027 actually adapted already and are arent at based been both bram but can distinction enter even first from gets has key long mary material might minded no of on ones others published reader sharing sharp shelleys source states stokers that these this title united universal was well will wonder works yes",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

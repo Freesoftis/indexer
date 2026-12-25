@@ -1,0 +1,58 @@
+{
+  "url": "https://blog.adnansiddiqi.me/feed/",
+  "posts": [
+    {
+      "link": "https://blog.adnansiddiqi.me/i-built-a-chrome-extension-to-simplify-google-tag-manager-testing/",
+      "title": "I Built a Chrome Extension to Simplify Google Tag Manager Testing",
+      "description": "This post is part of the Web Tracking Series One core activity you gotta do when implementing browser- and server-side tracking, especially on a Shopify store, is to…",
+      "date": "2026-12-18",
+      "topics": [
+        "chrome",
+        "shopify"
+      ],
+      "description_html": "<p>This post is part of the Web Tracking Series One core activity you gotta do when implementing browser- and server-side tracking, especially on a Shopify store, is to…</p>",
+      "_words": "gtm is a so the container on that to tracking you activity added and b browser can checker chrome code core correct custom data do done environment especially extensions far free from good gotta implementation implementing injectors layer like load loading loads make of one or other part pixel plus post prevents sandbox series server shopify shopifys side site store sure test this use usually via web what when your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.adnansiddiqi.me/implementing-opencart-browser-server-side-tracking-with-gtm-stape-cloudflare-workers/",
+      "title": "Implementing OpenCart Browser & Server-Side Tracking with GTM, Stape & Cloudflare Workers",
+      "description": "This post is part of Web Tracking Series Earlier I shared how I implemented both browser and server side tracking on a Shopify store using GTM and direct CAPI…",
+      "date": "2026-11-25",
+      "topics": [
+        "shopify"
+      ],
+      "description_html": "<p>This post is part of Web Tracking Series Earlier I shared how I implemented both browser and server side tracking on a Shopify store using GTM and direct CAPI impleme…</p>",
+      "_words": "tracking i on and opencart store a browser how of server shopify this to web with an approached are been before both can capi care custom direct earlier ecommerce going gtm had has implement implementation implemented is like me most my never not one part pixel post read see series shared side so someone take their time using via was we why work worked",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.adnansiddiqi.me/how-i-created-my-first-ai-podcast-using-google-flow/",
+      "title": "How I Created My First AI Podcast Using Google Flow",
+      "description": "This post is part of the GenAI Series. At the beginning of this year, I started learning about website tracking, specifically browser-side and server-side tracking…",
+      "date": "2026-11-13",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": "<p>This post is part of the GenAI Series. At the beginning of this year, I started learning about website tracking, specifically browser-side and server-side tracking us…</p>",
+      "_words": "of side to the tracking a and browser i post server this was about actually also at beginning blog both but by clients document first friend genai google how implementing is it learning manager mine my not on only out part potential project proper purpose reaching run series shopify specifically started store struggling tag that track understand use using very website were when who why work year",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

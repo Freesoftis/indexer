@@ -1,0 +1,62 @@
+{
+  "url": "https://www.lopcode.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.lopcode.com/posts/2026/08/one-year-in-sweden/",
+      "title": "One year in Sweden 🇸🇪",
+      "description": "One year ago, my partner and I packed up our lives and moved from the UK to Sweden. It feels both like time has gone by so quickly, and yet memories of moving also…",
+      "date": "2026-08-12",
+      "topics": [
+        "moving-abroad"
+      ],
+      "description_html": " <p>One year ago, my partner and I packed up our lives and moved from the UK to Sweden. It feels both like time has gone by so quickly, and yet memories of moving also fe…</p>",
+      "_words": "a and i for has it life like moved moving my of the time to abroad after ago also an another been both brexit by country easier employer especially existing experiencing feel feeling feels from glad goal gone im in its join last little lives long made memories mine odd one opportunity our packed partner previously quickly role so super sweden team they through took uk up very was we week were wo year yet",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.lopcode.com/posts/2026/06/rebuilding-cluster-k3s-cilium-bunnycdn/",
+      "title": "Rebuilding my personal cluster with k3s, Cilium, and BunnyCDN",
+      "description": "I host my own website and personal projects (like bunnies.io), because it’s fun, and I like being in control of what I’m running. I used to use Nomad for the cluster…",
+      "date": "2026-06-13",
+      "topics": [
+        "compute-clusters",
+        "cilium",
+        "kubernetes"
+      ],
+      "description_html": " <p>I host my own website and personal projects (like bunnies.io), because it’s fun, and I like being in control of what I’m running. I used to use Nomad for the cluster…</p>",
+      "_words": "and the cluster i like a cloudflare control for used what about are as at because being bunnies bunnycdn cdn choices cilium details discussion exposing few fun high host im in includes interesting io its k3s kubernetes level looks my networking new nomad now of own personal plane post projects running services technologies there this to tunnels use uses using via website",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.lopcode.com/posts/2025/02/switching-spotify-apple-music/",
+      "title": "Switching from Spotify to Apple Music",
+      "description": "I recently switched from Spotify to Apple Music. I listen to quite a lot of music, and it’s an important part of my life. Here’s why, how I did it, and how I feel…",
+      "date": "2025-01-31",
+      "topics": [
+        "spotify",
+        "music"
+      ],
+      "description_html": " <p>I recently switched from Spotify to Apple Music. I listen to quite a lot of music, and it’s an important part of my life. Here’s why, how I did it, and how I feel abo…</p>",
+      "_words": "a i and the music of to how it lot over really spotify used why 2010 5 about after algorithmic also an apple both decade did direct discover fantastic feel for from helped heres however important integration is its last life like listen long me month my new part platforms playlist popularised quite radio recently since sonos switched they time unbeatable was well which with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

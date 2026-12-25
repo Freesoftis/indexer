@@ -1,0 +1,56 @@
+{
+  "url": "https://www.sinosplice.com/feed",
+  "posts": [
+    {
+      "link": "https://www.sinosplice.com/life/archives/2026/06/16/3-guesses-at-a-composite-character",
+      "title": "3 Guesses at a Composite Character",
+      "description": "I recently snapped this photo of a “Chinese character.” I thought it might be interesting to put AI (Claude) to the test to see if it could recognize it. Across…",
+      "date": "2026-06-16",
+      "topics": [],
+      "description_html": " <p>I recently snapped this photo of a “Chinese character.” </p> <a href=\"https://www.flickr.com/photos/jpasden/55338104010/in/dateposted/\"></a> <p>I thought it might be interesting to put AI (Claude) to the test to see if it could recognize it. Across three…</p>",
+      "_words": "it the i to a character is this 4 5 across ai auspicious ba be calligraphy chinese classic claude could couplet decorative differed dragons energy expected festival fortune framing fu giving haiku happiness here if interesting like looks major makes might model models more of oldest on or paper photo put recently recognize results see sense snapped spring stylized test than thats those thought three vibes what which with 福",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.sinosplice.com/life/archives/2026/03/04/fancy-horsies",
+      "title": "Fancy Horsies",
+      "description": "I feel remiss for not having made any Chinese New Year-related post yet. I reread my old post from 2022 and realized that those are the same feelings I still harbor,…",
+      "date": "2026-03-04",
+      "topics": [
+        "china",
+        "monuments"
+      ],
+      "description_html": " <p>I feel remiss for not having made any Chinese New Year-related post yet. I reread <a href=\"https://www.sinosplice.com/life/archives/2022/01/28/thoughts-on-chinese-new-year-2022\">my old post from 2022</a> and realized that those are the same feelings I still harbor,…</p>",
+      "_words": "i the and of that this for it post year years 2022 a about any are around been benefits blog but chinese cny decorated decoration did feel feelings felt from gets guess harbor has having horse however im in keeping made my need new no not notice old on one only pretty rd realized related remiss reread same shanghai sharing so statue still sure there those to w walking was way worth write yanan yet 延安西路",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.sinosplice.com/life/archives/2025/12/31/reviewing-2025",
+      "title": "Reviewing 2025",
+      "description": "This blog has been quiet in 2025. For one thing, blogs already seem to be a relic of the past (did you know that kids in the high school IB program learn “blog” as a…",
+      "date": "2025-12-31",
+      "topics": [],
+      "description_html": " <p>This blog has been quiet in 2025. For one thing, blogs already seem to be a relic of the past (did you know that kids in the high school IB program learn “blog” as a…</p>",
+      "_words": "in a to about it 2025 and blog for high ive learn lot of quiet school the they what 2026 all already another as at be been bit blogs but clue did do done finished going has have i ib id ill is just kids know less life more my need no on one past perhaps program releases relic s seem share so text that theres thing this thought time today type until write you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

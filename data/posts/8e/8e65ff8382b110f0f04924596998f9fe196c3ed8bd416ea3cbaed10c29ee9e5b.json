@@ -1,0 +1,52 @@
+{
+  "url": "https://diggingdeveloper.blog/feed/",
+  "posts": [
+    {
+      "link": "https://diggingdeveloper.blog/2026/04/10/instruments-adding-context-to-deferred-recordings/",
+      "title": "Instruments: adding context to Deferred recordings",
+      "description": "Instruments templates like Allocations or Leaks run in Deferred recording mode by default. And it makes sense, because it would probably be too hard for Instruments…",
+      "date": "2026-04-10",
+      "topics": [
+        "recording"
+      ],
+      "_words": "but in it and for instruments the this what actually allocations app as at basically be because by code creates default deferred did disconnect doing events graph happening hard help here interest is just later leaks like look makes markers mode my not now of okay or points probably realtime recording render results run sense si signposts sprinkling templates think timing to too use using usually was we weird where would you",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://diggingdeveloper.blog/2025/02/13/why-choose-tdd-over-writing-tests-after-the-code/",
+      "title": "Why Choose TDD Over Writing Tests After the Code?",
+      "description": "I know that there are many different reasons why a developer might pick one approach over another when tackling any given question. But here’s my line of thinking…",
+      "date": "2025-02-13",
+      "topics": [
+        "testing"
+      ],
+      "_words": "that are benefits later me might postponed tests the there when a about after and another any approach as at be but changed code confident developer different dont enough feel for given happen helps heres however i im implementation in is it know line many means more motivate my needs not of one or over personally pick question reasons refactored regarding some tackling thinking to us value what why worried writing",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://diggingdeveloper.blog/2025/01/17/storekit-2-refresh-receipt/",
+      "title": "StoreKit 2 Refresh Receipt",
+      "description": "Even though StoreKit 2 keeps everything in sync automatically, the HIG still requires us to have Restore Purchase button. In Original API for In-App Purchase we’d…",
+      "date": "2025-01-17",
+      "topics": [
+        "customer-service",
+        "receipts"
+      ],
+      "_words": "in to storekit sync 2 app automatically call keeps purchase an and api appstore available be button date either equivalent even everything for have hig information instance need no of on operations or original regular requires restore restorecompletedtransactions skpaymentqueue skrefreshreceiptrequest sound status still subscription that the theres though transaction up us wed would your",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

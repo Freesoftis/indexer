@@ -1,0 +1,64 @@
+{
+  "url": "https://oilersnation.com/feed",
+  "posts": [
+    {
+      "link": "https://oilersnation.com/news/oilers-mammoth-gdb-38-stay-hot",
+      "title": "GDB 38.0: Oilers look to stay hot against Mammoth (2:30 pm, SNW)",
+      "description": "With two games to go for the Edmonton Oilers ahead of their six-day Christmas break — dubbed sarcastically by Mike Babcock as the “longest break in NHL history” —…",
+      "date": "2026-12-19",
+      "topics": [
+        "hockey",
+        "sports"
+      ],
+      "description_html": "<p>With two games to go for the <a href=\"http://oilersnation.com/live\">Edmonton Oilers</a> ahead of their six-day Christmas break — dubbed sarcastically by Mike Babcock as the “longest break in NHL history” — the…</p>",
+      "_words": "the in to for and be break complacent of oilers they time utah 0 1 2 4 5 action afford afternoon ahead as babcock better by cant check christmas day december dubbed easy edmonton enter fact games get go gone gut has history it let longest mammoth matinee mike month more nhl no now on sarcastically six some specifically take than their themselves theres this throw towel two when with would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://oilersnation.com/news/oilers-matt-savoie-nhl-comparables-sophomore-season",
+      "title": "What can NHL comparables tell us about what to expect from Matt Savoie’s sophomore season?",
+      "description": "Following off-season knee surgery that saw him miss the first 36 games of the season, Matt Savoie made his season debut Thursday night against the Dallas Stars. He…",
+      "date": "2026-12-19",
+      "topics": [
+        "hockey",
+        "sports",
+        "sports-drafts"
+      ],
+      "description_html": "<p>Following <a href=\"https://publish.oilersnation.com/2026/12/18/wwydw-edmonton-oilers-matt-savoie-season-expectations/\">off-season knee surgery</a> that saw him miss the first 36 games of the season, Matt Savoie made his season debut Thursday night against the Dallas Stars.</p> <p></p> <p>He pl…</p>",
+      "_words": "the a season games and following in penalty savoie taking 18 2025 22 24 26 36 37 65 82 against also at break but cementing compelling dallas debut final first forward goals had he him his just kill knee made matt minutes miss night nine of off oilers old olympic on over pace played point points produced recording rookie saw shot spot stars surgery teams that thursday under while year",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://oilersnation.com/news/oilers-justin-brazeau-power-play-upside",
+      "title": "A look at what the Oilers are hoping to get out of Justin Brazeau",
+      "description": "If the Edmonton Oilers were hoping for a big man with soft hands for Christmas, Santa came early with the recent acquisition of Justin Brazeau , who they picked up…",
+      "date": "2026-12-19",
+      "topics": [
+        "hockey",
+        "sports-drafts",
+        "sports"
+      ],
+      "description_html": "<p>If the Edmonton Oilers were hoping for a big man with soft hands for Christmas, Santa came early with the recent acquisition of <a href=\"https://publish.oilersnation.com/2026/12/17/getting-to-know-oilers-justin-brazeau/\">Justin Brazeau</a>, who they picked up fro…</p>",
+      "_words": "the for with a and brazeau in is oilers one this 10 acquisition although big brady brings came christmas decent early edmonton exchange first foot foremost from games goal hands has hoping if just justin lineup liskeard low man move native new of on ont penguins picked pittsburgh pretty recent relatively risk santa season seven six size soft some standing stonehouse they thing thursday to up upside weighin were who",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

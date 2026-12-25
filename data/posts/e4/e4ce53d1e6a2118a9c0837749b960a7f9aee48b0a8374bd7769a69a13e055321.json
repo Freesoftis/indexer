@@ -1,0 +1,61 @@
+{
+  "url": "https://artiss.blog/feed/",
+  "posts": [
+    {
+      "link": "https://artiss.blog/2026/12/wordpress-in-safari-unable-to-select-text-in-the-block-editor/",
+      "title": "WordPress in Safari – unable to select text in the block editor",
+      "description": "Like a lot of people I updated MacOS to 27.3 a few days ago, which brought Safari to the same level. However, it also brought a rather more unwelcome change – when…",
+      "date": "2026-12-18",
+      "topics": [
+        "browsers",
+        "text-editing",
+        "bugs"
+      ],
+      "description_html": " <p>Like a lot of people I updated MacOS to 27.3 a few days ago, which brought Safari to the same level. However, it also brought a rather more unwelcome change – when us…</p>",
+      "_words": "a the to you it text add and brought change is link some when working 27 3 actually ago also appear block can days do editor example few for format highlight however i if its k lets level like longer lot macos more need no not of or people pop press rather safari same say see select selections showing shown so that then unwelcome up updated using which will wordpress",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://artiss.blog/2026/12/so-there-it-is-my-10-year-career-at-automattic-has-come-to-an-end/",
+      "title": "So, there it is – my 10 year career at Automattic has come to an end",
+      "description": "A single month short of 10 years at Automattic (and WordPress VIP) and, for the first time in my adult life, I find myself without a job. I wasn’t my choice to…",
+      "date": "2026-12-06",
+      "topics": [
+        "jobs"
+      ],
+      "description_html": " <p>A single month short of 10 years at Automattic (and WordPress VIP) and, for the first time in my adult life, I find myself without a job. I wasn’t my choice to leave,…</p>",
+      "_words": "i a for my to and the as job me now 10 adult ago at automattic but can choice days decision elusive expenditure f find finding first go going have hunting in ive keep leave less life little longer mean money month myself normally obviously of outgoings over reasons reduce reducing remain short single some spend spending than that this time vip was wasnt ways week well will without wordpress would years yet",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://artiss.blog/2026/12/todoist-project-icons/",
+      "title": "Todoist project icons",
+      "description": "Todoist allows you to allocate an icon to projects (and sub-projects), as well as a colour. However, those icons are pretty limited (there are 49) and trying to find…",
+      "date": "2026-12-06",
+      "topics": [
+        "todoist",
+        "icons"
+      ],
+      "description_html": " <p>Todoist allows you to allocate an icon to projects (and sub-projects), as well as a colour.</p> <p>However, those icons are pretty limited (there are 49) and trying to find…</p>",
+      "_words": "can to projects the and however a an are as at be claude connector icon same them todoist using with you your 49 ai allocate allows also ask but colour done example find fits for help here icons im in it least limited look my one others pain pretty sub suggest that there thing those too trying update use very well",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "22": 1
+      }
+    }
+  ]
+}

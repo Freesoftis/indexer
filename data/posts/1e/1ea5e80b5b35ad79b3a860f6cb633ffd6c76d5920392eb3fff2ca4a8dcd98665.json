@@ -1,0 +1,64 @@
+{
+  "url": "https://www.gtrigonakis.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.gtrigonakis.com/blog/2026/12/16/how-to-export-photo-metadata-to-excel-with-thumbnails-on-a-mac",
+      "title": "How to Export Photo Metadata to Excel with Thumbnails on a Mac",
+      "description": "You have a folder of photos and need them in a spreadsheet: a list for a client, an inventory of a photo shoot, a record of where and when each picture was taken, or…",
+      "date": "2026-12-16",
+      "topics": [
+        "photo-management",
+        "images",
+        "photo-storage"
+      ],
+      "description_html": " <p>You have a folder of photos and need them in a spreadsheet: a list for a client, an inventory of a photo shoot, a record of where and when each picture was taken, or…</p>",
+      "_words": "a of and you each in camera lens list photo photos picture taken the to an apart article can client columns date enough excel export exposure file folder for from gps have how inventory is keywords location mac metadata most names need not or pho record report row shoot shows small so spreadsheet tell them this thumbnail use want was when where which with",
+      "_counts": {
+        "0": 11,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.gtrigonakis.com/blog/2026/12/16/how-to-create-and-edit-m3u-playlists-on-a-mac",
+      "title": "How to Create and Edit M3U Playlists on a Mac",
+      "description": "An M3U playlist is a small text file that lists songs in order. Car stereos, USB sticks, Android phones, portable players like FiiO and Rockbox devices, Plex and…",
+      "date": "2026-12-16",
+      "topics": [
+        "playlists",
+        "music"
+      ],
+      "description_html": " <p>An M3U playlist is a small text file that lists songs in order. Car stereos, USB sticks, Android phones, portable players like FiiO and Rockbox devices, Plex and Jell…</p>",
+      "_words": "the and that a m3u playlist car it music on songs to usb all almost an android app article as but can copy device devices everywhere export fiio file finds format how in into is its jellyfin library like list lists mac make no one only order paths phones play players playlists plex point portable read rockbox shows small stereos stick sticks text this vlc winamp with works your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.gtrigonakis.com/blog/2026/12/15/how-to-export-podcasts-from-apple-podcasts-on-mac-to-mp3",
+      "title": "How to Export Podcasts from Apple Podcasts on a Mac as MP3 Files",
+      "description": "You have downloaded episodes in Apple Podcasts on your Mac and want them somewhere else: on a USB stick for the car, on an older MP3 player, on an Android phone, or…",
+      "date": "2026-12-15",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": " <p>You have downloaded episodes in Apple Podcasts on your Mac and want them somewhere else: on a USB stick for the car, on an older MP3 player, on an Android phone, or i…</p>",
+      "_words": "them on a an apple as episodes in you and downloaded files mp3 or podcasts the to why aac android archive are article but by cant car clicks command copying doesnt drag else explains export few folder for hand has have how it just keep mac names no of older out phone player plays po proper save somewhere stick this usb want well where with work your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "9": 2,
+        "18": 1
+      }
+    }
+  ]
+}

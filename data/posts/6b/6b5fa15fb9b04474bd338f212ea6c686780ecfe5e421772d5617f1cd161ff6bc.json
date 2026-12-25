@@ -1,0 +1,58 @@
+{
+  "url": "https://scrollofwisdom.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://scrollofwisdom.com/2026/2/6/new-linux-setup-2026",
+      "title": "Ditching Windows for Linux",
+      "description": "I’ve ditched Windows 11 for Linux, specifically Ubuntu, and it’s been a relief. I dual-booted for years, but the benefits of having an always-on Linux machine…",
+      "date": "2026-02-06",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>I’ve ditched Windows 11 for Linux, specifically Ubuntu, and it’s been a relief. I dual-booted for years, but the benefits of having an always-on Linux machine outweig…</p>",
+      "_words": "i the and for linux a but day dont into is its machine of on to windows 11 always an argue been beg benefits blossom booted computers continue desktop directly ditched do dual ecosystem fun great hassles having id if in it ive log macos managing most often only option outweigh prefer relief since specifically spot still this ubuntu use using very vibrant when will years youre",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://scrollofwisdom.com/2024/6/25/20-years-of-gmail",
+      "title": "20 Years of Gmail",
+      "description": "I don’t recall when I joined Gmail but my guess is summer 2004, shortly after it launched . I remember having to be relentless to get an invite. Looking back, I’m…",
+      "date": "2024-06-27",
+      "topics": [
+        "email",
+        "google"
+      ],
+      "description_html": "<p>I don’t recall when I joined Gmail but my guess is summer 2004, <a href=\"https://en.wikipedia.org/wiki/Gmail\">shortly after it launched</a>. I remember having to be relentless to get an invite. Looking back, I’m not…</p>",
+      "_words": "i a for gmail to and but email google im it not sure 2004 2016 after all an aol around back be bearish before compared didnt dont even felt garbage get good guess had having invite is joined launched looking matter my need no one or probably recall relentless remember search shortly sometime started stopped strong such summer teenager they towards turning use used using was were what when why yahoo yet",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://scrollofwisdom.com/2024/6/20/desktop-operating-systems-2024",
+      "title": "Thoughts on Desktop Operating Systems in 2024",
+      "description": "In the mid-to-late 90s I had my first encounters with computers. I remember playing Oregon Trail on an Apple II in elementary school, typing random letters and…",
+      "date": "2024-06-20",
+      "topics": [
+        "operating-systems",
+        "computer-memories"
+      ],
+      "description_html": "<p>In the mid-to-late 90s I had my first encounters with computers. I remember playing Oregon Trail on an Apple II in elementary school, typing random letters and number…</p>",
+      "_words": "a and my on the to first i in these with 8 9 90s 95 98 an apple at based broken computers computing disassembling dos dot elementary encounters feel for friends fun gui had hdds ii internals journey late letters like mac machine matrix memories mid more ms numbers of old operating oregon os out painted pcs peek playing print printer prologue random real remember school story systems then though trail typing windows worldvie",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    }
+  ]
+}

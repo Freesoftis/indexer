@@ -1,0 +1,56 @@
+{
+  "url": "https://sanjanah.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://sanjanah.wordpress.com/2026/12/19/machine-speed-versus-ministerial-pace/",
+      "title": "Machine speed versus ministerial pace",
+      "description": "Last week, the Reserve Bank of New Zealand (RBNZ) took its own website offline even though nobody had broken in. The Bank…",
+      "date": "2026-12-19",
+      "topics": [
+        "speed"
+      ],
+      "description_html": "Last week, the Reserve Bank of New Zealand (RBNZ) took its own website offline even though nobody had broken in. The Bank judged…",
+      "_words": "the a bank and announcements anyone before broken continue cybersecurity else enough even exploit fix for found had in it its judged last machine ministerial new nobody of offline others own pace page plug potential problem pull put rbnz reading reflex reserve same serious showed speed temporary though to took up urgent versus website week zealand",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://sanjanah.wordpress.com/2026/12/09/groundviews-at-20-a-unique-record-of-witnessing/",
+      "title": "Groundviews at 20: A unique record of witnessing",
+      "description": "Footage from Khan Younis in December 2026, of adults carrying a child through excrement-filled floodwater between tents, took me, quite…",
+      "date": "2026-12-09",
+      "topics": [
+        "sri-lanka"
+      ],
+      "description_html": "Footage from Khan Younis in December 2026, of adults carrying a child through excrement-filled floodwater between tents, took me, quite painfully,…",
+      "_words": "in of the a from groundviews 20 2009 2026 adults at august back between by carrying child conditions conflicts continue december differ displaced ever excrement farm filled first floodwater footage held hellish khan lankas last me menik mobile painfully people phone photographs published quite reading record sri stages tents through to took two unique war were where witnessing younis",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://sanjanah.wordpress.com/2026/12/07/what-the-public-could-know-sri-lankas-ceasefire-process-and-the-information-conditions-of-peacebuilding/",
+      "title": "What the public could know: Sri Lanka’s ceasefire process, and the information conditions of peacebuilding",
+      "description": "On 3 December 2026, the Democratic Progress Institute (DPI), an independent London-based organisation that supports dialogue and peacebuilding in Türkiye, Iraq,…",
+      "date": "2026-12-07",
+      "topics": [
+        "sri-lanka",
+        "peace"
+      ],
+      "description_html": "On 3 December 2026, the Democratic Progress Institute (DPI), an independent London-based organisation that supports dialogue and peacebuilding in Türkiye, Iraq, Sy…",
+      "_words": "the and in on process a of peace peacebuilding with 2026 3 an based ceasefire conditions continue convened could day december democratic dialogue dpi focus independent information institute iraq istanbul know kurdish lankas london media meeting one organisation particular progress public question reading region role sri supports surrounding syria that turkiye turkiyes what",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

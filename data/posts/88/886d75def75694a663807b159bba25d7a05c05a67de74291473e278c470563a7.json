@@ -1,0 +1,56 @@
+{
+  "url": "https://www.johnsy.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.johnsy.com/blog/2026/12/12/data-you-never-kept-cant-be-stolen/",
+      "title": "Data you never kept can't be stolen",
+      "description": "So far this December, more than twenty Australian organisations and at least two government agencies have disclosed cyber incidents . Woolworths said about 14…",
+      "date": "2026-12-12",
+      "topics": [
+        "data-privacy",
+        "security"
+      ],
+      "description_html": "<p>So far this December, more than twenty Australian organisations and at least two government agencies have <a href=\"https://notiondigitalforensics.com.au/majorevent/australian-cyber-attacks-december-2026/\">disclosed cyber incidents</a>. <a href=\"https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03171067-2A1715051\">Woolworths</a> said about 14 million…</p>",
+      "_words": "and is the about faster million more said 14 accessed according affected agencies ai at attackers attacks australia australian been but c can changing customer customers cyber december defenders disclosed do far five get government had have if incidents including landscape least less mine of organisations pace part picking post rapidly reason records reporting skill so than this to too tools twenty two up were with woolworths",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.johnsy.com/blog/2026/11/28/grow-the-connections-parkrun-apac-ambassador-conference-2026/",
+      "title": "Grow the connections: parkrun APAC Ambassador Conference 2026",
+      "description": "This time last week I was in Coolangatta for the parkrun Asia Pacific Ambassador Conference 2026. The theme was Grow the Knowledge, Strengthen the Connection . It…",
+      "date": "2026-11-28",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p>This time last week I was in <a href=\"https://en.wikipedia.org/wiki/Coolangatta,_Queensland\">Coolangatta</a> for the parkrun Asia Pacific Ambassador Conference 2026. The theme was <em>Grow the Knowledge, Strengthen the Connection</em>. It was…</p>",
+      "_words": "the was conference i in a ambassador as it my of one 2026 ambassadors among and apac asia at be because connection coolangatta delegate dinner do fellow first for four grow had hundred knowledge last live melbourne met more most nearly never not on or ou pacific parkrun participating rarely said saturday see strengthen such than theme there they third this time to unusual week whom wide years",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.johnsy.com/blog/2026/11/15/theo-of-golden/",
+      "title": "Book review: Theo of Golden by Allen Levi",
+      "description": "Last month I joined a book club started by some colleagues at work, and I’m enjoying the motivation to read books to a schedule and discuss them. The first month’s…",
+      "date": "2026-11-15",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": "<p>Last month I joined a book club started by some colleagues at work, and I’m enjoying the motivation to read books to a schedule and discuss them. The first month’s bo…</p>",
+      "_words": "the a and behind book but me months motivation of to allen at benevolence books by characters christian club colleagues develop didnt discuss engrossed enjoying especially first golden half has his i im in inspire its joined kept last levi month mystery na novel page protagonist read real s schedule second some started story strong that them theo this tone turner was wonderfully work",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

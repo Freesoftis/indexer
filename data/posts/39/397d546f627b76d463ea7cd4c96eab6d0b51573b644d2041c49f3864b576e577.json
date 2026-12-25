@@ -1,0 +1,57 @@
+{
+  "url": "https://www.androidauthority.com/feed",
+  "posts": [
+    {
+      "link": "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/",
+      "title": "Your new phone might not be as new as you think. Here’s how to check",
+      "description": "Credit: Robert Triggs / Android Authority You would rightly expect a brand-new smartphone to be fresh from the factory: the battery, display, processor, everything.…",
+      "date": "2026-12-19",
+      "topics": [
+        "smartphones"
+      ],
+      "description_html": " Credit: Robert Triggs / Android Authority <p>You would rightly expect a brand-new smartphone to be fresh from the factory: the battery, display, processor, everything. B…</p>",
+      "_words": "the and chips from in memory new smartphone to a already an android as authority battery be brand budget but certainly component concentrated costs credit currently cut devices display e everything expect factory for fresh global have higher is manufacturers models motherboards prices processor pushes ram reballing recovering refurbished rightly robert shortage some started storage testing them triggs use used using while would you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/",
+      "title": "The best Android calendar app isn’t on the Play Store. Here’s how to install it",
+      "description": "Credit: Dhruv Bhutani / Android Authority Most of us rarely use anything beyond the calendar app on our phone. Google Calendar does most tasks well enough. However,…",
+      "date": "2026-12-19",
+      "topics": [
+        "calendars",
+        "apps"
+      ],
+      "description_html": "<a href=\"https://www.androidauthority.com/wp-content/uploads/2026/12/MA-Calendar-view-options.jpg\"> Credit: Dhruv Bhutani / Android Authority </a> <p>Most of us rarely use anything beyond the calendar app on our phone. <a href=\"https://www.androidauthority.com/fixed-four-biggest-google-calendar-annoyances-how-3708184/\">Google Calendar</a> does most tasks well enough. However, i…</p>",
+      "_words": "calendar a of app most the alternatives and android anything apps authority been beyond bhutani bit cale clean cluttered credit customization dhruv does dozen ended enough extensive features finding for google got has having however i increasingly interface it ive just lack like looking ma material me offers on open options our out over phone plenty rarely source tasks theming this too tried up us use useful using well you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/",
+      "title": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
+      "description": "✦ TL;DR The OnePlus 16R could be a rebadged OnePlus Turbo 7 Pro, according to firmware findings from a leaker. It reportedly keeps the Snapdragon 8 Gen 5 chip, so…",
+      "date": "2026-12-18",
+      "topics": [
+        "batteries",
+        "prices"
+      ],
+      "description_html": "<strong>✦ TL;DR</strong><ul><li>The OnePlus 16R could be a rebadged OnePlus Turbo 7 Pro, according to firmware findings from a leaker.</li><li>It reportedly keeps the Snapdragon 8 Gen 5 chip, so perfo…</li></ul>",
+      "_words": "a oneplus the it 8 and could of to 15r 16 16r 200mp 5 50mp 7 700mah 8mp about according affordable already an are battery be bigger camera cameras china chip contradicting dr earlier even expected feature findings firmware from gen hasnt hear its keeps leak leaker made main matches out performance pro rear rebadged reportedly shooters sibling snapdragon so starting three tl turbo ultrawide were what yet",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

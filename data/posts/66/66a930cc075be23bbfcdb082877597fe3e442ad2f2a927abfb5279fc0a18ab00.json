@@ -1,0 +1,56 @@
+{
+  "url": "https://wasatchweatherweenies.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://wasatchweatherweenies.blogspot.com/2026/12/mesowest-19972026.html",
+      "title": "MesoWest 1997–2026",
+      "description": "Weather observations are something that we take for granted today. However, they were not always so ubiquitous or easy to access. Early in my career, the only…",
+      "date": "2026-12-18",
+      "topics": [
+        "weather"
+      ],
+      "description_html": "<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsh69wZ8dqhjNYreTtpChE_AX0njnDnXD6DwFRZeZLh8LxORbCESfRPaX6OAe2G-Ts_z14YkUY9TsIdhUkVESVMi_phhy09rrr1iVO9n9lZZRvvsvyG8FH9nI28YgohoI577vlMTdcJcddOlOeEp3tdNTIiWNNYqRQ9el6kCao_tcgho54H9l6XW4tPZQ/s1600/Screenshot%202026-12-17%20at%206.00.14%E2%80%AFPM.png\"></a>Weather observations are something that we take for granted today. However, they were not always so ubiquitous or easy to access. <br>Early in my career, the only readily…",
+      "_words": "observations the of weather and at city in were a access accessible airports almost always are as career case couple dod early easy exclusively faa field for from granted had heber hill however lake like logan maybe meant my network northern not nws observing ogden only operated or other part provo readily salt so something take that they this to today ubiquitous utah we wendover whats you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://wasatchweatherweenies.blogspot.com/2026/12/how-much-water-equivalent-snowfall-can.html",
+      "title": "How Much Water Equivalent Snowfall Can Occur in 24 Hours?",
+      "description": "Over the past few days I was visiting my mom in Florida. It rained cats and dogs on Sunday Night and Monday, with frequent thunder and lightning and 6-9\" of…",
+      "date": "2026-12-16",
+      "topics": [
+        "snow",
+        "weather",
+        "storms"
+      ],
+      "description_html": "<p>Over the past few days I was visiting my mom in Florida. It rained cats and dogs on Sunday Night and Monday, with frequent thunder and lightning and 6-9\" of precipita…</p>",
+      "_words": "it of and in i my was 24 6 9 a course if is mom on to all appear asked based be but can cats days does dogs dream fell few florida frequent get hard her hour hours house knowledge lightning like monday most near night no observations off one over past period possible precipitation rained said snow snowstorm station sunday the there this thunder visiting water what with wondering would yes",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://wasatchweatherweenies.blogspot.com/2026/12/update-on-post-frontal-crapshoot.html",
+      "title": "Update on the Post-Frontal Crapshoot",
+      "description": "The post-frontal crapshoot continues this morning in northern Utah. Radar imagery for 1144–1611 UTC (0444–0911 MST) shows scattered echoes from the Bear River Range…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "<p>The post-frontal crapshoot continues this morning in northern Utah. Radar imagery for 1144–1611 UTC (0444–0911 MST) shows scattered echoes from the Bear River Range n…</p>",
+      "_words": "the and area bear from in of radar river shows wasatch 0444 0911 1144 1611 a accumulations bountiful central college continues crapshoot dupage echoes equivalent estimates farmington for frontal has high imagery laboratory largest logan maximum morning mountains mrms mst national near northern only over post precipitation range ranges scattered severe source storms system terrain that this to utah utc water with",
+      "_counts": {
+        "0": 8,
+        "1": 2,
+        "11": 1
+      }
+    }
+  ]
+}

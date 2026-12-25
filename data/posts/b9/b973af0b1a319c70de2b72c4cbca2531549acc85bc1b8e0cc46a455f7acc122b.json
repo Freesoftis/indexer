@@ -1,0 +1,55 @@
+{
+  "url": "https://interjectedfuture.com/rss/",
+  "posts": [
+    {
+      "link": "https://interjectedfuture.com/the-space-between-made-and-finished/",
+      "title": "The space between made and finished",
+      "description": "via https://x.com/weishu1024/status/2133172943358504987 It's great to be able to do port iOS to Android like this, IP notwithstanding. Malleable software ( software…",
+      "date": "2026-12-16",
+      "topics": [
+        "ios"
+      ],
+      "_words": "the software to and as if is its you 2133172943358504987 able action all android app argue at be been blur but by clay com definitely differentiation do easily end flipping for great hamstrung has hope https id into ios ip jank left like long look lost malleable no notwithstanding of on open page place port product replicated see sharpness silos so some status stutters technical this too very via weishu1024 weve where x",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://interjectedfuture.com/year-2025-in-review/",
+      "title": "Year 2025 in Review",
+      "description": "It's another year again, and I look back on what I did. This is mainly for myself, as I didn't write one of these in 2022, and now I can't remember what I spent all…",
+      "date": "2025-12-29",
+      "topics": [
+        "year-in-review"
+      ],
+      "_words": "i year and in review any away back databases doing for from my of the what 2021 2022 2023 2024 a again all another as by cant couple cutting database did didnt first had immutable is its local look losses mainly moving myself now number on one open other prop reactive remember source spent started that there these this time were werent whole work write years",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://interjectedfuture.com/the-best-way-to-learn-might-be-starting-at-the-end/",
+      "title": "The Best Way to Learn Might Be Starting at the End: Writing a Proof in Lean",
+      "description": "AI leveraged learning lets you start with the application at the end. Curiosity guides what you learn, fundamentals backfill when you need them. School teaches us…",
+      "date": "2025-10-18",
+      "topics": [
+        "learning",
+        "building-with-ai"
+      ],
+      "_words": "the you an are at but is learning prerequisites them a ai application artifact as away backfill better builds constructing curiosity current curriculum end for fundamentals gatekeepers guides hence in inadvertent industrial its just learn lesson lets leveraged most need of often one peoples previous progressively requirements scale school see seen start take teaches teaching that this to tractably upon us what when with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://folkmoss.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://folkmoss.bearblog.dev/the-end-of-grief/",
+      "title": "The end of grief",
+      "description": "Last edited 2 weeks, 4 days ago. When my dad died and for the following three years — up until my mom's turn — I had no idea what I was doing. I also didn't even…",
+      "date": "2026-12-01",
+      "topics": [
+        "grief"
+      ],
+      "description_html": "<p> Last edited 2 weeks, 4 days ago. </p> <p>When my dad died and for the following three years — up until my mom's turn — I had no idea what I was doing. I also didn't even stop…</p>",
+      "_words": "i was my and even the to didnt doing of though through what when 2 26 4 about after ago also around but care cats course dad days died do edited everyone fine following for going grief had house how idea it just kept know last me mom moms mourning no obviously pushing reassuring s sister stop supposed taking think three turn until up wasnt weeks working years",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://folkmoss.bearblog.dev/recap-scattered-thoughts/",
+      "title": "Recap, scattered thoughts & cat pics",
+      "description": "Last edited 1 month ago. Been away from this place for 20 days. Funnily enough, a lot's happened (that usually isn't the case). To recap Broke up my 11-year-long…",
+      "date": "2026-11-19",
+      "topics": [
+        "life-changes",
+        "relationships",
+        "emotions"
+      ],
+      "description_html": "<p> Last edited 1 month ago. </p> <p>Been away from this place for 20 days. Funnily enough, a lot's happened (that usually isn't the case).</p> <h3>To recap</h3><ul> <li>Broke up my 11-year-long rela…</li></ul>",
+      "_words": "the i a my plot still they twist we 1 11 20 ago am and apt away back been better bf broke but buy car case days devastated doing edited engaged enough feel for from funnily get got happened her him idk if in insecure isnt last left living long longer lots man miss mom month more moved our out p passes place recap relationship right should sister super talk than that thing this tho time to up us usually w was whos with year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://folkmoss.bearblog.dev/new-post-new-new-new/",
+      "title": "cat chose me",
+      "description": "To have a cat choose you for the first time is one of the greatest feelings you could have... Ten years later, and it still amazes me and warms my heart whenever…",
+      "date": "2026-11-19",
+      "topics": [
+        "cats"
+      ],
+      "description_html": "<p></p> <p>To have a cat choose you for the first time is one of the greatest feelings you could have... Ten years later, and it still amazes me and warms my heart whenever Mumu…</p>",
+      "_words": "my to and the a by i is for have he it lay me mumu of one you about also amazes at be besties body boy but cat choose chose comes could dog dogsit down feelings feels first gets good greatest had heart her in later leg like littl looks loved melted much now on pic remember room side sleeping so sometimes somewhere still ten time touching tricky up warms was when whenever years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "18": 1
+      }
+    }
+  ]
+}

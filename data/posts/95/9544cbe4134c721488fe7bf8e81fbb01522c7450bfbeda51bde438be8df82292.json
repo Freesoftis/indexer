@@ -1,0 +1,60 @@
+{
+  "url": "https://bruceblog.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://bruceblog.bearblog.dev/something-positive/",
+      "title": "something positive: reading goals",
+      "description": "lately this blog has turned into my channel for venting into the void. so here's something small but good that's going on, I'm on track to beat I have already beat…",
+      "date": "2026-12-19",
+      "topics": [
+        "reading"
+      ],
+      "description_html": "<p>lately this blog has turned into my channel for venting into the void. so here's something small but good that's going on, I'm on track to beat I have already beat my…</p>",
+      "_words": "i my a for the and beat books but goal in into july on reading this to was 116 12 all already an are bit blog breeze channel discount early elements enjoyable finished going good guess harsh has have heres im is lately met mistress moon not of pages pantheism quite really same seems short small so some something speed storygraph thats track turned use venting versus void weekend were year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://bruceblog.bearblog.dev/late-stage-capitalism-strikes-again-courtesy-of-keychron/",
+      "title": "late stage capitalism strikes again courtesy of Keychron",
+      "description": "I purchased a keyboard from Keychron in September. A few days ago I realized it hadn't showed up yet. Hilarity ensues. I messaged support and got this response. Send…",
+      "date": "2026-12-12",
+      "topics": [
+        "fraud",
+        "identity-verification"
+      ],
+      "description_html": "<p>I purchased a keyboard from Keychron in September. A few days ago I realized it hadn't showed up yet. Hilarity ensues.</p> <p>I messaged support and got this response.</p> <p></p> <blockquote> <p><strong>Send…</strong></p></blockquote>",
+      "_words": "and i a my card the credit have id in keyboard of this to address ago billing buy commit could damn days dont ensues even few fraud from got government hadnt hilarity how info issued it keychron messaged name no opportunity order payment photo photocopy placed purchased realized response scenario send september share shipping showed support thank they understand up us yet you your",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bruceblog.bearblog.dev/on-ai-brainrot/",
+      "title": "on AI brainrot",
+      "description": "I made a post on reddit (first mistake) in r/PhD to share my dissertation word count plot. And then I read some of the comments (second mistake). Me plot: Le comment…",
+      "date": "2026-09-23",
+      "topics": [
+        "rudeness"
+      ],
+      "description_html": "<p>I made a post on reddit (first mistake) in r/PhD to share my dissertation word count plot. And then I read some of the comments (second mistake).</p> <p>Me plot:<br> </p> <p>Le comment…</p>",
+      "_words": "i to in this a dissertation for is mistake my plot some the you 1 able am an and asking blog can comment comments consider count crank despite did do fact few first hard humans insulting it its le made me might now of on out people phd possibility post question r read reading reddit second sentences share slorpgpttm still string that then things think together understatem unfathomable what without word",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

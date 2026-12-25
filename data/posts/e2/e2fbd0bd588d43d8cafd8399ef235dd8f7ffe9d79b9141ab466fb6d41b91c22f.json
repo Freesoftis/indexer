@@ -1,0 +1,56 @@
+{
+  "url": "https://patternsinfp.wordpress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/",
+      "title": "More progress on the book!",
+      "description": "I have now sent (what I hope to be the final version of) the book off to the publishers. I still have to finish off the solutions to…",
+      "date": "2026-11-30",
+      "topics": [
+        "books",
+        "book-releases"
+      ],
+      "_words": "the i and to have it will at book exercises now off 2027 a amazon appear be code cup departmental errata february final finish from hope in inevitable is like listed looks made of online post published publishers put sent separately simple solutions still version webpage what where which",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://patternsinfp.wordpress.com/2026/06/27/progress-on-the-book/",
+      "title": "Progress on the book",
+      "description": "So, evidently I failed to fulfill my ambition to blog regularly about the contents of my planned book on Patterns in Functional Programming. But I have been making…",
+      "date": "2026-06-27",
+      "topics": [
+        "books"
+      ],
+      "_words": "i in the to my of 40 50 book chapter had is sabbatical 2024 2025 about ambition and another been blog books but by chapters contents dexter draft each entire evidently example failed following fulfill functional have his idea ideas its kozen lectures lovely making managed material on one patterns planned privilege programming progress regularly roughly set short so that weeks which worth",
+      "_counts": {
+        "0": 5,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://patternsinfp.wordpress.com/2024/11/05/alan-jeffrey-1967-2024/",
+      "title": "Alan Jeffrey, 1967–2024",
+      "description": "My friend Alan Jeffrey passed away earlier this year. I described his professional life at a Celebration in Oxford on 2nd November 2024. This post is a slightly…",
+      "date": "2024-11-05",
+      "topics": [
+        "education-background",
+        "meeting-people"
+      ],
+      "_words": "alan for in 1983 a at edinburgh friend i my of science the this 16 1987 2024 2nd 40 and as away but celebration clubs computer described earlier fiction freshers games he his is ive jeffrey known life like longest many met november officially on only over oxford passed playing post professional really revised role said scotland skippe slightly standing through together university version was we what year years",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

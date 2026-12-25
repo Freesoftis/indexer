@@ -1,0 +1,52 @@
+{
+  "url": "https://www.tik.dev/rss",
+  "posts": [
+    {
+      "link": "https://tik.dev/blog/the-new-software-engineering",
+      "title": "The New Software Engineering",
+      "description": "From building…",
+      "date": "2026-12-03",
+      "topics": [
+        "software-industry",
+        "software"
+      ],
+      "description_html": "From building softwar…",
+      "_words": "building software from produce systems that to",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://tik.dev/blog/cursor",
+      "title": "What I still miss in Cursor",
+      "description": "I love Cursor, but here…",
+      "date": "2026-08-13",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "I love Cursor, but here a…",
+      "_words": "day i are but cursor features here in love miss my some still to work",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://tik.dev/blog/becoming-an-adult-again",
+      "title": "Becoming an Adult, Again",
+      "description": "On fatherhood, losing the habit of…",
+      "date": "2026-08-03",
+      "topics": [
+        "aging",
+        "parenting"
+      ],
+      "description_html": "On fatherhood, losing the habit of finishi…",
+      "_words": "and about adulthood fatherhood finishing habit losing of on raising teaches the things time toddlers two what work you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

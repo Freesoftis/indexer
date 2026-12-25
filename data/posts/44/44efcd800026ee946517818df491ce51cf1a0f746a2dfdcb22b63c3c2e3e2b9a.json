@@ -1,0 +1,60 @@
+{
+  "url": "http://www.dontow.com/feed/atom/",
+  "posts": [
+    {
+      "link": "http://www.dontow.com/2026/09/three-important-announcements/",
+      "title": "Three Important Announcements",
+      "description": "Important Announcement I – United States is changing its basic structure to the world. The world can see more clearly what the real U.S is like. I mportant…",
+      "date": "2026-09-25",
+      "topics": [],
+      "description_html": " <p><strong>Important Announcement I</strong> – United States is changing its basic structure to the world. The world can see more clearly what the real U.S is like.</p> <p></p> <p></p> <p>I<strong>mportant Announcemen…</strong></p>",
+      "_words": "my the i announcement as book health is of to a basic before important lot memory not talk world and be can changing clearly drag due fortunately frequently have ii iii issues its like long lost more mportant on real recent s same see seems states structure term there u united update website what will yang yin",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "10": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "http://www.dontow.com/2026/07/july-2026-update-on-recovering-on-my-stroke/",
+      "title": "July 2026 Update on Recovering on My Stroke",
+      "description": "In my last update I provided in early part of June 2026, now i want to provide an update around July 10, 2026. There are two major issues. One is that in the last…",
+      "date": "2026-08-28",
+      "topics": [
+        "medications",
+        "health"
+      ],
+      "description_html": " <p>In my last update I provided in early part of June 2026, now i want to provide an update around July 10, 2026. There are two major issues. One is that in the last sev…</p>",
+      "_words": "my the i in last of 2026 first is issue several taiji that update 10 24 a after an appetite are around because can consistent discuss discussing do dr e early form forms g have issues july june lack let longer lost major me medicine meges months no now one part physician prescribed primary properly provide provided second she style there to training two want weeks with xu yang",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://www.dontow.com/2026/07/july-2026-update-on-us-china-relationship/",
+      "title": "July 2026 Update on US-China Relationship",
+      "description": "With Trump in his second term as the President of the U.S., he has taken many actions that may be questionable from a legal perspective. Even if they are legal, they…",
+      "date": "2026-07-10",
+      "topics": [
+        "trump"
+      ],
+      "description_html": " <p>With Trump in his second term as the President of the U.S., he has taken many actions that may be questionable from a legal perspective. Even if they are legal, they…</p>",
+      "_words": "the of as for has he his not president trump and are benefits himself in legal manifested only second term that they whole a actions be but country definitely even family from if is many may nation often party perspective questionable repub republican s serving taken u with worst",
+      "_counts": {
+        "0": 11,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "10": 2,
+        "23": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://blog.alejandrowainzinger.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.alejandrowainzinger.com/agentic-abuse-at-tech-jobs",
+      "title": "Agentic Abuse at Tech Jobs",
+      "description": "The classic anti-patterns at tech jobs are back, newly evolved for the early agentic AI era. As the machines get smarter, the humans are doubling down on bad…",
+      "date": "2026-03-12",
+      "topics": [
+        "ai-agents",
+        "ai"
+      ],
+      "description_html": "<p>The classic anti-patterns at tech jobs are back, newly evolved for the early agentic AI era. As the machines get smarter, the humans are doubling down on bad strategi…</p>",
+      "_words": "the as of a ai and are at with work 2025 2026 abysmal agentic agents already anti back bad before but classic code direction doubling down e early era even evolved for forcibly forcing further g generally get go humans in industry introducing it jobs like lines llms machines magical metric never newly no now on one panac patterns productivity results seems smarter strategies tech that theme to tried usage use will worked worse",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

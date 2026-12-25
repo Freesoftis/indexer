@@ -1,0 +1,59 @@
+{
+  "url": "https://ar-ms.me/atom.xml",
+  "posts": [
+    {
+      "link": "https://ar-ms.me/thoughts/hello-world-in-my-language/",
+      "title": "Hello World in My Language",
+      "description": "I have not touched my language since May . However, after Roc launched 0.1.0 , I found a couple of ideas interesting and thought to come back to working on the…",
+      "date": "2026-12-09",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>I have not touched <a href=\"https://ar-ms.me/projects/quince/\">my language</a> since <a href=\"https://ar-ms.me/thoughts/fibonacci-in-my-language/\">May</a>. However, after <a href=\"https://www.roc-lang.org\">Roc</a> launched <code>0.1.0</code>, I found a couple of ideas interesting and thought to come back to working on the language…</p>",
+      "_words": "and i a 0 env have import int is language literals of one the to 1 after another as back c calls character come could couple defer few fn form found full function here however i32 idea ideas immediately implement importantly interesting launched like liked may module most my not number on optimizer peephole putchar roc since still things thought touched type using void was which working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ar-ms.me/thoughts/aleppo-before-and-after/",
+      "title": "Aleppo Before and After",
+      "description": "Bunch of photos I took of the same location in 2010 and 2026. Not much care was taken to take the exact shot, but you know. You can probably guess which photos are…",
+      "date": "2026-08-01",
+      "topics": [
+        "middle-east",
+        "photography"
+      ],
+      "description_html": "<p>Bunch of photos I took of the same location in 2010 and 2026. Not much care was taken to take the exact shot, but you know.</p> <p>You can probably guess which photos are wh…</p>",
+      "_words": "the of citadel in mosque and but front gate not photos to trip umayyad which you 2010 2026 abdul after al albums are before beroea building bunch can care check citadels crazy exact guess horse i inside jamal know last least location memorial minaret monoprix much nasser our out probably right same shot square sultania take taken took up was xo",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ar-ms.me/thoughts/aleppo-2026/",
+      "title": "«كيف شفت حلب؟»",
+      "description": "في آخر زياراتي لحلب في أواخر ٢٠١٠، كان الربيع العربي في تونس ومصر على أوجه. اجتمع المصريون في ميدان التحرير في القاهرة مطالبين بإسقاط النظام. كنت يومئذ في حلب، عند…",
+      "date": "2026-06-24",
+      "topics": [],
+      "description_html": "<p>في آخر زياراتي لحلب في أواخر ٢٠١٠، كان الربيع العربي في تونس ومصر على أوجه. اجتمع المصريون في ميدان التحرير في القاهرة مطالبين بإسقاط النظام. كنت يومئذ في حلب، عند ال…</p>",
+      "_words": "في على الحلاق التحرير الله اي سعد سوري ما مر ميدان يخفى ٢٠١٠ اجتمع اخر الابدان الاخبار التلفاز الربيع السنين الشعب العجاف العربي القاهرة القتل المصريون النظام ان اواخر اوجه باسقاط تبعهم تشبط تلك تونس حلب خلال دوري رد رقبتك زياراتي ساحة سورية صبي عند فكان كان كنت لا لحلب مطالبين من منتظرا منذ مهم هو والاذى والاموال والبلد والتهجير والحرق والعروض والنهب واهلها وعلق ولا ومصر ونشاهد يوميذ",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

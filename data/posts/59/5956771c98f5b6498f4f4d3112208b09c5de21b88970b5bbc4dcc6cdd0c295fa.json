@@ -1,0 +1,61 @@
+{
+  "url": "https://mbutler.org/feed/",
+  "posts": [
+    {
+      "link": "https://mbutler.org/phoenix-command-foundry-system/",
+      "title": "Phoenix Command Foundry System",
+      "description": "Phoenix Command work enters year eight, with an unofficial and unapproved system for the Foundry VTT. Rejected from the official Foundry index because we can’t get…",
+      "date": "2026-10-09",
+      "topics": [
+        "weapons",
+        "firearms"
+      ],
+      "description_html": "<p>Phoenix Command work enters year eight, with an unofficial and unapproved system for the Foundry VTT. Rejected from the official Foundry index because we can’t get ah…</p>",
+      "_words": "the from supplement and command foundry github hand of phoenix system with 25 ahold all also an barry be because book can cant choose civilian com core eight enters for foundryvtt full get guns https includes incorporates index installed it mbutler nakazono official over rejected repo select to unapproved unofficial vtt we weapon weapons western work wwii year your",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mbutler.org/hintons-cubes/",
+      "title": "Hinton’s Cubes",
+      "description": "In 1906 an English mathematician named Charles Howard Hinton published a book arguing that the fourth dimension was not merely something to be calculated but…",
+      "date": "2026-07-23",
+      "topics": [
+        "history-of-science",
+        "generative-art",
+        "geometry"
+      ],
+      "description_html": "<p>In 1906 an English mathematician named Charles Howard Hinton published a book arguing that the fourth dimension was not merely something to be calculated but somethin…</p>",
+      "_words": "a to and as be it of painted something was 1906 almost an arguing because blocks book box but calculated chair charles colour could cubes dimension dimensional each english enough ever familiar felt four fourth given hand handled hinton his howard hundred in is its learn mathematician memorised merely method name named nobody not own person practice published required see set several shapes small th that the this tried until with wooden",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mbutler.org/trust-systems/",
+      "title": "Trust Systems",
+      "description": "charm.farm When I first wrote about charm.farm in 2023, the charm was a self-contained HTML document: a 256×256 bitmap, a 60-token caption, and a chain of JSON Web…",
+      "date": "2026-06-19",
+      "topics": [
+        "provenance"
+      ],
+      "description_html": "<p><a href=\"https://charm.farm/\">charm.farm</a></p> <p>When I first wrote about <a href=\"https://mbutler.org/charm-farm/\">charm.farm</a> in 2023, the charm was a self-contained HTML document: a 256×256 bitmap, a 60-token caption, and a chain of <a href=\"https://en.wikipedia.org/wiki/JSON_Web_Token\">JSON Web To…</a></p>",
+      "_words": "the a charm in was 256 and but farm file it tokens transfer were 2023 60 about also bitmap caption chain charms contained copyable destroyed digital document embedded entirely experiment first had history html i infinitely inside its json lived lost meta objects of ordinary portable provenance record remove self sens still tags that they token useful web when wrote you",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

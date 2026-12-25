@@ -1,0 +1,50 @@
+{
+  "url": "https://micro.arimamary.net/feed/",
+  "posts": [
+    {
+      "link": "https://micro.arimamary.net/0303/",
+      "title": "#0303",
+      "description": "the web revival space as a refuge…",
+      "date": "2026-12-19",
+      "topics": [
+        "the-web"
+      ],
+      "description_html": "<ul> <li><a href=\"https://blog.avas.space/the-web-revival-harmful-ideas/\">the web revival space as a refuge for…</a></li></ul>",
+      "_words": "a as for harmful ideas refuge revival space the web ii part",
+      "_counts": {
+        "0": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://micro.arimamary.net/0302/",
+      "title": "#0302",
+      "description": "Looking at Discord clients. These are the ones that have made the cut so far (no visible AI contributions, no extra…",
+      "date": "2026-12-18",
+      "topics": [
+        "discord"
+      ],
+      "description_html": "<p>Looking at Discord clients. These are the ones that have made the cut so far (no visible AI contributions, no extra i…</p>",
+      "_words": "discord no the to vendroidenhanced windows a ai and android are at client clients contributions cut desktop dont edit enough evi extra far github have i im install installers list looking made moonlight on ones reference required scared so that these too use using visible warrant yeah",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://micro.arimamary.net/0301/",
+      "title": "#0301",
+      "description": "Wondering if I should add a…",
+      "date": "2026-12-18",
+      "topics": [
+        "colors"
+      ],
+      "description_html": "<p>Wondering if I should add a stylesw…</p>",
+      "_words": "i a add at color existing have if least my now schemes should site styleswitcher that to two wondering",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

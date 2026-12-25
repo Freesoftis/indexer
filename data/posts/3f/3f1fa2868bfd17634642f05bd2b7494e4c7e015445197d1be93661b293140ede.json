@@ -1,0 +1,61 @@
+{
+  "url": "https://kelar.org/~bandali/rss20.xml",
+  "posts": [
+    {
+      "link": "https://www.shemshak.org/~amin/emacsconf-2026-ffs.html",
+      "title": "Plain text presentations in GNU Emacs with ffs",
+      "description": "For EmacsConf 2026, I'm giving a talk about my 'ffs' package for reading, writing, editing, and presenting plain text slides: GNU ELPA:…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": " <p>For EmacsConf 2026, I'm giving a talk about my 'ffs' package for reading, writing, editing, and presenting plain text slides:</p> <ul> <li>GNU ELPA: <a href=\"https://elpa.gnu.org/packages/ffs.html\">https://elpa.gnu.org/packages/…</a></li></ul>",
+      "_words": "ffs https org 2026 amin emacsconf shemshak the www elpa for gnu html news talks video a about and because below brow can editing embedded from giving im manual my not on or package packages page plain presenting reading slides sorry sources talk text this watch web wiki will work writing you your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 3,
+        "9": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.shemshak.org/~amin/emacs-build.html",
+      "title": "Building GNU Emacs from source",
+      "description": "In the recent years, I've been configuring and building GNU Emacs from source, specifically the master branch of the emacs.git repository. Doing so allows me to use…",
+      "date": "2026-11-13",
+      "topics": [
+        "emacs",
+        "build-systems",
+        "git"
+      ],
+      "description_html": " <p>In the recent years, I've been configuring and building GNU Emacs from source, specifically the <code>master</code> branch of the <code>emacs.git</code> repository. Doing so allows me to use a…</p>",
+      "_words": "emacs the and building from in source for install my repository test to about allows also been before branch changes code configuring contribute details developments doing easily features file git gnu i its ive laest latest lisp master me of own reading recent recommend repo so sour specifically start tarballs use we with years",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.shemshak.org/~amin/emacsconf-2026-community-panel-comments.html",
+      "title": "EmacsConf 2026 community panel - my comments",
+      "description": "This is a recollection of my comments from the EmacsConf 2026 community panel recording session this past weekend, where the panellists took turns answering the…",
+      "date": "2026-11-09",
+      "topics": [
+        "forums",
+        "conferences"
+      ],
+      "description_html": " <p>This is a recollection of my comments from the EmacsConf 2026 community panel recording session this past weekend, where the panellists took turns answering the propo…</p>",
+      "_words": "the 2026 emacsconf questions a community or panel per session this to 12 addition after all and answering are before co comments conference december during emacs for from https in invited is live members minute my of on one org other panellist panellists past planned proposed q question recollection recording saturday share talks their thoughts took turns users weekend where",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

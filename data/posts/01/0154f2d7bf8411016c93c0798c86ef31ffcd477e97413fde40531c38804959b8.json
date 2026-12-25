@@ -1,0 +1,59 @@
+{
+  "url": "https://jangobrecht.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://jangobrecht.com/blog/object-permanence-and-virtual-spaces/",
+      "title": "Object Permanence and Virtual Spaces",
+      "description": "Show me again! Oh, I can’t find it. It’s gone! We know that things continue to exist, even if we can’t see, hear or touch them. We develop object permanence at eight…",
+      "date": "2026-12-10",
+      "topics": [
+        "perception"
+      ],
+      "description_html": " <p><em>Show me again! Oh, I can’t find it. It’s gone!</em></p> <p>We know that things continue to exist, even if we can’t see, hear or touch them. We develop <em>object permanence</em> at eight…</p>",
+      "_words": "the object or we and cant feeds gone of permanence to again age algorithmic app are as at attention bluesky close continue develop eight endless even exist find formerly hear i if instagram is it its just know known mastodon me messing months ne not often oh platform reels ruthlessly see shorts show switch tab that them things tiktok timelines touch twelve twitter watched what with you your youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jangobrecht.com/blog/outsourcing-your-web-browsing/",
+      "title": "Outsourcing Your Web Browsing",
+      "description": "I’m trying to sort out my thoughts on where outsourcing our browsing to LLM agents (like Claude, ChatGPT, and newcomers like Instinct) will take us in the next…",
+      "date": "2026-11-24",
+      "topics": [
+        "the-web",
+        "ai-agents",
+        "ai-search"
+      ],
+      "description_html": " <p>I’m trying to sort out my thoughts on where outsourcing our browsing to LLM agents (like Claude, ChatGPT, and newcomers like Instinct) will take us in the next couple…</p>",
+      "_words": "to how i my a and even input like the websites about agents ai article automated awareness browsing changes chatgpt claude content couple discover dont energy follow from im in instinct interact is llm longer manual need needs newcomers next no notice of often on or our out output outsourcing people previous running search sort take that this thoughts time trying understand up us use way websit where will with years",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jangobrecht.com/blog/ai-search-is-a-black-box/",
+      "title": "AI Search is a Black Box",
+      "description": "In my head I keep going around in circles: AI search is incredibly convenient. I see more and more people using AI search exclusively. Yes, that’s partly because…",
+      "date": "2026-09-21",
+      "topics": [
+        "ai-search"
+      ],
+      "description_html": " <p>In my head I keep going around in circles: AI search is incredibly convenient. I see more and more people using AI search exclusively. Yes, that’s partly because Goog…</p>",
+      "_words": "ai search the is more a and dont i in people yes accurate again always answer answers are around ask because but circles convenient conversational default exclusively experience expert feels for get going google head incredibly keep majority making many mind my ne non not of or overviews partly plausible pushes saver see simply sounding superior thats they time until users using vast you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

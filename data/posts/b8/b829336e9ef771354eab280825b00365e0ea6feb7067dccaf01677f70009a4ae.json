@@ -1,0 +1,61 @@
+{
+  "url": "https://www.chrismdp.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.chrismdp.com/youre-not-behind-on-ai/",
+      "title": "You're Not Behind on AI",
+      "description": "If you’ve spent 2026 watching other people post their AI projects and quietly wondering whether you’ve missed the boat, I have good news. You haven’t. The feeling of…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "ai-hype",
+        "ai-business"
+      ],
+      "description_html": "<p>If you’ve spent 2026 watching other people post their AI projects and quietly wondering whether you’ve missed the boat, I have good news. You haven’t. The feeling of…</p>",
+      "_words": "it the ai is of and i quietly real you youve 2026 about above around been behind being boat but choosing decades describes else everyone feeling feels film first for from gap get good got has have havent if isnt like made missed mostly newer news next on other part people plenty post problem projects seems short spent still than that their there theres time to value watch watching what whether why wondering",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.chrismdp.com/webinar-what-leaders-must-do-about-security-now/",
+      "title": "Webinar: What Leaders Must Do About Security Now",
+      "description": "A year ago, the median gap between a security flaw going public and attackers using it was 120 days. Now some flaws are used in under 24 hours. On 17 December 2026 I…",
+      "date": "2026-12-17",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": "<p>A year ago, the median gap between a security flaw going public and attackers using it was 120 days. Now some flaws are used in under 24 hours. On 17 December 2026 I…</p>",
+      "_words": "a it as i security to and in is now on the used 120 17 2026 24 about ago ai an are attackers background be because between ciso comfortable could cto days december doing ever extra faster feel feels flaw flaws gap going hand have hours like median month move moved my not notice organisation problem public ran room said seen short some something than this under using virtual was webinar what whole year you your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.chrismdp.com/your-engineers-should-report-to-product/",
+      "title": "Your Engineers Should Report To Product",
+      "description": "Imagine your team ships a new feature. The engineer used sound engineering practices and improved test coverage. The tester found a nasty bug during manual testing.…",
+      "date": "2026-12-11",
+      "topics": [
+        "testing",
+        "engineering-teams"
+      ],
+      "description_html": "<p>Imagine your team ships a new feature. The engineer used sound engineering practices and improved test coverage. The tester found a nasty bug during manual testing. B…</p>",
+      "_words": "the a their to and both engineer feature have one test tester would 1 after architecture at bit bug changing coverage discussio do during engineering fair for found good got happy hit imagine improved it late long manager managers manual meant nasty new news next not objectives of pm practices product reckoned ships sound take team testing they too used version wanted was which your",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

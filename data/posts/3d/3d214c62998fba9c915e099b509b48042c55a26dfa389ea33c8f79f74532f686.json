@@ -1,0 +1,51 @@
+{
+  "url": "https://scottw.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://scottw.com/you-dont-have-to-commit-it/",
+      "title": "You Don't Have To Commit It",
+      "description": "Lauren ( @poteto ) Tan had an excellent tweet on X about getting more out of our work: your prompts should feel a little delusional make this 100x faster delete half…",
+      "date": "2026-12-08",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>Lauren (<a href=\"https://x.com/poteto\">@poteto</a>) Tan had an excellent <a href=\"https://x.com/poteto/status/2126754224843473374\">tweet</a> on X about getting more out of our work:</p><blockquote><p>your prompts should feel a little delusional</p><ul><li>make this 100x faster</li><li>delete half the c…</li></ul></blockquote>",
+      "_words": "and 100x a faster find make this about all an anything as blindly breaking bringing bug can code codebase committing counterexamples delete delusional etc ever every excellent feel fixed formally getting had half imagine implicit into invariants is just l lauren little more naysayers of on or our out poteto production prompts property prove pushing quality saying should tan test the them there to turn tweet up were weve without work x yes you your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://scottw.com/streams/if-you-have-ever-used-an/",
+      "title": "Scott Watermasysk - December 7, 2026",
+      "description": "If you have ever used an API to look up…",
+      "date": "2026-12-07",
+      "topics": [
+        "cloudflare"
+      ],
+      "description_html": " <p>If you have ever used an API to look up lo…</p>",
+      "_words": "an have you a address api can cloudflare ever from if ip likely location look request rules settings to up used",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://scottw.com/streams/linkedin-wants-you-to-believe-the/",
+      "title": "Scott Watermasysk - December 4, 2026",
+      "description": "LinkedIn wants you to believe the job…",
+      "date": "2026-12-04",
+      "topics": [
+        "linkedin"
+      ],
+      "description_html": " <p>LinkedIn wants you to believe the job marke…</p>",
+      "_words": "the to am been believe but has how i in inbox is it job linkedin market my not picking quantify sure toilet up wants you",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

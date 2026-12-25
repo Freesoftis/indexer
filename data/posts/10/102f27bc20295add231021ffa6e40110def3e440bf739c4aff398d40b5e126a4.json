@@ -1,0 +1,56 @@
+{
+  "url": "https://www.davesresearch.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.davesresearch.com/seeking-coupling/",
+      "title": "Seek Structural Coupling",
+      "description": "The fundamental dynamic of product work is the relationship between the internal and external structure. I say “structure” specifically. The field we’re playing on…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p>The fundamental dynamic of product work is the relationship between the internal and external structure. I say “structure” specifically. The field we’re playing on is…</p>",
+      "_words": "the and structure is of are between physical tangible that things a all be bind broadly but course drive dynamic embodied events external field fundamental i in intents internal interpreted its logical more must nobody on or patterns playing product recurring relationship repeated say simply so specifically structures substrate than them those to were what work",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.davesresearch.com/game-before-method/",
+      "title": "Game Before Method",
+      "description": "Mainstream product thinking is prescriptive — it offers habits, models, and procedures to adopt or emulate. In some contexts, those prescriptions are sufficient to…",
+      "date": "2026-12-07",
+      "topics": [
+        "product-management"
+      ],
+      "description_html": "<p>Mainstream product thinking is prescriptive — it offers habits, models, and procedures to adopt or emulate. In some contexts, those prescriptions are sufficient to gu…</p>",
+      "_words": "to and or in it not product they adopt are arent break building change choices consulting contexts do dont down effective emulate encounter enough except fit guide habits hard help implicit is mainstream making many models much offer offers on others paid predictable prescriptions prescriptive procedures products resistance smarter some sufficient suggestion teams that the theres thinking those toward trying where workshops you youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.davesresearch.com/product-plan-scaffolding/",
+      "title": "Product Plan as Scaffolding",
+      "description": "Strategy in the form of long-term plans does not serve teams well in the current context of product work. I'm not speaking about long-term direction, which is…",
+      "date": "2026-11-23",
+      "topics": [
+        "product-management",
+        "planning"
+      ],
+      "description_html": "<p>Strategy in the form of long-term plans<em> </em>does not serve teams well in the current context of product work. I'm<em> </em>not speaking about long-term direction, which is critica…</p>",
+      "_words": "in not of work a is long plans product term that the youre about an and any are attempt bad big building capabilities considered context critical current defined detailed direction does doesnt done emerging form get gonna how idea if im its kind like most or payroll plan productizing project restructuring rigidly rocket serve ships speaking strategy teams things to true universally want well which workflows",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

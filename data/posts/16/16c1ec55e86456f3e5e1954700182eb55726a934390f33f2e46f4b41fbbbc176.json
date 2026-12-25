@@ -1,0 +1,57 @@
+{
+  "url": "https://lifeofpablo.com/feed/page:feed.xml",
+  "posts": [
+    {
+      "link": "https://lifeofpablo.com/",
+      "title": "Home",
+      "description": "Things about Pablo Morales I love using analog technology I…",
+      "date": "2026-12-15",
+      "topics": [
+        "travel"
+      ],
+      "description_html": " <p></p> <p>Things about <a href=\"https://lifeofpablo.com/\">Pablo Morales</a></p> <ul> <li>I love using analog technology</li> <li>I spea…</li></ul>",
+      "_words": "i check love my out about analog and english enjoy french getting morales now pablo page photos recommendations song spanish speak technology things traveling using",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://lifeofpablo.com/blog/franklin-our-little-prince",
+      "title": "Franklin - Our Little Prince",
+      "description": "This past week has been an emotional rollercoaster as we laid to rest our precious baby boy. Franklin was a beautiful tuxedo cat who lived an amazing 16 years young.…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>This past week has been an emotional rollercoaster as we laid to rest our precious baby boy. Franklin was a beautiful tuxedo cat who lived an amazing 16 years young.…</p>",
+      "_words": "he his was an amazing and as franklin my partner the to we 16 a at baby beautiful been blood boy canc cat cute diagnosed during ears emotional encountered first has houston important in laid life little lived liver long me milestones of our past patch precious present received remembers rest rollercoaster seeing sidekick soul spca story tells this tuxedo unfortunately week when who with work years young",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://lifeofpablo.com/blog/th-anniversary-tour-for-so-wrong-its-right",
+      "title": "20th anniversary tour for ‘So Wrong, It’s Right’",
+      "description": "I've been listening to the band, All Time Low since I was a kid. I remember the day the album, So Wrong, It's Right came out. It seems like it was yesterday. I love…",
+      "date": "2026-12-14",
+      "topics": [
+        "music",
+        "albums",
+        "bands"
+      ],
+      "description_html": "<p>I've been listening to the band, <a href=\"https://www.alltimelow.com/\">All Time Low</a> since I was a kid. I remember the day the album, <em>So Wrong, It's Right</em> came out. It seems like it was yesterday. I love e…</p>",
+      "_words": "i a the im to album been calling it ive listening this was with 20th all and anniversary are as band came cant day does every fathom feet find forgive ft getting grew here its juliet kid lately like lot love low me mean memories music my of old on out remember remembering right seems simms since six so song stars sunday that their there thought time tour trying under up wrong yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

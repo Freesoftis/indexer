@@ -1,0 +1,59 @@
+{
+  "url": "https://www.ooloi.org/1/feed",
+  "posts": [
+    {
+      "link": "https://www.ooloi.org/home/when-the-plates-go-beyond-ross-gould",
+      "title": "When the Plates Go Beyond Ross & Gould",
+      "description": "A key or time change at a start repeat can stand before the repeat barline or after it. The workbench now draws both, and both are in print. Beethoven, who never…",
+      "date": "2026-12-18",
+      "topics": [
+        "classical-music",
+        "art"
+      ],
+      "description_html": " <a> </a> A key or time change at a start repeat can stand before the repeat barline or after it. The workbench now draws both, and both are in print. Beethoven, who never read…",
+      "_words": "the and a at repeat after both in it of or that who always an are barline bars been beethoven before behind brought can change comments diabelli draws engraver engraving every followed handful has haydn henle him his house key knew like looked magnuss manuscript never now other page passed plate plates print put read request seek stand start style then through time to variations workbench 拾廿七",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.ooloi.org/home/a-small-explosion",
+      "title": "A Small Explosion",
+      "description": "I was working on instrument names this morning when I found myself wondering what, exactly, I was naming. Which led to a more interesting question: how the parts…",
+      "date": "2026-12-15",
+      "topics": [
+        "musical-instruments"
+      ],
+      "description_html": " <a> </a> I was working on instrument names this morning when I found myself wondering what, exactly, I was naming. Which led to a more interesting question: how the parts rela…",
+      "_words": "a the i and be in instrument is to was what 3 all been but centuries clearly consolidating consolidation continuously cooler copyists does doing exactly exploding explosion fla flutes for found have heuristic how interesting isnt it itll led more morning myself names naming on ooloi over parts passage question real reason relate score sound staves that them this three thus time when which wondering wont working write you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.ooloi.org/home/haydn-seek",
+      "title": "Haydn Seek",
+      "description": "Embraceable You ended with nested brackets and braces still to come. They came over the next three days, to any depth, with two more kinds of mark besides: the bar,…",
+      "date": "2026-12-14",
+      "topics": [
+        "musical-instruments",
+        "classical-music"
+      ],
+      "description_html": " <a> </a> <a href=\"https://www.ooloi.org/home/embraceable-you\"><em>Embraceable You</em></a> ended with nested brackets and braces still to come. They came over the next three days, to any depth, with two more kinds of mark besides: the bar, w…",
+      "_words": "a the and stands with bracket each from is level over to which any at bar besides brace braces brackets came come days depth distance embraceable end ended first for have hook hooks if in ink inside instance it its kinds left line mark minimum more moved nested next of older one or rather scores second square still sub they thin three two until violins where whole without you youd",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://ljvmiranda921.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://ljvmiranda921.github.io/notebook/2026/11/02/field-report-emnlp26/",
+      "title": "Field Report: EMNLP 2026",
+      "description": "T he EMNLP 2026 Conference in Budapest has been such a blast! This is one of the top NLP conferences in the field and I feel honored to have presented my work there.…",
+      "date": "2026-11-01",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p>The <a href=\"https://2026.emnlp.org/\">EMNLP 2026 Conference</a> in Budapest has been such a blast! This is one of the top NLP conferences in the field and I feel honored to have presented my work there. I…</p>",
+      "_words": "my i a and conference first is presented the also budapest in of paper phd there time top 2026 activities as been blast charming co conferences data emnlp enjoyed feel field firsts generation has have he honored its location multilingual nlp notch on one organizing polyglot presenting research such synthetic t teachers this to work workshop",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "9": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://ljvmiranda921.github.io/notebook/2026/09/27/llm-raspberry-pi/",
+      "title": "Running a language model on a Raspberry Pi 5",
+      "description": "W orking on a Raspberry Pi (RPi) feels like a trip back to memory lane. My undergraduate degree was in electronics engineering, and I still remember my final year…",
+      "date": "2026-09-26",
+      "topics": [
+        "programming-languages",
+        "llms"
+      ],
+      "description_html": "<p>Working on a Raspberry Pi (RPi) feels like a trip back to memory lane. My undergraduate degree was in electronics engineering, and I still remember <a href=\"https://ieeexplore.ieee.org/document/7847947\">my final year proj…</a></p>",
+      "_words": "in a my i pi raspberry 5 im language rpi the to was 1 16 230 an and back birthday blog can curious degree devices document down electronics engineering feels field final first fit gb gbp how into involved it journey lane large lay like list memory model models nlp now of on orking post price project quite ram remember running small so still that these this trip undergraduate w want we which year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ljvmiranda921.github.io/projects/2026/08/03/idle-frontier/",
+      "title": "Postscript: Idle Frontier and on developing games with AI",
+      "description": "C an you bootstrap your way from annotating data to training a frontier model in one thousand days? Play Idle Frontier! Play Idle Frontier on itch.io In this blog…",
+      "date": "2026-08-02",
+      "topics": [
+        "ai-games"
+      ],
+      "description_html": "<p>Can you bootstrap your way from annotating data to training a frontier model in one thousand days? Play Idle Frontier!</p> <p> </p> <p>In this blog post, I want to share my experienc…</p>",
+      "_words": "in a frontier my on to ai from game idle just play that the this 5 aid aided an and annotating are between blog bootstrap c call claude crowd data days developing development experience games give goal hobbyis i ill im io is itch js model no note now of one opus perspective popular post recently share shot something tempered those thousand three training want way which with workflow you your zero",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

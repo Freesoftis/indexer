@@ -1,0 +1,62 @@
+{
+  "url": "https://testerstories.com/feed/",
+  "posts": [
+    {
+      "link": "https://testerstories.com/2026/12/ai-shadow-walk-with-me-part-1/",
+      "title": "AI: Shadow Walk With Me, Part 1",
+      "description": "In my last post , I mentioned something I call the shadow walk. I gave it a paragraph and a handful of quotes and moved on, which undersells it a bit. A shadow walk…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai",
+        "ai-agents"
+      ],
+      "description_html": "<p>In my <a href=\"https://testerstories.com/2026/12/ai-a-day-in-the-work-life/\">last post</a>, I mentioned something I call the shadow walk. I gave it a paragraph and a handful of quotes and moved on, which undersells it a bit. A shadow walk is…</p>",
+      "_words": "the a and i it ai an describe in is person shadow to walk what actually agent application attempt between bit call checks code data description drives finds gap gave handful happens harder here ill last mentioned moved my of on over paragraph post quotes reads records roles shoulder simple something that their those two undersells up uses watches way whats which would writes",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://testerstories.com/2026/12/ai-a-day-in-the-work-life/",
+      "title": "AI: A Day in the Work Life",
+      "description": "It’s fairly clear by now that AI isn’t coming to software delivery; it’s already sitting in the chair next to us. It’s also fairly clear that most of what gets…",
+      "date": "2026-12-14",
+      "topics": [
+        "using-ai",
+        "ai-and-jobs",
+        "ai-coding"
+      ],
+      "description_html": "<p>It’s fairly clear by now that AI isn’t coming to software delivery; it’s already sitting in the chair next to us. It’s also fairly clear that most of what gets writte…</p>",
+      "_words": "to and its that what a ai clear day fairly i is it about actually agent alongside already also an bit breathless by cant chair code coming comments delivery describe different dismissive do drafts either enough gets here in isnt like looks more most need next now of on or pull requests runs sitting small software something stress super tester tests than the this tickets us want we when works writes written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://testerstories.com/2026/12/testability-at-the-edge-of-matter/",
+      "title": "Testability at the Edge of Matter",
+      "description": "In my previous post , I talked about what it was like to test the DØ detector at Fermilab in the early 1990s: the test stands, the calibrations, the poisoned argon.…",
+      "date": "2026-12-08",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>In my <a href=\"https://testerstories.com/2026/12/testing-at-the-edge-of-matter/\">previous post</a>, I talked about what it was like to test the DØ detector at Fermilab in the early 1990s: the test stands, the calibrations, the poisoned argon. Th…</p>",
+      "_words": "the in that was a about at fermilab goal i it like post test to 1990s 1995 actually all an and announced argon bug c calibrations detector discovery dø early elusive ever exercise for found had has how hunt itself lets my nobody now of one particle poisoned previous quark really seen service show so stands talk talked teams testability they this top treat two very want what",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

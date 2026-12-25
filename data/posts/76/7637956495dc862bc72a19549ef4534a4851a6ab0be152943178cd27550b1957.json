@@ -1,0 +1,63 @@
+{
+  "url": "https://eposig.net/feed/rss",
+  "posts": [
+    {
+      "link": "https://eposig.net/2026/11/fake-gta6-torrent/",
+      "title": "Fake GTA6 torrent",
+      "description": "I downloaded “GTA 6” so you don’t have to GTA 6 isn’t out on PC. So when a “GTA 6” torrent showed up in my qBittorrent search, I knew it was fake. The download…",
+      "date": "2026-11-27",
+      "topics": [
+        "gta"
+      ],
+      "description_html": "<h1>I downloaded “GTA 6” so you don’t have to</h1> <p>GTA 6 isn’t out on PC. So when a “GTA 6” torrent showed up in my qBittorrent search, I knew it was fake. The download didn’t…</p>",
+      "_words": "i it gta the what 6 and to a found so was when actually analysis below comes contain covers decrypting deobfuscating did didnt dont down download downloaded emulator even everything f fake football from game get happened have held how in isnt knew know my never on out pc post ps4 qbittorrent ran sample search shadps4 showed shut static this torrent tried unpacking up wanted you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://eposig.net/2026/11/eufy-weakness-39825437883856378535/",
+      "title": "Eufy HomeBase Encryption Weakness",
+      "description": "Eufy HomeBase .zxvideo Encryption Weakness Foreword: This trick is known and used by others, im just making it all known, to make everyone aware. I own a Eufy…",
+      "date": "2026-11-17",
+      "topics": [
+        "cryptography",
+        "cameras",
+        "videos"
+      ],
+      "description_html": "<h1>Eufy HomeBase .zxvideo Encryption Weakness</h1> <p>Foreword: This trick is known and used by others, im just making it all known, to make everyone aware. I own a Eufy Homebas…</p>",
+      "_words": "and eufy a homebase this to all by cam dont i im indoor known please zxvideo 1 aware been c220 cause decrypted do doing encryption everyone files foreword got harm has hate inform is it just locally make making me metadata others own pretty recordings s350 s380 screenshots sidecar stored summary tested their thumbnails trick used videos weakness which",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://eposig.net/2026/11/eufy-encryption-39825437883856378535/",
+      "title": "Encryption Weakness: What It Means for You",
+      "description": "In short Video saved on a Eufy HomeBase is locked with a scramble that can be undone by anyone who gets hold of the storage drive. The lock reuses the exact same…",
+      "date": "2026-11-11",
+      "topics": [
+        "cryptography",
+        "videos"
+      ],
+      "description_html": " <h2>In short</h2> <p>Video saved on a Eufy HomeBase is locked with a scramble that can be undone by anyone who gets hold of the storage drive. The lock reuses the exact same “key…</p>",
+      "_words": "the a is of access drive homebase in on that to video with 000 16 171 about account anyone be by can clips cloud easy encryption eufy every exact footage for gets hold hours into just key kind lock locked makes mistake my needed no normal off one or own password pattern peel physical playable recording recovered reuses roughly same saved scramble short single sound storage test this undone was which who",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

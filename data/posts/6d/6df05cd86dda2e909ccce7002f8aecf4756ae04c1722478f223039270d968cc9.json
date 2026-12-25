@@ -1,0 +1,50 @@
+{
+  "url": "https://blog.danielisz.org/feed/",
+  "posts": [
+    {
+      "link": "https://blog.danielisz.org/2025/12/25/calculating-total-space-used-by-zfs-snapshots/",
+      "title": "Calculating Total Space Used by ZFS Snapshots",
+      "description": "This command provides a simple and reliable way to calculate how much…",
+      "date": "2025-12-25",
+      "topics": [
+        "zfs"
+      ],
+      "description_html": "This command provides a simple and reliable way to calculate how much dis…",
+      "_words": "to zfs a all and are bytes calculate command consuming disk each for how in it list much on output p property provides raw reliable simple snapshot snapshots space system the this used uses way which your",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://blog.danielisz.org/2025/11/09/restoring-the-f4-launchpad-shortcut-on-macos/",
+      "title": "Restoring the F4 Launchpad shortcut on macOS",
+      "description": "The F4 key no longer opens Launchpad by default, the good news is…",
+      "date": "2025-11-09",
+      "topics": [],
+      "description_html": "The F4 key no longer opens Launchpad by default, the good news is you…",
+      "_words": "the is you a after again by can command default each f4 good hidutil it key launchpad longer lost map need news no note opens re reboot restart run setting so this time to with youll",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://blog.danielisz.org/2024/08/03/duplicity-on-digi-storage/",
+      "title": "Duplicity on Digi Storage",
+      "description": "Here is a simple script to backup your Linux/FreeBSD server or your…",
+      "date": "2024-08-03",
+      "topics": [
+        "data-storage",
+        "backups"
+      ],
+      "description_html": "Here is a simple script to backup your Linux/FreeBSD server or your m…",
+      "_words": "storage your a always as associated backup can digi find freebsd have here i im is just know linux macos many not on or rcs rds ro script server simple they this to useful users who with",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

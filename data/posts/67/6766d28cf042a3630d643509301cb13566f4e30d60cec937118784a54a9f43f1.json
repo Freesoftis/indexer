@@ -1,0 +1,53 @@
+{
+  "url": "https://lnation.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://lnation.org/blog/video-frames-and-video-kaleidoscope-a-video-from-colours-and-a-seed",
+      "title": "Video::Frames and Video::Kaleidoscope: a video from colours and a seed",
+      "description": "Video::Frames writes frames of pixels as an H.264 video in an…",
+      "date": "2026-12-13",
+      "topics": [
+        "photography",
+        "videos"
+      ],
+      "description_html": "Video::Frames writes frames of pixels as an H.264 video in an MP…",
+      "_words": "a of video an and frames kaleidoscope 264 as built colours file h in into is it join list loops mp4 no pixels seed that top turns with writes",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://lnation.org/blog/picture-lock-a-key-made-of-pictures-and-clicks",
+      "title": "Picture::Lock: a key made of pictures and clicks",
+      "description": "Picture::Lock locks a directory, a file or a string into one file, and…",
+      "date": "2026-12-06",
+      "topics": [],
+      "description_html": "Picture::Lock locks a directory, a file or a string into one file, and w…",
+      "_words": "a and it file is picture the with click directory here i into lock locks maps most of on one opens or pictures pirate places set string suits them think three what you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://lnation.org/blog/xs-coverage-for-perl-introducing-devel-xscover",
+      "title": "XS coverage for Perl",
+      "description": "Most of my modules these days are XS. Devel::Cover tells me the…",
+      "date": "2026-11-03",
+      "topics": [
+        "perl",
+        "command-line"
+      ],
+      "description_html": "Most of my modules these days are XS. Devel::Cover tells me the…",
+      "_words": "devel of the a about and are c command cover covered days fixes fully in is line little me modules most my one perl says single tells that them these underneath with xs xscover",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

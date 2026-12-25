@@ -1,0 +1,57 @@
+{
+  "url": "https://matterco.co/feed/",
+  "posts": [
+    {
+      "link": "https://matterco.co/taking-stock/",
+      "title": "Taking Stock",
+      "description": "It’s mid-December, and the office is in full holiday-sprint-spirit. Everyone is doing their level best to shovel the work off their desk so they can get home to…",
+      "date": "2026-12-14",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "<p></p> <p>It’s mid-December, and the office is in full holiday-sprint-spirit. Everyone is doing their level best to shovel the work off their desk so they can get home to their…</p>",
+      "_words": "the a is their and holiday in parties to with 9 adult an are attended b best between by can colleagues come december desk doing everyone exchange families festive follow full get gift grown happy home hours hungover its level light m meeting mid mind numbers of off office peace picture post presenting quarterly reindeer several shovel shovelfuls slightly so spirit sprint sweater that they ugly up who work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://matterco.co/treasure-creation/",
+      "title": "Treasure Creation",
+      "description": "Walk past any bookstore table this year, and the same three words look back at you from the covers: meaning, mattering, purpose. Within the last year, Daniel Coyle (…",
+      "date": "2026-11-26",
+      "topics": [
+        "meaning-of-life",
+        "book-reviews"
+      ],
+      "description_html": "<p></p> <p>Walk past any bookstore table this year, and the same three words look back at you from the covers: <strong>meaning, mattering, purpose.</strong></p> <p>Within the last year, Daniel Coyle (<a href=\"https://us.list-manage.com/NKY8RbOf9ET?e=0184af4a62&amp;c2id=292f9cca55903705909d726bc366de0e\"><em>F…</em></a></p>",
+      "_words": "the and to a life meaning of year about adam again any arthur at authors back bill book bookstore brooks burnett collins covers coyle daniel dave design duo each evans final flourish from good grant great how jim last live look make mattering meaningful past perennial published purpose quest same stanford table them think this three turn vibe walk what when within words you your",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://matterco.co/heavy-sigh/",
+      "title": "Heavy Sigh",
+      "description": "Early in my career, I worked for a man who had a particular way of showing his displeasure. When an idea reached him that he didn’t like, he exhaled, long and heavy,…",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": " <p>Early in my career, I worked for a man who had a particular way of showing his displeasure. When an idea reached him that he didn’t like, he exhaled, long and heavy,…</p>",
+      "_words": "a of to and he him my could his i the alternative an as avenues became behind but career colleagues course didnt displeasure early exhaled eyes find for formalized frame from glasses had heavy how idea ideas in instinctive like long man month never on other pair particular put quickly reached read rolled showing side stylish table team that them thick this understood w was way we when where which who within worked",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    }
+  ]
+}

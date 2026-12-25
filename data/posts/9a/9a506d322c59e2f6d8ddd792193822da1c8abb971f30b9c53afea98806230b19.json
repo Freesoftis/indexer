@@ -1,0 +1,62 @@
+{
+  "url": "https://niqwithq.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://niqwithq.com/posts/being-a-writer",
+      "title": "Being a Writer",
+      "description": "The English language makes it very easy to be a writer. A writer is someone who writes. It's as simple as that. Thank you, English. If you are a German speaker…",
+      "date": "2026-12-17",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>The English language makes it very easy to be a writer. A writer is someone who writes. It's as simple as that. Thank you, English.</p> <p>If you are a German speaker howeve…</p>",
+      "_words": "a is german its the to writer you as author big easy english language little shot this very an are authored be become being claim complicated example have how however i if in isnt it just last makes more of on one own requires simple someone something speaker term thank that things time unpractical was when which while who wor writes wrote",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://niqwithq.com/posts/can-we-go-back",
+      "title": "Can we go back?",
+      "description": "Sometimes it feels like Silicon Valley is waiting somewhere behind the scenes, proudly expecting the world to respond to their work. \"Look at us!\", they'd say. \"Look…",
+      "date": "2026-12-16",
+      "topics": [
+        "silicon-valley",
+        "ai"
+      ],
+      "description_html": "<p>Sometimes it feels like Silicon Valley is waiting somewhere behind the scenes, proudly expecting the world to respond to their work. \"Look at us!\", they'd say. \"Look…</p>",
+      "_words": "it is at have look the we work does done its like say theyd to us world again ai and artificial behind beta come created do doesnt expectantly expecting feels good greatness half i intelligence isnt looking not on our proudly ready reliably respond scenes silicon sometimes somewhere their they think valley waiting what whole wonder you",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://niqwithq.com/posts/drowning-in-todoist",
+      "title": "Drowning in Todoist",
+      "description": "I'm not swamped. I wish I was. I used to be. Being swamped was my drug. Todoist was my religion, karma my fuel. Thanks to the app's gamification I got incredibly…",
+      "date": "2026-12-15",
+      "topics": [
+        "todoist",
+        "task-management",
+        "productivity"
+      ],
+      "description_html": "<p>I'm not swamped. I wish I was. I used to be. Being swamped was my drug. Todoist was my religion, karma my fuel. Thanks to the app's gamification I got incredibly prod…</p>",
+      "_words": "i my to and the was goals got not per productive productivity swamped todoist allow apps be because being conversational day did down drug even for from fuel gamification helped hooked im incredibly karma keep me mundane myself needed of on only reach religion rest right schedule so sometimes start streak tasks thanks that todos too ui up used week wish wouldnt write",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

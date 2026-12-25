@@ -1,0 +1,55 @@
+{
+  "url": "https://fintelegram.com/feed/",
+  "posts": [
+    {
+      "link": "https://fintelegram.com/kucoin-isolation-sanctions-outflows-liquidity-risk/",
+      "title": "THE KUCOIN ISOLATION: Binance and Kraken Restrict Transfers as Europe’s Sanctions Become Operational",
+      "description": "Europe’s transaction ban against KuCoin Global is spreading into the operational infrastructure of the crypto industry. Binance and Kraken have announced transfer…",
+      "date": "2026-12-19",
+      "topics": [
+        "crypto-exchanges",
+        "bitcoin",
+        "eu-policy"
+      ],
+      "description_html": " <p><strong>Europe’s transaction ban against KuCoin Global is spreading into the operational infrastructure of the crypto industry. Binance and Kraken have announced transfer res…</strong></p>",
+      "_words": "the and crypto exchange against an announced assets backed ban binance but can case chain confidence customer data enforcement europes flash from ft fully global have identified increasingly indicate industry infrastructure insists into is isolated kraken kucoin kucoins liqui liquidity net of on operational outflows pressures recent regulatory remain restrictions sanctions significant simultaneous spreading that transaction transfer wallets while withstand",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://fintelegram.com/kucoin-control-paradox-hong-kong-ownership-firewall/",
+      "title": "THE KUCOIN CONTROL PARADOX: One Hong Kong Owner. Six European Entities. Who Really Controls KuCoin EU?",
+      "description": "One day after KuCoin EU announced a corporate firewall to reinforce its operational independence from its sanctioned global counterpart, Austrian corporate register…",
+      "date": "2026-12-19",
+      "topics": [
+        "eu-policy"
+      ],
+      "description_html": " <p><strong>One day after KuCoin EU announced a corporate firewall to reinforce its operational independence from its sanctioned global counterpart, Austrian corporate register r…</strong></p>",
+      "_words": "corporate kucoin the a european firewall from global its management to after an and announced architecture austrian bc can ceo chain companys concentrated connects counterpart day departure document effective entities eu ft holding hong independence ins kong leading network of one operate operational ownership records register reinforce remains sanctioned sanctions six this unchanged within wong yet",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://fintelegram.com/mica-zombie-kucoin-eu-license-without-business/",
+      "title": "THE MiCA ZOMBIE: KuCoin EU and the Economics of a License Without a Business",
+      "description": "386 days after receiving its coveted European crypto authorization, KuCoin EU remains commercially restricted. Trading and deposits have been suspended for 317 days.…",
+      "date": "2026-12-18",
+      "topics": [
+        "eu-policy"
+      ],
+      "description_html": " <p><strong>386 days after receiving its coveted European crypto authorization, KuCoin EU remains commercially restricted. Trading and deposits have been suspended for 317 days.…</strong></p>",
+      "_words": "its remains business crypto days european has suspended the while 317 386 a after alive and austrian austrias authorization been but can commercial commercially coveted deposits entity eu financial for ft global have here imposed insi insists is it kucoin kucoins license model now operator prohibited receiving regulator restricted restrictions separate stay survive three to trading transactions union when with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

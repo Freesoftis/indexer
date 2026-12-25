@@ -1,0 +1,55 @@
+{
+  "url": "https://roelvanderven.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://roelvanderven.com/posts/this-meeting-could-have-been-a-prompt/",
+      "title": "This meeting could have been a prompt",
+      "description": "A lot of the meetings on my calendar today seem to exist to gather something. Get everyone’s status so the group can align. Articulate two options side by side to…",
+      "date": "2026-10-09",
+      "topics": [
+        "meetings"
+      ],
+      "description_html": "<p>A lot of the meetings on my calendar today seem to exist to gather something. Get everyone’s status so the group can align. Articulate two options side by side to com…</p>",
+      "_words": "a the to of and can in now people room side align all already an another are articulate be by calendar case compare context create docs each everyones exist for from full gather get group hour humans information is it lot meetings model most moving my on one options place prompt read report right seem so something status take takes that there threads today trackers two used we werent what who",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://roelvanderven.com/posts/please-no-more-whatsapp/",
+      "title": "Please no more WhatsApp",
+      "description": "Someone drops a link in a chat: “I made a WhatsApp group for this, join here.” A school project, a street party, a daycare parents exchange, yet…",
+      "date": "2026-07-03",
+      "topics": [
+        "whatsapp"
+      ],
+      "description_html": "<p>Someone drops a link in a chat: “I made a WhatsApp group for this, join here.” A school project, a street party, a daycare parents exchange, yet a…</p>",
+      "_words": "a it and are group i in of people the whatsapp you all almost another basically chat daycare drops easy everyone exchange fifteen finds flowing for friction get getting here initiative install is itself join know link made minute neighbourhood once organizes parents party photos project removes school someone street super talking thing this within yet",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://roelvanderven.com/posts/word-search-puzzle-generator/",
+      "title": "A word search generator for a six-year-old who loves letters",
+      "description": "Our youngest is six and deep in the phase where letters are magic. She fills pages with experiments: her name, words she’s sounded out, invented spellings that are…",
+      "date": "2026-05-18",
+      "topics": [],
+      "description_html": "<p>Our youngest is six and deep in the phase where letters are magic. She fills pages with experiments: her name, words she’s sounded out, invented spellings that are al…</p>",
+      "_words": "and she the are in is letters words almost believe cant charming circling clicking clicks deep doing experiments fills for grids her hunt into invented it its loves magic moment more name of one our out pages phase picks place puzzles quite reading real right rows scanning search shes short simple six somehow something sounded spellings started that themes things those time together watching we where with word you youngest youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

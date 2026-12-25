@@ -1,0 +1,53 @@
+{
+  "url": "https://samueldays.tumblr.com/rss",
+  "posts": [
+    {
+      "link": "https://samueldays.tumblr.com/post/836358529258553344",
+      "title": "Gödel’s incompleteness theorem in casual English",
+      "description": "IMO, casual explainers of Gödel’s theorem often focus too narrowly on the theorem itself, and end up not being very casual because they have to explain the context…",
+      "date": "2026-12-18",
+      "topics": [
+        "math-proofs",
+        "logic"
+      ],
+      "description_html": "<p>IMO, casual explainers of Gödel’s theorem often focus too narrowly on the theorem itself, and end up not being very casual because they have to explain the context ba…</p>",
+      "_words": "to a and the because casual context explainers going of theorem what with about argue as backwards basically be being but can counted end explain fight focus follow godels have hopefully im imo is it its itself keep logic longer lot math meant narrowly not often on professors proof prove real showing simpler so some somethin something start teams than they this too track up used very you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://samueldays.tumblr.com/post/836357973645393920",
+      "title": null,
+      "description": "sha…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p><a href=\"https://shabbytigers.tumblr.com/post/668318266857570304\">shab…</a></p>",
+      "_words": "shabbytigers",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://samueldays.tumblr.com/post/836356609398685696",
+      "title": "I have heard of them and they don’t resolve the dilemma, lemme rephrase the first horn from “The…",
+      "description": "gearboxpraexology : samueldays : isaacsapphire : sistersorrow : byjove : how the fuck are you an anti-immigration libertarian lol. “I should be allowed to drive…",
+      "date": "2026-12-18",
+      "topics": [
+        "political-ideology"
+      ],
+      "description_html": "<p><a href=\"https://gearboxpraexology.tumblr.com/post/836355691616878592/you-can-really-tell-when-nobody-in-a-conversation\">gearboxpraexology</a>:</p><blockquote><p><a href=\"https://samueldays.tumblr.com/post/836354407429996544/the-immigrants-will-not-vote-for-libertarianism\">samueldays</a>:</p><blockquote><p><a href=\"https://isaacsapphire.tumblr.com/post/836349540327096320/seems-a-bit-unfair-to-only-judge-one-ideology-by\">isaacsapphire</a>:</p><blockquote><p><a href=\"https://sistersorrow.tumblr.com/post/832575170826928128/libertarianism-in-most-of-its-forms-lacks-any\">sistersorrow</a>:</p><blockquote><p><a href=\"https://byjove.tumblr.com/post/832574460356870144/how-the-fuck-are-you-an-anti-immigration\">byjove</a>:</p><blockquote><p>how the fuck are you an anti-immigration libertarian lol. “I should be allowed to drive drunk and witho…</p></blockquote></blockquote></blockquote></blockquote></blockquote>",
+      "_words": "the of to you an are in me with 100 a allowed and anti any as be being beyond bureaucracy but byjove cant coherent cross do drive drunk earth fine forms fuck gearboxpraexology getting go how i idea ideology imaginary immigration isaacsapphire its key lacks libertarian libertarianism license line lol most need on other peop samueldays should sistersorrow state tell there they through way what without word years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

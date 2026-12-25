@@ -1,0 +1,58 @@
+{
+  "url": "https://serdardogruyol.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://serdardogruyol.com/your-p99-is-lying-to-you-building-iyl",
+      "title": "Your p99 Is Lying to You: Building iyl in 6,000 Lines of iyi",
+      "description": "Six months ago I shipped cryload 5.0.0 , a CI-first HTTP load tester written in Crystal. It solved a specific annoyance: failing a pipeline when p99 crossed a…",
+      "date": "2026-12-16",
+      "topics": [
+        "testing",
+        "latency"
+      ],
+      "description_html": "<p>Six months ago I shipped <a href=\"https://serdardogruyol.com/cryload-5-release\">cryload 5.0.0</a>, a CI-first HTTP load tester written in Crystal. It solved a specific annoyance: failing a pipeline when p99 crossed a threshol…</p>",
+      "_words": "a the in 0 and failing first i load moment server when 5 ago annoyance awk back bash build byte ci client comes crossed cryload crystal fast from happened how http it lying measures middle months most number of p99 pipeline realized request response run shipped six solved specific stalled still tester testers that then threshold time to was watched what without wrapping writes written wrk your",
+      "_counts": {
+        "0": 8,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://serdardogruyol.com/why-i-built-iyi",
+      "title": "Why I Built iyi: 10 Years of Crystal, and the One Rule I Couldn’t Add",
+      "description": "I have been writing Crystal for over ten years. I built Kemal in it, I maintain libraries in it, and I still think it is one of the nicest languages to read and…",
+      "date": "2026-11-03",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>I have been writing Crystal for over ten years. I built Kemal in it, I maintain libraries in it, and I still think it is one of the nicest languages to read and write…</p>",
+      "_words": "a i is it the of wait about and been beginning change crystal for in line on one project ten to write years am an another built complaint dozen edit explanation few files has have kemal languages libraries loop maintain my nicest not noticin or over read second sentence small so still stop think this three two with writing you",
+      "_counts": {
+        "0": 5,
+        "5": 3,
+        "7": 2,
+        "23": 1
+      }
+    },
+    {
+      "link": "https://serdardogruyol.com/hahwul-joins-kemal-core-team",
+      "title": "HAHWUL joins the Kemal Core Team as Security Lead",
+      "description": "Originally published on the Kemal blog . Kemal is a Fast, Effective, Simple web framework for Crystal . Hello everyone, I have a special announcement today :tada:…",
+      "date": "2026-08-27",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<p><em>Originally published on the <a href=\"https://kemalcr.com/blog/2026/08/27/hahwul-joins-kemal-core-team/\">Kemal blog</a>.</em></p> <blockquote> <p>Kemal is a Fast, Effective, Simple web framework for <a href=\"https://crystal-lang.org/\">Crystal</a>.</p> </blockquote> <p>Hello everyone,</p> <p>I have a special announcement today :tada:</p> <p><strong><a href=\"https://hahwul.com\">HAHWU…</a></strong></p>",
+      "_words": "the kemal on security a and as blog hahwul is it team actually announcement around author based core crystal effective engineer everyone fast for framework hacker has have he hello his hwan i joined korea lead lee of offensive open originally published shared shield simple source south special stronger tada teams that today tools up use web welcome well who with world wrote x you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

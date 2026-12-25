@@ -1,0 +1,60 @@
+{
+  "url": "https://frozen-octopus.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://frozen-octopus.com/news/2026/12/11/paper-filter",
+      "title": "Paper is a Filter",
+      "description": "Paper is a filter and that idea is on my mind this week. I filter my coffee through a filter and it blocks all the impurities from entering my cup. It works very…",
+      "date": "2026-12-12",
+      "topics": [
+        "ideas"
+      ],
+      "description_html": " <p>Paper is a filter and that idea is on my mind this week. I filter my coffee through a filter and it blocks all the impurities from entering my cup. It works very well…</p>",
+      "_words": "a and i my filter into the am idea is it on paper that this through with ability actually all anything assistant at blocks brain clothespin coffee context contexts cup each entering filtering finding for from give good have ideas impurities infinite leaning like mind one piles pops robot scrap seems sorting task tasks thing to very w week well wood work works writing yourself",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://frozen-octopus.com/news/2026/12/02/flattening-dust-mountain",
+      "title": "Flattening Dust Mountain",
+      "description": "It must be a December thing but I have found myself starting to draw lines in the sand for inboxes. Kind of a soft landing for the end of 2026 by trying to not add…",
+      "date": "2026-12-03",
+      "topics": [],
+      "description_html": " <p>It must be a December thing but I have found myself starting to draw lines in the sand for inboxes. Kind of a soft landing for the end of 2026 by trying to not add ne…</p>",
+      "_words": "the a as for of tasks to be dust from i in is it much out possible 2026 add and band becomes but by calendar clear coming day december draw end even found good have himekuri idiom inboxes kind landing last lines micro month mountain move must my myself new not on piled sand sign soft starting system that there thing this took trying up will work year yes",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://frozen-octopus.com/news/2026/11/25/tiny-fun-apps-sound-and-time",
+      "title": "Tiny but Fun Apps for Sound and Time",
+      "description": "Two application recommendations for today. Both are small but both make my Mac a little bit more fun/useful to use. They deal with sound and time. Time Himekuri…",
+      "date": "2026-11-26",
+      "topics": [
+        "calendars",
+        "apps",
+        "mac"
+      ],
+      "description_html": " <p>Two application recommendations for today. Both are small but both make my Mac a little bit more fun/useful to use. They deal with sound and time.</p> <h2>Time</h2> <p><a href=\"https://himekuri.app\">Himekuri</a> (free…</p>",
+      "_words": "the i a app calendar and both have himekuri is more off that time with already application apps are because beyond bit built but date deal desktop donation first for free fun get hell initially into it laptop little mac make my need of old on one pages recommendations ritual sits small sound suggested tear tearing they this thought three to today two use useful which wouldnt you your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

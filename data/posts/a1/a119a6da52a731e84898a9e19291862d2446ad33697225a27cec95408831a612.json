@@ -1,0 +1,55 @@
+{
+  "url": "https://polytechnic.co.uk/blog/rss/",
+  "posts": [
+    {
+      "link": "https://polytechnic.co.uk/blog/2026/10/random-stuff-24th-october-2026/",
+      "title": "Random stuff 24th October 2026",
+      "description": "In their walknotes last week, DW ended with: Post, before you become a person that doesn’t post. …and, I realised I have once again become a \"person that doesn't…",
+      "date": "2026-10-24",
+      "topics": [],
+      "description_html": " <p>In their <a href=\"https://walknotes.com/2026/10/18/18-october-2026/\">walknotes</a> last week, DW ended with:</p> <blockquote> <p>Post, before you become a person that doesn’t post.</p> </blockquote> <p>…and, I realised I have once again become a \"person that doesn't post…</p>",
+      "_words": "that i me post a again and become doesnt dw in is off person so their to with 1password always annoyed b because been before current currently digital ended fascists fix for future gets going happening happens have kick last looking move moved no ocean of once order particular past realised really some stuff supporting thanks thats the thing this try walknotes week when whole you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://polytechnic.co.uk/blog/2026/06/more-self-hosted-music-musings/",
+      "title": "More self-hosted music musings",
+      "description": "It's hot as hell today, 33C today, 34C tomorrow. My brain is mush, so seen as I haven't written anything in a while, and in attempt to be somewhat productive it's…",
+      "date": "2026-06-24",
+      "topics": [
+        "music"
+      ],
+      "description_html": " <p>It's hot as hell today, 33C today, 34C tomorrow. My brain is mush, so seen as I haven't written anything in a while, and in attempt to be somewhat productive it's tim…</p>",
+      "_words": "in a and i about ago an as its music my of that the thing today 33c 34c across albums anything attempt backup be been bitrot brain came copy dealing drive eight for from had hard havent hell hosting hot is ive library loft missing month mush old on one or parts productive random score seen self seven so some somewhat sort spelunking time to tomorrow tracks two update was while whole with written years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://polytechnic.co.uk/blog/2026/04/web-day-out-12-march-2026/",
+      "title": "Web Day Out - 12 March 2026",
+      "description": "(I meant to post this the weekend after the conference, but between me coming down with the lurgy, and then my server having some issues, it's taken me until now to…",
+      "date": "2026-04-02",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": " <p>(I meant to post this the weekend after the conference, but between me coming down with the lurgy, and then my server having some issues, it's taken me until now to g…</p>",
+      "_words": "the web a day to and conference i in me my of 12th about after all as attending beautiful between billed brighton browsers but can clearlefts coming css dedicated do down event frameworks get had having html issues it its itself ja just latest lurgy march meant no now on one out platform pleasure post server shit smattering some taken then this today together until vanilla was weekend what with you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

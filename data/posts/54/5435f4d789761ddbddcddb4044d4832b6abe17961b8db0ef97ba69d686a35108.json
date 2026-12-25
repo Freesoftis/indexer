@@ -1,0 +1,64 @@
+{
+  "url": "https://the.codegardener.com/rss/",
+  "posts": [
+    {
+      "link": "https://the.codegardener.com/the-hardware-store-and-the-cost-of-software-maintenance/",
+      "title": "The Hardware Store and the Cost of Software Maintenance",
+      "description": "⚠️ Nota bene: This post is theoretical. I've not tried this approach. I'm putting it out there in the world as a thought experiment. A Bag of Bolts So, a few weeks…",
+      "date": "2026-08-20",
+      "topics": [
+        "hardware",
+        "shelves",
+        "diy-fabrication"
+      ],
+      "description_html": "⚠️Nota bene: This post is theoretical. I've not tried this approach. I'm putting it out there in the world as a thought experiment.<h2>A Bag of Bolts</h2><p>So, a few weeks ago,…</p>",
+      "_words": "the to a i hardware of as bag bolts but buy few in not some this ago and approach began bene bin bins bolt bucks bulk cabinets casters clea couple decided every experiment filling from had im is it ive label matched most mount my nota noticed out post putting quickly same save size so store that them theoretical there thought tried was weeks went world",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://the.codegardener.com/red-green-premature-refactor/",
+      "title": "Red, Green, Premature Refactor",
+      "description": "\"Red, green, refactor\" promotes premature abstraction. I had all the information to come to this conclusion 20 years ago. I'm embarrassed to admit how long it…",
+      "date": "2026-03-13",
+      "topics": [
+        "abstraction",
+        "refactoring"
+      ],
+      "description_html": "<p>\"Red, green, refactor\" promotes premature abstraction.</p><p>I had all the information to come to this conclusion 20 years ago. I'm embarrassed to admit how long it actually…</p>",
+      "_words": "to and how i me question that the ward was with 20 2003 2005 a abstraction actually admit ago all answer around at between come conclusion cunningham do eating embarrassed extreme green group had his im information it just long makes meeting met night no one peppering pizza premature presentation programming promotes questions rather really red refactor sat say seattle sometime stuck there this took users we well what years",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://the.codegardener.com/indispensable/",
+      "title": "Indispensable",
+      "description": "In 1962, an IBM mainframe computed the flight data for a manned spaceflight for the first time. The astronaut on board that mission, John Glenn, refused to fly until…",
+      "date": "2026-03-10",
+      "topics": [
+        "space-exploration",
+        "computer-history",
+        "history-of-science"
+      ],
+      "description_html": "<p>In 1962, an IBM mainframe computed the flight data for a manned spaceflight for the first time. The astronaut on board that mission, John Glenn, refused to fly until…</p>",
+      "_words": "the for a by an astronaut data former human mathematician that 1962 accuracy asking board computed computer computers confirmed could dorothy first flight fly fortran glenn had hand her ibm in john johnson katherine machine mainframe manned mission name nasa of on programmers refused reputation rol run so spaceflight taught team themselves they time to took until vaughans was whod whose",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

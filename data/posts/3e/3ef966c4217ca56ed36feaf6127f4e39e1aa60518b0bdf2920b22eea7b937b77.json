@@ -1,0 +1,60 @@
+{
+  "url": "https://jacco.ompf2.com/feed/",
+  "posts": [
+    {
+      "link": "https://jacco.ompf2.com/2026/03/07/rendering-for-delta-3d-on-msx2/",
+      "title": "Rendering for DELTA – 3D on MSX2",
+      "description": "Recently we ( BUas colleague Peter van Dranen and me) released a 3D racing game for the MSX2 retro platform: A 1986 Z80-based home computer standard, supported by…",
+      "date": "2026-03-07",
+      "topics": [
+        "rendering",
+        "retro-gaming",
+        "game-graphics"
+      ],
+      "description_html": " <p>Recently we (<a href=\"https://www.buas.nl/\">BUas</a> colleague Peter van Dranen and me) released a 3D racing game for the MSX2 retro platform: A 1986 Z80-based home computer standard, supported by all…</p>",
+      "_words": "and the a 3d at based graphics msx2 on platform time 1 1986 64 additionally all buas by c64 colleague commodore computer dranen figure for game hardware home including is j jvc least left major manufacturers me msx normally not of one panasonic peter philips racing recently released render retro sony spectrum sprite standard support supported this tile toshiba van was we were which with would z80 zx",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jacco.ompf2.com/2025/05/20/bvh-quality-beyond-sbvh/",
+      "title": "BVH Quality: Beyond SBVH",
+      "description": "Abstract This article describes some recent experiments in the quest for the “Ultimate BVH” for ray tracing in games. We revisit several algorithms: full sweep SAH…",
+      "date": "2025-05-20",
+      "topics": [
+        "ray-tracing",
+        "game-graphics"
+      ],
+      "description_html": " <h3>Abstract</h3> <p>This article describes some recent experiments in the quest for the “Ultimate BVH” for ray tracing in games. We revisit several algorithms: <em>full sweep</em> SAH BV…</p>",
+      "_words": "bvh for construction in the we and some spatial splits that a abstract additionally algorithms article be bin binned by count describes experiments finally full game games gpu h have impact important is like major on optimization out ploc quality quest ray recent reinserting revisit sah scenes several show steps subtrees sweep take this to towa tracing turns typical ultimate used",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jacco.ompf2.com/2025/01/25/tinybvh-manual-advanced/",
+      "title": "TinyBVH – Manual – Advanced",
+      "description": "This document describes the TinyBVH header-only library for Bounding Volume Hierarchy construction and traversal, with a focus on ray tracing on CPU and GPU – to be…",
+      "date": "2025-01-25",
+      "topics": [
+        "ray-tracing",
+        "low-level-programming"
+      ],
+      "description_html": " <p>This document describes the TinyBVH header-only library for Bounding Volume Hierarchy construction and traversal, with a focus on ray tracing on CPU and GPU – to be u…</p>",
+      "_words": "a and document is on ray this tinybvh for gpu in the tracing with 0 1 9 advanced alternative audio available basic be blas bounding building bvh compact construction cpu currently describes documents focus github graphics header hierarchy layouts library license manual mit multiple only open or physics source split sync tlas to topics tr traversal up use used version volume",
+      "_counts": {
+        "0": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

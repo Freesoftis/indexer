@@ -1,0 +1,49 @@
+{
+  "url": "https://larstofus.com/feed/",
+  "posts": [
+    {
+      "link": "https://larstofus.com/2026/11/15/why-copying-badly-named-assets-can-freeze-unreal/",
+      "title": "Why copying badly named assets can freeze Unreal",
+      "description": "Recently I found myself setting up another test project for some potential editor startup optimizations (if you follow my blog for a while now this part probably…",
+      "date": "2026-11-15",
+      "topics": [],
+      "_words": "the i editor for to a assets my of potential slower surprise this up you and another asset became because before blog bunch but count doesnt duplicated duplicating even folder follow found if impact in issues mo myself now on optimizations part performance probably project pure recently repeatedly restarted same see setting show small some start started startup test wanted while",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://larstofus.com/2026/10/11/speeding-up-the-unreal-editor-by-not-using-unnecessarily-secure-hash-methods/",
+      "title": "Speeding up the Unreal editor by… not using unnecessarily secure hash methods",
+      "description": "One good trick when trying to look for ways to optimize software is to stay away from areas that are very likely already quite well optimized, and instead focus on…",
+      "date": "2026-10-11",
+      "topics": [],
+      "_words": "the to are areas editor is of or profiling that this well when again already and as away because been creation dont during either files focus for from good have i in instead launch likely loading localization look might mostly my obscure on one optimization optimize optimized ove overlooked past quite regular sessions show shown skip so software stay tactic they too tooltip trick trying up very ways why with worked",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://larstofus.com/2026/08/16/speeding-up-the-unreal-editor-launch-again-by-not-loading-1585-files/",
+      "title": "Speeding up the Unreal Editor launch (again) by not loading 1585 files",
+      "description": "After writing one article on how to speed up Unreal’s editor launch by not spawning 38000 tooltips and one on how to speed it up further by not opening 5500 files…",
+      "date": "2026-08-16",
+      "topics": [
+        "performance"
+      ],
+      "_words": "the and by one for how i not of on speed to up 38000 5 5500 8 a after all another article be better curiosity described easy editor files finding fixes found fruits further getting hanging in into it just launch looking low me merged my myself now opening optimization passed profiling right session short sort spawning stopped substantial surely time told took tooltips topic unreals well were wh while wouldnt writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

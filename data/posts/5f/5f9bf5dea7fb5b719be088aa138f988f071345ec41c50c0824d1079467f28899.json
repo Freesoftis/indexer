@@ -1,0 +1,56 @@
+{
+  "url": "https://www.makingmolecules.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.makingmolecules.com/blog/introtomassspectrometry",
+      "title": "An Introduction to Mass Spectrometry",
+      "description": "A disclaimer: I'm stepping outside my expertise as an organic chemist to write about mass spectrometry. This makes me nervous because I might make errors or…",
+      "date": "2026-10-20",
+      "topics": [
+        "chemistry"
+      ],
+      "description_html": "<p><strong><em>A disclaimer:</em></strong> I'm stepping outside my expertise as an organic chemist to write about mass spectrometry. This makes me nervous because I might make errors or oversimpl…</p>",
+      "_words": "this to an but experts for im is me that the these a about are arsehats as because called chemist concepts constructively disclaimer draft errors expertise far first has helpfully highlight i in intertubes it leave less love make makes mass might mistakes my nervous not of or organic others outside oversimplify paragraph people polite print some spectrometry stepping summary taught there too undergra understatement who write",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.makingmolecules.com/blog/sigmatropic-rearrangements",
+      "title": "Pericyclic Reactions: Sigmatropic Rearrangements",
+      "description": "Introduction Pericyclic reactions are characterized by a cyclic transition state in which there is a cyclic arrangement of orbitals and the reorganization of σ and π…",
+      "date": "2026-08-25",
+      "topics": [
+        "chemistry"
+      ],
+      "description_html": "<h2><strong>Introduction</strong></h2><p>Pericyclic reactions are characterized by a cyclic transition state in which there is a cyclic arrangement of orbitals and the reorganization of σ and π b…</p>",
+      "_words": "and in a cyclic i of this is orbitals pericyclic the to about are arrangement as avoided bond bonds breaking by characterized concerted continue cycloadditions discussion fashion formation intend introduction know means move my need occurs onto or place reaction reactions rearrangements reorganization sigmatropic simultaneous state system takes talking that there transition vein what which within you π σ",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.makingmolecules.com/blog/dipolarcycloadditions",
+      "title": "1,3-Dipolar Cycloadditions",
+      "description": "Introduction The last two summaries have outlined the Diels-Alder reaction, a concerted pericyclic cycloaddition between a diene and a dienophile. The reaction…",
+      "date": "2026-07-28",
+      "topics": [
+        "chemistry"
+      ],
+      "description_html": "<h2><strong>Introduction</strong></h2><p>The last two summaries have outlined the Diels-Alder reaction, a concerted pericyclic cycloaddition between a diene and a dienophile. The reaction proceed…</p>",
+      "_words": "the a reaction 2 4+ alder brackets cycloaddition diels for also amongst and aromatic atoms be between by can case change classified concerted counting den diene dienophile electron electrons else english everyone from have huckel in introduction involved involving is last or outlined parentheses pericyclic proceeds six square state summaries through to transition two us where which",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

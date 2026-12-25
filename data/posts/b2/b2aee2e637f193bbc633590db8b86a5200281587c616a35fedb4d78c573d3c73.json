@@ -1,0 +1,56 @@
+{
+  "url": "https://jadagul.tumblr.com/rss",
+  "posts": [
+    {
+      "link": "https://jadagul.tumblr.com/post/836179928345149440",
+      "title": "Apparently a second pre-2022 Pangram false positive has dropped.",
+      "description": "Apparently a second pre-2022 Pangram false positive has dropped. It’s “a…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>Apparently a second pre-2022 Pangram false positive has dropped.</p><p>It’s “a 750-wo…</p>",
+      "_words": "a from pangram pre 2022 750 amazing and apparently article atlantic chatbot dropped era erotic false good has hypnosis in its literary live on positive prizes script second the this times truly very we word",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://jadagul.tumblr.com/post/836098678545629184",
+      "title": "#i am being prickly here bc i really do despise this whole#attitude you sometimes see that rejects…",
+      "description": "tanadrin : tanadrin : tanadrin : i’m going to start a political party that’s like one of those insane european driver’s rights parties, but for pedestrians. our…",
+      "date": "2026-12-15",
+      "topics": [
+        "public-transit",
+        "political-parties",
+        "transportation"
+      ],
+      "description_html": "<p><a href=\"https://tanadrin.tumblr.com/post/836097745853005824/theres-a-serious-point-to-be-made-here-about-the\">tanadrin</a>:</p><blockquote><p><a href=\"https://tanadrin.tumblr.com/post/834900850547851264/a-really-radicalizing-moment-for-me-personally-in\">tanadrin</a>:</p><blockquote><p><a href=\"https://tanadrin.tumblr.com/post/834899432880455680/im-going-to-start-a-political-party-thats-like\">tanadrin</a>:</p><blockquote><p>i’m going to start a political party that’s like one of those insane european driver’s rights parties, but for pedestrians. our platform:</p><ul><li>qu…</li></ul></blockquote></blockquote></blockquote>",
+      "_words": "the a tanadrin to all for in it money of public transit 500 and any be but cross crosswalk de drivers euro european fact facto gasoline goes going green have if im insane is light like longer market minimum month no on one our parking part parties party pay pedestrians platform political put quintuple rate rights start state street subsidizes tax thats those toward turns vehicle when will you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jadagul.tumblr.com/post/836034877646356480",
+      "title": "I find that plausible, although it’s a tricky problem in general. Security vulnerabilities are…",
+      "description": "tadrinth : jadagul : The discussion of cryptography, and the recent ECC compromise, I think is a great illustration of the specific concerns I have about the AI…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "<p><a href=\"https://tadrinth.tumblr.com/post/836031626818584576/the-fundamental-dynamics-have-changed-though-if\">tadrinth</a>:</p><blockquote><p><a href=\"https://jadagul.tumblr.com/post/836011191742676992/the-discussion-of-cryptography-and-the-recent-ecc\">jadagul</a>:</p><blockquote><p>The discussion of cryptography, and the recent ECC compromise, I think is a great illustration of the <a href=\"https://jadagul.tumblr.com/post/835314407388184576/bambamramfan-your-post-sounds-like-you-dont\">specific concerns I have about the AI Safety mo…</a></p></blockquote></blockquote>",
+      "_words": "the of a i about ai and cryptography discussion is safety think all already any as break can compromise concerns criticized discourse ecc encryption example first for good great handwaving have how illustration incomprehensible intelligence jadagul lot magic movement obstacle overcome possibility recent ridiculous scott solvent specific supe tadrinth that thats treats why will yet",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

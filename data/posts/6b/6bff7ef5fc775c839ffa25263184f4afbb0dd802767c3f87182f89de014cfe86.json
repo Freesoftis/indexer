@@ -1,0 +1,39 @@
+{
+  "url": "https://notadegree.au/index.xml",
+  "posts": [
+    {
+      "link": "http://localhost:1313/bookclub/",
+      "title": "Bookclub",
+      "description": "this gathering of curiosities a ragtag army celebrates together some…",
+      "date": "2026-12-01",
+      "_words": "a of some you and anime army book celebrates curiosities dear each film forget friend game gathering meaningful media my never own ragtag set sharing the their theme this to together we will",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "http://localhost:1313/grief/",
+      "title": "Grief",
+      "description": "grief stretches time long it twists and changes its form and yet…",
+      "date": "2026-12-01",
+      "_words": "again and the an brother changes dear departed form gently god grief hold involuntary it its long may mind of prayer remains returns sadness stretches time to twists where yet you",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "http://localhost:1313/silence/",
+      "title": "Silence",
+      "description": "I don’t like Spotify’s business model either my fellow…",
+      "date": "2026-12-01",
+      "_words": "i you your and are breach business but contain dont echos either fellow gone in left like lover model music my need now of playlists silence spotifys the to wake",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://blahg.josefsipek.net/?feed=atom",
+  "posts": [
+    {
+      "link": "https://blahg.josefsipek.net/?p=618",
+      "title": "Operating in a VHF contest",
+      "description": "Successful VHF (and higher bands) contest operating is a bit different from what you may have seen in HF contests or at Field Day . In short: Ask stations you work…",
+      "date": "2026-07-29",
+      "topics": [
+        "radio"
+      ],
+      "description_html": "<p> </p> <p>Successful VHF (and higher bands) contest operating is a bit different from what you may have seen in HF contests or at <a href=\"https://www.arrl.org/field-day\">Field Day</a>. In short:</p> <p></p><ul> <li>Ask stations you work if…</li></ul>",
+      "_words": "you to a and bands have if them in info is on station they what already an ask asks at back band because between bit come contact contest contests day didnt different enough even field frequencies from get help hf higher it know let log may modes next operating operator or other probably relay seen short sitting stations successful tell that the then those vhf work worked",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blahg.josefsipek.net/?p=617",
+      "title": "Guilt Revival",
+      "description": "A little over five and a half years ago, I wrote about retiring Guilt . Well, I have some good news! Earlier this year, I was contacted by Frediano Ziglio about…",
+      "date": "2026-07-16",
+      "topics": [
+        "regret"
+      ],
+      "description_html": "<p> A little over five and a half years ago, <a href=\"https://blahg.josefsipek.net//?p=598\">I wrote about retiring Guilt</a>. Well, I have some good news! Earlier this year, I was contacted by <a href=\"https://github.com/freddy77/\">Frediano Ziglio</a> about restar…</p>",
+      "_words": "a and guilt i the 37 about frediano some there v0 1 after again ago any become been by collected committed concluded contacted development discussions earlier few five fixes forks from github good half has have he in is little maintained maintainer minor news not number of other out over release restarting retiring should since tagged that this time various was wasting we well with words wrote year years ziglio",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blahg.josefsipek.net/?p=616",
+      "title": "Googling the Un-Googleable and the Hoofbeats of Zebras",
+      "description": "This is a guest post by my wife, Holly. In the software industry, some problems don't have Google-able solutions. Just like I can't Google where I left my keys, when…",
+      "date": "2026-06-27",
+      "topics": [
+        "google"
+      ],
+      "description_html": "<p><em>This is a guest post by my wife, Holly.</em></p> <p>In the software industry, some problems don't have Google-able solutions. Just like I can't Google where I left my keys, when…</p>",
+      "_words": "i my and google in is cant the this to 2013 a able also an answer awesome begins bother but by change code condition dont filed going got gotten guest had hate have havent holly hope industry inside jeff just keys last left like look married must myself o oil on or post problems questions race recently software solutions some still tale taxes these trip usually were what when where why wife you your",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

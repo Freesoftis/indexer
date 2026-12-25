@@ -1,0 +1,59 @@
+{
+  "url": "https://nickgregory.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.nickgregory.me/post/2026/10/07/vliw-kernel-optimization/",
+      "title": "VLIW Kernel Optimization",
+      "description": "Earlier this year, Anthropic released one of their interview questions - a take home challenge to optimize a kernel (not an OS kernel, a kernel in the sense of being…",
+      "date": "2026-10-07",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "<p>Earlier this year, Anthropic <a href=\"https://github.com/anthropics/original_performance_takehome/\">released</a> one of their interview questions - a take home challenge to optimize a kernel (not an OS kernel, a kernel in the sense of being…</p>",
+      "_words": "a of the this challenge kernel to an in is more not people and anthropic architecture being casual conversation core earlier exceptionally felt for good help home i instruction interview large like loop mentioned my one operation optimize os per program programming questions released se sense specialty take their toy type understand very visualize vliw way what while word year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.nickgregory.me/post/2024/06/29/bismuth/",
+      "title": "Bismuth: Building a Cloud",
+      "description": "This year, a good friend and I have been working on a new startup: Bismuth . We’re building a cloud - not like AWS or GCP though which have hundreds of services to…",
+      "date": "2024-06-29",
+      "topics": [
+        "cloud",
+        "s3-storage"
+      ],
+      "description_html": "<p>This year, a <a href=\"https://x.com/kinglycrow\">good friend</a> and I have been working on a new startup: <a href=\"https://www.bismuth.cloud/\">Bismuth</a>.</p> <p>We’re building a cloud - not like AWS or GCP though which have hundreds of services to pic…</p>",
+      "_words": "to and a have from no which 0 100 access an aws been bismuth buckets building built but by click cloud cloudtrail code confi configuring creating deploy designed easy essentials even fast friend gcp go good has hundreds i implicit in is it just like llm make manager new nor not of on one opionated or our pick platform potentially s3 secrets services setting startup the theres this though up were working written year you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.nickgregory.me/post/2024/06/23/warpspeed/",
+      "title": "Warpspeed: Building a Record/Replay Debugger for macOS",
+      "description": "This is a (long) overdue post to accompany the REcon 2023 talk Pete Markowsky and I gave talking about our work on Warpspeed : a time travel debugger for macOS. What…",
+      "date": "2024-06-23",
+      "topics": [
+        "debugging"
+      ],
+      "description_html": "<p>This is a (long) overdue post to accompany the <a href=\"https://www.youtube.com/watch?v=KYkHDQYJ6fg\">REcon 2023 talk</a> <a href=\"https://twitter.com/PeteMarkowsky\">Pete Markowsky</a> and I gave talking about our work on <em>Warpspeed</em>: a time travel debugger for macOS.</p> <h1>What i…</h1>",
+      "_words": "in time to a debuggers the this travel debugging is what 2023 ability about accompany add also an and back be bug called cases causality debugger determine dimension e easier extra first for g gave go i it long macos makes markowsky may normal obvious on our overdue pete post question recon record replay session significantly some talk talking triggered very warpspeed work",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "11": 1
+      }
+    }
+  ]
+}

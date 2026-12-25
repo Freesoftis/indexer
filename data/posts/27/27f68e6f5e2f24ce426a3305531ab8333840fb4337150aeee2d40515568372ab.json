@@ -1,0 +1,60 @@
+{
+  "url": "https://www.defconq.tech/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://DefconQ.github.io/blog/The Return of APL ... and the Q Runtime That Wants to Run Everywhere",
+      "title": "The Return of APL ... and the Q Runtime That Wants to Run Everywhere",
+      "description": "Four array languages in one engine, a spreadsheet that speaks q, and a route from a q function to Verilog. Paul Bilokon’s xdb has a rather different idea of what…",
+      "date": "2026-12-11",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p><em>Four array languages in one engine, a spreadsheet that speaks q, and a route from a q function to Verilog. Paul Bilokon’s xdb has a rather different idea of what belo…</em></p>",
+      "_words": "a in q and i of idea paul the what xdb after apl array assistant bank belongs bilokon bilokons book by conways covering database decent different ecosystem engine entrant for four from function game had hadnt has k korze l languages life like live look meet might new next one order peachq pencilled pipeline proc proof rather route runtime somewhere speaks spreadsheet that thought to verilog",
+      "_counts": {
+        "0": 11,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://DefconQ.github.io/blog/The Q Ecosystem Is Getting Interesting",
+      "title": "The Q Ecosystem Is Getting Interesting",
+      "description": "DefconQ kicks off 2027 with its first Q Ecosystem Panel in Canary Wharf. I thought I’d get a bit of a break after writing about L . Then came PeachQ . Then Korze .…",
+      "date": "2026-12-02",
+      "topics": [],
+      "description_html": "<p><em>DefconQ kicks off 2027 with its first Q Ecosystem Panel in Canary Wharf.</em></p> <p>I thought I’d get a bit of a break after writing about <strong>L</strong>. Then came <strong>PeachQ</strong>. Then <strong>Korze</strong>. By th…</p>",
+      "_words": "the id in 2027 a about by canary first then wharf what 13 after alexander all and at be behind bilokon bit break came defconq doing dr ecosystem estrada for get got hamilton happen i if ill its jacob january john joined kicks korze l level39 loveless of off on panel paul peachq people q room ryan same so started stephen taylor thats them third thought three time we were with wondering would writing written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://DefconQ.github.io/blog/Advent of Code 2026 - All I Want for Christmas Is Q",
+      "title": "Advent of Code 2026 - All I Want for Christmas Is Q",
+      "description": "It’s that time of year again. The days are getting shorter, Chris Rea is driving home, Santa is coming to town, and all Mariah Carey wants for Christmas is you. The…",
+      "date": "2026-11-30",
+      "topics": [
+        "advent-of-code",
+        "christmas"
+      ],
+      "description_html": "<p>It’s that time of year again. The days are getting shorter, Chris Rea is driving home, Santa is coming to town, and all Mariah Carey wants for Christmas is you. The b…</p>",
+      "_words": "is to a and of the code for year about advent again all an are back bring business carey chris christmas coming days defconq developer driving elf file four freeze getting got grabs here home hoodie hopefully how its last leaderboard mariah minute morning nearly out parse party q rea requests running santa shorter somewhere spend teaching text that their this time town up wants ways weve what yes you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "9": 1
+      }
+    }
+  ]
+}

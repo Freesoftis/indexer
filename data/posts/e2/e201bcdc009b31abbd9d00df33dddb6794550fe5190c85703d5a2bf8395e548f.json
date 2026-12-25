@@ -1,0 +1,44 @@
+{
+  "url": "https://www.codeofhonor.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.codeofhonor.com/bits/saved-by-the-sandbox/",
+      "title": "Saved by the sandbox",
+      "description": "Well I'm so glad my AI agent has a sense-of-irony detector: I should not have run…",
+      "date": "2026-09-08",
+      "topics": [],
+      "_words": "a of i irony not rf rm run so the thing adjacent agent ai and bug data detector doing fixing glad good has have im in is it loss lost me my on path sandbox sense should test to under well while",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.codeofhonor.com/bits/swapmeat-is-launching-june-17/",
+      "title": "SWAPMEAT is launching June 17",
+      "description": "SWAPMEAT is a roguelite third-person shooter, where every alien you harvest gives you…",
+      "date": "2026-06-12",
+      "topics": [],
+      "_words": "and is on steam swapmeat you a alien body deck dropping every gives grenade harvest heads jump launching legs like mac new parts person powers roguelite runs shooter third torsos triple turkey turret unique where windows with",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.codeofhonor.com/bits/git-is-just/",
+      "title": "Git is just...",
+      "description": "2005: \"Git is just a directed acyclic graph.\" - Linus Torvalds 2009: \"Git is just a content-addressable filesystem.\"…",
+      "date": "2026-05-06",
+      "_words": "a git is just of you 2005 2009 2011 2026 absolve acyclic addressable ai an ask booth chacon chi confessional conflicts content directed endofunctors filesystem graph hilbert homeomorphic lau linus mapping merge patrick scott space submanifolds to torvalds wai where wyatt your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 2,
+        "6": 1
+      }
+    }
+  ]
+}

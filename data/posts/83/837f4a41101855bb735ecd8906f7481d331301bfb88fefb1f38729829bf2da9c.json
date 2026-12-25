@@ -1,0 +1,57 @@
+{
+  "url": "https://mcopik.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://mcopik.github.io/blog/2026/lambda-cpp-opencv/",
+      "title": "C++ for Serverless - Always Faster?",
+      "description": "The motivation to use compiled languages in serverless is straightforward - they typically provide better performance, which translates not only to faster executions…",
+      "date": "2026-03-15",
+      "topics": [
+        "c++",
+        "performance",
+        "benchmarks"
+      ],
+      "_words": "to for in we also and c++ functions have serverless a across automatic benchmarking benchmarks better build but cloud compiled configuration costs deployment executions faster finally had initial is js languages long lower man more motivation node not only our performance ported provide providers python sebs straightforward suite support supported the they translates typically use which while with workloads written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mcopik.github.io/blog/2023/gsoc/",
+      "title": "Google Summer of Code 2023",
+      "description": "Google Summer of Code is a unique opportunity to engage with the open-source community. To work on exciting projects with established organizations, candidates must…",
+      "date": "2023-03-31",
+      "topics": [
+        "compilers"
+      ],
+      "_words": "the to a gsoc i and program project with accomplish am as at candidates co code coding community computing during engage established eth exciting expe explains goals google how idea in is laboratory mentored must my now of on open opportunity organizations organize outlines parallel participated period plan projects proposal proud scalable source spcl student students submit summer that their they twice unique work zurich",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://mcopik.github.io/blog/2023/cmake/",
+      "title": "Installing FetchContent targets in CMake",
+      "description": "The FetchContent module is the easiest and most efficient way of adding dependencies to your CMake project. In contrast to ExternalProject , it fetches the…",
+      "date": "2023-03-31",
+      "topics": [
+        "build-systems",
+        "dependency-management"
+      ],
+      "_words": "the to and you your dependencies it libraries project that add adding are as at available be c c++ can cmake configuration contrast correctly dependency discover do easier easiest easily efficient executables expect externalproject fetchcontent fetches fra imported in internal is linking makes module most not now of on sdks such system targets testing thus time tools users verify way which",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

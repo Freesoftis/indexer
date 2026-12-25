@@ -1,0 +1,58 @@
+{
+  "url": "https://martinfowler.com/feed.atom",
+  "posts": [
+    {
+      "link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "title": "Owning the story and outsourcing visuals to AI",
+      "description": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-and-books",
+        "ai-art",
+        "ai-writing"
+      ],
+      "description_html": " <a href=\"https://martinfowler.com/articles/never-send-slides/owning-the-story.html\"></a> <p>AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight spec…</p>",
+      "_words": "ai the a and narrative to your or slides after against as best but camera can constrains design discipline does gayathri generate generated generic gives graphics handle it let moghe more motion nailed one own piece plausible process produces same script shotting slop sounding specification speech sumeet that tight urges us videos visuals voiceover way whole without wordy writing youve",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://martinfowler.com/fragments/2026-12-15.html",
+      "title": "Fragments: December 15",
+      "description": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like…",
+      "date": "2026-12-15",
+      "topics": [
+        "workshops",
+        "ai-agents"
+      ],
+      "description_html": "<p>Last week, we held another <a href=\"https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html\">Thoughtworks Future of Software Development Retreat</a> event, this time in Rishikesh, India. I was particularly happy to attend an event like…</p>",
+      "_words": "of i india the a attend development event held in is on software this was we agentic an another are as but center could discussed engineering enough enterprise few future happy havent heard here important indian last like major my notes only open particularly perspective perspectives retreat rise rishikesh session sessions since so some space their thoughtworks time to u usual week what",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://martinfowler.com/fragments/2026-12-05.html",
+      "title": "Fragments: December 5",
+      "description": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve…",
+      "date": "2026-12-06",
+      "topics": [
+        "silicon-valley"
+      ],
+      "description_html": "<p>I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve mon…</p>",
+      "_words": "of the and for in ive most a about accountability administrations at been colorful couple detestation display enjoying excellently exploring expressed farrell from gardens gazing growing had henry however huang huangs is japan japanese jenson last lawlessness maples marks massi merging moment monitored nvidia on post reinstatement saga share silicon some them there this thoughts to trump vacation valleys weeks were where while with",
+      "_counts": {
+        "0": 6,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

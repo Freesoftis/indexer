@@ -1,0 +1,63 @@
+{
+  "url": "https://blog.mihaisafta.com/index.xml",
+  "posts": [
+    {
+      "link": "https://mihai-safta.dev/posts/delve/",
+      "title": "Delve - a multiplayer Terraria clone",
+      "description": "I used AI to generate the C code for Delve, my multiplayer Terraria clone. I wanted to try out the Marshal UI from the…",
+      "date": "2026-12-17",
+      "topics": [
+        "ray-tracing",
+        "caves"
+      ],
+      "description_html": "I used AI to generate the C code for Delve, my multiplayer Terraria clone. I wanted to try out the Marshal UI from the p…",
+      "_words": "the to i in of a ai delve actual alt an and asked c cave change circle clone code could demo drag edge for from game generate has hold it lantern less light marshal more multiplayer my or out player post previous radius raylib see so terraria that try ui use used wanted well with you",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://mihai-safta.dev/posts/marshal_raylib_ui/",
+      "title": "Marshal UI in Raylib",
+      "description": "I wanted to see how close I could get to Eskil Steenberg’s UI. I used AI to generate the C code for my version of the…",
+      "date": "2026-12-17",
+      "topics": [
+        "ray-tracing",
+        "creative-coding"
+      ],
+      "description_html": "I wanted to see how close I could get to Eskil Steenberg’s UI. I used AI to generate the C code for my version of the controls…",
+      "_words": "i the to ui a for in 3d able ai and article be below c close code controls could demo designing distinction eskil eskils figure first generate get he his how if im inspiration installing interfaces it like makes my of on out program raylib seduce see steenbergs time toolkit use used user version want wanted was",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://mihai-safta.dev/posts/handmade_style/",
+      "title": "Handmade style - an AI skill",
+      "description": "I used AI to generate a skill for writing code the way I try to write it myself. In the LCARS post I mentioned some of the programming practices I picked up from…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-coding",
+        "ai-writing"
+      ],
+      "description_html": "I used AI to generate a skill for writing code the way I try to write it myself. In the LCARS post I mentioned some of the programming practices I picked up from…",
+      "_words": "the i and it a ai code of to write writing accompanying asked better communities community doing examples for from gave generate had handmade if in instructions is lately lcars list lot made mentioned might myself notes people picked post practices programming recommendations research same seeing skill so some that them thought topics try up used way well",
+      "_counts": {
+        "0": 10,
+        "1": 7,
+        "2": 4,
+        "4": 3,
+        "10": 2,
+        "11": 1
+      }
+    }
+  ]
+}

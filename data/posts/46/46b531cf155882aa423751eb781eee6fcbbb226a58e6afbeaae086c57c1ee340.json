@@ -1,0 +1,57 @@
+{
+  "url": "https://successfulsoftware.net/feed/",
+  "posts": [
+    {
+      "link": "https://successfulsoftware.net/2026/09/24/github-has-not-removed-malicious-imitation-software-after-3-weeks/",
+      "title": "Github has not removed malicious imitation software after 3 weeks",
+      "description": "On the 31st August I got an email from a customer, telling me that they had found an imitation of my data wrangling software on Github. I’m not linking to it, but…",
+      "date": "2026-09-24",
+      "topics": [
+        "github",
+        "malware"
+      ],
+      "_words": "the a an got i it on using and data found from github imitation is of software that to 31st as august but colleague com customer day dmg email file had he here im isobuster linking load logo mac malware me my name not our out permission product recovery reply reported repository same scanned screenshot telling they this virustotal warnings whole without wrangling",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://successfulsoftware.net/2026/09/02/chatgpt-ad-targeting-is-garbage/",
+      "title": "ChatGPT ad targeting is garbage",
+      "description": "I have been experimenting with buying ChatGPT ads for my event seating assignment software . Here are the overall results from 05-Aug-2026 to 28-Aug-2026: Total…",
+      "date": "2026-09-02",
+      "topics": [
+        "chatgpt"
+      ],
+      "_words": "0 analytics chatgpt google total 2 2026 ads aug average click conversion i on per rate to 05 10 14 15 20 28 289 46 52 68 69 7s 988 and are around assignment been between bid bidding bounce but buying by clicks cost cpc event experimenting for from have here install installs my overall page recommends results seating software somewhere spend the time with",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://successfulsoftware.net/2026/08/13/my-experience-buying-ads-in-chatgpt-the-good-the-bad-and-the-ugly/",
+      "title": "My experience buying ads in ChatGPT: the good, the bad and the ugly",
+      "description": "When OpenAI dropped the minimum $50k spend on their ad platform, I thought I should give it a try for my seating planner app . Perhaps I can get some cheap and well…",
+      "date": "2026-08-13",
+      "topics": [
+        "openai",
+        "chatgpt",
+        "advertising"
+      ],
+      "_words": "i the to a all and for give is it my of openai was 50k about ad after anyone app before behemoths bid can cheap clicks corporate decide dropped experience experiences familiar get good had in initial lumber minimum money on pa perhaps planner platform ppc pretty prices push quick seating setup should some spend straightforward summary targeted that their them this thought try up wait week well when with worthy",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://korymathewson.com/index.xml",
+  "posts": [
+    {
+      "link": "https://korymathewson.com/ai-art-doesnt-matter-yet/",
+      "title": "AI Art Doesn’t Matter (Yet)",
+      "description": "There is a fundamental law of human creativity that everyone learns within the first ten seconds of an improvised show: the audience is part of the art. They are…",
+      "date": "2026-12-18",
+      "topics": [
+        "art",
+        "creativity",
+        "ai-art"
+      ],
+      "description_html": "<p>There is a fundamental law of human creativity that everyone learns within the first ten seconds of an improvised show: the audience is part of the art. They are ther…</p>",
+      "_words": "the of every audience is show there thousands a absurd across all an and are art artifacts awkward back be between build but changes creative creativity creator everyone first from fundamental gap gasp happens human improv improvised in its kilometers law learns may most next obvious or part performers row seconds shouted silence suggestion talk ten that they though to true we what when with within years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://korymathewson.com/canadas-national-council-on-ai-needs-creatives/",
+      "title": "Canada’s National Council on AI Needs Creatives",
+      "description": "Earlier this month, Prime Minister Mark Carney announced a new council to advise on Canada’s AI transformation. This council is another step the federal government…",
+      "date": "2026-10-22",
+      "topics": [
+        "ai-and-books",
+        "ai-business"
+      ],
+      "description_html": " <a href=\"https://korymathewson.com/canadas-national-council-on-ai-needs-creatives/images/council-creatives.png\"> </a> <p>Earlier this month, Prime Minister Mark Carney <a href=\"https://www.pm.gc.ca/en/news/news-releases/2026/10/02/prime-minister-carney-launches-new-national-council-artificial\">announced a new council</a> to advise on Canada’s AI transformation. This council is another step the federal government is…</p>",
+      "_words": "the council i is to a ai and canadas government have this about address adopt adoption advice advise announced another are but carney confidence critical deep earlier early expertise experts federal from gap giving in know leaders mark members minister missing month new of on personally practical prime researchers several significant step taking tasked their there these transformation voice with written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://korymathewson.com/why-literacy-alone-wont-solve-canadas-ai-problem/",
+      "title": "Why Literacy Alone Won't Solve Canada's AI Problem",
+      "description": "This week, the Government of Canada made a major announcement in my hometown of Edmonton. In partnership with Amii (Alberta Machine Intelligence Institute), they…",
+      "date": "2026-09-11",
+      "topics": [
+        "ai-business",
+        "ai-risks"
+      ],
+      "description_html": "<p>This week, the Government of Canada made a major announcement in my hometown of Edmonton. In partnership with Amii (Alberta Machine Intelligence Institute), they have…</p>",
+      "_words": "ai in have a an canada literacy of this we why ab adoption alberta almost amii and announcement article behind canadians countries developed dont edmonton every fears folks gap government has hometown i initiative institute intelligence is know lagged launched less machine made major many my nation national other our partnership recent than that the they timely trust unexpectedly use week weve with wondered",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

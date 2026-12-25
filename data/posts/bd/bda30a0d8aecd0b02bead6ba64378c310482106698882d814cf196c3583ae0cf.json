@@ -1,0 +1,49 @@
+{
+  "url": "http://feeds.harvardbusiness.org/harvardbusiness/",
+  "posts": [
+    {
+      "link": null,
+      "title": "Striking the Optimal Balance Through Changing AI Token Economics",
+      "description": "Sponsor…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>Sponsor c…</p>",
+      "_words": "content from micron sponsor",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Making It Safe to Speak Up About AI",
+      "description": "HBS professor Amy Edmondson on…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-risks",
+        "fear"
+      ],
+      "description_html": "<p>HBS professor Amy Edmondson on ho…</p>",
+      "_words": "amy doesnt edmondson efforts ensure fear hbs how on professor that to transformation undermine your",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "AI Is Rewriting the Economics of Fraud",
+      "description": "What leaders need to know about…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>What leaders need to know about h…</p>",
+      "_words": "how about and can changing fraud is know leaders need organizations protect their they to what",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

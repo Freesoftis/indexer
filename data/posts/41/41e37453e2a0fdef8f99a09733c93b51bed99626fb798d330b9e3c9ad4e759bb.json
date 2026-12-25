@@ -1,0 +1,61 @@
+{
+  "url": "https://wiki.alcidesfonseca.com/feeds/all/",
+  "posts": [
+    {
+      "link": "https://wiki.alcidesfonseca.com/blog/when-no-input-can-satisfy-the-specification?utm_source=rss_all",
+      "title": "When no input can satisfy the specification",
+      "description": "Crista Lopes shows how easy it is to prove the Riemann Hypothesis (or anything else) in Lean . You just need two contradictory assumptions and anything follows from…",
+      "date": "2026-12-14",
+      "topics": [
+        "riemann-hypothesis",
+        "formal-verification",
+        "haskell"
+      ],
+      "description_html": " <p>Crista Lopes shows <a href=\"https://tagide.com/blog/research/formal-verification-is-not-the-silver-bullet/\">how easy it is to prove the Riemann Hypothesis (or anything else) in Lean</a>. You just need two contradictory assumptions and anything follows from it…</p>",
+      "_words": "first to anything crista developers error from is it junior our shows that the a and anecdotal any are assumptions common compiler contradictory easy else evidence faced follows for getting how hypothesis identifies in into java just kinds lean liquid lopes mathematician message need obvious of or prove riemann silence software study these this traps try two u verification when while with without you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://wiki.alcidesfonseca.com/blog/new-operating-systems-2026?utm_source=rss_all",
+      "title": "Malleable OSes, a new trend in Operating Systems",
+      "description": "I've lost my love for macOS. Early on, it was the best trade-off between having a polished UI and user interface, and the developer capabilities of being UNIX-based.…",
+      "date": "2026-12-13",
+      "topics": [
+        "operating-systems",
+        "mac",
+        "apple"
+      ],
+      "description_html": " <p>I've lost my love for macOS. Early on, it was the best trade-off between having a polished UI and user interface, and the developer capabilities of being UNIX-based.…</p>",
+      "_words": "the and to a by i is not on about align an apple attempt based be being best between but can capabilities company developer early features focusing for fundamental glass guess has have having interface iphone it its ive just launches like liquid looks lost love macos manager moved my never now of off os over polished predecessor pretty release s said same stage that trade ui unix usability user ux vista was win with yearly years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://wiki.alcidesfonseca.com/blog/who-verified-the-verifiers?utm_source=rss_all",
+      "title": "Who verified the verifiers?",
+      "description": "Interactive Theorem Provers (a.k.a. languages with dependent types) are being used to write both mathematical proofs and to verify software and hardware or even to…",
+      "date": "2026-12-13",
+      "topics": [
+        "verification",
+        "math-proofs"
+      ],
+      "description_html": " <p>Interactive Theorem Provers (a.k.a. languages with dependent types) are being used to write both <a href=\"https://leanprover-community.github.io/mathematics_in_lean/\">mathematical proofs</a> and <a href=\"https://wiki.alcidesfonseca.com/blog/full-stack-verification-is-the-new-trend/\">to verify software and hardware</a> or even <a href=\"https://tacitresearch.com/blog/proved-faster-machine-code/\">to en…</a></p>",
+      "_words": "a and to but can is it of or software the are be been being both bug building by computer concern contains correct cousin dependent despite distant ensure even faster father give hardware has if in interactive k languages lean llms long mathematical mathematicians mathematics not on produced proof proofs provers relatively same sharing theorem these this tools top types used validate validator verify we what whether with write z3",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://piccalil.li/feed.xml",
+  "posts": [
+    {
+      "link": "https://piccalil.li/the-index/211/?ref=main-rss-feed",
+      "title": "The Index: Issue #211",
+      "description": "Howdy! Before we get into the links, I just wanted to take the opportunity to thank everyone to reading The Index this year. Your support and feedback are really…",
+      "date": "2026-12-18",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>Howdy! Before we get into the links, I just wanted to take the opportunity to thank everyone to reading The Index this year. Your support and feedback are really appr…</p>",
+      "_words": "the to a and year are better feel get its lot of really we 2027 along appreciated as at back been before certainly change closes coming definitely difficult direction everyone feedback for hard has howdy i in index into just like links make momentum much opportunity people piccalilli positive reading ready rest right shifted so support take thank things this though up wanted with your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed",
+      "title": "Wrapping up 2026",
+      "description": "It's been a heck of a year, huh? It's likely one of the most transformative years in our industry's history and I think the vast majority of us can agree, that…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>It's been a heck of a year, huh? It's likely one of the most transformative years in our industry's history and I think the vast majority of us can agree, that transf…</p>",
+      "_words": "a of been and in the ai has huge its our that to us agree an away better by can choice choices dip each either explosion for from glad have heck history huh i im increase industrys it lay likely made majority mandates most not offs on one or overall own principles responsibility run standards stood sure theres think tokenmaxxing towards transformation transformative vast we workers year years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed",
+      "title": "Announcing Pragmatic Modern CSS Volume #1",
+      "description": "As we wrap up what has been a very long, difficult 2026, I thought I'd finish on a high and announce a new short skills course, Pragmatic Modern CSS Volume #1 , by…",
+      "date": "2026-12-15",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p>As we wrap up what has been a <em>very long, difficult</em> 2026, I thought I'd finish on a high and announce a new short skills course, <em><a href=\"https://piccalil.li/pragmatic-modern-css-volume-1\">Pragmatic Modern CSS Volume #1</a></em>, by me!…</p>",
+      "_words": "i a css up 1 big course for is me modern my pragmatic promise the this to volume 2026 2027 again also and announce as at be because been by can certainly complete difficult early end family finish going has high id its keep last launching long lose making mind new not of on one putting said short sign skills slowly so thank that thought updates very want we what while with wrap",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "18": 1
+      }
+    }
+  ]
+}

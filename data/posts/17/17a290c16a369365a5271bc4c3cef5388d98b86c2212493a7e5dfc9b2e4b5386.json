@@ -1,0 +1,59 @@
+{
+  "url": "https://flatnine.co/blog/rss",
+  "posts": [
+    {
+      "link": "https://flatnine.co/blog/promises-in-evals",
+      "title": "Promises in evals",
+      "description": "Every few weeks I write a rule into an agent's prompt, and every few weeks one of them ignores it. Not maliciously, and not every time. Just often enough that the…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Every few weeks I write a rule into an agent's prompt, and every few weeks one of them ignores it.</p> <p>Not maliciously, and not every time. Just often enough that the rul…</p>",
+      "_words": "a and rule the every it not says arrives directly few is job me nothing report weeks agents an as carry claims confident contact contacts do enough evidence finished for guarantee i ignores into just maliciously must of often one prompt quiet stay summary task tellin that them there time to underneath what when with worthless write",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "4": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://flatnine.co/blog/i-measured-whether-my-tweets-sound-like-me",
+      "title": "I measured whether my tweets sound like me",
+      "description": "For about a year my posting lane has been writing tweets for me. An agent drafts, a few eval rules check it, I approve or reject, it goes out. It has published a bit…",
+      "date": "2026-12-06",
+      "topics": [
+        "twitter",
+        "natural-language-processing"
+      ],
+      "description_html": "<p>For about a year my posting lane has been writing tweets for me. An agent drafts, a few eval rules check it, I approve or reject, it goes out. It has published a bit…</p>",
+      "_words": "a i 0 it of them for has me out text the to written 25 35 40 500 about agent an and answer approve be been bit check classifiers drafts eval expected family few from goes had human is lane like measurable measured model my never number once open or over posting published question reject rules separate sound source than that there they three took trained turns tweets was weighted whether worse writing year",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://flatnine.co/blog/the-future-of-software-is-live",
+      "title": "The future of software is live",
+      "description": "Right now, writing software with an AI model is a round trip. You describe what you want, you wait, and then you look at what came back. The waiting part is the…",
+      "date": "2026-11-23",
+      "topics": [],
+      "description_html": "<p>Right now, writing software with an AI model is a round trip. You describe what you want, you wait, and then you look at what came back. The waiting part is the whole…</p>",
+      "_words": "a you is and model the at software wait what 150 50 about ai almost an apis are as ask back came chat describe enough facing feature fifteen for from into it its look looking minut minute most multi nobody now of own part piece problem real right roughly round second separate sit smart still talks ten that then to tokens trip turns variable waiting want where which whole with working writes writing",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

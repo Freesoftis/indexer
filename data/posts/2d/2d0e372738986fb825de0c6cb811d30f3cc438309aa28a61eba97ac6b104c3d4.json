@@ -1,0 +1,51 @@
+{
+  "url": "https://www.musicbusinessworldwide.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/",
+      "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
+      "description": "The lawsuit is the latest in a series of…",
+      "date": "2026-12-18",
+      "topics": [
+        "lawsuits"
+      ],
+      "description_html": "The lawsuit is the latest in a series of cases…",
+      "_words": "in music the a against brands brought by cases companies is latest lawsuit marketing media of over series social source used",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/",
+      "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
+      "description": "It's available to watch/listen to right…",
+      "date": "2026-12-18",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": "It's available to watch/listen to right here…",
+      "_words": "to apple available etc favorite here its listen now on or platform podcast podcasts right source spotify watch your youtube",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+      "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+      "description": "Create, which is majority-owned by its founders,…",
+      "date": "2026-12-18",
+      "topics": [
+        "copyright",
+        "funding"
+      ],
+      "description_html": "Create, which is majority-owned by its founders, complete…",
+      "_words": "2 a in of usd 450 and at billion by completed create debt equity founders fundraise is its majority march million more owned source than valuation which",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    }
+  ]
+}

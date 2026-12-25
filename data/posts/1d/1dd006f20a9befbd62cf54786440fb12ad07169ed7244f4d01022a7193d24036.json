@@ -1,0 +1,65 @@
+{
+  "url": "https://colinpaice.blog/feed/",
+  "posts": [
+    {
+      "link": "https://colinpaice.blog/2026/12/19/reading-a-keyring-with-gsk-system-system-ssl/",
+      "title": "Reading a keyring with GSK System (System SSL)",
+      "description": "Several times I’ve needed to read a keyring through System SSL. It is not difficult, I just forget how to do it! Certificates can be stored in a keyring, a datastore…",
+      "date": "2026-12-19",
+      "topics": [
+        "tls",
+        "security-keys"
+      ],
+      "description_html": " <p>Several times I’ve needed to read a keyring through System SSL. It is not difficult, I just forget how to do it!</p> <p>Certificates can be stored in a keyring, a datastore…</p>",
+      "_words": "a open can keyring you gsk to certificates data directory file get handle it ldap or read the through using an and back be database datastore difficult do forget from how i in interest is ive just loop needed not of opens os record several source ssl store stored system that then these this times use where z",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://colinpaice.blog/2026/12/19/getting-git-working-on-z-os-unix/",
+      "title": "Getting git working on z/OS Unix",
+      "description": "On the whole, this was easy to do. Get your files in the correct code page Before you start using git to manage your source, you need to consider the code page of…",
+      "date": "2026-12-19",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>On the whole, this was easy to do.</p> <h2>Get your files in the correct code page</h2> <p>Before you start using git to manage your source, you need to consider the code page of the…</p>",
+      "_words": "the to sh fff you files iconv t 1 1047 8 as be code f ibm need off page source tagged utf your and are before can command consider convert correct do easy fffa fffu file get git how i if in iso8859 iso8869 ls ltrt manage of on or os py readable rwx start they this untagged use using want was whole will z",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "23": 1
+      }
+    },
+    {
+      "link": "https://colinpaice.blog/2026/12/16/why-cant-i-see-a-private-key-in-a-keyring-and-whoops-ive-exposed-a-private-key/",
+      "title": "Why can’t I see a private key in a keyring? and whoops I’ve exposed a private key",
+      "description": "I wasted half a day trying to use a certificate (and its private key) to decrypt an IBM MQ AMS message. It kept saying there was no private certificate – but there…",
+      "date": "2026-12-16",
+      "topics": [
+        "tls",
+        "public-key-crypto"
+      ],
+      "description_html": " <p>I wasted half a day trying to use a certificate (and its private key) to decrypt an IBM MQ AMS message. It kept saying there was no private certificate – but there wa…</p>",
+      "_words": "the certificate a private to not there but have helpful message messages no saying trying was ams an and answer break day decrypt developers dilemma does half has help i ibm in into is it its kept key line meanings mq of one out priva put really security should someone system that too two use wanting wasted",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

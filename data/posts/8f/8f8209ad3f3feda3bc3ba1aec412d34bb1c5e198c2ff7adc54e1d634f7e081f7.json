@@ -1,0 +1,55 @@
+{
+  "url": "https://www.alilleybrinker.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.alilleybrinker.com/blog/move-over-gas-town/",
+      "title": "Claude Has First-Party Agent Orchestration",
+      "description": "While Gas Town , the hallucinatory fever dream / slopware project by Steve Yegge, was first on the scene for agent orchestration, it was never going to be the end.…",
+      "date": "2026-02-05",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>While <a href=\"https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04\">Gas Town</a>, the hallucinatory fever dream / slopware project by Steve Yegge, was first on the scene for agent orchestration, it was never going to be the end. Gas…</p>",
+      "_words": "agent the for orchestration an as gas is it never to town was yegge a actuall admitted alternative and announced anthropic be by call concern cost dream end experiment experimental explore fever first going hallucinatory himself intended limits of on or problems professional project quality scene serious slopware steve teams they this today tool which while without work would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://cacm.acm.org/practice/memory-safety-for-skeptics/",
+      "title": "Memory Safety for Skeptics",
+      "description": "Making the case for pursuing…",
+      "date": "2026-01-28",
+      "topics": [
+        "memories",
+        "memory-management"
+      ],
+      "description_html": "Making the case for pursuing mem…",
+      "_words": "amid and budget case constraints for making memory or pursuing rust safety the time with without",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.alilleybrinker.com/blog/rusts-culture-of-semantic-precision/",
+      "title": "Rust’s Culture of Semantic Precision",
+      "description": "Last week, LWN published “ READ_ONCE() , WRITE_ONCE() , but not for Rust” , which described an issue encountered as part of integrating more Rust into the Linux…",
+      "date": "2026-01-16",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Last week, LWN published <a href=\"https://lwn.net/SubscriberLink/1053142/8ec93e58d5d3cc06/\">“<code>READ_ONCE()</code>, <code>WRITE_ONCE()</code>, but not for Rust”</a>, which described an issue encountered as part of integrating more Rust into the Linux kernel: n…</p>",
+      "_words": "the once rust to an are for guarantees how in linux more of read semantic write a accurately and article as but contexts contributors described describes determine different diverging encoding encountered express implicitly inconsistent integrating into issue kernel last lwn macros namely not part practice published purposes set specific that then used week which working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

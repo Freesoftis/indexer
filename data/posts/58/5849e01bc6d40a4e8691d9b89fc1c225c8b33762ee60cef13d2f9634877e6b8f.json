@@ -1,0 +1,57 @@
+{
+  "url": "https://stanleywang.dev/api/feed",
+  "posts": [
+    {
+      "link": "https://stanleywang.dev/writing/exploring-a-recurrent-neural-network",
+      "title": "Exploring a Recurrent Neural Network",
+      "description": "These notes walk through Andrej Karpathy's minimal character-level **Recurrent Neural Network (RNN)** implementation. [^1] RNNs are special 'lil guys because instead…",
+      "date": "2026-03-28",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": " These notes walk through Andrej Karpathy's minimal character-level **Recurrent Neural Network (RNN)** implementation. [^1] RNNs are special 'lil guys because instead…",
+      "_words": "frame 1 a across acyclic and andrej are as because being by can carrying character classification context each earlier especially for from generation guys hidden implementation influence inputs instead karpathys later level lil makes minimal modeling network neural notes of pre prediction previous recurrent reuse rnn rnns same sequence should so special speech state steps such tasks text that the them these they through timesteps use useful video walk weights where while",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://stanleywang.dev/writing/improvisation-on-the-artist",
+      "title": "Improvisation on the Artist",
+      "description": "> My environment is unnatural, unsensual, tough and uncompromising. Within this milieu I have decided to create my art. The painting is not the conduit. I am the…",
+      "date": "2025-06-15",
+      "topics": [
+        "painting",
+        "art",
+        "exhibitions"
+      ],
+      "description_html": " &gt; My environment is unnatural, unsensual, tough and uncompromising. Within this milieu I have decided to create my art. The painting is not the conduit. I am the cond…",
+      "_words": "the my of i to a and art conduit is more painting along am an apart as baby be being clear create decided dragged enjoy environment evil exhi exploration fair family floor from grew had hasty have hour it made me milieu modern mom museum new not onward promises really seemed share sixth so that their theyd this through ticked tired tough uncompromising unnatural unsensual was where with within",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://stanleywang.dev/writing/dijkstras-algorithm",
+      "title": "Dijkstra's Algorithm",
+      "description": "{/* #### Quick Definition */} **Quick Recap on Dijkstra's:** - no negative-weight edges - weighted version of breadth-first-search - instead of FIFO queue, use…",
+      "date": "2025-04-21",
+      "topics": [
+        "algorithms"
+      ],
+      "description_html": " {/* #### Quick Definition */} **Quick Recap on Dijkstra's:** - no negative-weight edges - weighted version of breadth-first-search - instead of FIFO queue, use priori…",
+      "_words": "queue of path shortest vertices are priority quick still the we weights already at breadth choice choose code d de definition dijkstras each edge edges evaluate fifo final first found greedy in instead keys light need negative no on python q recap s search sets showlinenumbers step their those to two use v version weight weighted whose",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

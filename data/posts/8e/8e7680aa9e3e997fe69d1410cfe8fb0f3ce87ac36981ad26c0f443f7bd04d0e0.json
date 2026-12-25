@@ -1,0 +1,54 @@
+{
+  "url": "https://www.polaine.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.polaine.com/power-of-ten/anna-mcphee-what-machines-cant-replace/",
+      "title": "Anna McPhee – What Machines Can’t Replace",
+      "description": "In this episode, software engineer Anna McPhee, who has been building for the web since before Google existed, and author of What Machines Can’t Replace: Why AI…",
+      "date": "2026-12-09",
+      "topics": [],
+      "description_html": "<br><br><p>In this episode, software engineer Anna McPhee, who has been building for the web since before Google existed, and author of <em>What Machines Can’t Replace: Why AI Makes…</em></p>",
+      "_words": "a ai and who anna between how human more software to us we what 40 about across an artist author been before building can cant countries decade decide development engineer episode evangelism existed explains father for google growing hand has her in is it led living machines make makes mcphee me middle mother nomadically of over path provided re replace since talks taught the then this up web why with wont",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.polaine.com/2026/11/leadership-renewal-retreat-2027/",
+      "title": "Leadership Renewal Retreat 6-8 May 2027, Palermo",
+      "description": "Marzia Aricò and I both coach senior design leaders, and we keep hearing the same things. People feel overworked and depleted from holding or defending space for…",
+      "date": "2026-11-19",
+      "topics": [
+        "design"
+      ],
+      "description_html": "<br><br><p><a href=\"https://marzia.studio/\">Marzia Aricò</a> and I both coach senior design leaders, and we keep hearing the same things. People feel overworked and depleted from holding or defending space for ever…</p>",
+      "_words": "a and of the design from keep often or role with among are arico aspect at background be between both calendar can coach crossroads defending depleted else everyone feel firehose for hearing holding i its just kind leaders leaving lonely lot marzia only overworked peers people person pretty roles same senior slack some space surprise t tetris their them theyre things to trying up we whether which wondering",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.polaine.com/power-of-ten/chris-noessel-designing-assistant-technology/",
+      "title": "Chris Noessel – Designing Assistant Technology",
+      "description": "In this episode, interaction design veteran Chris Noessel, former design principal at IBM where he ran the worldwide Design for AI Guild, and author of Make It So ,…",
+      "date": "2026-11-11",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "<br><br><p>In this episode, interaction design veteran Chris Noessel, former design principal at IBM where he ran the worldwide Design for AI Guild, and author of <em>Make It So</em>, <em>De…</em></p>",
+      "_words": "the ai and design about chris designing in it of technology us why agentive assistant assistants at author books came can cognitive de designers different do earlier episode explains for former from guild handing he his how ibm interaction is make makes me new noessel off order out principal ran risk skilling smarter so talks that this understanding veteran wa what where with work worldwide wrong",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

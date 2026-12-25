@@ -1,0 +1,60 @@
+{
+  "url": "https://www.koomey.com/koomey_blog/rss/",
+  "posts": [
+    {
+      "link": "https://www.koomey.com/koomey_blog/mit-processor-database-just-released/",
+      "title": "MIT processor database just released",
+      "description": "About five years ago, my colleague Zachary Schmidt and I started compiling a database of historical central processing unit (CPU) characteristics, building on…",
+      "date": "2026-11-18",
+      "topics": [
+        "cpus",
+        "data-platforms"
+      ],
+      "description_html": "<p>About five years ago, my colleague Zachary Schmidt and I started compiling a database of historical central processing unit (CPU) characteristics, building on previou…</p>",
+      "_words": "al et to a about and at from in my 2005 2012 2018 2020 2024 ago building came central characteristics client colleague compiling computing cpu danowitz data database di effort efforts elsewhere engineers five for funding his historical horowitz i imaginations initial kieren leiserson march mayers of on playstation previous processing recent rupp schmidt show sony spur stanford started the their this trends unit wanted who years zachary",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.koomey.com/koomey_blog/pbs-show-on-energy-and-environmental-effects-of-data-centers/",
+      "title": "PBS show on energy and environmental effects of data centers",
+      "description": "I and Eric Masanet were interviewed for this PBS show on the energy and environmental effects of data centers that came out recently. Aside from a misguided…",
+      "date": "2026-10-23",
+      "topics": [
+        "data-centers",
+        "energy-transition",
+        "ai-infrastructure"
+      ],
+      "description_html": "<p>I and Eric Masanet were interviewed for <a href=\"https://www.youtube.com/watch?v=YgoiujmwLKI&amp;ref=koomey.com\">this PBS show</a> on the energy and environmental effects of data centers that came out recently. Aside from a misguided highlight…</p>",
+      "_words": "a and this energy of the ai eric good introduction is masanet on show to use 2026 about are article aside came centers data earlier effects environmental fallacious for from highlighting i if interviewed issues jevons jonathan koomey misguided new non our out paradox part pbs pretty published recently report short special technical that topic understanding were year you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.koomey.com/koomey_blog/whats-next-for-computing/",
+      "title": "What's next for computing?",
+      "description": "On Friday October 16th, 2026, I gave a keynote talk at the annual conference of the company PDF , which is a key data and analysis provider for the semiconductor…",
+      "date": "2026-10-22",
+      "topics": [
+        "computing",
+        "technology"
+      ],
+      "description_html": "<p>On Friday October 16th, 2026, I gave a keynote talk at the annual conference of the company <a href=\"https://www.pdf.com/?ref=koomey.com\">PDF</a>, which is a key data and analysis provider for the semiconductor indus…</p>",
+      "_words": "the as of a and at computing for on opportunities talk 16th 1992 1993 2001 2020 2026 al analysis annual are but capturing company conference continues data efficiency et feynman focused friday further gave i improvements improving in industry is key keynote law leiserson logic moores october pdf performance possible provider require semiconductor shrinking slow stack switches those to top well which will",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

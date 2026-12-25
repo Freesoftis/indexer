@@ -1,0 +1,55 @@
+{
+  "url": "https://hoeijmakers.net/rss/",
+  "posts": [
+    {
+      "link": "https://hoeijmakers.net/asm-international/",
+      "title": "The ASM in ASML",
+      "description": "In my recent writing about the European semiconductor industry , I have given considerable attention to Philips and its role in establishing the industrial and…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>In <a href=\"https://hoeijmakers.net/zeiss-and-asml/\">my recent writing about the European semiconductor industry</a>, I have given considerable attention to Philips and its role in establishing the industrial and technol…</p>",
+      "_words": "in and asm its the asml attention companies is of that a about almere an another as at behind both but company considerable could deserves dutch emerge establishing european foundations founding given global have headquartered i industrial industry inte international leader least my offers on one or own philips recent right role semiconductor simply some story such technological technology there to which writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://hoeijmakers.net/singularity-when-the-past-stops-predicting-the-future/",
+      "title": "The singularity: when the past stops predicting the future",
+      "description": "For a long time, I understood the technological singularity to mean the moment when machines become more intelligent than humans. The term appears frequently in…",
+      "date": "2026-12-19",
+      "topics": [
+        "singularity",
+        "ai"
+      ],
+      "description_html": "<p>For a long time, I understood the technological singularity to mean the moment when machines become more intelligent than humans.</p><p>The term appears frequently in discus…</p>",
+      "_words": "the i a in me meaning singularity something about also an appears articulate artificial become been derives discussions encountered except experiencing for frequently from have helped however humans individual intelligence intelligent interpretation is it its latin long machines made mean moment more myself particularly recently reconsider silicon singularis technological term than that time to understood valley what when word",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://hoeijmakers.net/my-smartphone-is-starting-to-bore-me/",
+      "title": "My smartphone is starting to bore me",
+      "description": "Something unexpected has happened over the past year. I am finding my smartphone increasingly underwhelming, sometimes even annoying. Opening applications, tapping…",
+      "date": "2026-12-19",
+      "topics": [
+        "smartphones"
+      ],
+      "description_html": "<p>Something unexpected has happened over the past year. I am finding my smartphone increasingly underwhelming, sometimes even annoying. Opening applications, tapping ic…</p>",
+      "_words": "has i my a interest on smartphone something that what am and annoying anything applications been capable changed cumbersome even experiencing feels find finding happened have icons if in increasingly intensified intrigues is lost me menus more navigating never nor opening others out over past poll ran recently screen similar small sometimes tapping technology the to typing underwhelming unexpected were whether x year",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

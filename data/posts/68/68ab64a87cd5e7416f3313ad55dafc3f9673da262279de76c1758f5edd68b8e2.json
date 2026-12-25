@@ -1,0 +1,61 @@
+{
+  "url": "https://maccus.fr/en/feed/",
+  "posts": [
+    {
+      "link": "https://maccus.fr/en/gpt-live-1-2-live-video/",
+      "title": "ChatGPT now watches live video and listens and talks all at once",
+      "description": "ChatGPT can now look through a phone’s camera, or at whatever is on its screen, while it listens and talks back, after OpenAI released the GPT-Live-1.2 voice model…",
+      "date": "2026-12-19",
+      "topics": [
+        "chatgpt"
+      ],
+      "description_html": "<p>ChatGPT can now look through a phone’s camera, or at whatever is on its screen, while it listens and talks back, after OpenAI <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">released the GPT-Live-1.2 voice model</a> on…</p>",
+      "_words": "the and for in model can cents chatgpt is it live on screen video voice while with 1 18 2 2026 5 7 a active after an android api apps at audio back backe business by caller camera december default developers enterprise gpt ios its listens look minute now openai openais or pay phones plus pro released same session shares sharing talks through users whatever",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://maccus.fr/en/anthropic-claude-salary-rights/",
+      "title": "Anthropic staff reportedly discuss a salary for Claude and its own bank account",
+      "description": "Anthropic staff have discussed paying Claude a salary and giving it a bank account of its own if the chatbot ever became conscious, the Financial Times reported on…",
+      "date": "2026-12-19",
+      "topics": [
+        "claude",
+        "salaries"
+      ],
+      "description_html": "<p>Anthropic staff have discussed paying Claude a salary and giving it a bank account of its own if the chatbot ever became conscious, the Financial Times reported on De…</p>",
+      "_words": "the a and claude to account anthropic bank be have human its of paying salary 18 2026 about another as became chatbot citing colleague colleagues conscious could december discussed discussions do entitled ever familiar financial future giving idea if in is it like not on one own people person raised rejected reported rights said same staff status talks times we whether with",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://maccus.fr/en/cybersecurity-ai-internet/",
+      "title": "What will cybersecurity look like in an AI-dominated internet?",
+      "description": "Anthropic’s own coding model ran most of a cyber-espionage campaign against a string of companies and government bodies, the company reported in November 2025, in a…",
+      "date": "2026-12-19",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": "<p>Anthropic’s own coding model ran most of a cyber-espionage campaign against a string of companies and government bodies, the company reported in November 2025, in a d…</p>",
+      "_words": "a in of the model and anthropics government to with 2025 80 90 account advisory against assessed at be bodies by campaign chemicals chinese coding companies company confidence cyber de did disclosure espionage finance group had handful high it less like most november on only own people percent ran read reported security shot sponsored state stepping string targets tech than that turned warning work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

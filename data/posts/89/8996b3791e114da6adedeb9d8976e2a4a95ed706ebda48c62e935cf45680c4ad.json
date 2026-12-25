@@ -1,0 +1,58 @@
+{
+  "url": "https://www.indepthcine.com/videos?format=rss",
+  "posts": [
+    {
+      "link": "https://www.indepthcine.com/videos/the-french-connection",
+      "title": "The Look That Defined 70s Cinema: The French Connection",
+      "description": "INTRODUCTION It takes a certain bravery for a director and cinematographer to purposefully make an image ugly. The French Connection did exactly that, by…",
+      "date": "2026-12-13",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <h3><strong>INTRODUCTION</strong></h3><p>It takes a certain bravery for a director and cinematographer to purposefully make an image ugly. The French Connection did exactly that, by deliberately…</p>",
+      "_words": "to a and of in it new that the 70s an avoiding beautiful bravery by certain cinema cinematographer connection continues crime day deliberately did director doing elegance endure exactly favour filmmakers for french from grit helped hollywood image imagery inspired introduction landscape legacy make many more much policing portrait providing purposefully raw real romanticised shift so style takes th this ugly understand visual why york",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.indepthcine.com/videos/most-popular-cine-lenses-study",
+      "title": "The Cine Lenses Dominating The Film Industry",
+      "description": "INTRODUCTION Lenses are a creative tool for cultivating visual texture. As such there is a wide variety of different lenses used by filmmakers: sharp and clean, old…",
+      "date": "2026-11-29",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <h3><strong>INTRODUCTION</strong></h3><p>Lenses are a creative tool for cultivating visual texture. As such there is a wide variety of different lenses used by filmmakers: sharp and clean, old an…</p>",
+      "_words": "a and the lenses as film in of three used academy analysis are at awards based between by cannes clean creative cultivating detailed different dominate each ecosystems everything feel festivals filmmakers films for gear gone i ill industry introduction is ive leading newly old on rehoused represent reveal sharp shoot such sundance texture there these they this to tool un variety video vintage visual which wide with",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.indepthcine.com/videos/crash-zoom",
+      "title": "Why This Shot Works: Crash Zoom",
+      "description": "INTRODUCTION Without warning, the entire frame violently punches inward, snatching your focus and locking it onto a single, isolated detail. While conventional…",
+      "date": "2026-11-08",
+      "topics": [
+        "cameras"
+      ],
+      "description_html": " <h3><strong>INTRODUCTION</strong></h3><p>Without warning, the entire frame violently punches inward, snatching your focus and locking it onto a single, isolated detail.</p><p>While conventional cinemato…</p>",
+      "_words": "the this of in it to a aggressive and b call camera cinematography conventional crash deconstruct detail does entire exact favor focus frame going hide how impact installment introduction inward isolated locking mechanics move onto opposite optical out presence punches pure shift shot single snatching storytelling subtle sudden throws tries unadulterated usually violently visual warning we were while window without works your zoom",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

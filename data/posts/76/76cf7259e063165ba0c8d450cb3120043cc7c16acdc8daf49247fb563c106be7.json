@@ -1,0 +1,40 @@
+{
+  "url": "http://newsfeed.zeit.de/index",
+  "posts": [
+    {
+      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv",
+      "title": "Israel: Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung",
+      "description": "Der abgewählte ehemalige Ministerpräsident…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Der abgewählte ehemalige Ministerpräsident Benj…",
+      "_words": "der abgewahlte auf bei benjamin ehemalige erneut es gewalt kommt ministerprasident netanjahu neuen protesten regierung ruft sturz zu zum",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.zeit.de/news/2026-12/19/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein",
+      "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
+      "description": null,
+      "date": "2026-12-19",
+      "topics": [],
+      "_words": "none",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.zeit.de/news/2026-12/19/rechte-opposition-protestiert-gegen-israelische-regierung",
+      "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
+      "description": null,
+      "date": "2026-12-19",
+      "topics": [],
+      "_words": "none",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

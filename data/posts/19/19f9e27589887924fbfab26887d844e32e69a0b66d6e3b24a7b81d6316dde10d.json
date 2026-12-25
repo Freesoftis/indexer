@@ -1,0 +1,51 @@
+{
+  "url": "https://towardsdatascience.com/feed",
+  "posts": [
+    {
+      "link": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
+      "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+      "description": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1…</p>",
+      "_words": "a 1 data first on simulated the 0 10x 34 54 90 abstaining ai answers appeared birthday both by cut floor for grading hallucination just model more near penalty post ranked recall science scored standard test to towards while wrong",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+      "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+      "description": "How attackers copy models via distillation or tamper with data, weights, and…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-security",
+        "security"
+      ],
+      "description_html": "<p>How attackers copy models via distillation or tamper with data, weights, and knowled…</p>",
+      "_words": "and data 3 ai appeared attackers bases copy crown defense distillation first governance help how jewels knowledge limited models on or post principles protecting science tamper the towards trust via visibility weights why with your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "description": "Table alignment, claim linking, and a decision model checklist improve judge…",
+      "date": "2026-12-18",
+      "topics": [
+        "sql"
+      ],
+      "description_html": "<p>Table alignment, claim linking, and a decision model checklist improve judge reliabil…</p>",
+      "_words": "a judge on sql text to accuracy agent alignment an and appeared at checklist claim cost data decision evaluation first high hybrid improve linking llm lower model multi post reliability science step table than the towards traces",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    }
+  ]
+}

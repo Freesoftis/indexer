@@ -1,0 +1,55 @@
+{
+  "url": "https://apennings.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://apennings.com/ai4d/is-ai4d-an-opportunity-for-soft-power/",
+      "title": "Is AI4D an Opportunity for Soft Power?",
+      "description": "AI4D stands for Artificial Intelligence for Development. It is the application of artificial intelligence to the economic, social,…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "ai-risks"
+      ],
+      "description_html": "AI4D stands for Artificial Intelligence for Development. It is the application of artificial intelligence to the economic, social, ins…",
+      "_words": "and of the to artificial development for intelligence is it a accessible addressed ai ai4d also application beneficial by challenges countries developing economic environmental funding growing initiatives institutional intended international make more name networks partnerships policy programs research set social stands",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://apennings.com/smart-new-deal/public-finance-in-the-age-of-ai-panel-responses-to-my-presentationliquidity-implementation-and-ai-for-development/",
+      "title": "Public Finance in the Age of AI: Panel Responses to My Session Presentation",
+      "description": "Citation APA (7th Edition) Pennings, A.J. (2026, Dec 13) Public Finance in the Age of AI: Panel Responses to My Session Presentation. apennings.com…",
+      "date": "2026-12-16",
+      "topics": [
+        "finance",
+        "ai-business"
+      ],
+      "description_html": "Citation APA (7th Edition) Pennings, A.J. (2026, Dec 13) Public Finance in the Age of AI: Panel Responses to My Session Presentation. apennings.com https://apennings.…",
+      "_words": "ai in of the age finance for my public and apennings artificial com development implementation intelligence panel presentation responses session to 13 2 2026 7th a apa citation conference dec deve edition https introduction j liquidity on pennings presentationliquidity reframed",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://apennings.com/democratic-political-economies/liquidity-tiers-sovereign-credit-ratings-and-funding-access-for-ict-and-ai-led-development/",
+      "title": "Liquidity Tiers, Sovereign Credit Ratings, and Funding Access for ICT and AI-led Development",
+      "description": "This post examines five countries spanning Tiers 2 through 5—Singapore, the…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "This post examines five countries spanning Tiers 2 through 5—Singapore, the…",
+      "_words": "and the 2 5 affect ai brazil can countries current development examines finance five how ict india kingdom korea of post practical ratings scope singapore south spanning their they this through tiers traces united",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

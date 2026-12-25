@@ -1,0 +1,51 @@
+{
+  "url": "https://sven.stormbind.net/blog/index.rss",
+  "posts": [
+    {
+      "link": "http://sven.stormbind.net/blog/posts/talk_froscon2026_tls_ech_caa_https/",
+      "title": "FrOSCon 2026: TLS Talk",
+      "description": "Info: German content only, sorry. I was pondering for the past three years if I should give some sort of TLS basics talk at FrOSCon.…",
+      "date": null,
+      "topics": [
+        "tls"
+      ],
+      "_words": "i the and at talk tls was with 50 basics bisschen caa content cryptography drop ech ein end finally for froscon gave german give got had https if info mtls my of only optimistic part past pki pondering positive post pqc quantum should slides sni some sorry sort stepped still that this three title to today too und up year years zertifikate",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "http://sven.stormbind.net/blog/posts/misc_ech_enabled_curl_oci_image/",
+      "title": "container image with ECH enabled curl",
+      "description": "As an opportunity to rewire my brain from \"docker\" to \"podman\" and \"buildah\" I started to create an image build with an ECH enabled…",
+      "date": null,
+      "_words": "ech an to build buildah com curl echtest gitlab hoexter https podman and anyone as at be bin brain but cd clone create d docker dockerfile enabled experiments f from git helps i if image it layers like local my not opportunity rewire run setup should started sure t this ti true usr with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://sven.stormbind.net/blog/posts/misc_rfc9849_ech/",
+      "title": "RFC 9849 - Encrypted Client Hello",
+      "description": "Now that ECH is standardized I started to look into it to understand what's coming. While generally desirable to not leak the SNI…",
+      "date": null,
+      "topics": [
+        "tls"
+      ],
+      "_words": "to the of it is not also an and beside big cdns clienthello coming desirable dns ech ever extension frequent generally have https i idea if im information inner into leak look make masses need now outer outside protocol records rotat servers sni standardized started sure svcb that tls understand updates web whats while will you your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "6": 1
+      }
+    }
+  ]
+}

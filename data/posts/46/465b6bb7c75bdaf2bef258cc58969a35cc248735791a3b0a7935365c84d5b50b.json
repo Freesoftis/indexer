@@ -1,0 +1,57 @@
+{
+  "url": "https://sungo.io/index.xml",
+  "posts": [
+    {
+      "link": "https://sungo.io/posts/2026-07-rituximab-third-round/",
+      "title": "Rituximab: Third Time's The Charm",
+      "description": "The new rituximab protocol worked like a charm. Zero issues during the infusion. 500 mL dose, starting at 25 mL/hr, then 50, then 100, etc. One minor addition was…",
+      "date": "2026-07-26",
+      "topics": [
+        "medications"
+      ],
+      "description_html": "<p>The new rituximab protocol worked like a charm. Zero issues during the infusion. 500 mL dose, starting at 25 mL/hr, then 50, then 100, etc. One minor addition was tha…</p>",
+      "_words": "the a that its just ml my pain stomach then 100 25 50 500 addition all always and anxiety as at bit but charm counteracted days dealing difference dose drugs during etc from her here hr i im in infusion issues last later left like line maintain meds minor new not now nurse off one open pre protocol rituximab roses said saline separately set starting steroids still thats time to want was way with worked zero",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sungo.io/posts/2026-02-rituximab-trying-again/",
+      "title": "Rituximab: Let's try again",
+      "description": "We’re going to try rituximab one more time. The planned dosage is 500mg with an extra slow start to the infusion. The previous dosage was 1g which was always really…",
+      "date": "2026-02-07",
+      "topics": [
+        "medications"
+      ],
+      "description_html": "<p>We’re going to try rituximab one more time. The planned dosage is 500mg with an extra slow start to the infusion. The previous dosage was 1g which was always really c…</p>",
+      "_words": "the for is that to 500mg dosage from gpa infusion me was were 1g a agencies always american an and apart both confusing dose european extra found going has health high hmo in ive july like limited maintenance meantime more my no one organization particularly planned previous really recommendation recommends rituximab scheduled see slow so someone start time try usual wait well which who with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://sungo.io/posts/2026-02-rituximab-round-2/",
+      "title": "Rituximab: Round 2 Failed",
+      "description": "sad trombone The second round of rituximab was a failure. I developed histamine-type reactions extremely early on and the decision was made to discontinue treatment…",
+      "date": "2026-02-01",
+      "topics": [
+        "medications"
+      ],
+      "description_html": "<p>sad trombone</p> <p>The second round of rituximab was a failure. I developed histamine-type reactions extremely early on and the decision was made to discontinue treatment r…</p>",
+      "_words": "a i the of to have and but idea no was what with again arent at back blast decision developed discontinue discuss does dont dose early end extremely failure follow go histamine im infusion leaning lot lower made me mean mtx my on options rather reactions really rheumatologist rituximab round rtx sad second slower so start steroids than that there towards treatment trombone trying type up want week",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

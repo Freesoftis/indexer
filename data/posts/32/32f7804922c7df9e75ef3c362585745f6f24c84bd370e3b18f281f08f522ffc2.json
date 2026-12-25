@@ -1,0 +1,51 @@
+{
+  "url": "https://jericsmith.com/feed/",
+  "posts": [
+    {
+      "link": "https://jericsmith.com/2026/12/15/best-books-of-2026/",
+      "title": "Best Books of 2026",
+      "description": "With year-end business, holiday travel, and tidying up the final steps in a two-year-long writing project (my next book with…",
+      "date": "2026-12-15",
+      "topics": [
+        "reading"
+      ],
+      "_words": "2026 and book i next the two with writing year a another before best bids books born business continue doubt emerge end facing final finish holiday how in jim leaders leadership length long made matters mcneal me my of over partner project provisionally read reading steps that tidying titled travel up us weeks why will",
+      "_counts": {
+        "0": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://jericsmith.com/2026/12/10/best-television-of-2026/",
+      "title": "Best Television of 2026",
+      "description": "This Best Television report marks the sixth consecutive year that I have offered such a year-end article, so it is a…",
+      "date": "2026-12-10",
+      "topics": [
+        "movies"
+      ],
+      "_words": "a best the year end my of report television this to 2026 35 albums and annual article category compared consecutive continue counting especially for have i in is it marks newcomer newness offered old prior reading reason relative reports series sixth so such that theres upsetting wide world years",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jericsmith.com/2026/12/05/best-albums-of-2026/",
+      "title": "Best Albums of 2026",
+      "description": "As I was tidying up various lists and making final amendments and edits before publishing this, my 35th Annual Best…",
+      "date": "2026-12-06",
+      "topics": [
+        "music",
+        "spotify",
+        "albums"
+      ],
+      "_words": "and albums best for from i my of report the was wrapped 2026 35th accounts alert amendments an annual as before continue each edits final habits history is january listening lists making platforms publishing reading ready received sharing spotify synopsis that this tidying up various viewing year",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "12": 1
+      }
+    }
+  ]
+}

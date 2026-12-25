@@ -1,0 +1,63 @@
+{
+  "url": "https://nanoscale.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://nanoscale.blogspot.com/2026/12/upcoming-correction.html",
+      "title": "Issues with paper",
+      "description": "I was shocked and deeply concerned to learn late last Friday that a paper from my group was part of the tranche of works identified as having problematic data and…",
+      "date": "2026-12-19",
+      "topics": [
+        "data-duplication",
+        "research-studies",
+        "bugs"
+      ],
+      "description_html": "<p>I was shocked and deeply concerned to learn late last Friday that a <a href=\"https://doi.org/10.1038/s41586-019-1486-7\">paper</a> from my group was part of the tranche of works <a href=\"https://blacklight.science/\">identified</a> as having problematic data and fig…</p>",
+      "_words": "the a of and data ed fig identified in paper supporting was 2 7 affect as author by coauthors concerned conclusions deeply duplicated excel extended figure figures file first friday from generated group having i improperly initially issues knowledge last late learn my neither one other panel part problematic sheet shocked substituted th that to tranche two were while without works",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://nanoscale.blogspot.com/2026/12/accelerated-phds-redux-lets-clear-air.html",
+      "title": "Accelerated PhDs redux - let's clear the air",
+      "description": "The NSF prompted some strong reactions in different directions on social media last week after they announced the AccelPhD funding opportunity , an effort with the…",
+      "date": "2026-12-10",
+      "topics": [
+        "phd",
+        "university-degrees",
+        "academia"
+      ],
+      "description_html": "<p>The NSF prompted some strong reactions in different directions on social media last week after they announced the <a href=\"https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation\">AccelPhD funding opportunity</a>, an effort with the goa…</p>",
+      "_words": "the a in of to and be bs phd 6 accelphd according after an announced announcement are at combined course description different directions doing effort experience funding giving goal graduates high idea identify incoming interested last media nsf on opportunity prepared program programs prompted reactions school social some soon spinning strong students study such them then they this university up week who will with would year",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://nanoscale.blogspot.com/2026/12/crumpling-and-emergent-elastic.html",
+      "title": "Crumpling and emergent elastic properties",
+      "description": "We had a fun colloquium this week from David Nelson at Harvard, who spoke about an interesting piece of physics, the emergent (and effectively size-dependent)…",
+      "date": "2026-12-06",
+      "topics": [
+        "physics",
+        "chemistry"
+      ],
+      "description_html": "<p>We had a fun colloquium this week from <a href=\"https://www.physics.harvard.edu/people/facpages/nelson\">David Nelson</a> at Harvard, who spoke about an interesting piece of physics, the emergent (and effectively size-dependent) elastic…</p>",
+      "_words": "a is of physics an and dependent elastic entropic properties statistical that this about at by classic colloquium combines david effective effectively emergent engineering force forces from fun had harvard illustrates interesting intuition kittel leading mechanical membranes model nelson perfectly piece polymer scale size some spoke th the there to topic ultrathin we week what who with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

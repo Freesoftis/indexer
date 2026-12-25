@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.podsnap.com/feed/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.podsnap.com/why.html",
+      "title": "AI and Software - Why we write",
+      "description": "Note: This post contains my own ruminations on AI and practices that are extremely common across the software industry, with some emphasis on the financial sector.…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-writing",
+        "ai-coding"
+      ],
+      "description_html": "<p></p> <p><strong>Note:</strong> This post contains my own ruminations on AI and practices that are extremely common across the software industry, with some emphasis on the financial sector. No…</p>",
+      "_words": "the in that this advice an be imagine is its my not on to 1977 across ai also and any are as can column common construed contains do emphasis employees employer ess extremely financial follow following found furthermore herein i if im industry intend it myself next note nothing of or own pertaining policies post practices reason ruminations sector sentence should software some we why with write writing you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.podsnap.com/agentic.html",
+      "title": "Performance Enhancement",
+      "description": "I would like to talk to you about black-market, performance-enhancing automotive accessories. I don't know much about them, to be honest, besides a few acronyms that…",
+      "date": "2026-01-31",
+      "topics": [
+        "performance"
+      ],
+      "description_html": "<p>I would like to talk to you about black-market, performance-enhancing automotive accessories. I don't know much about them, to be honest, besides a few acronyms that…</p>",
+      "_words": "to i a that about aristotle few is it me the 1 accessories acronyms an anyway art as automotive be besides black blog but called cant certainly convinced define dont elevate enhancing enough expert famously for form from has honest hours ironically know like lowest market might more much no now of on ordinary performance post qualifies qualify reddits references sublime talk than them this which would writing you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.podsnap.com/apply.html",
+      "title": "Apply Within - Bringing applicative desugaring to scala for-notation",
+      "description": "Stupidly Obscure Programming in a Troubled Time Since obsessively underlining passages in a tattered copy of Goodbye to Berlin hasn't proven to be the uplifting…",
+      "date": "2018-10-17",
+      "topics": [
+        "syntax"
+      ],
+      "description_html": "<h1>Stupidly Obscure Programming in a Troubled Time</h1> <p></p> <p>Since obsessively underlining passages in a tattered copy of <a href=\"https://www.powells.com/book/-9780749390549\">Goodbye to Berlin</a> hasn't proven to be the uplifting diver…</p>",
+      "_words": "to a that for i in be my not of reasonable since time abuse against an and asking bash berlin but code complicated copy could decided diversion either exercise existi giveaway goodbye hasnt head hoping im is it link nobody obscure obsessively pass passages programming proven qualified really resolved scala self so some stupidly tattered the this too troubled underlining uplifting use was would write",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

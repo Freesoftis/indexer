@@ -1,0 +1,43 @@
+{
+  "url": "https://eavan.blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://eavan.blog/posts/multi-window-burn-rate-sucks.html",
+      "title": "Why Multi Window Multi Burn Rate SLO Alerting Sucks!",
+      "description": "Service Level Objectives (SLOs) are great! Alerts based on SLOs are great! Alerts based on SLOs promise to reduce noise by only…",
+      "date": null,
+      "_words": "alerts on slos alert are based great multi noise service the alerting an and because behaves burn but by defining degradations everyone fatigue for google how i in it its ive level method mwmb now objectives only ov promise rate real recommends reduce reducing seen slo that think this to true uses window world",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://eavan.blog/posts/big-identity-sandpiles.html",
+      "title": "The Biggest Identity Sandpiles and How to Compute Them",
+      "description": "When I wrote Beautiful Abelian Sandpiles I wanted to show off some nice images of large identity sandpiles. But the simple algorithm…",
+      "date": null,
+      "_words": "i bigger to 100 a identity sandpile sandpiles than was abelian algorithm all an and beautiful became but by compute effort enough faster find good horrendously identities images in large larger multiple nice not obsessed of off seconds show showing simple slow some that thats the took trying used wanted way when with wrote",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://eavan.blog/posts/learn-c-compiler-p3.html",
+      "title": "Should I learn C by writing a C compiler in C? (Part 3)",
+      "description": "The Pareto Principle states that 80% of results come from 20% of the effort. The mistake is…",
+      "date": null,
+      "_words": "the 80 of 20 effort from halfway results that to your 2 and are at come conclude done even impressive is last look mistake not pareto part point principle remaining states take then you youre",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

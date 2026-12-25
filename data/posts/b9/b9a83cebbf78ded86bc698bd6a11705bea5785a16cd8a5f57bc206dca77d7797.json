@@ -1,0 +1,57 @@
+{
+  "url": "https://pawelmiech.com/feed.xml",
+  "posts": [
+    {
+      "link": "http://pawelmhm.github.io/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
+      "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not Really",
+      "description": "Video version: Why OmniRoute’s 1.6 Billion Free AI Tokens Claim Is Wrong (YouTube) Seven TikTok accounts (3.6 million combined views, in English and Spanish) 1 and…",
+      "date": "2026-12-15",
+      "topics": [
+        "claude",
+        "ai-business"
+      ],
+      "description_html": " <p><em>Video version: <a href=\"https://www.youtube.com/watch?v=bdkB6o4Z3co\">Why OmniRoute’s 1.6 Billion Free AI Tokens Claim Is Wrong (YouTube)</a></em></p> <p>Seven TikTok accounts (3.6 million combined views, in English and Spanish)<a href=\"http://pawelmhm.github.io/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html#fn:tiktok\">1</a> and for…</p>",
+      "_words": "1 6 and billion free to ai code it omniroutes tokens youtube 2 3 300 about accounts almost at automatically between catalog claim claude combined commit connect english every exact files forty github giving history i in is looked million month n omniroute over pitch providers repeat routing same see seven spanish switches that the tiktok up version video videos views where why wrong you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://pawelmhm.github.io/ai/claude-code/llm/benchmarks/2026/12/03/ponytail-claude-code-bill.html",
+      "title": "Does Ponytail really cut your Claude Code bill in half? I tested it",
+      "description": "A viral TikTok (251k views) says that Ponytail , a Claude Code plugin with over 200,000 GitHub stars, “cuts your token usage by over 50% without losing any accuracy…",
+      "date": "2026-12-03",
+      "topics": [
+        "llm-tokens"
+      ],
+      "description_html": "<p>A <a href=\"https://www.tiktok.com/@ai.with.andrew/video/7712249063785254165\">viral TikTok</a> (251k views) says that <a href=\"https://github.com/DietrichGebert/ponytail\">Ponytail</a>, a Claude Code plugin with over 200,000 GitHub stars, “cuts your token usage by over 50% without losing any accuracy at…</p>",
+      "_words": "the and what 50 a claude half it over ponytail tokens usage with your 000 200 251k accuracy ai all any are at benchmark bill by checked code comes course cuts didnt does eats for from github help i less limit looks losing make mean measured myself of other own pay people plugin ponytails ran read says short so stars that tiktok token useful version views viral where without would write you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://pawelmhm.github.io/books/reflection/2026/02/14/station-eleven-apocalypse-beneficial.html",
+      "title": "Apocalypse would actually be beneficial (for the survivors)",
+      "description": "Inspired by Station Eleven by Emily St. John Mandel. End of the civilized world is usually shown as catastrophe, and it is tragic for those who die, but for…",
+      "date": "2026-02-14",
+      "topics": [
+        "apocalypse"
+      ],
+      "description_html": "<p>Inspired by <em>Station Eleven</em> by Emily St. John Mandel.</p> <p>End of the civilized world is usually shown as catastrophe, and it is tragic for those who die, but for survivors…</p>",
+      "_words": "is it of and but by eleven for resource station survivors the 95 a after apocalypse as be because catastrophe civilized core die died different emily end felt food fuel great hard housing how huge i if initially inspired john life like look mandel might my novel people perspective point poor predict rather reading really rich shown st stocks than those to tragic usually vehicles what while who world would",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

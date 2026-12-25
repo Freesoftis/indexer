@@ -1,0 +1,62 @@
+{
+  "url": "https://www.hendrik-erz.de/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.hendrik-erz.de/post/some-notes-on-determinism-and-probabilities",
+      "title": "Some Notes On Determinism and Probabilities",
+      "description": "Large Language Models (LLMs) are deterministic. This may come as a surprise. After all, one of the big selling-points of chatbots these days are that they can…",
+      "date": "2026-12-19",
+      "topics": [
+        "llms",
+        "determinism",
+        "ai-writing"
+      ],
+      "description_html": " <p>Large Language Models (LLMs) are deterministic. This may come as a surprise. After all, one of the big selling-points of chatbots these days are that they can generat…</p>",
+      "_words": "are of the a llms that and can hardware is more on run text they after all as big chatbots clearly come computer crucially days deterministic generate generated given how i include language large lot make may models much natural no one plebs points powerful probabilistic randomness regular response same say seem selling single so sure surprise than these this to us usi variety what wide",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.hendrik-erz.de/post/responding-to-spam-emails-publicly-so-i-dont-have-to-hit-reply",
+      "title": "Responding to Spam Emails Publicly So I Don’t Have to Hit Reply",
+      "description": "One of the first things I did when I released Zettlr into the wild was register a domain. I always liked experiencing the various things app developers usually do,…",
+      "date": "2026-12-04",
+      "topics": [
+        "domain-names",
+        "spam"
+      ],
+      "description_html": " <p>One of the first things I did when I released Zettlr into the wild was register a domain. I always liked experiencing the various things app developers usually do, an…</p>",
+      "_words": "i a the of was also an app domain felt that things when 1 actual added additionally address always and because choice com course developers did do email experiencing finally first foreshadowing github had have having instead into it just liked limited mature more most one page piece proper real register released right s sharing subtle then to usually various website wild with world worth zettlr",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.hendrik-erz.de/post/a-year-in-music-24-album-recommendations-for-you",
+      "title": "A Year in Music: 24 Album Recommendations for You",
+      "description": "I can’t believe that the year is already beginning to end. Today marks the countdown of the final 31 days of the year. I guess this is primarily based on the fact…",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": " <p>I can’t believe that the year is already beginning to end. Today marks the countdown of the final 31 days of the year. I guess this is primarily based on the fact tha…</p>",
+      "_words": "the i of in my job that year a and beginning half is second started to 2026 31 ago already ar as august based believe cant changed countdown current days end entire essentially fact final finished for guess into marks month new october offer on previous primarily received ride rollercoaster september sweden things this today up was wild wrap you",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

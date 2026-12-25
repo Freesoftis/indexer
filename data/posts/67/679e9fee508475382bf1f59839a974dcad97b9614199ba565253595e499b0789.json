@@ -1,0 +1,60 @@
+{
+  "url": "http://www.pressplaygaming.net/articles?format=rss",
+  "posts": [
+    {
+      "link": "http://www.pressplaygaming.net/articles/2026/12/6/ppg-goty-2026-and-thats-a-wrap",
+      "title": "PPG GOTY 2026 - And That's A Wrap",
+      "description": "With this year's GOTY's, there's over 2000 games released in the past 3 years alone we've pointed you towards. That's pretty wild. If you've made it all the way to…",
+      "date": "2026-12-06",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>With this year's GOTY's, there's over <em>2000</em> games released in the past 3 years alone we've pointed you towards. That's pretty wild.</p><p>If you've made it all the way to the…</p>",
+      "_words": "the i to no of this and it just love my that want years you 2000 3 a about ads all alone as attention benefit big bottom bubbling cool despite end finding for from games get gotys having heart if in is made monetary none one over part past pays pointed pretty released run shit space stuff surface taking thank thats theres time towards up way weve what wild with write youve",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "http://www.pressplaygaming.net/articles/2026/12/6/ppg-goty-2026-best-student-made-games",
+      "title": "PPG GOTY 2026 - Best Student Made Games",
+      "description": "Every year I like to shout out some of the cool student games that get put out on Steam, mostly thanks to the DigiPen Institute of Technology. It's always great to…",
+      "date": "2026-12-06",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>Every year I like to shout out some of the cool student games that get put out on Steam, mostly thanks to the DigiPen Institute of Technology. It's always great to se…</p>",
+      "_words": "of the to and cool different every free in out that up where 100 against always cellchemist coming cooking defend designers digipen down exodus five game games get great have i institute interact interesting invasive is its level like make materials minds mostly on over packs pixel put puzzle really sandbox see shooter shout simulated some steam student t technology thanks their tomorrow top ways what year you young",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://www.pressplaygaming.net/articles/2026/12/6/ppg-goty-2026-best-multiplayer-game",
+      "title": "PPG GOTY 2026 - Best Multiplayer Game",
+      "description": "I tend to stick to single player stuff 99% of the time, but having a good bit of fun with friends is always a great time. I am definitely liking the trend of things…",
+      "date": "2026-12-06",
+      "topics": [
+        "gaming",
+        "multiplayer-games"
+      ],
+      "description_html": "<p>I tend to stick to single player stuff 99% of the time, but having a good bit of fun with friends is always a great time. I am definitely liking the trend of things b…</p>",
+      "_words": "a of to i but friends game is the time with your 99 ai always am and around be being birdwatch birdwatching bit can chill content cosmetics couple cut definitely do e flock for fun good grab great hang having hearts here in it know large liking low means more much my needed note omission out photography player side single sledding spot stakes stance stick stuff tend there thing things this trend whole yes you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

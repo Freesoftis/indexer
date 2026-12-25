@@ -1,0 +1,58 @@
+{
+  "url": "https://kjelsrud.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://kjelsrud.dev/blog/top-level-domains-are-fun/",
+      "title": "top level domains are fun",
+      "description": "early july i spent a couple of hours browsing top-level domains (TLDs) in search for my own “meme” domain, as some of my friends have had theirs which i always…",
+      "date": "2026-08-03",
+      "topics": [
+        "domain-names"
+      ],
+      "description_html": "<p>early july i spent a couple of hours browsing <a href=\"https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains\">top-level domains</a> (TLDs) in search for my own “meme” domain, as some of my friends have had theirs which i always envied…</p>",
+      "_words": "i of domains for the tlds which a basically in is my no norwegian tt was all always are as bigdicklake browsing buy by co couple different domain early easy envied example fe friends getting had have here hours how july learned level lol maybe meme not noticed ol on one own polsevev reading saying search some spent stortissvatnet that theirs thinking to top up way",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://kjelsrud.dev/blog/pico-8-is-reigniting-my-gaming-obsession/",
+      "title": "PICO-8 is reigniting my gaming obsession",
+      "description": "Back in 2024 some friends and I discovered Drift Mania and we quickly became obsessed, this was of course during our exam period lol. It was like a month old, and…",
+      "date": "2026-08-02",
+      "topics": [
+        "retro-gaming"
+      ],
+      "description_html": "<p>Back in 2024 some friends and I discovered <a href=\"https://frenchie14.itch.io/driftmania\">Drift Mania</a> and we quickly became obsessed, this was of course during our exam period lol. It was like a month old, and the…</p>",
+      "_words": "the and speedrun times we a for i in like remember that to was 2024 3 a1 an at back became become but cant correctly course current developer did discovered drift during even exam excel friends good google had hunting if it level lol lot managed mania migrated month noted obsessed of old or our over period played quickly quite set sheet some something speedr this time top up were wr",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://kjelsrud.dev/blog/best-practices-for-rss/",
+      "title": "best practices for rss",
+      "description": "Last month I had a chat with Tim about his RSS feed only serving his sixteen most recent posts, as I thought this might be a bug and not a feature. I stood corrected…",
+      "date": "2026-08-01",
+      "topics": [
+        "rss"
+      ],
+      "description_html": "<p>Last month I had a chat with <a href=\"https://timharek.no\">Tim</a> about his RSS feed only serving his sixteen most recent posts, as I thought this might be a bug and not a feature. I stood corrected…</p>",
+      "_words": "a i as rss about be had his it of that there this to was advisory amount and being best board bug chat clue corrected covers etiquette feature feed for found got has have intrigued is last limited me meant might month most no not on only posts practices profile really recent recommendations serving set simple since sixteen some sort stood subpage syndication the thought tim until us usual webmasters which with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

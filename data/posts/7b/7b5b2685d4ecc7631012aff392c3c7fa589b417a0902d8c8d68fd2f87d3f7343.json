@@ -1,0 +1,59 @@
+{
+  "url": "https://doreenmichele.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://doreenmichele.blogspot.com/2026/12/the-state-of-union.html",
+      "title": "The State of the Union",
+      "description": "Howe, Oklahoma has a population of 265 people. In the last year or two, it established it's own police department and recently an incident involving one of its…",
+      "date": "2026-12-15",
+      "topics": [
+        "police"
+      ],
+      "description_html": "Howe, Oklahoma has a population of 265 people. In the last year or two, it established it's own police department and recently an incident involving one of its office…",
+      "_words": "a and of department people police the to 265 i in its year 70 an be choctaw clear entire established fall for four game has howe incident involving it last license lot never officers oklahoma old one or own play population purvi recently resigned seem set simcity small subsequently suspended that thats their town towns two typically under up used viral went with woman would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://doreenmichele.blogspot.com/2026/12/the-chair-problem-v1.html",
+      "title": "The Chair Problem v1",
+      "description": "Paul Graham has written an essay titled How to Work Hard .[1] A lot of the comments on Hacker News about the piece make me think of my longstanding assertion that I…",
+      "date": "2026-12-10",
+      "topics": [
+        "productivity"
+      ],
+      "description_html": "Paul Graham has written an essay titled <a href=\"http://paulgraham.com/hwh.html\"><b>How to Work Hard</b></a>.[1] A lot of the <b><a href=\"https://news.ycombinator.com/item?id=27675603\">comments on Hacker News</a> </b>about the piece make me think of my longstanding assertion that I ha…",
+      "_words": "a the of i to about day five for hours my or programming work writing 1 all an as assertion be but comments communicate conditions could essay evil find first graham hacker hard harder has hate he how in is l labels life limit longstanding lot make me necessary news off on paul piece running someone startup that them think time titled trying types under was when whereas who works written",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://doreenmichele.blogspot.com/2021/01/writing-to-hit-front-page-of-hn.html",
+      "title": "Writing to Hit the Front Page of HN",
+      "description": "I've had this open all night in my browser: Show HN: I created a writing course specifically for HN I've started multiple replies and not posted any of them. I don't…",
+      "date": "2026-12-10",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "I've had this open all night in my browser: <a href=\"https://news.ycombinator.com/item?id=25763844\"><b>Show HN: I created a writing course specifically for HN</b></a> <br><br> I've started multiple replies and not posted any of them. I don't…",
+      "_words": "i and is this to a feedback here hn ive like my of all any anything apparently at be biggest browser but can course created currently decided doesnt dont draft even f for give guy had has he hear him im in instead latest multiple nice night no not nothing open pen piece poison post posted replies say show sound specifically started success sure that the them there think though wants which would writing your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

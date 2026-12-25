@@ -1,0 +1,61 @@
+{
+  "url": "https://ryanholiday.net/feed/atom/",
+  "posts": [
+    {
+      "link": "https://ryanholiday.net/the-secret-to-better-habits-in-2027/",
+      "title": "The Secret To Better Habits In 2027",
+      "description": "I remember the last days of 2019 very vividly. We had a six month old. I had just finished my tour for Stillness is the Key. We had just done something crazy–bought…",
+      "date": "2026-12-18",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "I remember the last days of 2019 very vividly. We had a six month old. I had just finished my tour for Stillness is the Key. We had just done something crazy–bought a…",
+      "_words": "the i had of a was we about how just my that thinking to were year 2019 after ahead all before bookstore bought building crazy days decade distance done down end finished for fresh go going in into is it key last month most not obligations old period quiet remember right rush six slow so something stillness stood there things tour turn very vividly wanted wo wound",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ryanholiday.net/why-im-giving-everyone-this-80-year-old-book-this-christmas/",
+      "title": "Why I’m Giving Everyone This 80-Year-Old Book This Christmas",
+      "description": "It might seem like a strange choice. It was written more than 80 years ago. It’s about a guy who lived 500 years ago. And yet, like the best of literature, it feels…",
+      "date": "2026-12-03",
+      "topics": [
+        "christmas-books",
+        "gifts"
+      ],
+      "description_html": "It might seem like a strange choice. It was written more than 80 years ago. It’s about a guy who lived 500 years ago. And yet, like the best of literature, it feels l…",
+      "_words": "a it its like about ago and book choice i little the this to was years 500 80 as best books but by christmas do doesnt exact family feels fits friends gifts give giving guy hundred im in is literature lived might moment montaigne more not of only over pages people pocket probably seem slim stefan strange surprise surprising than that think who written yet you your zweig",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ryanholiday.net/why-i-ran-a-50k-through-rome-alone-and-what-it-taught-me/",
+      "title": "Why I Ran A 50K Through Rome Alone (And What It Taught Me)",
+      "description": "In the middle of Rome, there stands one of the great trophies of history, the Column of Marcus Aurelius. The nearly 100-foot monument was put up to commemorate…",
+      "date": "2026-12-02",
+      "topics": [
+        "monuments",
+        "rome"
+      ],
+      "description_html": "In the middle of Rome, there stands one of the great trophies of history, the Column of Marcus Aurelius. The nearly 100-foot monument was put up to commemorate Marcus…",
+      "_words": "of the in marcus to 100 a achievements all armies aurelius bask battles before but carved carvings celebration cities colu column commemorate covered crossing depicting didnt died during fighting foot get glory great he his history is it its know laying literally marching marcomannic middle monument nearly one put rivers rome scenes siege stands stone there this towering trophies up victories wars was what you",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "5": 1
+      }
+    }
+  ]
+}

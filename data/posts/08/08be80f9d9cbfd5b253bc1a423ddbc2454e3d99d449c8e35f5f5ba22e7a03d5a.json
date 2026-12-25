@@ -1,0 +1,61 @@
+{
+  "url": "https://www.coryd.dev/feeds/posts.xml",
+  "posts": [
+    {
+      "link": "https://www.coryd.dev/posts/2026/i-will-never-engage-with-your-ai-agent",
+      "title": "I will never engage with your AI agent",
+      "description": "AI agents have moved on from submitting my contact form to emailing me directly. Much of this is being sent to the Publishedt support address, pushing SaaS products,…",
+      "date": "2026-12-15",
+      "topics": [
+        "email",
+        "spam",
+        "ai-agents"
+      ],
+      "description_html": "<p>AI agents have moved on from submitting my contact form to emailing me directly. Much of this is being sent to the <a href=\"https://publishedt.app\">Publishedt</a> support address, pushing SaaS products,…</p>",
+      "_words": "is the a address email to have i my no of support this agents ai all also and apps are being contact directly either emailing experiencing footers for form from fuck here in its links listing me messages moved much off offer on or pages primary problem products public publishedt pushing reply saas sent should simple smalle submitting that there uniform unsolicited unsubscribe use with yes",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.coryd.dev/posts/2026/2026-in-review",
+      "title": "2026 in review",
+      "description": "It's cliché, but it's hard to believe we're wrapping up another year. The US continues to feel like it's sliding off a cliff. The midterm elections were a nice…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "<p>It's cliché, but it's hard to believe we're wrapping up another year. The US continues to feel like it's sliding off a cliff. The midterm elections were a nice beacon…</p>",
+      "_words": "the to its a and at but in is of were across advantage agents also an another available beacon believe by city cliche cliff committed communities continue continues country decorum democratic destroying elections every families feel hard hope human i ice know like midterm name nice norms off opportunity or our particular party rights sliding squandering standing talented terrorize that uniquely up us violating wrapping year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.coryd.dev/posts/2026/reflecting-on-mental-health",
+      "title": "Reflecting on mental health",
+      "description": "I wasn't sure how to start writing this. I'm rarely sure of things and when I am sure, I'm adamant. What I am sure of is that this is the most personal post I've…",
+      "date": "2026-12-08",
+      "topics": [
+        "mental-health",
+        "obsession",
+        "therapy"
+      ],
+      "description_html": "<p>I wasn't sure how to start writing this. I'm rarely sure of things and when I am sure, I'm adamant. What I am sure of is that this is the most personal post I've writ…</p>",
+      "_words": "its i of sure and ive to a am as but im is most not that this about absent adamant adult an be become bit cases distraction doing enough ever fair for generally here how life manage many masking my ocd on personal post present rarely reassurance severe snark standard start struggled tech the theres thing things though used wasnt well what when with writing written your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://smallworkshop.co.uk/rss/",
+  "posts": [
+    {
+      "link": "https://smallworkshop.co.uk/2026/01/01/honda-ct90-model-history/",
+      "title": "Honda CT90 - Model History",
+      "description": "1959 - Herb Uhl Trail Super Cub The CT90 traces its origins to Herb Uhl, a motorcycle dealer in Boise, Idaho, who modified the newly imported Honda Super Cub to…",
+      "date": "2026-01-01",
+      "topics": [
+        "cars"
+      ],
+      "description_html": "<h1>1959 - Herb Uhl Trail Super Cub</h1><p>The CT90 traces its origins to Herb Uhl, a motorcycle dealer in Boise, Idaho, who modified the newly imported Honda Super Cub to increa…</p>",
+      "_words": "the a in to cub super 1959 herb his honda its motorcycle of uhl about american and appeal back boise bulky california can cheap company ct90 customers dealer established get hills idaho imported increase initial involved leg many modifications modified motor newly on origins out pickup poking removing right robust see shield surrounding traces trail truck wanted was who whom you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://smallworkshop.co.uk/2025/11/23/honda-ct90-cam-chain-tensioner/",
+      "title": "Honda CT90 - cam chain tensioner",
+      "description": "Chains stretch during operation as material wears from the bushings and pins, increasing the clearance between components. Cam chains are no exception, requiring a…",
+      "date": "2025-11-23",
+      "topics": [],
+      "description_html": "<p>Chains stretch during operation as material wears from the bushings and pins, increasing the clearance between components. Cam chains are no exception, requiring a te…</p>",
+      "_words": "the and a cam chain chains engine honda stretch to against are as at between bushings case causing clearance compensate components controls ct90 damage device during exception for from goes had impacting implementing increasing material no on operation other performance pins piston position proper relative reliable requiring several si since small tension tensioner tensioning this timing valve wears whips without",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://smallworkshop.co.uk/2025/10/30/honda-ct90-ignition/",
+      "title": "Honda CT90 - ignition",
+      "description": "The CT90 has a simple ignition system, consisting of a power source (a battery), a switching device to start and stop current flow at set intervals (contact breaker…",
+      "date": "2025-10-30",
+      "topics": [
+        "electronics"
+      ],
+      "description_html": "<p>The CT90 has a simple ignition system, consisting of a power source (a battery), a switching device to start and stop current flow at set intervals (contact breaker p…</p>",
+      "_words": "a the to ignition and system device how is of on this 1969 about adjust are at battery breaker coil consisting contact ct90 current diagram electrical flow for go has high if instructions intervals just k1 know model not one plug points power produce set simple source spark start stop straight subsystems switching timing voltage want wiring works worried you",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

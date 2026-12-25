@@ -1,0 +1,57 @@
+{
+  "url": "https://strategyofsecurity.com/rss",
+  "posts": [
+    {
+      "link": "https://strategyofsecurity.com/crowdstrike-zscaler-and-the-legend-of-z-strike/",
+      "title": "CrowdStrike, Zscaler, and the Legend of Z-Strike",
+      "description": "Is it just me, or does it feel like unbelievable events are a daily occurrence now? Here’s a quick anecdote that sums up the state of both tech and cybersecurity…",
+      "date": "2026-12-01",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<p>Is it just me, or does it feel like unbelievable events are a daily occurrence now?</p><p>Here’s a quick anecdote that sums up the state of both tech and cybersecurity from…</p>",
+      "_words": "the a about and another from it just was airlines all anecdote are banks billion blowing both broke chris conversation crowdstrike cybersecurity daily deal does dollar during events feel had heres hughes i is jumping like literally major me meanwhile media messaging mind multi my now nsa occurrence of one or our outages point quick report same several state sums tech th that to topic unbelievable united up vantage week when with zscaler",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://strategyofsecurity.com/an-interview-with-straikers-sreenath-kurupati-about-ai-agent-security/",
+      "title": "An Interview with Straiker's Sreenath Kurupati about AI Agent Security",
+      "description": "With all the recent news about AI agent security, I wanted to go straight to the front lines and talk with someone who’s living it everyday. I spoke with Sreenath…",
+      "date": "2026-11-17",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": "<p>With all the recent news about AI agent security, I wanted to go straight to the front lines and talk with someone who’s living it everyday.</p><p>I spoke with Sreenath Kuru…</p>",
+      "_words": "and the with agent i security to about ai his of a all based co company covers cto customers discovery doing enterprise everyday first founder front frontier full go hand hear is it kurupati labs large learned lines living lot multiple news on perspective platform recent red runtime see someone spectrum spoke sreenath straight straiker straikers talk teaming they topics wanted whos work",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://strategyofsecurity.com/from-cybersecurity-platforms-to-systems/",
+      "title": "From Cybersecurity Platforms to Systems",
+      "description": "If you want to start a riot in a room full of cybersecurity people, just yell out “PLATFORMIZATION!” Platforms have become one of the cybersecurity industry’s most…",
+      "date": "2026-11-16",
+      "topics": [
+        "security",
+        "platforms"
+      ],
+      "description_html": "<p>If you want to start a riot in a room full of cybersecurity people, just yell out <em>“PLATFORMIZATION!”</em></p><p>Platforms have become one of the cybersecurity industry’s most vol…</p>",
+      "_words": "a of cybersecurity part the to and in is one among another anything article become better by centralized controversy corporate definition for full general have if industrys its just marketing most need objective out overuse people platform platformization platforms practitioners resist riot room scope semantics sounding start teams tendency term thanks thats this topics volatile want we yell you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

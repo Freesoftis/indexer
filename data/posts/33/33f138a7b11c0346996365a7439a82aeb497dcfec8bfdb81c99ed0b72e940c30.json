@@ -1,0 +1,64 @@
+{
+  "url": "https://optimisticstorm.com/feed/",
+  "posts": [
+    {
+      "link": "https://optimisticstorm.com/optimistic-storm-serialisation-how-it-works/",
+      "title": "Three Books, 150 Bite-Sized Posts: How the Optimistic Storm Serialisation Works",
+      "description": "Who reads 270,000 words about electrons, hydrogen and robots? Not many people. So I stopped asking them to. Readers told me the Optimistic Storm books were dense.…",
+      "date": "2026-12-19",
+      "topics": [
+        "energy-transition",
+        "books",
+        "reading"
+      ],
+      "description_html": " <p><strong>Who reads 270,000 words about electrons, hydrogen and robots? Not many people. So I stopped asking them to.</strong></p> <p>Readers told me the Optimistic Storm books were dense. Fai…</p>",
+      "_words": "a three the about electrons i not so 000 1 150 270 all am and asking batteries book books cars changes coffee cop cutting days dense each electric end era fair few finish fossil fuel hea hydrogen into many me mind minutes molecules monday never nobodys of on one optimistic part parts people posts readers reads released robots short solar stopped storm streams substack takes them times to told week were who with words you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://optimisticstorm.com/if-the-fuel-is-free-whats-left-to-decide/",
+      "title": "If the Fuel Is Free, What’s Left to Decide?",
+      "description": "If the fuel is nearly free, why are we still arguing about which fuel will be cheapest in 2045? Electrons Not Molecules: energy and climate, from the Optimistic…",
+      "date": "2026-12-19",
+      "topics": [
+        "fuels",
+        "fuel-prices",
+        "electricity"
+      ],
+      "description_html": " <p><strong>If the fuel is nearly free, why are we still arguing about which fuel will be cheapest in 2045?</strong></p> <p><em>Electrons Not Molecules: energy and climate, from the Optimistic Storm…</em></p>",
+      "_words": "the is and fuel generator are battery free in part that this we what 1 2 2045 about answers arguing be cheapest climate costs does electrons energy flip flipped from grid i if it just molecules nearly not now on optimistic oven picture plan quick recap series still storm sun thats thing to tracey turns way week when which why will wind",
+      "_counts": {
+        "0": 13,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://optimisticstorm.com/battery-is-the-generator-sun-wind-free-fuel/",
+      "title": "The Battery Is the Generator. Sun and Wind Are Just Free Fuel.",
+      "description": "What if we’ve had the whole electricity grid upside down? What if the battery is the power station, and the solar farm is just the coal mine that never sends a bill?…",
+      "date": "2026-12-19",
+      "topics": [
+        "energy-transition",
+        "electricity",
+        "solar-power"
+      ],
+      "description_html": " <p><strong>What if we’ve had the whole electricity grid upside down? What if the battery is the power station, and the solar farm is just the coal mine that never sends a bill?</strong></p> <p><em>…</em></p>",
+      "_words": "the is and electricity grid if mine old that what 1 2 a about almost are back battery because bill burn climate coal describes down electrons energy everyone farm flip from had heres holding how i including just machines mo molecules never not of one opinion optimistic our part picture power renewable sends series solar station storm talk things thinking this to upside want way we weve whole words",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

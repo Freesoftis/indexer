@@ -1,0 +1,52 @@
+{
+  "url": "https://zeina.bearblog.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://zeina.bearblog.dev/week-50-2026/",
+      "title": "Week 50, 2026: Bubblegum",
+      "description": "5’2, brunette, racially ambiguous. Hasn’t seen most classic films. Instinctively goes to pull down the screen on the new analog watch to check if there are any…",
+      "date": "2026-12-15",
+      "topics": [
+        "movies"
+      ],
+      "_words": "to the a all im is my new out still 52 able adverb ambiguous an analog and any are be brunette cant change check classic comes down drag earliest eight feet figure films goes hasnt heavy house how if in instinctively into late lifestyle linen m map most notifications of on onigiri or over place prone pull quite racially read routine screen seems seen settling sorry tangled that there this unwrap use watch with writing",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://zeina.bearblog.dev/week-49-2026/",
+      "title": "Week 49, 2026: Sixth-wheeling",
+      "description": "Slow week of recovery, both physically and emotionally, from moving house. I felt a little poorly at the start of the week and tried to rest as best as I could.…",
+      "date": "2026-12-07",
+      "topics": [
+        "travel"
+      ],
+      "_words": "the to and of i my end a as at for had in week anouk beans best both breakfast by city could decided do east emotionally fava favourite felt first flat from gift goodbye got hand her home house joined keys little mahas mashed me moving old once other over physically poorly recovery rest say shopping slow spot spots start stop time toronto tried trying visit w we witness yum",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "4": 4,
+        "6": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://zeina.bearblog.dev/november-2026-in-photos/",
+      "title": "November, from my camera roll",
+      "description": "Novemb…",
+      "date": "2026-12-02",
+      "topics": [],
+      "_words": "2026 in november photos",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://chorus.fm/feed/",
+  "posts": [
+    {
+      "link": "https://chorus.fm/news/set-your-goals-fans-are-about-to-feast/",
+      "title": "Set Your Goals Fans Are About to Feast",
+      "description": "Set Your Goals apparently confirmed at their show last night that they have twelve songs…",
+      "date": "2026-12-19",
+      "topics": [
+        "goals",
+        "albums"
+      ],
+      "description_html": " <p><a href=\"https://chorus.fm/tag/set-your-goals/\"><strong>Set Your Goals</strong></a> apparently <a href=\"https://forum.chorus.fm/posts/7526461\">confirmed at their show</a> last night that they have twelve songs r…</p>",
+      "_words": "a recorded album and apparently at be becoming bringing can confirmed consider for goals have keep last like member mutiny new next night on one please putting re set show so songs stories streaming that their they this twelve up we will year you your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://chorus.fm/news/late-leaves-anberlin/",
+      "title": "Nate Leaves Anberlin",
+      "description": "Nate has decided to depart Anberlin . View this…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " <p>Nate has <a href=\"https://www.instagram.com/p/DhGUy_eJb21/?utm_source=ig_embed&amp;ig_rid=AnUvTj_ClqbUXIaYQguY8Dt\">decided</a> to depart <a href=\"https://chorus.fm/tag/anberlin/\"><strong>Anberlin</strong></a>.</p> <blockquote> <a href=\"https://www.instagram.com/p/DhGUy_eJb21/?utm_source=ig_embed&amp;utm_campaign=loading\"> View this pos…</a></blockquote>",
+      "_words": "this a anberlin becoming bringing can consider decided depart has instagram keep like member nate on one please post so stories to view we you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://chorus.fm/reviews/x-ambassadors-incomplete/",
+      "title": "X Ambassadors – Incomplete",
+      "description": "After the breakthrough success of their debut album ( VHS ), and an introspective look at their hometown on their previous LP ( Townie ), X Ambassadors have returned…",
+      "date": "2026-12-18",
+      "topics": [
+        "music"
+      ],
+      "description_html": " <p>After the breakthrough success of their debut album (<em>VHS</em>), and an introspective look at their hometown on their previous LP (<em>Townie</em>), <a href=\"https://chorus.fm/tag/x-ambassadors/\"><strong>X Ambassadors</strong></a> have returned with…</p>",
+      "_words": "the new on their ambassadors an and ep harris incomplete of sam x a after album are at bandmates be breakthrough called collection date debut find finest for four gives have his hometown i introspective look lp material moment more myself previous returned shared sign song songs songwriter speaking success surest that this titling to townie vhs vocalist when will with working year yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

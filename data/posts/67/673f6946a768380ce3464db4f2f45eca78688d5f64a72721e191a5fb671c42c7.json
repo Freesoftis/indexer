@@ -1,0 +1,58 @@
+{
+  "url": "https://ninetimes.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://ninetimes.bearblog.dev/first-bath-in-three-years-was-not-good/",
+      "title": "first bath in three years, was not good",
+      "description": "I had a flooding situation in my bathroom, around my bathtub, which is also where my shower is. I buried my head in the sand, spending months hoping it wasn't that…",
+      "date": "2026-12-19",
+      "topics": [
+        "homes"
+      ],
+      "description_html": "<p>I had a flooding situation in my bathroom, around my bathtub, which is also where my shower is. I buried my head in the sand, spending months hoping it wasn't that ba…</p>",
+      "_words": "the to my i it a bathroom door in is of when admit also around avoidant bad bath bathtub became because began buried comes damage doorframe down even expand flooding frame from had harder have head homeowner hoping im instead investigate just keep like months problems rational sand sanding shower shut side simply situation solution spending that this unscrewing was wasnt water where which wooden",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ninetimes.bearblog.dev/reading-stuff-online-is-getting-confusing/",
+      "title": "reading stuff online is getting confusing",
+      "description": "One thing I really miss about the pre-AI days is being able to quickly evaluate the significance of text from just a quick glance. Back then, you could see a big…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>One thing I really miss about the pre-AI days is being able to quickly evaluate the significance of text from just a quick glance. Back then, you could see a big bloc…</p>",
+      "_words": "the a could of significance to and if someone text this time you able about ai also an back being big block certain chose comment communicate compare days else email evaluate flow from further glance good grammar i in infer is it itself just length level means message miss nothing one or perfecting pre quick quickly really see something spend then therefore thing took were wow write",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ninetimes.bearblog.dev/eating-one-raw-carrot-everyday/",
+      "title": "eating one raw carrot everyday",
+      "description": "Eating one raw carrot everyday is what I'm doing. I've done it for the last four days and I have three carrots left in the fridge. When they're finished, I'll buy…",
+      "date": "2026-12-15",
+      "topics": [
+        "vegetables",
+        "food"
+      ],
+      "description_html": "<p>Eating one raw carrot everyday is what I'm doing. I've done it for the last four days and I have three carrots left in the fridge. When they're finished, I'll buy mor…</p>",
+      "_words": "i the and be carrot carrots ill like over raw what when will 2027 a accompaniments again at beyond bother break but buy choose christmas consumption continue control cycle days doing done eat eating everyday finished for four fridge from granted have having home hopefully humus im in into is it ive last left less may more munching my not one parents return small start sticki there theyre this three to with",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

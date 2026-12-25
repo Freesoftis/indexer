@@ -1,0 +1,49 @@
+{
+  "url": "https://christianheilmann.com/feed/",
+  "posts": [
+    {
+      "link": "https://christianheilmann.com/2026/12/19/interesting-links-december-19/",
+      "title": "Interesting links December 19 - No more punny business",
+      "description": "Liquid software, how the…",
+      "date": "2026-12-19",
+      "topics": [
+        "software"
+      ],
+      "description_html": " Liquid software, how the softw…",
+      "_words": "software above and businesses changes how industry liquid punny satellites the you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://christianheilmann.com/2026/12/18/interesting-links-december-18/",
+      "title": "Interesting links December 18 - Electrolytes, it is what plants crave",
+      "description": "Not all AI detected vulnerabilities are real…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": " Not all AI detected vulnerabilities are real…",
+      "_words": "are real a ai all an analysis and cities detected detective far from game how idiocracy in not set threats vulnerabilities we",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://christianheilmann.com/2026/12/17/interesting-links-december-17/",
+      "title": "Interesting links December 17 - Agents are gamers",
+      "description": "Agents get distracted by video…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " Agents get distracted by video games,…",
+      "_words": "accessibility agents ai and by cheaper distracted does dog games get in js make me moments on take tiny video",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://www.bettyjunod.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.bettyjunod.com/blog/the-space-between-humans-ai-and-the-work-weve-been-avoiding",
+      "title": "The Space Between Humans, AI, and the Work We’ve Been Avoiding",
+      "description": "It can be hard to tell what’s real these days between the productivity/token maxxing and robot apocalypse - terrorizing our eyeballs with messages that the machine…",
+      "date": "2026-04-22",
+      "topics": [
+        "ai-risks",
+        "ai"
+      ],
+      "description_html": "<p>It can be hard to tell what’s real these days between the productivity/token maxxing and robot apocalypse - terrorizing our eyeballs with messages that the machine is…</p>",
+      "_words": "our the and are i is that to 2026 ai always apocalypse applying at back be between but called can cant complete cracks days either ever eyeballs faster garbage gras hard have help holds human in it just laura lifetime machine made maxxing messages monki moving my non or out perfect problems productivity real robot seen solve system tacho technical technology tell terrorizing than them there these think token us visible we were what whats while with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.bettyjunod.com/blog/when-the-icp-equals-one",
+      "title": "When the ICP equals one",
+      "description": "Defining one’s ICP (ideal customer profile) to maximize the opportunity within a total addressable market and to focus product roadmap is often an epic exercise.…",
+      "date": "2026-03-08",
+      "topics": [],
+      "description_html": "<p>Defining one’s ICP (ideal customer profile) to maximize the opportunity within a total addressable market and to focus product roadmap is often an epic exercise. This…</p>",
+      "_words": "to a is and icp the this an define exercise focus market of what 1 addressable around as big build business but clearly customer defining enough ensure epic execution for go group guidance happens ideal important in maximize mentioned n often ones opportunity organizes part people plans population prev product profile provides roadmap singular teams their total when with within",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.bettyjunod.com/blog/the-death-and-rebirth-of-software-development-in-2026",
+      "title": "The death and rebirth of software development in 2026",
+      "description": "Whether you call it Vibe Coding or find that phrase too cringe or Agentic [something] – whatever you call it, it is everywhere right now on Feb 28, 2026. What…",
+      "date": "2026-02-28",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>Whether you call it Vibe Coding or find that phrase too cringe or Agentic [something] – whatever you call it, it is everywhere right now on Feb 28, 2026. What started…</p>",
+      "_words": "and it software the call is or that to you 15 2026 28 agentic ago andreesen are as broadly coding companies compared cringe declared eating economy engineering even everywhere excitement feb find fundamentally genai grief has have marc massive now of on out over pa panic phrase pivoted pockets recently reshaped right since some something started tech technology then today too top vibe what whatever whether within world years",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

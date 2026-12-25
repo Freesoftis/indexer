@@ -1,0 +1,58 @@
+{
+  "url": "https://scottaaronson.blog/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://scottaaronson.blog/?p=10496",
+      "title": "Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log",
+      "description": "[ Announcement before the main post: Are you, like many who have emailed me, terrified by all these bombshells, and motivated by them to get involved in AI safety…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-risks"
+      ],
+      "description_html": " <p>[<strong>Announcement before the main post:</strong> Are you, like many who have emailed me, terrified by all these bombshells, and motivated by them to get involved in AI safety rese…</p>",
+      "_words": "to you ai by for in me might on safety the want 16 19 a all and announcement are at attend before berkeley bombshells can emailed february friend get have heads hopefully how if interpretation involved irresponsible laufer like main many mechanistic mike mongeri motivated my nets neural no one or post read research rumor school scientists scream simons so terrified thanks them these this time ups who will winer winter work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://scottaaronson.blog/?p=10494",
+      "title": "Statement from Cryptographers",
+      "description": "After a brief interlude, we now return to your regularly scheduled Cryptocalypse programming. As you might have seen, last week Anthropic, presumably at the urging…",
+      "date": "2026-12-15",
+      "topics": [
+        "cryptography"
+      ],
+      "description_html": " <p>After a brief interlude, we now return to your regularly scheduled Cryptocalypse programming.</p> <p>As you might have seen, last week Anthropic, presumably at the urging of…</p>",
+      "_words": "the to and anthropic cryptography of or a after as at banned block break brief claude cryptocalypse design develop from have improved including interlude its last math mathematical may methods might new non novel now nsa on ove presumably problems programming public regularly relies research researchers return safeguards scheduled security seen solve some that urging used using violative warned we week widely work you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://scottaaronson.blog/?p=10490",
+      "title": "Yair Lapid’s speech",
+      "description": "If you wake up every morning terrified about the relentless advance of AI, what it means about where our civilization is headed, and how many people will yell at you…",
+      "date": "2026-12-14",
+      "topics": [
+        "israel",
+        "ai-risks"
+      ],
+      "description_html": " <p>If you wake up every morning terrified about the relentless advance of AI, what it means about where our civilization is headed, and how many people will yell at you…</p>",
+      "_words": "the of for it to you a about if is that advance ai and any arrives at being bibi branch chooses civilization clouds co deliver discuss enough every give god good headed how however i in kind lasts latch little long many means morning new news no non onto our out people piece ray relentless spirit storm sunshine surprise terrified thanks then theres through today trying up wake wavefunction what where who will yell",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    }
+  ]
+}

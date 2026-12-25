@@ -1,0 +1,60 @@
+{
+  "url": "https://willmendesneto.github.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://willmendesneto.dev/posts/model-output-is-untrusted-input-rendering-llm-answers-safely/",
+      "title": "Model output is untrusted input — rendering LLM answers safely in the browser",
+      "description": "TL;DR; Treat every model answer like a comment from an anonymous user: render it as text, never as HTML, and let the browser enforce that with lint rules, Trusted…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "<p></p> <blockquote> <p>TL;DR; Treat every model answer like a comment from an anonymous user: render it as text, never as HTML, and let the browser enforce that with lint rules, Trusted Typ…</p></blockquote>",
+      "_words": "the a and answer as model of on ai an anonymous browser comment controls cover csp delimiters dr energy enforce every features first from goes how html in input intent into introduction is it its let like limits lint lot never not post prompts render rules schema securing series shape short spend strict system tells test text th that then third this tl to treat trusted two types user valid we what with workshop you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://willmendesneto.dev/posts/testing-ai-features-without-testing-the-model/",
+      "title": "Testing AI features without testing the model — mock providers, negative tests and CI",
+      "description": "TL;DR; Do not test what the model says. Test what your app does around it: who may call it, which data goes in, what comes out, how long it may take and what lands…",
+      "date": "2026-12-14",
+      "topics": [
+        "testing",
+        "ai-coding"
+      ],
+      "description_html": "<p></p> <blockquote> <p>TL;DR; Do not test what the model says. Test what your app does around it: who may call it, which data goes in, what comes out, how long it may take and what lands in…</p></blockquote>",
+      "_words": "the it what and in test workshop a ai app may all an apps around blocked call come comes data deterministic do does dr examples explains fast feature features first for from goes how if introduction lands logs long look make missed mock model modern most my network not offline out provider recap repo says secure stable take teams tests those tl which who willmendesneto write you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://willmendesneto.dev/posts/secure-ai-features-in-modern-web-apps-workshop-recap/",
+      "title": "Secure AI features in modern web apps — what my hands-on workshop teaches, from Gemini to Firebase",
+      "description": "TL;DR; An AI feature can work perfectly in the demo and still be unsafe in production. In one hour we move the Gemini call to the server, validate what goes in and…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "<p></p> <blockquote> <p>TL;DR; An AI feature can work perfectly in the demo and still be unsafe in production. In one hour we move the Gemini call to the server, validate what goes in and ou…</p></blockquote>",
+      "_words": "the in and to ai it that workshop a along an apps be call can clone cloud control demo dr every feature features feel follow free from gemini goes google hour i introduc isolate keep key map mock model modern move need negative no of offline one out perfectly production provider repo runs secure server session so start still tenants tests then tl unsafe validate way we what willmendesneto with work write you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

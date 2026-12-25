@@ -1,0 +1,54 @@
+{
+  "url": "https://pablomurad.com/atom/",
+  "posts": [
+    {
+      "link": "https://pablomurad.com/note-xxxiii-what-the-hell-is-sysinternals-anyway/",
+      "title": "Note XXXIII: What the hell is Sysinternals, anyway?",
+      "description": "Sysinternals is a pile of free Microsoft tools for seeing what Windows is really doing.…",
+      "date": "2026-12-19",
+      "topics": [
+        "files"
+      ],
+      "description_html": "Sysinternals is a pile of free Microsoft tools for seeing what Windows is really doing.…",
+      "_words": "a is what and for the tools app as comes doing downloads each file files folder free it knowing live mean microsoft names of or per pile really seeing single store sysinternals three tool two way windows with worth zip",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://pablomurad.com/windows-god-mode/",
+      "title": "QT #8: Windows God Mode, the Control Panel in one folder",
+      "description": "Rename a folder to GodMode.{ED7BA470-8E54-465E-825C-99712043E01C} and Windows turns it…",
+      "date": "2026-12-19",
+      "topics": [
+        "powershell"
+      ],
+      "description_html": "Rename a folder to GodMode.{ED7BA470-8E54-465E-825C-99712043E01C} and Windows turns it i…",
+      "_words": "and it a the to 465e 825c 8e54 99712043e01c control do does doesnt ed7ba470 folder folders godmode how into line list make of one other panel powershell rename same searchable shell shortcut that tools turns way what windows work",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://pablomurad.com/steam-collections-json/",
+      "title": "QT #7: Sorting a big Steam library by editing one JSON file",
+      "description": "Sorting a Steam library of a thousand-plus games in the client means about one drag…",
+      "date": "2026-12-19",
+      "topics": [
+        "steam"
+      ],
+      "description_html": "Sorting a Steam library of a thousand-plus games in the client means about one drag…",
+      "_words": "the a and collections it steam where about client compares depressurizer drag dynamic editing faster file game games how in is json keeps library lives means of one per plus sorting sync thousand to traps",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

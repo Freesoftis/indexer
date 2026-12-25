@@ -1,0 +1,57 @@
+{
+  "url": "https://www.24a11y.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.24a11y.com/2026/paving-the-way-for-accessibility-in-sdlc/",
+      "title": "Paving the Way for Accessibility in SDLC",
+      "description": "Skip to article Read by the author, Lacy Skrzeczkoski What do you do when you believe in work that your organization has not fully committed to yet? I have been…",
+      "date": "2026-12-19",
+      "topics": [
+        "accessibility"
+      ],
+      "description_html": " <a href=\"https://www.24a11y.com/2026/paving-the-way-for-accessibility-in-sdlc/#article\"><em>Skip to article</em></a> Read by the author, Lacy Skrzeczkoski <p>What do you do when you believe in work that your organization has not fully committed to yet?</p> <p>I have been build…</p>",
+      "_words": "i the an in to you a accessibility am do not organization what work account agile and appear article author been believe believes building by committed contributor deeply description does enterprise for from fully ground has have honest individual inside it job l lacy large my of or past practitioner program read skip skrzeczkoski solo tell that this title two up want when who word years yet your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts/",
+      "title": "Beyond the Checklist: Why Designers, Developers, and Content Authors Need Dedicated Accessibility Crafts",
+      "description": "Skip to article Read by the author, Kevin Erickson Why role-specific skills, rather than generic compliance, are the true foundation of accessible digital assets.…",
+      "date": "2026-12-18",
+      "topics": [
+        "accessibility"
+      ],
+      "description_html": " <a href=\"https://www.24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts/#article\"><em>Skip to article</em></a> Read by the author, Kevin Erickson <p><strong><em>Why role-specific skills, rather than generic compliance, are the true foundation of accessible digital assets.</em></strong></p> <h2>Int…</h2>",
+      "_words": "digital of the a and are brilliant its product accessibility accessible add an apps article assets author by cause compliance content craft designers engineers erickson fails foundation fundamental generic introduction is isnt kevin lack launch millions modern on packed portals rarely rather read role root sharp skills skip software specific strategists talent teams than to true users visual websites when why with yet",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses/",
+      "title": "Does the Accessibility Maturity Model Work for Small Businesses?",
+      "description": "Skip to article Read by the author, Mark Miller Maturity Models typically bring to mind large organizations engaged in big organizational audits and building…",
+      "date": "2026-12-17",
+      "topics": [
+        "accessibility",
+        "small-business"
+      ],
+      "description_html": " <a href=\"https://www.24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses/#article\"><em>Skip to article</em></a> Read by the author, Mark Miller <p>Maturity Models typically bring to mind large organizations engaged in big organizational audits and building roadmaps…</p>",
+      "_words": "the to small business for maturity model with about accessibility adapt amm and answer any article as audits author big bring building bury businesses but by does engaged even goals going however im in is its just large lead lofty mark miller mind models ne need not or organization organizational organizations proprietor quarter read roadmaps skip sole typically w3cs what will work year yes",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "url": "https://www.rambli.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.rambli.com/2026/12/but-who-codes-it-next/",
+      "title": "But who Codes it Next?",
+      "description": "How do you document something, you didn’t build and leave it in a state for someone to modify without you present? You write a doc. But if you didn’t write the code,…",
+      "date": "2026-12-16",
+      "topics": [
+        "programming"
+      ],
+      "description_html": " <p>How do you document something, you didn’t build and leave it in a state for someone to modify without you present?</p> <p>You write a doc.</p> <p>But if you didn’t write the code,…</p>",
+      "_words": "you the doc a but to youre and didnt do how if not then they write actually be build change code codes definitely document does dont effort for generated generating go had in it know leave making might modify next one present remember solution someone something state th through try unless walking want what who will willing without writing your yourself",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.rambli.com/2026/12/too-much-cheese/",
+      "title": "Too Much Cheese",
+      "description": "In video games, there is a concept called “Cheese” – where you do the same thing over and over again to beat the enemy but it’s not the best option – “it’s the one…",
+      "date": "2026-12-15",
+      "topics": [
+        "game-combat",
+        "gaming"
+      ],
+      "description_html": " <p>In video games, there is a concept called “Cheese” – where you do the same thing over and over again to beat the enemy but it’s not the best option – “it’s the one th…</p>",
+      "_words": "the a or that you and games its over to video again around as be beat beating because best boss but called can celebrated challenge cheap cheese concept defined do effort enemy found gets got in is known less lifehacks loophole lopsided next normally not of one opponent option outside playing properly same skill sometimes tactics take task than there thing this through unintended using way where works",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.rambli.com/2026/12/is-this-your-best-work/",
+      "title": "Is this your Best Work?",
+      "description": "When your teacher questioned your level of effort in your work, they would ask you – “Is this your Best Work?”. Your teacher knew the answer, but they wanted you to…",
+      "date": "2026-12-14",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": " <p>When your teacher questioned your level of effort in your work, they would ask you – “Is this your Best Work?”.</p> <p>Your teacher knew the answer, but they wanted you to r…</p>",
+      "_words": "your this best is of the work you it to ai but effort level teacher they a about answer are ask becomes doing edge extension good half in into invest job knew never now or pushing question questioned realize so still technology that use wanted was were when willing with would",
+      "_counts": {
+        "0": 10,
+        "1": 6,
+        "2": 5,
+        "4": 4,
+        "8": 3,
+        "10": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.distributedthoughts.org/rss/",
+  "posts": [
+    {
+      "link": "https://www.distributedthoughts.org/2026-11-05-export-grade/",
+      "title": "Export Grade",
+      "description": "One of the things I think we dramatically underestimate in technology is how long it takes to undo something. And by that I mean you can get the United States…",
+      "date": "2026-12-14",
+      "topics": [
+        "browsers",
+        "software"
+      ],
+      "description_html": "<p>One of the things I think we dramatically underestimate in technology is how long it takes to undo something.</p><p>And by that I mean you can get the United States governme…</p>",
+      "_words": "the of to a and change i in one policy you advantage at brings browser by can downloading dramatically entire fifteen for get give government have how industry is it its joy line long me mean missed naviga navigator netscape original over phone point production running software something states still take takes technology that there things think those two underestimate undo united versions we web were which who years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.distributedthoughts.org/2026-10-29-the-second-ticker/",
+      "title": "The Second Ticker",
+      "description": "On September 30, one share of SK Hynix closed in Seoul at 1,776,000 won, about $1,309. That night in New York, the ten depositary shares that represent exactly that…",
+      "date": "2026-11-30",
+      "topics": [
+        "stock-market",
+        "financial-markets"
+      ],
+      "description_html": "<p>On September 30, one share of SK Hynix closed in Seoul at 1,776,000 won, about $1,309. That night in New York, the ten depositary shares that represent exactly that o…</p>",
+      "_words": "that 1 a at share the 30 closed in on one seoul september this 000 309 40 50 7 776 841 about adjusting after also and away between by captures close closes comparison depositary different exactly exchange for gives gone hadnt hynix is it live markets moves new night not novemb november observation of percent premium price quote rate ratio represent shares sk so still ten those times won york",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.distributedthoughts.org/it-worked-before-we-understood-why/",
+      "title": "It Worked Before We Understood Why",
+      "description": "There is a critical hunk of metal inside a jet engine that I think is a wonderful analog to how we should think about AI. In the hottest part of the turbine, gas can…",
+      "date": "2026-11-12",
+      "topics": [
+        "ai-and-the-mind"
+      ],
+      "description_html": "<p>There is a critical hunk of metal inside a jet engine that I think is a wonderful analog to how we should think about AI.</p><p>In the hottest part of the turbine, gas can b…</p>",
+      "_words": "the a of in to about are be blades is should think this above aggressive ai allowed alloy also analog and argue at cabin can carrying critical doing engine enormous expected fairly flowing from front gas hottest how hunk i inside jet keep like loads made melting metal part past people person point recline seems spinning t temperatures that them there they those turbine we whether while wonderful",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

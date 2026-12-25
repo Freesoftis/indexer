@@ -1,0 +1,56 @@
+{
+  "url": "https://ssg.dev/rss/",
+  "posts": [
+    {
+      "link": "https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/",
+      "title": "Basic post-quantum mitigations on Windows 11",
+      "description": "DISCLAIMER: I'm not a cryptography expert. I just like to experiment, and hopefully dodge the first salvo of encyrption attacks. Also, the instructions here might…",
+      "date": "2026-12-03",
+      "topics": [
+        "windows",
+        "quantum"
+      ],
+      "description_html": "<p><em>DISCLAIMER: I'm not a cryptography expert. I just like to experiment, and hopefully dodge the first salvo of encyrption attacks. Also, the instructions here might bre…</em></p>",
+      "_words": "the of that a encyrption is post quantum to windows 11 26h2 about all also and announcement article assumes at attacks behind bit break by cryptography despite disclaimer discretion dodge experiment expert first governments heated here hopefully i im in instructions joint just latest letter like microsoft might must not one own race running salvo signatories things this transition urg us use was your youre",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://ssg.dev/passkey-blues/",
+      "title": "Passkey blues",
+      "description": "Passkeys are a great idea on paper: no more remembering passwords, no more phishing. Logins are just a click or press now, and maybe a biometric scan added to that.…",
+      "date": "2026-11-27",
+      "topics": [
+        "security-keys",
+        "authentication"
+      ],
+      "description_html": "<p>Passkeys are a great idea on paper: no more remembering passwords, no more phishing. Logins are just a click or press now, and maybe a biometric scan added to that.</p><p>Th…</p>",
+      "_words": "a and passkey provider that the to your are cant down more no they you added alive also at backed be biometric can click for goes great h have home i idea if instance intact is itself just keep like logins maybe must not notebook now on or paper passkeys password passwords phishing press problems remain remembering responsible scan secure so though tptacek up use write",
+      "_counts": {
+        "0": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+      "title": "The swamp of brilliant ideas",
+      "description": "\"If you can dream—and not make dreams your master; If you can think—and not make thoughts your aim;\" —Rudyard Kipling When I left Microsoft, I went back to Turkey to…",
+      "date": "2026-11-20",
+      "topics": [],
+      "description_html": "<blockquote>\"If you can dream—and not make dreams your master; <br> If you can think—and not make thoughts your aim;\"<br><br>—Rudyard Kipling</blockquote><p>When I left Microsoft, I went back to Turkey to tu…</p>",
+      "_words": "i and to a but can ideas if into make my not the them you your aim ambitions anything back been business develop do dream dreams everything fi for full getting had id in its keeping kipling later left list master microsoft more most obviously platform popular products proper rudyard social started still succeeded these think thought thoughts turkey turkish turn visit website went when world would",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "url": "https://lonestargridiron.com/feed/",
+  "posts": [
+    {
+      "link": "https://lonestargridiron.com/2026/12/frisco-lone-star-wins-2026-5a-division-i-state-championship/",
+      "title": "Lone Star Wins!",
+      "description": "Payback: Rangers beat Smithson Valley 56-35 for the program's first state title. A year ago Smithson Valley beat Frisco Lone Star 28-6 for this title. This time the…",
+      "date": "2026-12-19",
+      "topics": [
+        "sports",
+        "hockey",
+        "college-sports"
+      ],
+      "description_html": "<p><strong>Payback: Rangers beat Smithson Valley 56-35 for the program's first state title.</strong></p> <p>A year ago Smithson Valley beat Frisco Lone Star 28-6 for this title. This time the R…</p>",
+      "_words": "the beat smithson valley lone rangers star 35 56 and at for in state this time title 0 16 2026 28 43 57 5a 6 a ago along arlington champion championship class defending desoto division final finished first flipped frisco got i its morning payback programs regional rematch result saturday stadium t to two uil way win with year",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://lonestargridiron.com/2026/12/houston-king-wins-2026-6a-division-ii-state-championship/",
+      "title": "C.E. King Wins!",
+      "description": "History Made: Panthers beat North Crowley 41-24 for the program's first state title. One year after losing the state final, C.E. King came back and won it. C.E. King…",
+      "date": "2026-12-19",
+      "topics": [
+        "college-sports",
+        "sports",
+        "american-football"
+      ],
+      "description_html": "<p><strong>History Made: Panthers beat North Crowley 41-24 for the program's first state title.</strong></p> <p>One year after losing the state final, C.E. King came back and won it.</p> <p>C.E. King…</p>",
+      "_words": "the in at state 24 41 6a beat c championship crowley division e ii king north panthers to 17 2 20 2025 2026 a after and arlington back came class cypress desoto fell final first for friday game history it losing loss made night one only point pointer programs ranch regional ridge season semifina stadium survived t their they this three title uil was week win won year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://lonestargridiron.com/2026/12/brock-wins-2026-4a-division-ii-state-championship/",
+      "title": "Brock Wins!",
+      "description": "Shutout: Eagles blank Robinson 41-0 for the program's second state title. Brock kept knocking on the door. This year it finally swung open. Brock beat Robinson 41-0…",
+      "date": "2026-12-19",
+      "topics": [
+        "sports",
+        "american-football",
+        "college-sports"
+      ],
+      "description_html": "<p><strong>Shutout: Eagles blank Robinson 41-0 for the program's second state title.</strong></p> <p>Brock kept knocking on the door. This year it finally swung open.</p> <p>Brock beat Robinson 41-0 F…</p>",
+      "_words": "the in at state 0 41 4a beat brock division eagles ii robinson second this time title year 2 2017 2021 2022 2026 27 34 afternoon and anna arlington blank came champion championship class defending door final finally for friday games graham it kept knocking loss lost on only open past programs ran regional shutout stadium swung t their they to twice two uil week win",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "18": 1
+      }
+    }
+  ]
+}

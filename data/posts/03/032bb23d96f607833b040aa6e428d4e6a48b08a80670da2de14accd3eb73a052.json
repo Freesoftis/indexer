@@ -1,0 +1,58 @@
+{
+  "url": "https://vijayprema.com/rss/",
+  "posts": [
+    {
+      "link": "https://vijayprema.com/defaults/",
+      "title": "My App Defaults (Late 2026)",
+      "description": "I got this idea from this list of people posting their app defaults. (🤓 = Self hosted) 💻 Desktop OS: Ubuntu 📱 Mobile OS: Graphene OS 📂 Desktop Environment: GNOME ⌨️…",
+      "date": "2026-10-27",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<p>I got this idea from <a href=\"https://defaults.rknight.me/?ref=vijayprema.com\">this list</a> of people posting their app defaults.</p><p>(🤓 = Self hosted)</p><ul><li><strong>💻</strong> <strong>Desktop OS:</strong> Ubuntu</li><li><strong>📱</strong> <strong>Mobile OS:</strong> Graphene OS</li><li><strong>📂</strong> <strong>Desktop Environment:</strong> GNOME</li><li><strong>⌨️</strong> <strong>Mobile…</strong></li></ul>",
+      "_words": "mobile os and desktop email this agents app bookmarks browser chat client cloud defaults discord environment file finance firefox from gmail gnome goo got graphene hermes host hosted i idea invoicing ironfox kimai kiss launcher linkding list nextcloud of opencode people personal photos pi pocketsmith posting self signal storage telegram their thunderbird time tracking ubuntu whatsapp zoho",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://vijayprema.com/perfectionism-and-courage/",
+      "title": "Perfectionism and Courage",
+      "description": "It's been about 1.5 years since I last made a proper blog post on this website. I find writing fulfilling in and of itself and have enjoyed it all my life. Only a…",
+      "date": "2025-11-10",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p><strong>It's been about 1.5 years since I last made a proper blog post on this website.</strong></p><p>I find writing fulfilling in and of itself and have enjoyed it all my life. Only a very…</p>",
+      "_words": "a to i my of about and insights its on post share writing 1 5 able all am be been best blog blogging detail different enjoyed find fulfilling gets have iceberg in it itself last life link lot made mindfulness multiple nice only or out passionate people philosophy posted proper publicly rather since small some started subjects talk tech than the this times tip topic type very website years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://vijayprema.com/the-inner-bell/",
+      "title": "The Inner Bell of Mindfulness",
+      "description": "Some monasteries have a Dharma Bell which rings at regular intervals to remind people to stop and be mindful and present. From Thich Nhat Hanh's Plum Village, there…",
+      "date": "2024-05-26",
+      "topics": [
+        "technology-critique",
+        "meditation"
+      ],
+      "description_html": "<p>Some monasteries have a Dharma Bell which rings at regular intervals to remind people to stop and be mindful and present. From Thich Nhat Hanh's Plum Village, there i…</p>",
+      "_words": "a and is to be bell but even i plum rings some tech technology the village about answer app as at big browser build can delusion dharma everything extension fantastic for from greater hanhs have how im inner intervals it lot mindful mindfulness monasteries myself nhat not of on outer people present regular religious rely remind sometimes stop techie that there thich too under virtual which you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

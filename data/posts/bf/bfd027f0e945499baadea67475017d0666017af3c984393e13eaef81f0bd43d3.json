@@ -1,0 +1,60 @@
+{
+  "url": "https://jimbobbennett.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://jimbobbennett.dev/blogs/personal-agents/",
+      "title": "I don't want to use personal agents",
+      "description": "We are currently in the quarter of the personal agents. I can’t say year of, because everything is moving too damn fast! By personal agents I mean the dots,…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>We are currently in the quarter of the personal agents. I can’t say year of, because everything is moving too damn fast! By personal agents I mean the dots, grokbots,…</p>",
+      "_words": "the agents are i of these all and as do in personal to your across agent ai at automate because being but by cant comes curmudgeon currently damn designed done dots duets ever everything fast get grokbots grumpy have im interest is it itll just literally mean moving muses no old other pitched problems quarter say solution sorry that this throw too tools using we well what year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://jimbobbennett.dev/blogs/is-a-large-context-window-useful/",
+      "title": "Is a large context window actually useful, or just \"one louder\"?",
+      "description": "Recently Subquadratic released their Savant model , with two main features. The big one is a 4M token context window. To counteract the speed decrease associated…",
+      "date": "2026-12-10",
+      "topics": [
+        "context-windows",
+        "llm-tokens"
+      ],
+      "description_html": "<p>Recently <a href=\"https://subq.ai/introducing-subq-savant\">Subquadratic released their Savant model</a>, with two main features. The big one is a 4M token context window. To counteract the speed decrease associated with…</p>",
+      "_words": "with and the 4m attention is linearly model to token tokens 4x a are associated at be big both c cheap combined context counteract decrease doing fast features first for frontier increases it larger length linear main means models more most now one quadratically rather recently released savant say scale scaling selection sequence should so speed subquadratic than that their these they this time two what window",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jimbobbennett.dev/blogs/is-your-agent-using-your-skills/",
+      "title": "Is your coding agent actually using your skills?",
+      "description": "I’ve spent a lot of this year writing skills for coding agents, mostly the Arize skills that teach Claude Code, Codex and friends how to work with Arize AX. And for…",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>I’ve spent a lot of this year writing skills for coding agents, mostly the <a href=\"https://arize.com/docs/ax/skills/install\">Arize skills</a> that teach Claude Code, Codex and friends how to work with Arize AX. And for a…</p>",
+      "_words": "the it and a agent arize do for id my of skills that time to agents answer anyway ask ax claude code codex coding done ever found friends got had honest how i if im is ive job just long lot mostly move nod on opening out process reading right sagely skill some something sometimes spent started teach testing then this traces vibes was which winged with without work would writing year",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://nrposner.com/rss/",
+  "posts": [
+    {
+      "link": "https://nrposner.com/blog/querying-json-streams-with-a-gpu/",
+      "title": "Querying JSON Streams With A GPU",
+      "description": "It's been nearly half a year since I last wrote publicly about crowley , my experiments in high-performance JSON stream querying. A few quick updates: Most of the…",
+      "date": "2026-11-09",
+      "topics": [
+        "database-performance"
+      ],
+      "description_html": "<p>It's been nearly half a year since I last <a href=\"https://nrposner.com/blog/crowleys-three-axes-of-json-querying/\">wrote publicly</a> about <code>crowley</code>, my experiments in high-performance JSON stream querying. A few quick updates:</p> <ul> <li>Most of the spec…</li></ul>",
+      "_words": "a s the you around can i in json since stream thread to 1gb 2gb 5gb about add additional and at became been buy came crowley dual each execution experiments extra few found fruition half high including its last limit mays mode most my nearly of on opti over performance pipelined post publicly query querying quick reliably single speculations streams system that this threads three up updates which with wrote year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://nrposner.com/blog/i-will-suplex-you-if-you-use-the-passive-voice/",
+      "title": "I Will Suplex You If You Use The Passive Voice",
+      "description": "At the University of Chicago, one of the most famous and beloved classes I had the privilege to take ( now sadly defunct ) was 'Academic and Professional Writing',…",
+      "date": "2026-10-19",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>At the University of Chicago, one of the most famous and beloved classes I had the privilege to take (<a href=\"https://chicagomaroon.com/49026/viewpoints/op-ed/r-i-p-lrs/\">now sadly defunct</a>) was 'Academic and Professional Writing', bett…</p>",
+      "_words": "the of and a academic as in lrs most one to writing at audience beloved better can chicago classes communication consideration constant context defunct desire famous fill form had here i ins known lectures little needs now our own page privilege professional rather red requiring sadly schoolhouse series specialized still take taught than that their university valuable was watch with words you your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://nrposner.com/blog/more-adventures-in-astropy/",
+      "title": "More Adventures in AstroPy",
+      "description": "Or, The Perils of General-Purpose Code Quick one today: I've had occasion to look in on a brown dwarf spectroscopy codebase and examine it for potential…",
+      "date": "2026-09-25",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<h2>Or, The Perils of General-Purpose Code</h2> <p>Quick one today: I've had occasion to look in on a brown dwarf spectroscopy codebase and examine it for potential optimizations…</p>",
+      "_words": "a the in to and code interpolation issue of on brown cleanly codebase correctness dwarf examine extrapolation for from front general had heterogenous highlighted into is issues it ive lay look main maintainer method more occasion one optimizations or performance perils potential problem purpose quick ranges regions running separate spectra spectroscopy supported than this today unsupported up wanted was well which with work",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

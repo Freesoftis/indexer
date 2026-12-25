@@ -1,0 +1,61 @@
+{
+  "url": "https://defense.info/feed/",
+  "posts": [
+    {
+      "link": "https://defense.info/highlight-of-the-week/the-week-in-briefs-control-comes-before-capability/",
+      "title": "The Week in Briefs: Control Comes Before Capability",
+      "description": "Highlight of the Week · Second Line of Defense In Briefs, 13–19 December 2026 This week’s eight In Briefs on Second Line of Defense take the reader from a regimental…",
+      "date": "2026-12-19",
+      "topics": [
+        "weapons"
+      ],
+      "description_html": "<p>Highlight of the Week · Second Line of Defense In Briefs, 13–19 December 2026</p> <p>This week’s eight In Briefs on Second Line of Defense take the reader from a regimental…</p>",
+      "_words": "the a germany in of on briefs defense eight from line second to who 13 19 2026 and arctic authority beyond builds capability command concern controls december decree depends design exists fighter four highlight highway holds it kuopio list missile naples near next once question reader regimental runs russian share staff strip take that they this week weeks wish",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://defense.info/featured-story/2026/12/the-frigate-as-human-node-reading-wirtzs-ffx-through-the-capital-ship-questions/",
+      "title": "The Frigate as Human Node: Reading Wirtz’s FFX Through the Capital Ship Questions",
+      "description": "James Wirtz’s CIMSEC article on the Navy’s Future Frigate is worth reading closely, less for its conclusions than for where it starts. He takes the Navy’s…",
+      "date": "2026-12-19",
+      "topics": [
+        "navy"
+      ],
+      "description_html": "<p>James Wirtz’s CIMSEC article on the Navy’s Future Frigate is worth reading closely, less for its conclusions than for where it starts. He takes the Navy’s shipbuildin…</p>",
+      "_words": "a the he and for is navys that time an article as at base build can cancelled cimsec class closely combatant conclusions constellation construction cost declines destroyer drifting few frigate future given hulls industrial it its james keeps less missions more of on one only price reading rebalance record response schedule shipbuilding ships small starts takes than then to toward two under usual where which whose wirtzs with worth",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://defense.info/featured-story/2026/12/turkeys-strategic-moment-how-erdogan-is-using-two-wars-to-reposition-turkey-in-europe-and-the-middle-east/",
+      "title": "Turkey’s Strategic Moment: How Erdogan Is Using Two Wars to Reposition Turkey in Europe and the Middle East",
+      "description": "Two wars are reshaping the strategic geography around Turkey. Russia’s war against Ukraine, now well into its fifth year, has forced Europe to rebuild its defense…",
+      "date": "2026-12-18",
+      "topics": [
+        "turkey",
+        "ukraine-war",
+        "iran"
+      ],
+      "description_html": "<p>Two wars are reshaping the strategic geography around Turkey. Russia’s war against Ukraine, now well into its fifth year, has forced Europe to rebuild its defense pos…</p>",
+      "_words": "the and has its closed defense into of two war 2026 28 about again against american are around began called commitment confronts doubt durability east europe february fifth for forced geography gulf held hormuz in industry iran israeli it middle now on order posture question real rebuild regional reopened reshaping russias shaken strait strategic that to turkey ukraine us wars well which while with year",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

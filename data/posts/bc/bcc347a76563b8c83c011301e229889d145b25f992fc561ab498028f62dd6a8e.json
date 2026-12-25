@@ -1,0 +1,58 @@
+{
+  "url": "https://wesleydegroot.nl/rss.xml",
+  "posts": [
+    {
+      "link": "https://wesleydegroot.nl/blog/asyncimage-in-swiftui",
+      "title": "AsyncImage in SwiftUI",
+      "description": "AsyncImage is a SwiftUI view that simplifies loading and displaying images from remote URLs. It handles the asynchronous nature of network requests, provides loading…",
+      "date": "2026-12-10",
+      "topics": [
+        "swiftui"
+      ],
+      "description_html": "<p>AsyncImage is a SwiftUI view that simplifies loading and displaying images from remote URLs. It handles the asynchronous nature of network requests, provides loading…</p>",
+      "_words": "a and asyncimage images is displaying from it loading of remote swiftui that the view 15 asynchronous asynchronously automatically basic caching code displays eliminates example for handles heres imp in introduced ios loads management manages manual nature need network provides requests simple simplifies state states url urls urlsession usage using what when",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://wesleydegroot.nl/blog/what-powers-this-website",
+      "title": "What powers this website",
+      "description": "When I started this website on 03 February 2024, it was a small project, with one php file for rendering markdown files. This website is made in Visual Studio Code,…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>When I started <a href=\"https://wesleydegroot.nl/blog/new-website\">this website</a> on 03 February 2024, it was a small project, with one php file for rendering markdown files.</p> <p>This website is made in Visual Studio Code, w…</p>",
+      "_words": "the a and in is it on page for home my php small this to website with 03 2024 add backend bit blog blogposts code comments css external february file files html i introduction javascript lands lates latest little made markdown new of one opening plain post project rendering shows some started studio support tab tags urls utm visitor visual was when where written you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://wesleydegroot.nl/blog/building-xcstrings-translator",
+      "title": "Building xcstrings-translator",
+      "description": "xcstrings-translator is a tool to (easily) translate .xcstrings files, It is a GUI tool, written in Swift and SwiftUI to translate .xcstrings files to different…",
+      "date": "2026-12-10",
+      "topics": [
+        "translation",
+        "swiftui"
+      ],
+      "description_html": "<p>xcstrings-translator is a tool to (easily) translate <code>.xcstrings</code> files, It is a GUI tool, written in Swift and SwiftUI to translate <code>.xcstrings</code> files to different langu…</p>",
+      "_words": "to a xcstrings the tool files idea is translate and framework swiftui this translation able apples application be behind but commandline decided different easily easy file gui i in it languages mak make my needs original provide read should simple so swift translator using view was way work written",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "9": 2,
+        "14": 1
+      }
+    }
+  ]
+}

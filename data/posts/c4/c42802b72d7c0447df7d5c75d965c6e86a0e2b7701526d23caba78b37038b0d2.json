@@ -1,0 +1,56 @@
+{
+  "url": "https://stefanbohacek.com/feed/",
+  "posts": [
+    {
+      "link": "https://stefanbohacek.com/project/my-micro-zine-library/",
+      "title": "My Micro Zine Library",
+      "description": "Inspired by my recent work on the Join the Fediverse zine , I decided to further explore the mini-zine medium, starting with a short walkthrough on how to get…",
+      "date": "2026-06-11",
+      "topics": [
+        "zines"
+      ],
+      "description_html": "<p></p> <p>Inspired by my recent work on the <a href=\"https://jointhefediverse.net/zine\"><em>Join the Fediverse</em> zine</a>, I decided to further explore the mini-zine medium, starting with <a href=\"https://zines.stefanbohacek.com/zines/why-how-website-blog/\">a short walkthrough</a> on how to get started…</p>",
+      "_words": "the zine a fediverse stefan https join jointhefediverse on online stefanbohacek to with 1 15418060743537770 202 bit blog bohacek but by decided en expected explore finally further get here how i inspired its lang longer making medium mini my net or own re recent short started starting than this took us walkthrough website work your",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://stefanbohacek.com/blog/eight-years-of-sharing-views-from-the-south-pole/",
+      "title": "Eight years of sharing views from the South Pole",
+      "description": "This article was inspired by the May 2026 IndieWeb Carnival theme “Write a love letter” and was included in the roundup of submissions. I have recently marked ten…",
+      "date": "2026-05-31",
+      "topics": [
+        "mastodon"
+      ],
+      "description_html": "<p></p> <p><em>This article was inspired by the <a href=\"https://hamatti.org/posts/indieweb-carnival-write-a-love-letter/\">May 2026 IndieWeb Carnival theme</a> “Write a love letter” and was included in the roundup of submissions.</em></p> <p>I have recently marked <a href=\"https://stefanbohacek.com/blog/on-running-creative-online-bots-with-ten-thousand-followers/\">ten yea…</a></p>",
+      "_words": "on and a data halley i in my of the this vi was 2018 2026 ac also arguably article bas bots by carnival creative day for have home https images included indieweb inspired is its letter love made making marked mastodon may most now one online originally our permanent personal pole popular posting recently roundup server south started submissions ten theme tumblr twitter uk via views webc webcam webcams while write www years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://stefanbohacek.com/blog/make-your-website-or-blog-fediverse-ready/",
+      "title": "Make your website or blog fediverse-ready",
+      "description": "Verify your account with a website or a blog Include author link in posts Verification checker tool In the fediverse , there is no central authority that can verify…",
+      "date": "2026-05-18",
+      "topics": [
+        "verification"
+      ],
+      "description_html": "<p></p> <ul> <li><a href=\"https://stefanbohacek.com/blog/make-your-website-or-blog-fediverse-ready/#verify-your-account-with-a-website-or-a-blog\">Verify your account with a website or a blog</a> </li> <li><a href=\"https://stefanbohacek.com/blog/make-your-website-or-blog-fediverse-ready/#include-author-link-in-posts\">Include author link in posts</a> </li> <li><a href=\"https://stefanbohacek.com/blog/make-your-website-or-blog-fediverse-ready/#verification-checker\">Verification checker tool</a> </li></ul> <p>In the <a href=\"https://jointhefediverse.net/\">fediverse</a>, there is no central authority that can verify yo…</p>",
+      "_words": "you your a and fediverse in of that the account authority blog can link or verify website about als are as authenticity author by central checker connected controlled even from github identities include instead is larger like no one online platforms posts profile proves serves several signals some then there these this to tool verification way with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "9": 2,
+        "17": 1
+      }
+    }
+  ]
+}

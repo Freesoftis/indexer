@@ -1,0 +1,54 @@
+{
+  "url": "https://blog.frankrousseau.fr/rss/",
+  "posts": [
+    {
+      "link": "https://blog.frankrousseau.fr/agentic-coding-on-an-open-source-project/",
+      "title": "Agentic coding on an open-source project",
+      "description": "Over the past year, LLM usage in the developer community has evolved drastically, from asking questions and sharing snippets to managing agents that write all the…",
+      "date": "2026-11-24",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Over the past year, LLM usage in the developer community has evolved drastically, from asking questions and sharing snippets to managing agents that write all the cod…</p>",
+      "_words": "the agents and to all by llm models that them asking autocompletion but code coding community delegating developer drastically effec ended entirely evolved followed from functions get has how impressive in is it its longer manage managing modules most no of on out over past progress question questions sharing snippets so started steroids then today up usage using was we whether with worth write written year",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.frankrousseau.fr/15-years-of-free-software-projects-a-review/",
+      "title": "15 Years of Free Software Projects: A Review",
+      "description": "Fifteen years ago, I wrote an article summing up my first year as a free software developer. I then wrote regular reviews over the nine years that followed. I…",
+      "date": "2026-07-14",
+      "topics": [],
+      "description_html": "<p>Fifteen years ago, I wrote an article summing up my first year as a free software developer. I then wrote regular reviews over the nine years that followed. I covered…</p>",
+      "_words": "i years had the all covered first my on over up wrote a accomplishments after ago an and article as been but contributing contributions developer drawn everything failures felt fifteen finally five followed free from have made more nine of period reflecting regular reviews satisfaction share so software sorts steps still summing ten that then these things this those thought to topics wrapped year",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.frankrousseau.fr/15-ans-de-projets-libres-bilan/",
+      "title": "[fr] 15 ans de projets libres : bilan",
+      "description": "Il y a 15 ans j'écrivais un article faisant le résumé de ma première année d'activité en tant que développeur de logiciel libre. J'ai ensuite fait des bilans…",
+      "date": "2026-07-14",
+      "topics": [],
+      "description_html": "<p>Il y a 15 ans j'écrivais un article faisant le résumé de ma première année d'activité en tant que développeur de logiciel libre. J'ai ensuite fait des bilans régulier…</p>",
+      "_words": "de jai le les que annees ans ces fait javais la 10 15 5 9 a annee apres article avoir bilans conclu contribution dactivite davoir des developpeur discute divers durant echecs en encore enfin ensuite et etc eu faisant il je jecrivais libre logiciel ma mais nouvelles ont pas pensais premiere premiers qui realisations reguliers resume satisfaction sentiment suivi sujets sur tant tels tiree tour toutes un varies y",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

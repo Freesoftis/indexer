@@ -1,0 +1,44 @@
+{
+  "url": "https://blog.gregmoore.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.gregmoore.me/2026/12/18/windblown.html",
+      "title": null,
+      "description": "Wi…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Win…</p>",
+      "_words": "blown wind",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://blog.gregmoore.me/2026/12/17/the-novelty-of-getting-to.html",
+      "title": null,
+      "description": "The novelty of getting to…",
+      "date": "2026-12-17",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p>The novelty of getting to live…</p>",
+      "_words": "to a each exciting getting hallmark in is live me movie novelty of set still the winter",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://blog.gregmoore.me/2026/12/15/caught-a-beautiful-view-while.html",
+      "title": null,
+      "description": "Caught a…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>Caught a beautiful…</p>",
+      "_words": "a beautiful caught compost dropping my off view while",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

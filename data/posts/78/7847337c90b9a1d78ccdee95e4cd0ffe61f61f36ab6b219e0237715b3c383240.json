@@ -1,0 +1,58 @@
+{
+  "url": "https://www.bahjeez.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.bahjeez.com/dear-sandisk-please-do-better-an-open-letter/",
+      "title": "Dear SanDisk, Please Do Better: An Open Letter",
+      "description": "I’ve been doing endurance testing on microSD cards for 2 1/2 years now. I’ve gotten coverage in publications such as TechRadar , TechSpot , Tom’s Hardware , IGN ,…",
+      "date": "2026-05-31",
+      "topics": [
+        "sd-cards"
+      ],
+      "description_html": " <p>I’ve been doing endurance testing on microSD cards for 2 1/2 years now. I’ve gotten coverage in publications such as <a href=\"https://www.techradar.com/pro/this-guy-tested-200-microsd-cards-destroying-51-in-the-process-but-i-dont-understand-why-he-didnt-test-more-1tb-memory-cards\">TechRadar</a>, <a href=\"https://www.techspot.com/news/108527-hundreds-sd-cards-tested-reveal-surprising-performance-reliability.html\">TechSpot</a>, <a href=\"https://www.tomshardware.com/pc-components/microsd-cards/microsd-card-testing-database-exposes-fakes-charts-performance-and-endurance-200-cards-tested-51-to-destruction-8-machines-running-70-card-readers-wrote-18-petabytes-for-testing\">Tom’s Hardware</a>, <a href=\"https://www.ign.com/articles/best-microsd-cards-for-handheld-gaming-pcs\">IGN</a>, and num…</p>",
+      "_words": "ive cards over to 2 30 all and brands different endurance for from now of see testing 1 100 150 a are as been browsable coverage created data database destroyed doing going gotten hardware have how i ign in is just last load long media microsd my numerous on posts publications put right sa social such techradar techspot that they this through toms under when will years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.bahjeez.com/whats-in-a-name/",
+      "title": "What’s In A Name?",
+      "description": "When it comes to my ongoing project, The Great MicroSD Card Survey , I’ve been categorizing my cards into one of three groups: Name brand cards Off-brand cards…",
+      "date": "2025-09-09",
+      "topics": [
+        "branding"
+      ],
+      "description_html": " <p>When it comes to my ongoing project, <a href=\"https://www.bahjeez.com/the-great-microsd-card-survey/\">The Great MicroSD Card Survey</a>, I’ve been categorizing my cards into one of three groups:</p> <ul> <li>Name brand cards</li> <li>Off-brand cards</li> <li>Knockof…</li></ul>",
+      "_words": "cards brand that be known the those well would came from knockoff manufacturers my name off to and another been card categorizing comes didnt great groups i impersonate intent into is it ive less microsd more of one ongoing problem project reputable survey three trying was were when",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "3": 3,
+        "9": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.bahjeez.com/the-great-microsd-card-survey-two-years-later/",
+      "title": "The Great MicroSD Card Survey: Two Years Later",
+      "description": "On July 27, 2023, I ordered my first batch of microSD cards from AliExpress: three Kioxia Exceria G2 32GB’s, a Kodak Ultra Performance 32GB (the gold version), three…",
+      "date": "2025-08-16",
+      "topics": [
+        "sd-cards"
+      ],
+      "description_html": " <p>On July 27, 2023, I ordered my first batch of microSD cards from AliExpress: three Kioxia Exceria G2 32GB’s, a Kodak Ultra Performance 32GB (the gold version), three…</p>",
+      "_words": "the three 32gbs a ultra 2tb gold hiksemi i kodak neo on performance plus sansumg version 16gbs 2023 27 32gb 64gb 78 86 8gbs about aliexpress altogether and at bart batch black cards cloudisk design evo exceria first from g2 july kioxia microdrive microsd my of ones ordered pro same sandisk simpson spent them tim two with yes",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://iansales.com/feed/",
+  "posts": [
+    {
+      "link": "https://iansales.com/2026/12/19/the-best-books-of-2026/",
+      "title": "The best books of 2026",
+      "description": "For those who follow this blog but not…",
+      "date": "2026-12-19",
+      "topics": [
+        "reading"
+      ],
+      "description_html": " <p>For those who follow this blog but not my…</p>",
+      "_words": "my best blog books but can find follow for here it ive not of one other over posted the there this those who year you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://iansales.com/2026/12/15/cats-cradle-kurt-vonnegut/",
+      "title": "Cat’s Cradle, Kurt Vonnegut",
+      "description": "I think I’d read two novels by Vonnegut prior to this one: Slaughterhouse Five (1969, USA), back in the 1980s, because it’s considered a literary classic despite…",
+      "date": "2026-12-15",
+      "topics": [
+        "cats"
+      ],
+      "description_html": " <p>I think I’d read two novels by Vonnegut prior to this one: <em>Slaughterhouse Five</em> (1969, USA), back in the 1980s, because it’s considered a literary classic despite bein…</p>",
+      "_words": "the in i series usa also because cats cradle its masterworks sf 18 1959 1963 1969 1980s 2010 a and award back began being but by classic considered despite discovered dont fact fiction five for get hugo id is it literary nominated novels nr numbered of one original prior read reading really science sirens slaughterhouse think this titan to two un v vonnegut was which",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://iansales.com/2026/12/11/unnatural-death-patricia-cornwell/",
+      "title": "Unnatural Death, Patricia Cornwell",
+      "description": "I’m no longer sure these books are written in English. Cornwell’s syntax is so peculiar it fits no known dialect of the language. She tags on present participle or…",
+      "date": "2026-12-11",
+      "topics": [
+        "death",
+        "ai-writing"
+      ],
+      "description_html": " <p>I’m no longer sure these books are written in English. Cornwell’s syntax is so peculiar it fits no known dialect of the language. She tags on present participle or ve…</p>",
+      "_words": "the in of ai are its no she so that actual actually and at because books by characters clauses clear construction cornwell cornwells dialect dialogue doesnt dont ends english fits generally im is isnt it known language longer normally not often on only or participle peculiar present pretty prose related same sentence sentences speak spoken sure syntax tags text these this to ungrammatical uses using verbless way who write written",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

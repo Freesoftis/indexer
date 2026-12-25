@@ -1,0 +1,59 @@
+{
+  "url": "https://adityamukho.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://adityamukho.com/minigraf-3-0-alpha-pre-release-is-out",
+      "title": "Minigraf 3.0 alpha (pre-release) is out",
+      "description": "What’s new in Minigraf 3.0 alpha On 8 December, I released Minigraf 3.0.0-alpha , the first preview of the next major version of my embedded, bi-temporal graph…",
+      "date": "2026-12-11",
+      "topics": [
+        "files",
+        "bugs"
+      ],
+      "description_html": "<h1>What’s new in Minigraf 3.0 alpha</h1> <p>On 8 December, I released <a href=\"https://github.com/project-minigraf/minigraf/tree/v3.0.0-alpha\">Minigraf 3.0.0-alpha</a>, the first preview of the next major version of my embedded, bi-temporal graph databas…</p>",
+      "_words": "0 a alice i minigraf the 3 alpha file format in new of on project projects to two 8 among ask assignments atlas bi both bug change database december embedded explain facts first go graph had helps id if including involving just like major my next now one orion other preview record released storage suppose temporal things transact v8 version whats which why works",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://adityamukho.com/minigraf-a-spiritual-successor-to-recallgraph",
+      "title": "Minigraf: A Spiritual Successor to RecallGraph",
+      "description": "It has been about five years since RecallGraph’s last release . There hasn’t been much activity since then, and I’ve now archived the repository. I’ve also started a…",
+      "date": "2026-04-25",
+      "topics": [
+        "databases",
+        "memories",
+        "graphql"
+      ],
+      "description_html": "<p>It has been about five years since RecallGraph’s <a href=\"https://github.com/RecallGraph/RecallGraph/releases/tag/v1.0.0\">last release</a>. There hasn’t been much activity since then, and I’ve now archived the repository. I’ve also started a n…</p>",
+      "_words": "and that the to a been its ive on recallgraph since about activity also applications arangodb archived awkward build but depended deployment earlier ecosystem five for foxx framework graph graphs has hasnt historical history it last led me microservice minigraf model moved much needed new now problem project proved queries querying recallgraphs release repository return started states storing then there years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://adityamukho.com/exploring-temporality-in-databases",
+      "title": "Exploring Temporality in Databases",
+      "description": "Update (2026): the thinking in this post is now carried forward in Minigraf Getting Started with Time Time is of some importance to humans. The best scientific minds…",
+      "date": "2021-05-04",
+      "topics": [
+        "time-perception"
+      ],
+      "description_html": "<p><strong>Update (2026):</strong> the thinking in this post is now carried forward in <a href=\"https://adityamukho.com/minigraf-a-spiritual-successor-to-recallgraph\">Minigraf</a></p> <h1>Getting Started with Time</h1> <p>Time is of some importance to humans. The best scientific minds…</p>",
+      "_words": "is of a time to all in it the component fundamental have its subject yet 2026 any aspect at be best carried debate definition discuss even fact forward getting hard humans importance innately knowledge language length minds minigraf mysteries now post recurring reference scientific sense some started thinking this unravel update we what with without would",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "5": 3,
+        "9": 2,
+        "15": 1
+      }
+    }
+  ]
+}

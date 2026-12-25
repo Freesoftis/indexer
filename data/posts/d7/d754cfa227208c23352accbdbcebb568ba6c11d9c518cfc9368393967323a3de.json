@@ -1,0 +1,50 @@
+{
+  "url": "https://www.thehindubusinessline.com/feeder/default.rss",
+  "posts": [
+    {
+      "link": "https://www.thehindubusinessline.com/info-tech/us-blacklists-semiconductor-and-cloud-firms-amid-scrutiny-of-nvidia-chip-controls/article71836477.ece",
+      "title": "US blacklists semiconductor and cloud firms amid scrutiny of Nvidia chip controls",
+      "description": "The additions cover entities in 12…",
+      "date": "2026-12-19",
+      "topics": [
+        "nvidia"
+      ],
+      "description_html": "The additions cover entities in 12 desti…",
+      "_words": "the 12 activities additions cited counter cover department destinations entities in interests it ran said to us while",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.thehindubusinessline.com/money-and-banking/92-crore-allegedly-siphoned-from-bank-of-maharashtra-bcci-account-loses-35-crore/article71836476.ece",
+      "title": "₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore",
+      "description": "Pune police said teams have been formed to…",
+      "date": "2026-12-19",
+      "topics": [
+        "rupees"
+      ],
+      "description_html": "Pune police said teams have been formed to iden…",
+      "_words": "the and assesses bank been formed have identify implements incident involved measures now police pune remedial said teams those to while",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.thehindubusinessline.com/news/national/bjp-credits-modi-government-with-lifting-50-crore-out-of-poverty/article71836111.ece",
+      "title": "BJP credits Modi government with lifting 50 crore people out of poverty",
+      "description": "Executive resolution…",
+      "date": "2026-12-19",
+      "topics": [
+        "rupees",
+        "public-policy"
+      ],
+      "description_html": "Executive resolution builds…",
+      "_words": "a adds at builds critics dig executive into pitch poll record resolution welfare",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

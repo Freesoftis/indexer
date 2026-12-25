@@ -1,0 +1,49 @@
+{
+  "url": "https://dave.cheney.net/feed",
+  "posts": [
+    {
+      "link": "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
+      "title": "Avent of TinyGo: compiler, build thyself",
+      "description": "Ken Thompson's 1984 paper, Reflections on Trusting Trust , established the benchmark for any serious compiler; the ability to compile itself. With a few outstanding…",
+      "date": "2026-12-14",
+      "topics": [
+        "compilers"
+      ],
+      "description_html": "<p>Ken Thompson's 1984 paper, <em>Reflections on Trusting Trust</em>, established the benchmark for any serious compiler; the ability to compile itself.</p> <p>With a few outstanding pa…</p>",
+      "_words": "tinygo dfc build 05 1 14 dec rwxr the x xr compile compiler for itself linux stage1 1984 23687184 31 32 35 48896504 48897680 a ability and any benchmark can established few ken l ls mac now on outstanding paper patches reflections serious stage stage2 stage3 thompsons to trust trusting ve version with",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "11": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
+      "title": "Avent of TinyGo: //go:inline",
+      "description": "Inlining is a key optimisation because it allows a compiler to see beyond the function as written. This extra visibility allows the compiler to then prove parameters…",
+      "date": "2026-12-06",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>Inlining is a key optimisation because it allows a compiler to see beyond the function as written. This extra visibility allows the compiler to then prove parameters…</p>",
+      "_words": "the a allows because compiler inlining it of optimisation this tinygo to accesses an and are array as automatic become becomes beyond bigger bounds caller conditions constant do escape explores extra flags for function how is its key known like llvm many more not offers outcome parameters post provable prove provides return see sibling strong support supports their then values various visibility written",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
+      "title": "Please excuse our mess",
+      "description": null,
+      "date": "2026-12-06",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    }
+  ]
+}

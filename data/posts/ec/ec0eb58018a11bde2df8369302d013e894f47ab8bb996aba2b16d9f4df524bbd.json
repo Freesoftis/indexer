@@ -1,0 +1,62 @@
+{
+  "url": "https://mathspp.com/blog.atom",
+  "posts": [
+    {
+      "link": "https://mathspp.com/blog/migrating-to-python-315",
+      "title": "Migrating to Python 3.15",
+      "description": "This practical guide tells you what to pay attention to when migrating to Python 3.15. This short article walks you through the main things to keep in mind when…",
+      "date": "2026-11-05",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <p>This practical guide tells you what to pay attention to when migrating to Python 3.15.</p> <p>This short article walks you through the main things to keep in mind when migra…</p>",
+      "_words": "features 3 to 15 you backwards in python that can compatible migrating only released start this using when your 100 15+ are article attention because code guide if incompatible keep main mind now pay practical project rel short supported targets tells the theyre things through walks what",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "9": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://mathspp.com/blog/python-abi3t-what-is-it",
+      "title": "Python abi3t: what is it?",
+      "description": "Learn what the abi3t and the limited C API are and what that means for Python users. This article explains what the limited C API and the abi3t are to Python…",
+      "date": "2026-11-05",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <p>Learn what the abi3t and the limited C API are and what that means for Python users.</p> <p>This article explains what the <strong>limited C API</strong> and the <strong>abi3t</strong> are to Python develope…</p>",
+      "_words": "the python to you a and c that what abi3t api are binary file limited pypi use also article build can conversely create developers dont download every experience explains extensions for from getting have if install is it its learn means others pack package pip project publish ready so this time users uv wheel wheels when who with your youre",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://mathspp.com/blog/threadsafe-iterators",
+      "title": "Thread-safe iterators",
+      "description": "Learn how to write and use thread-safe iterators in Python 3.15. This article shows how to write and use iterators in a thread-safe manner using the new tools from…",
+      "date": "2026-11-05",
+      "topics": [
+        "multi-threading",
+        "python"
+      ],
+      "description_html": " <p>Learn how to write and use thread-safe iterators in Python 3.15.</p> <p>This article shows how to write and use iterators in a thread-safe manner using the new tools from Py…</p>",
+      "_words": "iterators safe thread a to 15 3 and are from generator how in iterator not python threading use write accessed article as by can default define different example first for going if import learn manner most new now raise see serialize shows simultaneously slow synchronized the this threads tools two using valueerror youll youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

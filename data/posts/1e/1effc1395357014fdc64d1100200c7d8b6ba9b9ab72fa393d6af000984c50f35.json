@@ -1,0 +1,57 @@
+{
+  "url": "https://amitgharat.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://amitgharat.wordpress.com/2026/09/20/the-toy-room/",
+      "title": "The Toy Room",
+      "description": "Disclaimer: This story is an original work generated with ChatGPT. It is a fictional and philosophical reflection, not a statement of any particular religious belief…",
+      "date": "2026-09-20",
+      "topics": [
+        "toys"
+      ],
+      "_words": "the you a were is which afternoon amit an and any around belief blocks call cardboard cars chatgpt child children cross did disclaimer doctrine dolls enjoy everywhere fictional floor game generated god had heard in it legged looked most mother not of on or original particular philosophical playing puzzles reflection religious room sitting spaceship spent statement story this today toy toys trains when with work y your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://amitgharat.wordpress.com/2025/11/02/something-new-is-coming-one-chapter-at-a-time/",
+      "title": "Something New Is Coming… One Chapter at a Time",
+      "description": "Six months ago, I knew nothing about Machine Learning since I had always viewed Machine Learning as a distant, almost mystical field reserved for mathematicians and…",
+      "date": "2025-11-02",
+      "topics": [
+        "machine-learning"
+      ],
+      "_words": "i a and machine of learning me that the about actually ago algorithms almost always as better books concepts countless curiosity data day distant does down field for got had hole hours how humbling journey knew know learn math mathematicians months my mystical nothing one question rabbit read reserved scientists sent simple since six statistics stretched then to understanding videos viewed wanted was watched with wrestled",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://amitgharat.wordpress.com/2025/01/01/decoding-the-vedas-for-agi/",
+      "title": "Decoding the Vedas for AGI",
+      "description": "This article is a work of fiction and intended for fun reading only From the beginning of human civilisation, we, humans, are trying to replicate the nature…",
+      "date": "2025-01-01",
+      "topics": [
+        "agi",
+        "ai"
+      ],
+      "_words": "of the a and in to article artificial for human intelligence is this today up we advancement agi already are artificially as be begin beginning body civilisation compare direction etc fiction food from fun humanoid humans intelligences intended it leading lets made mere moved nature omniscient only reading replicate robots terms that thoughts tomorrow trying what will with work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

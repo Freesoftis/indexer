@@ -1,0 +1,59 @@
+{
+  "url": "https://www.sonyasupposedly.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.sonyasupposedly.com/jev-creative-apps/",
+      "title": "How I use Jev to resolve ambiguity in creative apps",
+      "description": "TypeSafe's Jev is a decision model that \"achieves similar levels of intelligence on System One tasks compared to existing LLMs, while being two orders of magnitude…",
+      "date": "2026-11-24",
+      "topics": [
+        "llms",
+        "jev",
+        "decision-models"
+      ],
+      "description_html": "<p>TypeSafe's <a href=\"https://typesafe.ai/blog/introducing-system-one-models-and-jev?ref=sonyasupposedly.com\">Jev</a> is a decision model that \"achieves similar levels of intelligence on System One tasks compared to existing LLMs, while being two orders of magnitude fa…</p>",
+      "_words": "i is of the to have jev on that typesafes a ability achieves add an and api being but by cheap checks compared competitors copycats correspondingly data decision do efficient existing faster gut havent implementation inspired intelligence intrigued kahneman levels llms magnitude merits model more no one opinion orders pretty processing referencing similar so system tasks tried two typesafe various versus was while yes",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.sonyasupposedly.com/language-original-sin/",
+      "title": "Language as the original sin",
+      "description": "I tend to live in my head. So it is striking to me how physical children are. I sleep in between my two boys, and most nights they squish me into a mama sandwich…",
+      "date": "2026-11-19",
+      "topics": [
+        "children",
+        "babies"
+      ],
+      "description_html": "<p>I tend to live in my head. So it is striking to me how <em>physical</em> children are. I sleep in between my two boys, and most nights they squish me into a mama sandwich unti…</p>",
+      "_words": "and my they he i is to a in into it me of so the adult all an are baby be between boys burrow can children chubby delight down gives hardly head his how human just lap little live mama more most nights nuzzle oh old one over physical pounce puppy push reminiscent sandwich self sleep slobbery squish started striking suffused tend than tumbles turn two until up victorious walking way with year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.sonyasupposedly.com/fey-november/",
+      "title": "Fey November",
+      "description": "Lo, it has come to pass. Now I too am vibecoding. The rumors are true, it's super fun! I made three web apps recently: 🔮 Divination Diagnosis : which fortunetelling…",
+      "date": "2026-11-11",
+      "topics": [
+        "indie-games"
+      ],
+      "description_html": "<p>Lo, it has come to pass. Now I too am vibecoding. The rumors are true, it's super fun! I made three web apps recently:</p><ul><li>🔮 <a href=\"https://studio.sonyasupposedly.com/divination?ref=sonyasupposedly.com\">Divination Diagnosis</a>: which fortunetelling sys…</li></ul>",
+      "_words": "the 3 i which with 1 100 2 about account also am an apps are become classical claude come concatenate corresponds could data diagnosis divination familiar familiars footage fortunetelling fun game hallowtide has how into it its ive last lo made making my now obsessed one pass personality project raw realizing recently requires rumors satirical somethin spark startups super system that this three to too true vibecoding videos was web witchs x your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://deadsimpletech.com/rss",
+  "posts": [
+    {
+      "link": "https://deadsimpletech.com/blog/mechanical-skill",
+      "title": "Mechanical Skill",
+      "description": "The idea that software engineering could be learned by deliberate practice is seldom seen, and often considered downright dubious. Nonetheless, a very large part of…",
+      "date": "2026-12-13",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "The idea that software engineering could be learned by deliberate practice is seldom seen, and often considered downright dubious. Nonetheless, a very large part of b…",
+      "_words": "a be able should to you all almost and being is of that your at automatically basic by command conditional considered could deliberate do downright dubious easy engineer engineering fairly fingertips fluency good have idea it large learned line loop nonetheless often operations or part perform practice process seen seldom similar simple so software spend tasks the thinki time told very with writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://deadsimpletech.com/blog/the-essayist-at-thirty-three",
+      "title": "The essayist at thirty-three",
+      "description": "In an ill-lit Wellington apartment, then, a woman sits at her computer desk staring at an open markdown file. Thanks to the sterling efforts of her housemate in…",
+      "date": "2026-12-05",
+      "topics": [
+        "authors"
+      ],
+      "description_html": "In an ill-lit Wellington apartment, then, a woman sits at her computer desk staring at an open markdown file. Thanks to the sterling efforts of her housemate in remin…",
+      "_words": "the her of a an apartment at by collection desk essays in to with 1984 and another as becoming book books but can cluttered computer efforts even fairly file from housemate ill is keep lit markdown moment mugs not notes office old on open orwell paper pens prevent reminders reminding sharing shes sits space staring sterling thanks then things those tidy tired vonnegut wellington whole woman",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://deadsimpletech.com/blog/liberalism-and-literacy",
+      "title": "Liberalism and Literacy",
+      "description": "Whether we be Catholic or Protestant, whatever our beliefs about economic policy or criminal justice, liberalism demands that we step back from our beliefs, consider…",
+      "date": "2026-11-29",
+      "topics": [
+        "political-ideology",
+        "beliefs"
+      ],
+      "description_html": "Whether we be Catholic or Protestant, whatever our beliefs about economic policy or criminal justice, liberalism demands that we step back from our beliefs, consider…",
+      "_words": "that and to we be beliefs difficult from is may or our they without work able about anything back basis being believe believing can catholic consider criminal demands differ do down economic for grasp have idea in intellectual it justice liberalism live notably out people policy protestant read reasons step strong the this together very ways what whatever whether which who writing wrong",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

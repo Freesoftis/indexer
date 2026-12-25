@@ -1,0 +1,61 @@
+{
+  "url": "https://dicioccio.fr/atom.xml",
+  "posts": [
+    {
+      "link": "https://dicioccio.fr/my-ai-workflow.html",
+      "title": "My AI workflow with agents-exe",
+      "description": "Unless you’ve been living under a rock, you know we’re in an age of rapid acceleration. For me, AI-based development is genuinely exciting and has made me feel more…",
+      "date": "2026-03-06",
+      "topics": [
+        "ai-agents",
+        "using-ai"
+      ],
+      "description_html": "<p>Unless you’ve been living under a rock, you know we’re in an age of rapid acceleration. For me, AI-based development is genuinely exciting and has made me feel more p…</p>",
+      "_words": "ai coding for is a about been i me my the with acceleration advanced age agents an and as assistants assisted based built current data debate development exciting exe experiment extractio feel future genuinely has in it ive know living made more now of old or originally other own productive rages rapid rock share some tasks than time to tool under unless vibe want were whether workflows working year you youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://dicioccio.fr/postgrest-over-cloudrun.html",
+      "title": "Running PostgREST in Google Cloud-Run",
+      "description": "PostgREST on CloudRun offers an affordable and robust solution for a variety of data-access needs. I’ve previously written about PostgREST use cases in web…",
+      "date": "2025-12-10",
+      "topics": [
+        "postgresql",
+        "cloud"
+      ],
+      "description_html": "<p>PostgREST on CloudRun offers an affordable and robust solution for a variety of data-access needs.</p> <p>I’ve previously written about PostgREST use cases in web applicatio…</p>",
+      "_words": "a postgrest for and data in use about access affordable an api applications as at brief cases cloudrun conducting controlled creating dashboards database exposes exposition first here http i ill investigations is it ive keep koli layer main manner needs of off offers on one operational postgresql previously rest robust scenarios semantics service solution standardized that the through two using variety web with written",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://dicioccio.fr/on-self-hosting.html",
+      "title": "On self-hosting",
+      "description": "This website serves multiple purposes. Firstly, it is a personal hobby that brings me joy. Additionally, it also functions as a pressure valve, allowing me to…",
+      "date": "2025-05-06",
+      "topics": [
+        "self-hosting",
+        "websites",
+        "blogging"
+      ],
+      "description_html": "<p>This website serves multiple purposes. Firstly, it is a personal hobby that brings me joy. Additionally, it also functions as a pressure valve, allowing me to explore…</p>",
+      "_words": "it the ive a and built however i me this to website additionally allowing already also article as aspects at blog brings cover develop engine explore firstly functions great help hobby hosting ideas ill is joy length mini multiple my not of open operational own personal present pressure previous purposes realiz research serves sourced started that then tooling ultimately valve while why with would writing written",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "url": "https://patricklam.ca/index.xml",
+  "posts": [
+    {
+      "link": "https://patricklam.ca/post/20261210-november-photos/",
+      "title": "November: photos post",
+      "description": "Gisborne (November 2024); North Macedonia: Skopje…",
+      "date": "2026-12-09",
+      "topics": [
+        "events"
+      ],
+      "description_html": "Gisborne (November 2024); North Macedonia: Skopje and…",
+      "_words": "2024 2026 november 2025 and august december gisborne july macedonia north october skopje tetovo tmb tukino wanaka wellington",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://patricklam.ca/post/20261125-october/",
+      "title": "October: Ontario Open refereeing, Round the Mountain attempt, lots of student meetings",
+      "description": "Chairing a…",
+      "date": "2026-11-25",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "Chairing a confe…",
+      "_words": "a and chairing conference lots of other service",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://patricklam.ca/post/20261107-october-photos/",
+      "title": "October: photos post",
+      "description": "NZ: Rotorua/NZ Nationals (2024), Wellington (2024); Japan:…",
+      "date": "2026-11-12",
+      "topics": [
+        "events"
+      ],
+      "description_html": "NZ: Rotorua/NZ Nationals (2024), Wellington (2024); Japan: Tokyo/IJ…",
+      "_words": "2024 and nz 2026 academy ath canada france greece ijf japan nationals ontario open pasadena petra rotorua tmb to tokyo usa waterloo wellington winnipeg",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

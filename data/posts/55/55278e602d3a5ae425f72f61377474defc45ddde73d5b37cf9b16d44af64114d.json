@@ -1,0 +1,56 @@
+{
+  "url": "https://www.myfrenchlife.org/feed",
+  "posts": [
+    {
+      "link": "https://www.myfrenchlife.org/p/1650a-the-blue-that-wont-let-go",
+      "title": "16.50.a - The Blue That Won’t Let Go",
+      "description": "FRANCE AS IT MEANS—Connecting the dots.. garden turned into…",
+      "date": "2026-12-19",
+      "topics": [
+        "france"
+      ],
+      "description_html": "FRANCE AS IT MEANS—Connecting the dots.. garden turned into paper,…",
+      "_words": "a it lunch that the and as be before belleville bistro connecting dots else everyone found france garden into is just means never paper paris refuse to translated turned words",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.myfrenchlife.org/p/indigo-again",
+      "title": "Indigo Again",
+      "description": "L’Œil de la Photographie: “Tautology paper garden – garden paper I draw. I’ve always drawn, in one form or another. For years, when I was a teenager, it was…",
+      "date": "2026-12-19",
+      "topics": [
+        "drawing",
+        "illustration",
+        "art"
+      ],
+      "description_html": "<a href=\"https://substackcdn.com/image/fetch/$s_!noXJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb065d31b-4a88-4efb-830b-593338f7a51d_2390x906.png\"></a><a href=\"https://loeildelaphotographie.com/en/librairie-mouvements-parme-baratier-tautology-paper-garden-garden-paper/?utm_source=chatgpt.com\">L’Œil de la Photographie: “Tautology paper garden – garden paper</a><p>I draw. </p><p>I’ve always drawn, in one form or another. </p><p>For years, when I was a teenager, it was oversized…</p>",
+      "_words": "of i my was another for form garden in it paper the then a almost always and art as at blind de draw drawn drypoints era etchings fashion female ive kind la later life lœil models monotypes observational often one or oversized people photographie pieces preferred printmaking progressed scratc simple sketches stage tautology teenager to travelled twiggy watercolour when where with work working years youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.myfrenchlife.org/p/1650-early-to-paris-late-to-lunch",
+      "title": "16.50 - Early to Paris, Late to Lunch, Lost in Translation",
+      "description": "T oday at a Glance: Your FREE weekly newsletter Bonjour mes ami(e)s ! It’s wonderful to have you back here with me today. Bienvenue ! In this newsletter, you’ll find…",
+      "date": "2026-12-18",
+      "topics": [
+        "france",
+        "paris"
+      ],
+      "description_html": "<a href=\"https://substackcdn.com/image/fetch/$s_!gbGq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F991ec314-3bd7-4cf3-a9bf-9261d4d1a83f_972x426.jpeg\"></a><h2>T<strong>oday at a Glance: Your FREE weekly newsletter</strong></h2><h3><em>Bonjour mes ami(e)s ! </em></h3><p><em>It’s wonderful to have you back here with me today. Bienvenue !</em></p><ol><li><p><em>In this newsletter, you’ll find thr…</em></p></li></ol>",
+      "_words": "a to your and edition have in its newsletter not paid the today wonderful you 1 12 16 19 26 50 ami arrive articles at back beyond bientot bienvenue bonjour bulletin cliche consider e find france free fresh glance here inbox judy late later le me mes myfrenchlife oday of receive s subscribers subscription t taking this three tonights too upgrade upgrading warmly weekly will with yet youll",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

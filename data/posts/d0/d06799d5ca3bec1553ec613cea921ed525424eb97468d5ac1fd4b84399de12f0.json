@@ -1,0 +1,59 @@
+{
+  "url": "https://cheriangeorge.net/feed/",
+  "posts": [
+    {
+      "link": "https://cheriangeorge.net/hate-spin/hate-speech-in-the-rohingya-genocide/",
+      "title": "Hate speech in the Rohingya Genocide",
+      "description": "On 19 November 2026, the International Court of Justice found Myanmar responsible for the crime of genocide against the country’s ethnic Rohingya. Hate speech —…",
+      "date": "2026-11-20",
+      "topics": [
+        "international-justice",
+        "hate"
+      ],
+      "description_html": " <p>On 19 November 2026, the International Court of Justice found Myanmar <a href=\"https://news.un.org/en/story/2026/11/1168836\">responsible for the crime of genocide</a> against the country’s ethnic Rohingya. Hate speech — expre…</p>",
+      "_words": "the against for genocide hate in myanmar of rohingya 19 2026 a always and applied communities countrys court crime demeans discrimination drawing ethnic exception expression following found from ground group has how icj identities international is judgment justice laying major no november on organised peoples playbook played propaganda responsible role shows speech systemic table targeted that violence was",
+      "_counts": {
+        "0": 8,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://cheriangeorge.net/files/the-banyan-tree-and-the-people-out-there/",
+      "title": "The banyan tree and the people out there",
+      "description": "This is the full text of my talk at the Institute of Policy Studies’ Singapore Perspectives conference on 20 January 2025. The theme of the panel was Community and…",
+      "date": "2025-01-20",
+      "topics": [
+        "politics",
+        "public-policy"
+      ],
+      "description_html": " <p><strong><em>This is the full text of my talk at the Institute of Policy Studies’ Singapore Perspectives conference on 20 January 2025. The theme of the panel was Community and th…</em></strong></p>",
+      "_words": "the my of this to at conference is on panel polarisation 20 2025 allows and because been book come communicative community democracies divided fighting first from full happy have im in institute invited it january later me out perspectives policy political polity recording research session share shared singapore spaces speak state studies talk text theme very video was will with year you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://cheriangeorge.net/files/media-freedom-blindspots/",
+      "title": "Blind spots and biases in media freedom advocacy",
+      "description": "Amidst cynicism about the press and democracy, journalism educators and researchers need to use their roles in the classroom and in public life to help push the case…",
+      "date": "2023-12-08",
+      "topics": [
+        "journalism"
+      ],
+      "description_html": " <p><strong>Amidst cynicism about the press and democracy, journalism educators and researchers need to use their roles in the classroom and in public life to help push the case…</strong></p>",
+      "_words": "and the to journalism in of public re this 2023 about also amidst around asso assumptions at but case classroom cynicism democracy edited education educators energise for freedom held help human interest is keynote life long media my need norms not only opening our practices press principles push question requires research researchers rights roles set some speech tested text their time universal us use",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

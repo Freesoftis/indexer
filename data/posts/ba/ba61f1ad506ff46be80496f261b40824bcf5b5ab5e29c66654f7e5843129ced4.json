@@ -1,0 +1,62 @@
+{
+  "url": "https://ryanwesley.com/rss/",
+  "posts": [
+    {
+      "link": "https://ryanwesley.com/introducing-fabbar/",
+      "title": "Introducing FabBar: The Liquid Glass Tab Bar I Wish Apple Made",
+      "description": "In response to my previous blog post, My Beef with the iOS 26 Tab Bar , someone suggested a solution I hadn't considered: using a segmented control (aka segmented…",
+      "date": "2026-01-26",
+      "topics": [
+        "liquid-glass",
+        "browser-tabs",
+        "ios"
+      ],
+      "description_html": "<p>In response to my previous blog post, <a href=\"https://ryanwesley.com/ios-26-tab-bar-beef/\"><em>My Beef with the iOS 26 Tab Bar</em></a>, someone suggested a solution I hadn't considered: using a segmented control (aka segmented pick…</p>",
+      "_words": "the segmented tab a to and bar bars controls my with 26 aka as be beef blog bubbly by can considered control customized demonstrated down easily effect emulating for foundation glass hadnt have i idea in interactive ios kavsoft layout linked me more offer on particularly picker positi post previous regards response same solution someone suggested that they touch unlike using video which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ryanwesley.com/ios-26-tab-bar-beef/",
+      "title": "My Beef with the iOS 26 Tab Bar",
+      "description": "If you're reading this blog post, you are undoubtedly aware of the controversy surrounding Apple's newest design system, a.k.a. Liquid Glass, that was introduced…",
+      "date": "2026-01-05",
+      "topics": [
+        "browser-tabs",
+        "ios",
+        "liquid-glass"
+      ],
+      "description_html": "<p>If you're reading this blog post, you are undoubtedly aware of the controversy surrounding Apple's newest design system, a.k.a. Liquid Glass, that was introduced with…</p>",
+      "_words": "of the and 26 a apples design ios something tab that admittedly are around aware bars blog but centers controversy criticism discussing else fairly focus glass here however i if in introduced is k lack legibility liquid more most newest nuanced on operating other overuse pedantic post reading search still surrounding system systems text this to transparency undoubtedly unti up want was with worth you youre",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ryanwesley.com/sqlite-databases-in-app-group-containers/",
+      "title": "SQLite Databases in App Group Containers: Just Don't",
+      "description": "It’s a common problem developers face when building iOS apps: you have a SQLite database, possibly backed by Core Data, and you want to use it to support features in…",
+      "date": "2025-05-13",
+      "topics": [
+        "sqlite",
+        "databases"
+      ],
+      "description_html": "<p>It’s a common problem developers face when building iOS apps: you have a SQLite database, possibly backed by Core Data, and you want to use it to support features in…</p>",
+      "_words": "and a the to you app common database have its problem an answer answers apps arent as backed building but by container core data developers extensions face features group has immediately in intents ios it just matter move new now obvious of on plenty possibly problems relatively seemingly several simple sqlite stackoverflow straightforward such support that tutorials use want when widgets with yo your youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

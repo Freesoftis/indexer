@@ -1,0 +1,62 @@
+{
+  "url": "https://fleon.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://fleon.com/blog/introducing-openspritekit",
+      "title": "Introducing OpenSpriteKit",
+      "description": "All my recent games are made with SpriteKit. If you haven't heard of it, that's kind of the problem. It's Apple's 2D game framework, and it runs on exactly one…",
+      "date": "2026-12-18",
+      "topics": [
+        "gaming",
+        "apple"
+      ],
+      "description_html": "<p></p> <p>All my recent games are made with SpriteKit. If you haven't heard of it, that's kind of the problem. It's Apple's 2D game framework, and it runs on exactly one compan…</p>",
+      "_words": "it on and of the game runs all games its made my no run spritekit you 2d a also android apple apples are babysit code companys devices else everything exactly five framework from google havent heard i if ipad iphone kind mac meet one openspritekit play problem recent rewrite same second so swift takes that thats to tv version web why windows with",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://fleon.com/blog/sokoban-games-that-inspired-switchlings",
+      "title": "5 Sokoban games that inspired Switchlings",
+      "description": "Sokoban is the warehouse game Hiroyuki Imabayashi made in the early 1980s: you push boxes onto marked spots, one step at a time, and a box you push into a corner…",
+      "date": "2026-12-10",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p></p> <p>Sokoban is the warehouse game Hiroyuki Imabayashi made in the early 1980s: you push boxes onto marked spots, one step at a time, and a box you push into a corner stay…</p>",
+      "_words": "and the a it one switchlings boxes in into its push switchling warehouse you 1980s above another are arrow arrows at box bring carries corner does early every everyone game games grid head hiroyuki home imabayashi is keeper made marked means most name onto owe puzzle since sokoban something spots stays step steps tap th that then there they time too trade walk way",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://fleon.com/blog/onboarding-in-puzzle-games",
+      "title": "Onboarding: arguably the hardest puzzle in a puzzle game",
+      "description": "{/* DRAFT for Ivan to review. His section is his text from his emails of December 2 and 3, lightly edited; the screenshots of Going Down and River Canyon and their…",
+      "date": "2026-12-05",
+      "topics": [
+        "puzzles"
+      ],
+      "description_html": "<p></p> <p>{/* DRAFT for Ivan to review. His section is his text from his emails of December 2 and 3, lightly edited; the screenshots of Going Down and River Canyon and their hi…</p>",
+      "_words": "the of his a and text are from in is ivan on one puzzle to 2 3 always author been canyon december doodle down draft edited emails few first for game games going guest hardest has hint how i iterate kit levels lightly making most my ones parts physics play please press problem review river same screenshots section someone soyer teaching their todays wall without working",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

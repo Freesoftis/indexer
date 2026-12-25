@@ -1,0 +1,54 @@
+{
+  "url": "https://idleeyesandadormy.com/feed/",
+  "posts": [
+    {
+      "link": "https://idleeyesandadormy.com/2026/12/17/can-you-keep-a-secret/",
+      "title": "Can you keep a secret?",
+      "description": "I think I’m…",
+      "date": "2026-12-18",
+      "topics": [
+        "mental-health"
+      ],
+      "description_html": "I think I’m finally…",
+      "_words": "better feel finally i im shhhhhhhh starting think to",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://idleeyesandadormy.com/2026/12/16/tamiflu-sy/",
+      "title": "Tamiflu-sy",
+      "description": "I started taking Tamiflu this morning (thanks Doc!) but I still feel like crap. Maybe…",
+      "date": "2026-12-17",
+      "topics": [
+        "medications"
+      ],
+      "description_html": "I started taking Tamiflu this morning (thanks Doc!) but I still feel like crap. Maybe the…",
+      "_words": "i this and the anything are broken but crap crapfest cursing didnt doc end feel helps hope hydrating if im like maybe med meds morning resting seriously smirk sooner started still take taking tamiflu than thanks then universe until",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://idleeyesandadormy.com/2026/12/15/flu-blues/",
+      "title": "Flu Blues",
+      "description": "I feel awful. Jeffrey got us a home kit from the pharmacy next door to test for COVID and the Flu (A&B.) We both took the test. Jeffrey didn’t…",
+      "date": "2026-12-15",
+      "topics": [
+        "health",
+        "pandemics"
+      ],
+      "description_html": " <p>I feel awful. </p> <p>Jeffrey got us a home kit from the pharmacy next door to test for COVID and the Flu (A&amp;B.) We both took the test. Jeffrey didn’t ha…</p>",
+      "_words": "as the a for i and have jeffrey positive possible test to we all any awful b both but clockwork cold covid didnt door electrolytes feel flu from got grrrrr holiday home hope hydrating im influenza kit knock like lots meds much my next of out pharmacy plans resting results sigh sleeping soon still taking tested this took type us with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

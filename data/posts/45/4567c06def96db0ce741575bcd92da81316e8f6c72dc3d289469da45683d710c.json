@@ -1,0 +1,61 @@
+{
+  "url": "https://johnnydecimal.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://johnnydecimal.com/blog/0282-email-e03-take-control-of-your-address/",
+      "title": "Email (E03): Take control of your email address",
+      "description": "So far in this series we've introduced masked email and talked about the benefits of getting your own domain name . Let's get you signed up. This post has an…",
+      "date": "2026-12-19",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>So far in this series we've <a href=\"https://johnnydecimal.com/blog/0268\">introduced masked email</a> and talked about the benefits of <a href=\"https://johnnydecimal.com/blog/0274\">getting your own domain name</a>. Let's get you signed up.</p> <blockquote> <p>This post has an accompany…</p></blockquote>",
+      "_words": "your in to the this a address email for post public you 10 6+ about accompanying account an and at benefits domain far fastmail first forum get getting give has heres important introduced it ive lets life masked me name need normal of off on one or own people pro realised scheme series sign signed similar so something still support talked up using video view weve with year years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://johnnydecimal.com/blog/0283-fastmail-10pc/",
+      "title": "10% off Fastmail (first year)",
+      "description": "The lovely people at Fastmail have given me a 10% off (your first year) coupon. To use it, visit…",
+      "date": "2026-12-17",
+      "topics": [
+        "email",
+        "discounts",
+        "affiliate-links"
+      ],
+      "description_html": "<p>The lovely people at Fastmail have given me a 10% off (your first year) coupon. To use it, visit <a href=\"https://johnnydecimal.com/fastmail10\">johnnydecimal.com/fast…</a></p>",
+      "_words": "the fastmail i on this youll 10 a and any at banner because benefit best click com coupon dont editorial fastmail10 find first for free from given have homepage it its johnnydecimal lovely me off our page people per policy receive recommend see signup think to try use visit we year your yourself",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://johnnydecimal.com/blog/0276-raycast-e01-introduction/",
+      "title": "Raycast (E01): An introduction to my most-used app",
+      "description": "Here's one we've been talking about for the longest time here at JDHQ. I've wanted to get Lucy on this software but we knew we should wait until we could do it as a…",
+      "date": "2026-12-12",
+      "topics": [
+        "ray-tracing",
+        "apps"
+      ],
+      "description_html": "<p>Here's one we've been talking about for the longest time here at JDHQ. I've wanted to get Lucy on this software but we knew we should wait until we could do it as a v…</p>",
+      "_words": "this we a an is it on app at but do one software the to 1 about acc and application apps as been between call computer core could does evolved first for get has here heres i install its ive jdhq knew launcher lets literally longest lucy mac more much new of or post series should so switch switcher talking thats theyve time type until video wait wanted weve what which why windows works you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

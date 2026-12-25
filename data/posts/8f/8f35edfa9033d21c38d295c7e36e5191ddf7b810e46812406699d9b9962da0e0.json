@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.sly.so/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://sly.so/blog/actually-the-referer-that-bought-provenance.html",
+      "title": "Actually, the 403 Answered the Wrong Question: Three Days of a Distributed Fetch",
+      "description": "A refusal count is an easy number to love. It goes up when a defense works, and it fits on a dashboard. It does not tell you what was still served. Over three days…",
+      "date": "2026-12-02",
+      "topics": [
+        "backend-performance"
+      ],
+      "description_html": "<p>A refusal count is an easy number to love. It goes up when a defense works, and it fits on a dashboard. It does not tell you what was still served.</p> <p>Over three days we…</p>",
+      "_words": "a the it was 1 not route 098 does on rule served 637 an and batch claim clean count counted dashboard days defense detector detectors difference easy entered file fits goes in is later ledger local love match number of one out over post printed refusal refused repository responses shared sibling still successful tell this three through times to up verdict view we what when which whose works you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://sly.so/blog/actually-the-100-microsecond-safety-net-was-the-bug.html",
+      "title": "Actually, the 100 Microsecond Safety Net Was the Bug, and What Rebuilding the Measurement Taught Us About Broadcast Channels",
+      "description": "Twenty threads calling recv() on a broadcast channel burned roughly a quarter of a CPU on an idle machine. The library's own README warned about it. The cause was a…",
+      "date": "2026-12-01",
+      "topics": [
+        "outages",
+        "multi-threading"
+      ],
+      "description_html": "<p>Twenty threads calling <code>recv()</code> on a broadcast channel burned roughly a quarter of a CPU on an idle machine. The library's own README warned about it. The cause was a s…</p>",
+      "_words": "the a was on channel idle it of thread timeout 000 100 about an answering as because benchmark broadcast burned calling cause constant cpu every fix for librarys machine meant nanoseconds next nothing number once own park parked part problem quarter question readme rebuilding recv right roughly second single smaller spintime ten thousand threads times to twenty use used warned which woke",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sly.so/blog/actually-aim-where-the-line-will-be.html",
+      "title": "Actually, Aim Where the Line Will Be — Predictive Diff Estimation in a Streaming Edit Card",
+      "description": "⚠️ Banner : this is an engineering log. The geometry figures are measured against the shipped build of the r coding harness on one machine; the timing figures are a…",
+      "date": "2026-10-10",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<blockquote> <p>⚠️ <strong>Banner</strong>: this is an engineering log. The geometry figures are measured against the shipped build of the <code>r</code> coding harness on one machine; the timing figures are a pr…</p></blockquote>",
+      "_words": "the a are is of and card diff drawn figures has height its one rows this against an anything as at authoritative band banner before benchmark build but by coding decided delivery dr engineering geometry harness here holds it live log machine marked measured mid nothing on own pattern predict property providers provisional r settle shipped stream such th that timing tl to",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

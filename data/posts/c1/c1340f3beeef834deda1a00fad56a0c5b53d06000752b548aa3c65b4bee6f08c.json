@@ -1,0 +1,58 @@
+{
+  "url": "https://www.sunilshenoy.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.sunilshenoy.com/2026/11/26/friendship-and-the-art-of.html",
+      "title": "Friendship and the Art of Letting Go",
+      "description": "Friendships are among the most interesting relationships we experience in life. Unlike family, they are relationships we choose. They develop through shared…",
+      "date": "2026-11-26",
+      "topics": [
+        "friendship",
+        "relationships"
+      ],
+      "description_html": "<p>Friendships are among the most interesting relationships we experience in life. Unlike family, they are relationships we choose. They develop through shared experienc…</p>",
+      "_words": "we of our the they a and are friendships in lives relationships to understanding about among another as beginning belong celebrate change chapters choose develop end evolution experience experiences f family for friendship grow how interesting last life lifetime make most mutual often older or others particular person rarely room shared some talk through unlike while willingness",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.sunilshenoy.com/2026/09/13/confront.html",
+      "title": "Confront",
+      "description": "I recently heard Jerry Seinfeld say something on a podcast with Tim Ferriss , and I have been thinking about it a lot ever since. I started putting it into practice…",
+      "date": "2026-09-13",
+      "topics": [
+        "toxic-behavior",
+        "conflict",
+        "conversations"
+      ],
+      "description_html": "<p>I recently heard <a href=\"https://tim.blog/2020/12/08/jerry-seinfeld/\">Jerry Seinfeld say something on a podcast with Tim Ferriss</a>, and I have been thinking about it a lot ever since. I started putting it into practice re…</p>",
+      "_words": "i it and the a confront feel like of recently so with word about aggressive am approach arguments at been better break changed down ever everything ferriss first for has have heard here human if into its jerry kind life lot makes me more my on one people podcast practice putting raised say seinfeld sharing since something sounds started struggle that think thinking tim to unc voices way you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.sunilshenoy.com/2026/09/13/bonus-fact-if-you-read.html",
+      "title": null,
+      "description": "Bonus fact: if you read the below list then…",
+      "date": "2026-09-13",
+      "topics": [],
+      "description_html": "<blockquote> <p>Bonus fact: if you read the below list then yo…</p></blockquote>",
+      "_words": "are read to you a again also below bonus book do ever exempt fact from good having help if list self that the then things",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

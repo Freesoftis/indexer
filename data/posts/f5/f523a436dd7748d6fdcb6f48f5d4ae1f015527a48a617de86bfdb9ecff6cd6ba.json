@@ -1,0 +1,62 @@
+{
+  "url": "https://quantumproductions.info/rss.xml",
+  "posts": [
+    {
+      "link": "https://quantumproductions.info/articles/2026-08/union-summer-2026-update",
+      "title": "Union: Summer 2026 Update",
+      "description": "Union: Summer 2026 Update A lot has been happening with Union recently, so it is time for another update. As a reminder, Union is a project to build a new style…",
+      "date": "2026-08-05",
+      "topics": [
+        "labor-unions"
+      ],
+      "description_html": " Union: Summer 2026 Update <p>A lot has been happening with Union recently, so it is time for another update. As a reminder, Union is a project to build a new style engin…</p>",
+      "_words": "union as a the in release to update 6 7 and applications for had is it plasma 2026 all another back be been before build can default different engine f first forth happening has image intent its kde lot mentioned new of part project qt recently reminder settings so some spring style styled summer system that time tries unify use was ways we with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://quantumproductions.info/articles/2026-05/union-spring-2026-update",
+      "title": "Union: Spring 2026 Update",
+      "description": "Union: Spring 2026 Update It has been a long time since I wrote anything about Union , the new style engine being developed for KDE. However, that does not mean…",
+      "date": "2026-05-04",
+      "topics": [
+        "labor-unions",
+        "kde"
+      ],
+      "description_html": " Union: Spring 2026 Update <p>It has been a long time since I wrote anything about <a href=\"https://quantumproductions.info/articles/2025-02/moving-kdes-styling-future\">Union</a>, the new style engine being developed for KDE. However, that does not mean nothin…</p>",
+      "_words": "union that the happened of a as css for has in time with 2026 6 7 about alert and anything been being biggest buttons by changes controls developed do does engine fact first format go however i image input it kde last let long mean new not nothing one opposite other over plan plasma quite release several since so some spoiler spring style styling things to update us used we wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://quantumproductions.info/articles/2025-02/moving-kdes-styling-future",
+      "title": "Moving KDE's styling into the future",
+      "description": "Moving KDE's styling into the future Image Four applications, four different ways of styling. Last year during Akademy I gave a talk called Union: The Future of…",
+      "date": "2025-02-10",
+      "topics": [
+        "kde",
+        "customization"
+      ],
+      "description_html": " Moving KDE's styling into the future <p></p> Image <a href=\"https://quantumproductions.info/sites/default/files/2025-01/applications.png\"> </a> Four applications, four different ways of styling. <p>Last year during Akademy I gave a talk called <a href=\"https://www.youtube.com/watch?v=uFVr4fNJoms\">Union: The Future of Styli…</a></p>",
+      "_words": "styling of to four a applications currently future hard i in our talk the this ways akademy all application approaches are being but called changes designers different during especially for gave have image incredibly into it kde kdes lack last leads make moving not only presented problem programming quite skills some that these union we whi who with work year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://shane-one.com/feed/",
+  "posts": [
+    {
+      "link": "https://shane-one.com/2026/02/26/tech-democratization/",
+      "title": "Tech Democratization",
+      "description": "Tech Democratization For decades, “democratizing technology” has been a slogan you could slap on a slide deck and call it a strategy. AI is turning it into something…",
+      "date": "2026-02-26",
+      "topics": [
+        "technology-critique",
+        "ai"
+      ],
+      "_words": "a i it the an and at course is old what year 8 80 about adopt ai because become been call can certificate completed could creator decades deck democratization democratizing equalization for future has image interesting into isnt its keep late look measurable music not on part remarkable represents scale skill slap slide slogan software something strategy tech technology that thats thinking this turning when where you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://shane-one.com/2026/02/26/assumptions/",
+      "title": "Assumptions",
+      "description": "Assumptions My doctor says, “You have to choose — phone or computer? Which do you want to see?” I get asked this every year. My near vision and far vision…",
+      "date": "2026-02-26",
+      "topics": [
+        "eyewear"
+      ],
+      "_words": "and my to vision i a far for get glasses more near prescriptions see you ago apart as asked assumptions been both choose combination complicated computer contact decade decided diverging do doctor every faces further has have imperfect including its kids last lenses need of on or phone reading says so solution someth started the this top try want week which with year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://shane-one.com/2026/02/26/users-are-builders/",
+      "title": "Users are Builders?",
+      "description": "Users are Builders? Hot take: Open source’s wins and its burnout cycles have been driven by one hidden assumption: “Users are builders.” In a project’s infancy, it’s…",
+      "date": "2026-02-26",
+      "topics": [
+        "open-source",
+        "software-engineering"
+      ],
+      "_words": "a the are and builders its team user users accountable adopters alongside also assumption base been burnout but by can carry change changes clinician control core cycles debug doing driven early engineers for group have hidden hospital hot in infancy is it load maintenance managing matures now one open oper or org patch platform project projects reviews risk security sources take they true uptime when wins",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

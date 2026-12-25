@@ -1,0 +1,50 @@
+{
+  "url": "https://www.stephenknightphotography.com/blog-feed.xml",
+  "posts": [
+    {
+      "link": "https://www.stephenknightphotography.com/post/review-lumi-trails-app",
+      "title": "Review: Lumi Trails App",
+      "description": "This is a review and tutorial of the Lumi Flow Trails app from Australian flow arts company…",
+      "date": "2026-12-18",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "This is a review and tutorial of the Lumi Flow Trails app from Australian flow arts company Threewor…",
+      "_words": "a and flow app from is light of the this android artists arts australian based can coast company create different effects footage for free gold ios lumi on painting photographers range review that threeworlds trail trails tutorial useful video",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.stephenknightphotography.com/post/nocturnal-lightroom-presets",
+      "title": "NEW - Nocturnal Lightroom Presets",
+      "description": "Professional quality Lightroom preset pack containing 15 presets specially…",
+      "date": "2026-12-05",
+      "topics": [],
+      "description_html": "Professional quality Lightroom preset pack containing 15 presets specially create…",
+      "_words": "lightroom and for presets 15 are classic containing created designed exposure light long mobile night pack painting photography portrait preset professional quality specially these urban urbex",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.stephenknightphotography.com/post/review-walkback-scanner-and-scan-a-beam",
+      "title": "Review: Walkback Scanner and Scan A Beam",
+      "description": "Review of the updated Walkback Scanner (Backlight Scanner/BLS), and new…",
+      "date": "2026-11-21",
+      "topics": [
+        "scanning"
+      ],
+      "description_html": "Review of the updated Walkback Scanner (Backlight Scanner/BLS), and new Scan…",
+      "_words": "and light painting photography scanner a are backlight beam ben bls designed exposure for from long new night of portraits review scan scanners the these tools updated walkback woods",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    }
+  ]
+}

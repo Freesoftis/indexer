@@ -1,0 +1,59 @@
+{
+  "url": "https://aaugh.com/wordpress/feed/",
+  "posts": [
+    {
+      "link": "https://aaugh.com/wordpress/2026/12/proto-charlie-brown/",
+      "title": "Proto Charlie Brown",
+      "description": "Today’s pre-Peanuts find: This strip from the “Aunt Elsie Magazine” section of The Oakland Tribune , January 29, 1928. The magazine features comic…",
+      "date": "2026-12-19",
+      "topics": [
+        "comics",
+        "peanut-butter"
+      ],
+      "description_html": "<p>Today’s pre-Peanuts find: This strip from the “Aunt Elsie Magazine” section of <em>The Oakland Tribune</em>, January 29, 1928. The magazine features comic str…</p>",
+      "_words": "the by this for frank from lester magazine oakland of peanuts tribune years 14 1742 1928 29 46th about already at aunt awk baby been but comic drawing drawn drew either elsie features find had he his home indeed installement january kids old or particular pre predate section shows some st strip strips suggested that todays tropes was when",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://aaugh.com/wordpress/2026/12/review-tribute-charles-m-schulz/",
+      "title": "Review: Tribute: Charles M. Schulz",
+      "description": "Tribute: Charles M. Schulz is an odd duck of a comic book. It has 22 pages of full-color story, and is promoted as a biography… which it largely is, if one less…",
+      "date": "2026-12-10",
+      "topics": [
+        "comics",
+        "cartoons"
+      ],
+      "description_html": "<p><strong><a href=\"http://aaugh.com/wordpress/wp-content/uploads/2026/04/TributeSchulz.jpg\"></a><a href=\"https://www.amazon.com/dp/1971099007?tag=aaugh-20\">Tribute: Charles M. Schulz</a></strong> is an odd duck of a comic book. It has 22 pages of full-color story, and is promoted as a biography… which it largely is, if one less focus…</p>",
+      "_words": "and is it a emotional first he of pages schulz the 12 22 actual an are as before biography book bother by cartoons charles color comic describing did doesnt duck ever explaining facts focused full get happening has himself his if in largely less like little local m magazines married narrated newspapers odd on one peanuts person promoted schulzs selling sold stance states story than that things to tribute was what which with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://aaugh.com/wordpress/2026/12/a-valentine-for-me-and-calendars-for-you/",
+      "title": "A Valentine for me, and calendars for you",
+      "description": "The postman brought me a copy of the new Super Chubby board book edition of A Charlie Brown Valentine the other day, so either he really has a thing for me, or he…",
+      "date": "2026-12-04",
+      "topics": [
+        "gifts",
+        "shopping"
+      ],
+      "description_html": "<p><a href=\"http://aaugh.com/wordpress/wp-content/uploads/2026/12/A-CB-Valentine-Super-Chubby.jpg\"></a>The postman brought me a copy of the new <a href=\"https://www.amazon.com/Charlie-Brown-Valentine-Peanuts/dp/B0GPNFY8QY/r?tag=aaugh-20\">Super Chubby board book edition of <strong>A Charlie Brown Valentine</strong></a> the other day, so either he really has a thing for me, or he mer…</p>",
+      "_words": "the a of for he me that and christmas in it thing to 202 an anyway are as available been board book brought brown by calendar case charlie charm chubby coming copy day edition either get gift had has have here i is last like likely many means merely my natural new now odd on or other others out page postman prefer really so some someone super taken think up valentine want was with you your youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

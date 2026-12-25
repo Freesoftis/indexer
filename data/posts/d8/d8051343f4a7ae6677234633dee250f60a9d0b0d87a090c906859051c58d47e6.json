@@ -1,0 +1,58 @@
+{
+  "url": "https://www.fitnesssimplified.org/nutrition?format=rss",
+  "posts": [
+    {
+      "link": "https://www.fitnesssimplified.org/nutrition/creatine-amp-brain-health-hype-vs-reality",
+      "title": "Creatine & Brain Health: Hype vs Reality",
+      "description": "It isn’t conjecture to say that creatine is THE supplement. It has been the most well-known, researched, and effective supplement for nearly two decades. Today, this…",
+      "date": "2026-03-06",
+      "topics": [
+        "supplements",
+        "neuroscience"
+      ],
+      "description_html": "<p>It isn’t conjecture to say that creatine is THE supplement.</p><p>It has been the most well-known, researched, and effective supplement for nearly two decades.</p><p></p><p>Today, this tr…</p>",
+      "_words": "the and this benefits brain creatine for is it supplement to a an are article at based be been can cognitive conjecture continues decades discussion effective evidence expect found from had has health here in isnt its known look lot misguided most nearly of online popularity provides real realistically regard researched say sensationalistic spotlight taking that there today trend two well while with you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.fitnesssimplified.org/nutrition/supplements-for-hybrid-athletes",
+      "title": "8 Best Supplements for Hybrid Athletes",
+      "description": "As a hybrid athlete, your nutritional needs are unique. From a supplementation standpoint, the combination of products most beneficial to you are different from a…",
+      "date": "2025-05-16",
+      "topics": [
+        "supplements",
+        "fitness"
+      ],
+      "description_html": "<p>As a hybrid athlete, your nutritional needs are unique.</p><p>From a supplementation standpoint, the combination of products most beneficial to you are different from a sole…</p>",
+      "_words": "to a athlete are as from hybrid is of sole take the this adding also article athletes beneficial combination comprehensive consider different endurance etc general go goal how i individual lay list mad most much needs not nutritional or out over population products routine should specific standpoint strength such supplementation supplements that their them though understand unique we what when will you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.fitnesssimplified.org/nutrition/protein-explained",
+      "title": "Protein Explained",
+      "description": "Protein is colloquially considered the most important of the three primary macronutrients. This is not an unreasonable statement to make, given its importance and…",
+      "date": "2025-04-25",
+      "topics": [
+        "protein"
+      ],
+      "description_html": "<p>Protein is colloquially considered the most important of the three primary macronutrients.</p><p>This is not an unreasonable statement to make, given its importance and the…</p>",
+      "_words": "protein the is that will and intake make this to with 1 a american an article average chronically colloquially considered deal details eats explain fact given great here hope i importance important its macronutrients materially misinformation most not of on optimizing personal primary provide said simple statement surrounding there three under understanding unreasonable what you your",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

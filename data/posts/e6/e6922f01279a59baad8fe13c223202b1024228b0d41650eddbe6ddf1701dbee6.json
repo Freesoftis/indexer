@@ -1,0 +1,48 @@
+{
+  "url": "https://www.weirduniverse.net/blog/rss_2.0",
+  "posts": [
+    {
+      "link": "http://www.weirduniverse.net/blog/comments/gas_mask_hair_do",
+      "title": "Gas Mask Hair-Do",
+      "description": "Pittsburgh…",
+      "date": "2026-12-19",
+      "topics": [
+        "hair-care"
+      ],
+      "description_html": "<br> <br> <p>Pittsburgh Su…</p>",
+      "_words": "1940 21 jan pittsburgh sun telegraph",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "http://www.weirduniverse.net/blog/comments/little_sandy_sleighfoot",
+      "title": "Little Sandy Sleighfoot",
+      "description": null,
+      "date": "2026-12-19",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "http://www.weirduniverse.net/blog/comments/a_liter_of_wine_a_day",
+      "title": "A liter of wine a day",
+      "description": "In the 1950s, the French Ministry of Health launched a campaign urging people to drink alcohol in moderation. Posters appeared in the Paris metro with the advice,…",
+      "date": "2026-12-18",
+      "topics": [
+        "alcohol",
+        "wine"
+      ],
+      "description_html": "In the 1950s, the French Ministry of Health launched a campaign urging people to drink alcohol in moderation. Posters appeared in the Paris metro with the advice, \"Ja…",
+      "_words": "the a in day of alcohol french health liter was 1950s 1967 advice amount and appeared as authorities because below book campaign could de drink dun energy explained figured how is it jamais jour launched leisure limit litre liver maximum medical metabolize metro ministry moderation more never on one par paris people plus posters reac settled than that they to urging vin wine with work",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

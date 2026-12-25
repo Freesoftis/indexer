@@ -1,0 +1,61 @@
+{
+  "url": "https://bringatrailer.com/feed/",
+  "posts": [
+    {
+      "link": "https://bringatrailer.com/listing/1987-subaru-sambar-fire-truck/",
+      "title": "1987 Subaru Sambar Fire Truck 4WD 5-Speed at No Reserve",
+      "description": "This 1987 Subaru Sambar 4WD is a right-hand-drive truck that was used by a fire department in the Japanese town of Uchiko in Ehime Prefecture before being exported…",
+      "date": "2026-12-19",
+      "topics": [
+        "cars",
+        "trucks"
+      ],
+      "description_html": "<p>This 1987 Subaru Sambar 4WD is a right-hand-drive truck that was used by a fire department in the Japanese town of Uchiko in Ehime Prefecture before being exported to…</p>",
+      "_words": "a in the by as drive is system truck with 1987 2025 4wd 544cc and bed before being crawler department down drop ehime emergency equipment exported finished fire five four gear gray hand includes inline interior japanese light lights manual of over pa paired plus powered prefecture red right s sambar selectable seller siren speed states subaru that this to town transmission twin uchiko united used was well wheel work",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://bringatrailer.com/listing/1997-mercedes-benz-sl500-105-2/",
+      "title": "1997 Mercedes-Benz SL500 at No Reserve",
+      "description": "This 1997 Mercedes-Benz SL500 was registered in California, Arizona, and Alabama before it was purchased by the seller in 2022. Subsequent reported work involved…",
+      "date": "2026-12-19",
+      "topics": [
+        "cars",
+        "vehicle-maintenance"
+      ],
+      "description_html": "<p>This 1997 Mercedes-Benz SL500 was registered in California, Arizona, and Alabama before it was purchased by the seller in 2022. Subsequent reported work involved serv…</p>",
+      "_words": "and the in as was 1997 2022 a adjuster alabama arizona battery before beige benz bilstein brake by california camshaft car coils covering dampers eibach finished fitting fuel ignition involved is it leather mercedes metallic more over pads power powered pumps purchased re registered replacing reported rotors seats seller servicing silver sl500 smoke springs steering subsequent this transmission upholstery well windshield work",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://bringatrailer.com/listing/1995-ford-taurus-sho-23-2/",
+      "title": "1995 Ford Taurus SHO 5-Speed",
+      "description": "This 1995 Ford Taurus SHO is a Silver Frost Clearcoat Metallic example that is noted to have remained registered with the original owner in Connecticut until its…",
+      "date": "2026-12-19",
+      "topics": [
+        "cars",
+        "vehicle-maintenance"
+      ],
+      "description_html": "This 1995 Ford Taurus SHO is a Silver Frost Clearcoat Metallic example that is noted to have remained registered with the original owner in Connecticut until its 2016…",
+      "_words": "and a front the is taurus with 11 1995 2001 2016 6 acquisition additional belt bilstein brake by changing clearcoat cloth connecticut current differential discs example ford frost has have in included it its leather limited metallic mocha modified noted original owner ownership pump quaife registered remained seats seller sho silver slip sourced spindles struts subframe subsequently that this timing to trimmed under until was water work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

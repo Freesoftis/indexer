@@ -1,0 +1,56 @@
+{
+  "url": "https://linkarzu.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://linkarzu.com/posts/keyboards/laptop-spacebar/",
+      "title": "Why Laptop Space Bars Are So Wide",
+      "description": "I hate the space bar on laptop keyboards. It's the biggest key on the keyboard, and it pushes command…",
+      "date": "2026-12-17",
+      "topics": [
+        "keyboards",
+        "screen-resolution"
+      ],
+      "description_html": "I hate the space bar on laptop keyboards. It's the biggest key on the keyboard, and it pushes command way…",
+      "_words": "the and bar i keyboards laptop on space to 16 biggest command configs every first frameworks from full goes had hate it its kanata key keyboard maltron no out post pushes quotes sides source split this typewriter used way which with",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://linkarzu.com/posts/news/industrial-revolution-ai/",
+      "title": "AI Is Taking Jobs. This Already Happened Once",
+      "description": "A lot of people say AI is the Industrial Revolution all over again, and I had no idea how that went for the people…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-and-jobs",
+        "ai-business"
+      ],
+      "description_html": "A lot of people say AI is the Industrial Revolution all over again, and I had no idea how that went for the people livin…",
+      "_words": "the and went from i people say that where a about again ai all cards comes down each every for full had has hole how ibm idea industrial is it jobs led living lot money no number numbers of one over post punched quotes rabbit revolution so this to today video weavers what",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://linkarzu.com/posts/news/purpose-of-software/",
+      "title": "I Can Build Anything Now. That's the Problem",
+      "description": "I get about three emails a day from people who built an app and want me to review it, and…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "I get about three emails a day from people who built an app and want me to review it, and e…",
+      "_words": "i and from the an every three a about agent app ask builds built comes day each emails full get has it me myself need number one people post quotes review said things this time to video want what when where who why wrong",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

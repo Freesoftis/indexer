@@ -1,0 +1,50 @@
+{
+  "url": "https://distantarcade.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://distantarcade.co.uk/a-christmas-mod-for-tears-of-the-kingdom/",
+      "title": "A Christmas mod for Tears of the Kingdom!",
+      "description": "I found this Christmas mod for Tears of the Kingdom called…",
+      "date": "2026-12-16",
+      "topics": [
+        "christmas"
+      ],
+      "_words": "the christmas of a around called celebration centered expands festival for found game i kingdom mod moon questline tears this which winter wintry with",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://distantarcade.co.uk/some-ps1-christmas-music-to-get-you-into-the-festive-spirit/",
+      "title": "Some PlayStation Christmas music to get you into the festive spirit",
+      "description": "It’s 1st December so it’s time to get into Christmas mode! The above mix contains tracks from Final Fantasy IX…",
+      "date": "2026-12-01",
+      "topics": [
+        "christmas",
+        "music"
+      ],
+      "_words": "a the final get its mix 1st above and came christmas chrono contains cross december face fantasy for from games got heard hearts hit if ii in into ix just kingdom like mode more nostalgia not of out ready since smacked snowball so some sonic these time to ton tracks unleashed with you youve",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://distantarcade.co.uk/zune-hd-owners-rejoice-now-you-can-play-super-mario-64-on-it/",
+      "title": "Zune HD owners rejoice: now you can play Super Mario 64 on it",
+      "description": "rsheldiii made a port of sm64ex—itself a port of…",
+      "date": "2026-11-29",
+      "topics": [
+        "retro-gaming"
+      ],
+      "_words": "a of port 64 and at controls for full hd it itself made mario mostly plays rsheldiii saves sm64ex sound speed super the touch with zune",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

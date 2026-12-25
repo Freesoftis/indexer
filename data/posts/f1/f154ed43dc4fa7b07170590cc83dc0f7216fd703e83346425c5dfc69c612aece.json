@@ -1,0 +1,52 @@
+{
+  "url": "https://musingsfromatangledmind.com/feed/",
+  "posts": [
+    {
+      "link": "https://musingsfromatangledmind.com/2026/12/03/the-emperors-new-diapers/",
+      "title": "The Emperor’s New Diapers",
+      "description": "I realize that I don’t keep up with the fashion world. Trends come and go, designers get creative, and apparently there are things happening on runways that I’m just…",
+      "date": "2026-12-03",
+      "topics": [
+        "fashion",
+        "cover-art"
+      ],
+      "_words": "i and diaper not that a covers fashion go know little things to when across anymore apparently are avant back but came cloth come cover creative designers diap dont equipped exactly from garde get happening im just keep number on one over prada realize runways see shorts some statement thats the there this those thought trends understand up used waterproof what while with world yes you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://musingsfromatangledmind.com/2026/12/02/trick-question/",
+      "title": "Trick Question",
+      "description": "WordPress wants to know, “If you could change one thing in your country, what would it be?” Whew. Okay. * waves vaguely at literally everything * Where do we even…",
+      "date": "2026-12-02",
+      "topics": [],
+      "_words": "one to a and at like of the thing this we where you able about afford are be beach begin being change could country do even everything fake feels grain groceries here how hustl if in it just know literally little needing nice noble okay ones people pick picking poetic problem questions rent sand saying serious side single start supposed those vaguely wants waves what whew with without wordpress would your youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://musingsfromatangledmind.com/2026/12/01/dealers-choice/",
+      "title": "Dealer’s Choice",
+      "description": "Mountain or beach? Yes, please. Honestly, at this point, show me a beach, a mountain, a lake, a swamp—whatever. Just point me away from my house and hand me a bag.…",
+      "date": "2026-12-02",
+      "topics": [
+        "beaches"
+      ],
+      "_words": "a and beach me nothing the to at doing go i just mountain my point sit about absolutely account away backyard bag bank bear do dont even fancy from hand has honestly house how however ideas in interesting its keep lake like look maybe more mountains need o on or other out past please resort show somewhere swamp things this wandering want we weeds whatever with yes",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

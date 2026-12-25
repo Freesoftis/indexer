@@ -1,0 +1,61 @@
+{
+  "url": "https://mohundro.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://mohundro.com/fragments/2026-12-02/",
+      "title": "Fragment: Wednesday - December 2, 2026",
+      "description": "I’ve learned a ton of things over the 6 or so months… I went down a rabbit hole learning about tmux (and zellij) while I was working to orchestrate various claude…",
+      "date": "2026-12-02",
+      "topics": [
+        "tmux",
+        "terminal-multiplexers"
+      ],
+      "description_html": "<p>I’ve learned a ton of things over the 6 or so months… I went down a rabbit hole learning about tmux (and zellij) while I was working to orchestrate various claude ses…</p>",
+      "_words": "i a like about as claude mine my though tmux to was worktree 6 alaskan an and before better built called came cool crazy down even family for git go got gwh helper herdr hole im in is it ive learned learning many month months now of on options or orca orchestrate other others out over own rabbit really rex sessions so terminal the things ton tool used using various went while working zellij",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mohundro.com/blog/2026-07-02-using-zed/",
+      "title": "Using Zed",
+      "description": "I’ve started using Zed more lately… the Vim key bindings support works great (I can’t code without that), the speed is better than VSCode, and it is quite…",
+      "date": "2026-07-02",
+      "topics": [
+        "zed-editor",
+        "vim"
+      ],
+      "description_html": "<p>I’ve started using Zed more lately… the Vim key bindings support works great (I can’t code without that), the speed is better than VSCode, and it is quite customizabl…</p>",
+      "_words": "the i a had in is it of that this was with zed and article better bindings box but cant code configuration customizable customization discovered displaying e errors few for g given gives good great handful id issue ive json key lately missing more mostly out past problems project projects quite seen settings speed started support than though tries trouble using view vim vscode what without works",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mohundro.com/fragments/2026-06-08/",
+      "title": "Fragment: Monday - June 8, 2026",
+      "description": "So, last year, I created my first Obsidian plugin… see https://github.com/drmohundro/obsidian-igdb-game-search-plugin/ . I submitted a pull request in January. Then…",
+      "date": "2026-06-08",
+      "topics": [
+        "obsidian",
+        "plugins"
+      ],
+      "description_html": "<p>So, last year, I created my first Obsidian plugin… see <a href=\"https://github.com/drmohundro/obsidian-igdb-game-search-plugin/\">https://github.com/drmohundro/obsidian-igdb-game-search-plugin/</a>. I submitted a pull request in January. Then in…</p>",
+      "_words": "i my plugin a and obsidian created in it me submitted their to anymore as been before big building can com community creating deal dont drmohundro else exact first for game getting github got had have help https idea igdb isnt ive january last local may myself new on own pull request same sat search see so someone still submission support the then though tool use with year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

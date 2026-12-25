@@ -1,0 +1,59 @@
+{
+  "url": "https://boston.conman.org/index.atom",
+  "posts": [
+    {
+      "link": "https://boston.conman.org/2026/12/17.1",
+      "title": "Three years of sky",
+      "description": "Norman Revere filmed the night sky for three years and the resulting video is a sight to behold (pun intended). He was able to slice and dice the footage to show the…",
+      "date": "2026-12-19",
+      "topics": [
+        "videos",
+        "astronomy"
+      ],
+      "description_html": "<p>Norman Revere filmed the night sky for three years and <a href=\"https://www.youtube.com/watch?v=0I7C8mhPLvQ\">the resulting video</a> is a sight to behold (pun intended). He was able to slice and dice the footage to show the…</p>",
+      "_words": "the to a and of show sky moving night or progression three video view years able as behold dice different earths entire filmed fixed fixing footage for he holding image intended into is it norman over planet planets points pun resulting revere roatation se showing sight single slice star stargate stars then trippy turns was with",
+      "_counts": {
+        "0": 14,
+        "1": 7,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://boston.conman.org/2026/12/16.1",
+      "title": "I found an interesting bug on Mac OS-X",
+      "description": "On Sunday, during the regular D&D game with friends (conducted via Zoom since we're now spread out across the country) I hit a rather obscure bug on my Mac…",
+      "date": "2026-12-19",
+      "topics": [
+        "cpus"
+      ],
+      "description_html": "<p>On Sunday, during the regular D&amp;D game with friends (conducted via Zoom since we're now spread out across the country) I hit a rather obscure bug on my Mac laptop—whe…</p>",
+      "_words": "the to and d every friends goes my on rather were 0 60 a about across at battery bug colorful computer computers conducted conspriacy contr core country cpu during for four from game hit i in industrys into its keep kernel language laptop least mac me new now obscure or out paying physical plugged regular since some spread subjected sunday then three thus us utilization via virtual wall when while with years zoom",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://boston.conman.org/2026/12/14.1",
+      "title": "A bug report with LLM assistance",
+      "description": "I received an email about two small bugs in SPCDNS , my DNS encoder/decoder library: From 국호연 < XXXXX XXXXX XXXXX XXXXX X > To sean@conman.org Subject SPCDNS:…",
+      "date": "2026-12-14",
+      "topics": [
+        "dns"
+      ],
+      "description_html": "<p>I received an email about two small bugs in <a href=\"https://github.com/spc476/SPCDNS\">SPCDNS</a>, my DNS encoder/decoder library:</p> <blockquote> From 국호연 &lt;XXXXX­XXXXX­XXXXX­XXXXX­X&gt; To sean@conman.org Subject SPCDNS: out-of-bou…</blockquote>",
+      "_words": "a xxxxx dns spcdns an decode i in my on read 0100 04 1 14 2026 3 38 43 abort about application assertions bounds buffer bugs built bytes can conman cvss date dec decoder domain email encoder estimate few found from have if input is it library low make malicious mon not of opt or org out past reads receive received response rr sean severity small subject that the to truncated two uses was with write x 국호연",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

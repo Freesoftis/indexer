@@ -1,0 +1,62 @@
+{
+  "url": "https://fzakaria.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://fzakaria.com/2026/12/17/deterministic-preemption-in-rewind",
+      "title": "Deterministic preemption in Rewind",
+      "description": "A deterministic VM is only as useful as the workloads it can reliably run correctly, to completion and crucially deterministically. One of the original limitations…",
+      "date": "2026-12-18",
+      "topics": [
+        "multi-threading",
+        "virtualization",
+        "determinism"
+      ],
+      "description_html": "<p>A deterministic VM is only as useful as the workloads it can reliably run correctly, to completion and crucially deterministically.</p> <p>One of the original limitations of…</p>",
+      "_words": "the as it of that a calls could meant only system threads vm workloads 1 2 and any between can collector completion control correctly crucially decent deterministic deterministically entire explicitly garbage go guest is limitations making not number one original preempt reliably rewind run sized spinning stall such switch there this thread to useful was were when which without would yielded",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system",
+      "title": "A purely functional version control system",
+      "description": "Let’s try something different this time. I remember reading @djb describe a system called redo : an alternative to Makefiles. It offered no source, but described the…",
+      "date": "2026-12-15",
+      "topics": [
+        "version-control",
+        "build-systems"
+      ],
+      "description_html": "<p>Let’s try something different this time.</p> <p>I remember reading <a href=\"https://cr.yp.to/\">@djb</a> describe a system called <a href=\"https://cr.yp.to/redo.html\">redo</a>: an alternative to Makefiles. It offered no source, but described the p…</p>",
+      "_words": "and it the but to been i own a ai aimed alternative an apenwarr called cant cast comment conversation describe described different discussing djb enough experience extent generated had have help his ideas implemented inspiration lets lure makefiles my no o of offered on pages people projects properties provide publishing reading redo remember something source system that this time took try user version was were what whether",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations",
+      "title": "Poor man’s dynamic derivations",
+      "description": "Traditional Nix is all about derivations: pure functions from inputs to outputs. We refer to such systems as Applicative build systems, following the Build Systems à…",
+      "date": "2026-12-12",
+      "topics": [
+        "nix",
+        "programming"
+      ],
+      "description_html": "<p>Traditional Nix is all about derivations: pure functions from inputs to outputs. We refer to such systems as Applicative build systems, following the <a href=\"https://www.microsoft.com/en-us/research/wp-content/uploads/2018/03/build-systems.pdf\">Build Systems à…</a></p>",
+      "_words": "the build of a graph systems to you can depend derivations if on results structure we what 1 about all applicative as be builds but cannot carte compose determined dynamically ex following from functions have inputs is la monadic need new nix outputs paper program pure refer running such system traditional want where",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "17": 1
+      }
+    }
+  ]
+}

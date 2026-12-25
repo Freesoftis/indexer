@@ -1,0 +1,61 @@
+{
+  "url": "https://asymco.com/feed/",
+  "posts": [
+    {
+      "link": "https://asymco.com/2026/12/18/the-perpetual-company-a-century-or-it-doesnt-count/",
+      "title": "The perpetual company: a century or it doesn’t count",
+      "description": "From Horace Dediu’s conversation with Bernard Leong on the Analyse podcast , November 23, 2026. Q: What makes a company last? A business has to last a century to…",
+      "date": "2026-12-18",
+      "topics": [
+        "companies",
+        "longevity"
+      ],
+      "description_html": " <p><em>From Horace Dediu’s conversation with Bernard Leong on the <a href=\"https://www.analysepodcast.com/the-last-consumer-company-apple-ternus-and-the-ai-shakeout-with-horace-dediu/\">Analyse podcast</a>, November 23, 2026.</em></p> <a href=\"https://asymco.com/wp-content/uploads/2026/02/Apple@50.png\"></a> <p><strong>Q: What makes a company last?</strong></p> <p>A business has to last a century to matte…</p>",
+      "_words": "a and companies is the to years 20 about has last what 1950 2026 23 50 500 70 85 among analyse apple are around as bernard business century company conversation dedius electric expectancy fami five ford from general get horace hundred ibm impact it lasts leong life made makes matter not november of often on one or p perhaps podcast private q real remain s six stood that them western with year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://asymco.com/2026/12/18/the-mark-i-eyeball/",
+      "title": "The Mark I Eyeball",
+      "description": "How to fool Newton Historically, in semiconductors, a boom occurs when demand surges, prompting a round of investment in new plants. But by the time those plants…",
+      "date": "2026-12-18",
+      "topics": [
+        "supply-and-demand",
+        "stock-market",
+        "nvidia"
+      ],
+      "description_html": " <p>How to fool Newton</p> <p>Historically, in semiconductors, a boom occurs when demand surges, prompting a round of investment in new plants. But by the time those plants come…</p>",
+      "_words": "the of a is price share and demand in plants this to 7 76 adjacent ai at below boom businesses but by come dissimilar e enough fall fool from graph graphs hardware historically history how increased investment isnt lik look micron microns new newton not now nvidia occurs online other p prices production prompting related round semiconductors strong surges sustain these those time trading when",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://asymco.com/2026/12/17/asymco-office-hours-2026-in-review-recording-transcript/",
+      "title": "2026 in Review – Asymco Office Hours – Recording, Slides & Transcript, December 17, 2026",
+      "description": "Recording and transcript of Asymco Office Hours on December 17, 2026 , reviewing 2026 and the year ahead . Horace reviews the year and previews the December quarter…",
+      "date": "2026-12-18",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": " <p><em>Recording and transcript of <strong>Asymco Office Hours</strong> on <strong>December 17, 2026</strong>, reviewing <a href=\"https://asymco.com/2026/12/14/asymco-office-hours-december-17/\">2026 and the year ahead</a>.</em></p> <p><em>Horace reviews the year and previews the December quarter sli…</em></p>",
+      "_words": "the and december year 2026 on quarter slide up 17 19 345 60 a about accelerating after ahead alongside an analyst article as asymco below buy by deceleration drawdowns edited eps faster growth guidance heat horace hours inside into is map mean of office presentation previews read recording revenue reviewing reviews sales see slides stock target targets than three to transcript with",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

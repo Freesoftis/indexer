@@ -1,0 +1,59 @@
+{
+  "url": "https://thinklinks.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://thinklinks.wordpress.com/2026/11/17/trip-report-iswc-2026/",
+      "title": "Trip Report: ISWC 2026",
+      "description": "I was happy to be at the the 25th International Semantic Web Conference ( ISWC 2026 ) a couple of weeks ago. After 25 years, this community still has much to…",
+      "date": "2026-11-17",
+      "topics": [
+        "conferences",
+        "community"
+      ],
+      "description_html": " <p>I was happy to be at the the 25th International Semantic Web Conference (<a href=\"https://iswc2026.semanticweb.org\">ISWC 2026</a>) a couple of weeks ago. After 25 years, this community still has much to research,…</p>",
+      "_words": "and in iswc the was 25 to 2026 a at community first from i of years 2011 2013 25th 605 after ago are attendees be bonn by claudia conference couple create damato discuss espress excellent fun happy has here honour international kudos led much my organising passionate report research semantic still sydney tamma team this thoughts time trip valentina web weeks welcoming",
+      "_counts": {
+        "0": 4,
+        "5": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://thinklinks.wordpress.com/2026/09/13/trip-report-vldb-2026/",
+      "title": "Trip Report: VLDB 2026",
+      "description": "Just over a week ago, I was at the 52nd International Conference on Very Large Data Bases (VLDB 2026) . The first VLDB was held roughly 50 years ago in Boston – well…",
+      "date": "2026-09-13",
+      "topics": [
+        "conferences",
+        "event-attendance"
+      ],
+      "description_html": " <a href=\"https://thinklinks.wordpress.com/wp-content/uploads/2026/09/img_0979.jpg\"></a> <p>Just over a week ago, I was at the <a href=\"https://vldb.org/2026/\">52nd International Conference on Very Large Data Bases (VLDB 2026)</a>. The first VLDB was held roughly 50 years ago in Boston – well c…</p>",
+      "_words": "the in over to was a ago boston it on there this vldb were years 100 1200 1975 2026 50 52nd and appropriate at attendees back bases celebrated close come community conference data developed felt fi first framingham has hear held homecoming how i international just large learned lessons luminaries neat nice organisers plenary really reflecting roughly session so very week well with year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://thinklinks.wordpress.com/2026/05/20/trip-report-eswc-2026/",
+      "title": "Trip Report: ESWC 2026",
+      "description": "Last week, I was at the 23rd European Semantic Web Conference (ESWC 2026) . This is one of my regular conferences and I’m always happy to see both friends and meet…",
+      "date": "2026-05-20",
+      "topics": [
+        "conferences",
+        "graphs"
+      ],
+      "description_html": " <p>Last week, I was at the <a href=\"https://2026.eswc-conferences.org\">23rd European Semantic Web Conference (ESWC 2026)</a>. This is one of my regular conferences and I’m always happy to see both friends and meet new…</p>",
+      "_words": "and a eswc for is new on the to with 2026 23rd always another applications aro at both can conference conferences data datalog european extraction faces friends go graph happy i im in information intersects joint kgs knowledge language last learning machine meet models my nice of one presentations provides queries regular representation research see semantic session shared sit space technology that their this was web week whats you",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "10": 1
+      }
+    }
+  ]
+}

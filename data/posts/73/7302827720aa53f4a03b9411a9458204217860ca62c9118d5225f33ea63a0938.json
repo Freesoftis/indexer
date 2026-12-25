@@ -1,0 +1,58 @@
+{
+  "url": "https://www.ecosophia.net/feed",
+  "posts": [
+    {
+      "link": "https://ecosophia.net/a-tale-of-two-cities/",
+      "title": "A Tale of Two Cities",
+      "description": "Over the last two years I’ve begun traveling again. For most of a decade I rarely left home for more than few hours, since I’d accepted the responsibility of caring…",
+      "date": "2026-12-16",
+      "topics": [
+        "life-changes",
+        "podcasts"
+      ],
+      "description_html": "<p>Over the last two years I’ve begun traveling again. For most of a decade I rarely left home for more than few hours, since I’d accepted the responsibility of caring f…</p>",
+      "_words": "for my of the a during i ive over since that time to about accepted admittedly again and been begun by caring conclusion decade didnt doing few final fuss getting gigs happy her home hours however hundred id illness im its keep lack last late left more most picking pieces pleased podcasts prolonged publishers rarely reached responsibility say sp speaking than them though traveling tried two unhappy up well wife years",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ecosophia.net/a-vision-the-great-year-of-the-ancients-1/",
+      "title": "A Vision: The Great Year of the Ancients 1",
+      "description": "At this point in our exploration of Yeats’s A Vision , we have reached the last of the major themes that Yeats wove into the final published version of the work. To…",
+      "date": "2026-12-09",
+      "topics": [
+        "history",
+        "ancient-history"
+      ],
+      "description_html": "<p>At this point in our exploration of Yeats’s <i>A Vision</i>, we have reached the last of the major themes that Yeats wove into the final published version of the work. To my…</p>",
+      "_words": "of the cycles to and as at in its most themes this wheels yeatss a audiences book common doubtless exploration familiar final given habits have his history inevitable interests interwoven into is it last least major modern my o other our own point published reached readers reference some that thought unfamiliar unwelcome version vision was we while with within work wove yeats",
+      "_counts": {
+        "0": 7,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ecosophia.net/politics-rebuilding-civil-society-revisited/",
+      "title": "Politics: Rebuilding Civil Society Revisited",
+      "description": "We have finally reached the last post in the ongoing review of my oldest and least accurate set of predictions about the deindustrial future. I wish I could end…",
+      "date": "2026-12-02",
+      "topics": [
+        "global-economy"
+      ],
+      "description_html": "<p>We have finally reached the last post in the ongoing review of my oldest and least accurate set of predictions about the deindustrial future. I wish I could end thing…</p>",
+      "_words": "the a of to and could have i my on post project some still that things were about accurate but convinced dear deindustrial discuss end extent finally future going great heart here high how im impacts in is its last least many millions not note oldest ongoing out people possibly predictions quite reached review set spared talking thats touches turned unfortunately very was we wish worst",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

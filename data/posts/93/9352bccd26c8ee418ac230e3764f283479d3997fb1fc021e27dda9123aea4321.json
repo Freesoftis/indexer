@@ -1,0 +1,60 @@
+{
+  "url": "https://jelloeater.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://jelloeater.me/blog/simplify-sidebar-dark-mode/",
+      "title": "Drowning the Simplify Sidebar in Dark Mode",
+      "description": "Intro The Simplify sidebar is handy, but it has no dark mode. Every time it pops open it slams a white panel in my face, which at night is basically a flashbang.…",
+      "date": "2026-12-17",
+      "topics": [
+        "dark-mode",
+        "ui-components"
+      ],
+      "description_html": " <h2>Intro</h2> <p>The Simplify sidebar is handy, but it has no dark mode. Every time it pops open it slams a white panel in my face, which at night is basically a flashbang. Dark…</p>",
+      "_words": "the it a dark ho is being for i in may out panel time actually and as at basically but com crowd dayjob doesnt either every ex face flashbang g got handy has help holidays https inside intro its jobicy join just lives looking magic mode my never nice night no not open or pops reaches reader really root said shadow sidebar simplify site slams so that them to trying well which white work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://jelloeater.me/blog/git-identity-switching/",
+      "title": "Three Git Identities, One Laptop",
+      "description": "Intro Sooo I’ve got three git identities living on one laptop, FML… Personal GitHub, with my personal email Work GitHub for profession stuffs AND a GiTea box on my…",
+      "date": "2026-12-09",
+      "topics": [
+        "credentials",
+        "git"
+      ],
+      "description_html": " <h2>Intro</h2> <p>Sooo I’ve got three git identities living on one laptop, FML…</p> <ul> <li>Personal GitHub, with my personal email</li> <li>Work GitHub for profession stuffs</li> <li>AND a GiTea box on my LA…</li></ul>",
+      "_words": "a and github on my personal box cli email gitea identities its lan laptop one own the three token user with work chpwd directory does each exports fits fml for ftw git gitconfig gittea got has hook in intro it ive key living name none of picks profession profile profiles reads right so sooo ssh stuffs this values what",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "6": 2,
+        "22": 1
+      }
+    },
+    {
+      "link": "https://jelloeater.me/blog/firefox-plugins/",
+      "title": "🦊+⚡=🦸 Firefox Extensions to Make Browsing Smooooth",
+      "description": "Work it, make it, Harder, Better, Faster, Stronger Firefox is already one of the most privacy-respecting and customizable browsers out there … sort of… another post…",
+      "date": "2026-09-19",
+      "topics": [
+        "firefox",
+        "browsers"
+      ],
+      "description_html": " <p></p> <blockquote> <p>Work it, make it, Harder, Better, Faster, Stronger</p> </blockquote> <p>Firefox is already one of the most privacy-respecting and customizable browsers out there … sort of… another post f…</p>",
+      "_words": "it a and i of another is out post so this ai already at back because better browsers bunch customizable day do dump faster firefox for found fuck gemini go gonna harder help honestly hope human im just like link links make most neat one other people powered privacy really respecting see shit slop smarter some sort stronger stuff superpowers that the there throwing to tried what will with work would wrote yea yeaa ymmv",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

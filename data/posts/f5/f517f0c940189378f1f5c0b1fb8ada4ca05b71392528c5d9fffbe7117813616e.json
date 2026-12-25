@@ -1,0 +1,58 @@
+{
+  "url": "https://neil-vass.com/feed/",
+  "posts": [
+    {
+      "link": "https://neil-vass.com/little-language-model-the-eliza-effect/?utm_source=rss&utm_medium=rss&utm_campaign=little-language-model-the-eliza-effect",
+      "title": "Little Language Model: The ELIZA effect",
+      "description": "I’m setting up a replica Commodore 64 to try doing this year’s Advent of Code on it, and I have a lot to learn. First challenge: if I have code or puzzle inputs I…",
+      "date": "2026-11-29",
+      "topics": [],
+      "description_html": " <p>I’m setting up a replica Commodore 64 to <a href=\"https://neil-vass.com/advent-of-commodore-64/\">try doing this year’s Advent of Code</a> on it, and I have a lot to learn. First challenge: if I have code or puzzle inputs I wan…</p>",
+      "_words": "to a i and this code do have in it of the 1960s 64 advent all artificial at but c64 challenge chatbot classic commodore doing eliza emulate familiar first for guide has helpful how if im including inputs intelligence laboratory learn links lot mits now on onto or programs psychiatrist put puzzle remember replica retrogame setting some start style that thats tries try type up us very want was written years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://neil-vass.com/advent-of-commodore-64/?utm_source=rss&utm_medium=rss&utm_campaign=advent-of-commodore-64",
+      "title": "Advent of Commodore 64",
+      "description": "I’m such a fan of Advent of Code : daily coding puzzles every December. Last year I wrote about using it to learn TypeScript and Go , and reflected: Using Advent of…",
+      "date": "2026-11-18",
+      "topics": [
+        "retro-computing",
+        "computer-memories"
+      ],
+      "description_html": " <p>I’m such a fan of <a href=\"https://adventofcode.com/\">Advent of Code</a>: daily coding puzzles every December. Last year I wrote about <a href=\"https://neil-vass.com/learning-go-with-advent-of-code/\">using it to learn TypeScript and Go</a>, and reflected:</p> <blockquote> <p><em>Using Advent of Cod…</em></p></blockquote>",
+      "_words": "of to a and me more advent code go ill im learn look these using year 2025 64 about ambitious at be bought but coding commodore computer daily december every fan fun having honest i ideas introduced is it ive just last lots makes maybe next november overcomplicate programming puzzles reflected replica some something such tempted that the things try typescript unusual wrote",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://neil-vass.com/deliver-sessions-into-the-unknown/?utm_source=rss&utm_medium=rss&utm_campaign=deliver-sessions-into-the-unknown",
+      "title": "Deliver Sessions: Into the unknown!",
+      "description": "Deliver Sessions meetup visited the Express Building in Ancoats in November 2026. Transform hosted the evening, which featured a talk and a workshop on the theme of…",
+      "date": "2026-11-15",
+      "topics": [
+        "teams",
+        "software-engineering"
+      ],
+      "description_html": " <p><a href=\"http://deliver-sessions.eventbrite.com/\">Deliver Sessions meetup</a> visited the <a href=\"https://www.manchestersfinest.com/articles/building-secrets-the-express-building/\">Express Building</a> in Ancoats in November 2026. <a href=\"https://www.transformuk.com/\">Transform</a> hosted the evening, which featured a talk and a workshop on the theme of h…</p>",
+      "_words": "in uncertainty a our software the at can how talk this which 2026 ancoats and any behaves build building but comes complex complexity cost d deliver effort evening explores express featured helping hosted increasing industry lead less meetup more navigating november of on other progress sessions shapes systems teams than theme through time to transform visited we with workshop",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

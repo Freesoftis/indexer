@@ -1,0 +1,58 @@
+{
+  "url": "https://balusc.omnifaces.org/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://balusc.omnifaces.org/2026/11/effective-claudemd.html",
+      "title": "Effective CLAUDE.md",
+      "description": "Rules from a year of Claude Code Since November 2025 I have been working daily with Claude Code. At home on open source projects…",
+      "date": "2026-12-17",
+      "topics": [
+        "claude",
+        "claude-code"
+      ],
+      "description_html": "Rules from a year of Claude Code Since November 2025 I have been working daily with Claude Code. At home on open source projects su…",
+      "_words": "a and claude rule at code from of with 2025 along android around as been bitbucket born by daily every figma forgejo games github grew handful have home i it jira md mojarra moment my november omnifaces omnihai omnipersistence on open optimusfaces or projects rules since slack source such the was way where work working year",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://balusc.omnifaces.org/2026/12/jakarta-security-login-with-faces.html",
+      "title": "Jakarta Security login with Faces: password, remember me, magic link and social login",
+      "description": "Login in a Jakarta Faces (formerly known as JSF) application used to mean a j_security_check form backed by a container specific…",
+      "date": "2026-12-14",
+      "topics": [
+        "authentication",
+        "java"
+      ],
+      "description_html": "Login in a Jakarta Faces (formerly known as JSF) application used to mean a j_security_check form backed by a container specific rea…",
+      "_words": "the a application as it security by formerly in jakarta known realm server that was 375 and backed biggest cdi check configured container did differently ee every faces form into itself j java jsf jsr login mean moving outside plain problem solves specific to used",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://balusc.omnifaces.org/2026/10/faces-41-tutorial-with-maven-wildfly.html",
+      "title": "Faces 4.1 tutorial with Maven, WildFly and H2",
+      "description": "This tutorial builds a small Jakarta Faces 4.1 web application from scratch with Maven, WildFly and H2. It starts with a \"Hello…",
+      "date": "2026-12-14",
+      "topics": [
+        "hugging-face"
+      ],
+      "description_html": "This tutorial builds a small Jakarta Faces 4.1 web application from scratch with Maven, WildFly and H2. It starts with a \"Hello World…",
+      "_words": "a and with an form in it to tutorial will 1 4 agent ai any application as builds claude code coding command create database do does editor ends every faces file from h2 hello ide is jakarta java lists maven messages need not or run saves scratch small so starts step such table text the them this uses web which wildfly world",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

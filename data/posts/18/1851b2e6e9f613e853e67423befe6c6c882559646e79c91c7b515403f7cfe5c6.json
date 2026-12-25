@@ -1,0 +1,50 @@
+{
+  "url": "https://www.gyford.com/phil/feeds/links/rss/",
+  "posts": [
+    {
+      "link": "https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030",
+      "title": "API keys will require Pro from 1st December - Announcements - Last.fm Support Community",
+      "description": "Last.fm has started requiring a…",
+      "date": "2026-12-17",
+      "topics": [
+        "api-keys",
+        "music"
+      ],
+      "description_html": "<p>Last.fm has started requiring a p…</p>",
+      "_words": "a access account all api except fm for has last paid permalink requiring scrobbling started tracks",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://mnkys.fun/",
+      "title": "MNKYS by BEN BROWN",
+      "description": "\"I'll just quickly try this new…",
+      "date": "2026-12-16",
+      "topics": [
+        "playlists"
+      ],
+      "description_html": "<p>\"I'll just quickly try this new ga…</p>",
+      "_words": "of before bens done game get i ill just lots new no oh permalink quickly things this try useful",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://oldermaps.com/#london/1945-1973/swipe/gray/51.51892,-0.09354,15.65z/p50",
+      "title": "London 1945 | 1973 — Older Maps",
+      "description": "Absorbing. Compare maps and aerial photos of cities from…",
+      "date": "2026-12-09",
+      "topics": [
+        "demolition"
+      ],
+      "description_html": "<p>Absorbing. Compare maps and aerial photos of cities from diff…</p>",
+      "_words": "and the absorbing aerial area barbican bombing by cities compare construction different estate flattened from heres kottke maps of permalink photos then times under via",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

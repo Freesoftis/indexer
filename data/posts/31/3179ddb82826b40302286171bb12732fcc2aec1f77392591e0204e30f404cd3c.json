@@ -1,0 +1,62 @@
+{
+  "url": "https://developer.apple.com/news/rss/news.rss",
+  "posts": [
+    {
+      "link": "https://developer.apple.com/news/?id=35iax50x",
+      "title": "Dive into agentic coding",
+      "description": "Explore what it takes to work effectively with agents. Learn to set intent, prototype your work, tune performance, and scale beyond a single task.…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Explore what it takes to work effectively with agents. Learn to set intent, prototype your work, tune performance, and scale beyond a single task.</p><ul><li><a href=\"https://developer.apple.com/videos/play/tech-talks/111470\">Wh…</a></li></ul>",
+      "_words": "agentic coding episode practice and beyond performance prototype task the to what with work 1 2 3 4 5 a agents changed effectively explore feature has intent intention is it learn plans scale set single takes tune validations your",
+      "_counts": {
+        "0": 5,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+      "title": "Get ready with the latest beta releases",
+      "description": "UPDATE The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available. Get your…",
+      "date": "2026-12-15",
+      "topics": [
+        "ios",
+        "mobile-apps",
+        "xcode"
+      ],
+      "description_html": "<p>UPDATE</p><p>The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available. Get your apps…</p>",
+      "_words": "27 4 and the of about beta latest learn to a advancements advantage apps are as available build by confirming downloads expected feedback get in ios ipados macos make notes now on os ready release releases sdks sending sure take test testing these they tvos update version versions view visionos watchos with work xcode your",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+      "title": "Scale your subscriptions with Group Purchases",
+      "description": "UPDATE Bring your app’s subscription to more people with the new Group Purchases feature. Starting today, subscribers can buy multiple seats of your auto-renewable…",
+      "date": "2026-12-14",
+      "topics": [
+        "app-stores",
+        "subscriptions",
+        "apps"
+      ],
+      "description_html": "<p>UPDATE</p><p>Bring your app’s subscription to more people with the new Group Purchases feature. Starting today, subscribers can buy multiple seats of your auto-renewable sub…</p>",
+      "_words": "a to your group subscription the app apple can invite of with access all and apps at audience auto bring broader business buy collaborators employees expand feature flow gives handles in invitation join lets more multiple new or others peopl people purchase purchaser purchases renewable seats single small so starting subscribers teams then this today together update use way you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

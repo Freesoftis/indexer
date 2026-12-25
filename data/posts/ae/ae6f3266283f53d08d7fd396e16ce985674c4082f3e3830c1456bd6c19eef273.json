@@ -1,0 +1,62 @@
+{
+  "url": "https://jackreichert.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jackreichert.com/2026/11/24/what-are-people-supposed-to-do-now/",
+      "title": "What are people supposed to do now?",
+      "description": "With AI moving into, and dominating, more and more areas the question arises: what do we need people for? If models are solving math problems that have been unsolved…",
+      "date": "2026-11-24",
+      "topics": [
+        "ai",
+        "art"
+      ],
+      "description_html": "<p>With AI moving into, and dominating, more and more areas the question arises: what do we need people for?</p> <p>If models are solving math problems that have been unsolved…</p>",
+      "_words": "the of do if need we why and be can for is more question what 160 age ai an answer any are areas arises art artists at been blink bother deeply documents dominating eye generated have i in into life math mathematicians meaning models moving old on people problems quit reams rooted solving speed that this thought to topic unsolved with within wouldnt writing written years yourself",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://jackreichert.com/2026/11/22/my-orchestrator-harness-the-maestro/",
+      "title": "My Orchestrator Harness, The Maestro",
+      "description": "Software tooling today changes from week to week. The speed that AI is changing things can be disorienting. AI agents can write code quicker than pretty much anyone;…",
+      "date": "2026-11-22",
+      "topics": [
+        "ai",
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Software tooling today changes from week to week. The speed that AI is changing things can be disorienting. AI agents can write code quicker than pretty much anyone;…</p>",
+      "_words": "a can of or agents ai and anyone it quicker speed team than that the to today week 100 all any at be c changes changing code codebase come disorienting does dozen each engineer engineers every feature for frameworks from gain have i is knows languages mastery may much on one over pretty set software syntax take task them things tooling tools up use want will working write you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://jackreichert.com/2026/04/22/dont-let-ai-make-you-lazy/",
+      "title": "Don’t let AI make you lazy",
+      "description": "Originally published on Built-in Software development has changed a lot in the past 5 years, for better and for worse. Even in the past several weeks the software…",
+      "date": "2026-04-22",
+      "topics": [
+        "using-ai",
+        "ai-coding"
+      ],
+      "description_html": "<p><em>Originally published on <a href=\"https://builtin.com/articles/dont-let-ai-tool-make-you-lazy\">Built-in</a></em></p> <p>Software development has changed a lot in the past 5 years, for better and for worse. Even in the past several weeks the software eng…</p>",
+      "_words": "the for in it and as better faster has i on past software to 5 a agents also be been buddies built can changed codebase coding confident constant decide development documentation each engineering even great have head is its know lot many more my new not now one or originally pair pretends published right search several should smart sounds syntax than that tool turned type use weeks who world worse years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://daedeluskite.com/feed/",
+  "posts": [
+    {
+      "link": "https://daedeluskite.com/2026/12/18/cybersecurity-why-vulnerability-is-inevitable/",
+      "title": "Cybersecurity: Why Vulnerability Is Inevitable",
+      "description": "Artificial intelligence does not simply discover previously unidentified vulnerabilities in technological systems; it also expands the range of interactions through…",
+      "date": "2026-12-18",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": " <p>Artificial intelligence does not simply discover previously unidentified vulnerabilities in technological systems; it also expands the range of interactions through w…</p>",
+      "_words": "of and in not the vulnerabilities 2022 a also artificial can commercial components consequence consequences correctly defective destructive discover does emerge even exclusively expands functioning hardware human inadequate intelligence interact interactions is it much negligence new nist or political previously produce range rhetoric simply software surro systemic systems technological that through unforeseen unidentified vulnerability ways which yet",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://daedeluskite.com/2026/12/17/cybersecurity-why-physics-favours-the-hacker/",
+      "title": "Cybersecurity: Why Physics Favours the Hacker",
+      "description": "Physics favours the hacker in much the same way that it favours the person throwing a brick through a window over the person manufacturing, installing and…",
+      "date": "2026-12-17",
+      "topics": [
+        "hacker-culture",
+        "ai"
+      ],
+      "description_html": " <p>Physics favours the hacker in much the same way that it favours the person throwing a brick through a window over the person manufacturing, installing and maintaining…</p>",
+      "_words": "the and of a asymmetry favours it person amplified an artificial between brick by civilisation complexity compounds contemporary costs discover disrupting expense expertise extraordinary glass hacker has in installing intelligence its maintaining manufacturing much operation over physics progressively reducing required same successful sustaining technological that this those through throwing time to underlying way window",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://daedeluskite.com/2026/12/17/philallaxis/",
+      "title": "Philallaxis",
+      "description": "philallaxis /ˌfɪl.əˈlæk.sɪs/ noun The deliberate restructuring of social, political and economic incentives to render selfishness and…",
+      "date": "2026-12-17",
+      "topics": [
+        "consumerism"
+      ],
+      "description_html": " <h3>philallaxis</h3> <p>/ˌfɪl.əˈlæk.sɪs/ <em>noun</em></p> <p>The deliberate restructuring of social, political and economic incentives to render selfishness and gr…</p>",
+      "_words": "and the philallaxis progressively allaxis altruism ancient begins behaviours change compassion cultivate deliberate disadvantageous economic etymology from greed greek incentives loving noun of philos political recognition render restructuring reward rewarding selfishness social societies sɪs that they to transformation usage with əˈlæk ˌfɪl",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

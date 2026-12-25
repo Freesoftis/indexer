@@ -1,0 +1,49 @@
+{
+  "url": "https://alhassy.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://alhassy.com/personal-glossary",
+      "title": "Musa Al-hassy's Personal Glossary",
+      "description": "My glossary of terms, the…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "My glossary of terms, the docu…",
+      "_words": "behind block doc documentation extras glossary library links my of org special terms the",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://alhassy.com/org-special-block-extras-demos",
+      "title": "org-special-block-extras: demos that are tests, rather than docs",
+      "description": "Each :demo block shows its source,…",
+      "date": "2026-12-19",
+      "topics": [
+        "testing",
+        "rendering"
+      ],
+      "description_html": "Each :demo block shows its source,…",
+      "_words": "each its block checks demo export it rendering renders shows snapshotted so source still then",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://alhassy.com/org-special-block-extras-mwe",
+      "title": "org-special-block-extras: a minimal working example",
+      "description": "A tiny Lisp function, a peek at…",
+      "date": "2026-12-19",
+      "topics": [
+        "functions"
+      ],
+      "description_html": "A tiny Lisp function, a peek at…",
+      "_words": "a its of and at computes function graph it lisp loop peek proof tiny values what",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

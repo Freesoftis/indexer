@@ -1,0 +1,51 @@
+{
+  "url": "https://kirkdev.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://kirkdev.blogspot.com/2026/12/on-websites-losing-their-visual.html",
+      "title": null,
+      "description": "On websites…",
+      "date": "2026-12-18",
+      "topics": [
+        "the-web"
+      ],
+      "description_html": "<a href=\"https://ishadeed.com/article/web-personality/\">On websites los…</a>",
+      "_words": "losing on personality their visual websites",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://kirkdev.blogspot.com/2026/12/sidewinder-for-atari-2600-vibe-coding.html",
+      "title": "sidewinder for the atari 2600 - vibe coding at its most retro",
+      "description": "The other week I had Claude code up Sidewinder , an Atari 2600 port of an old COMPUTE!'s Gazette type-in game \"Heat Seeker\" by Jeff Wolverton. You can download the…",
+      "date": "2026-12-15",
+      "topics": [
+        "atari"
+      ],
+      "description_html": " The other week I had Claude code up <a href=\"https://alienbill.com/2600/sidewinder/\">Sidewinder</a>, an Atari 2600 port of an old COMPUTE!'s Gazette type-in game \"Heat Seeker\" by Jeff Wolverton. You can download the bin…",
+      "_words": "and its the to 2600 a an at game i it of sidewinder you alienbill as atari binary but by can claude code com compute crash dive doesnt download fair feels first gazette get ground had having heat hit in into jeff kinetic let more nails old online or other overstay play port pursuer quick relentless s seeker skill survi swerve technique terrific that think tough try type up week welcome will wolverton your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://kirkdev.blogspot.com/2026/12/decisions-decisions.html",
+      "title": "decisions, decisions",
+      "description": "Kind of delightful (but long - almost 500…",
+      "date": "2026-12-08",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "<p>Kind of delightful (but long - almost 500 \"steps\")…</p>",
+      "_words": "a 500 almost basic box but chatbot decisions deep delightful designer dive for have input into just kind long make myriad of steps the to would",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

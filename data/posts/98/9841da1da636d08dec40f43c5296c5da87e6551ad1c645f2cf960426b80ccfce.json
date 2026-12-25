@@ -1,0 +1,54 @@
+{
+  "url": "https://seminar.io/index.xml",
+  "posts": [
+    {
+      "link": "https://seminar.io/now/2026-12-16/",
+      "title": "Now",
+      "description": "Reading “How Life Works: A User’s Guide to the New Biology” by Philip…",
+      "date": "2026-12-16",
+      "topics": [
+        "paris"
+      ],
+      "description_html": "Reading “How Life Works: A User’s Guide to the New Biology” by Philip Ba…",
+      "_words": "2027 a and in to back ball barcelona biology by discovering enjoying europe for guide how kubecon life lille move my new paris philip plans possible preparing reading still the users with works",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://seminar.io/now/2026-11-11/",
+      "title": "Now",
+      "description": "Planning a family trip to Argentina in 2027 with a road trip through Patagonia, continuing with new…",
+      "date": "2026-11-11",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "Planning a family trip to Argentina in 2027 with a road trip through Patagonia, continuing with new…",
+      "_words": "a to with by in tour trip 200 2027 5 500 and argentina around authors babylone be bourget chiang completed continuing cycling day de elevation family fi for gain km la lake m new of patagonia planning reading road sci single starting ted through train ultra",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://seminar.io/posts/goodbye-x-hello-open-web/",
+      "title": "Goodbye X, Hello Open Web",
+      "description": "I’m leaving X (formerly Twitter). I’m not deleting my account, though. I’m keeping it inactive so nobody else can grab my handle, but I won’t be posting there…",
+      "date": "2026-10-03",
+      "topics": [
+        "twitter",
+        "deleting-accounts"
+      ],
+      "description_html": "<p>I’m leaving X (formerly Twitter). I’m not deleting my account, though. I’m keeping it inactive so nobody else can grab my handle, but I won’t be posting there anymore…</p>",
+      "_words": "and i im my the anymore cant has in is it so there account ads also be but can clickbait closed content data deleting dont either else engines everything feed find formerly from gone grab handle inactive its itself keeping leaving logging mind mostly new nobody not now off open owner platform posted posting prioritized purposes read search serving though tweets twitter want web whatever without wont x you",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

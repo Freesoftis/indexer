@@ -1,0 +1,59 @@
+{
+  "url": "https://en.chessbase.com/feed",
+  "posts": [
+    {
+      "link": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup",
+      "title": "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw",
+      "description": "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza…",
+      "_words": "the and in champion 89th aan abdusattorov alireza among anish are arjun aronian been chess chessb compete crowned defending erigaisi field filling finalised firouzja following for giri has have january javokhir joined keymer left levon lineup maghsoodloo masters newly nils nodirbek november of open parham photo pictured places rohde set sindarov so spot steel tata those to tournament two vacated vincent wesley wijk withdrawal world zee",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://en.chessbase.com/post/speed-chess-ch-2026-carlsen-abdusattorov",
+      "title": "Speed Chess Championship: Carlsen knocks out Abdusattorov",
+      "description": "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday.…",
+      "date": "2026-12-19",
+      "topics": [
+        "sports",
+        "chess"
+      ],
+      "description_html": "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday. Carlsen…",
+      "_words": "2 the 1 31 carlsen in a abdusattorov and championship chess to 1+ 101 121 2027 3+ 41 5+ advance at be between both by defeated draw ended february friday held london magnus match michal nodirbek of on photo place quarterfinal score segment segments semifinals speed took total walusza which while will won",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
+      "title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
+      "description": "The 12th edition of the Vugar Gashimov Memorial takes place on 19–21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in…",
+      "date": "2026-12-19",
+      "topics": [
+        "sports",
+        "tournaments"
+      ],
+      "description_html": "The 12th edition of the Vugar Gashimov Memorial takes place on 19–21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in…",
+      "_words": "the in and 21 of will 12th 15 19 a age also amin an are average aydin azerbaijan blitz both chessbase combined compete country december devansh edition erdogmus field gashimov grandmasters hans heads host india indias irans kaan lists mahammad memorial mix muradli niemann old on photo place rapid rating raunak represent sadhwani shusha singh six star suleymanli tabatabaei takes tournament turkish vugar while with yagiz year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

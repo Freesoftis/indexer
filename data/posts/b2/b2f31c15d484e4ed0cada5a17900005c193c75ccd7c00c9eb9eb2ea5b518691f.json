@@ -1,0 +1,61 @@
+{
+  "url": "https://www.cedricbonhomme.org/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://www.cedricbonhomme.org/2026/12/14/posts-on-gemini/",
+      "title": "My posts are now also on Gemini",
+      "description": "Starting today, I will try to publish my articles in two places: here, on this blog, and in my Gemini capsule at gemini://gemspace.cedricbonhomme.org . I first wrote…",
+      "date": "2026-12-14",
+      "topics": [
+        "gemini"
+      ],
+      "description_html": "<p>Starting today, I will try to publish my articles in two places: here, on this blog, and in my Gemini capsule at <a>gemini://gemspace.cedricbonhomme.org</a>.</p> <p>I first wrote a…</p>",
+      "_words": "in a the gemini i and capsule for here it my no you 2021 about articles at back blog but cedricbonhomme changes corner feed first french gemspace have if internet is kept main me mostly nothing of on one or org pages places plain protocol publish quiet read rss scripts short simple sleeping small starting stays text there this through to today tracking try two version was web while will wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.cedricbonhomme.org/2026/12/08/i-am-gna-2015/",
+      "title": "I am now GNA 2015",
+      "description": "It’s official: I am now GCVE Numbering Authority 2015 . In short, I can give a stable, public identifier to a security problem in my own software and publish the…",
+      "date": "2026-12-08",
+      "topics": [
+        "cve",
+        "security",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p></p> <p>It’s official: I am now <strong>GCVE Numbering Authority 2015</strong>. In short, I can give a stable, public identifier to a security problem in my own software and publish the advis…</p>",
+      "_words": "a and i in for gcve my never on own people software the 2015 advisory all am at authority but can channel chat dev developers explanation give had have heard here identifier indieweb interested irc is its libera many mentioned myself normal not now numbering of official problem public publish published report secur security several short simple so stable thats this to vulnerability website were who write written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.cedricbonhomme.org/2026/11/21/say-which-ai-wrote-it/",
+      "title": "Say which AI wrote it",
+      "description": "AI tools now write a growing part of the code that reaches Open Source projects, including mine. I don’t think the interesting question is whether a project should…",
+      "date": "2026-11-21",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p>AI tools now write a growing part of the code that reaches Open Source projects, including mine. I don’t think the interesting question is whether a project should ac…</p>",
+      "_words": "a it the i is that and practice projects so accept accepted ai around be built by choice code commit done dont down each ends fits follow growing https human in including interesting its like mine model naming not now of open openly org part project question reaches say saywhichai sentences should site small source think three to tools trailer ve was where whether with would write written wrote www",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

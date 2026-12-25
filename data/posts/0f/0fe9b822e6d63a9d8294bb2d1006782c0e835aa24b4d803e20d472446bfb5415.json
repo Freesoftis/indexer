@@ -1,0 +1,60 @@
+{
+  "url": "https://eugeneasahara.com/feed/",
+  "posts": [
+    {
+      "link": "https://eugeneasahara.com/2026/12/15/the-coevolution-of-intelligence/",
+      "title": "The Coevolution of Intelligence",
+      "description": ". Exploring Another Path Towards Artificial Superintelligence Key conjecture: An assemblage of AI could become more intelligent without its LLMs becoming smarter,…",
+      "date": "2026-12-15",
+      "topics": [
+        "intelligence",
+        "ai"
+      ],
+      "description_html": " <p>.<em>Exploring Another Path Towards Artificial Superintelligence</em></p> <p><strong>Key conjecture: </strong>An assemblage of AI could become more intelligent without its LLMs becoming smarter, thro…</p>",
+      "_words": "of its the ai and become coevolution components could intellectual intelligent key more through what an another artificial assemblage becoming but conjecture continuous emerge exploration exploring history how intelligence intensity interfaces intrigues isnt just kinds llms low m me might much path retention smarter superintelligence takeaway their towards without",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://eugeneasahara.com/2026/12/08/embedding-a-data-vault-in-a-data-mesh-part-3-enterprise-integration-in-the-llm-era/",
+      "title": "Embedding a Data Vault in a Data Mesh – Part 3: Enterprise Integration in the LLM Era",
+      "description": "Prologue: Four Years Later It’s been over four years since I published Part 1 (Jan 2, 2022) and Part 2 (Sept 2022) of this blog series, Embedding a Data Vault in a…",
+      "date": "2026-12-08",
+      "topics": [
+        "data-platforms"
+      ],
+      "description_html": " <h2>Prologue: Four Years Later</h2> <p>It’s been over four years since I published <a href=\"https://eugeneasahara.com/2022/01/02/data-vault-data-mesh/\">Part 1</a> (Jan 2, 2022) and <a href=\"https://eugeneasahara.com/2022/09/20/in-preview-embedding-a-data-vault-in-a-data-mesh-part-2-of-5-event-storming-to-domain-model/\">Part 2</a> (Sept 2022) of this blog series, <em><a href=\"https://eugeneasahara.com/2022/01/02/data-vault-data-mesh/\">Embedding a Data Vault in a Da…</a></em></p>",
+      "_words": "of the a 2022 data four in part years 2 and i vault 1 3 about arrival at available became been biggest blog change chatgpt course describe domain embedding had happened has hubs intended into is its jan later links llms m mechanical mesh model much november over process prologue publicly published relatively satellites sept series since this those time to transforming two",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "9": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://eugeneasahara.com/2026/12/06/massively-parallel-tiny-brains/",
+      "title": "Massively Parallel Array of Simple Tiny Brains",
+      "description": "The Assemblage of Artificial Intelligence — Part II of the Two-Part Conclusion (Part 1 – An LLM’s Cheat Sheet ) Feature image: Map Rock, Idaho — We visited Map Rock…",
+      "date": "2026-12-06",
+      "topics": [
+        "ai"
+      ],
+      "description_html": " <p><em>The Assemblage of Artificial Intelligence — Part II of the Two-Part Conclusion (Part 1 – <a href=\"https://eugeneasahara.com/2026/12/02/an-llms-cheat-sheet/\">An LLM’s Cheat Sheet</a>)</em></p> <p><br><em><strong>Feature image: Map Rock, Idaho </strong>— We visited Map Rock on…</em></p>",
+      "_words": "of the intelligence part a artificial idaho it map my on rock to 1 2 20 2026 about accumulating ago an ancient and assemblage been before cheat computers conclusion culmination december example feature fitting graphs had humanitys ii image inspiration knowledge llms long moving or place practice preserving products reflect remarkable seems sheet since so two visited we years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

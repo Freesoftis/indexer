@@ -1,0 +1,58 @@
+{
+  "url": "https://davidvkimball.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://davidvkimball.com/posts/no-more-meta",
+      "title": "No More Meta",
+      "description": "Facebook, Messenger, Instagram, WhatsApp, Threads - no more. They are a drain on society, they are a drain on me, and I want nothing to do with Meta. I wrote…",
+      "date": "2026-12-17",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>Facebook, Messenger, Instagram, WhatsApp, Threads - no more.</p> <p>They are a drain on society, they are a drain on me, and I want nothing to do with Meta.</p> <p>I wrote <a href=\"https://davidvkimball.com/posts/repurposing-social-media\">Repurpos…</a></p>",
+      "_words": "a and it i media social are drain of on platforms that they to with ago bad badly but by choosing decade do embody everything facebook gets has highlight humble in instagram is its little me messenger meta metas more my no nothing nowadays opinion or over part post problems promote rep repurposing society stand still the threads use using want whatsapp worst wrong wrote x yes",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://davidvkimball.com/posts/everything-we-know-about-microsofts-metro-design-language",
+      "title": "Everything We Know About Metro, Microsoft's Design Language",
+      "description": "In 2006, I saw and recognized Metro UI for the first time in Microsoft Zune, bought a Zune 8GB device in 2008, and kept following the design as it evolved since…",
+      "date": "2026-11-25",
+      "topics": [
+        "microsoft"
+      ],
+      "description_html": "<p>In 2006, I saw and recognized Metro UI for the first time in Microsoft Zune, bought a Zune 8GB device in 2008, and kept following the design as it evolved since throu…</p>",
+      "_words": "the and a in it i microsoft windows zune 20 2006 2008 2026 8 8gb about art as beyond blog bought can companion concept design device documentary even evolved finally first following for includes industry is kept me metro november of on original phone piece post presentations recognized released rest saw shared since source talks tech that then this through time timeline ui watch whole with you yourself",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://davidvkimball.com/posts/my-astro-themes",
+      "title": "My Astro Themes",
+      "description": "Vault CMS turned Obsidian into the place I write this whole site. Since then I’ve built a handful of Astro themes on the same idea: your vault is the site. The…",
+      "date": "2026-10-30",
+      "topics": [
+        "themes",
+        "obsidian"
+      ],
+      "description_html": "<p><a href=\"https://davidvkimball.com/posts/vault-cms-use-obsidian-to-write-astro-blog-posts\">Vault CMS</a> turned Obsidian into the place I write this whole site. Since then I’ve built a handful of Astro themes on the same idea: <strong>your vault is the site.</strong> The links,…</p>",
+      "_words": "the and astro is obsidian on vault a cms free my one site theme with write you zeku 14 39 app are built callouts day embeds every for handful here i idea if in into ive links m not of once other place purchases rather same show since sites store tags them themes then this three time trial turned up use way web whole works writing wrote youd your",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "7": 2,
+        "18": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://rayhightower.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://rayhightower.com/blog/2026/12/16/ai-for-commercial-real-estate/",
+      "title": "AI for Commercial Real Estate",
+      "description": "For the ROIClear team, AI is a time-saver and force multiplier. Tasks that took months to perform in the past can now be completed in hours. Here are a few examples.…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "For the ROIClear team, AI is a time-saver and force multiplier. Tasks that took months to perform in the past can now be completed in hours. Here are a few examples.…",
+      "_words": "the a and of few for hours in modifications months our ruby time ago ai architecture are be built can com combined completed decades examples force grok here historical internal is javascript jekyll just knowing knowledge many most multiplier now octopress other over past perform rayhightower recent repeated roiclear saver several tasks team th that times to took tools upgrade using was we with years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://rayhightower.com/blog/2026/12/14/the-ten-commandments/",
+      "title": "The Ten Commandments",
+      "description": "The Ten Commandments, from the book of Exodus 20, King James Version. Scroll below the table and you will find an image of an ancient tablet listing the…",
+      "date": "2026-12-14",
+      "topics": [
+        "bible",
+        "christianity"
+      ],
+      "description_html": "The Ten Commandments, from the book of Exodus 20, King James Version. Scroll below the table and you will find an image of an ancient tablet listing the commandments.…",
+      "_words": "the 20 any exodus in is of or shalt that thou an commandments earth image not them 1 2 3 above ancient and before below beneath book bow commandment down find for from gods graven have heaven i james king kjv likeness listing make me no nor other ref scroll serve table tablet ten thee thing thyself to under unto version water will you",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "11": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://rayhightower.com/blog/2026/12/01/advantages-of-asymmetric-investments/",
+      "title": "Advantages of Asymmetric Investments",
+      "description": "One powerful lesson I’ve learned since investing in real estate: The concept of asymmetric investments. Asymmetric investments are opportunities where the downside…",
+      "date": "2026-12-01",
+      "topics": [
+        "investing",
+        "real-estate"
+      ],
+      "description_html": "One powerful lesson I’ve learned since investing in real estate: The concept of asymmetric investments. Asymmetric investments are opportunities where the downside is…",
+      "_words": "the in of is to are asymmetric investing investments powerful 1 a about above and approach arizona as blog concept concepts downside estate few grateful gratitude have huge i idea im immerse ive know learned lesson limited many me minute myself one opportunities people posts potentially real since special summarized taught thanks this tools two upside use video videos where while who you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

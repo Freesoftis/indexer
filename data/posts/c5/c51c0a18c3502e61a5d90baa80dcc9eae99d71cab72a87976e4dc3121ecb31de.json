@@ -1,0 +1,58 @@
+{
+  "url": "https://wastu.net/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://wastu.net/blog/when-default-settings-arent-enough",
+      "title": "When Default Settings Aren't Enough",
+      "description": "A few years ago I wrote Why I Always Use Default Settings for Everything . I stick to that for most things. I use plain VS Code instead of fighting Vim configs…",
+      "date": "2026-12-18",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "<p>A few years ago I wrote <a href=\"https://wastu.net/blog/default-settings\">Why I Always Use Default Settings for Everything</a>. I stick to that for most things. I use plain VS Code instead of fighting Vim configs because…</p>",
+      "_words": "i of a for the because building lot most that to use ago ai already always and apparently apps archived avoided before boilerplate boring code configs default defaults developers done drains dropped ended even everything fast few fighting fun get got halfway happens instead job mostly my myself now old once out parts plain project projects settings stick them things through tired up vim vs why wrote years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://wastu.net/blog/everything-is-an-api",
+      "title": "Everything Has an API If You're Willing to Prompt",
+      "description": "I've been using an app called Boostcamp for at least 3 years to track my workouts. It does a great job at logging sets. But, the problem is that the deep analytics…",
+      "date": "2026-09-09",
+      "topics": [
+        "logging"
+      ],
+      "description_html": "<p>I've been using an app called Boostcamp for at least 3 years to track my workouts. It does a great job at logging sets. But, the problem is that the deep analytics ar…</p>",
+      "_words": "the they to a app at for i my subscription with 3 50 agents ai almost an analytics and are been behind boostcamp but called data decide deep does even every export great happens hold hostage if inside inspired is it ive job least let locked logging logs me paid paywall people problem recently seeing service sets show still stuck that them this track training use using was whatever workouts wouldnt year years you your youre",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://wastu.net/blog/default-settings",
+      "title": "Why I Always Use Default Settings for Everything",
+      "description": "You probably know programmers who used crazy configurations on their machines. They refuse to use a common text editor and use vim instead. Their love of being…",
+      "date": "2023-07-15",
+      "topics": [
+        "programming-history",
+        "programming",
+        "software-engineering"
+      ],
+      "description_html": "<p>You probably know programmers who used crazy configurations on their machines. They refuse to use a common text editor and use vim instead. Their love of being produc…</p>",
+      "_words": "a of their to by into most productive programmer the they use and as average beat being below can categorize category common complicated configurations crazy customized do editor even fit happens hardly i i3 in instead just know long love lua machines not on own probably programmers proven refuse script since speci special speed tasks terms text that them this type used using vim was who workspace wrong you youre",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

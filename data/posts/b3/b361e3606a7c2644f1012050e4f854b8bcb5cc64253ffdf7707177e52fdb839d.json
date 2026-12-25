@@ -1,0 +1,49 @@
+{
+  "url": "https://www.huy.rocks/rss.xml",
+  "posts": [
+    {
+      "link": "https://huy.rocks/everyday/11-21-2026-math-linear-algebra-notes-vector-and-similarity-search-by-hand",
+      "title": "Linear Algebra Notes - Vector and Similarity Search, By Hand",
+      "description": "Reading tip: If you’re already familiar with boring math like Vectors and dot products, feel free to skip ahead. Then if you understand nothing, get back here, sit down, take a deep breath and read…",
+      "date": "2026-11-21",
+      "topics": [],
+      "description_html": "Reading tip: If you’re already familiar with boring math like Vectors and dot products, feel free to skip ahead. Then if you understand nothing, get back here, sit down, take a deep breath and read…",
+      "_words": "and if a ahead already back boring breath deep dot down familiar feel free get here like math nothing products read reading sit skip take then tip to understand vectors with you youre",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://huy.rocks/everyday/05-29-2026-ai-qwen3-6-27b-quantization-benchmark",
+      "title": "Qwen3.6-27B Quantization Benchmark",
+      "description": "This is my attempt to benchmark and compare the quality of some of the well known Qwen3.6 27B quantizations on HuggingFace (unsloth, mradermacher, IQ4_XS from cHunter789 and Ununnilium), from Q8 all…",
+      "date": "2026-05-29",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "This is my attempt to benchmark and compare the quality of some of the well known Qwen3.6 27B quantizations on HuggingFace (unsloth, mradermacher, IQ4_XS from cHunter789 and Ununnilium), from Q8 all…",
+      "_words": "and from of the 27b 6 all attempt benchmark chunter789 compare huggingface iq4 is known mradermacher my on q8 quality quantizations qwen3 some this to unsloth ununnilium well xs",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://huy.rocks/everyday/04-01-2026-tips-claude-code-notifications-on-macos",
+      "title": "Claude Code Notifications on macOS",
+      "description": "When Claude Code needs your attention — whether it’s waiting on a permission request, finished a long task, or just has something to tell you — it’s easy to miss if you’ve switched to another window…",
+      "date": "2026-04-01",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "When Claude Code needs your attention — whether it’s waiting on a permission request, finished a long task, or just has something to tell you — it’s easy to miss if you’ve switched to another window…",
+      "_words": "to a its another attention claude code easy finished has if just long miss needs on or permission request something switched task tell waiting when whether window you your youve",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.jesusamieiro.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.jesusamieiro.com/upgrading-from-php-8-2/",
+      "title": "How to upgrade from PHP 8.2 safely before security support ends",
+      "description": "Official security support for PHP 8.2 from the PHP project ends on 31 December 2026 . Some Linux distributions and hosting providers backport fixes to the versions…",
+      "date": "2026-12-18",
+      "topics": [
+        "php"
+      ],
+      "description_html": " <p>Official security support for PHP 8.2 from the PHP project ends on <strong>31 December 2026</strong>. Some Linux distributions and hosting providers backport fixes to the versions the…</p>",
+      "_words": "to on php the you 2 8 and application for from that 2026 31 a an backport breaking but chec composer count december decisions distributions ends explicitly fixes follow get have hosting how i if is linux longer maintain make move not official process production project provider providers says security ship should so some still support there they this two unless upgrade uses version versions which without your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.jesusamieiro.com/my-workshop-at-wordpress-campus-connect-coruna-2026/",
+      "title": "My workshop at WordPress Campus Connect Coruña 2026",
+      "description": "On November 30, 2026, I took part in the WordPress Campus Connect Coruña 2026 , held at Liceo La Paz, in A Coruña. It was my second Campus Connect at this school…",
+      "date": "2026-12-04",
+      "topics": [
+        "workshops",
+        "conferences"
+      ],
+      "description_html": " <p>On November 30, 2026, I took part in the <a href=\"https://events.wordpress.org/campusconnect/2026/liceo-la-paz-a-coruna/\">WordPress Campus Connect Coruña 2026</a>, held at Liceo La Paz, in A Coruña. It was my second Campus Connect at this school this…</p>",
+      "_words": "in the a at this 2026 and campus connect coruna i it of school second was year 30 after aimed carlos course day do e galician gave held la liceo longarela may microcomputer my networks non november on one part paz propietario published recap se smr students studio systems teu time titled together took traballo training vocational with woocommerce wordpress workshop wp",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.jesusamieiro.com/my-workshop-at-wordpress-campus-connect-pontevedra-2026/",
+      "title": "My workshop at WordPress Campus Connect Pontevedra 2026",
+      "description": "On October 15, 2026, I took part in the WordPress Campus Connect Pontevedra 2026 , held at the Faculty of Communication of the University of Vigo, in Pontevedra.…",
+      "date": "2026-10-15",
+      "topics": [
+        "workshops",
+        "conferences"
+      ],
+      "description_html": " <p>On October 15, 2026, I took part in the <a href=\"https://events.wordpress.org/campusconnect/2026/pontevedra/\">WordPress Campus Connect Pontevedra 2026</a>, held at the Faculty of Communication of the University of Vigo, in Pontevedra. Campu…</p>",
+      "_words": "the in of 2026 a at campus connect held on part pontevedra they to university wordpress 15 aimed also an and attend by communication community coruna create day edition faculty following galicia hands i is learn morning october official online own prelude presence professionals programme single students take talks their this took vigo was where wordcamp workshop",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

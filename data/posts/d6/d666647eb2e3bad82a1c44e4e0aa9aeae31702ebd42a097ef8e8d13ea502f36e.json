@@ -1,0 +1,58 @@
+{
+  "url": "http://www.rabbitfarm.com/cgi-bin/blosxom/index.rss",
+  "posts": [
+    {
+      "link": "http://www.rabbitfarm.com/cgi-bin/blosxom/2026/07/25#prolog_pwc383",
+      "title": null,
+      "description": "The Weekly Challenge 383 (Prolog Solutions) The examples used here are from the weekly challenge problem statement and demonstrate the working solution. Part 1:…",
+      "date": "2026-07-26",
+      "topics": [
+        "formal-logic"
+      ],
+      "description_html": " <h3> <a></a>The Weekly Challenge 383 (Prolog Solutions)</h3> <p>The examples used here are from the weekly challenge problem statement and demonstrate the working solution. </p> <h4> <a></a>Part 1: Simil…</h4>",
+      "_words": "the list similar 1 are a and challenge solution third weekly 2 3 383 be ch contained contains dcg demonstrate examples file find first following from given has help here if in is map of our out p part problem prolog script short single solutions statement strings structure that three to two used utilities will with words working write you",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "http://www.rabbitfarm.com/cgi-bin/blosxom/2026/07/25#pwc383",
+      "title": null,
+      "description": "Similar and Nearest but in No Way Clearest The examples used here are from the weekly challenge problem statement and demonstrate the working solution. Part 1:…",
+      "date": "2026-07-25",
+      "topics": [],
+      "description_html": " <h3><a></a>Similar and Nearest but in No Way Clearest</h3> <p>The examples used here are from the weekly challenge problem statement and demonstrate the working solution. </p> <h4><a></a>Part 1: Simila…</h4>",
+      "_words": "the list are similar 1 in a and code third be but can ch challenge clearest contained contains demonstrate detail different examples explained file find first following from given has help here if later map nearest no of out part pl problem script sections single solution statement strings structure three to two u used way weekly which with words working write you",
+      "_counts": {
+        "0": 11,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://www.rabbitfarm.com/cgi-bin/blosxom/2026/04/12#macppc_9-4_qemu",
+      "title": null,
+      "description": "NetBSD/MacPPC 9.4 Installation on a QEMU emulated PowerPC Macintosh Summary Apple last used PowerPC chips about twenty years ago, then transitioned to Intel based…",
+      "date": "2026-04-13",
+      "topics": [
+        "mac",
+        "hardware-hacking"
+      ],
+      "description_html": "<h1>NetBSD/MacPPC 9.4 Installation on a QEMU emulated PowerPC Macintosh</h1> <h2>Summary</h2> <p>Apple last used PowerPC chips about twenty years ago, then transitioned to Intel based chi…</p>",
+      "_words": "the based powerpc to a be chips could for in on systems they time used years 2020 4 9 about ago all apple are arm as at cheaply continues easily emulated find g good increasingly inexpensively installation intel introduction last less macintosh macppc many market much netbsd obtained of older order pass purchased qemu rare summary then these transitioned twenty until were which with working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

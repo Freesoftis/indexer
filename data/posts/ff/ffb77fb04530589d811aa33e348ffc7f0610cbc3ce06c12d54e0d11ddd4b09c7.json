@@ -1,0 +1,59 @@
+{
+  "url": "https://notes.ghinda.com/feed.atom",
+  "posts": [
+    {
+      "link": "https://notes.ghinda.com/post/claude-code-skill-invoication-with-vs-codex-using",
+      "title": "Claude Code skill invoication with / vs Codex using $",
+      "description": "When I think about commands and triggering skills I have to say I like a lot more the way Claude Code does it in TUI with \"/\" than Codex TUI that uses \"$\" or me…",
+      "date": "2026-08-31",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "<p>When I think about commands and triggering skills I have to say I like a lot more the way Claude Code does it in TUI with \"/\" than Codex TUI that uses \"$\" or me slash…</p>",
+      "_words": "a i be for me than and command commands could in is like lot more of or slash something that the to tui with about as based better biased but chat claude code codex does executed fit gives grew have hint interfaces irc it looks much personal php prefer say skills symbol text think times triggering used uses vibes way were when where which",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "24": 1
+      }
+    },
+    {
+      "link": "https://notes.ghinda.com/post/claude-code-vs-codex-tui",
+      "title": "Claude Code vs Codex TUI",
+      "description": "Have to say I like a lot more this default style from Codex TUI to present the proposed changes. It is brief, it has the right keywords highlighted, it shows me the…",
+      "date": "2026-08-28",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "<p>Have to say I like a lot more this default style from Codex TUI to present the proposed changes. It is brief, it has the right keywords highlighted, it shows me the a…</p>",
+      "_words": "it the claude is this with code codex i of proposed shows style to tui 5 6 a added and approaches architecture brief bullet but changes compare considered default dot english example far from gpt has have high highlighted in injected instruction keywords know like lot makes md me more not on points present right same say simple so sol still task technical text user using wall",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://notes.ghinda.com/post/vhs-small-utility-to-record-a-demo-from-the-terminal",
+      "title": "vhs - small utility to record a demo from the terminal",
+      "description": "I discovered this while I was working on a new gem: agents_homedir when I discovered this: https://github.com/charmbracelet/vhs How come I did not know about it?…",
+      "date": "2026-08-25",
+      "topics": [
+        "recording"
+      ],
+      "description_html": "<p>I discovered this while I was working on a new gem: agents_homedir when I discovered this: <a href=\"https://github.com/charmbracelet/vhs\">https://github.com/charmbracelet/vhs</a></p> <p>How come I did not know about it? This…</p>",
+      "_words": "set i chruby this agents did discovered for gem homedir is opt type 1700 24 2800 32 35ms a about amazing as bundle charmbracelet cli colorful com come demo enter fontsize gif gifs github height here hide homebrew how https it know my new not on output padding recordings require sh share shell simply source typingspeed vhs was what when while width windowbar working zsh",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

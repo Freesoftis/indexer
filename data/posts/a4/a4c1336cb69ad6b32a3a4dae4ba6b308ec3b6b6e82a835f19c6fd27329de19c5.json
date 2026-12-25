@@ -1,0 +1,59 @@
+{
+  "url": "https://therussianreader.com/feed/",
+  "posts": [
+    {
+      "link": "https://therussianreader.com/2026/12/17/hard-knocks-simple-music/",
+      "title": "A School of Hard Knocks (and Simple Music)",
+      "description": "It was meant to be, today. My fellow August 10ther Giya Kancheli supplies a gorgeously melancholic soundtrack to two rough tales from the mysterious online magazine…",
+      "date": "2026-12-18",
+      "topics": [
+        "russia",
+        "music"
+      ],
+      "description_html": "It was meant to be, today. My fellow August 10ther Giya Kancheli supplies a gorgeously melancholic soundtrack to two rough tales from the mysterious online magazine R…",
+      "_words": "to and the we less online read russia us was 10ther a about actually ago appeared august be before but clicked closest country fellow finish forgotten from giya gorgeously had heard i in it kancheli listened lived longer magazine meant melancholic my mysterious newspapers no of often other our points radio reference rough some soundtrack supplies tabs tales ten that through today translating two were what which without years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://therussianreader.com/2026/12/16/2899/",
+      "title": "Galym Ageleuov: The Zhanaozen Massacre, Fifteen Years After",
+      "description": "Simon Pirani: \"Today, 16 December, is the fifteenth anniversary of the massacre of striking oil workers and their supporters in Zhanaozen, western Kazakhstan. Police…",
+      "date": "2026-12-16",
+      "topics": [
+        "soviet-union"
+      ],
+      "description_html": "Simon Pirani: \"Today, 16 December, is the fifteenth anniversary of the massacre of striking oil workers and their supporters in Zhanaozen, western Kazakhstan. Police…",
+      "_words": "the in and 16 a an of oil on soviet to workers 1991 64 action admitted anniversary authorities biggest brought but by clampdown collapsed crowd deaths december eight end fifteenth fire forces industrial is kazakhstan killings la many massacre month more opened pirani police post security simon since space square strike striking supporters their there today town union vicious were western wounded zhanaozen",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://therussianreader.com/2026/12/15/2898/",
+      "title": "Shameless",
+      "description": "\"He represents the ugliest, most selfish, most vindictive parts of our culture and country – elements that reflect poorly on us all, whether we took part or not. We…",
+      "date": "2026-12-15",
+      "topics": [
+        "politicians",
+        "russia-ukraine"
+      ],
+      "description_html": "\"He represents the ugliest, most selfish, most vindictive parts of our culture and country – elements that reflect poorly on us all, whether we took part or not. We e…",
+      "_words": "and of the he most on part putin we a actively afternoon ali all back bringing by community compliments country culture dan diamond edward elected elements enabling him into is killing lackeys lavrov lickspittles mak nations non not now or our parts poorly reflect represents rubio russian selfish shamelessness superfecta t tariq that their tim took trump tuesday twice ugliest us vance vindictive whether wong",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

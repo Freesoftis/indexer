@@ -1,0 +1,59 @@
+{
+  "url": "https://angelwood.xyz/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Journal - November 2026",
+      "description": "Inbetween writing essays about the history of the USSR, relearning how to draw, and finishing up my last contract I've been really busy this month. But next month I…",
+      "date": "2026-11-29",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>Inbetween writing essays about the history of the USSR, relearning how to draw, and finishing up my last contract I've been really busy this month. But next month I w…</p>",
+      "_words": "to the i a been but have language make month of up about adventure and be because better building busy complicated contract december devine draw essays fiction finishing from games ground history how in inbetween interactive interpreter irc is ive last little machine more my needlessly new next on perviously really relearning show similar so something that this tried ussr vain will workshopping would writing z zork",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Journal - October 2026",
+      "description": "Exactly 1 year ago today I decided to start this little monthly journal! I am honestly shocked that I kept up with this and didnt give up midway thought! Thank you…",
+      "date": "2026-10-29",
+      "topics": [
+        "journaling"
+      ],
+      "description_html": "<p>Exactly 1 year ago today I decided to start this little monthly journal! I am honestly shocked that I kept up with this and didnt give up midway thought! Thank you to…</p>",
+      "_words": "i to and in little much my the this time up 1 89 a able ago am application around be bytes calculate decided decompressor didnt do equasion everything exactly faster further give got honestly how interested it journal kept many midway monthly never notchoc odd of only optimize p people realized s shocked silly smaller spare start stuck thank that things thought today ulz updated was way whos with would wrote year you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Journal - September 2026",
+      "description": "Starting university has to be the best choice I have ever made. I get to spend my days learning about the history of WWII, writing essays and doing research about…",
+      "date": "2026-09-29",
+      "topics": [
+        "universities"
+      ],
+      "description_html": "<p>Starting university has to be the best choice I have ever made. I get to spend my days learning about the history of WWII, writing essays and doing research about the…</p>",
+      "_words": "i to and my the about be doing how learning made material of already also am amazing as best but choice close compsci cool days early educational effectively engi essays ever finished friends get happier has have history it its ive keeping many math me met might movements not passions people personal punk research rpg said so something spend starting teach text university who with write writing wwii",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

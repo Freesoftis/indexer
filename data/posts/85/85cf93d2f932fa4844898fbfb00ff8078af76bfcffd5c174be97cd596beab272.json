@@ -1,0 +1,56 @@
+{
+  "url": "https://www.elharo.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.elharo.com/blog/science/2026/12/18/coming-to-grips-with-the-lagrangian/",
+      "title": "Coming to Grips with the Lagrangian",
+      "description": "Somehow I managed to get through three courses in Classical Mechanics at three different universities without ever getting a serious introduction to Lagrangians and…",
+      "date": "2026-12-18",
+      "topics": [
+        "physics",
+        "teaching",
+        "education"
+      ],
+      "description_html": "<p>Somehow I managed to get through three courses in Classical Mechanics at three different universities without ever getting a serious introduction to Lagrangians and H…</p>",
+      "_words": "a and bad i at classical didnt he in lagrangians three to an as book but course courses did different especially ever from get getting graduate had hamiltonians have introduction level liked managed mechanics much one physics picture point professor program relativity rockets see separate serious somehow special teaching textbook that this through undergraduate universities university unusually wheelers without",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.elharo.com/blog/software-development/2026/10/13/how-good-are-coding-agents-now/",
+      "title": "How Good Are Coding Agents Now?",
+      "description": "The last couple of times I tried to use a coding agent in anger to come to grips with a large existing C or C++ codebase for a desktop application, they failed…",
+      "date": "2026-10-13",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>The last couple of times I tried to use a coding agent in anger to come to grips with a large existing C or C++ codebase for a desktop application, they failed misera…</p>",
+      "_words": "a to or the for agent and c c++ code coding desktop failed i in it large too tried use anger app application at base begin codebase come complex couldnt couple data dataset do either enough even existing grips last llm macos miserab miserably most of one other reason reasonable recently simple some something that there they times training vibe was wasnt when with",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://www.elharo.com/blog/personal/2026/09/04/people-were-forgetting/",
+      "title": "People We’re Forgetting",
+      "description": "In 2026 we’ve gotten so used to being able to look up information about individuals via social media, Wikipedia, and other sources that it’s quite jarring when you…",
+      "date": "2026-09-04",
+      "topics": [],
+      "description_html": "<p>In 2026 we’ve gotten so used to being able to look up information about individuals via social media, Wikipedia, and other sources that it’s quite jarring when you di…</p>",
+      "_words": "in people that and are just or the there to 2026 20th a able about arent authors be being better but century discover documented earlier famous far from gotten had half if individuals information it its jarring known lately latter like lived look me media nobel not number of other presidents prize quite scientist sense so social some sources struck super they theyre today up used via well weve when who wikipedia winning would you",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

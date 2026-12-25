@@ -1,0 +1,49 @@
+{
+  "url": "https://techcrunch.com/tag/cybersecurity/feed/",
+  "posts": [
+    {
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "title": "Cybersecurity leaders are not alright",
+      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice,…",
+      "date": "2026-12-19",
+      "topics": [
+        "security"
+      ],
+      "description_html": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alar…",
+      "_words": "and to a ability about against ai alarmed attackers believe cisos come cyberattacks cybercriminal defend driven freaked government has in is massive notice on out some the their uptick worst yet",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "description": "That can…",
+      "date": "2026-12-16",
+      "topics": [
+        "cryptocurrency"
+      ],
+      "description_html": "That can fund…",
+      "_words": "a can fund lot nuclear of that weapons",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "description": "The benefits giant, which has over 100…",
+      "date": "2026-12-15",
+      "topics": [
+        "data-breaches"
+      ],
+      "description_html": "The benefits giant, which has over 100 m…",
+      "_words": "the 100 be benefits company customers financial giant hacked has is latest million over services to which worldwide",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

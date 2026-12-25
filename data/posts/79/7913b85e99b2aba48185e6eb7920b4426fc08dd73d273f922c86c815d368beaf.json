@@ -1,0 +1,56 @@
+{
+  "url": "https://yakirhavin.com/rss/",
+  "posts": [
+    {
+      "link": "https://yakirhavin.com/blog/theres-no-end-in-sight/",
+      "title": "There's No End In Sight",
+      "description": "It seems today, That all you see, Is AI in software, And ads if it’s free But where are those good…",
+      "date": "2026-12-01",
+      "topics": [
+        "ai-and-the-web"
+      ],
+      "description_html": "<p><em>It seems today,<br> That all you see,<br> Is AI in software,<br> And ads if it’s free</em></p> <p><em>But where are those good ol…</em></p>",
+      "_words": "in that all and end it no seems sight theres we ads ai are but cant cry do fashioned free good have if is its laugh lucky make old on positively rely see slop software the things those to today us used websites where which who you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://yakirhavin.com/blog/at-least-write-your-own-readme/",
+      "title": "At Least Write Your Own README",
+      "description": "The tagline on Jeffrey Archer’s debut novel Not a Penny More, Not a Penny Less , reads “Don’t get mean. Get even.” It’s a good phrase. It implies a preference for…",
+      "date": "2026-11-05",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>The tagline on Jeffrey Archer’s debut novel <em>Not a Penny More, Not a Penny Less</em>, reads “Don’t get mean. Get even.”</p> <p>It’s a good phrase.</p> <p>It implies a preference for ruth…</p>",
+      "_words": "a of not the ai am generated get i mean on penny an and archers are article bigger but by course debut dont even files focusing for getting good hand here implies imploring in it its jeffrey just less llm more novel one outrage over own part penning people phrase pragmatism preference problem readme readmes reads remaining ruthless short small so specificall spirit tagline task their this to without write writing",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://yakirhavin.com/blog/apple-please-stop-deleting-my-books/",
+      "title": "Apple, Please Stop Deleting My Books",
+      "description": "On a recent flight from Las Vegas to New York, I was baffled by an iOS storage decision that left me quite bored. When opening the native Books app on my iPhone,…",
+      "date": "2026-10-07",
+      "topics": [
+        "icloud",
+        "books"
+      ],
+      "description_html": "<p></p> <p>On a recent flight from Las Vegas to New York, I was baffled by an iOS storage decision that left me quite bored. When opening the native Books app on my iPhone, wher…</p>",
+      "_words": "to i my on that a an books from icloud the and app baffled being bored by cloud course decision dismay downloaded downloading fi flight flights found good icons in inconsistent indicating ios iphone is jetblue las left little locally m me more most native new next not of one only opening option phone plane present quite reading recent remained spend storage than them they thing those vegas was wasnt were when where wi york",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

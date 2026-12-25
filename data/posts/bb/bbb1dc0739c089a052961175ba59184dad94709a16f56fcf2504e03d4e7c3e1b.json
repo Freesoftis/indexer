@@ -1,0 +1,62 @@
+{
+  "url": "https://www.dougmahugh.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.dougmahugh.com/time-to-bite-the-bullet/",
+      "title": "Time to bite the bullet",
+      "description": "Every time I think that I've written the last post about my knee, my old nemesis staphylococcus aureus returns to center stage, demanding the spotlight yet again. So…",
+      "date": "2026-12-12",
+      "topics": [
+        "injuries",
+        "surgery"
+      ],
+      "description_html": "<p>Every time I think that I've written the last post about my knee, my old nemesis <em>staphylococcus aureus</em> returns to center stage, demanding the spotlight yet again. So…</p>",
+      "_words": "the my i knee last that to about is ive post stage time two weeks 12 2 6 a again another apart as assert aureus bother but by center demanding dr every followed for had hell hope in infection it its long means nemesis of old only painful recovery recurrence returns revision slow so spotlight staphylococcus summary sure surgeries surgery thats think this tl way wont written yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.dougmahugh.com/stanford-encyclopedia-of-philosophy/",
+      "title": "Stanford Encyclopedia of Philosophy",
+      "description": "The world-wide web hasn't lived up to its lofty potential, but I recently stumbled across a website that gives me some hope. Back in the early to mid-90s, when we…",
+      "date": "2026-11-28",
+      "topics": [
+        "the-web",
+        "internet"
+      ],
+      "description_html": "<p>The world-wide web hasn't lived up to its lofty potential, but I recently stumbled across a website that gives me some hope.</p><p>Back in the early to mid-90s, when we were…</p>",
+      "_words": "to the a it of we web wide world 90s accessible across all amazing an and aol as at back become but choice compuserve connecting destined details early everyone few gives going hasnt hope i in internet its just knowledge lived lofty making mankind mci me mid my needed or organize out potential readily recently resource seemed services some stumbled such technical that time unprecedented up via was website were when work",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.dougmahugh.com/blog-re-design-done/",
+      "title": "Blog re-design done",
+      "description": "I've finished making the changes I was planning for the site, so it's no longer under construction . You don't need to know any of the details, and everything should…",
+      "date": "2026-11-22",
+      "topics": [
+        "website-redesign",
+        "blogging"
+      ],
+      "description_html": "<p>I've finished making the changes I was planning for the site, so it's no longer <a href=\"https://www.dougmahugh.com/under-construction/\">under construction</a>.</p><p>You don't need to know any of the details, and everything should wo…</p>",
+      "_words": "the for a ive and as changes details in know of site to was work you 30 about any anyone anything appear are below comment construction css curious different doesnt dont everything exactly few finished had hand here html i if it its just let longer look made making me month more need no past personal planning please same should so t this under web whos with written years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

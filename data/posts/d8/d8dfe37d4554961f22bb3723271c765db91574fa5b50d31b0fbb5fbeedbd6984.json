@@ -1,0 +1,61 @@
+{
+  "url": "https://www.aquarionics.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.aquarionics.com/journal/2026/12/11/causing-discord-to-rust/",
+      "title": "Causing Discord to Rust",
+      "description": "Things that happened this week: An Inciting Incident My deep and abiding resentment for Discord taking up OVER A FUCKING GIGABYTE OF MEMORY hit a new high recently,…",
+      "date": "2026-12-11",
+      "topics": [
+        "rust",
+        "discord"
+      ],
+      "description_html": " <p>Things that happened this week:</p> <h2>An Inciting Incident</h2> <p>My deep and abiding resentment for Discord taking up OVER A FUCKING GIGABYTE OF MEMORY hit a new high recently, a…</p>",
+      "_words": "a and for that to d discord i it me memory of someone where 10 abiding alternative an based caused client cope deep didnt discovered except fucking gigabyte great had happened high hit if in incident inciting into less look minor monday my new on orientation over packets phone problem recently resentment rust serein session so switched taking than the their things this up uses was webrtc week with worked",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.aquarionics.com/journal/2026/10/25/crimson-desert/",
+      "title": "I’m Enjoying Crimson Desert, Ask Me Anything",
+      "description": "Crimson Desert is a computer game. Specifically it’s an open-world action-adventure RPG set in a pseudo-feudal society. Originally designed as an MMO alongside the…",
+      "date": "2026-10-25",
+      "topics": [
+        "gaming",
+        "rpg",
+        "multiplayer-games"
+      ],
+      "description_html": " <p>Crimson Desert is a computer game. Specifically it’s an open-world action-adventure RPG set in a pseudo-feudal society. Originally designed as an MMO alongside the de…</p>",
+      "_words": "a the an game it its as desert in mmo released rpg to was world action adventure alongside also and black buggy computer crimson cycle designed developers development distinctly during existing extremely feudal get hard into is lacking not on online open or originally pivoted player pseudo quite same set single society specifically state story strange that they understand very w when with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.aquarionics.com/journal/2026/05/09/bloomscrolling-agentic-intelligence/",
+      "title": "Bloomscrolling & Agentic Intelligence",
+      "description": "It is a fault, universally acknowledged, that to sit on a vertically scrolling site for a long time will waste your spare time like nothing else. My original “Social…",
+      "date": "2026-05-09",
+      "topics": [
+        "twitter",
+        "social-media"
+      ],
+      "description_html": " <p>It is a fault, universally acknowledged, that to sit on a vertically scrolling site for a long time will waste your spare time like nothing else.</p> <p>My original “Social…</p>",
+      "_words": "to your a sync that as for in it time which would acknowledged advantage and are back bad bluesky client content else fault great groups had infinite is just like long mastodon me media moved my n necessary nothing of on original other read relatively reply scrolling server servers sit site slowly social spare the turn twitter universally upstream usenet vertically was wasnt waste way wheels will you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

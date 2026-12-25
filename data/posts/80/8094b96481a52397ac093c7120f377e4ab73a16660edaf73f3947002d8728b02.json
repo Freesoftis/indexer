@@ -1,0 +1,58 @@
+{
+  "url": "https://savvas.alexandrou.eu/feed.xml",
+  "posts": [
+    {
+      "link": "https://savvas.alexandrou.eu/2026/12/13/auditing-80-agent-instruction-files/",
+      "title": "Auditing 80 AGENTS.md and CLAUDE.md Files",
+      "description": "What I value most about delegating a task to a coding agent is getting time back offline, like going for a run or spending an hour in the garden, instead of standing…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>What I value most about delegating a task to a coding agent is getting time back offline, like going for a run or spending an hour in the garden, instead of standing…</p>",
+      "_words": "a the agent and is of to diff in or run task that about add an at babysitting back because broken coding delegating done each end false for garden getting going greens habit happens hour i instead like look many most natural new offline over passing practice quick reports retrospective rule see skipped spending standing still terminal test then time typecheck up us value watching what when you",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://savvas.alexandrou.eu/2026/12/17/devfest-lodz-2026-stage-hype-vs-corridor-reality/",
+      "title": "DevFest Łódź 2026: Navigating Agent Reliability and Operational Boundaries",
+      "description": "Last Saturday I spent the day at DevFest Łódź 2026 at the Łódź University of Technology . It was a full day of talks on agentic AI and CloudOps, with plenty of…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>Last Saturday I spent the day at <a href=\"https://gdg.community.dev/events/details/google-gdg-lodz-presents-devfest-lodz-2026/\">DevFest Łódź 2026</a> at the <a href=\"https://p.lodz.pl/en\">Łódź University of Technology</a>. It was a full day of talks on agentic AI and CloudOps, with plenty of practic…</p>",
+      "_words": "day the łodz and at of 2026 a ai cloudops devfest engineers in on with about agent agentic banner belong boundaries by corridors dealing dug fatigue framework frontend full gdg generated i into it last operational overload plenty practical pressures projects q review right saturday slop speakers spent stage stall talked talks technology their tickets to university was where why",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://savvas.alexandrou.eu/2026/12/16/replacing-gmail-pop3-without-paying-per-seat/",
+      "title": "Replacing Gmail Web POP3 Without Paying Per Seat",
+      "description": "Starting in January 2027, Gmail is removing “Check mail from other accounts” (POP3 fetching) and Gmailify from the web interface, as documented in Google’s support…",
+      "date": "2026-12-15",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>Starting in January 2027, Gmail is removing “Check mail from other accounts” (POP3 fetching) and Gmailify from the web interface, as documented in Google’s support no…</p>",
+      "_words": "and as for from gmailify in is mail pop3 support that the to 2027 a about account accounts addresses after changes check decision documented drop email external feedback fetching gmail google googles has inbound initially interface january notices on other party planned polling quietly removing ret reversed send sending setup smtp so starting stays still stop supported then third too user vendor web when worked years",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "13": 1
+      }
+    }
+  ]
+}

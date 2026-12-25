@@ -1,0 +1,65 @@
+{
+  "url": "https://medium.com/feed/@lmy",
+  "posts": [
+    {
+      "link": "https://lmy.medium.com/being-too-professional-about-hobby-projects-fb3375d18982?source=rss-7e8adfcc60fb------2",
+      "title": "Being Too Professional About Hobby Projects",
+      "description": "I had never received formal training in software engineering. I majored in nanomaterials in college. I went to grad school in data science. My first research…",
+      "date": "2026-11-02",
+      "topics": [
+        "careers",
+        "hobbies",
+        "developer-bios"
+      ],
+      "description_html": "<p>I had <strong>never</strong> received formal training in software engineering.</p><p>I majored in nanomaterials in college. I went to grad school in data science. My first research assistant…</p>",
+      "_words": "i in my the first software was a engineering had job never school science and as assistant at business career catch classics college computer data de engineer facto few formal full google grad imposter learned majored nanomaterials of or papers played psychology read real received research s social studied syndrome time to training up went were with years yet",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://lmy.medium.com/backpacks-that-carried-me-785f5381c238?source=rss-7e8adfcc60fb------2",
+      "title": "Backpacks that carried me",
+      "description": "The travelers There was this backpack. It was technically my dad’s; I just kept borrowing it. I took it to England while I was 14, to western China later in high…",
+      "date": "2026-10-24",
+      "topics": [
+        "bags"
+      ],
+      "description_html": "<h3>The travelers</h3><p>There was this backpack. It was technically my dad’s; I just kept borrowing it. I took it to England while I was 14, to western China later in high schoo…</p>",
+      "_words": "i to it the was a bag my cover its just 14 and as backpack borrowing brand by carrying china college dads dont doubled duffel during england even father had hide high imagine in india kept later liked me ne neck northern remember rollable rolled school shoulder sleeping so straps swore technically that there this though took travel travelers up versatility western when while",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "4": 4,
+        "5": 3,
+        "8": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://lmy.medium.com/rolling-dice-on-a-60-handheld-08be2780ad64?source=rss-7e8adfcc60fb------2",
+      "title": "Rolling Dice on a $60 handheld",
+      "description": "In the last post, “ Porting Raylib to a $60 GBA clone ”, I described how I convinced Raylib to draw 3D scenes on a budget handheld — the Miyoo Mini Flip (MMF) — that…",
+      "date": "2026-05-25",
+      "topics": [
+        "frame-rate",
+        "ray-tracing",
+        "graphics-programming"
+      ],
+      "description_html": "<p>In the last post, “<a href=\"https://medium.com/p/6a22c268ff15\">Porting Raylib to a $60 GBA clone</a>”, I described how I convinced <a href=\"https://www.raylib.com/\">Raylib</a> to <strong>draw 3D scenes</strong> on a budget handheld — the <a href=\"https://lomiyoo.com/products/miyoo-mini-flip\">Miyoo Mini Flip</a> (MMF) — that ha…</p>",
+      "_words": "the a on that 1 i platform post raylib to was 25 3d 60 a7 about actual an app arm bare budget building clone convinced copy core cortex described draw dual expensive flip fps framebuffer framework gba glreadpixels gpu handheld has how in is it last left memory mini miyoo mmf no of opengl pairing porting raylibs renderer result scenes skips software step this tinygl top trick we whatsoever where with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

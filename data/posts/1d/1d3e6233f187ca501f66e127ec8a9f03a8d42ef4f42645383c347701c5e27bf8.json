@@ -1,0 +1,58 @@
+{
+  "url": "https://leggypeggy.com/feed/",
+  "posts": [
+    {
+      "link": "https://leggypeggy.com/2026/05/12/barbecue-makes-for-a-great-start-in-korea/",
+      "title": "Barbecue makes for a great start in Korea",
+      "description": "The final cooking happens at the table Earlier today Poor John and I landed in Korea for a 12-day tour visiting some popular highlights. I plan to tell you more but…",
+      "date": "2026-05-12",
+      "topics": [
+        "bbq",
+        "food",
+        "restaurants"
+      ],
+      "_words": "a the and i at in korea meat that to tour us 12 all an availability barbecue beer busy but cass certainly cooking day delicious depend dinner dou earlier final for from got great guide happens he highlights how internet island james jeju john keeps landed mainland more no of off on our plan poor popular restaurant sides small so some south specialises start table tell today tried visiting was were what will winner with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://leggypeggy.com/2026/05/07/snacks-take-on-a-new-meaning/",
+      "title": "Snacks take on a new meaning",
+      "description": "From the Malawi News in September 2009 Not sure what prompted me to dive into an enormous treasure trove of ancient travel brochures, tour guides, city and country…",
+      "date": "2026-05-07",
+      "topics": [
+        "food",
+        "food-diary"
+      ],
+      "_words": "the i of to an and for from malawi travel was 2009 a adventures ago all ancient aussie because bit blog box brochures city clipping clippings country dive enormous found future guides high hungry in into it just maps maybe me more near news newspaper not old or our peckish perhaps posts prompted related s saved september share sixteen slang snack sure thought time times top tour treasure treasures trove use we what years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://leggypeggy.com/2025/09/07/exploring-australias-arnhem-land-and-being-offline/",
+      "title": "Exploring Australia’s Arnhem Land and being offline",
+      "description": "Men dancing the welcome to country story Poor John and I are on a new adventure. This time it’s a 13-day overland trip in Australia’s remote Arnhem Land. Located in…",
+      "date": "2025-09-07",
+      "topics": [
+        "australia"
+      ],
+      "_words": "in the 000 and arnhem land of a about are square which 12 13 16 37 97 aboriginal adventure an australias corner country covers dancing day east has hub i island its john kilometres located men miles new nhulunbuy northeastern northern on out overland people poor population regions remote service settled started story strait territory this time to torres trip was we welcome yesterday",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

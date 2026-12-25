@@ -1,0 +1,53 @@
+{
+  "url": "https://nanibot.net/index.xml",
+  "posts": [
+    {
+      "link": "https://nanibot.net/posts/openstack-ccm/",
+      "title": "Use Cloud Controller Manager to integrate Kubernetes with OpenStack",
+      "description": "Introduction I’ve been having a lot of fun with my OpenStack cluster. If you use Kubernetes, you probably have a need for provisioning services of type LoadBalancer . On bare-metal environments (mostly the case in typical homelab setups), you would…",
+      "date": "2025-12-26",
+      "topics": [
+        "compute-clusters",
+        "kubernetes"
+      ],
+      "description_html": "<h1>Introduction</h1> <p>I’ve been having a lot of fun with my OpenStack cluster. If you use Kubernetes, you probably have a need for provisioning services of type <code>LoadBalancer</code>. On bare-metal environments (mostly the case in typical homelab setups), you would re…</p>",
+      "_words": "you a of bare been case cluster environments for fun have having homelab if in introduction ive kubernetes loadbalancer lot metal mostly my need on openstack probably provisioning services setups the type typical use with would",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://nanibot.net/posts/vault/",
+      "title": "Vault on Kubernetes using OpenBao",
+      "description": "Introduction OpenBao is an open-source fork of HashiCorp’s Vault, created to ensure the project remains community-driven and permissively licensed. It provides a robust, transparent, and accessible solution for secrets management and data…",
+      "date": "2025-08-22",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "<h1>Introduction</h1> <p>OpenBao is an open-source fork of HashiCorp’s Vault, created to ensure the project remains community-driven and permissively licensed. It provides a robust, transparent, and accessible solution for secrets management and data protection,…</p>",
+      "_words": "and a accessible an community created data driven ensure for fork hashicorps introduction is it licensed management of open openbao permissively project provides remains robust secrets solution source the to transparent vault",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://nanibot.net/posts/isolcpus/",
+      "title": "Isolating CPU cores for Virtual Machines",
+      "description": "When you’re running VMs you don’t want your host scheduler to schedule processes onto the CPU cores that are being used for the VMs. Fortunately, there’s a very nice kernel parameter isolcpus which can be used to achieve this. For example, consider…",
+      "date": "2025-08-06",
+      "topics": [
+        "virtualization",
+        "cpus"
+      ],
+      "description_html": "<p>When you’re running VMs you don’t want your host scheduler to schedule processes onto the CPU cores that are being used for the VMs.</p> <p>Fortunately, there’s a very nice kernel parameter <code>isolcpus</code> which can be used to achieve this.</p> <p>For example, consider m…</p>",
+      "_words": "for the to used vms a achieve are be being can consider cores cpu dont example fortunately host isolcpus kernel nice onto parameter processes running schedule scheduler that theres this very want when which you your youre",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    }
+  ]
+}

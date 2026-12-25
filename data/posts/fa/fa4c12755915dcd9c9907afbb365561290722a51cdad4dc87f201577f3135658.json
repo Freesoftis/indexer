@@ -1,0 +1,63 @@
+{
+  "url": "https://wootwoot.hk/feed/",
+  "posts": [
+    {
+      "link": "https://wootwoot.hk/2026/12/18/2026-in-books/",
+      "title": "2026 in Books",
+      "description": "5 books. It was 44 in 2024. 19 in 2025. And last year I was already complaining. I know where the time went. I was pulled back into the school, and into Xero, where…",
+      "date": "2026-12-17",
+      "topics": [
+        "reading"
+      ],
+      "description_html": " <p>5 books. It was 44 in 2024. 19 in 2025. And last year I was already complaining.</p> <p>I know where the time went. I was pulled back into the school, and into Xero, where t…</p>",
+      "_words": "i the and was books in 2024 44 5 ai doom into it stop to went where 19 2025 affairs already apps ar at back behind building but complaining could current deleted from ig know last left looking media months mostly my not on phone podcasts pulled read school scrolled scrolling social started still that then they things time together wasnt were what with xero year",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://wootwoot.hk/2026/12/18/diary-of-me-and-claude-2026/",
+      "title": "2026 in Diary of Me and Claude",
+      "description": "On 17 February, I asked Claude a question. Can you use my browser? It said no. Not like that. 304 days later, I have Claude living on a Mac mini at home that never…",
+      "date": "2026-12-17",
+      "topics": [
+        "claude",
+        "computers"
+      ],
+      "description_html": " <p>On 17 February, I asked Claude a question. Can you use my browser? It said no. Not like that.</p> <p>304 days later, I have Claude living on a Mac mini at home that never sl…</p>",
+      "_words": "i it the a asked that back claude february on schools to 1 17 304 am and asking at bank browser can computer days did do first go happen have home how in invoices is job later like living mac march me mini my names never no not now one only our payslips planning prepares question questions reconciles said second sleeps software through use waldorf was watch what whose with year you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://wootwoot.hk/2026/12/18/2026-the-year-ai-adapted-to-me/",
+      "title": "2026 – The Year AI Adapted to Me",
+      "description": "It’s 5 PM. I’m somewhere in the middle of nowhere in England. It’s dark already. I just dropped my son off at his violin lesson. I have 30 minutes of nothing time.…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai",
+        "using-ai"
+      ],
+      "description_html": " <p>It’s 5 PM. I’m somewhere in the middle of nowhere in England. It’s dark already. I just dropped my son off at his violin lesson. I have 30 minutes of nothing time. So…</p>",
+      "_words": "in to the i it its me 30 dark im minutes my of without 5 about admin ai already an and around asks at click done dropped england go guides have having his interface just less lesson logging middle nothing now nowhere nudges off on piece pm post questions ramble shape so somewhere son starts stupid sycophantizes take talking than this time up violin walking website when will wp wr",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

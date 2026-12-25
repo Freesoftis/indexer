@@ -1,0 +1,60 @@
+{
+  "url": "https://meangreenmath.com/feed/",
+  "posts": [
+    {
+      "link": "https://meangreenmath.com/2026/12/18/predicate-logic-and-popular-culture-part-302-the-lord-of-the-rings/",
+      "title": "Predicate Logic and Popular Culture (Part 302): The Lord of the Rings",
+      "description": "Let be the set of all people, be the statement “ wanders,” and let be the statement “ is lost.” . This matches the second line of…",
+      "date": "2026-12-18",
+      "topics": [
+        "logic"
+      ],
+      "description_html": "Let be the set of all people, be the statement “ wanders,” and let be the statement “ is lost.” . This matches the second line of…",
+      "_words": "the of and be let logic lord part predicate rings statement 302 all an context continue course culture discrete for in includes introduction is line lost matches math mathematics our people popular propositional reading riddle second set strider this to wanders",
+      "_counts": {
+        "0": 10,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://meangreenmath.com/2026/12/11/calculating-fortune-why-operations-research-and-financial-engineering-has-become-one-of-princetons-most-sought-after-majors/",
+      "title": "Calculating Fortune: Why operations research and financial engineering has become one of Princeton’s most sought-after majors",
+      "description": "A common question that I get is “What can I do with a math major other than teach?” I recently read a news article about my graduate alma mater, the…",
+      "date": "2026-12-11",
+      "topics": [
+        "business-careers",
+        "math",
+        "university-degrees"
+      ],
+      "description_html": "A common question that I get is “What can I do with a math major other than teach?” I recently read a news article about my graduate alma mater, the Depar…",
+      "_words": "a i of the and applied department engineering financial operations research about after alma article at become calculating can common continue do fortune get graduate has hopes in is its long major majors mater math mathematics most my news one originally other princeton princetons question read reading recently sought story teach than that to what why with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://meangreenmath.com/2026/12/04/predicate-logic-and-popular-culture-part-301-lizzy-mcalpine/",
+      "title": "Predicate Logic and Popular Culture (Part 301): Lizzy McAlpine",
+      "description": "Let be the statement “I crash”, let be the statement “I never make it home,” and let be the statement “I’d want you to know this.”…",
+      "date": "2026-12-04",
+      "topics": [
+        "song-lyrics"
+      ],
+      "description_html": "Let be the statement “I crash”, let be the statement “I never make it home,” and let be the statement “I’d want you to know this.”…",
+      "_words": "the statement be let of and i lizzy mcalpine part this 301 at by context continue course crash culture dinner discrete for home id includes it know logic logical lyrics make matches mathematics never one pancakes popular predicate reading start to translate want you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

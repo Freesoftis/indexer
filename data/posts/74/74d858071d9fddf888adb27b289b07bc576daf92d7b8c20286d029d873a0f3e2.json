@@ -1,0 +1,62 @@
+{
+  "url": "https://jyn.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "title": "Rust needs to decentralize",
+      "description": "And always, he fought the temptation to choose a clear, safe course, warning 'That path leads ever down into stagnation.' Frank Herbert, Dune The easier it is to…",
+      "date": "2026-12-12",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <blockquote> <p>And always, he fought the temptation to choose a clear, safe course, warning 'That path leads ever down into stagnation.'</p> </blockquote> <a href=\"https://en.wikipedia.org/wiki/Dune_(novel)\">Frank Herbert, Dune</a> <blockquote> <p>The easier it is to fork…</p></blockquote>",
+      "_words": "to the how this and about fork funding i in is it oss a always applies are bryan by can cantrill changing choose clear community course depends design difficult down dune earlier easier emphasizing ever extensible fought frank he herbert incentives interfaces into leads llms more on path post projects react safe series software stagnation talk talked temptation that want warning work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jyn.dev/open-source-is-about-interface-design/",
+      "title": "Open Source is about design work",
+      "description": "There's one thing Jeff [Bezos] can't do, and that's make a simple, easy to use interface. Evan Czaplicki What is open source's comparative advantage? Why is it that…",
+      "date": "2026-12-11",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": " <blockquote> <p>There's one thing Jeff [Bezos] can't do, and that's make a simple, easy to use interface.</p> </blockquote> <a href=\"https://youtu.be/XZ3w_jec1v8?si=POimPmRnHlJ0TnqV&amp;t=1741\">Evan Czaplicki</a> <p>What is open source's comparative advantage? Why is it that d…</p>",
+      "_words": "and of are the a at good is llms to work 1 advantage as better bezos biggest build cant code companies comparative compute czaplicki design do dozens drudge easy engineers evan getting god group in infinite interface it jeff llm make money more one open paying pri prototyping really simple software sources tech tens than that thats theres theyre thing thousands tokens use volunteers what why with world writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jyn.dev/funding-incentives-for-oss-are-changing/",
+      "title": "Funding incentives for OSS are changing",
+      "description": "You can’t sell software, the only thing you can sell is infrastructure. I'm going to have to take the software and figure out infrastructure that's really hard for…",
+      "date": "2026-12-10",
+      "topics": [
+        "software",
+        "open-source",
+        "operating-systems"
+      ],
+      "description_html": " <blockquote> <p>You can’t sell software, the only thing you can sell is infrastructure. I'm going to have to take the software and figure out infrastructure that's really hard for pe…</p></blockquote>",
+      "_words": "the to and sell you about for how i infrastructure needs only show software then are ashley build can cant changing code companies consider even figure going hard have if ill im in incentives interest is it me need now of on ord oss our out outcomes own people previously projects really run self take talk talked that thats their them thing those want well williams",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

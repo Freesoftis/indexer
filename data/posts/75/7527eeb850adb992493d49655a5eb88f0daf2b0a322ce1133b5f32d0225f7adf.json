@@ -1,0 +1,56 @@
+{
+  "url": "https://jasonjournals.com/posts_feed",
+  "posts": [
+    {
+      "link": "https://jasonjournals.com/posts/2026-12-19-i-didnt-buy-ff",
+      "title": "I didn’t buy FF Resonance (yet)...",
+      "description": "I didn’t buy FF Resonance (yet). But the Steam sale got me anyways. Today I bought Wingspan , Tales of Symphonia…",
+      "date": "2026-12-19",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>I didn’t buy <a href=\"https://jasonjournals.com/posts/2026-12-18-somehow-this-new-ish-ff\"><em>FF Resonance</em></a> (yet). But the Steam sale got me anyways. Today I bought <em>Wingspan</em>, <em>Tales of Symphonia </em>(w…</p>",
+      "_words": "i but for have of which 5 a already and anyways as because bought buy can christmas didnt ff freetime games got he here hey if its just lot me might my not one ones physical play probably read resonance sale say should sons steam switch symphonia tales that the this to today two wingspan wish yet",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://jasonjournals.com/posts/2026-12-18-somehow-this-new-ish-ff",
+      "title": "Somehow this new-ish FF Resonance game from Square...",
+      "description": "Somehow this new-ish FF Resonance game from Square Enix slipped my radar until now. Just in time for Christmas,…",
+      "date": "2026-12-19",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>Somehow this new-ish <a href=\"https://www.square-enix.com/finalfantasyresonance/en_US/\"><em>FF Resonance</em></a> game from Square Enix slipped my radar until now. Just in time for Christmas, it…</p>",
+      "_words": "ff i for it love now resonance this 2d a added and buy christmas compelling days definitely enix from game genuinely hd in is ish just may my new octopath of on pixelart radar rather sale seems slipped snes so somehow square steam style switch than the time to until where wishlist yore",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://jasonjournals.com/posts/2026-12-17-on-the-subject-of",
+      "title": "On the subject of blog communication, Scribbles has...",
+      "description": "On the subject of blog communication, Scribbles has a new in-house email system tied to a hosted blog. The problem it aims to solve: “Writers often want a clean…",
+      "date": "2026-12-18",
+      "topics": [
+        "email"
+      ],
+      "description_html": " <p>On the subject of blog communication, Scribbles has a new in-house <a href=\"https://scribbles.page/updates/posts/scribbles-email-early-preview\">email system</a> tied to a hosted blog. The problem it aims to solve:</p> <blockquote><p><em>“Writers often want a clean addre…</em></p></blockquote>",
+      "_words": "to email a blog on and for i my new personal the their want account address aims an another automatic bio but clean communication cool create dont easy handing has hosted house id in interesting is it just keeping know like newsletter of often or out page problem provider put replies reply scribbles seems separate solve subject system tha this tied use while with without writers",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

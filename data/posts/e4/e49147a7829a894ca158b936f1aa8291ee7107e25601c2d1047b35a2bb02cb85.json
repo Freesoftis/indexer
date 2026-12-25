@@ -1,0 +1,55 @@
+{
+  "url": "https://www.sidaw.xyz/feed.xml",
+  "posts": [
+    {
+      "link": "http://www.sidaw.xyz/research/2025/12/26/allthenoise.html",
+      "title": "Why measure all the noises",
+      "description": "For my paper Measuring all the noises of LLM evals , to decompose and actually measure all noise types seemed to me the most useful message, but I want to share the…",
+      "date": "2025-12-26",
+      "topics": [
+        "llms"
+      ],
+      "_words": "the and for noise to all analysis as but in it me my paper 1 2012 a actually an assurance at based baselines been behind bigrams bound calculated cruxeval decompose eval evals first has here i llm measure measuring message most noises obsession of on pose power quality questions remaining seemed set share since small some started story table test ti types upper used useful want was we where which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://www.sidaw.xyz/research/2017/01/01/interactivelanguage.html",
+      "title": "Interactive language learning",
+      "description": "Nadav Lidor, Sida Wang (cross-posted from StanfordNLP ) Today, natural language interfaces (NLIs) on computers or phones are often trained once and deployed, and…",
+      "date": "2017-01-01",
+      "topics": [
+        "language-learning",
+        "kids-reading",
+        "languages"
+      ],
+      "_words": "to and language natural nlis or users a acquisition allowing appears are as be central children component computer computers considerable cross demonstrate deployed enable evidence examining from human interactions interfaces is just learn lidor limitations live more must nadav often on once opposed passively phones posted require research sida stanfordnlp suggesting teach that the their there today trained usable wang with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "http://www.sidaw.xyz/discussion/fastdropout/errata/2013/03/25/discussion.html",
+      "title": "questions about some of my papers (old)",
+      "description": "This page contains my answers to questions about my papers, general comments that maybe inappropriate to include in the actual paper and references to related and…",
+      "date": "2013-03-25",
+      "topics": [
+        "research-papers"
+      ],
+      "_words": "the to and any did i in my questions s 2 7 a about actual all answers as be before by changed code comments contains discussions does dont dropout equation errata experiments fast followup general have icml inappropriate include l2 lr maybe mean naiyan not over page paper papers paramet plain post provided q references regularization regularized related scan see should slides some that this unregularized wang with works you",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

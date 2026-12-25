@@ -1,0 +1,59 @@
+{
+  "url": "https://code.dblock.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://code.dblock.org/2026/12/13/sharing-a-database-between-github-actions-job-runs.html",
+      "title": "Sharing a Database (or Two) Between GitHub Actions Job Runs",
+      "description": "The usual answer for service sharing in GitHub Actions is a full blown VPN. For example, the Tailscale GitHub Action connects a runner to your tailnet, which takes a…",
+      "date": "2026-12-13",
+      "topics": [
+        "github-actions"
+      ],
+      "description_html": "<p>The usual answer for service sharing in GitHub Actions is a full blown VPN. For example, the <a href=\"https://github.com/tailscale/github-action\">Tailscale GitHub Action</a> connects a runner to your tailnet, which takes a…</p>",
+      "_words": "a for github in the actions database of tailscale that to which about account action and answer blown bored cant ci connects credentials example forks from full get i is jobs keeps last live lot minute on pull queue repositorys requests runner secrets service setup share sharing shipped stealing tailnet takes tests thats them three usual usually vpn want week where without work wrote your",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://code.dblock.org/2026/12/12/eating-the-backlog-of-a-15-year-old-jenkins-plugin.html",
+      "title": "Eating the Backlog of a 15-Year-Old Jenkins Plugin",
+      "description": "In September 2011 I installed Jenkins for the very first time, and a couple of days later published my first plugin , AnsiColor , which colorizes ANSI output. The…",
+      "date": "2026-12-12",
+      "topics": [
+        "git",
+        "commit-stats"
+      ],
+      "description_html": "<p>In September 2011 I installed <a href=\"https://www.jenkins.io/\">Jenkins</a> for the very first time, and a couple of days later <a href=\"https://code.dblock.org/2011/09/07/implementing-my-first-jenkins-plugin-ansicolor.html\">published my first plugin</a>, <a href=\"https://github.com/jenkinsci/ansicolor-plugin\">AnsiColor</a>, which colorizes ANSI output. The first…</p>",
+      "_words": "the first of a and ansicolor from is it jenkins later timestamper 2011 2026 35 46 555 733 an ansi around as backlog block bugs c called colorizes commit commits console contributors couple days does february fifteen for has i in initial inside inspired installations installed interactions layout mostly my output plugin published reported said september shows this time very what which with years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail.html",
+      "title": "Run the Tests Most Likely to Fail",
+      "description": "Most test suites run in random order, and waste a lot of time running tests that are never going to fail. Ruby and JavaScript have several easy strategies and a set…",
+      "date": "2026-12-06",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>Most test suites run in random order, and waste a lot of time running tests that are never going to fail. Ruby and JavaScript have several easy strategies and a set o…</p>",
+      "_words": "and in a fail of tests the to with failure failures fast jest minitest only or rspec run affects are at bail change crystal easy files first for from going have improve javascript last libraries lot map mocha most never next onlyfailures order random rerun ruby running set several stop strategies suites test that this time vitest waste",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "9": 2,
+        "18": 1
+      }
+    }
+  ]
+}

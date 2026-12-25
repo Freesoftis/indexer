@@ -1,0 +1,59 @@
+{
+  "url": "https://jeena.net/all.atom",
+  "posts": [
+    {
+      "link": "https://jeena.net/posts/128",
+      "title": "foss-north 2018",
+      "description": "I'm back from #fossnorth2018 where I gave a talk about automating your home with Home Assistant which you can watch here: Download the slides as PDF or…",
+      "date": "2026-12-11",
+      "topics": [
+        "smart-home"
+      ],
+      "description_html": "<p>I'm back from <a href=\"http://foss-north.se/2018/\">#fossnorth2018</a> where I gave a talk about automating your home with <a href=\"https://www.home-assistant.io/\">Home Assistant</a> which you can watch here:</p> <p>Download the slides as <a href=\"https://jeena.net/media/2018/Home-Assistant.pdf\">PDF</a> or th…</p>",
+      "_words": "the you 0 4 a can download home i on slides about all also and are as assistant attribution automating back by cc click commons creative editable every format fossnorth2018 from full gave get here if im impress in international it libreoffice license of or page pdf picture pictures portrait released resolution speaker talk there this time to took under video watch where which with your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jeena.net/posts/174",
+      "title": "FOSS for All 2026 - HomeAssistant",
+      "description": "Back in Sweden I was involved in Free and Open Source a lot, I was single without a family so I had a lot of time. Back in 2018 I gave a talk at foss-north about…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>Back in Sweden I was involved in Free and Open Source a lot, I was single without a family so I had a lot of time. Back in <a href=\"https://jeena.net/fossnorth2018\">2018 I gave a talk at foss-north about Home…</a></p>",
+      "_words": "a i in talk was about and at back foss give homeassistant its lot of so still to 2018 2026 acc all another applied away because being bit but conference difficult dont english family far for free gave got had im involved it korea language learning live more north now open opportunity seoul single source south speak sweden that the there time useful while without",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 6,
+        "3": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://jeena.net/posts/173",
+      "title": "Qwen4-35b-a3b first useful local model",
+      "description": "In February 2025 I decided to buy / build a PC. I had local AI in mind but back then there was not much you could run on it, so I didn't want to spend too much, my…",
+      "date": "2026-12-05",
+      "topics": [
+        "llms",
+        "ram",
+        "pc-hardware"
+      ],
+      "description_html": "<p>In February 2025 I decided to buy / build a PC. I had local AI in mind but back then there was not much you could run on it, so I didn't want to spend too much, my bu…</p>",
+      "_words": "i the bought was a as back because budget build gb in it much my ones so then to 1000 12 2025 32 ai almost also always and anyway around biggest but buy can card could decided didnt even expensive february fit for had into later local mind new not of on only pc ram rtx3060 run spend still that there thought too upgrade used vram want were which whole with year you",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "19": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "url": "https://snehankekre.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://snehankekre.com/posts/biznet-dns-interception/",
+      "title": "Indonesian ISP Biznet forges DNS replies from Google, Cloudflare and the root servers",
+      "description": "On the evening of 17 December 2026 the internet at my house in Bali stopped working. The Wi-Fi was up and the fibre was up, but nothing would load. Mullvad worked,…",
+      "date": "2026-12-18",
+      "topics": [
+        "dns",
+        "networking",
+        "network-troubleshooting"
+      ],
+      "description_html": " <p>On the evening of 17 December 2026 the internet at my house in Bali stopped working. The Wi-Fi was up and the fibre was up, but nothing would load. <a href=\"https://mullvad.net/\">Mullvad</a> worked, an…</p>",
+      "_words": "the and was a my dns in of on took up working 17 2026 about an answer answers as17451 at bali bigger biznet broadband broken but december did evening fi fibre fine fixing home hour house i indonesia internet is isp it line load major me mullvad night nothing out plain po provider queries rent rest router so something stopped than to told tunnel udp vps which why wi wireguard worked would",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://snehankekre.com/posts/usb-stick-rescue-mac/",
+      "title": "Copying a USB stick that froze after 450 MB",
+      "description": "I had to get video off an 8 GB USB stick that a CCTV recorder had exported to. I plugged it into my MacBook through an adapter, and macOS said the disk was not…",
+      "date": "2026-12-17",
+      "topics": [
+        "hard-drives",
+        "file-sizes",
+        "videos"
+      ],
+      "description_html": "<p>I had to get video off an 8 GB USB stick that a CCTV recorder had exported to. I plugged it into my MacBook through an adapter, and macOS said the disk was not readab…</p>",
+      "_words": "the a i and disk macos that 1 an got had not readable said stick to was 15 30 7 8 9 adapter after afterwards cctv copy covers ddrescue every exported failed few ffmpeg files from froze gb get gnu homebrew how hundred image into it macbook megabytes my of off on once out partition past plugged post recorder script shell starts this through tools usb video what why with worked",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://snehankekre.com/posts/what-the-repair-shop-did-to-my-mac/",
+      "title": "The repair shop asked for an admin account on my Mac, so I checked what they did with it",
+      "description": "On the night of 9 December the screen on my MacBook Pro cracked. It is a 16-inch M3 Max, model A2991, and it is the laptop I work on, so I needed it back within a…",
+      "date": "2026-12-11",
+      "topics": [
+        "repair"
+      ],
+      "description_html": "<p>On the night of 9 December the screen on my MacBook Pro cracked. It is a 16-inch M3 Max, model A2991, and it is the laptop I work on, so I needed it back within a day…</p>",
+      "_words": "the a on they i in it an at is me shop to 000 13 16 23 41 9 950 a2991 account administrator alone and apple are asked authorised back bill came counter cracked create day december display for had idr inch kerobokan laptop m3 mac macbook max messaged model morning my near needed night not of or original panel pro repair replied rig screen second service so stock that two with within work yoda",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

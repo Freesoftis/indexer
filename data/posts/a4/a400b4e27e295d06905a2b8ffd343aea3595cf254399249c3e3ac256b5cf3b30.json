@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.wirelessmoves.com/feed",
+  "posts": [
+    {
+      "link": "https://blog.wirelessmoves.com/2026/12/kvm-qemu-vms-with-graphical-desktops.html",
+      "title": "KVM/QEMU: VMs with Graphical Desktops",
+      "description": "An Ubuntu Desktop in VMM’s ‘graphical console’ On my notebook, I frequently use Linux and Windows VMs with graphical desktops my hypervisor of choice for this…",
+      "date": "2026-12-18",
+      "topics": [
+        "virtualization",
+        "remote-desktop"
+      ],
+      "description_html": " An Ubuntu Desktop in VMM’s ‘graphical console’ <p>On my notebook, I frequently use Linux and Windows VMs with graphical desktops my hypervisor of choice for this purpose…</p>",
+      "_words": "a an and choice comes desktops for graphical has hypervisor i it linux my on running the to vms with admin am app as at b based been better console decade desktop drivers far frequently from guest gui headless im in instantly its kvm least make notebook of only open perspective purpose qemu remote resizable servers so source this ubuntu usable use using virtualbox vmms when windows",
+      "_counts": {
+        "0": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://blog.wirelessmoves.com/2026/12/moving-from-virtualbox-to-kvm-qemu.html",
+      "title": "Moving from Virtualbox to KVM/QEMU",
+      "description": "In the previous post I’ve described my little odyssey through a server update to Ubuntu 26.04. Instead of fixing broken things, I decided to go for a fresh install…",
+      "date": "2026-12-12",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": " <p>In the <a href=\"https://blog.wirelessmoves.com/2026/12/an-os-upgrade-as-a-massive-change-opportunity.html\">previous post</a> I’ve described my little odyssey through a server update to Ubuntu 26.04. Instead of fixing broken things, I decided to go for a fresh install an…</p>",
+      "_words": "a the and to decided for i in ive my of server things years 04 26 5 ago already attached been bring broken change changing described desktop few fixing fresh go gui had has hype hypervisor install instead into it keyboard little many never nice notebook odyssey on one only post present previous process running screen system them therefore through ubuntu update use using virtualbox was which",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.wirelessmoves.com/2026/12/an-os-upgrade-as-a-massive-change-opportunity.html",
+      "title": "An OS Upgrade as a Massive Change Opportunity",
+      "description": "That OS upgrade for my Z440 Workstation / Virtual Machine server I bought 5 years ago had been coming for some time now. Based on previous experience, I expected…",
+      "date": "2026-12-08",
+      "topics": [
+        "nvidia"
+      ],
+      "description_html": " <p>That OS upgrade for my Z440 Workstation / Virtual Machine server I bought <a href=\"https://blog.wirelessmoves.com/2020/12/workstation-power-at-home-part-1.html\">5 years ago</a> had been coming for some time now. Based on previous experience, I expected that…</p>",
+      "_words": "i a for that the been bought card graphics had hardware its machine most not of upgrade years 5 advanced ago back based be bit but cases coming days expected experience few going has however in is joy likely m2000 mind my now nvidia on os over pain previous quadro ride server since some special specifically then these this time to use virtual workstation would z440",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

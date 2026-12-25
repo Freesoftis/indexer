@@ -1,0 +1,57 @@
+{
+  "url": "https://janni.turunen.in/atom.xml",
+  "posts": [
+    {
+      "link": "https://janni.turunen.in/mistral-5-nano-on-strix-halo/",
+      "title": "Mistral 5 Nano on B200 and Strix Halo",
+      "description": "Too long, didn't read On my home Strix Halo box , upstream llama.cpp , the inference engine, measured 19.1 tokens/s on ggml-org's 4-bit MXFP4 file with short…",
+      "date": "2026-12-19",
+      "topics": [
+        "llm-tokens",
+        "benchmarks"
+      ],
+      "description_html": " Too long, didn't read <ul> <li>On my home <a href=\"https://janni.turunen.in/strix-halo-setup/\">Strix Halo box</a>, upstream <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>, the inference engine, measured 19.1 tokens/s on ggml-org's 4-bit MXFP4 file with short prompts. A…</li></ul>",
+      "_words": "a at on tokens 1 engine halo inference measured read s strix the token 144 19 262 368 4 521 6 61 709 9 across and bit box codes combined context cpp crucible depths didnt different each eight estimate file gb ggml gguf gpu had home llama long metadata mxfp4 my not orgs output per planted prompt prompts puts reads request requests returned separate short test three too traffic upstream was with",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://janni.turunen.in/next-six-months-agentic-swd/",
+      "title": "Crystal ball, Q4 2026: Agents are fast. Review and CI are becoming blockers in agentic software development.",
+      "description": "Too long, didn't read GitHub says that as of September developers start over 40% of pull requests (proposed code changes) with an agent, an AI that writes and…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": " Too long, didn't read <ul> <li>GitHub says that as of September developers start over 40% of pull requests (proposed code changes) with an agent, an AI that writes and changes…</li></ul>",
+      "_words": "the and a agent agents an are changes code long of on that 17 40 ai as automatic becoming bottleneck build by change ci developers didnt factories found from github going i in is jury longer march merged mos next no numbers out over part people proposed pull read requests review runs says september slow software start still studies take task tests to too up vendor very where with without writes",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://janni.turunen.in/qwen4-35b-a3b-on-strix-halo/",
+      "title": "Qwen4-35B-A3B on Strix Halo: the fastest decode my unit has seen, but it struggles to follow instructions",
+      "description": "Alibaba shipped Qwen4-35B-A3B on 4 December. Not too many hours later it was already serving on my Strix Halo box, on top of my cleaning cupboard. Yes, I do get best…",
+      "date": "2026-12-07",
+      "topics": [
+        "encoding-decoding"
+      ],
+      "description_html": "<p>Alibaba shipped Qwen4-35B-A3B on 4 December. Not too many hours later it was already serving on my Strix Halo box, on top of my cleaning cupboard. Yes, I do get best…</p>",
+      "_words": "my and of on the as between i in you 110 128 35b 395 4 a a3b about ago ai alibaba almost already am amd an best both box built can cleaning cupboard december do from gb get go halo hours house inside is it know later living machine many max+ memory mini more not or oulu outside pc porstua probably putting qwen4 read room ryzen say servers serving setup shipped space strix to too top was we where with wooden worlds would years yes",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

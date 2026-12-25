@@ -1,0 +1,54 @@
+{
+  "url": "https://www.hackmageddon.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.hackmageddon.com/2026/12/17/november-2026-cyber-attacks-statistics-infographic/",
+      "title": "November 2026 Cyber Attacks Statistics Infographic",
+      "description": "Thirty days, 1,385 confirmed incidents, one attack reported every 31 minutes. This visual…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "Thirty days, 1,385 confirmed incidents, one attack reported every 31 minutes. This visual briefing…",
+      "_words": "incidents november the 1 16 174 2026 31 385 and applications attack briefing busiest choice confirmed day days dominated door every exposed facing front happened how minutes months of on one public ransomware reported shows stayed thirty this visual what why with",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.hackmageddon.com/2026/12/17/november-2026-cyber-attacks-statistics/",
+      "title": "November 2026 Cyber Attacks Statistics",
+      "description": "Cyber crime drove nine in ten of November 2026's 1,385 cyber incidents. Ransomware led the attack techniques, exploited public-facing applications were the main way…",
+      "date": "2026-12-17",
+      "topics": [
+        "security",
+        "malware",
+        "hacker-culture"
+      ],
+      "description_html": "Cyber crime drove nine in ten of November 2026's 1,385 cyber incidents. Ransomware led the attack techniques, exploited public-facing applications were the main way i…",
+      "_words": "the in attack cyber 1 and crime facing of public ransomware techniques 2026s 3 385 508 744 90 access applicat applications are behind copy daily distribution drove entries exploited explore figures full geographic hackmageddon hits incidents initial led main motivations nine november one report sectors states statistics ten three took trend united vector vectors way were",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.hackmageddon.com/2026/12/02/december-2026-cyber-attacks-timeline/",
+      "title": "December 2026 Cyber Attacks Timeline",
+      "description": "Follow the December 2026 cyber attacks as they are vetted and added. This live…",
+      "date": "2026-12-02",
+      "topics": [
+        "security"
+      ],
+      "description_html": "Follow the December 2026 cyber attacks as they are vetted and added. This live HACK…",
+      "_words": "and a of 2026 access added are as attack attacks charts countries cyber dashboard december filterable follow hackmageddon has initial live map motivations searchable sectors target targeted techniques the they this timeline vetted",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

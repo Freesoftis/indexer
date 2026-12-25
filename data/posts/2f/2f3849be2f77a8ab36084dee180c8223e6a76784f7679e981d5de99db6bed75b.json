@@ -1,0 +1,55 @@
+{
+  "url": "https://timcoatesinsights.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://timcoatesinsights.wordpress.com/2026/05/29/good-code-hidden-in-plain-sight/",
+      "title": "Good Code, Hidden in Plain Sight",
+      "description": "Discovering sqldbpool in Free Pascal There is a particular kind of frustration that experienced developers know well. It is not the frustration of a hard problem. It…",
+      "date": "2026-05-29",
+      "topics": [
+        "sql"
+      ],
+      "_words": "is it the a frustration not of to be knowing should that where you able about an and answer any are being blank bug cannot developers discovering down exist experienced find free happened hard has in information just kind know lost map me ought particular pascal patch problem recently roughly something sqldbpool still there track useful well what",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "7": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://timcoatesinsights.wordpress.com/2026/05/24/automating-the-boring-parts-of-pascal/",
+      "title": "Automating the Boring Parts of Pascal",
+      "description": "One thing I’ve always had an intense dislike for in software development is doing the same job over and over. If you’ve ever built a CRUD‑style application, you know…",
+      "date": "2026-05-24",
+      "topics": [],
+      "_words": "you a the and to again application if in it one over same then write always an back building built code codebase crud declaration development dislike doing especially ever exactly find for had htmx i intense is ive job know list mean or output patterns quickly read record repeating software somewhere sql start store style table th thing using web what with your youre yourself youve",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://timcoatesinsights.wordpress.com/2026/01/11/the-coffee-shop-is-open-supporting-the-art-of-pascal/",
+      "title": "The Coffee Shop is Open: Supporting the Art of Pascal",
+      "description": "Since I wrote my first line of Pascal in 1988, the world of software development has changed beyond recognition. I’ve spent the last three decades building…",
+      "date": "2026-01-11",
+      "topics": [
+        "programming"
+      ],
+      "_words": "the to a i in of my pascal 1988 administration allows along and architectures are as balance best beyond bring building call changed clarity coder complex computer data decades development earned everything first from has healthy ive labor last learned life line logic maintain masters me ones recognition recording science secure silver since software spent systems that three today tools treat truth vital way which work world wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "8": 1
+      }
+    }
+  ]
+}

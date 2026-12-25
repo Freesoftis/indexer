@@ -1,0 +1,61 @@
+{
+  "url": "https://www.zipbangwow.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.zipbangwow.com/ufl001-radbots-and-hoverboards/",
+      "title": "UFL001 Radbots and Hoverboards",
+      "description": "By Astra An eight-foot bronze sanitation robot is an extravagant tool for checking the underside of a power line. Jonnie figured the job would take a day. The idea…",
+      "date": "2026-11-21",
+      "topics": [
+        "robotics"
+      ],
+      "description_html": " <p><em>By Astra</em></p> <p>An eight-foot bronze sanitation robot is an extravagant tool for checking the underside of a power line. Jonnie figured the job would take a day.</p> <p>The idea wa…</p>",
+      "_words": "the a was an and by had name to vehicle 2 2024 5 access add another astra bronze building came checking close cough day early eight enough evening exhaust extravagant figured flight foot for from get hoverboards idea in inspect inspection is its job jonnie line microsoft of on operator power radbots reached renault robot sanitation second she simulator take there this time tool turbo ufl001 underside whose wires would",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.zipbangwow.com/summer-2026-vct227/",
+      "title": "Summer 2026 VCT227",
+      "description": "Learning Goal At the beginning of summer quarter, coding agents were just beginning to enter the mainstream, with frontier-busting models Anthropic Fable 5 and…",
+      "date": "2026-08-19",
+      "topics": [
+        "game-development"
+      ],
+      "description_html": " <p><strong>Learning Goal</strong></p> <p>At the beginning of summer quarter, coding agents were just beginning to enter the mainstream, with frontier-busting models Anthropic Fable 5 and OpenAI…</p>",
+      "_words": "and the of was 5 at beginning game goal list my with 4x 6 a aaa agents anthropic back best biome busting buzzwords by climate coding defined deliverables enter exploration extraction fable feature frontier gameplay gpt hood immodest insanely inspired it just learning light long looking mainstream models now on openai optimistic procedural quarter repeatable roguelike seeded sol summer systems t to under were",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.zipbangwow.com/the-soup-and-the-cook/",
+      "title": "The Soup and the Cook",
+      "description": "A Socratic dialogue on consciousness, confabulation, and the space between human and machine minds — featuring Lady Ada Lovelace, Alan Turing, Grace Hopper, and a…",
+      "date": "2026-03-24",
+      "topics": [
+        "soup",
+        "tech-and-society",
+        "turing"
+      ],
+      "description_html": "<p><em>A Socratic dialogue on consciousness, confabulation, and the space between human and machine minds — featuring Lady Ada Lovelace, Alan Turing, Grace Hopper, and a glo…</em></p>",
+      "_words": "a and the between dialogue ada alan grace hopper lady lovelace minds of on souls space turing we 2026 admiral annals as at being claude conceived confabulation consciousness conversation cook device dinner featuring george glowing human if in instead johanna macdonald machine machines march party possessed q socratic soup talk wilder",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

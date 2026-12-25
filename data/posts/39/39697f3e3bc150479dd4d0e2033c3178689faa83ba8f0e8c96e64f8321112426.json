@@ -1,0 +1,54 @@
+{
+  "url": "https://hypersubject.net/index.xml",
+  "posts": [
+    {
+      "link": "https://hypersubject.net/links/the-mess-liberals-make",
+      "title": "The mess liberals make (hamishcampbell.com)",
+      "description": "People say stop genocide, stop imperialism, challenge capitalism. Suddenly the conversation isn’t about the violence or the system producing it. It’s about whether…",
+      "date": "2026-12-18",
+      "topics": [
+        "political-ideology",
+        "politics"
+      ],
+      "description_html": " <blockquote> <p>People say stop genocide, stop imperialism, challenge capitalism. Suddenly the conversation isn’t about the violence or the system producing it. It’s about whether yo…</p></blockquote>",
+      "_words": "the is about it or people right stop system this those to a balance capitalism challenge composting condemned conversation enough existing false focus from genocide hand holding imperialism isnt its keep liberal mess moral moves need neutral neutrality of passed political power pretending producing purity resisting say shown sleight somebodys suddenly test used violence we when whether words youve",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://hypersubject.net/posts/dedicember---scott-alexander",
+      "title": "Dedicember: Scott Alexander",
+      "description": "This is my contribution to Dedicember , dedicated to Scott Alexander. Slate Star Codex was an internet sensation for a niche community of terminally online people.…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " <p><em>This is my contribution to <a href=\"https://robertbirming.com/dedicember/\">Dedicember</a>, dedicated to Scott Alexander.</em></p> <p><a href=\"https://slatestarcodex.com/\">Slate Star Codex</a> was an internet sensation for a niche community of terminally online people. The…</p>",
+      "_words": "the a was of author community i slate techno to accelerationists alexander all an and around attracted blog bumped but by codex compass contribution dedicated dedicember ends even few for from him his internet into is liberal my never niche online openly optimists people pessimists political posts pseudonymous rationalists reader regular scott sensation star surfing terminally this though times web while written",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://hypersubject.net/links/internet-friends",
+      "title": "Internet Friends (xkcd.com)",
+      "description": "Internet Friends (xkcd.com)…",
+      "date": "2026-12-17",
+      "topics": [
+        "comics"
+      ],
+      "description_html": " <p><a href=\"https://xkcd.com/3338/\">Internet Friends</a> (xkcd.com)</p><p>I…</p>",
+      "_words": "the xkcd and com comic friends internet is longest perhaps saddest this",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

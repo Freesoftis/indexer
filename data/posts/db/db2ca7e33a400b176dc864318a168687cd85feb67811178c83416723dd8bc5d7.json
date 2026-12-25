@@ -1,0 +1,60 @@
+{
+  "url": "https://danielquinn.org/blog/rss/",
+  "posts": [
+    {
+      "link": "https://danielquinn.org/blog/the-2026-uk-elections/",
+      "title": "The 2026 UK Elections",
+      "description": "I'm exhausted today. I know I haven't worked nearly as hard as many others sacrificing for this race over the last few months, but I had no idea just how worn-down I…",
+      "date": "2026-05-08",
+      "topics": [
+        "elections",
+        "uk-politics"
+      ],
+      "description_html": "<p>I'm exhausted today. I know I haven't worked nearly as hard as many others sacrificing for this race over the last few months, but I had no idea just how worn-down I…</p>",
+      "_words": "i the was a as at but of today we and appropriate being believe britishism came centric coaster couch counting crashed didnt down efforts ego emotion exactly exhausted few first focusing for get had hard havent hedges home how idea im in is it just kings knackered know last many months nearly news no on others our out over race roller sacrificing since surprise th there this to until wasnt way werent win worked worn",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://danielquinn.org/blog/running/",
+      "title": "Running",
+      "description": "Politics here in the UK is wild right now. The last general election resulted in a landslide victory for Labour, not because everyone suddenly loved the Labour Party…",
+      "date": "2026-05-05",
+      "topics": [
+        "uk-politics",
+        "elections",
+        "political-parties"
+      ],
+      "description_html": "<p> Politics here in the UK is <em>wild</em> right now.</p> <p>The <a href=\"https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election\">last general election</a> resulted in a landslide victory for Labour, not because everyone suddenly loved the Labour Party…</p>",
+      "_words": "the a in are for is labour not of people that they to and as because being brit bunch but country dont election everyone familiar finally general generally had here i imagine landslide last loved much now o or parties party politics profoundly punish rather reality regardless remain resulted right so story suddenly terrible them this though tories uk unpopular up victory vote wanted whether who wild woken youre",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://danielquinn.org/blog/2025/",
+      "title": "2025",
+      "description": "Personal There wasn't much on the personal front worth mentioning out of 2025 other than my two significant brushes with the UK's National Health Service. In the…",
+      "date": "2026-04-22",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<h2>Personal</h2> <p>There wasn't much on the personal front worth mentioning out of 2025 other than my two significant brushes with the UK's National Health Service. In the firs…</p>",
+      "_words": "a i it on the checked my personal that to you 2025 addenbrookes an and appointment be body booked brushes by cancer case changing cheek colour concern dark dermatologist developing doctor first front got had health hospital how if in into is know me mentioning might morning much national of one other out patch popped service significant so something start starting starts than there two uks was wasnt where with worry worth your",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

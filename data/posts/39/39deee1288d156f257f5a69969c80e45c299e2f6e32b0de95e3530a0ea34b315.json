@@ -1,0 +1,57 @@
+{
+  "url": "https://masoudhaghi.com/rss/projects",
+  "posts": [
+    {
+      "link": "https://masoudhaghi.com/projects/live-profile-app",
+      "title": "Live Profile – Xbox Live Viewer App for Windows Phone",
+      "description": "In the early 2010s, Xbox Live profiles were primarily accessible through the Xbox console itself. Players who wanted to check their achievements, review game…",
+      "date": "2026-04-27",
+      "topics": [
+        "game-consoles",
+        "microsoft-accounts"
+      ],
+      "description_html": "<br> <p>In the early 2010s, Xbox Live profiles were primarily accessible through the Xbox console itself. Players who wanted to check their achievements, review game progress…</p>",
+      "_words": "their xbox console live the to directly from in players profile 2010s a access accessible achievements activity allowed and application bring check designed developed early for friends game goal had i information itself limitation log mobile or phone powerful primarily prof profiles progress recognizing review simple smartphones that this through view wanted was were who windows yet",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://masoudhaghi.com/projects/tiny-notes-app",
+      "title": "Tiny Notes – Minimal Note‑Taking App for Windows Phone",
+      "description": "During the Windows Phone era, simplicity and speed were the defining characteristics of successful apps. Users preferred applications that loaded instantly, had…",
+      "date": "2026-04-27",
+      "topics": [
+        "note-taking",
+        "apps"
+      ],
+      "description_html": "<br> <p>During the Windows Phone era, simplicity and speed were the defining characteristics of successful apps. Users preferred applications that loaded instantly, had clean…</p>",
+      "_words": "and the a for phone users windows 5 7 applications apps characteristics clean created defining designed distraction doing down during era exact exceptionally experience fast focused free had higher ideas in instantly inte interfaces it jot loaded mind minimal needed note notes of on one or philosophy preferred provided quick reliable reminders simplicity speed successful taking that thing this thoughts tiny to was way well were who with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://masoudhaghi.com/projects/bar-clock-app",
+      "title": "Bar Clock",
+      "description": "The idea was to reimagine time display in a way that was both functional and artistic. By using progress bars, users could see the passage of time at…",
+      "date": "2025-12-03",
+      "topics": [
+        "clocks"
+      ],
+      "description_html": "<br> <p>The idea was to <strong>reimagine time display</strong> in a way that was both functional and artistic. By using progress bars, users could see the passage of time at a…</p>",
+      "_words": "a progress time to bar bars in the users was way alternative and animated animations appealed artistic at aware both by clock could custom design details display features for functional glance hours idea impact interface key minimalist minutes modern of outcome passage phone platform reimagine seconds see stylish technical that theme ui using view wanted who windows xaml",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

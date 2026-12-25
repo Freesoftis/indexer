@@ -1,0 +1,61 @@
+{
+  "url": "https://gilkalai.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://gilkalai.wordpress.com/2026/12/16/alek-vainshteins-fest-tomorrow-thursday-december-17-2026/",
+      "title": "Alek Vainshtein’s Fest Tomorrow – Thursday December 17, 2026",
+      "description": "Invitation t o a symposium and retirement celebration for Prof. Alek Vainshtein The Departments of Mathematics and Computer Science at the University of Haifa are…",
+      "date": "2026-12-16",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p><a href=\"https://gilkalai.wordpress.com/wp-content/uploads/2026/12/image12.png\"></a></p> <h3><b>Invitation t</b><b>o a symposium and retirement celebration for </b><b>Prof. Alek Vainshtein</b></h3> <p>The Departments of Mathematics and Computer Science at the University of Haifa are plea…</p>",
+      "_words": "and 15 of the 00 to university a alek his prof retirement vainshtein 14 30 610 academic ai appreciation are at building celebration combinatorics community computer contribution day departments for gil haifa hall hebrew honored in invitation invite kalai main many marking mathematics o pleased reichman research science symposium t tea teaching venue years you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://gilkalai.wordpress.com/2026/12/09/the-sunflower-conjecture-matrix-multiplication-factoring-large-girth-graphs-and-a-million-other-things/",
+      "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things",
+      "description": "There are major AI-driven results and AI-assisted results in all areas of mathematics, and many results are related to questions that I posed or studied over the…",
+      "date": "2026-12-09",
+      "topics": [
+        "math-conjectures"
+      ],
+      "description_html": "<p>There are major AI-driven results and AI-assisted results in all areas of mathematics, and many results are related to questions that I posed or studied over the year…</p>",
+      "_words": "the of and results are in ai i on questions to 2015 2016 about all areas assisted based blog by complexity conjecture d discuss discussed driven erdos exact here major many mathematical mathematics matrix multiplication openai or our over polymath10 posed post proofs rado recent related result similar solution studied sunflower surprising that there these this topic two will years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
+      "title": "The Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming",
+      "description": "(Source, Eddie Kim’s homepage.) There are major AI-driven results in all areas of mathematics, and many results are related to questions that I posed or studied over…",
+      "date": "2026-11-28",
+      "topics": [
+        "math-conjectures",
+        "ai-and-math",
+        "math"
+      ],
+      "description_html": "<p><a href=\"https://gilkalai.wordpress.com/wp-content/uploads/2026/11/transportationlp.200x200.png\"></a></p> <p><a href=\"https://edward-kim-math.github.io/research.html\">(Source, Eddie Kim’s homepage.)</a></p> <p>There are major AI-driven results in all areas of mathematics, and many results are related to questions that I posed or studied over…</p>",
+      "_words": "and projects a are few i questions ran results such the there to 16 2009 2010 2015 2016 2021 2026 24 ago ai all an areas between blog days discussed driven eddie example experience for homepage in interesting kims major many mathematical mathematics myself nov of on ones opena or over polymath polymath10 polymath3 posed related several source studied that this two unofficial was we were years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

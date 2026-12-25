@@ -1,0 +1,54 @@
+{
+  "url": "https://www.kalinowski.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.kalinowski.io/blog/eight-version-numbers-one-repository/",
+      "title": "Eight version numbers, one repository",
+      "description": "Semantic versions for a website and seven…",
+      "date": "2026-12-18",
+      "topics": [
+        "repositories",
+        "version-control"
+      ],
+      "description_html": "Semantic versions for a website and seven other…",
+      "_words": "a and commits conventional for from images in is name one other rebuild repo second semantic seven version versions website without",
+      "_counts": {
+        "0": 4,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.kalinowski.io/blog/talos-linux-and-cluster-api/",
+      "title": "Clusters as objects, part 3: Talos meets Cluster API",
+      "description": "Talos Linux for Kubernetes operators: no SSH,…",
+      "date": "2026-12-17",
+      "topics": [
+        "compute-clusters",
+        "kubernetes"
+      ],
+      "description_html": "Talos Linux for Kubernetes operators: no SSH, n…",
+      "_words": "and api no an cluster config for how its kubeadm kubernetes linux machine one operators providers replace shell ssh talos two",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.kalinowski.io/blog/gitops-cms-previews-and-digest/",
+      "title": "Reviewing posts before they publish, in a GitOps CMS",
+      "description": "Follow-up to A GitOps CMS: private previews of…",
+      "date": "2026-12-16",
+      "topics": [
+        "reviewing",
+        "queues"
+      ],
+      "description_html": "Follow-up to A GitOps CMS: private previews of queued…",
+      "_words": "a the of to and build cms cost email flag follow gitops in it keeps make part post posts previews private queue queued that up weekly what",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

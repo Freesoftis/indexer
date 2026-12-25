@@ -1,0 +1,59 @@
+{
+  "url": "https://www.football-espana.net/feed",
+  "posts": [
+    {
+      "link": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
+      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
+      "description": "Real Madrid's Copa del Rey last-16 tie takes them to CE Europa's artificial pitch, a surface the club says could influence the result. Barcelona and Atlético Madrid…",
+      "date": "2026-12-19",
+      "topics": [
+        "european-football"
+      ],
+      "description_html": "<p><em>Real Madrid's Copa del Rey last-16 tie takes them to CE Europa's artificial pitch, a surface the club says could influence the result. Barcelona and Atlético Madrid w…</em></p>",
+      "_words": "the in 16 a and copa del to were 18 2011 2014 across also angel aragones artificial at atletico away balls barcelona by casillas ce ciudad club clubs coach could dani december division draw drew espana europas four futbol goalkeeping handed he hosts iker influence joined las last lower luis madrid madrids miguel on pitch place pots real remaining result rey rozas salon says spain split surface takes them tie took trips was winner",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.football-espana.net/2026/12/18/gelabert-and-casas-fire-sporting-gijon-past-ten-man-cadiz-4-2-after-extra-time",
+      "title": "Sporting Gijón come from behind twice to beat ten-man Cádiz 4-2 and reach Copa last 16",
+      "description": "Sporting Gijón recovered from two deficits to beat ten-man Cádiz 4-2 after extra time in the Copa del Rey round of 32. The win takes them into the last 16 for the…",
+      "date": "2026-12-18",
+      "topics": [
+        "sports",
+        "european-football"
+      ],
+      "description_html": "<p><em>Sporting Gijón recovered from two deficits to beat ten-man Cádiz 4-2 after extra time in the Copa del Rey round of 32. The win takes them into the last 16 for the fir…</em></p>",
+      "_words": "the of a for in round 32 and cadiz from into night tie time 10th 16 2 4 610 9 after against alvaro an at beat club copa crowd deficits del ea eliminated ended estadio extra financial first four garcia gijon guarantees heading home hosts jp laliga last led man minute most next pascual recovered rey scored seasons sporting sports takes ten them to two visitors was win with",
+      "_counts": {
+        "0": 12,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.football-espana.net/2026/12/17/cancelos-red-points-to-a-copa-only-ban-as-barcelona-reach-last-16-on-an-11-game-run",
+      "title": "Cancelo’s red points to a Copa-only ban as Barcelona reach last 16 on an 11-game run",
+      "description": "Barcelona are through to the Copa del Rey last 16, but the player behind their win at Real Zaragoza was sent off. The referee's report mentions only a 'glasses'…",
+      "date": "2026-12-17",
+      "topics": [
+        "european-football",
+        "sports"
+      ],
+      "description_html": "<p><em>Barcelona are through to the Copa del Rey last 16, but the player behind their win at Real Zaragoza was sent off. The referee's report mentions only a 'glasses' gestu…</em></p>",
+      "_words": "the a at ban barcelona cancelo copa del off real rey their zaragoza 16 against and any are as before behind but creator cup draw fall flick fridays gesture glasses go hangs in interva into joao laliga last left long mentions move of on only over paid player possible rather referees report run sent side suggests than third through tier to used victory was which will win winger winning would",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

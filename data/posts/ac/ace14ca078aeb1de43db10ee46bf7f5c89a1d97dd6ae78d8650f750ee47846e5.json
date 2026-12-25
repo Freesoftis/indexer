@@ -1,0 +1,60 @@
+{
+  "url": "https://samlaf.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://samlaf.github.io/programming/design-tradeoffs.html",
+      "title": "Design Tradeoffs",
+      "description": "Some choices show up in every corner of computing. A database, a network, a compiler and a UI framework each face the same choice under a different name, and each…",
+      "date": "2026-12-18",
+      "topics": [
+        "reading"
+      ],
+      "description_html": "<p>Some choices show up in every corner of computing. A database, a network, a compiler and a UI framework each face the same choice under a different name, and each fie…</p>",
+      "_words": "a and each as the choices dont find i in of that them across alone answer any are build choice collection compendiums compiler computing corner could database different every examples face field follows framework gathers grow interest it its many name network new on one ones op order other out post posts read same several show skip some systems takes tends this those to tradeoff ui under up work you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://samlaf.github.io/programming/llm-scaling-cheat-sheet.html",
+      "title": "LLM scaling techniques cheat sheet",
+      "description": "Transformers won the hardware lottery by getting rid of recurrence: the whole sequence becomes one big matmul, and GPUs love big matmuls. What took me longer to…",
+      "date": "2026-12-14",
+      "topics": [
+        "llms",
+        "transformers"
+      ],
+      "description_html": "<p>Transformers won the <a href=\"https://arxiv.org/abs/2009.06489\">hardware lottery</a> by getting rid of recurrence: the whole sequence becomes one big matmul, and GPUs love big matmuls. What took me longer to notic…</p>",
+      "_words": "the a of 4k and big is one sequence sequential that to token with applied at back becomes by causal comes cost dependency every examples forcing forward from getting gpus hardware hide idea layer longer loss lottery love mask matmul matmuls me move next no notice or over pass pipe prediction recurrence remove rid rollout same single stack teacher took training transformers what whole won yields",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://samlaf.github.io/programming/carving-a-database-at-its-joints.html",
+      "title": "Carving a database at its joints",
+      "description": "[The second principle is] that of dividing things again by classes, where the natural joints are, and not trying to break any part, after the manner of a bad carver.…",
+      "date": "2026-12-08",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<blockquote> <p>[The second principle is] that of dividing things again by classes, where the natural joints are, and not trying to break any part, after the manner of a bad carver.…</p></blockquote>",
+      "_words": "the where is and data database every its of 265e a accesses after again any are aurora bad break by calvin carver choices classes close cockroachdb copied decides designs divides dividing dsql engine fleet for four interfaces itself joints layer log manner meet natural not own part phaedrus plato principle range replicate replication second split splitting that things three to trying up validate validation",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

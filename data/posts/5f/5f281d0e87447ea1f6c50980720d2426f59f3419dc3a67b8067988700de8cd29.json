@@ -1,0 +1,56 @@
+{
+  "url": "https://ictevangelist.com/feed/",
+  "posts": [
+    {
+      "link": "https://ictevangelist.com/discussion-scenarios-for-misconceptions/",
+      "title": "How to get pupils’ misconceptions out in the open with discussion scenarios",
+      "description": "Use Gemini to find the misconceptions children typically hold and turn them into discussion scenarios…",
+      "date": "2026-12-19",
+      "topics": [
+        "teaching"
+      ],
+      "description_html": "<p>Use Gemini to find the misconceptions children typically hold and turn them into discussion scenarios pupils…</p>",
+      "_words": "the discussion misconceptions of pupils scenarios to 19 24 ai and andersons appeared appvent argue bethan by calendar children day days fcct find first gemini get hold how ictevangelist in into mark on open out over post shared them turn typically use ware with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://ictevangelist.com/keep-up-with-ai-news-weekly-digest/",
+      "title": "How to keep up with AI news without it taking hours",
+      "description": "Set up a weekly scheduled task in Claude, on a personal account, that sorts the past week's AI news with a \"so…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-writing",
+        "using-ai"
+      ],
+      "description_html": "<p>Set up a weekly scheduled task in Claude, on a personal account, that sorts the past week's AI news with a \"so w…</p>",
+      "_words": "a ai for news of on the up with 18 24 account alex and andersons appeared appvent by calendar claude day days every first hours how ictevangelist in it item keep line mark more past personal post scheduled schools set shared so sorts source taking task that to weekly weeks what without",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://ictevangelist.com/ai-consumers-to-creators/",
+      "title": "From AI consumers to creators who solve real problems",
+      "description": "Pupils explore AI's ethics and limits, then design apps for real problems they care about, with the free…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-business",
+        "ai-in-education"
+      ],
+      "description_html": "<p>Pupils explore AI's ethics and limits, then design apps for real problems they care about, with the free…</p>",
+      "_words": "ai for apps good of problems real the 17 24 about ais and andersons appeared appvent by calendar care consumers course creators darcy day days design emma ethics explore first free from ictevangelist limits mark on post pupils shared solve then they to who with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

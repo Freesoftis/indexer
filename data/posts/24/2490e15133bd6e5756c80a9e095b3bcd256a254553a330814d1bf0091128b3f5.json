@@ -1,0 +1,46 @@
+{
+  "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "description": "Ollie Watkins might be handed a route back to the Premier…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Ollie Watkins might be handed a route back to the Premier Lea…",
+      "_words": "back a are assessing be considering dominik future handed his is league left liverpool manchester might more ollie options plus premier route szoboszlai the to united watkins",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "description": "After yet another disappointing result at…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "After yet another disappointing result at East…",
+      "_words": "after another at bemoans by coach disappointing easter easy head hibernian his made marink mistakes players reedijk result road the yet",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "description": "Tottenham Hotspur desperately need a…",
+      "date": "2026-12-19",
+      "topics": [
+        "sports",
+        "football"
+      ],
+      "description_html": "Tottenham Hotspur desperately need a goalscorer,…",
+      "_words": "a and at defeat desperately dominic elusive goalscorer hotspur in liverpool missing need penalties proving sitter solanke the tottenham with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

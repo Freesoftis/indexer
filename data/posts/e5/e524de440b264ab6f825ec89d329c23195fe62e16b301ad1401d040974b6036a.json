@@ -1,0 +1,45 @@
+{
+  "url": "https://blog.joeware.net/feed/atom/",
+  "posts": [
+    {
+      "link": "https://blog.joeware.net/2026/12/19/6293/",
+      "title": "AdFind64, Work In Progress",
+      "description": null,
+      "date": "2026-12-19",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://blog.joeware.net/2026/12/13/6288/",
+      "title": "I Did a Thing…",
+      "description": "Well I did a thing, or at least Claude Code…",
+      "date": "2026-12-14",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "Well I did a thing, or at least Claude Code did…",
+      "_words": "it a i thing did and at but claude coached code do few least messed or the through times up watched well",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://blog.joeware.net/2026/11/21/6283/",
+      "title": "More AdFind64 News",
+      "description": "The excitement grows. 🙂 I have been pecking away at the AdFind code with Claude Code looking for efficiency…",
+      "date": "2026-11-22",
+      "topics": [],
+      "description_html": "The excitement grows. 🙂 I have been pecking away at the AdFind code with Claude Code looking for efficiency gains…",
+      "_words": "for of and as code the adfind at away been claude comparison data dumping efficiency etc everywhere excitement focused gains grows have here hundreds i large like looking lowercasing mostly objects on ops optimizing or order pecking profiling simple strings styling tens there things thousands with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

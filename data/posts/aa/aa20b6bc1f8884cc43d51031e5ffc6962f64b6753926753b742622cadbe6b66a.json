@@ -1,0 +1,52 @@
+{
+  "url": "https://www.confessionsofadataguy.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.confessionsofadataguy.com/ai-databricks-and-the-future-of-your-data-career-w-vp-of-data-and-ai/",
+      "title": "AI, Databricks, and the Future of Your Data Career | w VP of Data and AI",
+      "description": "The post AI, Databricks, and the Future…",
+      "date": "2026-12-16",
+      "topics": [
+        "databricks",
+        "data-science"
+      ],
+      "description_html": "<p>The post <a href=\"https://www.confessionsofadataguy.com/ai-databricks-and-the-future-of-your-data-career-w-vp-of-data-and-ai/\">AI, Databricks, and the Future of…</a></p>",
+      "_words": "data of ai and the a appeared career confessions databricks first future guy on post vp w your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.confessionsofadataguy.com/the-death-of-the-dataframe/",
+      "title": "The Death of the Dataframe",
+      "description": "Well, it’s finally happened; what I greatly feared has come upon me. No, not the Agents coming to take away my life; that’s…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<p>Well, it’s finally happened; what I greatly feared has come upon me. No, not the Agents coming to take away my life; that’s already…</p>",
+      "_words": "the a and my of over something thats to about agents already appeared as away be bear been cant come coming confessions crooned data dataframe dear death decades feared finally first for greatly guy happened has heart i im its ive life me mother near no not on post rolling started stone stopped take talking upon well what",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.confessionsofadataguy.com/the-future-of-software-engineering-is-uncertain-sean-goedecke/",
+      "title": "The Future of Software Engineering Is Uncertain | Sean Goedecke",
+      "description": "The post The Future of Software…",
+      "date": "2026-12-09",
+      "topics": [
+        "software-industry",
+        "software-engineering"
+      ],
+      "description_html": "<p>The post <a href=\"https://www.confessionsofadataguy.com/the-future-of-software-engineering-is-uncertain-sean-goedecke/\">The Future of Software Enginee…</a></p>",
+      "_words": "of the a appeared confessions data engineering first future goedecke guy is on post sean software uncertain",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

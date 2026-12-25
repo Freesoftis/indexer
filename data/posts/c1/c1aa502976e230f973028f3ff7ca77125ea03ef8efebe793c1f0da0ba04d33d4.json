@@ -1,0 +1,59 @@
+{
+  "url": "https://www.lukasmarquardt.com/writing/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/",
+      "title": "Your Postmortems Are Your Best Eval Set",
+      "description": "Public benchmarks cannot tell you which model or coding agent will perform best on your codebase. The best evaluation set you can build is private, drawn directly…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-evals",
+        "quality-assurance"
+      ],
+      "description_html": "<p>Public benchmarks cannot tell you which model or coding agent will perform best on your codebase. The best evaluation set you can build is private, drawn directly fro…</p>",
+      "_words": "the is and best eval from on that you your 10 agent already an argued becoming benchmarks bugs build can cannot cases codebase coding come core dece diff directly drawn encoded engineering evaluation failures follow has i in judgement model not obvious operational or own perform postmortems private problem produced production public question review set should simply skill system tell those up verification where which will",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.lukasmarquardt.com/writing/review-the-problem-not-the-diff/",
+      "title": "Review the Problem, Not the Diff",
+      "description": "When coding agents write most of the implementation, reviewing a pull request line by line is the wrong place to spend your attention. The bottleneck is no longer…",
+      "date": "2026-12-12",
+      "topics": [
+        "code-review",
+        "ai-coding"
+      ],
+      "description_html": "<p>When coding agents write most of the implementation, reviewing a pull request line by line is the wrong place to spend your attention. The bottleneck is no longer whe…</p>",
+      "_words": "the is a around it line reviewing to whether 1 abstractions actually address against agents and at attention bottleneck built by change clean code coding customer decisions hamel husain implementation in isolation launched linear longer look m meant most no of or orbit past place plans problem product pull rather redesigned request same solves spend syntax than tidy time was when workflow write wrong yesterday your",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.lukasmarquardt.com/writing/against-the-software-factory/",
+      "title": "Against the Software Factory",
+      "description": "A software factory is an engineering organisation that treats software delivery as a manufacturing line, with centrally defined workflows, pre-approved technical…",
+      "date": "2026-12-12",
+      "topics": [
+        "software-factories",
+        "software"
+      ],
+      "description_html": "<p>A software factory is an engineering organisation that treats software delivery as a manufacturing line, with centrally defined workflows, pre-approved technical choi…</p>",
+      "_words": "and as they a engineering i inside software to an approved architectural because break career centralised centrally choices claim compliance defined delivery deviation down earlier factory fail for have in internal is judgement line mandates manufacturing my of optimise organisation over pipelines pre product risk scale several teams technical that the them thing top treated treats used very view with worked workflows working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

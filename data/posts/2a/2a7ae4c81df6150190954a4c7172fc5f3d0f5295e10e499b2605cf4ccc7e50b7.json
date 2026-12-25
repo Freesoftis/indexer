@@ -1,0 +1,62 @@
+{
+  "url": "https://thiesen.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://thiesen.dev/posts/you-are-not-google/",
+      "title": "You are not Google",
+      "description": "A lot of the agent advice going around comes from people who work at AI labs. Some of it is great. But a lot of the workflows they show off only make sense if you…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-agents",
+        "ai-search"
+      ],
+      "description_html": "<p>A lot of the agent advice going around comes from people who work at AI labs. Some of it is great. But a lot of the workflows they show off only make sense if you hav…</p>",
+      "_words": "of the a and about advice ai at google have if is lot who 200 agent agents ago almost an are around been before budget but comes developers does from going great gurus here how infrastructure instead it l lab labs lucky make manager many more most no nobody now off one only people says sense show some subscription talking ten their they theyre to token tokens too was we weve work worked workflows years you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://thiesen.dev/posts/software-is-cheap-taste-isnt/",
+      "title": "Software is cheap. Taste isn't.",
+      "description": "Code is cheap now. I built the first version of artifacts.boo with agents in an afternoon, and someone else with agents could do the same. The afternoon isn't what…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Code is cheap now. I built the first version of <a href=\"https://artifacts.boo\">artifacts.boo</a> with agents in an afternoon, and someone else with agents could do the same. The afternoon isn't what ma…</p>",
+      "_words": "the is it and to what of with a afternoon agents copy do part same that after agent an any artifacts boo built came changing cheap code could deciding decision does easy else first going hard i in isnt iterating its long made makes match matters now once refuses seen single someone steady still stream tail them using version w whats worth youve",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "6": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://thiesen.dev/posts/dont-build-software-factories/",
+      "title": "Don't build software factories",
+      "description": "Most of the talk about coding agents right now is about software factories. You describe the work, a pipeline of agents plans it, writes it, reviews it, tests it and…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "software-factories"
+      ],
+      "description_html": "<p>Most of the talk about coding agents right now is about software factories. You describe the work, a pipeline of agents plans it, writes it, reviews it, tests it and…</p>",
+      "_words": "it a agents of the and i about coding now to work wt you app april assert at back build deploy describe dev each factories git grown has in is its keeps lands lot merges most once own pile pipeline place plans rations reviews right run servers since software stands start step talk terminal tests thats their them think track use w wakes when where worktree writes wrong",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

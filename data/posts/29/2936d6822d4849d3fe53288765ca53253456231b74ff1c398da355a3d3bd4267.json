@@ -1,0 +1,45 @@
+{
+  "url": "https://jasonneilsoto.com/atom/",
+  "posts": [
+    {
+      "link": "https://jasonneilsoto.com/good-ai-prompting/",
+      "title": "Good AI Prompting",
+      "description": "Notes from the Google IT Security course on Coursera, which included a module titled, \"Streamline Workflows with AI.\" Prompting is…",
+      "date": null,
+      "_words": "the ai a e is prompting which you c can context course coursera create desired evaluate follows framework from generate google i included input it iterate mnemonic model module notes on phrase prompt provide r really references remember response security steps streamline strong t task these thoughtfully through titled to with workflows",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://jasonneilsoto.com/weekly-notes-28142026/",
+      "title": "Weekly Notes 2/8–14/2026",
+      "description": "The following are a list of things I've read or watched this week that stood out. The summaries are AI generated through Perplexity.…",
+      "date": null,
+      "_words": "the ai are of that list matt shumer this 2020 5 a an and argues at big by covid describes early faster feel following generated gpt happening he how is ive larger like models or out overblown perplexity read reading recent seems shock something soon stage stood summaries than things through transformation watched we week will",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jasonneilsoto.com/weekly-notes-2172026/",
+      "title": "Weekly Notes 2/1–7/2026",
+      "description": "The following are a list of things I've read or watched this week that stood out. The summaries are AI generated through Perplexity.…",
+      "date": null,
+      "_words": "a ai of the adolescence are list that this through akin amodei argues by country dario dat entering essay following gain generated geniuses humanity in is ive near or out perilous period perplexity power powerful read reading stood summaries systems technological technology things to unimaginable watched we week where with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://pytorch.org/feed",
+  "posts": [
+    {
+      "link": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "description": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other…",
+      "date": "2026-12-18",
+      "topics": [
+        "diffusion-models",
+        "gpu",
+        "cuda"
+      ],
+      "description_html": "<h3>TL;DR</h3> <p><code>torch.cuda.graph</code> is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other…</p>",
+      "_words": "a on 12 and captured cuda graph nvidia other our s the to we what 16 2 21 232 445 6000 8 9 916 about all an audio baseline benchmark blackwell broke came clips covers cut decoded diffusion dr evaluation for from gpu harder in input into is isolated lesson matched median minute moved of one percent post pro pytorch request rtx runs samples service simple this threads time tl torch trajectory use using when where work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+      "description": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co , which is now available to…",
+      "date": "2026-12-18",
+      "topics": [
+        "hugging-face",
+        "docker"
+      ],
+      "description_html": "<h2>TL;DR</h2> <p>PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, <code>cr.hf.co</code>, which is now available to all.…</p>",
+      "_words": "and are container images nightly a available cuda day every face hugging is pytorch registry release the to with 15 addition all already around big cd change ci co compressed cr docker dr for gb github hf hub image in new now of on one optimized partnering publish pytorchs several there they tl versio vllm vllms we which xet",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "title": "PyTorch 2.16 Release Blog",
+      "description": "We are excited to announce the release of PyTorch® 2.16 ( release notes )! The PyTorch 2.16 release features the following changes: Mooncake support in…",
+      "date": "2026-12-17",
+      "topics": [
+        "python",
+        "tls"
+      ],
+      "description_html": "<p>We are excited to announce the release of PyTorch® 2.16 (<a href=\"https://github.com/pytorch/pytorch/releases/tag/v2.16.0\">release notes</a>)!</p> <p>The PyTorch 2.16 release features the following changes:</p> <ul> <li><b>Mooncake support in torch.distribute…</b></li></ul>",
+      "_words": "and the in nccl release tcp to 16 2 can distributed mooncake pytorch store tls with announce are backend backends c10d changes collective collectives configured connect defined during encrypt endpoint excited features following functional many network new notes now of one opt peers per public python rendezvous support torch tpc traffic training transport we you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

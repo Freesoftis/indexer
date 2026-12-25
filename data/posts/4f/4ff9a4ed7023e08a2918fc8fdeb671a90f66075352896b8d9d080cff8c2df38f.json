@@ -1,0 +1,61 @@
+{
+  "url": "https://kiesow.net/rss/",
+  "posts": [
+    {
+      "link": "https://kiesow.net/the-year-journalism-leaves-the-middle-note-written-by-ai/",
+      "title": "The year journalism leaves the middle (note: written by AI)",
+      "description": "For the record, this is a summary of all 217 Nieman Lab 2027 predictions, summarized in Claude Code using Opus 5.5, in the narrative voice of the predictions with an…",
+      "date": "2026-12-19",
+      "topics": [
+        "predictions",
+        "ai",
+        "ai-writing"
+      ],
+      "description_html": "<blockquote>For the record, this is a summary of all 217 <a href=\"https://www.niemanlab.org/collection/predictions-2027/?ref=kiesow.net\">Nieman Lab 2027 </a>predictions, summarized in Claude Code using Opus 5.5, in the narrative voice of the predictions with an…</blockquote>",
+      "_words": "the a in of predictions this to 5 ai an had is it then with writing 2027 217 95 all as because by claude cliche code decided did each false filled for i inline ironically joke lab link llms narrative nieman no opus overly overwrought policy post prediction profundity publish record revise some strict summarized summary that themselves using verbose voice write written year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://kiesow.net/a-modest-proposal/",
+      "title": "A modest proposal",
+      "description": "On the tenth day of Predictionmas, I suggested that : More communities need to be ready to act immediately when a newsroom faces closure, or when there is a chance…",
+      "date": "2026-12-15",
+      "topics": [
+        "journalism",
+        "news"
+      ],
+      "description_html": "<p><a href=\"https://www.niemanlab.org/2026/12/the-year-vulture-capital-gets-bored-with-journalism/?ref=kiesow.net\">On the tenth day of Predictionmas, I suggested that</a>:</p><blockquote>More communities need to be ready to act immediately when a newsroom faces closure, or when there is a chance to p…</blockquote>",
+      "_words": "a the to of but i is journalism on suggested when act actually and attempts bad be below bros business chance closure communities day extraction faces faith finally finance find flip from future give if immediately in liberate local manifest model more near need new newsroom or out owners piece predictionmas proactively profit ready run side stayed tactics tenth that there they tried up version wh what where",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://kiesow.net/ai-disclosures-are-trust-theatre/",
+      "title": "AI Disclosures are trust theatre",
+      "description": "I won't pick on the station or network, but I saw this (very typical) AI-use disclosure this weekend: All facts in this report were gathered by journalists employed…",
+      "date": "2026-12-14",
+      "topics": [
+        "disclosure",
+        "ai-regulation",
+        "ai-writing"
+      ],
+      "description_html": "<p>I won't pick on the station or network, but I saw this (very typical) AI-use disclosure this weekend:</p><blockquote>All facts in this report were gathered by journalists employed by…</blockquote>",
+      "_words": "this a by i the k report to was were ai all am and article artificial assume authoring before being but checked conspicuously describe disclaimer disclosure does edited employed fact facts for from gathered going in information intelligence into journalists minor missing network news nit not on or our pick published reformat reformatt reformatting saw staff station story task tools typical use used very website weekend wont",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

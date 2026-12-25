@@ -1,0 +1,59 @@
+{
+  "url": "https://hkubota.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://hkubota.wordpress.com/2026/09/27/tea-which-ones-i-like/",
+      "title": "Tea – Which ones I like",
+      "description": "I like coffee. But at about 5 cups of coffee, sometimes I like to drink something else, especially when it’s close to bed time. Hot cocoa is great in winter, but I…",
+      "date": "2026-09-26",
+      "topics": [
+        "tea",
+        "coffee",
+        "flavours"
+      ],
+      "_words": "i and is like source the bonus but coffee nice quite teas this tier to 5 a abend about acidic also at bed beerengluck biomarkt bought c close cocoa cups drink else especially even fruity great has hot in its just liquorice list mint minty my neutraubling nicer no of one opinion orange personal root s smell something sometimes strong taste tea tee time various when winter with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://hkubota.wordpress.com/2026/09/27/new-linux-installs/",
+      "title": "New Linux Installs",
+      "description": "I tested to upgrade from Crostini to Baguette on my main ChromeOS machine. Nice, but /dev/dri is lost and that means no GPU acceleration available. Unfortunately Zed…",
+      "date": "2026-09-26",
+      "topics": [
+        "linux",
+        "zed-editor"
+      ],
+      "_words": "i to and my the chromeos crostini from linux means that unfortunately zed acceleration as available back baguette be build but codes dev do dri each editor essentials for friends git gpu have heres immediately in install is js lost machine main need nice no node old on re really rust server so some source subsystem switch system tested things tools upgrade useful wants went what wipe",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://hkubota.wordpress.com/2026/08/26/rust-and-sdl2-on-a-anbernic-rg40xx-v/",
+      "title": "Rust and SDL2 on a Anbernic RG40XX V",
+      "description": "While this is a rather specific combination, the RG40XX V is a neat little Linux machine with a nice display (640×480 pixel), a speaker, joystick, some buttons and…",
+      "date": "2026-08-25",
+      "topics": [
+        "rust"
+      ],
+      "_words": "a the is on i it and some to which while wifi with 480 640 after android but buttons combination developer display do does emulations enable for friendly go got guess gui harder idea installing joystick knulli learn linux little machine mainly make making mine more neat needed nice of phone pixel prep programs rather rg40xx running rust same speaker specific ssh this trick v wanted well work would",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

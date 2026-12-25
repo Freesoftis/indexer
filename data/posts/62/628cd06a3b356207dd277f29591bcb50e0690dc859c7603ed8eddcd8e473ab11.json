@@ -1,0 +1,58 @@
+{
+  "url": "https://www.paulsprogrammingnotes.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.paulsprogrammingnotes.com/2026/11/designing-3d-printed-part-openscad-llm.html",
+      "title": "Designing a 3D-printed part in OpenSCAD with ChatGPT and Claude Code",
+      "description": "A few years ago, a 6 in (150 mm) hole several feet deep appeared in a sidewalk near me. A civil engineer friend thinks a utility crew took a soil sample there, maybe…",
+      "date": "2026-12-11",
+      "topics": [
+        "cad",
+        "building-permits"
+      ],
+      "description_html": "<p>A few years ago, a 6 in (150 mm) hole several feet deep appeared in a sidewalk near me. A civil engineer friend thinks a utility crew took a soil sample there, maybe…</p>",
+      "_words": "a the i sidewalk city crew few have in that to 150 6 afterward ago and appeared been cable civil deep designed didnt digging doesnt done either engineer feet fiber first fix fixing for friend get had hole hope into it just laid legally makes maybe me mm much near nearby needs of optic permit plug printed quickly sample seem several so soil takes temporary there thinks this took utility weeks years you",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.paulsprogrammingnotes.com/2026/11/local-llm-redaction-before-cloud.html",
+      "title": "Using a local LLM to redact text before it goes to a cloud model",
+      "description": "Where it’s practical, I’d rather not give a cloud LLM personal details the task doesn’t need. OWASP’s Top 10 for LLM applications recommends the same. So I have a…",
+      "date": "2026-12-11",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Where it’s practical, I’d rather not give a cloud LLM personal details the task doesn’t need. <a href=\"https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM02_SensitiveInformationDisclosure.md\">OWASP’s Top 10 for LLM applications</a> recommends the same. So I have a loc…</p>",
+      "_words": "a the as cloud doesnt for i llm model my need so text to 10 16 27b 38 40 8 and applications be before big caught cpp deal details fake first gb give goes gpu have hosted id in is it its leak llama local logs m not of on one only owasps patterns personal planted practical qwen3 rather recommends redact redaction runs same secrets slip smart some still task that then this through top values where with wouldnt",
+      "_counts": {
+        "0": 5,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.paulsprogrammingnotes.com/2026/11/llm-wiki-in-a-git-repo.html",
+      "title": "Keeping an LLM wiki in a git repo",
+      "description": "Note-taking apps like Joplin and Obsidian never stuck for me. Writing notes is easy, but keeping them updated and linked is a chore. Now a coding agent (Claude Code)…",
+      "date": "2026-12-11",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Note-taking apps like Joplin and Obsidian never stuck for me. Writing notes is easy, but keeping them updated and linked is a chore. Now a coding agent (Claude Code)…</p>",
+      "_words": "and a i is agent an in it llm notes stuck that the them wiki abandon about andrej apps as before bit but chore claude code coding condenses current docs does easy for gist git had has his joplin karpathy keeping keeps knew like linked markdown material me my named never note now obsidian pattern people recently repo research says source taking their this updated upkeep why wikis writes writing wrote your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

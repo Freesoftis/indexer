@@ -1,0 +1,59 @@
+{
+  "url": "https://rachelmanija.dreamwidth.org/data/atom",
+  "posts": [
+    {
+      "link": "https://rachelmanija.dreamwidth.org/2877222.html",
+      "title": "Little Queer Library",
+      "description": "I just won a grant from Mountain Provisions and the LGBTQ+ Council , which began offering grants this year to benefit the queer community in our small, rural,…",
+      "date": "2026-12-18",
+      "topics": [
+        "libraries",
+        "book-sales"
+      ],
+      "description_html": "I just won a grant from <a href=\"https://www.mountainprovisions.coop/lgbtq\">Mountain Provisions and the LGBTQ+ Council</a>, which began offering grants this year to benefit the queer community in our small, rural, mountain…",
+      "_words": "a queer the to and will be bookshop grant have i it library little mountain sign all anyone applied area began benefit book books clay community council create do explaining filled for free from grants in inviting is just kinds lgbtq+ my not note of offering one our outside paper provisions received rural small take that this wants what which who with won year you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://rachelmanija.dreamwidth.org/2876766.html",
+      "title": "What We Are Seeking, by Cameron Reed",
+      "description": "This is the long-awaited second novel by Cameron Reed, who published The Fortunate Fall under a different name before transitioning. John Maraintha is a doctor from…",
+      "date": "2026-12-16",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": "<br><br>This is the long-awaited second novel by Cameron Reed, who published <i>The Fortunate Fall</i> under a different name before transitioning. <br><br>John Maraintha is a doctor from a…",
+      "_words": "the a all and has is not of who aliens an are awaited barbarity been before by cameron circumstances colony complicated deadly different doctor does fall for forests fortunate from him horrific if inimical john known life local long maraintha marooned mostly much name novel odd on outright planet plants practice problem published reed sapient scrubby second suit that they this through transitioning uncertainly under very with world worst",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://rachelmanija.dreamwidth.org/2875085.html",
+      "title": "The Peacock Garden, by Anita Desai",
+      "description": "A while back I discovered that the New York Review of Books (Kids) had a form where you could write in and suggest a children's book for them to reprint. I wrote in…",
+      "date": "2026-12-09",
+      "topics": [
+        "books",
+        "book-reviews"
+      ],
+      "description_html": "<br><br>A while back I discovered that the New York Review of Books (Kids) had a form where you could write in and suggest a children's book for them to reprint. I wrote in a…",
+      "_words": "a i book in of review the and back because childrens that them this to you am anita books but buy by can copying could desai discovered explain for form from garden girl h had heard hides indian it kids lo me muslim my named never new now old parts peacock pretty reprint reprinted reprinting so suggest suggested sure they very was where while why with write wrote york young zuni",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "http://scripting.com/rss.xml",
+  "posts": [
+    {
+      "link": "http://scripting.com/2026/12/19.html#a231850",
+      "title": null,
+      "description": "I've been urging Manton to offer his suite of connections as a product separate to micro.blog. Now he has a beautiful user interface , my guess coded with Claude,…",
+      "date": "2026-12-19",
+      "topics": [
+        "links"
+      ],
+      "description_html": "I've been urging <a href=\"https://www.manton.org/2026/12/19/rolling-out-a-new-page.html\">Manton</a> to offer his suite of connections as a product separate to micro.blog. Now he has a <a href=\"https://www.manton.org/2026/12/19/rolling-out-a-new-page.html\">beautiful user interface</a>, my guess coded with Claude, it's…",
+      "_words": "a to i dont editor have its manton my product with also and another any as at automatically be beautiful been blog but by claude coded compelling confusion connections distributed everyone for g guess happily has he his id inc interface ive know least like linkblog love micro need now of offer pay people posts presenting separate service so such suite thats their this urging use user wants what without would",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "http://scripting.com/2026/12/19.html#a231530",
+      "title": null,
+      "description": "Democrats act like there is some virtue in…",
+      "date": "2026-12-19",
+      "topics": [
+        "elections"
+      ],
+      "description_html": "Democrats act like there is some virtue in be…",
+      "_words": "is some act ass being democrats electorate for i in kick like meanwhile nice the them there think to vigor virtue waiting with",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "http://scripting.com/2026/12/19/180502.html?title=dynastiesAreBoring",
+      "title": "Dynasties are boring",
+      "description": "In the years the Miami Heat were repeating every season as the champ or runner up (years 2011-2014), I kept wondering how they could get motivated for each new…",
+      "date": "2026-12-19",
+      "topics": [
+        "basketball",
+        "sports"
+      ],
+      "description_html": "<p>In the years the Miami Heat were repeating every season as the champ or runner up (years 2011-2014), I kept wondering how they could get motivated for each new season…</p>",
+      "_words": "the they years after and first how i kept season thing winning 2011 2014 2015 2022 about all as better business cant champ championship climb climbed could do each every for freaking from get golden happened heat hill in is it its miami motivated new on or propose reasoned relevant repeating runner same state than then there this time to up warriors were whole with wondering you",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

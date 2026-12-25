@@ -1,0 +1,56 @@
+{
+  "url": "https://www.garron.blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.garron.blog/posts/two-days-in-montevideo.html",
+      "title": "Two days in Montevideo",
+      "description": "After the eventful days in Asunción, work took me a little further south, to the Río de la Plata.…",
+      "date": "2026-12-15",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "After the eventful days in Asunción, work took me a little further south, to the Río de la Plata. Th…",
+      "_words": "the a asuncion i in me with after afterward an and asado before belly classic colleagues day days de effort eventful full further had la landed little lot ma monday my of on paraguayan plata rio south started storm to took trip welcomed when work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.garron.blog/posts/dedicember-kev-quirk.html",
+      "title": "Dedicember: Kev Quirk",
+      "description": "This December, Robert Birming invited us to write a post dedicated to a blogger we admire. Mine is…",
+      "date": "2026-12-15",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "This December, Robert Birming invited us to write a post dedicated to a blogger we admire. Mine is e…",
+      "_words": "i a blog the his to was 2013 admire around at back birming blogger current december dedicated did easy find first found go2linux how invited is it kev kevs mine no of one post quirk refugeeks robert running site tech then this time us wasnt we write",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.garron.blog/posts/asuncion-a-storm-night.html",
+      "title": "A night in the dark",
+      "description": "I'm once again in Asunción, Paraguay, for work. I took a midnight flight and landed on Monday at 3…",
+      "date": "2026-12-09",
+      "topics": [
+        "sleep"
+      ],
+      "description_html": "I'm once again in Asunción, Paraguay, for work. I took a midnight flight and landed on Monday at 3 a…",
+      "_words": "a monday and on to 3 after again asuncion at be because both day declared flight for government h holiday hours i im in it landed long m make midnight of off once paraguay sleep so supposed the then three took tuesday was we weekend were work working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

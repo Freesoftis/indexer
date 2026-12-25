@@ -1,0 +1,57 @@
+{
+  "url": "https://www.newinbooks.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.newinbooks.com/must-read-mystery-and-thriller-books-for-suspense-lovers-2026/",
+      "title": "Must-Read Mystery and Thriller Books for Suspense Lovers",
+      "description": "Explore Mystery and Thriller books packed with dangerous secrets, high-stakes investigations, and races against time. From…",
+      "date": "2026-12-18",
+      "topics": [
+        "crime-fiction"
+      ],
+      "description_html": "Explore Mystery and Thriller books packed with dangerous secrets, high-stakes investigations, and races against time. From in…",
+      "_words": "and keep of the a accused against books conspiracies dangerous deaths explore for from gripping guessing high holiday international investigations just love mayhem murder mystery out packed perfect races reach readers secrets sharp stakes stories suspense suspicious teenager tension that them these thriller time to truth twists who with",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.newinbooks.com/romance-books-that-make-every-love-story-unique-2026/",
+      "title": "Romance Books That Make Every Love Story Unique",
+      "description": "Explore Romance books filled with dangerous obsessions, second chances, and irresistible sparks. From a business rival…",
+      "date": "2026-12-18",
+      "topics": [
+        "reading",
+        "book-reviews",
+        "love"
+      ],
+      "description_html": "Explore Romance books filled with dangerous obsessions, second chances, and irresistible sparks. From a business rival tur…",
+      "_words": "a and love with addictive books bring business chances convenience cowboys dangerous explore fiction filled first for from grumpy high holiday interest into irresistible marriage mix mysteries obsessions of perfect readers relationships rival romance romantic second sparks stakes stories tension the these to turned unexpected who",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.newinbooks.com/new-literary-fiction-books-worth-adding-to-your-reading-list-2026/",
+      "title": "New Literary Fiction Books Worth Adding to Your Reading List",
+      "description": "Explore Literary Fiction shaped by secrets, resilience, and the forces that alter a life’s course. From a devil’s quiet…",
+      "date": "2026-12-18",
+      "topics": [
+        "fiction",
+        "book-reviews"
+      ],
+      "description_html": "Explore Literary Fiction shaped by secrets, resilience, and the forces that alter a life’s course. From a devil’s quiet schemes…",
+      "_words": "and a fiction to alter ambition bloodstained bonds bring by characters compelling conflicts course devils drama duty enduring enjoy explore for forces from high history human ideal layered life lifes literary painting quiet readers resilience richly schemes scientific secrets shaped stakes stories that the these thoughtful vividly who with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

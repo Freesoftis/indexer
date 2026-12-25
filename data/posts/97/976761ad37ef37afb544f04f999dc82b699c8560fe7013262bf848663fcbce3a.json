@@ -1,0 +1,50 @@
+{
+  "url": "https://ludovic.chabant.com/feed/",
+  "posts": [
+    {
+      "link": "https://ludovic.chabant.com/blog/2026/12/19/094000-6/",
+      "title": "I DON’T LIKE COMPUTER ANYMORE https://www.youtube.com/shorts/V6_byL8G_Z4",
+      "description": "I DON’T…",
+      "date": "2026-12-19",
+      "topics": [
+        "computers"
+      ],
+      "description_html": "I DON’T L…",
+      "_words": "anymore computer dont i like",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://ludovic.chabant.com/blog/2026/12/18/121300/",
+      "title": "“TikTok fined $2 billion—largest yet under strict EU tech",
+      "description": "“TikTok fined $2 billion—largest yet under strict EU tech law” : I’m pretty happy to see…",
+      "date": "2026-12-18",
+      "topics": [
+        "tiktok",
+        "eu-policy"
+      ],
+      "description_html": " <p><a href=\"https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/\">“TikTok fined $2 billion—largest yet under strict EU tech law”</a>: I’m pretty happy to see these…</p>",
+      "_words": "see the to and do eu will 2 actually be billion but canada collected coverage fine fined fines happening happy i id im it kinds largest law love of on press pretty really same strict tech these tiktok under want what whether with yet",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://ludovic.chabant.com/blog/2026/12/18/110610/",
+      "title": "Claude could one-shot this kind of picture too I",
+      "description": "Claude could…",
+      "date": "2026-12-18",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "Claude could one-s…",
+      "_words": "claude could guess i kind of one picture shot this too",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

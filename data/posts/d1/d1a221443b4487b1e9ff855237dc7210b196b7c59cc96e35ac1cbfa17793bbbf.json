@@ -1,0 +1,61 @@
+{
+  "url": "https://robsrules.blog/feed/",
+  "posts": [
+    {
+      "link": "https://robsrules.blog/fort-lauderdale/",
+      "title": "Fort Lauderdale",
+      "description": "Traveled to Fort Lauderdale, Florida a few weeks ago for a business function. Like Naples earlier this year, I have not bee to Lauderdale in a very long time - maybe…",
+      "date": "2026-12-18",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "<p>Traveled to Fort Lauderdale, Florida a few weeks ago for a business function. Like Naples earlier this year, I have not bee to Lauderdale in a very long time - maybe…</p>",
+      "_words": "the a and boats of to house i in lauderdale like value 20 across ago area beautiful bee boat business canals combined directly earlier easily everywhere exceeded few florida for forgot fort function had have his how intercoastal is it long lots maybe much naples not on picture really restaurant taxis this three time tons traffic traveled venice very water waterway we weeks went whose with year years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://robsrules.blog/naples-florida/",
+      "title": "Naples, Florida",
+      "description": "Spend the weekend in Naples, Florida (as opposed to Italy, which several of my friends thought when I first told them i was going to Naples - I wish...). I have not…",
+      "date": "2026-12-18",
+      "topics": [
+        "italy",
+        "travel",
+        "real-estate"
+      ],
+      "description_html": "<p>Spend the weekend in Naples, Florida (as opposed to Italy, which several of my friends thought when I first told them i was going to Naples - I wish...). I have not b…</p>",
+      "_words": "i in the a and naples of to florida is lot many not thought was 30 as beautiful been big business condos day drive enough even first friends going have homes industry it italy just lots more my nice opposed or over part residences season seasonal several since southwest spend summer than them then through time told touristy town trip vacant weekend when which winter wish years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://robsrules.blog/preparation-not-prediction/",
+      "title": "RULE: Preparations Not Predictions",
+      "description": "Prepare, Don't Predict I have come to believe that it is better to prepare for life's circumstances than predict them.. Our predictions are often wrong. Humans are…",
+      "date": "2026-12-05",
+      "topics": [
+        "predictions",
+        "optimism"
+      ],
+      "description_html": "<h1>Prepare, Don't Predict</h1><p>I have come to believe that it is better to prepare for life's circumstances than predict them..</p> <p>Our predictions are often wrong. Humans are vul…</p>",
+      "_words": "to and are dont we be for group have it just our predict prepare the too animals believe belong better circumstances come contrast cor crowd future good hard humans i in is lifes match not of often optimistic over part perceptions pessimistic predicting predictions preparations reactions reality simply social than that them think thoughts up vulnerable want wired with wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

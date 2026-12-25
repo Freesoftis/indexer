@@ -1,0 +1,55 @@
+{
+  "url": "https://xiaofengyue.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://xiaofengyue.com/2026-10-06/jev",
+      "title": "Jev and the Return of Fuzziness",
+      "description": "You are absolutely right! I have lost count of how many times Claude had said that to me at work (in fact there used to be a website just to track it). The pandering…",
+      "date": "2026-10-06",
+      "topics": [
+        "ai"
+      ],
+      "_words": "to just of you a ai and be claude in it that the absolutely also are asserting at been but chatgpt compliments constant could count encouraging even excessively fact far from genius google had has have hear hit how i idea if issue like lost many me nail name never not on opinions pandering real response right said stroke t there they theyre this times track truth used validations was website with work youd your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://xiaofengyue.com/2025-11-11/colors",
+      "title": "Autumn Hues",
+      "description": "I’m gonna give you some color see see . Literally. :) And here are some colors. Earlier this spring, I went to Rainbow Mountain, aka Zhangye Danxia Landform…",
+      "date": "2025-11-11",
+      "topics": [
+        "colors",
+        "autumn"
+      ],
+      "_words": "and i rainbow this to a been colors mountain see some the year 25 about aka are bef between bit busy but catch china color cool danxia did earlier enough for geological give gonna here hmm how im in incredibly is its ive landform lbs literally lost lucky many me mention of on other over park real since smiley spring stuff that then top wanting was went work workouts write you zhangye",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://xiaofengyue.com/2025-01-03/ai-notes-recsys",
+      "title": "AI Notes: Recommender",
+      "description": "The difference between life and the movies is that a script has to make sense, and life doesn’t . ― Joseph L. Mankiewicz 1 That being said, I am guilty as charged, a…",
+      "date": "2025-01-03",
+      "topics": [
+        "movies"
+      ],
+      "_words": "i to and a life that am as busier for get movies of the 1 although at back be became being between carve charged difference doesnt frequent from getting guess guilty harder has have in is its joseph junkie kind l least luxuries make mankiewicz me more movie not or out point push said script sense services starting streaming theatres this time tons us used various watched with work",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "http://bair.berkeley.edu/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "title": "BAIR at CDC 2026",
+      "description": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops…",
+      "date": "2026-12-14",
+      "topics": [
+        "conferences",
+        "hawaii"
+      ],
+      "description_html": "<p></p> <p>The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on…</p>",
+      "_words": "the and december on 15 berkeley by control day in papers with 14 18 2026 30 65th affiliated agent along are at authors below browse cdc chair conference decision for hawaiian hawaiʻi hilton honolulu ieee including learning listed multi official participation place preceded predictive presenting program researchers robotics roles safe schedule session systems takes topics village workshop workshops",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "description": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that…",
+      "date": "2026-12-14",
+      "topics": [
+        "machine-learning",
+        "scalability"
+      ],
+      "description_html": " <p><strong>Figure 1. A neuron-level scaling law.</strong> We study how neuron populations scale using Rosetta Neurons (<a href=\"https://arxiv.org/abs/2306.09346\">Dravid*, Gandelsman* et al., 2023</a>): “universal” MLP neurons that re…</p>",
+      "_words": "neurons a neuron we and in law mlp models observe of population that total 1 2023 absolute across al but count different dravid et figure follows fraction further gandelsman grow how identify language level means model number occupy populations power recur rosetta scale scaling separately shrinking size study sublinear the their these they this universal using vision within",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "description": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL…",
+      "date": "2026-12-13",
+      "topics": [
+        "diffusion-models"
+      ],
+      "description_html": " Epoch 0 Epoch 50 <p>Results from before and after our human preference RL post-training. No CFG is used in either image.</p> <p>We set out to find a simple, grounded RL post-tr…</p>",
+      "_words": "the a in rl and diffusion epoch flow image of post that to training we 0 50 about after algorithm before by cfg difference direction either favor fdfo few find finite flows for from generators grounded human is lead made method model more new no observations online optimization our out paired preference pulling reduces results sampling set simple structure trajectories updates used variance velocity",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

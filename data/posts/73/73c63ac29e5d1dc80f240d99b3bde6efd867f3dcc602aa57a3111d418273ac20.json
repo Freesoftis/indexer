@@ -1,0 +1,59 @@
+{
+  "url": "http://stratechery.com/feed/",
+  "posts": [
+    {
+      "link": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "title": "2026.51: Widgets and Workbenches",
+      "description": "Welcome back to This Week in Stratechery! As a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai"
+      ],
+      "description_html": " <p>Welcome back to This Week in Stratechery!</p> <p>As a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted li…</p>",
+      "_words": "in this week of stratechery the to you a were additionally ai an are as back box bundle complete content control delivery devices dont each emails every everyone favorites few for free friday future have here highlighted his if is links no note on our out over overview please podcast receive reminder send sending settings tech that there uncheck want we welcome what world your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "description": "Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify. YouTube Spotify In addition, on Sunday there will…",
+      "date": "2026-12-18",
+      "topics": [
+        "videos"
+      ],
+      "description_html": " <p>Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.</p> <h3>YouTube</h3> <h3>Spotify</h3> <p>In addition, on Sunday there will be…</p>",
+      "_words": "on you subscriber the and can feed only spotify to your youtube a added addition agents are at available be debugging do emails episode era finance first fm for going have havent if in include is it more movies not or out personal player podcast send sharp sharptech so software sports sunday tech there these this time topics two video watch watches ways we weeks why will worries yet",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "description": "Listen to this post: Good morning, This week’s Stratechery Interview is with Amazon CEO Andy Jassy . Jassy joined Amazon three weeks before its IPO, became Jeff…",
+      "date": "2026-12-17",
+      "topics": [
+        "tech-executives",
+        "entrepreneurs",
+        "ai-business"
+      ],
+      "description_html": " <p><strong>Listen to this post:</strong></p> <p>Good morning,</p> <p>This week’s Stratechery Interview is with Amazon CEO <a href=\"https://x.com/ajassy\">Andy Jassy</a>. Jassy joined Amazon three weeks before its IPO, became Jeff Bezos’…</p>",
+      "_words": "jassy the bezos ceo in this to amazon aws before he interview of weeks 2021 after amazons andy as assistant became businesses creation down explore good if important including into ipo is its jassys jeff job joined journey leading listen making morning most one only post said step stratechery succeeded take technical then three we were why willing with world woul would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

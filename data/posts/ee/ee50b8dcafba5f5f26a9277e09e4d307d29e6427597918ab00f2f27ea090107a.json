@@ -1,0 +1,59 @@
+{
+  "url": "https://sympmarc.com/feed/",
+  "posts": [
+    {
+      "link": "https://sympmarc.com/2026/12/15/the-journey-was-part-of-the-trip-part-1-no-destination-in-mind/",
+      "title": "The Journey Was Part of the Trip – Part 1: No Destination in Mind",
+      "description": "On February 16, 2026, I asked Microsoft Copilot a pretty ordinary question: First trip to Japan. We’d like to see great things. What’s a common itinerary It was…",
+      "date": "2026-12-15",
+      "topics": [
+        "japan-travel",
+        "travel"
+      ],
+      "description_html": " <p>On February 16, 2026, I asked Microsoft Copilot a pretty ordinary question:</p> <blockquote> <p><em>First trip to Japan. We’d like to see great things. What’s a common itinerary</em></p> </blockquote> <p>It was exact…</p>",
+      "_words": "a to copilot first it japan like of question there trip was 16 2026 agent and anything ask asked been but common conventional different exactly february friend google great had hiroshima i including itineraries itinerary kanazawa kyoto lengths microsoft might on or ordinary osaka particularly places planning pretty remar responded see several someone sort the things tokyo travel useful wasnt wed whats who with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://sympmarc.com/2026/12/02/the-ai-knowledge-portability-problem-part-5-taking-my-knowledge-with-me/",
+      "title": "The AI Knowledge Portability Problem – Part 5: Taking My Knowledge with Me",
+      "description": "In the first four parts of this series, I’ve described my efforts to preserve the knowledge I’ve accumulated through Copilot conversations and move it between…",
+      "date": "2026-12-02",
+      "topics": [
+        "building-with-ai"
+      ],
+      "description_html": " <p><em>In the first four parts of this series, I’ve described my efforts to preserve the knowledge I’ve accumulated through Copilot conversations and move it between Microso…</em></p>",
+      "_words": "ive the this to a about and been copilot it microsoft what 365 accomplished accumulated all along between built conversations described discovered do doing efforts explored few first four graph how i im in investi knowledge limitations means move my note now of originally out parts powershell preserve project quite scripts series set skills tenants that thinking through throughout using way we wrote",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://sympmarc.com/2026/12/02/the-ai-knowledge-portability-problem-part-4-getting-my-copilot-conversations-out-with-microsoft-graph/",
+      "title": "The AI Knowledge Portability Problem – Part 4: Getting My Copilot Conversations Out with Microsoft Graph",
+      "description": "In Part 3, I described how Copilot could find my old conversations and give me links to them, but couldn’t reliably retrieve their complete contents. Microsoft Graph…",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": " <p><em>In Part 3, I described how Copilot could find my old conversations and give me links to them, but couldn’t reliably retrieve their complete contents. Microsoft Graph…</em></p>",
+      "_words": "to and copilot i been could how me this 3 a about actually also another at blog both but complete contents conversations couldnt decided described doing draft edit extensively find get github give graph has help helping history im impro in ive links microsoft my note offer old part posts powershell project recover reliably retrieve review scripts see seemed so that the their them these throughout using way what write",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

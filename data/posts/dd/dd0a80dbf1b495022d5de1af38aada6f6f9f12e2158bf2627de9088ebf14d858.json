@@ -1,0 +1,60 @@
+{
+  "url": "https://burgeonlab.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://burgeonlab.com/blogroll/",
+      "title": "Blogroll: Interesting Sites and Creators",
+      "description": "[Note: This page contains regularly updated or dynamic content (e.g., guestbook, changelog). Feed readers may show stale versions. View the latest version here .]…",
+      "date": "2026-12-14",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": " <p><i>[Note: This page contains regularly updated or dynamic content (e.g., guestbook, changelog). Feed readers may show stale versions. <a href=\"https://burgeonlab.com/blogroll/\">View the latest version here</a>.]</i></p> <p>Welc…</p>",
+      "_words": "i page a are as be cool or sites that the this will 1 and appreciate blogroll changelog collection common comprehensive contains content creators curated discover dynamic e feed g good guestbook here in inclu its just latest many may more my never no note occasionally of order particular people readers regularly show slash stale there think to too updated updating version versions view warning websites welcome",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://burgeonlab.com/blog/hugo-tips-and-tricks/",
+      "title": "Hugo (Static Site Generator) CMS: Tips and Tricks",
+      "description": "Here are some notes of things I’ve learnt while using Hugo as my main CMS. I will be updating this post as I discover new tips and tricks. Hope it helps! Guides By…",
+      "date": "2026-11-12",
+      "topics": [
+        "hugo",
+        "static-site-generators"
+      ],
+      "description_html": "<p>Here are some notes of things I’ve learnt while using Hugo as my main CMS. I will be updating this post as I discover new tips and tricks. Hope it helps!</p> <h2>Guides By Ot…</h2>",
+      "_words": "hugo i as a add and by discover guides it me more will across alec another are athanasia be came cms few finally git good guide helped helps here heres hope if ill ive know learnt let list main mo modules mowinckel my new notes of or other post read resources sargent some submodules template that the them things this tips to tricks understand understanding updating user users using vs while youve",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://burgeonlab.com/blog/100daystooffload-2026/",
+      "title": "First Time Finisher: 100 Days To Offload Blogging Challenge",
+      "description": "This will officially be marked as post no. 100 for my first ever #100DaysToOffload challenge! 🎉 I can’t believe I made it with around 80 days to spare. If I recall…",
+      "date": "2026-10-23",
+      "topics": [
+        "blogging",
+        "challenges"
+      ],
+      "description_html": "<p>This will officially be marked as post no. 100 for my first ever <a href=\"https://100daystooffload.com/\">#100DaysToOffload</a> challenge! 🎉</p> <p>I can’t believe I made it with around 80 days to spare. If I recall co…</p>",
+      "_words": "i it to challenge the as be first in like my this time was 100 100daystooffload 80 a accomplishing ambitious an and around at barrier believe blogging broken cant complete confident correctly could days ever fair feels for home if impossible internet ive made marked me mind no of officially on participated post posting recall regularly sounded spare status take task up wasnt will with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

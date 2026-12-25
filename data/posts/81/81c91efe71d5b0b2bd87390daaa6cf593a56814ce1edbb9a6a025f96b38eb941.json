@@ -1,0 +1,59 @@
+{
+  "url": "https://askleo.com/feed/",
+  "posts": [
+    {
+      "link": "https://askleo.com/whats-the-difference-between-microsoft-defender-and-microsoft-defender/",
+      "title": "What’s the Difference Between Microsoft Defender and Microsoft Defender?",
+      "description": "If you get an email saying Microsoft Defender needs an update, even though your Windows updates are automatic, it might not be a scam. Microsoft uses the Defender…",
+      "date": "2026-12-18",
+      "topics": [
+        "windows",
+        "microsoft",
+        "software-updates"
+      ],
+      "description_html": "<p>If you get an email saying Microsoft Defender needs an update, even though your Windows updates are automatic, it might not be a scam. Microsoft uses the Defender nam…</p>",
+      "_words": "defender microsoft get the an and different how newsletter that to update a apart are ask askleo at automatic be between computing confident difference email even for from handle heres https if in it least leo matters might most name needs not notice one safely saying scam tell them things though two updated updates uses ways weekly whats which windows you your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://askleo.com/thinking-about-ai-ai-misuse/",
+      "title": "Thinking About AI: AI Misuse",
+      "description": "AI can do amazing things, but not everyone uses it for good. From fake photos and cloned voices to scams, snooping,…",
+      "date": "2026-12-17",
+      "topics": [
+        "using-ai",
+        "ai-risks",
+        "ai"
+      ],
+      "description_html": "<p>AI can do amazing things, but not everyone uses it for good. From fake photos and cloned voices to scams, snooping, and…</p>",
+      "_words": "ai the and about can do from it newsletter things a amazing ask askleo at but cloned com computing confident darker everyone fake for get good heres https leo look me misuse most not of photos risks scams side snooping that thinking to two uses voices weekly worry worse you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://askleo.com/is-google-biased/",
+      "title": "Is Google Biased?",
+      "description": "Google's results are biased; just not how you'd think. I'll discuss three real sources…",
+      "date": "2026-12-16",
+      "topics": [
+        "google"
+      ],
+      "description_html": "<p>Google's results are biased; just not how you'd think. I'll discuss three real sources of…</p>",
+      "_words": "the biased get how newsletter to along and are ask askleo bias bring closer com computing confident discuss from google googles https ill is just leo not of one real results sources think three truth weekly you youd",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    }
+  ]
+}

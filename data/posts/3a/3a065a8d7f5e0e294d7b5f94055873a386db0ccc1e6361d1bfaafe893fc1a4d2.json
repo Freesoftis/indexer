@@ -1,0 +1,58 @@
+{
+  "url": "https://jweekly.com/feed/",
+  "posts": [
+    {
+      "link": "https://jweekly.com/2026/12/18/holocaust-play-the-obligation-returns-to-a-changed-america/",
+      "title": "Holocaust play ‘The Obligation’ returns to a changed America",
+      "description": "A Holocaust survivor arriving in the United States after World War II looks out from a crowded ship and sees the Statue of Liberty. It is a moment of hope after an…",
+      "date": "2026-12-19",
+      "topics": [
+        "theatre",
+        "movies"
+      ],
+      "description_html": " <p>A Holocaust survivor arriving in the United States after World War II looks out from a crowded ship and sees the Statue of Liberty. It is a moment of hope after an un…</p>",
+      "_words": "a the and by of after grunwald holocaust in san 17 7 actor an arriving at carlin companys crowded directed downtown drama educator francisco from hope ii is it jan liberty looks marin moment nancy obligation one opening option out person play playwright rafael roger run scene sees shakespeare ship states statue streaming survivor ta theater to tragedy unimaginable united victor war will with world written",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://jweekly.com/2026/12/18/comedy-drag-and-chinese-food-bay-area-jewish-events-on-dec-24-and-25/",
+      "title": "Comedy, drag and Chinese food: Jewish events on Dec. 24 and 25",
+      "description": "Christmas poses a dilemma for some Jews. The world around us is closed, and non-Jewish friends are busy. While everyone else unwraps gifts and sips eggnog, what’s a…",
+      "date": "2026-12-18",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " <p>Christmas poses a dilemma for some Jews. The world around us is closed, and non-Jewish friends are busy. While everyone else unwraps gifts and sips eggnog, what’s a J…</p>",
+      "_words": "a to and around christmas for is jews that the us 57 67 according american among any are area bay busy celebrate chinese closed comedy day december did dilemma do dont drag eating eggnog else everyone food friends from gifts group in jew jewish let miss movie must non of one option options other pew poses released research rounded screenings shows sips so some standup survey thats unwraps up we weve whats while world",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jweekly.com/2026/12/18/new-books-on-forgotten-jewish-women-artists-parenting-graphic-design/",
+      "title": "New books on female artists, parenting, graphic design",
+      "description": "Books coverage is supported by a generous grant from The Milton and Sophie Meyer Fund. This is J.’s semi-regular column featuring new releases across genres by…",
+      "date": "2026-12-18",
+      "topics": [
+        "book-reviews",
+        "novel-plots",
+        "authors"
+      ],
+      "description_html": " <h4><strong><em>Books coverage is supported by a generous grant from The Milton and Sophie Meyer Fund.</em></strong></h4> <p>This is J.’s <a href=\"https://jweekly.com/2026/04/27/new-jewish-books-rabbi-brian-lurie-catskills-the-artist-who-fought-hitler/\">semi-regular column</a> featuring new releases across genres by Jewish…</p>",
+      "_words": "and books a by is new the 222 about across an artists at authors been bookstore busy california can column coverage creating design dr dream eden featuring female find fluent forging forgotten from fund generous genres grant graphic have impossible in j jan jewish krupp krupps legendary local making memoi meyer milton more northern of online or pages parenting r regular releases s semi sophie supported these this vineyard works writers you your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://www.sandordargo.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.sandordargo.com/blog/2026/12/18/humble-pi",
+      "title": "Humble Pi: When Math Goes Wrong in the Real World by Matt Parker",
+      "description": "I recently read Humble Pi by Matt Parker and I found it fascinating. It’s both mathematical and funny at the same time. Yes! Fun…",
+      "date": "2026-12-17",
+      "topics": [
+        "math",
+        "pi"
+      ],
+      "description_html": " I recently read Humble Pi by Matt Parker and I found it fascinating. It’s both mathematical and funny at the same time. Yes! Fun wit…",
+      "_words": "and is math simple all at i it mathematical not the we with a after are around basis both built but by computers daily engineers even fascinating find for found fun funny humble if its majority matt might on parker pi possible principles read recently relatively same software them time vast work yes",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.sandordargo.com/blog/2026/12/16/cpp26-reflection-part-2-syntax",
+      "title": "C++26 Reflection: The Basic Syntax",
+      "description": "Last week, we had a quick intro to C++26’s probably most important feature: reflection. We saw that reflection in general is both…",
+      "date": "2026-12-15",
+      "topics": [
+        "c++"
+      ],
+      "description_html": " Last week, we had a quick intro to C++26’s probably most important feature: reflection. We saw that reflection in general is both ab…",
+      "_words": "we a about both c++ code introspection reflection saw that 26 26s also an and as basis bit emphasis extension feature for general generation had if important in injection intro is it its last makes maybe meaningful more most of offers often on point probably quick sense standards the think to upcoming week which with you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.sandordargo.com/blog/2026/12/09/cpp26-reflection-part-1-intro",
+      "title": "C++ Reflections What is it and why does it matter?",
+      "description": "You’ve defined an enum class in C++ - strongly typed, scoped, and safe. But the moment you want to print it as a string, you’re…",
+      "date": "2026-12-08",
+      "topics": [
+        "enums"
+      ],
+      "description_html": " You’ve defined an enum class in C++ - strongly typed, scoped, and safe. But the moment you want to print it as a string, you’re stuc…",
+      "_words": "a and to every in string the you an as boilerplate built but c++ class defined do don enum enums exactly feels for is it kind like lookup macro moment more much no of print problem promises reflection safe scoped single so solution solve strongly stuck switch table that theres this time typed unnecessary want we write youre youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

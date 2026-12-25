@@ -1,0 +1,57 @@
+{
+  "url": "https://txemaleon.com/feed.rss",
+  "posts": [
+    {
+      "link": "https://txemaleon.com/writing/developer-turns-macbook-trackpad-into-a-speaker-using-haptic-motor",
+      "title": "Developer Turns MacBook Trackpad Into a Speaker Using Haptic Motor",
+      "description": "Hartley Charlton in Developer Turns MacBook Trackpad Into a Speaker Using Haptic Motor for MacRumors: A new free tool makes a MacBook's Force Touch trackpad produce…",
+      "date": "2026-11-25",
+      "topics": [
+        "computer-mice"
+      ],
+      "description_html": "<p>Hartley Charlton in <a href=\"https://www.macrumors.com/2026/11/23/macbook-trackpad-turns-into-a-speaker/\">Developer Turns MacBook Trackpad Into a Speaker Using Haptic Motor</a> for MacRumors:</p> <blockquote>A new free tool makes a MacBook's Force Touch trackpad produce s…</blockquote>",
+      "_words": "a the trackpad and developer force haptic makes motor shared speaker tool touch are as by called charlton clicks cody collier comes computers demonstration driving even feel for free from glass hartley in into is it its macbook macbooks macrumors music muted new no normally on open produce project recently small source speakers speech that though turns uses using vibrating when who x",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://txemaleon.com/writing/noah-dunnagan-about-the-proled-display",
+      "title": "Noah Dunnagan about the Proled display",
+      "description": "Noah Dunnagan about the Macbook Proled on X : Touch screen is not for me. As an engineer who uses it in clamshell about 60% of the time, it does not make sense to…",
+      "date": "2026-11-11",
+      "topics": [
+        "touchscreens",
+        "displays",
+        "apple"
+      ],
+      "description_html": "<p>Noah Dunnagan about the Macbook Proled on <a href=\"https://x.com/itsnoahd/status/2120248767618166961\">X</a>:</p> <blockquote>Touch screen is not for me. As an engineer who uses it in clamshell about 60% of the time, it does not make sense to have…</blockquote>",
+      "_words": "it is the about on to as in not 60 a absolutely also an and apple be can check clamshell correct critique day disappointing does double dunnagan dynamic engineer ever fingerprints for from genuinely had have his i island ive jobs laptop laptops life macbook make me most my noah of pointless proled screen seen sense something steve suck take tha that thing this time too touch touched touchscreen uses using when who x",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://txemaleon.com/writing/openai-acquires-odessia",
+      "title": "OpenAI Acquires Odessia",
+      "description": "Francis Davidson in OpenAI…",
+      "date": "2026-11-11",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "<p>Francis Davidson in <a href=\"https://x.com/FDavidsonT/status/2120214953349263473\">OpenAI Acq…</a></p>",
+      "_words": "acquires and cratered davidson francis has in odessia on openai planning process roi the",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

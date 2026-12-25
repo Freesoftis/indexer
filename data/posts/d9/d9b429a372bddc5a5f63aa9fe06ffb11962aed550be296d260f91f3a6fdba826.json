@@ -1,0 +1,57 @@
+{
+  "url": "https://renatogolia.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://renatogolia.com/2026/12/18/the-configuration-must-flow/",
+      "title": "The configuration must flow",
+      "description": "With Dune: Part Three coming to cinemas, I couldn’t resist borrowing one of the most recognizable expressions from Frank Herbert’s universe for a considerably less…",
+      "date": "2026-12-18",
+      "topics": [
+        "s3-storage",
+        "terraform"
+      ],
+      "description_html": "<p>With <em>Dune: Part Three</em> coming to cinemas, I couldn’t resist borrowing one of the most recognizable expressions from Frank Herbert’s universe for a considerably less ex…</p>",
+      "_words": "a application configuration i terraform to we about already an and borrowing bucket cinemas coming considerably copying couldnt deplo discussion dune encountered exotic expressions files find for frank from got have herberts in into it its know knows less me most name needs of often on one our ourselves part problem projects provision recent recognizable reddit resist s3 several that the thinking three topic universe using value with yet",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://renatogolia.com/2026/12/07/making-return-to-office-worth-the-cost/",
+      "title": "Making return to office worth the cost",
+      "description": "I usually work from the office four days a week. Nobody needs to tell me to do so. Some of my reasons are professional, others are entirely personal. My apartment is…",
+      "date": "2026-12-07",
+      "topics": [
+        "office-work",
+        "work-life-balance"
+      ],
+      "description_html": "<p>I usually work from the office four days a week. Nobody needs to tell me to do so.</p> <p>Some of my reasons are professional, others are entirely personal. My apartment is…</p>",
+      "_words": "i the my to and me also apartment are do from is of office personal professional room some where work a am at between days dine entirely excuses finding forces four free fridays gives good it leave life much needs nobody not on others otherwise prefer reasons relatively remarkably separation small so something spend tell time usually week wo working",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://renatogolia.com/2026/11/20/did-we-optimize-ourselves-out-of-the-fun/",
+      "title": "Did we optimize ourselves out of the fun?",
+      "description": "A few days ago, I was talking with a colleague about how AI is changing the way we work. At some point, I admitted something that had been bothering me for a while:…",
+      "date": "2026-11-20",
+      "topics": [],
+      "description_html": "<p>A few days ago, I was talking with a colleague about how AI is changing the way we work. At some point, I admitted something that had been bothering me for a while: I…</p>",
+      "_words": "the a i of about that we admitted ago agreed ai and at been bothering but changing clicks coding colleague days discoveries eventually everything exploration few for frustration getting going had hou how immediately is it just me miss misses moment neither not occasional ourselves point problems process reaching result satisfaction she small solving some something spending talked talking theres through us was way when while with work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

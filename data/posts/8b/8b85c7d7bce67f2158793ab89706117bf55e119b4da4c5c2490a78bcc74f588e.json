@@ -1,0 +1,54 @@
+{
+  "url": "http://cweiske.de/tagebuch/feed/",
+  "posts": [
+    {
+      "link": "http://cweiske.de/tagebuch/notmuch-claws.htm",
+      "title": "Notmuch plugin for Claws Mail",
+      "description": "In 2007 I stopped using Thunderbird as my main e-mail program and switched to Claws Mail, mainly because of performance problems. Thunderbird stored its mails in its…",
+      "date": "2026-12-19",
+      "topics": [
+        "email"
+      ],
+      "description_html": " <p> In 2007 <a href=\"http://cweiske.de/tagebuch/Thunderbird%20extension%20dev%20wanted.htm\">I stopped using Thunderbird</a> as my main e-mail program and switched to <a href=\"https://www.claws-mail.org/\">Claws Mail</a>, mainly because of performance problems. Thunderbird stored its mails in its…</p>",
+      "_words": "and e a i its mail mails to claws file in maildir my of that the thunderbird using 2007 as because been conversion database downloads even ever exported folder from getmail6 had hard has have hidden if imap into it kind made main mainly one only own per performance plugin problems program server since stopped stored structure supported switch switched tool which with write",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "http://cweiske.de/tagebuch/dreambox-filmfinder.htm",
+      "title": "Dreambox Filmfinder",
+      "description": "Letzte Woche habe ich mir einen lange gehegten Wunsch erfüllen lassen: Ein Plugin für den Dreambox-Satellitenempfänger DM900 mit dem ich das EPG nach echten Filmen…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <p> Letzte Woche habe ich mir einen lange gehegten Wunsch erfüllen lassen: Ein Plugin für den <a href=\"https://dreambox.de/\">Dreambox</a>-Satellitenempfänger <a href=\"https://dreambox.de/de/dreambox-dm900-ultrahd/\">DM900</a> mit dem ich das EPG nach echten Filmen fi…</p>",
+      "_words": "das dreambox der filmfinder fur ich kann nur sendungen uber und von als anzeigen au auf auflisten aufnehmen dem den die dm900 echte echten ein einen einer einfach epg erfullen erweiterung filme filmen filtern folgendes ganze gehegten habe http ist lange lassen letzte liste macht mir mit nach nicht plugin satellitenempfanger schrott schwarzen stehen stunde um umgesetzt unterscheiden webinterface woche wunsch zu",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://cweiske.de/tagebuch/monitor-selection.htm",
+      "title": "Finding a new monitor",
+      "description": "One of the two 22\" monitors on my desk is a Samsung SyncMaster P2250 from 2009 with fluorescent tube backlight, and it shows signs of its age: The backlight is dark…",
+      "date": "2026-12-13",
+      "topics": [
+        "screen-resolution",
+        "displays"
+      ],
+      "description_html": " <p> One of the two 22\" monitors on my desk is a Samsung SyncMaster P2250 from 2009 with fluorescent tube backlight, and it shows signs of its age: The backlight is dark a…</p>",
+      "_words": "it to and of the 22 a backlight but enough is monitors on pixels time with 1920x1080 2009 after age began both brightness current dark desk flickering fluorescent for from fullhd give headache i ideal inch its larger me my nearly normal not notice one p2250 per reach really replace resolution samsung shows signs size so some something syncmaster takes tha tube turning two wanted was were",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

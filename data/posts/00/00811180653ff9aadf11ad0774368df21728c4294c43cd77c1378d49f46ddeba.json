@@ -1,0 +1,62 @@
+{
+  "url": "https://www.boxofcables.dev/rss/",
+  "posts": [
+    {
+      "link": "https://www.boxofcables.dev/down-the-rabbit-hole-drag-and-drop-in-gnome/",
+      "title": "Down the rabbit hole: Drag and drop in GNOME Web",
+      "description": "It began with my Azure Linux \"desktop\" concept: an Azure Linux 4.0 base, with a vintage Bluecurve-themed XFCE desktop, GUI stack borrowed from Fedora, running inside…",
+      "date": "2026-09-05",
+      "topics": [
+        "desktops",
+        "gui"
+      ],
+      "description_html": "<p>It began with my Azure Linux \"desktop\" concept: an Azure Linux 4.0 base, with a vintage Bluecurve-themed XFCE desktop, GUI stack borrowed from Fedora, running inside…</p>",
+      "_words": "a desktop linux azure new with an as build i inside to xaml 0 11 4 announced app around base began bluecurve borrowed client concept container cool could features fedora from gui implementation in it many microsoft my net no off one programmatic project rdp reactor running server show sorry stack the themed things trying ui using vintage visualize was winuis wslc xfce",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.boxofcables.dev/i-made-an-azure-linux-desktop-concept-to-run-on-my-thinkpad/",
+      "title": "I made an Azure Linux desktop concept to run on my ThinkPad",
+      "description": "This is not an officially supported use of Azure Linux. This is not even officially supported by me. This was a fun project I wanted to make and share. It is fun to…",
+      "date": "2026-08-30",
+      "topics": [
+        "azure",
+        "virtualization",
+        "linux"
+      ],
+      "description_html": "<p><em>This is not an officially supported use of Azure Linux.</em> This is not even officially supported by me. This was a fun project I wanted to make and share. It is fun to t…</p>",
+      "_words": "is a i this and it not on to fun have in officially supported vm 2026 43 9 an any are as azure breakage by daily december designed devices driver eol even fedora for goes hacks hardware highly linux made make me my no of optimized other out packaging path project prone recommend share some surface the theoretically thinkpad try trying upgrade usable use useable wanted was",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.boxofcables.dev/stop-quoting-steve-ballmer/",
+      "title": "Stop quoting Steve Ballmer",
+      "description": "Every tech press story on new Azure Linux release, a WSL milestone , a Microsoft Linux kernel contribution , a patent pledge , and somewhere in the first few…",
+      "date": "2026-07-01",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>Every tech press story on new <a href=\"https://github.com/microsoft/azurelinux\">Azure Linux</a> release, a <a href=\"https://learn.microsoft.com/en-us/windows/wsl/wsl-container?tabs=csharp\">WSL milestone</a>, a Microsoft <a href=\"https://azure.microsoft.com/en-us/blog/microsofts-open-source-journey-from-20000-lines-of-linux-code-to-ai-at-global-scale/\">Linux kernel contribution</a>, a <a href=\"https://azure.microsoft.com/en-us/blog/microsoft-joins-open-invention-network-to-help-protect-linux-and-open-source/\">patent pledge</a>, and somewhere in the first few paragraphs…</p>",
+      "_words": "the a linux in is 2001 and ballmer it quote to 1 25 about actually almost always azure back bu calling cancer chicago context contribution every few first its june kernel microsoft milestone never new of offline old on original out paragraphs patent played pledge press probably reaches really release said someone somewhere steve stop story stripped sun tech think times was way what wsl years you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

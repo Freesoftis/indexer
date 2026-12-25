@@ -1,0 +1,60 @@
+{
+  "url": "https://leif.me/rss/",
+  "posts": [
+    {
+      "link": "https://leif.me/upcoming-paper-jam-out-of-place-in-my-own-work/",
+      "title": "Upcoming Paper Jam: Out of Place in My Own Work",
+      "description": "Once a month, I host a Paper Jam: a one-hour video call in which a small group discusses a research paper on the human factors of making software. The next one, #24,…",
+      "date": "2026-11-30",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Once a month, I host a Paper Jam: a one-hour video call in which a small group discusses a research paper on the human factors of making software. The next one, #24,…</p>",
+      "_words": "a the paper of on and in month one software 11 1pm 2026 24 ai an at call daniel december discuss discusses displaces engineers excursion factors following friday generative group host hour how human i into is jam lambiase last learning link machine making my next now once out own place read research russo small stefano tavantzis theocharis transformer utc video we well went wer which work world",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://leif.me/attention-the-chinese-room-is-full-of-gpus/",
+      "title": "Attention: The Chinese Room Is Full of GPUs",
+      "description": "Once a month, I meet with subscribers to my site's Paper Jam plan to discuss a paper about the human factors of making software. This post reports on Paper Jam #23.…",
+      "date": "2026-11-27",
+      "topics": [
+        "transformers",
+        "machine-learning"
+      ],
+      "description_html": "<p><em>Once a month, I meet with subscribers to my site's </em><a href=\"https://leif.me/paper-jams/\"><em>Paper Jam</em></a><em> plan to discuss a paper about the human factors of making software. This post reports on Paper Jam #23. T…</em></p>",
+      "_words": "to paper the a this we about all jam month of on you 2017 23 al an architecture attention behind can contributing discuss discussed discussion dont et every exception factors follow for have human i introduced is know learning llm machine making meet my need once one participants plan post read reports see sites software subscribers talked th thank transformer us vaswani was what with year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://leif.me/just-one-more-prompt/",
+      "title": "Just One More Prompt",
+      "description": "It's 11pm on a Tuesday. I finished what I set out to do an hour ago. I also have work tomorrow so I should really go to sleep. But the last prompt gave me an idea,…",
+      "date": "2026-06-28",
+      "topics": [
+        "prompt-engineering",
+        "sleep"
+      ],
+      "description_html": "<p>It's 11pm on a Tuesday. I finished what I set out to do an hour ago. I also have work tomorrow so I should really go to sleep. </p><p>But the last prompt gave me an idea, an…</p>",
+      "_words": "i and more one a an idea is just prompt still the to you 11pm 4am ago also as at becomes before brain but civilization deep do enti feeling finished for gave go hadnt have hour if im into its know laptop last lit lost me midnight my needs notice now obsessively on only open out planned played prompts really set should sleep so something teenager that this three tomorrow tuesday turn up what work youve",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

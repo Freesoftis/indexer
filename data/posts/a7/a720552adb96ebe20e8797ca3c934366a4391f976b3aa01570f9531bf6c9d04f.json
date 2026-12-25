@@ -1,0 +1,63 @@
+{
+  "url": "https://devblogs.microsoft.com/dotnet/feed/",
+  "posts": [
+    {
+      "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "description": "Many of the requests apps send to AI don’t ask for text. They ask for a decision, like routing a ticket, flagging a return, or approving an expense. When the input…",
+      "date": "2026-12-15",
+      "topics": [
+        "decision-models",
+        "llms"
+      ],
+      "description_html": "<p>Many of the requests apps send to AI don’t ask for text. They ask for a decision, like routing a ticket, flagging a return, or approving an expense. When the input is…</p>",
+      "_words": "a for as decision is return the an ask model of or requests they to you ai answer approving apps are back built but can chat code dont each email expense flagging generated get give hard how input it like many measure models no option output probability real routing screenshot send single so structured such sure text that them these ticket unstructured when with write",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+      "title": "Serve open models with vLLM, .NET, and Aspire",
+      "description": "Open models, like the ones on Hugging Face, give you a lot of control. You pick the model, you decide where it runs, and your data stays inside infrastructure you…",
+      "date": "2026-12-09",
+      "topics": [
+        "llms",
+        "virtualization"
+      ],
+      "description_html": "<p>Open models, like the ones on Hugging Face, give you a lot of control. You pick the model, you decide where it runs, and your data stays inside infrastructure you own…</p>",
+      "_words": "the you your a to vllm and apps in it models of on an api aspire at azure c# call can community control data decide does expose face few give gpu handle has hugging i infrastructure inside integrations is like lines load lot machine many model net new next once ones onto open or own part pick requests run runs serving someone stays takes thats them those toolkit tricky well what where with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+      "title": ".NET and .NET Framework December 2026 servicing updates",
+      "description": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release…",
+      "date": "2026-12-08",
+      "topics": [
+        "dotnet",
+        "windows",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release not…</p>",
+      "_words": "and net security 10 for servicing updates 11 2026 8 other the this to 9 advisories along brings continue december download end fixes framework immediately include links longer months no non note notes november of on or post reached receive receiving recommend release resources support together update upgrading we with",
+      "_counts": {
+        "0": 7,
+        "2": 5,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

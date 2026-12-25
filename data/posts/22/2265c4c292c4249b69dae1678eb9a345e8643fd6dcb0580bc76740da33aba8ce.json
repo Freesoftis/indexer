@@ -1,0 +1,53 @@
+{
+  "url": "https://alexanderkucera.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://alexanderkucera.com/2026/12/17/we-need-to-talk-about.html",
+      "title": null,
+      "description": "We Need to Talk About AI…",
+      "date": "2026-12-17",
+      "topics": [
+        "3d-graphics"
+      ],
+      "description_html": "<p><a href=\"https://www.youtube.com/watch?v=G8Gww3dnQts\">We Need to Talk About AI…</a></p>",
+      "_words": "3d about agreement ai here in jonathan modeling mostly need talk to we with",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://alexanderkucera.com/2026/12/15/why-every-ai-writing-app.html",
+      "title": "Why Every AI Writing App Gets It Backwards (Introducing Museion)",
+      "description": "Why Every AI Writing App Gets It Backwards (Introducing Museion) I shipped faster for a year and my writing didn’t move. Here’s what the tools were optimising. Every…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-writing",
+        "writing"
+      ],
+      "description_html": "<h1>Why Every AI Writing App Gets It Backwards (Introducing Museion)</h1> <p>I shipped faster for a year and my writing didn’t move. Here’s what the tools were optimising. Every…</p>",
+      "_words": "the a ai and same to writing click every i what with you 2026 almost an any app back backwards become better button cleaner com didnt down draft edges editor faster for get gets habits hands heres if in introducing it made model modern move museion my open optimising paragraphs pitch polish polite rough sands sentences shipped three tool tools trade tried usually want were why writer year your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://alexanderkucera.com/2026/12/14/an-incubator-where-nothing-dies.html",
+      "title": "An Incubator Where Nothing Dies Is Just a Backlog",
+      "description": "An Incubator Where Nothing Dies Is Just a Backlog What happens to an app idea twenty minutes after you write it down? In my old setup, it went down one of two…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<h1>An Incubator Where Nothing Dies Is Just a Backlog</h1> <p>What happens to an app idea twenty minutes after you write it down?</p> <p>In my old setup, it went down one of two chutes.…</p>",
+      "_words": "it a an and the backlog chutes down i in nothing on to where after app arrival board both bui dead dies either end folder generating guilt happens have idea ideas identical incubator into is ive just landed leaves list live looked minutes my object of old once one ones or organize out place project same sank setup several shiny started syndrome thoughts times tried twenty two until went what write you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

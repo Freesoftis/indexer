@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.canoozie.net/rss/",
+  "posts": [
+    {
+      "link": "https://blog.canoozie.net/your-context-window-should-fight-itself/",
+      "title": "Your context window should fight itself",
+      "description": "Most agent harnesses treat the context window as a dumping ground for whatever seems relevant. The model forms a hypothesis, the retriever pulls more items that…",
+      "date": "2026-12-06",
+      "topics": [
+        "context-windows",
+        "feedback-loops"
+      ],
+      "description_html": "<p>Most agent harnesses treat the context window as a dumping ground for whatever seems relevant. The model forms a hypothesis, the retriever pulls more items that resem…</p>",
+      "_words": "the a that and hypothesis is model more narrower race relevant retriever agent around as because common condition confidence context correctness doesnt drift dumping each ever evidence failure for forms ground harnesses items like looks loop material mode most often one pulls resemble results rises says seems serves shaped sided then this those tightens treat turn whatever window with",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.canoozie.net/absense/",
+      "title": "Absense...",
+      "description": "I only recently regained the ability to write long form. I had an accident and…",
+      "date": "2026-09-15",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>I only recently regained the ability to write long form.</p><p>I had an accident and fract…</p>",
+      "_words": "i more the to a ability accident an and bone coming content couple databases finger form fractured had help in index is it left long metacarpal my needing new of on only promise recently regained repair screws some weeks write",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://blog.canoozie.net/deep-dive-predicate-pushdown/",
+      "title": "Deep Dive: Predicate Pushdown",
+      "description": "What if the database had no idea what your WHERE clause clause actually meant until it had already dragged every single row off disk into memory? That used to be the…",
+      "date": "2026-07-18",
+      "topics": [
+        "sql",
+        "database-performance"
+      ],
+      "description_html": "<p>What if the database had no idea what your <code>WHERE</code> clause clause actually meant until it had already dragged every single row off disk into memory?</p><p>That used to be the d…</p>",
+      "_words": "the and clause every had to what your a actually ages ago already also as be beyond block but correct database default disk downstream dragged dumb each evaluate everything executor got grew handing idea if into it just layer meant memory no of off on one operated operator pages predicates qu queries read row scan selective server simple single slow storage survived tables take that them this until used was whatever where would",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://cordobo.com/feed/",
+  "posts": [
+    {
+      "link": "https://cordobo.com/2812-til-automatically-uninstall-an-ios-app-before-running-it-in-the-simulator/",
+      "title": "TIL: Automatically Uninstall an iOS App Before Running it in the Simulator",
+      "description": "Sometimes during iOS development, you want every run to start with a completely fresh app installation – without leftover UserDefaults, local files, or other…",
+      "date": "2026-09-04",
+      "topics": [
+        "ios",
+        "apps",
+        "xcode"
+      ],
+      "description_html": "<p>Sometimes during iOS development, you want every run to start with a completely fresh app installation – without leftover UserDefaults, local files, or other applicat…</p>",
+      "_words": "a or scheme to app application pre run the you action actions add anything automate behavior but can clean click completely data depends development during edit every files finally first fresh go gone in installation ios is launch leftover local modals need on other product r simctl sometimes start state testing that this three through tiny trick until useful userdefaults using very want when with without xcode",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://cordobo.com/2791-ausmalbild-kostenlos-einfache-kostenlose-ausmalbilder-fur-kinder-zum-ausdrucken/",
+      "title": "Ausmalbild kostenlos – einfache kostenlose Ausmalbilder für Kinder zum Ausdrucken",
+      "description": "Heute in eigener Sache – weil wir selbst immer wieder nach schönen und kindgerechten Ausmalbildern gesucht haben, haben wir zusammen mit unserem 5-jährigen Sohn…",
+      "date": "2026-03-17",
+      "topics": [],
+      "description_html": "<p>Heute in eigener Sache – weil wir selbst immer wieder nach schönen und kindgerechten Ausmalbildern gesucht haben, haben wir zusammen mit unserem 5-jährigen Sohn <a href=\"https://ausmalbildkostenlos.de/\">Koste…</a></p>",
+      "_words": "wir als ausmalbilder haben kostenlose selbst und 5 au ausdrucken ausmalbildern bei bilder da dazukommen denen die dort eigener eine einmal eltern erstellt es fur gestalten gesucht heute hinschauen immer in jahrigen kinder kindgerechten klar lohnt malvorlagen man mit motive muss nach neue nicht nur ohne pdf regelmaßig sache schonen seite sich sohn sortiert unserem veroffentlichen vorbeizuschauen weil wieder zum zusammen zweimal",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://cordobo.com/2760-til-update-all-shadcn-ui-components/",
+      "title": "TIL: update all shadcn ui components",
+      "description": "Update all shadcn components to the…",
+      "date": "2025-08-25",
+      "topics": [],
+      "description_html": "Update all shadcn components to the lat…",
+      "_words": "shadcn latest a add all components discussion github npx o source the to ui update version y",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

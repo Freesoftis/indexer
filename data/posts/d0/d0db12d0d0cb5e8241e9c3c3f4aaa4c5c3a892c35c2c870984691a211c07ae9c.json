@@ -1,0 +1,60 @@
+{
+  "url": "https://ashwinsundar.com/index.xml",
+  "posts": [
+    {
+      "link": "https://ashwinsundar.com/posts/barry-mustang",
+      "title": "Barry + The Mustang",
+      "description": "Barry is desperate. Three rounds had passed him, and each time he failed to place the winning bid. Finally, after outbidding his fellow contestants by a single…",
+      "date": "2026-11-01",
+      "topics": [
+        "cars"
+      ],
+      "description_html": "<p>Barry is desperate. Three rounds had passed him, and each time he failed to place the winning bid. Finally, after outbidding his fellow contestants by a single dollar…</p>",
+      "_words": "is the barry he his and car a as chance correct has more now three after believe bid brand by cant choices come comes contestants daze desperate dollar each exclaims failed fellow finally four guess guesses had him i in into last new number numbers of on one out outbidding passed place rounds shakily single stage tantalizingly time to utters view winning",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ashwinsundar.com/posts/hx-partial",
+      "title": "Two Ways to Render Toasts 🍞",
+      "description": "MouseHouse implements in-app notifications using the Django messages framework and an htmx v2 out-of-band swap . The goal here was to implement pop-up (a.k.a.…",
+      "date": "2026-10-01",
+      "topics": [
+        "notifications",
+        "messaging",
+        "modal-dialogs"
+      ],
+      "description_html": "<p>MouseHouse implements in-app notifications using the Django messages framework and an htmx v2 <a href=\"https://htmx.org/attributes/hx-swap-oob/\">out-of-band swap</a>. The goal here was to implement <a href=\"https://en.wikipedia.org/wiki/Pop-up_notification\">pop-up (a.k.a. \"toast\")…</a></p>",
+      "_words": "to a the in message an and django framework implement notifications user after also annoying app applications as band be built case commonly display easy end flash for form goal here htmx implements informative is k known manner messages minimally mousehouse need notification of one or othe out pop processing quite some swap that this time toast up use using v2 was web would you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ashwinsundar.com/posts/dept-last-day",
+      "title": "Eternal August",
+      "description": "Yesterday was my last day working for DEPT. I started at Devetry (now DEPT) in January 2022, hoping to round out my software education by working on a wide variety…",
+      "date": "2026-09-04",
+      "topics": [
+        "developer-bios"
+      ],
+      "description_html": "<p>Yesterday was my last day working for DEPT. I started at Devetry (now DEPT) in January 2022, hoping to round out my software education by working on a wide variety of…</p>",
+      "_words": "a and in dept for i industries my of software systems with working 2022 at authentication authorization aws built by c++ communicat complex created day devetry device different dozen education experience features go got half hoping including january large last like lot medical mqtt now on out production projects python real round satellite scale started terraform to variety was wide worked world yesterday",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

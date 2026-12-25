@@ -1,0 +1,57 @@
+{
+  "url": "https://compositecode.blog/feed/",
+  "posts": [
+    {
+      "link": "https://compositecode.blog/2026/12/09/the-death-of-the-artisanal-coder/",
+      "title": "The Death of the Artisanal Coder",
+      "description": "There was a time when starting a car meant getting out, walking around to the front, and turning a crank. There was a time when you could walk between train cars…",
+      "date": "2026-12-09",
+      "topics": [],
+      "description_html": "<p>There was a time when starting a car meant getting out, walking around to the front, and turning a crank. There was a time when you could walk between train cars thro…</p>",
+      "_words": "a the when and from gone into of on their there time was way air all an are around at between brains car cars could crank days edge front gangway getting glowing instead leading least lightly live looked meant most newspapers oatmeal open opened or ordinary out people rectangle staring starting those through to toasted train transit turned turning until up us vehicles walk walking windows work you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://compositecode.blog/2026/12/08/agentic-software-factory-how-it-fits-together/",
+      "title": "The agentic software factory: How it all fits together",
+      "description": "Part 5 of 5: The Agentic Software Factory Four posts in, the pieces are on the table. The premise : humans own intent and design, agents own throughput. The floor :…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p><strong>Part 5 of 5: The Agentic Software Factory</strong></p> <p>Four posts in, the pieces are on the table. The <a href=\"https://compositecode.blog/2026/12/02/agentic-software-factory-the-premise/\">premise</a>: humans own intent and design, agents own throughput. <a href=\"https://compositecode.blog/2026/12/03/agentic-software-factory-building-the-floor/\">The floor</a>: boo…</p>",
+      "_words": "the to 5 a along are own pieces agentic agents and architecture automated bootable boots context design diagrams easy every everybody factory floor for four gates guarantees harness humans in intent into isolation itself l layer line nod nods of on part permissions posts premise register repo rules same shape so software standard startup station stations table task that throughput time turns way written",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://compositecode.blog/2026/12/07/agentic-software-factory-automated-startup/",
+      "title": "The agentic software factory: Starting it up without you",
+      "description": "Part 4 of 5: The Agentic Software Factory So far in this series: the premise , building the floor , and the harness that turns station rules into guarantees. If you…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><strong>Part 4 of 5: The Agentic Software Factory</strong></p> <p>So far in this series: the <a href=\"https://compositecode.blog/2026/12/02/agentic-software-factory-the-premise/\">premise</a>, <a href=\"https://compositecode.blog/2026/12/03/agentic-software-factory-building-the-floor/\">building the floor</a>, and <a href=\"https://compositecode.blog/2026/12/04/agentic-software-factory-the-harness/\">the harness</a> that turns station rules into guarantees. If you hav…</p>",
+      "_words": "the a you and database into start that 4 5 agentic along an are building check container copy could each every factory far floor followed for guarantees harness have here heres if implementer in issues like line looks main make morning needs now of open other part place planner premise pull re ready remember rules run scope series so software solid station terminal there this too turns what which worktree",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

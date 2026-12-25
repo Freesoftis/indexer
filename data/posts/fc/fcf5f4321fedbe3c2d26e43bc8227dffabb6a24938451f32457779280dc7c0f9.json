@@ -1,0 +1,61 @@
+{
+  "url": "https://jonathandesrosiers.com/feed/",
+  "posts": [
+    {
+      "link": "https://jonathandesrosiers.com/2026/12/dealing-with-the-avalanche-of-contributions/",
+      "title": "Dealing With the Avalanche of Contributions",
+      "description": "Writing a pull request has never been cheaper, but deciding what to do with one still takes a human with agency who can make a (hopefully) well-informed decision,…",
+      "date": "2026-12-18",
+      "topics": [
+        "pull-requests",
+        "github"
+      ],
+      "description_html": " <p>Writing a pull request has never been cheaper, but deciding what to do with one still takes a human with agency who can make a (hopefully) well-informed decision, and…</p>",
+      "_words": "a in more than with million of pull that to 202 2023 2026 25 40 90 agency agents also an and annual attention been before but can cheaper deciding decision demands do draft ever first found from github githubs grown had has hopefully human informed it january june maintainers make merged month never octoverse one open prs report reported request requests roughly september source started still takes well what who writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://jonathandesrosiers.com/2026/12/some-thoughts-on-wordpress-market-share/",
+      "title": "Some Thoughts On WordPress Market Share",
+      "description": "Like many who build and maintain the web , whether on WordPress or any other platform, I’ve been thinking a lot about what to make of WordPress’s declining market…",
+      "date": "2026-12-11",
+      "topics": [
+        "wordpress"
+      ],
+      "description_html": " <p>Like <a href=\"https://x.com/pootlepress/status/2126555271577112948\">many</a> <a href=\"https://www.therepository.email/more-than-six-in-10-new-websites-have-no-detectable-cms-as-wordpress-market-share-falls-to-38-2\">who build</a> <a href=\"https://x.com/wpmodder/status/2129053724303613973\">and maintain the web</a>, whether on WordPress or any other platform, I’ve been thinking a lot about what to make of WordPress’s declining market shar…</p>",
+      "_words": "the and market share a for of been data has on to wordpress about all any are build commonly compared content decline declining experiencing few illustrating in indicating is ive like lot maintain make management many most now numbers off or other plateaued platform referenced sets sites software steady systems that thinking this top web what whether who wordpresss years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jonathandesrosiers.com/2026/11/praline-the-web-of-markdown-and-wordpress/",
+      "title": "Praline: The web of Markdown & WordPress",
+      "description": "I gave a talk earlier this year at WordCamp Europe titled “ The Fight for the Open Web is a Lie .” In the talk I explored how the Internet as we know it came to be…",
+      "date": "2026-12-01",
+      "topics": [
+        "the-web",
+        "open-source"
+      ],
+      "description_html": " <p>I gave a talk earlier this year at WordCamp Europe titled “<a href=\"https://europe.wordcamp.org/2026/session/the-fight-for-the-open-web-is-a-lie/\">The Fight for the Open Web is a Lie</a>.” In the talk I explored how the Internet as we know it came to be whil…</p>",
+      "_words": "the to open i is web a and at for talk we accept also as attendees be by came challenging conditioned consider convenience counter day decisions default earlier europe every explored fight gave how in inherently intentionally internet it know lie many means nuanced of offs often openness referred risk sake small that them thi think this through titled trade were what while wordcamp year yet",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

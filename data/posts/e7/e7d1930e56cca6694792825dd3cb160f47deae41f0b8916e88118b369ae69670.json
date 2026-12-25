@@ -1,0 +1,58 @@
+{
+  "url": "http://williamgallagher.com/selfdistract/feed/",
+  "posts": [
+    {
+      "link": "http://williamgallagher.com/selfdistract/2026/12/18/location-awareness/",
+      "title": "Location awareness",
+      "description": "I’m just back from a work trip of a writer’s lifetime and some day I must sit you down with the photos. But today, one particular thing from the trip to Los Angeles…",
+      "date": "2026-12-18",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<p>I’m just back from a work trip of a writer’s lifetime and some day I must sit you down with the photos. But today, one particular thing from the trip to Los Angeles i…</p>",
+      "_words": "to i the a and its with from im is moment something trip was you about also an angeles back because being book but day do down fifty figure for grant had have in influential innovative just lifetime los lou mind must my of on one out particular photos precisely realise research shouldnt show sit so some that thing think this today tv wait want where which work writers writing years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "http://williamgallagher.com/selfdistract/2026/12/04/my-standards-are-lax/",
+      "title": "My standards are LAX",
+      "description": "Not that it matters, but there has been a Self Distract blog every Friday at 8am for at least 15 years — except once. That once was the day the Brexit result was…",
+      "date": "2026-12-04",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>Not that it matters, but there has been a Self Distract blog every Friday at 8am for at least 15 years — except once. That once was the day the Brexit result was anno…</p>",
+      "_words": "a for i im it that 05 57 as at but is not once the there to was whether write 100 15 8am although and angeles announced be because been blog brexit can couldnt count day distract dont every except exception friday has highlight if in its kind know least lifetime los many matters now of pacific people reason result second self shaking slipping sure thats though time today years you",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "http://williamgallagher.com/selfdistract/2026/11/27/radio-daze/",
+      "title": "Radio daze",
+      "description": "I don’t really know why you might do this but if you were to decide to ask me how my career started, I would of course tell you the truth. Yet you’ve only a one in…",
+      "date": "2026-11-27",
+      "topics": [
+        "radio",
+        "careers"
+      ],
+      "description_html": "<p>I don’t really know why you might do this but if you were to decide to ask me how my career started, I would of course tell you the truth. Yet you’ve only a one in si…</p>",
+      "_words": "i a to you my started that about but in is of on radio the also and ask at bbc because career centre certainly chance course decide do dont enough first freesheet how if its ive know me might newspaper one only out plus quite really s saying shame show six studied talk technology television tell then thing this time truth tv want was were when which why worked would written yet youve",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

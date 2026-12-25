@@ -1,0 +1,59 @@
+{
+  "url": "https://seths.blog/feed/atom/",
+  "posts": [
+    {
+      "link": "https://seths.blog/2026/12/your-greatest-teacher/",
+      "title": "Your greatest teacher",
+      "description": "A particularly honest answer is, “myself.” An autodidact is someone who makes the effort to teach themselves. To find…",
+      "date": "2026-12-19",
+      "topics": [
+        "teaching",
+        "education",
+        "learning"
+      ],
+      "description_html": " <p>A particularly honest answer is, “myself.”</p> <p>An autodidact is someone who makes the effort to teach themselves. To find…</p>",
+      "_words": "to as if is learning push you youre a all an and answer autodidact do effort experience experiences find honest lead learn likely makes more much myself need no not out particularly resources sense set so someone student systems teach teacher that the their themselves this wasting who your",
+      "_counts": {
+        "0": 7,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://seths.blog/2026/12/information-density-2/",
+      "title": "Information density",
+      "description": "Paul Revere’s signal had no noise in it. One if by land, two if by sea. The last five hundred years has been a cascade of increasing the density of information we…",
+      "date": "2026-12-18",
+      "topics": [
+        "information"
+      ],
+      "description_html": " <p>Paul Revere’s signal had no noise in it. One if by land, two if by sea. </p> <p>The last five hundred years has been a cascade of increasing the density of information we tra…</p>",
+      "_words": "a of the to by context and had if in is it one was we ability another been before books bored cascade communicate density dialogue drawings field five guernica has heartbreaking high hundred increasing information its just land last limited local no noise o on only our painting paintings paul reminder reveres row school sea signal someone student tragedy transmit trip two understands who years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://seths.blog/2026/12/ugly-fonts/",
+      "title": "Ugly fonts",
+      "description": "Typefaces are functional tools. They have cultural and decorative properties, but they begin by doing a simple job–displaying the letters we’d like to read. We can…",
+      "date": "2026-12-17",
+      "topics": [
+        "fonts",
+        "typography"
+      ],
+      "description_html": " <p>Typefaces are functional tools. They have cultural and decorative properties, but they begin by doing a simple job–displaying the letters we’d like to read.</p> <p>We can ig…</p>",
+      "_words": "a it but the are might or read they typefaces you 1950 also and at be begin book built by can cant carries cultural decorative displaying doing environment face from functional gains have ignore in is job letters like looking meaning message most neutral no not notice over properties seeing signpost simple sounds telegram there things time to tools typography union using we wed western which who without youre",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

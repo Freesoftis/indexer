@@ -1,0 +1,58 @@
+{
+  "url": "https://www.cell-game.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.cell-game.com/javantea-watercolor",
+      "title": "Javantea Watercolor",
+      "description": "Trying to improve the SEO on this page which deserves a bit more high ranking when someone searches for my name and watercolor. Watercolor So why do I paint? I enjoy…",
+      "date": "2026-11-05",
+      "topics": [
+        "painting",
+        "colors",
+        "art"
+      ],
+      "description_html": " <p> Trying to improve the SEO on this page which deserves a bit more high ranking when someone searches for my name and watercolor.</p> <p><a href=\"https://www.altsci.com/watercolor/\">Watercolor</a> </p> <p> So why do I paint? I enjoy…</p>",
+      "_words": "and i on to my art fairly for have it so walls watercolor a affordable akuumel because bit bob but care credit deserves did difficult do easy enjoy give good high honestly how improve inspiring its landscapes like looked looks lots me more name not now of page paint painting quick ranking ross searches sensei seo shibasaki shitty someone take the this trying wanted watercolour when which why",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.cell-game.com/cymatics-hotline-patch",
+      "title": "Cymatics Hotline Patch",
+      "description": "patch_hotline.py Youtube link It's hard to explain what I'm trying to do but we can turn it into a list: If you own Cymatics Hotline If you're willing to run a…",
+      "date": "2026-10-31",
+      "topics": [
+        "software-patches",
+        "python"
+      ],
+      "description_html": " <a href=\"https://www.cell-game.com/uploads/patch_hotline.py\">patch_hotline.py</a> <p> <a href=\"https://youtu.be/qMydQQPjD8o\">Youtube link</a></p> <p> It's hard to explain what I'm trying to do but we can turn it into a list: </p> <ol> <li>If you own Cymatics Hotline</li> <li>If you're willing to run a script…</li></ol>",
+      "_words": "hotline to and cymatics a if it patch script you 1 by can its py run this youre 0 backup benefit but do explain from gemini hard hasnt im into juce library like link linux list me might own path play python python3 running t their then trying turn updated vetted vst3 we what will willing wine with written youtube",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "10": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.cell-game.com/blender-gradient-sky",
+      "title": "Blender Gradient Sky",
+      "description": "Youtube video here The animals in this video…",
+      "date": "2026-04-28",
+      "topics": [],
+      "description_html": " <p> <a href=\"https://www.cell-game.com/uploads/sky_ooh5.png\"></a> </p> <p> <a href=\"https://youtu.be/Yw9vp04f9i0\">Youtube video here</a> </p> <p> The animals in this video c…</p>",
+      "_words": "animals everything here library video can come david find from in it oreillys the this you youtube",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    }
+  ]
+}

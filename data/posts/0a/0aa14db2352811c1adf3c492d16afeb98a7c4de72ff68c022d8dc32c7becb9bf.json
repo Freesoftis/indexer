@@ -1,0 +1,57 @@
+{
+  "url": "https://ideia.me/feed",
+  "posts": [
+    {
+      "link": null,
+      "title": "Approaching Half a Billion Edges (480M) in PostgreSQL 19: Photosystem II Propellers, Circadian Clocks, Radiation Switches, and Nobel DNA-Repair Scissors Hiding in the Archaeal Dark Proteome",
+      "description": "Seven days ago, our in-database structural bioinformatics graph inside pg_bio and bio-pipelines crossed 257.25 million cross-species correlation edges . After…",
+      "date": "2026-12-17",
+      "topics": [
+        "genomics",
+        "biology"
+      ],
+      "description_html": "<p>Seven days ago, our in-database structural bioinformatics graph inside <strong><a href=\"https://github.com/jonatas/pg_bio\"><code>pg_bio</code></a></strong> and <strong><a href=\"https://github.com/jonatas/bio-pipelines\"><code>bio-pipelines</code></a></strong> crossed <a><code>257.25 million</code> cross-species correlation edges</a>. After migratin…</p>",
+      "_words": "19 0 3 and bio correlation edges gb ms our to 052 09 1 10 13 192 2 20 24 25 257 340 35 355 3d 480 6 after ago async bioinformatics biophysics buffer cluster compiled cross crossed database days directly dropped faster fleet from graph in inside kernels live migrating million node over pages past pg pgrx pipelines postgresql primary rang research rust seven shared specialist species structural surged the two varlena where worker",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "PostgreSQL 19 Meets pg_bio: 3.13× Faster Rust Kernels, Built-In pg_plan_advice, and Online REPACK",
+      "description": "PostgreSQL 19 is out, and pg_bio now runs natively on it. Huge thanks to Marcin Nowicki ( @pr0d1r2 ) for opening pg_bio#27 ( build: pgrx 0.20.1 and a pg19 feature )…",
+      "date": "2026-12-16",
+      "topics": [
+        "postgresql",
+        "rust"
+      ],
+      "description_html": "<p><strong>PostgreSQL 19</strong> is out, and <strong><a href=\"https://github.com/jonatas/pg_bio\"><code>pg_bio</code></a></strong> now runs natively on it. Huge thanks to <strong>Marcin Nowicki</strong> (<a href=\"https://github.com/pr0d1r2\"><code>@pr0d1r2</code></a>) for opening <a href=\"https://github.com/jonatas/pg_bio/pull/27\"><strong><code>pg_bio#27</code></strong> (<code>build: pgrx 0.20.1 and a pg19 feature</code>)</a>—along…</p>",
+      "_words": "and a bio to 0 1 20 is our pg pgrx pipelines# 19 27 3d 50 51 along bio# biophysical buffers build cluster companion directly engine feature fixes for geometry huge in inside it live major marcin math migrate more much multiomics natively now nowicki on opening out paved pg19 postgres postgresql pr0d1r2 push release runs rust search shared spatial than thanks the toolchain upgraded vector ver way when which with you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "From 110 m² to a 36 m² A-Frame: Moving to the Countryside & Building Our Home Office",
+      "description": "In April 2020, right in the middle of the pandemic, we packed up a 110 m² city home and moved to the countryside of Paraíso, Santa Catarina —into a wooden A-Frame…",
+      "date": "2026-12-11",
+      "topics": [
+        "housing"
+      ],
+      "description_html": " <p> In April 2020, right in the middle of the pandemic, we packed up a <strong>110 m²</strong> city home and moved to the countryside of <strong>Paraíso, Santa Catarina</strong>—into a wooden A-Frame cabi…</p>",
+      "_words": "the a of to 6 and home in its m2 we 110 2020 36 all april at became built cabin catarina centimeter city countryside didnt earn eventually every footprint frame had happen humbling interactive into is just keep life lived lote map measured meters middle module moved office on once one our outdoo overnight packed pandemic paraiso previous property right santa see shrinking square that third twin up what wooden worked you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

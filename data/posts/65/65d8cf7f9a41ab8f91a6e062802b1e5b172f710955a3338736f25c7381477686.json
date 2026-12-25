@@ -1,0 +1,61 @@
+{
+  "url": "https://www.bendangelo.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.bendangelo.me/2026/11/16/announcing-links-json-human-curated-links-for-a-community-driven-search-engine/",
+      "title": "Announcing links.json: Human-Curated Links for a Community-Driven Search Engine",
+      "description": "I want to make the web open again. When the web first started in the 1990s, it was common getting lost down a rabbit hole of random topics, from literature, fan…",
+      "date": "2026-11-16",
+      "topics": [
+        "search",
+        "links"
+      ],
+      "description_html": "<p>I want to make the web open again. When the web first started in the 1990s, it was common getting lost down a rabbit hole of random topics, from literature, fan pages…</p>",
+      "_words": "the to and it was a algorithm sites web what 1990s again allowed be becau common decayed degrading dictating discourage down engine exciting facebook fan find first from getting has hole i in is just knowing like link literature lost make many media no not of open opening pages personal point posts rabbit random search sees shared sharing slowly social started there this topics via want when where who would you your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.bendangelo.me/2026/11/13/two-months-after-leaving-rails-for-rust/",
+      "title": "Two months after leaving Rails for Rust",
+      "description": "It’s been about two months after I saw Rails world 2026. It made a huge impression that coding is dead, it’s something I knew was coming but I caught off guard it…",
+      "date": "2026-11-13",
+      "topics": [
+        "rust",
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>It’s been about two months after I saw Rails world 2026. It made a huge impression that coding is dead, it’s something I knew was coming but I caught off guard it wou…</p>",
+      "_words": "is it the and i rails agents coding dead in its this will 2026 a about after any anything are be been beginning better but can caught code coming developer dropped essentially ever for frameworks from future get gist guard happen history how huge impression just knew libraries made months much now of off quickly saw smarter so something than that ther they time two was weakest world would you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.bendangelo.me/2026/11/08/rewrote-blog-in-rust-and-now-everything-will-be/",
+      "title": "Rewrote blog in Rust, and now everything will be",
+      "description": "A lot has changed in the software development world this past year. One thing I didn’t see coming was Rust being my new language, for Wenmar Pro and now even for…",
+      "date": "2026-11-08",
+      "topics": [
+        "jekyll",
+        "rust"
+      ],
+      "description_html": "<p>A lot has changed in the software development world this past year. One thing I didn’t see coming was <em>Rust</em> being my new language, for <a href=\"https://wenmarpro.com\">Wenmar Pro</a> and now even for this…</p>",
+      "_words": "a it and for in ai has i jekyll the this to all annoying away be because been being blog blogs building by can cdn changed coming completely development didnt enough even few generator good gotten including is ive just language lot many markdown minutes my new now of one parts past pro published rewritten rust see site software static thing took using was website websites well wenmar worked world write wrote year years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://blog.tiltastech.com/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.tiltastech.com/projects/looped-qwen4-controlled-reanalysis/",
+      "title": "Did Looping Qwen 4 Actually Work? What Held Up (and What Didn’t) When We Re-Tested Properly",
+      "description": "Three days after our initial Looped Qwen 4 release, independent replications showed our +18-point LiveCodeBench jump came from single-run noise and context-limit…",
+      "date": "2026-12-07",
+      "topics": [
+        "llms",
+        "benchmarks"
+      ],
+      "description_html": "Three days after our initial Looped Qwen 4 release, independent replications showed our +18-point LiveCodeBench jump came from single-run noise and context-limit cuto…",
+      "_words": "and our the 4 8 82 accuracy qwen 0 18 25 5 6 9 97 98 across after all benchmarks bug c came context cutoffs cutting days evaluation faster finishing fixed fixing from gates general half in independent initial jump kv layer limit livecodebench loop looped loras noise normal opened overall planning point re reach release removed replications run same showed single so stock structured tested thinking three ties to tokens vs we while",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+      "title": "Qwen 4 Is Looped! (Updated Dec 7: What Held Up in Our Controlled Re-Test)",
+      "description": "Updated Dec 7, 2026 with our controlled multi-seed re-test: general accuracy ties normal…",
+      "date": "2026-12-05",
+      "topics": [
+        "llms",
+        "benchmarks"
+      ],
+      "description_html": "Updated Dec 7, 2026 with our controlled multi-seed re-test: general accuracy ties normal stock…",
+      "_words": "82 accuracy and the 0 2026 4 5 6 7 8 9 97 98 bug cache controlled dec faster finishing fixing general half halving in kv memory multi normal our overall planning qwen re reach same seed stock structured test thinking ties tokens updated vs while with",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://blog.tiltastech.com/projects/looped-qwen38-flash-next-recurrent-depth/",
+      "title": "Looping Has Come to Qwen 3.8 Next — and It Looks Good!",
+      "description": "Looping has come to Qwen3.8-Flash-Next: building directly on Alexey (@superalesha)’s 180B…",
+      "date": "2026-12-02",
+      "topics": [
+        "llms",
+        "feedback-loops"
+      ],
+      "description_html": "Looping has come to Qwen3.8-Flash-Next: building directly on Alexey (@superalesha)’s 180B G…",
+      "_words": "8 and direct flash in next qwen3 0 180b 32 67 7 86 9 92 93 aime25 alesha alexey building come directly fewer for gpqa gspo has he+ loop looped looping merging on pro protected readout rlvr s strata superalesha to tokens tuning",
+      "_counts": {
+        "0": 2,
+        "7": 1
+      }
+    }
+  ]
+}

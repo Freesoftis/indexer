@@ -1,0 +1,51 @@
+{
+  "url": "https://codeexplainer.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://codeexplainer.wordpress.com/2026/03/17/blog-moved-update-your-bookmarks/",
+      "title": "Blog Moved – Update your bookmarks!",
+      "description": "Please update your bookmarks –…",
+      "date": "2026-03-17",
+      "topics": [
+        "blog-migration"
+      ],
+      "_words": "articles at be blog bookmarks com from https kamilborys new now on please posted update will your",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://codeexplainer.wordpress.com/2024/12/30/new-year-new-platform/",
+      "title": "New year, new platform",
+      "description": "I have decided to move my…",
+      "date": "2024-12-31",
+      "topics": [
+        "blog-migration"
+      ],
+      "_words": "to a content decided details different follow have i move my platform soon very",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://codeexplainer.wordpress.com/2021/09/06/let-the-music-play/",
+      "title": "Let the music play",
+      "description": "char a;float b,c;main(d){for(;d>2e3*c?c=1,scanf(\" %c%f\",&a,&c),d=55-a%32*9/5,b=d>9,d=d%13-a/32*12:1;a=2)++d<24?b*=89/84.:putchar(a=b*d);} Good news for all…",
+      "date": "2021-09-06",
+      "topics": [
+        "music",
+        "c-programming"
+      ],
+      "_words": "a d c b is 1 for 32 9 contest the to tweet 12 13 137 2 2013 24 2e3 5 55 84 89 all another because by can char characters code dubbed endoh enough entertainment f fans fit float from good heres in international it liner main most music news no obfuscated only out piece play putchar running scanf small some stranger that tune tweetable who will winning written yet your yusuke",
+      "_counts": {
+        "0": 8,
+        "2": 6,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

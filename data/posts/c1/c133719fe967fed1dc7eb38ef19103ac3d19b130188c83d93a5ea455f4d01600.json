@@ -1,0 +1,61 @@
+{
+  "url": "https://www.1a-insec.net/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://www.1a-insec.net/blog/AV-concept/",
+      "title": "concepts",
+      "description": "實相非相。實相即相，是名實相。 what is is not simulacrum. (because) what is (semantically, conceptually) borders on simulacrum, what is is called “what is”. I was dreaming about…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": " <blockquote> <p>實相非相。實相即相，是名實相。<br><br> what is is not simulacrum. (because) what is (semantically, conceptually) borders on simulacrum, what is is called “what is”.</p> </blockquote> <p>I was dreaming about how…</p>",
+      "_words": "def i is eat orange what bundle simulacrum to about active article because before borders called computer conceptually dreaming food for how instance into lean lets lingualib literate make mk namespace not noun on programs pronoun pseudo say semantically this translate up was woke write x0 x1 實相即相 實相非相 是名實相",
+      "_counts": {
+        "0": 7,
+        "2": 6,
+        "3": 5,
+        "4": 4,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.1a-insec.net/blog/AM-monospace-decimal-notation/",
+      "title": "A rote decimal number notation for use with monospace font",
+      "description": "I was watching C: Control – the Money of Soul and Possibility the other day (and also today) for the 3.5th time. I realized I need a better notation for expressing…",
+      "date": "2026-12-11",
+      "topics": [
+        "numbers",
+        "math"
+      ],
+      "description_html": " <p>I was watching <i>C: Control – the Money of Soul and Possibility</i> the other day (and also today) for the 3.5th time.</p> <p>I realized I need a better notation for expressing nu…</p>",
+      "_words": "the i prefixes a and for list notation of significant to 123456 123456789 3 5th 789 789m adjacent algorithm all also any better borrows c control day digit digits exponential express expressing formatting from full g123k456 heavily in insert is its made money mμnpfazyrq need number numbers one other possibility qryzeptgmk realized say scale si so soul that thats this time today us was watching with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.1a-insec.net/blog/54-2048-in-tokipona/",
+      "title": "Interpreting 2048 in toki pona",
+      "description": "Content Warning: Terrible command Total disregard of toki pona's grammar. I had never written a compiler before. “I should make a compiler,” I thought to myself.…",
+      "date": "2026-12-11",
+      "topics": [
+        "compilers",
+        "programming-languages"
+      ],
+      "description_html": " Content Warning: Terrible command Total disregard of toki pona's grammar. <p>I had never written a compiler before. “I should make a compiler,” I thought to myself. Inve…</p>",
+      "_words": "i a language to toki compiler grammar is know pona simple with work an and before command commonly consistent consuming content conversation disregard everyday existing few general had has in inventing it let lets make me myself need never new no of only out pick ponas programming purpose set should so terrible thought time total try use used warning words written",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

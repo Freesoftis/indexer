@@ -1,0 +1,59 @@
+{
+  "url": "https://softwareengineeringdaily.com/category/podcast/feed",
+  "posts": [
+    {
+      "link": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/",
+      "title": "Inside Meta’s Open-Source Build System",
+      "description": "Modern software rarely uses a single programming language. A real project might stitch together Rust, C++, Python, and more, and each language arrives with its own…",
+      "date": "2026-12-17",
+      "topics": [
+        "build-systems",
+        "rust"
+      ],
+      "description_html": " <p>Modern software rarely uses a single programming language. A real project might stitch together Rust, C++, Python, and more, and each language arrives with its own bu…</p>",
+      "_words": "a and build in is language rust together with written about all arrives becomes buck2 c++ challenge codebase compile core deterministic dialect each enough fast getting grows it its knows large metas might modern more nothing of once open others own pairs pieces polyglot programming project python quickly rarely real reliably rules single software source starlark stitch system that the those to tool uses which",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/",
+      "title": "Python 3.15 and the Future of the Language",
+      "description": "Python is the most popular programming language in the world, which means each new release touches millions of developers and codebases. The latest release is…",
+      "date": "2026-12-15",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <p>Python is the most popular programming language in the world, which means each new release touches millions of developers and codebases. The latest release is version…</p>",
+      "_words": "the and a release in is language which 15 3 across also are big brings built codebases conveniences cut defer developers dictionary each first frozendict graduate headlining immutable imports improvements into it its itself latest lazy loading long means millions modernization module most new of performance popular programming proper python requested senti startup time to touches two until usability used version world",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/",
+      "title": "SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale",
+      "description": "SED News is a monthly podcast from Software Engineering Daily where hosts Gregor Vand and Sean Falconer break down the biggest stories shaping software engineering,…",
+      "date": "2026-12-10",
+      "topics": [
+        "nvidia"
+      ],
+      "description_html": " <p>SED News is a monthly podcast from Software Engineering Daily where hosts Gregor Vand and Sean Falconer break down the biggest stories shaping software engineering, S…</p>",
+      "_words": "and the engineering gregor of sean software a about also anthropics as at below biggest break brief broader ceo companies cover daily discuss down early episode falconer from governance hosts huangs important in industry ipo is it its jensen monthly most news nvidia o one planning podcast pop rapid reinstatement resignation says sed shaping silicon slide stories succession tech techs they this valley vand what where",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

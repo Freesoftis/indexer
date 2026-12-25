@@ -1,0 +1,56 @@
+{
+  "url": "https://thenextweb.com/feed/",
+  "posts": [
+    {
+      "link": "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview",
+      "title": "Commvault says post-quantum fixes can’t save traffic already intercepted",
+      "description": "No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran…",
+      "date": "2026-12-19",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<br><p>No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran tol…</p>",
+      "_words": "the at americas and shankaran 2016 already also anchors backup built can cannot commvault commvaults company continues crossed cto data encryption field hardware has head into is networks next no of protect protection quantum reach role security she since software story that this tnw told took traffic under upgrade upgrading vidya vulnerable web worked",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
+      "title": "Amazon will use Zipline’s drones for 30-minute deliveries from 2027",
+      "description": "Amazon has signed a deal with drone delivery company Zipline to fly some orders from 2027, mostly for its 30-minute…",
+      "date": "2026-12-18",
+      "topics": [
+        "drones",
+        "amazon"
+      ],
+      "description_html": "<br><p>Amazon has signed a deal with drone delivery company Zipline to fly some orders from 2027, mostly for its 30-minute Ama…</p>",
+      "_words": "amazon the a at deal has its zipline 13 2027 30 air bloomberg company complements continues delivery drone drones first fleet flies fly for from in is it minute mostly next now orders own prime reported rivals says service signed some states story this time to us used valued web which with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+      "title": "Microsoft moves its post-quantum encryption deadline forward to 2027",
+      "description": "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, Bloomberg…",
+      "date": "2026-12-18",
+      "topics": [
+        "post-quantum"
+      ],
+      "description_html": "<br><p>Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, Bloomberg report…</p>",
+      "_words": "the a critical encryption in its quantum 2027 2029 ai aims and at azure before blog bloomberg break by can chief company computers continues could end fears find friday it mark microsoft next now of officer on post previous products protect reported russinovich services story target technology this to todays was weakness web with wrote",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "url": "https://baltazarstudios.com/feed/",
+  "posts": [
+    {
+      "link": "https://baltazarstudios.com/baltazar-mail-ad-free-mail-client/",
+      "title": "Baltazar Mail: an ad-free mail client for Yahoo Mail and Gmail",
+      "description": "When Yahoo redesigned its web mail, I did not like the result. The new layout wasted a lot of screen space, and it put ads and clutter next to my mail. I wanted a…",
+      "date": "2026-12-15",
+      "topics": [
+        "email"
+      ],
+      "description_html": " <p>When Yahoo redesigned its web mail, I did not like the result. The new layout wasted a lot of screen space, and it put ads and clutter next to my mail. I wanted a sim…</p>",
+      "_words": "mail and i a no the your ads client in it its wanted an analytics answering anything as baltazar between browser browsers chrome chromium clutter did edge else extension fast for goes has is later layout like lot my new next not of one only other own put reading redesigned result runs sa screen server service simple so space tab that to wasted web when without wrote yahoo",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://baltazarstudios.com/calculator-conclusion/",
+      "title": "A Calculator (10): It Works!",
+      "description": "This has been a long journey. What We Built The earlier posts covered each layer in depth: the CPU, the arithmetic, the scripting interpreter, the hardware. Here is…",
+      "date": "2026-04-11",
+      "topics": [
+        "calculators",
+        "cpus",
+        "low-level-programming"
+      ],
+      "description_html": " <p>This has been a long journey.</p> <h2>What We Built</h2> <p>The earlier posts covered each layer in depth: the CPU, the arithmetic, the scripting interpreter, the hardware. Here is w…</p>",
+      "_words": "the of logic 1 and cells cpu registers what 17 173 35 4 400 593 594 608 a about accounts all arithmetic available been blocks built chip complete covered dedicated depth design each earlier ep2c5 final for hardware has here in interpreter is itself journey layer logi long m4k memory module on out posts quartus remaining report says scripting synthesis them this those together uses we with",
+      "_counts": {
+        "0": 12,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://baltazarstudios.com/calculator-precision/",
+      "title": "A Calculator (9): Chasing the Last Digit",
+      "description": "The calculator described in the previous posts worked. The 2021 implementation ran on real hardware, accepted key presses, computed results, and displayed them. The…",
+      "date": "2026-04-11",
+      "topics": [
+        "numbers",
+        "calculators",
+        "floating-point"
+      ],
+      "description_html": " <p>The calculator described in the previous posts worked. The 2021 implementation ran on real hardware, accepted key presses, computed results, and displayed them. The a…</p>",
+      "_words": "the were and is results 12 16 a around digits in most not there 15 2021 accepted all arithmetic as bcd but calculator cases computed correct could deliver described digit displayed edge hardware i implementation key machine more needs on plain posts presses previous ran real right same sense should significant than that them to typical user was where which worked wrong",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

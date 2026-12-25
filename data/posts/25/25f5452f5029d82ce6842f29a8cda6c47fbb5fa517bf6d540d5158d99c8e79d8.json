@@ -1,0 +1,59 @@
+{
+  "url": "https://www.mahablog.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.mahablog.com/2026/12/17/adventures-of-a-lame-duck/",
+      "title": "Adventures of a Lame Duck",
+      "description": "I watched a little of the Lutnick testimony before the Senate Banking Committee. His strategy was to go on offense and just yell insults at the committee members. He…",
+      "date": "2026-12-17",
+      "topics": [
+        "politicians"
+      ],
+      "description_html": "<p>I watched a little of the Lutnick testimony before the Senate Banking Committee. His strategy was to go on offense and just yell insults at the committee members. He…</p>",
+      "_words": "the of him i a and but committee didnt was actually all also answer at banking before bill both by congress epstein fake forward go going good graces he help his hollered in insults it joh just kept leader little lot lutnick majority members might much new news not notice offense on overridden performance probably questions quickly see senate speaker strategy testimony that thune to trump trumps veto watched yell",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.mahablog.com/2026/12/16/the-republican-war-on-schools/",
+      "title": "The Republican War on Schools",
+      "description": "So Minnesota has brought murder charges against one of Alex Pretti’s killers and Trump made an absolute ass of himself at the G20 summit. I’m not even going to link…",
+      "date": "2026-12-16",
+      "topics": [
+        "schools"
+      ],
+      "description_html": "<p>So Minnesota has brought <a href=\"https://talkingpointsmemo.com/news/read-minnesota-prosecutors-charge-border-patrol-agent-over-killing-of-alex-pretti\">murder charges </a>against one of Alex Pretti’s killers and Trump made an absolute ass of himself at the G20 summit. I’m not even going to link t…</p>",
+      "_words": "the to from about an by g20 of school summit this a absolute adam against alex and anything are ass at away brought charges choice do dollars else embarrassment even finish going has himself i im in killers laats learned lets link lot made minnesota murder new not one plan policy prettis publi read republicans siphon so something standing start talk tax thing times trump unpopular was whole why wildly york",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.mahablog.com/2026/12/13/a-peek-at-the-next-congress/",
+      "title": "A Peek at the Next Congress",
+      "description": "It’s not clear to me what’s going on in Congress. For example, this is from The Hill : Senate Majority Leader John Thune (R-S.D.) crafted an ambitious plan to pass…",
+      "date": "2026-12-13",
+      "topics": [
+        "us-congress",
+        "legislation",
+        "national-security"
+      ],
+      "description_html": "<p>It’s not clear to me what’s going on in Congress. For example,<a href=\"https://thehill.com/homenews/senate/6273428-trump-agenda-plans-collapse/\"> this is from The Hill</a>:</p> <blockquote><p>Senate Majority Leader <a href=\"https://thehill.com/people/john-thune/\">John Thune </a>(R-S.D.) crafted an ambitious plan to pass ten…</p></blockquote>",
+      "_words": "of to an and bill defense for in plan priorities the a along ambitious as attach authorization been billions by clear congress crafted d democratic dollars emergency example extension farm five foreign from funding going had hill intelligence is items its john lapsed leader majority me months not obstruction on other pass r s senate stalled such surveil tens that this those three thune thunes top trump was whats with year",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

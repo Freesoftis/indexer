@@ -1,0 +1,62 @@
+{
+  "url": "https://jorviksoftware.cc/notes/feed.xml",
+  "posts": [
+    {
+      "link": "https://jorviksoftware.cc/notes/2026/12/19/changelog-20261013-20261219",
+      "title": "Changelog: 13 October to 19 December",
+      "description": "Photo by Jakub Żerdzicki on Unsplash The last changelog covers the releases up to 12 October. This changelog covers the 71 releases from 13 October to 19 December,…",
+      "date": "2026-12-19",
+      "topics": [
+        "mobile-apps",
+        "apps"
+      ],
+      "description_html": " <p>Photo by <a href=\"https://unsplash.com/@jakubzerdzicki\">Jakub Żerdzicki</a> on <a href=\"https://unsplash.com/photos/yKnIbJV0RbY\">Unsplash</a></p> <p>The <a href=\"https://jorviksoftware.cc/notes/2026-10-12/changelog-26-september-to-12-october\">last changelog</a> covers the releases up to 12 October. This changelog covers the 71 releases from 13 October to 19 December, ac…</p>",
+      "_words": "the 2 apps this to 0 11 28 and changelog covers from in october on releases sparkle 1 12 13 19 27 3 30 71 9 across apple auto broke by changed city december else everything flow framework glyphary have how is jakub last launched locks macos moments moved of old own permission photo pixel posts quiescence several signalman tells their unsplash up update window zerdzicki",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://jorviksoftware.cc/notes/2026/12/17/announcing-pixel-city",
+      "title": "Announcing Pixel City: The City that Builds Itself",
+      "description": "Pixel City is out. The late Shamus Young wrote it for Windows in 2009, and it does one thing: a city builds itself out of nothing, tower by tower, window by window,…",
+      "date": "2026-12-17",
+      "topics": [
+        "cities"
+      ],
+      "description_html": " <p><a href=\"https://jorviksoftware.cc/screensavers/pixelcity\">Pixel City</a> is out. The late <a href=\"https://www.shamusyoung.com/twentysidedtale/\">Shamus Young</a> wrote it for Windows in 2009, and it does one thing: a city builds itself out of nothing, tower by tower, window by window, w…</p>",
+      "_words": "the and his is a city it out builds by camera itself one tower window windows 2009 as build c++ changed core does done eight every exactly fades flies flights floor for idle in keeps late layer machine macos minutes new nothing of pixel port renderer replaced shamus simulation sits them thing two un under what when while whole written wrote young",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jorviksoftware.cc/notes/2026/12/16/apple-changed-the-locks",
+      "title": "Apple Changed the Locks",
+      "description": "Photo by Denis Agati on Unsplash Yesterday I revoked the accessibility permission from my locally installed RainbowApple and clicked the Grant button in the app's…",
+      "date": "2026-12-16",
+      "topics": [
+        "apple",
+        "permissions",
+        "apps"
+      ],
+      "description_html": " <p>Photo by <a href=\"https://unsplash.com/@denisagati\">Denis Agati</a> on <a href=\"https://unsplash.com/photos/brown-padlock-QmIZnMoe5FI\">Unsplash</a></p> <p>Yesterday I revoked the accessibility permission from my locally installed <a href=\"https://jorviksoftware.cc/utilities/rainbowapple\">RainbowApple</a> and clicked the <code>Grant</code> button in the app's set…</p>",
+      "_words": "the no a and i it button in me my nothing was accessibility agati always app apple apps asked assumed at bell by change changed check checked clicked code denis dialog door error first found from grant had happened ignored installed is knock list locally not on own permission photo rainbowapple revoked rule second settings system thing third time twice unsplash when with worked yesterday",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

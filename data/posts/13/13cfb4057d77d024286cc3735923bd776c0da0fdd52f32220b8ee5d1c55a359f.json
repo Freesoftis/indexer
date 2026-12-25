@@ -1,0 +1,62 @@
+{
+  "url": "https://humanparadox.org/feed/",
+  "posts": [
+    {
+      "link": "https://humanparadox.org/primitives-for-sane-conversation-about-ai/",
+      "title": "Primitives for Sane Conversation About AI",
+      "description": "Think about how much pure energy, in the form of human brain-power, has gone into arguing about AI. This post will consume some, all of Reddit, Hacker News, Facebook…",
+      "date": "2026-10-05",
+      "topics": [
+        "ai-and-the-mind",
+        "ai"
+      ],
+      "description_html": "<p>Think about how much pure energy, in the form of human brain-power, has gone into arguing about AI. This post will consume some, all of Reddit, Hacker News, Facebook…</p>",
+      "_words": "of and about arguing human is this to a ai all am an argue because between brain co comment consume conversations criticize debates energy even facebook fair form fueled gone hacker has here hey honored how i important in intellectual into its just like much news not part people post power pure reddit remotely some substantial thanksgiving that thats the think threads time tool tradition tryptophan upcoming well will workers",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://humanparadox.org/perhaps-i-got-lucky-never-learning-math/",
+      "title": "Perhaps I Got Lucky Never Learning Math",
+      "description": "I don't feel like a scientist. When I imagine a scientist, I imagine roughly the same things that I imagined as a kid. A man in a lab coat laboring away. Or a man in…",
+      "date": "2026-09-14",
+      "topics": [
+        "science",
+        "math"
+      ],
+      "description_html": "<p>I don't feel like a scientist. When I imagine a scientist, I imagine roughly the same things that I imagined as a kid. A man in a lab coat laboring away. Or a man in…</p>",
+      "_words": "a i and imagine in scientist at coat his like man the advanced am as away but chalkboard contri dantzig dont else feel field george have he human imagined ive kid lab laboring least mind notebook notes nothing on or original paper problems published race research roughly same scratching scribbling some someone subsequently that theory things thinking tweed two until when with",
+      "_counts": {
+        "0": 10,
+        "1": 7,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://humanparadox.org/local-vs-frontier-benchmarks-for-my-personal-assistant/",
+      "title": "Local vs Frontier: Benchmarks for my Digital Nervous System",
+      "description": "LLM benchmarks are a contentious, if often unserious topic. There are many benchmarks. Some are made by companies that make LLMs. Some are hilariously pie-in-the-sky…",
+      "date": "2026-08-03",
+      "topics": [
+        "llms",
+        "benchmarks"
+      ],
+      "description_html": "<p>LLM benchmarks are a contentious, if often unserious topic. There are many benchmarks. Some are made by companies that make LLMs. Some are hilariously pie-in-the-sky…</p>",
+      "_words": "are of as just the a and benchmarks but in most number see some that about actual agi all any been building by comments companies contentious details di do does for go good hilariously i if internet its ive like llm llms look made make many models my often on ones out over pie rarely sky them there these they to top topic trying type unserious up us use what with you youll",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

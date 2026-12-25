@@ -1,0 +1,62 @@
+{
+  "url": "https://eldrichrebello.ca/feed/atom/",
+  "posts": [
+    {
+      "link": "https://eldrichrebello.ca/blog/things-i-like-about-north-america/",
+      "title": "Things I like about North America",
+      "description": "I moved here by choice, so there must be something I like, right? While there are many things about Canada and North America that I detest, there are several I…",
+      "date": "2026-12-10",
+      "topics": [
+        "canada",
+        "americans",
+        "culture"
+      ],
+      "description_html": " <p>I moved here by choice, so there must be something I like, right?</p> <p>While there are many things about Canada and North America that I detest, there are several I apprec…</p>",
+      "_words": "i that there and are ethnicity is a appreciate here like many singular so society the while white about america around as be built by canada canadians choice cultural deep detest dominates fact few heritage hockey ice in involves maple meat moved must no north not people potatoes pretend right several something such syrup things us",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://eldrichrebello.ca/blog/desktop-linux-after-a-decade/",
+      "title": "Desktop Linux after a decade",
+      "description": "Update from two days after I wrote the post below – I cannot log in to my laptop. Linux mint is stuck in a login loop where it complains about something called…",
+      "date": "2026-11-24",
+      "topics": [
+        "login",
+        "linux"
+      ],
+      "description_html": " <p><em>Update from two days after I wrote the post below – I cannot log in to my laptop. Linux mint is stuck in a login loop where it complains about something called casper…</em></p>",
+      "_words": "i the in login to log my screen that two a about after all and because being below but called cannot cant caspermd5 chan complains could days did even every fingerprint fix forums from internet is it keeps laptop linux loop means mint of or out password pointed post read reappearing reappears reinstalling simplest solution something stuck terminal this three time try update use via was whatever where with wrote",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://eldrichrebello.ca/blog/aircraft-and-butterflies-at-the-airport/",
+      "title": "Aircraft and butterflies at the airport",
+      "description": "In the summer of 2026, I bought another cheap lens for my digital cameras. This time, a zoom lens, zooming up to 300 mm. Three hundred millimetres does not make…",
+      "date": "2026-11-11",
+      "topics": [
+        "butterflies",
+        "air-travel"
+      ],
+      "description_html": " <p>In the summer of 2026, I bought another cheap lens for my digital cameras. This time, a zoom lens, zooming up to 300 mm. Three hundred millimetres does not make sense…</p>",
+      "_words": "a i in of the to lens about and me my this time up 10x 2026 300 act airport amazement another as astound at away bought but butterflies cameras cheap continues decent digital does drove flying for gaze has hundred magnification make millimetres mm monarch not out parked photos pretty safe sense set several snapped so some spot summer them there three took toronto tripod well were zoom zooming",
+      "_counts": {
+        "0": 4,
+        "6": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

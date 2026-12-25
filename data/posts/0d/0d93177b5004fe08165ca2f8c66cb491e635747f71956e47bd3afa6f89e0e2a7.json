@@ -1,0 +1,60 @@
+{
+  "url": "https://rebellesociety.com/feed/",
+  "posts": [
+    {
+      "link": "https://rebellesociety.com/2026/11/01/inventory-of-a-soft-heart-poetry/",
+      "title": "Inventory of a Soft Heart. {poetry}",
+      "description": "I keep a list of the things that have broken me open and not one of them was loud. A stranger holding the door a beat longer than necessary, as if I mattered. My…",
+      "date": "2026-11-01",
+      "topics": [],
+      "description_html": "<p>I keep a list<br> of the things that have broken me open<br> and not one of them was loud.</p> <p>A stranger holding the door<br> a beat longer than necessary,<br> as if I mattered.</p> <p>My gran…</p>",
+      "_words": "the a i of to and firm my one that then when again air an apple as autumn beat broken cheeks cold door dough finish first flour forgot grandmothers hands have holding hum if is keep learned like list listening longer loud mattered me morning name necessary neighbors never no not open pressed pressing she someone song still stranger tastes tender than them things through used wall was way wrist",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://rebellesociety.com/2026/10/31/skip-the-detox-tea-and-drink-some-sleep/",
+      "title": "Skip the Detox Tea and Drink Some Sleep.",
+      "description": "The box promises a fresh start in fourteen days. It has a glowing leaf on the front and a woman laughing alone in a field. You are tired, so the pitch lands. But…",
+      "date": "2026-10-31",
+      "topics": [
+        "tea",
+        "tiredness",
+        "housework"
+      ],
+      "description_html": "<p>The box promises a fresh start in fourteen days. It has a glowing leaf on the front and a woman laughing alone in a field. You are tired, so the pitch lands. But look…</p>",
+      "_words": "a the you in and but is it what word actually alone are at bed before box buy cleanse consider costs cup days detox down feeling few field for fourteen fresh from front glowing has here hours its lands laughing leaf look marketing more mostly need not nothing of on pitch promises really relief run scientific shopping so something sounds start tea that thought tired to trouble were whether with woman yourself",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://rebellesociety.com/2026/10/31/a-rebels-slow-sunday-reset/",
+      "title": "A Rebel’s Slow Sunday Reset.",
+      "description": "Sunday evening comes with a familiar dread, a gray little cloud that arrives around four o’clock and whispers about Monday. Most of us respond by cramming in chores,…",
+      "date": "2026-10-31",
+      "topics": [
+        "weekend"
+      ],
+      "description_html": "<p>Sunday evening comes with a familiar dread, a gray little cloud that arrives around four o’clock and whispers about Monday. Most of us respond by cramming in chores,…</p>",
+      "_words": "a and the with do everything in of sunday that to weekend about are around arrives began body but by chores cleaning cloud comes cramming different dread ending evening familiar four gasp gray has here home idea if is it landing last little living monday more most not nothing oclock person productivity pulse remembering reset respond rule sight soft than tired us were what whispers you",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

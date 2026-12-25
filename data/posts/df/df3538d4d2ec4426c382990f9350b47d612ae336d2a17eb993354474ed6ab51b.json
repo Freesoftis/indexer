@@ -1,0 +1,59 @@
+{
+  "url": "https://aaron.vegh.ca/rss.xml",
+  "posts": [
+    {
+      "link": "https://aaron.vegh.ca/2026/08/the-bad-people",
+      "title": "[✉️] Bad Company",
+      "description": "You get your takeout in a nice brown paper bag. As you’re folding it up to recycle it later, you see the bold black stamp on the bottom: “ULINE”. You open up a web…",
+      "date": "2026-08-20",
+      "topics": [
+        "journalism"
+      ],
+      "description_html": "<p>You get your takeout in a nice brown paper bag. As you’re folding it up to recycle it later, you see the bold black stamp on the bottom: “ULINE”.</p> <p>You open up a web li…</p>",
+      "_words": "a you the to and are it its link see up your an article as at bag been black bold bottom brown buying cart com community cool discover favoured feeds folding following for found get in interesting journalist keystone later new nice of on online open opens paper podcaster read reading recycle shirt shopify shopping small stamp substack support t takeout that uline web which years yo youre youve",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://aaron.vegh.ca/2026/05/lets-indigo",
+      "title": "[✉️] Let’s Indigo",
+      "description": "Today, Ben McCarthy and I are launching Indigo . It’s a full-featured client for both Mastodon and Bluesky, available on iPhone, iPad and macOS. Go get it on the App…",
+      "date": "2026-05-12",
+      "topics": [
+        "mastodon",
+        "social-media"
+      ],
+      "description_html": "<p> Today, Ben McCarthy and I are launching <a href=\"https://soapboxsoftware.net\">Indigo</a>. It’s a full-featured client for both Mastodon and Bluesky, available on iPhone, iPad and macOS. <a href=\"https://apps.apple.com/us/app/indigo-for-bluesky-mastodon/id6763755310\">Go get it on the App S…</a></p>",
+      "_words": "and the on a app ben both but fall i in networks of two with 2024 apart are at available based began bluesky characters client combine consensus could couldnt disagreed distinct each featured features for full get go help indigo ipad iphone it its launching macos mastodon mccarthy not opinion own people scrutiny social store terms text that their there these this time today under was we work you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://aaron.vegh.ca/2026/01/a-modest-proposal",
+      "title": "[✉️] A Canadian's Call to Arms, Being Totally Pissed Off At the State of Computing in the 21st Century",
+      "description": "I can’t explain to you how angry I am right now. They’ve taken the thing I love most and perverted it. They’ve perverted everything. The computers. The Internet. The…",
+      "date": "2026-01-06",
+      "topics": [
+        "computer-memories"
+      ],
+      "description_html": "<p>I can’t explain to you how angry I am right now.</p> <p>They’ve taken the thing I love most and perverted it. They’ve perverted <em>everything.</em></p> <p>The computers. The Internet. The…</p>",
+      "_words": "the of i and now perverted theyve to who a am an angry at be build cant cash companies computer computers constrain every everything explain extracting for found from gatekeeping glorious hard how increasingly internet it loaded love mercy moment most oligarchy ourselves platforms pocket possibilities possibility relationshi right software spare taken they theyre thing those us used waking weve wire with you",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

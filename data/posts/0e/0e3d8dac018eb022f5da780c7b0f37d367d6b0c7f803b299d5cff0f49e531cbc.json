@@ -1,0 +1,57 @@
+{
+  "url": "https://www.palkeo.com/en/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.palkeo.com/blog/foreman.html",
+      "title": "Foreman: a secure self-hosted agent orchestrator",
+      "description": "LLM Agents Giving a modern LLM root access to a computer allows it to do a lot of things that were previously unthinkable. You can give a hard problem that requires…",
+      "date": "2026-03-05",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <h2>LLM Agents</h2> <p>Giving a modern LLM root access to a computer allows it to do a lot of things that were previously unthinkable.</p> <p>You can give a hard problem that requires i…</p>",
+      "_words": "a to you in it llm access agent an and but can hand of that agents allows are asked better both chang clearly computer couple do examples focus for give giving hard harness humans i if intense internet iterations last lot may modern moment much not now others previously problem requires respects right root solve some strengths than the they things this unique unthinkable were will without work worse",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.palkeo.com/blog/supplychain-writeup.html",
+      "title": "THCon 2023 “supplychain” writeup",
+      "description": "This is a writeup from the “supplychain” challenge of the CTF for THCon 2023, made by Dridri . The challenge We are given the following solidity code: pragma…",
+      "date": "2023-04-24",
+      "topics": [
+        "callbacks"
+      ],
+      "description_html": " <p>This is a writeup from the “supplychain” challenge of the CTF for THCon 2023, made by <a href=\"https://www.root-me.org/Dridri\">Dridri</a>.</p> <h2>The challenge</h2> <p>We are given the following solidity code:</p> <pre>pragma solidity…</pre>",
+      "_words": "function external the bool returns string calldata challenge interface solidity view 0 16 2023 5 a are by bytes32 code ctf dridri elmnt elmnt2 following for from getmsg given globalmessage is islocked made memory myproxy notif of player pragma status supplychain thc thcon this uint updatectf wad we writeup",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.palkeo.com/projets/ethereum/flashbots.html",
+      "title": "Critical analysis of Flashbots",
+      "description": "This article is about the Flashbots project (see that post on ethresear.ch for background). The stated goal of flashbots is to better understand MEV, and make MEV…",
+      "date": "2021-01-13",
+      "topics": [],
+      "description_html": " <p>This article is about the Flashbots project (see <a href=\"https://ethresear.ch/t/flashbots-frontrunning-the-mev-crisis/8251\">that post on ethresear.ch</a> for background).</p> <p>The stated goal of flashbots is to better understand MEV, and make MEV ext…</p>",
+      "_words": "to and is mev the flashbots goal miners more prevent term about accessible also are article attention background been being better blocks ch concerns consensus due enough ethresear even extract extraction fiddling for has however i important in incentivized instability it long make not of on paid perform post pow project reorgs secret see short stated that these this transparent understand want with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

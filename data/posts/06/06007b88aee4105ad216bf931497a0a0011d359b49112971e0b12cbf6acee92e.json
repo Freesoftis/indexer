@@ -1,0 +1,63 @@
+{
+  "url": "https://www.josemunozmatos.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.josemunozmatos.com/blog/my-iphone-duo-impressions-2-weeks-in",
+      "title": "My iPhone Duo Impressions: 2 Weeks In",
+      "description": "I've been using the iPhone Duo for 2 weeks now. These are some scattered notes I jotted down during my time using it, so I apologize for any incomplete sentences!…",
+      "date": "2026-11-25",
+      "topics": [
+        "screens",
+        "iphone",
+        "displays"
+      ],
+      "description_html": "<p>I've been using the iPhone Duo for 2 weeks now. These are some scattered notes I jotted down during my time using it, so I apologize for any incomplete sentences!</p> <p>The…</p>",
+      "_words": "i the it love screen are for so that using what would 2 and any apologize been beforehand bottom but buy course crisp down duo during even expecting factor form front if incomplete inner iphone is ive jotted knew like line lol look me most much my not notes now of omg on only outer really scattered screens sentences some soooo surprised t these this time to typing was weeks were",
+      "_counts": {
+        "0": 8,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.josemunozmatos.com/blog/why-i-miss-apple-carplay-tesla",
+      "title": "Why I Still Miss Apple CarPlay After 7 Years in a Tesla",
+      "description": "I've been an Apple person for years now. In 2019 I got a Tesla and I've been driving it daily ever since. And while I love the car and the UI, I've been missing…",
+      "date": "2026-08-11",
+      "topics": [
+        "ios",
+        "apple"
+      ],
+      "description_html": "<p>I've been an Apple person for years now. In 2019 I got a <a href=\"https://link.josemunozmatos.com/tesla\">Tesla</a> and I've been driving it daily ever since. And while I love the car and the UI, I've been missing CarPl…</p>",
+      "_words": "been ive and the a carplay driving 27 an car i in ios it my of side tesla testing while 2019 again apple basically by combo compari daily days ever extra few for genuinely got great has improvements into is lot love made missing now obvious on past person shop since so some that these top turned ui unplanned volkswagen which wifes years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://www.josemunozmatos.com/blog/siri-suggestions-settings-to-reduce-doom-scrolling",
+      "title": "Siri suggestions settings to reduce doom scrolling",
+      "description": "As anyone, I like to occasionally doomscroll. I’ve realized that I need to be intentional about it, which is why I purposely reserve time in the afternoon for diving…",
+      "date": "2025-10-06",
+      "topics": [
+        "siri",
+        "smartphones",
+        "scrolling"
+      ],
+      "description_html": "<p>As anyone, I like to occasionally doomscroll. I’ve realized that I need to be intentional about it, which is why I purposely reserve time in the afternoon for diving…</p>",
+      "_words": "the i it for like that to and feels in into is a about afternoon air am an anyone app apps are as be but culprits diving doesnt doomscroll facebook feeds get hand help honestly instagram intending intentional iphone issue ive lol made main me moments my need new nice occasionally phone pick purposely quick realized reserve sneaky so sucked task those threads time up was when which why without x",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

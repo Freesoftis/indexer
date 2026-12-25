@@ -1,0 +1,55 @@
+{
+  "url": "https://blog.breathingworld.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.breathingworld.com/a-frog-at-the-waters-edge/",
+      "title": "A Frog at the Water’s Edge",
+      "description": "Watch the frog’s tongue the first time around. On the next loop, watch its eyes. Just after the tongue snaps back, the frog blinks. Frog animation preview · 26…",
+      "date": "2026-12-18",
+      "topics": [
+        "ponds",
+        "swimming"
+      ],
+      "description_html": "<p>Watch the frog’s tongue the first time around. On the next loop, watch its eyes. Just after the tongue snaps back, the frog blinks.</p> Frog animation preview · 26 second…",
+      "_words": "the to frog in tongue bank frogs on watch water 26 able after again along and animation around as at back be blinks breathing draws eyes first follow for from hind hunt i im inland into it its just kic lakes leaps legs look loop motion next one pauses plays preview rivers seconds sequence silent slow snaps strike swimming them then time walks want working worlds you",
+      "_counts": {
+        "0": 13,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.breathingworld.com/a-closer-look-at-the-4k-beta/",
+      "title": "A Closer Look at Breathing World’s 4K Beta",
+      "description": "Pull back and you can trace the mountain ranges, rivers and coastline of Breathing World’s island in one view. Zoom in and the rocks and textures along the shore…",
+      "date": "2026-11-29",
+      "topics": [],
+      "description_html": "<p>Pull back and you can trace the mountain ranges, rivers and coastline of Breathing World’s island in one view. Zoom in and the rocks and textures along the shore come…</p>",
+      "_words": "the and in map along beta more of that view 1080 1920 2160 3840 4k a alphas animals as axis back base both breathing can closer coastline come detailed differe each four im into is island ive landscape live looking many mountain one pixels preparing pull ranges redrawn resolution reveals rivers rocks shore so terrain textures there times trace twice use was with worlds you zoom",
+      "_counts": {
+        "0": 10,
+        "1": 7,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.breathingworld.com/preview-adult-wolf-neck-scratch/",
+      "title": "Preview - Adult Wolf - Neck Scratch",
+      "description": "I’ve completely improved the fur that was lacking in the…",
+      "date": "2026-02-08",
+      "topics": [
+        "furries"
+      ],
+      "description_html": "<p>I’ve completely improved the fur that was lacking in the pr…</p>",
+      "_words": "0 the 00 07 1 a always and animation completely crafted feedback fur have improved in is ive lacking preview previous released that version very was welcome well your",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

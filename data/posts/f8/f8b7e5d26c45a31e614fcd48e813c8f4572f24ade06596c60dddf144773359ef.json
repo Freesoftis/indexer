@@ -1,0 +1,54 @@
+{
+  "url": "https://raymondyoo.com/rss/",
+  "posts": [
+    {
+      "link": "https://raymondyoo.com/blog/rays-2025-wrapped/",
+      "title": "Ray's 2025 Wrapped",
+      "description": "I found a lot of things in 2025: I found meaning in work. I found love again. I found good health. I found good food spots. I found the right boundaries for my…",
+      "date": "2026-01-02",
+      "topics": [],
+      "_words": "i found my for lost love a of again good in lot things 2025 also boundaries but com deeper dot energy food friend groups guitar health lifting listening meaning music online parents passion playing reading relationship right sports spots the to via with work writing x youthful",
+      "_counts": {
+        "0": 15,
+        "1": 9,
+        "2": 8,
+        "3": 7,
+        "4": 6,
+        "6": 4,
+        "7": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://raymondyoo.com/blog/toxic-performance/",
+      "title": "Toxic Performance",
+      "description": "A month ago, I left my machine learning role at Amazon to join a startup with a friend I met on x [dot] com. Here are some things regarding performance that I've…",
+      "date": "2025-11-29",
+      "topics": [],
+      "_words": "a i life my of are at performance providing startup to value about ago all amazon and areas be because cant com dot during feeling for found friend here in into it ive join learned learning left like m machine me meaningless met metric month myself new not on other outside prompted pry regarding reviews role season some sustainable thanksgiving that the things this wasnt weekend with work working x",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://raymondyoo.com/blog/the-different-types-of-mles/",
+      "title": "The different types of MLEs",
+      "description": "I've spent a lot of time figuring out what exactly MLEs (Machine Learning Engineers) do, even though I've been doing MLE work for almost 2 years now. I've come to…",
+      "date": "2025-02-20",
+      "topics": [
+        "machine-learning"
+      ],
+      "_words": "ive of mles the different for is mle no though to types what 1 2 4 a almost ambiguous answer are been come cookie curious cutter data day do doing engineer engineers even every exactly experience figuring fit focused four from here if into learning lot machine matter my now observed out realize role software some sort specialty spent template that theres this time trying wo work years your youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

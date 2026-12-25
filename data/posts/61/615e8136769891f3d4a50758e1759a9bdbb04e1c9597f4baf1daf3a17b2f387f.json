@@ -1,0 +1,60 @@
+{
+  "url": "https://mrshll.uk/atom.xml",
+  "posts": [
+    {
+      "link": "https://mrshll.uk/posts/summer-solstice-2026/",
+      "title": "2026 Summer Solstice Update",
+      "description": "A relatively quiet half of the year. We’ve been enjoying the brighter days and more stable weather by being generally more outgoing and active. We recently purchased…",
+      "date": "2026-06-30",
+      "topics": [],
+      "description_html": "<p>A relatively quiet half of the year. We’ve been enjoying the brighter days and more stable weather by being generally more outgoing and active. We recently purchased…</p>",
+      "_words": "and a more some days family had the time was we weve active as at been being bikes brighter but by climbed doing driving e enjoying feast few for friends fun generally good great half has hectic in itself largely less little meant my nature of other ours out outgoing outside pla purchased quiet recently relatively roseberry solstice stable taste things this topping visited weather well which with year",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mrshll.uk/posts/winter-solstice-2025/",
+      "title": "2025 Winter Solstice Update",
+      "description": "We entered the winter period after the Autumn Equinox by getting stuck down with an awful illness. Based on the reports across the region, I think we were among the…",
+      "date": "2025-12-23",
+      "topics": [
+        "winter",
+        "seasons"
+      ],
+      "description_html": "<p>We entered the winter period after the Autumn Equinox by getting stuck down with an <em>awful</em> illness. Based on the reports across the region, I think we were among the f…</p>",
+      "_words": "the to it we a an and recover us winter with across after aggressive among autumn awful based been but by characterised developmental disrupted down ds entered equinox fall far feeling first firstly flu for getting has have i illness left long made managed milestones mostly o on overwhelmed period quite region reports scary sickness stuck then think this though through thus time took very was wave were weve while",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://mrshll.uk/posts/updates-to-site-structure-2025-08/",
+      "title": "Updates to site structure",
+      "description": "I know that at least two human beings read my blog via RSS, so I’m writing this post to issue an apology if I’ve just pumped your feed reader full of my old blog…",
+      "date": "2025-08-10",
+      "topics": [
+        "website-redesign",
+        "rss"
+      ],
+      "description_html": "<p>I know that at least two human beings read my blog via RSS, so I’m writing this post to issue an apology if I’ve just pumped your feed reader full of my old blog post…</p>",
+      "_words": "the that ive posts site and are at blog changed for full my of so this to a an apology as beings but changelog created details directly done essentially exist feed human i if im in is issue it just know least new not old part permalinks post pumped read reader reason root rss section some structure there two under underneath updates via way writing y your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://alxjrvs.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://alxjrvs.com/writing/ajar/",
+      "title": "Ajar",
+      "description": "Artist: Amanda Rago Letterer:…",
+      "date": "2026-11-01",
+      "topics": [
+        "authors"
+      ],
+      "description_html": "<p>Artist: Amanda Rago<br>Letterer: Amanda…</p>",
+      "_words": "amanda rago alex by jarvis artist author drawn letterer written",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://alxjrvs.com/writing/imagine-what-questions/",
+      "title": "VIII: Imagine What Questions (Naming Day)",
+      "description": "With their legs finding the strength to walk, the young Datura carried their feet across the desert, step by step, back towards their creche. When their creche…",
+      "date": "2021-05-12",
+      "topics": [],
+      "description_html": "<p>With their legs finding the strength to walk, the young Datura carried their feet across the desert, step by step, back towards their creche.</p> <p>When their creche peaked…</p>",
+      "_words": "the of their and datura creche many no step they to young a across answer back bubbling by carried closer desert despite different dune feet finding found guts had hearing in inside kind labors lands legs met mix moon more over peaked regret relief riddle stature strange strength sun sure tha towards voices walk wandered were when whole with",
+      "_counts": {
+        "0": 10,
+        "1": 7,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://alxjrvs.com/writing/enclosure/",
+      "title": "(Enclosure) (Naming Day)",
+      "description": "With their legs finding the strength to walk, the young Datura carried their feet across the desert, step by step, into their naming day. Who can say, in their trek…",
+      "date": "2021-05-12",
+      "topics": [
+        "journeys",
+        "hindu-mythology"
+      ],
+      "description_html": "<p>With their legs finding the strength to walk, the young Datura carried their feet across the desert, step by step, into their naming day.</p> <p>Who can say, in their trek a…</p>",
+      "_words": "the their they young across and can datura did not step themselves to when against all bark branch by carried certainly dance datu day decide desert feet finding for from hands hanging in into is it know land legs met mind naming notice of over place rest riddles roles say searches see soul strength toils trek walk while who with",
+      "_counts": {
+        "0": 9,
+        "1": 8,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

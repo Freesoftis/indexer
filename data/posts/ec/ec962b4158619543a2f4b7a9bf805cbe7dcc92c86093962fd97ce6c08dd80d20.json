@@ -1,0 +1,57 @@
+{
+  "url": "https://cssbattle.dev/blog/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://cssbattle.dev/blog/best-css-practice-websites/",
+      "title": "10 Best Websites to Practice CSS Online in 2026 (Free & Paid)",
+      "description": "If you've finished a CSS tutorial and you're wondering \"now what?\" — the answer is practice . Reading about Flexbox or clip-path won't make them stick. You need to…",
+      "date": "2026-05-05",
+      "topics": [
+        "css",
+        "online-learning"
+      ],
+      "_words": "and css practice to what you a best in is the them 2026 about again ahead answer at by can challenges clip code come competitive exercises finished fits flexbox games get grouped how if it katas learn like make need now of online or path pick places prac reading roundup skip so start stick structured thats theyre this try tutorial websites weve where wondering wont write wrong youre youve",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://cssbattle.dev/blog/how-css-works/",
+      "title": "How CSS works in the browser",
+      "description": "If you're here, you probably have used CSS before. But do you know how it works under the hood? This article provides a technically detailed breakdown of how CSS…",
+      "date": "2025-02-13",
+      "topics": [
+        "css",
+        "html"
+      ],
+      "_words": "css it the a browser first from how into of parsing this works you 1 actually article bas before breakdown but byte bytes can characters converts decoding detailed do embedded encounters external file format have here hood if in inline involves know must on or parse probably provides raw rendering screen stream technically that to under understand used when whether youre",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://cssbattle.dev/blog/creating-triangle-with-css/",
+      "title": "Creating a Triangle with just CSS",
+      "description": "Continuing with our series on creating shapes with CSS , this blog post will take you through different approaches to create a Triangle using CSS! 1. The border…",
+      "date": "2025-01-14",
+      "topics": [
+        "geometry",
+        "css"
+      ],
+      "_words": "a to create border css triangle with 100px different is the this use way 007bff 1 4 approaches background blog bor borders box but can color colors common continuing creating directly dont each element give good hack height heres how html known mis of on one our post property series shapes take through us using visualize width will you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

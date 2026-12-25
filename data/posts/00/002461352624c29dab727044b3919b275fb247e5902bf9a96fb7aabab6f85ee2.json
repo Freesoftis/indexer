@@ -1,0 +1,61 @@
+{
+  "url": "https://wptavern.com/feed/",
+  "posts": [
+    {
+      "link": "https://wptavern.com/podcast/246-jake-goldman-on-navigating-wordpress-market-share-shifts-and-the-future-of-content-management/",
+      "title": "#246 – Jake Goldman on Navigating WordPress Market Share Shifts, and the Future of Content Management",
+      "description": "Transcript [00:00:19] Nathan Wrigley: Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley. Jukebox is a podcast which is dedicated to all things…",
+      "date": "2026-12-16",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": " Transcript <p>[00:00:19] <strong>Nathan Wrigley:</strong> Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley.</p> <p>Jukebox is a podcast which is dedicated to all things…</p>",
+      "_words": "the podcast to is tavern wp 00 a and by in jukebox nathan of wordpress wrigley 19 all blocks can case choice com content dedicated do events feed for from future going if like management market my name navigating or people player plugins searching share shifts subscribe that themes things this transcript welcome which you youd your",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://wptavern.com/podcast/245-ross-morsali-on-how-wordpress-might-adapt-to-automated-browsing/",
+      "title": "#245 – Ross Morsali on How WordPress Might Adapt to Automated Browsing",
+      "description": "Transcript [00:00:19] Nathan Wrigley: Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley. Jukebox is a podcast which is dedicated to all things…",
+      "date": "2026-12-09",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": " Transcript <p>[00:00:19] <strong>Nathan Wrigley:</strong> Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley.</p> <p>Jukebox is a podcast which is dedicated to all things…</p>",
+      "_words": "the to podcast is 00 and by can in jukebox nathan tavern that wordpress wp wrigley you 19 a adapt all automated blocks browsing case choice com copy dedicated do events feed for from going how if into like might mo my name of or people player plugins searching subscribe themes things this transcript url welcome which wptavern youd your",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://wptavern.com/podcast/244-jason-adams-on-how-wordpress-can-stay-relevant-during-the-rise-of-agents/",
+      "title": "#244 – Jason Adams on How WordPress Can Stay Relevant During the Rise of Agents",
+      "description": "Transcript [00:00:19] Nathan Wrigley: Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley. Jukebox is a podcast which is dedicated to all things…",
+      "date": "2026-12-02",
+      "topics": [
+        "podcasts",
+        "ai-agents"
+      ],
+      "description_html": " Transcript <p>[00:00:19] <strong>Nathan Wrigley:</strong> Welcome to the Jukebox Podcast from WP Tavern. My name is Nathan Wrigley.</p> <p>Jukebox is a podcast which is dedicated to all things…</p>",
+      "_words": "the podcast to can is 00 and by in jukebox nathan of tavern that wordpress wp wrigley you 19 a agents all blocks case choice com copy dedicated do during events feed for from going how if like my name or people player plugins relevant rise searching stay subscribe themes things this transcript u welcome which wptavern youd your",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

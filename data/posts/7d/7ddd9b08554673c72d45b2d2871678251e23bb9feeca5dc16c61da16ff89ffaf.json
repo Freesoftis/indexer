@@ -1,0 +1,57 @@
+{
+  "url": "https://blode.co/feed.xml",
+  "posts": [
+    {
+      "link": "https://blode.co/writing/claude-doesnt-have-taste-you-do",
+      "title": "Claude doesn’t have taste. You do.",
+      "description": "I’m super lazy. I want to use AI for everything. But I’ve been coding since I was 12 and doing graphic design since I was a teenager, and I don’t want to lower the…",
+      "date": "2026-11-17",
+      "topics": [
+        "claude"
+      ],
+      "_words": "and i to a it ai but for get its lazy since the want was 12 alone an ask badge bar be been borders claude claudisms coding copy design doesnt doing dont dot everything glass glowing graphic have high homepage horrendous im is ive know leave live lower monospace panders plausible powered pulsing purple so standards still super t talking teenager there too uppercase use verbose way who you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blode.co/writing/static-fonts-to-one-variable-font",
+      "title": "Your statics do not interpolate and never will",
+      "description": "A variable font stores one drawing of each glyph, meaning every letter, digit and symbol in the font, plus a note of how far every point moves as it gets bolder. For…",
+      "date": "2026-07-28",
+      "topics": [
+        "symbols",
+        "fonts",
+        "llms"
+      ],
+      "_words": "same the to a of drawn every that and font one variable weight as at be bolder built d digit direction dont drawing each far folder fonts for from get gets glyph has have how i in into it letter like match meaning mostly moves no note number order outline plus point points reason round separately spot starting state static stores symbol time way weights work",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blode.co/writing/ship-fast-or-die",
+      "title": "Ship fast or die",
+      "description": "I ran a Startmate mentor session in January on Claude Code and shipping fast. I opened with the line I repeat to myself: you don’t win by being right, you win by…",
+      "date": "2026-06-28",
+      "topics": [
+        "teams"
+      ],
+      "_words": "the and by i a being fast right win you aligning architecture as at claude code debating dont early faster figma finding fingertip goal hard has in it iterated january line market mentor most moved myself nobody of on opened or out polishing ran real repeat scoping session shape ship shipped shipping speed stakeholders startmate survival t teams they time to treat upfront users venuesafe wanted was watched we weeks with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

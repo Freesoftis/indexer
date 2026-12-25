@@ -1,0 +1,58 @@
+{
+  "url": "https://keet.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://keet.wordpress.com/2026/12/01/a-few-suggestions-to-support-non-fiction-book-authors-and-their-independent-publishers/",
+      "title": "A few suggestions to support non-fiction book authors and their independent publishers",
+      "description": "Writing doesn’t pay the bills for most authors and most of us do it because there’s an urge to do it—up to a point, because we need to eat, clothe ourselves, and…",
+      "date": "2026-12-01",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": " <p>Writing doesn’t pay the bills for most authors and most of us do it because there’s an urge to do it—up to a point, because we need to eat, clothe ourselves, and have…</p>",
+      "_words": "to a for it and because do most open pay services software source that the above an as authors based be bills business can claimed clothe content development does doesnt dont due eat financially have head i know maintainers model more movement need not nowadays of on our ourselves people point roof say seem sustain than thats theres unfortunately up urge us we well whether willing writing",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://keet.wordpress.com/2026/10/15/on-the-infeasibility-ontology-based-educational-question-generation-with-an-llm/",
+      "title": "On the (in?)feasibility ontology-based educational question generation with an LLM",
+      "description": "The idea was simple: replace the PhD student’s cumbersome NLP pipeline for the surface realisation step to generate the ontology-based educational questions,…",
+      "date": "2026-10-15",
+      "topics": [
+        "semantic-web"
+      ],
+      "description_html": " <p>The idea was simple: replace the PhD student’s cumbersome NLP pipeline for the surface realisation step to generate the ontology-based educational questions, answers,…</p>",
+      "_words": "the and for an project to with african answers arabic based being both connectionpoint cumbersome disjointwith ed educational english europe expand feedback french generate given horizon idea instance isixhosa italian kebona languages leading llm nlp of ontology other part phd pipeline questions realisation relevant replace respectively simple south start starwars step students surface that then valve was wed were",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://keet.wordpress.com/2026/10/09/a-dolce-decision-diagram-as-web-app-or-an-attempt-at-vibe-coding/",
+      "title": "A DOLCE Decision Diagram as Web app (or: an attempt at vibe coding)",
+      "description": "I tried to fix a problem of forced obsolecence with a claimed new technology. Outcome: the DOLCE Decision Diagram D3 as a tool is operational again, yay! – but it…",
+      "date": "2026-10-09",
+      "topics": [
+        "semantic-web",
+        "vibe-coding"
+      ],
+      "description_html": " <p>I tried to fix a problem of forced obsolecence with a claimed new technology. Outcome: the DOLCE Decision Diagram D3 as a tool is operational again, yay! – but it com…</p>",
+      "_words": "a the and of to with 14 about again ago as axiomatization bad be beginning but buts claimed comes contain d3 decision depending developed diagram dolce enhanced fix forced forza foundational from good grmpfs i id in interested is it its kkg13 method modelling more new obsolecence on ontology operational or outcome outdated prioritise problem reasoner so software solution technology thing tool tried verdict we what which yay years you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://itsme.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://itsme.bearblog.dev/anti-evil/",
+      "title": "AntI evil",
+      "description": "I had a very disturbing encounter with an agent yesterday. My wife was using it and asked me what I knew about the technology. I told her in a brief form all the…",
+      "date": "2026-12-18",
+      "topics": [
+        "good-and-evil",
+        "ai-agents"
+      ],
+      "description_html": "<p>I had a very disturbing encounter with an agent yesterday. My wife was using it and asked me what I knew about the technology. I told her in a brief form all the prob…</p>",
+      "_words": "a and i it the had in its to with you about accent adjust agent ahead all an asked attitude avatar be brief by calming change could cute disturbing doing encounter encountered form friendly go grooms her knew like me my national new o one or particular pedophile people pick pimp prefer problems reassuring so something soothing specifying sycophantic technology thing this told using very voice was what wife yesterday",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://itsme.bearblog.dev/is-he-serious/",
+      "title": "Is he serious?",
+      "description": "\"We don't know how they work.\" - Anthropic CEO https://www.ctvnews.ca/sci-tech/article/we-dont-know-how-they-work-anthropic-ceo-says-of-ai-models/ Really? You don't…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-risks"
+      ],
+      "description_html": "<p>\"We don't know how they work.\" - Anthropic CEO<br> https://www.ctvnews.ca/sci-tech/article/we-dont-know-how-they-work-anthropic-ceo-says-of-ai-models/</p> <p>Really? You don't u…</p>",
+      "_words": "you dont maybe of anthropic ceo how it know should they we work a ai all an and anymore archchancellor article ask before billion bombs by ca claude code corrupt ctvnews digital equivalent figure happens https huh magic models nuclear off on out own pond product really say says sci set shouldnt so tech thats the then this understand unleash unsuspecting what works world www your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://itsme.bearblog.dev/a-solution-to-the-problem/",
+      "title": "A solutIon to the problem?",
+      "description": "We are being told that the Tech Which Must Not Be Named can do anything a human can do, but 1,000 times faster. Okay, then let's give it the same main shortcoming a…",
+      "date": "2026-12-10",
+      "topics": [
+        "longevity",
+        "speed"
+      ],
+      "description_html": "<p>We are being told that the Tech Which Must Not Be Named can do anything a human can do, but 1,000 times faster. Okay, then let's give it the same main shortcoming a h…</p>",
+      "_words": "be the 1 a human it that years 000 being but can do faster lets lifespan times to 0 08 1000 29 30 76 80 after and anything appears are associated average call cause creature days digital equivalent every existence generous give has its limited main must named nice not of okay operates or restrict same say shortcoming since tech then thus told we were which would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "8": 2,
+        "18": 1
+      }
+    }
+  ]
+}

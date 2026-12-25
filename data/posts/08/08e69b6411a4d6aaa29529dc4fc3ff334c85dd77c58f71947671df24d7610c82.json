@@ -1,0 +1,52 @@
+{
+  "url": "https://timdows.com/feed/",
+  "posts": [
+    {
+      "link": "https://timdows.com/blogs/from-debian-10-to-debian-12-upgrading-a-live-directadmin-vps-without-losing-everything/",
+      "title": "From Debian 10 to Debian 12: Upgrading a Live DirectAdmin VPS Without Losing Everything",
+      "description": "How I upgraded an aging production server, migrated MySQL 5.7 to 8.0, and kept 17 hosting accounts alive The Warning That Started Everything It all started with a…",
+      "date": "2026-10-21",
+      "topics": [
+        "servers"
+      ],
+      "description_html": " <h1><strong>How I upgraded an aging production server, migrated MySQL 5.7 to 8.0, and kept 17 hosting accounts alive</strong></h1> <h2>The Warning That Started Everything</h2> <p>It all started with a war…</p>",
+      "_words": "directadmin and be everything longer my no server started this to warning was with 0 10 17 5 7 8 a accounts aging alive all an appeared are available being buster by compatible control data debian delivered distribution email hosting how i in is it kept linux migrated mysql new not of online panel production releases running still supported system that the upgraded websites were will working",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://timdows.com/blogs/smartscreen-with-home-assistant/",
+      "title": "Smartscreen with Home Assistant",
+      "description": "Lets connect my screen…",
+      "date": "2026-10-16",
+      "topics": [
+        "smart-home"
+      ],
+      "description_html": "Lets connect my screen…",
+      "_words": "3 an as connect lets my pi raspberry sadf screen sfad sfasdfsafd sfd to",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://timdows.com/blogs/parro-school-forum-software-on-my-magicmirror-instance/",
+      "title": "Parro (school forum software) on my MagicMirror instance",
+      "description": "At school, we use Parro for digital communications. It’s better that multiple whatsapp/signal groups, emails and other forms of communication. But at home we have…",
+      "date": "2026-07-15",
+      "topics": [
+        "software-updates"
+      ],
+      "description_html": " <p>At school, we use Parro for digital communications. It’s better that multiple whatsapp/signal groups, emails and other forms of communication.</p> <p>But at home we have one…</p>",
+      "_words": "parro and have one the at do github i in todays we a about all better bottom but center com communcation communication communications digital emails enterance every for forms from get goal gr groups home hour https informed instance is issue its last latest magicmirror makes message mmm multiple my nl not of other project read result school shown signal so that this timdows to updates use whatsapp",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

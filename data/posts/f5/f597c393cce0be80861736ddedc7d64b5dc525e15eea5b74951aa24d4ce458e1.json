@@ -1,0 +1,53 @@
+{
+  "url": "https://paddo.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://paddo.dev/blog/rattle-the-proof-held/",
+      "title": "The Proof Held. The Spec Was Wrong: Anthropic's Rattle Language and Three Parser Bugs",
+      "description": "Anthropic open-sourced Rattle, a Rust-like language where code ships with a…",
+      "date": "2026-12-20",
+      "topics": [
+        "code-review"
+      ],
+      "description_html": "Anthropic open-sourced Rattle, a Rust-like language where code ships with a machine-ch…",
+      "_words": "a code it rattle the anthropic bugs checked day doesnt fine found in its language later like machine moves open parser proof proofs remove review rust ships someone sourced specification three verified was were where with wrong",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://paddo.dev/blog/advisor-turns-off-january-5/",
+      "title": "The Advisor Turns Off January 5: Claude Code's /advisor Deprecation, Tested",
+      "description": "Claude Code 2.1.353 says the advisor turns off on January 5. There is no…",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "Claude Code 2.1.353 says the advisor turns off on January 5. There is no annou…",
+      "_words": "2 advisor and fable meter on the 1 13 353 5 7 announcement calls claude code explanation i is january million my neither no of off one reran says sentence showed spend test there tokens turns usage",
+      "_counts": {
+        "0": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://paddo.dev/blog/scan-what-you-shipped/",
+      "title": "Scan What You Shipped, Not What You Wrote: A Machine-Speed Playbook for Dependency CVEs",
+      "description": "Attackers find and exploit vulnerabilities at machine speed. A playbook for defence at the same speed:…",
+      "date": "2026-12-18",
+      "topics": [
+        "cve"
+      ],
+      "description_html": "Attackers find and exploit vulnerabilities at machine speed. A playbook for defence at the same speed:…",
+      "_words": "a and at speed machine that the adds after attackers base blocks ci code daily defence deployed exploit fails find for gate image monitor of on only person playbook pull request reviews runtime same scan security vulnerabilities vulnerability what while",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://leehanchung.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://leehanchung.github.io/blogs/2026/12/12/claude-code-bakery/",
+      "title": "Claude Destroyed the Culture of My Bakery",
+      "description": "Managing AI agents at Theory Ventures’ Great Business Bake Off The Great Business Bake Off · Theory Ventures Theory Ventures hosted The Great Business Bake Off…",
+      "date": "2026-12-12",
+      "topics": [
+        "bakeries",
+        "claude-code"
+      ],
+      "description_html": "<p>Managing AI agents at Theory Ventures’ Great Business Bake Off</p> <p><em>The Great Business Bake Off · Theory Ventures</em></p> <p>Theory Ventures hosted The Great Business Bake Off hackat…</p>",
+      "_words": "the bakery business to bake great is of off theory ventures data decisions game in with a agents ai and at based busienss collections for goal going hackathon has hosted it le made make managing maximizing my on operate operating over owner plan profit room sets simulated streams that this throughout time",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "4": 3,
+        "11": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://leehanchung.github.io/blogs/2026/12/05/agent-analytics-mcp-servers/",
+      "title": "Designing MCP Servers for Agent Analytics",
+      "description": "Design for analytics (DFA) in the agent-computer interface (ACI) to build a data flywheel AI agents interact with environments to complete its task. As part of the…",
+      "date": "2026-12-05",
+      "topics": [
+        "mcp",
+        "ai-agents"
+      ],
+      "description_html": "<p>Design for analytics (DFA) in the agent-computer interface (ACI) to build a data flywheel</p><p>AI agents interact with environments to complete its task. As part of the env…</p>",
+      "_words": "the agent and to agents ai can mcp of users a aci act an analytics as build calls cannot complete computer data design dfa environment environments execution flywheel for full have however improve in including interact interface into its m metadata on part prompt provider provides reasoning resources results retries server servers service task that their those tool tools trajectoreis trajectories use visibilty with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://leehanchung.github.io/talks/2026/09/23/measuring-what-matters-in-ai-applications/",
+      "title": "Measuring What Matters in AI Applications",
+      "description": "Datadog Summit San Francisco 2026 I joined Rashel Hoover and Tony Hernandez at Datadog Summit San Francisco 2026 for a panel on Measuring…",
+      "date": "2026-09-23",
+      "topics": [
+        "ai-business",
+        "ai-evals"
+      ],
+      "description_html": "<p>Datadog Summit San Francisco 2026</p><p>I joined Rashel Hoover and Tony Hernandez at <a href=\"https://events.datadoghq.com/summits/datadog-summit-san-francisco/agenda/measuring-what-matters-in-ai-applications-developer-track/\">Datadog Summit San Francisco 2026</a> for a panel on <a href=\"https://www.youtube.com/watch?v=-jFg0Mcgrw8\">Measuring What…</a></p>",
+      "_words": "and to 2026 a datadog francisco how on san summit about ai alignment applications at before book catch evals evaluation for foundational han hernandez hoover i ideas in its joined lees llm manning matters measuring model models new panel production publications rashel read regressions responses see switching talked test the tony traffic use users we what when",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

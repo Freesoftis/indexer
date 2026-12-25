@@ -1,0 +1,59 @@
+{
+  "url": "https://www.jasonsanford.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.jasonsanford.com/blog/2026/9/i-won-a-hugo-award-plus-my-best-fan-writer-speech",
+      "title": "I won a Hugo Award! Plus my Best Fan Writer speech",
+      "description": "I fought a bad cold during the weekend of the 2026 Worldcon and, despite my best efforts, I fell asleep before the beginning of LACon V’s Hugo Awards ceremony. So…",
+      "date": "2026-09-11",
+      "topics": [
+        "hugo",
+        "awards"
+      ],
+      "description_html": "<p>I fought a bad cold during the weekend of the 2026 Worldcon and, despite my best efforts, I fell asleep before the beginning of LACon V’s Hugo Awards ceremony. So ima…</p>",
+      "_words": "the i my award in of and best chris hugo to was won worldcon 2023 2026 a accept agreed asleep attend awards bad barkley before beginning behalf ceremony cold despite discovered during efforts fan fell first following for fought friend id imagine lacon m many middle night on read same so speech surprise this time touched unable vs weekend when which who woke writer years",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.jasonsanford.com/blog/2024/7/glasgow-worldcon-schedule",
+      "title": "Glasgow Worldcon schedule",
+      "description": "I’m attending this year’s Worldcon in Glasgow, Scotland . I’m really excited about this because it’s my first Worldcon outside the USA and the first one I’ve…",
+      "date": "2024-08-05",
+      "topics": [
+        "conferences",
+        "festivals",
+        "local-events"
+      ],
+      "description_html": "<p>I’m attending this year’s <a href=\"https://glasgow2024.org\">Worldcon in Glasgow, Scotland</a>. I’m really excited about this because it’s my first Worldcon outside the USA and the first one I’ve attended…</p>",
+      "_words": "and my the worldcon 9 a first im in outside this years about accounts also am attended attending august be because below big convention crowneplaza everyone excited fellow festival few for forward friday genre gentl glasgow grapevine i ill is its ive join look media members names on one park perhaps really reporting schedule scotland seeing social some stars starting stroll there through to usa with your",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.jasonsanford.com/blog/2022/8/chicon-schedule",
+      "title": "Chicon Schedule",
+      "description": "I'm attending Chicon, the 80th World Science Fiction Convention , later this week. I’m doing the following in-person events, so please come check them out. I’ll also…",
+      "date": "2022-08-29",
+      "topics": [
+        "events"
+      ],
+      "description_html": "<p>I'm attending <a href=\"https://chicon.org\">Chicon, the 80th World Science Fiction Convention</a>, later this week. I’m doing the following in-person events, so please come check them out. I’ll also b…</p>",
+      "_words": "00 the im 1 2 am attending cdt edt fan for hugo pm september 10 11 80th a advance also autographing award awards be best ceremony check chicon come convention details doing events everyone fiction finalist following forward friday here i ill in later look neurodivergent out person please registration required science seeing session so table talk them there this thursday to week where world writer",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

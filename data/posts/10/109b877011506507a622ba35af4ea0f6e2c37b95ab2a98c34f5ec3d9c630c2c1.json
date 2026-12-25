@@ -1,0 +1,63 @@
+{
+  "url": "https://lexontech.org/feed",
+  "posts": [
+    {
+      "link": "https://lexontech.org/three-shows-worth-your-time-one-tv-series-two-podcasts",
+      "title": "Three shows worth your time: one TV series, two podcasts",
+      "description": "We live in an era with so much great television and so many great podcasts that it can be hard to find — or even learn about — new great stuff. I’m trying to help.…",
+      "date": "2026-12-18",
+      "topics": [
+        "episodes",
+        "netflix"
+      ],
+      "description_html": "<p>We live in an era with so much great television and so many great podcasts that it can be hard to find — or even learn about — new great stuff. I’m trying to help.</p> <p>Fi…</p>",
+      "_words": "a and great is it in mystery of or so that the to about absolutely accident age an be britton brittons can car characters check comedy coming connie delightful era even fi find first hard help heres hulu im its just knowing learn live many maybe much new off on out part phony podcasts psychological recommendation sci show son stars story strong stuff television thriller trying w we what with you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://soulver.com/app?ref=lexontech",
+      "title": "Soulver",
+      "description": "📎 Linking to soulver.com My sincere thanks to Soulver for sponsoring Lex on Tech this week. Soulver is a notepad that’s also a calculator. Or maybe it’s a calculator…",
+      "date": "2026-12-18",
+      "topics": [
+        "calculators",
+        "math"
+      ],
+      "description_html": "<p>📎 Linking to <a href=\"https://soulver.com/app?ref=lexontech\">soulver.com</a></p> <p>My sincere thanks to <strong><a href=\"https://soulver.com/app?ref=lexontech\">Soulver</a></strong> for sponsoring Lex on Tech this week.</p> <p>Soulver is a notepad that’s also a calculator. Or maybe it’s a calculator…</p>",
+      "_words": "a the soulver on also and calculator for in notepad thats to 25 43 5 55 all answers anything app back beautifully column com complicated days does equations ha i is it its just lex linking lunch math may maybe more my napkin of or quick right scribble show sincere so sponsoring spotlight start tech thanks theres this tip type up very was way week words works you youd your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://lexontech.org/dictate-anywhere-on-your-mac-with-claudes-new-write-for-me-feature",
+      "title": "Dictate anywhere on your Mac with Claude’s new Write for Me feature",
+      "description": "Anthropic today released a new feature in beta in the Claude app for Mac. They call it Write for Me . I’m using it right now to dictate this article. I’m not 100%…",
+      "date": "2026-12-17",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "<p>Anthropic today released a new feature in beta in the Claude app for Mac. They call it <a href=\"https://claude.com/resources/articles/talk-instead-of-type\">Write for Me</a>. I’m using it right now to dictate this article. I’m not 100% sure…</p>",
+      "_words": "the it for to then a app claude enable feature im in mac me of sure working write 100 all and anthropic apps article at away beta bit bottom but call choose confusingly continue desktop dictate first go have hidden is its latest little make new not now okay reading released right running settings they theyve this today using version works you youre",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

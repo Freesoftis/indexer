@@ -1,0 +1,58 @@
+{
+  "url": "https://www.anomalogue.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.anomalogue.com/2026/12/14/the-metamagician/",
+      "title": "The metamagician",
+      "description": "A famous metamagician gave public demonstrations of the misdirection tactics of magicians. These performances were so beguiling that the metamagician could, night…",
+      "date": "2026-12-14",
+      "topics": [
+        "magic"
+      ],
+      "description_html": "<p>A famous metamagician gave public demonstrations of the misdirection tactics of magicians. These performances were so beguiling that the metamagician could, night aft…</p>",
+      "_words": "the and audience night their his magicians metamagician of would a after again alert because been beguiling clean could day demonstrations despit despite each entire famous gave had have he home last misdirection misdirective missed more must next performances picked pickpocket pockets public return sadder send so something tactics that these they time to vigilance ways were wily wiser",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.anomalogue.com/2026/12/14/spaghetti/",
+      "title": "Spaghetti",
+      "description": "When I was young and learning computer programming I was urged to resist spaghetti coding, that…",
+      "date": "2026-12-14",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "When I was young and learning computer programming I was urged to resist spaghetti coding, that i…",
+      "_words": "spaghetti i function on routine was and coding computer design entropic everywhere improvised is learning look of organizations programming resist souls sprawl that there to understandings urged when young",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.anomalogue.com/2026/12/12/speaking-truth-to-microsoft/",
+      "title": "Speaking truth to Microsoft",
+      "description": "Back in 2015 or so I did a series of workshops for Microsoft. In connection with this work, I got to go visit the Microsoft campus in Redmond and attend a seminar on…",
+      "date": "2026-12-12",
+      "topics": [
+        "design",
+        "ui"
+      ],
+      "description_html": "<p>Back in 2015 or so I did a series of workshops for Microsoft. In connection with this work, I got to go visit the Microsoft campus in Redmond and attend a seminar on…</p>",
+      "_words": "the of a and i in that creativity demo microsoft this to 2015 attend back campus connection designers did emphasizing flexibility for framework giving go got hand iot is kept kind least made managers my needs on one or point precisely product raised redmond release see seminar series so support ui unsolicited upcoming visit want was we what whichever windows with work workshops world",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

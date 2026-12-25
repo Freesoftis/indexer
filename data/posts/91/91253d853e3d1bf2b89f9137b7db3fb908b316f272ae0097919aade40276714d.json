@@ -1,0 +1,61 @@
+{
+  "url": "https://ckardaris.com/feed",
+  "posts": [
+    {
+      "link": "https://ckardaris.com/blog/2026/12/02/itfd-one-small-step.html",
+      "title": "In the Fox’s Den: One small step",
+      "description": "Another day, another post. I won’t be able to keep up this pace for long. In the last post of this series I mentioned that the first important step when working on a…",
+      "date": "2026-12-02",
+      "topics": [
+        "firefox"
+      ],
+      "description_html": "<p>Another day, another post. I won’t be able to keep up this pace for long.</p> <p>In the <a href=\"https://ckardaris.com/blog/2026/12/01/itfd-first-build.html\">last post</a> of this <a href=\"https://ckardaris.com/blog/tags/in-the-foxs-den\">series</a> I mentioned that the first important step when working on a…</p>",
+      "_words": "to the we and be of this a another have i is it post that able after ahead ambitious big build but complex day done everything features first fits follow for getting good grasp how implementing important in keep last long make manage may mentioned not on ourselves pace process project proper refactors run series should software step sure system tempted thi together try up when wont working",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ckardaris.com/blog/2026/12/01/itfd-first-build.html",
+      "title": "In the Fox’s Den: First build",
+      "description": "The first step if you wish to contribute to an open-source project is to get the source code, manage to build it locally and execute it on your machine. For smaller…",
+      "date": "2026-12-01",
+      "topics": [
+        "open-source",
+        "packaging"
+      ],
+      "description_html": "<p>The first step if you wish to contribute to an open-source project is to get the source code, manage to build it locally and execute it on your machine.</p> <p>For smaller p…</p>",
+      "_words": "the to and is it build for necessary projects source this 1 a although an application be bigger bootstrap can case code complicated contains contribute dependencies development execute fetch firefox first get if install installing locally logic machine manage not offer often on open program project requirements script smaller sometimes sources step that tricky usually very wish you your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ckardaris.com/blog/2026/11/30/itfd-welcome.html",
+      "title": "In the Fox’s Den: Welcome",
+      "description": "A common question in various online spaces among aspiring open source software contributors is: What project should I contribute to? The most common answer, and the…",
+      "date": "2026-11-30",
+      "topics": [
+        "open-source-contributing",
+        "open-source"
+      ],
+      "description_html": "<p>A common question in various online spaces among aspiring open source software contributors is:</p> <blockquote> <p>What project should I contribute to?</p> </blockquote> <p>The most common answer, and the o…</p>",
+      "_words": "to you contribute can is on a and are based by common i it more or personal project that the among answer aspiring bug confirming contributors even experience find fully grievances improve in incentivized likely most my one online open question reports should software something source spaces support using various what work writing your yourself",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "20": 1
+      }
+    }
+  ]
+}

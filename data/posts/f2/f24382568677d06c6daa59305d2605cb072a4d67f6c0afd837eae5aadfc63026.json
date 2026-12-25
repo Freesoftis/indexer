@@ -1,0 +1,56 @@
+{
+  "url": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
+  "posts": [
+    {
+      "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
+      "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
+      "description": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Kate Johnson, CEO of Lumen Technologies, talks with Adi Ignatius about driving…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-business",
+        "innovation"
+      ],
+      "description_html": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Kate Johnson, CEO of Lumen Technologies, talks with Adi Ignatius about driving enterprise-sca…",
+      "_words": "and in at how innovation summit the 12 a about adi advantage ai bonus brought building business can ceo change companies competitive creating driving durable enterprise episode era evolving examine hbrs ignatius innovate johnson kate landscape leaders leading live lumen november of organizations partnerships rapidly recorded rethink scale special speed strategic talks technologies technology their thinkers this to together translate with work",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://hbr.org/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
+      "title": "How Chatbots Can Build Brand Loyalty—or Break It",
+      "description": "Chatbots are everywhere, from dating sites to financial institutions to stationary stores. When thoughtfully designed, they can embody the voice of a brand, deepen a…",
+      "date": "2026-12-15",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "Chatbots are everywhere, from dating sites to financial institutions to stationary stores. When thoughtfully designed, they can embody the voice of a brand, deepen a…",
+      "_words": "a of to an and the advisor agents ai are assistant at be better beyond bottom brand business but can chatbo chatbot chatbots choice coach companies companys consider customer customers dating de deepen designed embody everywhere examples financial freitas from guide harvard if improve institutions julian line marketing might or professor relationship requires school service shares sites standard stationary stores that they think thoughtfully voice when with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+      "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+      "description": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how…",
+      "date": "2026-12-10",
+      "topics": [
+        "innovation",
+        "tech-executives"
+      ],
+      "description_html": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they…",
+      "_words": "and how innovation the at in leaders summit they 12 about adi ai anticipate behaviors beliefs bonus brought bus business can ceo change companies drive empower episode era examine experimentation hbrs ideas ideo ignatius innovate into leading live mike new november nurture of organizations peng recorded rethink special speed talks technologies that their thinkers this to together translate with work",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://kashiahmed.com/feed/",
+  "posts": [
+    {
+      "link": "https://kashiahmed.com/2026/11/12/ai-enterprise-brain-building-trusted-ai-across-your-organization/",
+      "title": "AI Enterprise Brain: Building Trusted AI Across Your Organization",
+      "description": "From isolated AI experiments to scalable, governed enterprise intelligence. AI is no longer just an experiment. The real challenge for enterprises is turning…",
+      "date": "2026-11-12",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "From isolated AI experiments to scalable, governed enterprise intelligence. AI is no longer just an experiment. The real challenge for enterprises is turning promisin…",
+      "_words": "ai enterprise is our scalable the to a an and beyond brain business can capabilities challenge conversation disconnected discuss during enterprises experiment experiments fellow for from governed gust had how i important intelligence into isolated just longer mark move no one opportunity organizations out pilots promising question real recently secure session stood strategist sustainable this throughout tools topic turning with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://kashiahmed.com/2026/11/05/voice-is-the-new-interface-from-conversations-to-intelligent-action/",
+      "title": "Voice Is the New Interface: From Conversations to Intelligent Action",
+      "description": "How speech AI, intelligent agents, and CRM are changing the way we work with technology. Imagine landing on a company’s website and, instead of digging through…",
+      "date": "2026-11-05",
+      "topics": [
+        "voice-interfaces",
+        "llms",
+        "chatbots"
+      ],
+      "description_html": "How speech AI, intelligent agents, and CRM are changing the way we work with technology. Imagine landing on a company’s website and, instead of digging through pages,…",
+      "_words": "a and the you ai an how is it of order agents are around ask asks available can changing chatbot checks clicking companys conversation couple crm digging explain find finish follow help helps imagine instead intelligent just landing me menus no on option or pages place product questions recommends right simply speech system technology that through understands up voice way we website what where with work works",
+      "_counts": {
+        "0": 4,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://kashiahmed.com/2026/03/18/stop-overthinking-ai-your-practical-path-from-curiosity-to-capability/",
+      "title": "Stop Overthinking AI",
+      "description": "Stop Overthinking AI – Your Practical Path from Curiosity to Capability TLDR; Stop viewing AI as a threat and start treating it as your 24/7 personal assistant. Just…",
+      "date": "2026-03-18",
+      "topics": [
+        "using-ai",
+        "ai-and-the-web"
+      ],
+      "description_html": " <h1>Stop Overthinking AI – Your Practical Path from Curiosity to Capability</h1> TLDR; <p><strong><em><em>Stop viewing AI as a threat and start treating it as your 24/7 personal assistant. Just…</em></em></strong></p>",
+      "_words": "ai the your a of and as how stop to 10 24 7 assistant by can capability car change committing consistency curiosity daily destination didnt e ecosystem existing fast fit from get i improves into invention is it just learn learning like long minute new only over overthinking path period personal practical rather replacing rule shar skills start than that there this threat time tldr tool treating value viewing we you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

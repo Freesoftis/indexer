@@ -1,0 +1,56 @@
+{
+  "url": "https://mentalmodels4life.net/feed/",
+  "posts": [
+    {
+      "link": "https://mentalmodels4life.net/2026/12/18/whats-happening-in-the-intersection-of-ai-and-cyber-security/",
+      "title": "What’s Happening in the Intersection of AI and Cyber Security",
+      "description": "There are a lot of things happening in the intersection of AI and Cyber Security at the moment. I don’t have insider knowledge on any of the major incidents or…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": " <p>There are a lot of things happening in the intersection of AI and Cyber Security at the moment. I don’t have insider knowledge on any of the major incidents or advanc…</p>",
+      "_words": "i have of a ai and in the an cyber on security accurate advances all also any are at australias automating be been believe but can cryptanalysis division done dont encryption happening here hold homomorphic incidents informed insider intersection is knowledge life lot major moment my or penetration person picture reasonably research researcher services some summary testing there things to using what worked",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mentalmodels4life.net/2026/12/13/formula-1-as-a-mental-model-for-using-ai-in-research/",
+      "title": "Formula 1 as a Mental Model for Using AI in Research",
+      "description": "As I think about how we should work with AI in research, two articles I read earlier this year kept coming back to me: Daniel Miessler’s Keep the Robots Out of the…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": " <p>As I think about how we should work with AI in research, two articles I read earlier this year kept coming back to me: Daniel Miessler’s <em><a href=\"https://danielmiessler.com/blog/keep-the-robots-out-of-the-gym\">Keep the Robots Out of the Gy…</a></em></p>",
+      "_words": "a the to and we ai going gym i is of tasks where work about another are arielys articles as at back be between but choices coming complete dan daniel distinction draws earlier enough for from goal having heavy how if in it job keep kept lift make makes me miessler miesslers move object one out read research right robot robots room sense should side simple smart think this two useful will with year you your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://mentalmodels4life.net/2026/12/05/we-are-all-working-for-the-frontier-ai-labs-now/",
+      "title": "We are All Working for the Frontier AI Labs Now",
+      "description": "I recently sketched out the diagram below while thinking about how AI is changing scientific publishing. The more I looked at it, the harder it was to unsee a rather…",
+      "date": "2026-12-05",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": " <p>I recently sketched out the diagram below while thinking about how AI is changing scientific publishing. The more I looked at it, the harder it was to unsee a rather…</p>",
+      "_words": "the it to ai at diagram i is a about all are below changing citizens classic coupled feedback flywheel for frontier funded goods governme hand harder helps how in labs like look looked loops model more not now of on or out pay public publicly publishing rather reality recently right science scientific scientists see side sketched taxes thinking traditional two uncomfortable unsee virtually was we whether while why working",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

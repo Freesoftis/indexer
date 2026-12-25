@@ -1,0 +1,62 @@
+{
+  "url": "https://sethmlarson.dev/feed",
+  "posts": [
+    {
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys?utm_campaign=rss",
+      "title": "How to find and upgrade SSH and PGP keys using P-256, ED25519, and Curve25519",
+      "description": "Note that there are two current concerns with cryptography that are relevant right now (Dec 4th, 2026): Post-Quantum Cryptography (PQC) 256-bit Elliptic Curves (EC)…",
+      "date": "2026-12-04",
+      "topics": [
+        "ssh",
+        "elliptic-curves",
+        "public-key-crypto"
+      ],
+      "description_html": "<p>Note that there are <strong>two</strong> current concerns with cryptography that are relevant right now (Dec 4th, 2026):</p> <ul> <li>Post-Quantum Cryptography (PQC)</li> <li>256-bit Elliptic Curves (EC) s…</li></ul>",
+      "_words": "post this 256 already are cryptography quantum ssh that to your 2026 4th 9 9+ adding algorit and as bit blog by can changes concerns config configuration current curve25519 curves dec ec ed25519 elliptic enable exchange focuses for github host however kexalgorithms key line making mlkem768x25519 note now on openssh p pqc relevant right second sha256 such supports the there topic two while with you youre",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://sethmlarson.dev/smb-to-qr-code?utm_campaign=rss",
+      "title": "Thoughts on “Super Mario Bros. on a QR code”",
+      "description": "I saw a YouTube video about embedding the NES game Super Mario Bros. into a QR code by Game of Tobi (shared by Max Glenister in LWAL 48 ) and thought this was a fun…",
+      "date": "2026-12-01",
+      "topics": [
+        "qr-codes",
+        "retro-gaming"
+      ],
+      "description_html": "<p>I saw a YouTube video about <a href=\"https://www.youtube.com/watch?v=jYMxhCjjUCo\">embedding the NES game Super Mario Bros. into a QR code</a> by Game of Tobi (shared by <a href=\"https://blog.omgmog.net/lwal/week-48/\">Max Glenister in LWAL 48</a>) and thought this was a fun me…</p>",
+      "_words": "a of by the bros game is mario super to code nes qr rom this video 48 about an and anima art assets at avoid but copy copyrighted create distributing done embedding end few file for fun get glenister have how i in into link lwal made max maybe meshing my nintendo own past projects saw shared supplying there thought tobi was watch whole worth you your youtube",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "10": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://sethmlarson.dev/github-security-advisory-permissions-sustainability?utm_campaign=rss",
+      "title": "GitHub’s new “Security Advisory Permissions” feature is a massive win for OSS security sustainability",
+      "description": "This week GitHub released a new feature for GitHub Security Advisories called \" Security Advisory Permissions \". The feature allows configuring repository teams and…",
+      "date": "2026-11-21",
+      "topics": [
+        "github",
+        "security"
+      ],
+      "description_html": "<p>This week GitHub released a new feature for GitHub Security Advisories called \"<a href=\"https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available/\">Security Advisory Permissions</a>\". The feature allows configuring repository teams and col…</p>",
+      "_words": "for feature github security the this a advisories and at open permissions projects source to adding advisory all allow allows called can collaborators configuring editing folks get has help huge implications involved need new of publishing released repository sustainability teams thank they time v viewing week when work you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://ohiofestivals.net/feed/",
+  "posts": [
+    {
+      "link": "https://ohiofestivals.net/ohio-weekend-122026/",
+      "title": "Ohio’s Festival Weekend: December 17-20, 2026",
+      "description": "Christmas is almost here! Get in on some events! Welcome back, festival fans. There’s only one week left until Christmas! While this weekend is mostly made up of…",
+      "date": "2026-12-15",
+      "topics": [
+        "events",
+        "christmas",
+        "festivals"
+      ],
+      "description_html": " <h4><strong>Christmas is almost here! Get in on some events!</strong></h4> <p>Welcome back, festival fans.<br><br><strong>There’s only one week left until Christmas!<br></strong><br>While this weekend is mostly made up of <strong>Holida…</strong></p>",
+      "_words": "christmas and festival in is on some this a can festivals going holiday 2027 almost back check craft down events fairs fans focus get getting here i im keep left light listings made meanwhile mostly of one only out plymouth review scroll short shows slavic so that there theres to town until up updated week weeken weekend welcome whats while you youngstown",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ohiofestivals.net/ohio-weekend-121326/",
+      "title": "Ohio’s Festival Weekend: December 10-13, 2026",
+      "description": "Christmastime Events continue: Shows! Markets! Lights! Welcome back, festival fans. The festivities continue with plenty of Holiday Light Festivals , Holiday Craft…",
+      "date": "2026-12-08",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " <h4><strong>Christmastime Events continue: Shows! Markets! Lights!</strong></h4> <p>Welcome back, festival fans.<br><br>The festivities continue with plenty of <strong>Holiday Light Festivals</strong>, <strong>Holiday Craft Show…</strong></p>",
+      "_words": "of and are the about be before christmas continue festivals holiday lights markets shows some there time you 2 a advantage as back bazaars christmastime craft crazy definitely enjoy events fans festival festivities flown for get gone has how i kids know left light many may out period plenty pre school should so taking theyre this to weeks welcome with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://ohiofestivals.net/ohio-weekend-120626/",
+      "title": "Ohio’s Festival Weekend: December 3-6, 2026",
+      "description": "Lights, Holiday shopping, Christmas Markets and more! Welcome back, festival fans. It’s a very festive weekend as, along with all the Holiday Light Festivals out…",
+      "date": "2026-12-01",
+      "topics": [
+        "christmas",
+        "festivals"
+      ],
+      "description_html": " <h4><strong>Lights, Holiday shopping, Christmas Markets and more!</strong></h4> <p>Welcome back, festival fans.<br><br>It’s a very festive weekend as, along with all the <strong>Holiday Light Festivals</strong> out there…</p>",
+      "_words": "and christmas festivals the this to weekend a all festival holiday markets of out review there 127 along are as back bazaars be been but check craft dalton definitely events fairs fans festive giving holidays id in interes its ive light lights mention more not number shopping shows very weekends welcome with you zoar",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://iamkonstantin.eu/blog/feed/",
+  "posts": [
+    {
+      "link": "https://iamkonstantin.eu/blog/moving-away-from-ssh-keys-for-git/",
+      "title": "Moving away from ssh keys for git",
+      "description": "Hide your secrets, the bots are coming As agentic tools are becoming increasingly popular, it’s important to take a moment to re-evaluate how one handles security in…",
+      "date": "2026-12-14",
+      "topics": [
+        "ssh",
+        "git",
+        "credentials"
+      ],
+      "description_html": "<p><strong>Hide your secrets, the bots are coming</strong></p> <p>As agentic tools are becoming increasingly popular, it’s important to take a moment to re-evaluate how one handles security in…</p>",
+      "_words": "a in of to are as ssh the accessing agentic agents an and auto becoming bots coming contents couple development done environment evaluate everything features files for get grep handles harnesses hide how important include increasingly its ive keys like llm love many means mode moment now on one popular quite re relied repositories secrets security signature some straightforward t take their theyre throw tools use which while years your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://iamkonstantin.eu/blog/a-human-in-tech/",
+      "title": "A human in tech",
+      "description": "What does it mean to be a 2026 human in tech? A friend recently pointed out how I've always introduced myself as a \" long time human in tech \" on my socials. It got…",
+      "date": "2026-10-30",
+      "topics": [
+        "tech-industry",
+        "engineering-careers"
+      ],
+      "description_html": "<p><strong>What does it mean to be a 2026 human in tech?</strong></p> <p>A friend recently pointed out how I've always introduced myself as a \"<b>long time human in tech</b>\" on my socials. It got me…</p>",
+      "_words": "a in it the to human my tech was 2026 be check does i mean of remember so time what 2010s actually age always and as at both cool create do early end everything exciting foursquare friend golden got how introduced ive living long mayor me myself office on online out pla pointed profile recently room share socials thinking towards when",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "9": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://iamkonstantin.eu/blog/no-sloptober/",
+      "title": "No Sloptober",
+      "description": "Abstain from LLMs for a month challenge? I just stumbled on the No Sloptober page and it sounds like a fun idea to try. I'm not sure I will, though. While some…",
+      "date": "2026-09-23",
+      "topics": [
+        "llms",
+        "using-ai"
+      ],
+      "description_html": "<p><strong>Abstain from LLMs for a month challenge?</strong></p> <p>I just stumbled on the <a href=\"https://no-sloptober.com\">No Sloptober</a> page and it sounds like a fun idea to try. I'm not sure I will, though. While some projec…</p>",
+      "_words": "a for i to of this challenge day from not on the abstain activities ai also and any are as at been bots but coding developer fast feasible fun have help idea im is it judgement just like llms me mind mo month most my no or others page personal point process projects related require sloptober software some sounds stumbled sure technically things think though try use while will without work wow you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

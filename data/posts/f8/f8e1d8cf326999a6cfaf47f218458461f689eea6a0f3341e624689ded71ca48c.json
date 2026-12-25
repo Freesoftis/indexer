@@ -1,0 +1,51 @@
+{
+  "url": "https://theviewinside.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://theviewinside.me/what-are-we-saving-all-this-time-for",
+      "title": "What Are We Saving All This Time For?",
+      "description": "I’ve discovered a small flaw in…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-and-jobs"
+      ],
+      "description_html": "I’ve discovered a small flaw in m…",
+      "_words": "my to a artificial discovered flaw free in intelligence ive more of plans small time up use",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://theviewinside.me/5-levels-of-listening",
+      "title": "The 5 Levels of Listening: How to Listen More Deeply",
+      "description": "Stephen Covey’s five levels of listening, explained…",
+      "date": "2026-12-05",
+      "topics": [
+        "listening"
+      ],
+      "description_html": "Stephen Covey’s five levels of listening, explained…",
+      "_words": "listening about advice and before conversations coveys empathy everyday explained five im learning levels of offering stephen through what with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://theviewinside.me/the-flying-carpet-and-the-bath-mat",
+      "title": "The Flying Carpet and the Bath Mat",
+      "description": "I saw a diagram that made me laugh. One line showed AI capability climbing towards the…",
+      "date": "2026-11-29",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "I saw a diagram that made me laugh. One line showed AI capability climbing towards the cei…",
+      "_words": "the a showed were above ai along ambling and below capability ceiling climbing complex decisions diagram down floor how i it labs laugh line made me near one other people powerpoint research saw someone somewhere that towards up using wanted",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

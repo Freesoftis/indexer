@@ -1,0 +1,52 @@
+{
+  "url": "https://feeds.feedburner.com/venturebeat/SZYF",
+  "posts": [
+    {
+      "link": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+      "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "description": "Perplexity announced Guardian 1 Decider on Dec. 16, a decision model that screens AI agent sessions and logs for prompt injection, data exfiltration and suspicious…",
+      "date": "2026-12-18",
+      "topics": [
+        "decision-models"
+      ],
+      "description_html": "<p>Perplexity announced Guardian 1 Decider on Dec. 16, a decision model that screens AI agent sessions and logs for prompt injection, data exfiltration and suspicious a…</p>",
+      "_words": "a and decision for guardian model of the 1 16 2 actions advisors agent ai announced anyone asked at before cents citing collaborators company data dec decider each ecosystem exfiltration injection input instead logs million more network on option outside partners per perplexity prompt read release returns score screens security sessions spokesperson suspicious tested text that throughout tokens told venturebeat whether writing yes",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "description": "Five weeks isn't a long time span for most human…",
+      "date": "2026-12-18",
+      "topics": [
+        "gemini",
+        "ai"
+      ],
+      "description_html": "<p>Five weeks isn't a long time span for most human endea…</p>",
+      "_words": "a for long more ai but capable endeavors enough faster five human in industry isnt its model most newer read span the time to trade up weeks",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
+      "title": "AI needs unified governance, not a unified interface",
+      "description": "Presented…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>Presented…</p>",
+      "_words": "by more presented pythian read",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

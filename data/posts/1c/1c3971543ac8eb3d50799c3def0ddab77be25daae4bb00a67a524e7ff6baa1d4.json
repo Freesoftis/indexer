@@ -1,0 +1,53 @@
+{
+  "url": "https://thefinanser.com/feed",
+  "posts": [
+    {
+      "link": "https://thefinanser.com/2026/12/from-artificial-intelligence-to-artificial-intimacy/?utm_source=rss&utm_medium=rss&utm_campaign=from-artificial-intelligence-to-artificial-intimacy",
+      "title": "From artificial intelligence to artificial intimacy",
+      "description": "I was reading a fascinating article on Bloomberg about the emergence of robot children in Japan, China and South Korea. As populations age, families are…",
+      "date": "2026-12-18",
+      "topics": [
+        "robotics"
+      ],
+      "description_html": "<p>I was reading a fascinating article on Bloomberg about the emergence of robot children in Japan, China and South Korea. As populations age, families are be…</p>",
+      "_words": "a the and are artificial in on about age appeared article as becoming blog bloomberg called carers children china chris companies discovering dispersed emergence families fascinating first from geographically her i increasingly intelligence intimacy ishikawa japan korea life love market more new of populations post reading result robot scarce selling shares skinners south technology to tokyo was widow with yukiko",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://thefinanser.com/2026/12/things-worth-reading-18th-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=things-worth-reading-18th-december-2026",
+      "title": "Things worth reading: 18th December 2026",
+      "description": "Things we’re reading today include … How to prepare for bank Armageddon Dimon told bank CEOs JPMorgan is targeting July for post-quantum…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Things we’re reading today include … How to prepare for bank Armageddon Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption…</p>",
+      "_words": "bank for post reading the things to 10 11bn 18th 2026 5b 8 ability airwallex and appeared armageddon atom away battle blog boss celebrates ceos chooses chris consumer december digital dimon encryption fintech first global hire how in include invest is jpmorgan july manchester mortgages next of on prepare quantum revolut skinners takes targeting tax today told uk were worth years",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://thefinanser.com/2026/12/ive-lost-control-again-3/?utm_source=rss&utm_medium=rss&utm_campaign=ive-lost-control-again-3",
+      "title": "Have we lost control of banking?",
+      "description": "I’ve lost control again*. Not personally, although there have been occasions involving airport lounges, good wine and conference dinners that…",
+      "date": "2026-12-17",
+      "topics": [
+        "banking",
+        "finance"
+      ],
+      "description_html": "<p>I’ve lost control again*. Not personally, although there have been occasions involving airport lounges, good wine and conference dinners that lasted…</p>",
+      "_words": "the control and banking have lost of about again airport although appeared been blog chris conference considerably creating dinners financial first good growing has im industry involving is it ive lasted longer lounges mechanisms no not occasions on other personally planned post question right skinners still system talking than that there this time to we whether wine",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

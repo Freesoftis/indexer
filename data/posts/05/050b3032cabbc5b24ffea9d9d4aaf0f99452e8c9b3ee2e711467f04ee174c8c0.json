@@ -1,0 +1,59 @@
+{
+  "url": "https://simia.net/index.xml",
+  "posts": [
+    {
+      "link": "https://simia.net/posts/knowledge-management-award/",
+      "title": "Knowledge Management award",
+      "description": "I am touched and honored to receive the Knowledge Management award 2026 in the category Individual KM pioneer. I will receive the award next week in Vienna (that…",
+      "date": "2026-12-11",
+      "topics": [
+        "conferences",
+        "awards"
+      ],
+      "description_html": "<p>I am touched and honored to receive the Knowledge Management award 2026 in the category Individual KM pioneer. I will receive the award next week in Vienna (that will…</p>",
+      "_words": "the in to a knowledge of that will and award be i km management next receive vienna 2026 25 about agenda ahead also am announce announcement are associated big by category conference copy denny english event german here heres honored individual is link news pioneer register speak there thrilled touched vrandecic w we week weeks wikipedia years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://simia.net/posts/talk-in-heidelberg/",
+      "title": "Talk in Heidelberg",
+      "description": "Today, if you should be in Heidelberg and are interested in AI, Knowledge Graphs, and such – Larry Swanson will be making Three Predictions for Semantic…",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-and-books",
+        "knowledge"
+      ],
+      "description_html": "<p>Today, if you should be in Heidelberg and are interested in AI, Knowledge Graphs, and such – <a href=\"https://www.larryswanson.com/\">Larry Swanson</a> will be making Three Predictions for Semantic Techno…</p>",
+      "_words": "the and in ai be can for graphs heidelberg knowledge register today will 18 2027 30 age also am andrea are ask beyond build event federico free going gutt i if interested is larry llms making meaning of ontology owns please predictions representation schmidt sebastian see semantic should since splendiani such swanson take talk technology three to us we who you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://simia.net/posts/is-it-2027/",
+      "title": "Is it 2027",
+      "description": "When a new year starts, it usually takes me a few weeks to really adjust to the switch, to know “yeah, it’s 2026 now, not 2025”,…",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": "<p>When a new year starts, it usually takes me a few weeks to really adjust to the switch, to know “yeah, it’s 2026 now, not 2025”,…</p>",
+      "_words": "a myself to i its the 2026 feeling few for have now weeks 2025 2027 adjust already and calendar check feel first in instead it know life like me my new not of on opposite really starts stop stopping such switch takes tell telling time usually weird when wondering yeah year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

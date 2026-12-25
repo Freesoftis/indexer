@@ -1,0 +1,62 @@
+{
+  "url": "https://jonathanbossenger.com/feed/",
+  "posts": [
+    {
+      "link": "https://jonathanbossenger.com/2026/12/wordcamp-athens-2026/",
+      "title": "WordCamp Athens 2026",
+      "description": "Slides and resources from my talk, “WordPress 🤝 AI, A tour of the Core AI projects”, presented at WordCamp Athens 2026. Slides:…",
+      "date": "2026-12-12",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "Slides and resources from my talk, “WordPress 🤝 AI, A tour of the Core AI projects”, presented at WordCamp Athens 2026. Slides: https://wc-athens-2026-core-ai-project…",
+      "_words": "wordpress ai https make org 2026 core 10 2025 abilities api athens projects resources slides the 07 11 17 28 6 9 a agentic and at blocks building com developer fast for from github in my of presented space talk tour wc web wordcamp",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jonathanbossenger.com/2026/11/why-you-should-not-trust-ai/",
+      "title": "Why you should not trust AI",
+      "description": "A story in 2 parts. On 9 November, Jägermeister South Africa supposedly posted this statement: This morning, I saw it posted on social media, so I asked Google. This…",
+      "date": "2026-11-14",
+      "topics": [
+        "ai-risks",
+        "ai",
+        "using-ai"
+      ],
+      "description_html": " <p>A story in 2 parts.</p> <p>On 9 November, Jägermeister South Africa supposedly posted this statement:</p> <a href=\"https://jonathanbossenger.com/wp-content/uploads/2026/11/903799886_10241251469758020_9105134627785195732_n.jpg\"></a> <p>This morning, I saw it posted on social media, so I asked Google. This…</p>",
+      "_words": "a and statement the ai it media on social this i in is of official posted posts some to tool you 2 9 africa all any asked back case footer for generated go google googles hallucinate jagermeister like links missed morning november parts prank read response saw screenshot search so south story supposedly takes was with",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "10": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://jonathanbossenger.com/2026/11/why-you-should-check-out-spacefast/",
+      "title": "Why you should check out Spacefast",
+      "description": "A couple of weeks ago, I was sitting in the main room at WordCamp Johannesburg, and I realised that I’d forgotten to remove something (some QR codes) from almost…",
+      "date": "2026-11-10",
+      "topics": [
+        "presentations",
+        "github"
+      ],
+      "description_html": " <p>A couple of weeks ago, I was sitting in the main room at WordCamp Johannesburg, and I realised that I’d forgotten to remove something (some QR codes) from almost ever…</p>",
+      "_words": "the i in to a of an and my on presentation slide that this 2025 ago almost at before change codes couple each email every forgotten from github happening id johannesburg like main making manually me minor morning notified one open painfully panic qr re realisation realised remember remove results room rushing sitting some something up update usually vividly was wcus weeks woke wordcamp workshop",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

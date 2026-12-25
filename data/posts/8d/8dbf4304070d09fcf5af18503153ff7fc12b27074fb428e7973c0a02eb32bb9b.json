@@ -1,0 +1,54 @@
+{
+  "url": "https://designfrontier.net/rss",
+  "posts": [
+    {
+      "link": "https://designfrontier.net/the-final-bottleneck-is-our-brains",
+      "title": "The Final Bottleneck is Our Brains",
+      "description": "TL;DR - Humans' ability to learn and decide ultimately put a limit on every ai implementation. That's not a bad thing. AI isn't an infinite scaling glitch and…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-business",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p>TL;DR - Humans' ability to learn and decide ultimately put a limit on every ai implementation. That's not a bad thing. AI isn't an infinite scaling glitch and designi…</p>",
+      "_words": "ai in a the 2025 and business human of on systems will abilities ability adoption all always an bad be businesses but by cognitive decide defined depth design designing divide done dr efficient every found from genai glitch ground humans implementation including infinite isnt learn limit limits mits more not number put scaling si something state studies thats there they thing tl to ultimately up were with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://designfrontier.net/how-we-built-an-internal-sandbox-to-safely-host-non-engineers-ai-projects",
+      "title": "How we built an internal sandbox to safely host non-engineers' AI projects in a day",
+      "description": "This article was originally published on the Voze Engineering Blog and is republished here for posterity. AI, and specifically coding LLMs, are changing the way we…",
+      "date": "2026-11-10",
+      "topics": [],
+      "description_html": "<p><em>This article was originally published on the <a href=\"https://lab.voze.com/002-how-we-built-an-internal-sandbox-to-safely-host-non-engineers-ai-projects/\">Voze Engineering Blog</a> and is republished here for posterity.</em></p> <p>AI, and specifically coding LLMs, are changing the way we wo…</p>",
+      "_words": "a and customer data for in is the you account ago ai an are article as be believed blog business but cbrs changing coding company create csms daily dashboards dramatic driven engineering executives format from functional had have here html i if it llms managers me now occurrence on originally posterity producing published real republished reviews scratch specifically success that this told two us voze was way ways we with work would wouldnt years",
+      "_counts": {
+        "0": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://designfrontier.net/polaroid-people",
+      "title": "polaroid people",
+      "description": "We could not have known and have only just learned–perhaps mostly from children from two to five–that a new kind of relationship between people in groups is brought…",
+      "date": "2026-11-09",
+      "topics": [
+        "relationships"
+      ],
+      "description_html": "<blockquote> <p>We could not have known and have only just learned–perhaps mostly from children from two to five–that a new kind of relationship between people in groups is brought i…</p></blockquote>",
+      "_words": "and is of a being from have in that the there 70 affection all are beneath between brought buried by calvinistic children compan could curiosity each excitement five freudian god group groups how interest into it just kind known knows latent learned many members mostly new not only other out people perhaps photographed photographing photographs pregenital relationship sharing strata sx tenderness to turns two us we when within",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

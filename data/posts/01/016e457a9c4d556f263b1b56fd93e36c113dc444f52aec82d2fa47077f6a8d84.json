@@ -1,0 +1,57 @@
+{
+  "url": "https://www.hrunplugged.co.uk/blog/feed",
+  "posts": [
+    {
+      "link": "https://www.hrunplugged.co.uk/blog/the-real-return-on-ai-part-1-are-we-measuring-the-right-return",
+      "title": "The Real Return on AI (Part 1): Are We Measuring the Right Return?",
+      "description": "Introduction If you were asked today to demonstrate the return on your organisation's investment in AI, what evidence would you present? The number of employees…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<strong>Introduction<br></strong><br>If you were asked today to demonstrate the return on your organisation's investment in AI, what evidence would you present? The number of employees using…",
+      "_words": "the ai on demonstrate in it of organisations to we you after all are as asked been being cannot colleagues continue delivering employees evidence feedback from have hours how i if imagine introduction invest investment investments is money now number or perhaps positive present produced reflecting report return saving spend that these they today using value volume were what who without work working would your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.hrunplugged.co.uk/blog/when-a-job-rejection-feels-like-a-breakup",
+      "title": "When a Job Rejection Feels Like a Breakup",
+      "description": "Image generated using ChatGPT The psychology of rejection, the limits of interviews and what we owe those who don't get the job Introduction A friend recently…",
+      "date": "2026-11-23",
+      "topics": [
+        "rejection",
+        "emotions"
+      ],
+      "description_html": "<a></a>Image generated using ChatGPT <em>The psychology of rejection, the limits of interviews and what we owe those who don't get the job</em><br><br><br><strong>Introduction</strong><br>A friend recently described…",
+      "_words": "the of and she a described for had job rejection what 20 about after another as been being breakup chatgpt difficulty disappointment dont feeling felt finding friend generated get hard her hit how image interview interviews introduction latest limits months motivat owe particularly psychology questioning recently sadness searching similar those to unsuccessful using we went who work wrong",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.hrunplugged.co.uk/blog/when-everyone-else-gets-the-joke",
+      "title": "When Everyone Else Gets the Joke",
+      "description": "Image generated using ChatGPT Introduction I have been rather quiet on HR Unplugged lately. Between preparing for an exam, a TEDx workshop, client work and the day…",
+      "date": "2026-11-09",
+      "topics": [
+        "korea"
+      ],
+      "description_html": "<a></a>Image generated using ChatGPT <strong>Introduction<br></strong><br>I have been rather quiet on HR Unplugged lately. Between preparing for an exam, a TEDx workshop, client work and the day job…",
+      "_words": "a and i in an blog concert for gag it my the along at been began between chatgpt client comedy day during exam featuring found generated give had have head holiday hr image introduction is itself job kn korean lately myself october of on performances post preparing quiet rather recording seoul short show sketches something tedx then those to unexpected unfamiliar unfortunately unplugged using was went with work workshop writing",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

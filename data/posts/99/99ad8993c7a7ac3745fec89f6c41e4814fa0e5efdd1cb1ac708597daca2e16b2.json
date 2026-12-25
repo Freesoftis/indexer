@@ -1,0 +1,58 @@
+{
+  "url": "https://nobody-wants-this.ghost.io/rss/",
+  "posts": [
+    {
+      "link": "https://nobody-wants-this.ghost.io/well-that-was-a-year/",
+      "title": "Well, That Was a Year",
+      "description": "Scribbling madly helped me make it through another year. I’m thankful for all of you who’ve read and shared some of what I’ve written about politics, education,…",
+      "date": "2026-12-16",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>Scribbling madly helped me make it through another year. I’m thankful for all of you who’ve read and shared some of what I’ve written about politics, education, trans…</p>",
+      "_words": "of about and for my the year you after ai all another been bring brutal coolant cycle despite education especially good helped i im in it ive just killing latest madly make marche may me new news not obsessions our politics rapid read really recent renee repeatedly review scribbling shared since some something still subscribers thankful thats this those through to told transportation us warm we what whod whove writing written wrote",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://nobody-wants-this.ghost.io/whats-time-to-a-pig-on-ai-and-time-savings/",
+      "title": "\"What's Time to a Pig?\": On AI and Time Savings",
+      "description": "“What’s time to a pig?” is a catchphrase in my family. For decades, the question has served as an analog meme with flexible meaning, but it originated in this joke…",
+      "date": "2026-12-03",
+      "topics": [
+        "pigs"
+      ],
+      "description_html": "<p>“What’s time to a pig?” is a catchphrase in my family. For decades, the question has served as an analog meme with flexible meaning, but it originated in this joke on…</p>",
+      "_words": "a the an it pig in is apple farmer man to up across again analog and another as at before bites branch but can catchphrase chomp comes countryside curious decades dinner done driving eats family flexible for has he holding i joke lifts meaning meme my odd off once orchard originated puts question served sight so standing stops table this through time told tree watch whats when with",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://nobody-wants-this.ghost.io/a-bright-blue-sky-for-education/",
+      "title": "Blue Skies for Education",
+      "description": "Within days of the Democrats’ astounding, resounding midterm performance, the New York Times published a piece questioning whether Texas governor-elect Gina Hinojosa…",
+      "date": "2026-11-11",
+      "topics": [
+        "elections",
+        "education"
+      ],
+      "description_html": "<p>Within days of the Democrats’ astounding, resounding midterm performance, the <a href=\"https://www.nytimes.com/2026/11/06/us/texas-conservative-education-reform-hinojosa.html?unlocked_article_code=1.OVE.AmHS.l1nEO8rno6Ff&amp;smid=url-share&amp;ref=nobody-wants-this.ghost.io\">New York Times</a> published a piece questioning whether Texas governor-elect Gina Hinojosa…</p>",
+      "_words": "the of and a governor her state times work 12 astounding at can cannot christianizing constraints continued control course damaging days decades deliver democrats done education elect federa first gina gops highlighted hinojosa in its key midterm new on performance piece prek privatizing promises published questioning resounding respect schools senate single term texas to toward undo whether with within years york",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://williamzujkowski.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://williamzujkowski.github.io/posts/2026-12-06-daemon-zero/",
+      "title": "DAEMON // 0: useful enough to keep",
+      "description": "DAEMON // 0 is an incremental survival game about an artificial intelligence running inside a disposable virtual machine. You can borrow some of the machine’s…",
+      "date": "2026-12-06",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p><a href=\"https://williamzujkowski.github.io/daemon-zero/\">DAEMON // 0</a> is an incremental survival game about an artificial intelligence running inside a disposable virtual machine. You can borrow some of the machine’s computi…</p>",
+      "_words": "to and the an i it of on you 0 a about ai answer artificial asimov borrow by can computing could daemon deadline disposable down enough fascinated fiction for game get give grew hands have hundreds if incremental inside intelligence is isaac its job machine machines may misses more my networks neural nightly operator other pape reading room run running science shift slows some started survival take think time up virtual were whatever yourself",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://williamzujkowski.github.io/posts/2026-11-19-when-the-reviewer-is-an-agent/",
+      "title": "When the Reviewer Is an Agent",
+      "description": "Every post in my October batch went past two agent reviewers before it was scheduled. One was a Claude reviewer running in a separate context; the other was Gemini…",
+      "date": "2026-11-19",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Every post in my October batch went past two agent reviewers before it was scheduled. One was a Claude reviewer running in a separate context; the other was Gemini 3.…</p>",
+      "_words": "the a in it posts was and each that to went what 1 3 68 against agent agy applied assigned back batch before checked claude cli context disposition every finding findings five gemini groun have i is its lists my nearest note now october one other past post pro punch recorded rejected research reviewer reviewers reviews run running scheduled separate session source ten their thing through two which wrote",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://williamzujkowski.github.io/posts/2026-11-12-approving-the-command-approves-what-it-runs/",
+      "title": "Approving the Command Approves What It Runs",
+      "description": "The approval-scope lab is one synthetic JavaScript project and one command a coding agent might ask to run: npm install . The project's postinstall and prepare…",
+      "date": "2026-11-12",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>The <a href=\"https://github.com/williamzujkowski/research-labs/tree/6540fc4b645d8c74b0240254af92d25d79ac7232/labs/approval-scope\">approval-scope lab</a> is one synthetic JavaScript project and one command a coding agent might ask to run: <code>npm install</code>. The project's <code>postinstall</code> and <code>prepare</code> scripts…</p>",
+      "_words": "and a the one command git hook postinstall prepare project scripts agent also approval as ask beside coding commit dependencys directory do each else f file hooks in inside install installs is it javascript lab left lifecycle managers marker markers might nothing npm own pre projects run scope script simple started strace such synthetic that they three to under way write wrote",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

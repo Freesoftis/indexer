@@ -1,0 +1,45 @@
+{
+  "url": "https://jeffpaul.com/feed/",
+  "posts": [
+    {
+      "link": "https://jeffpaul.com/2026/12/these-buckets-are-so-saturday-theyre-no-six-function/",
+      "title": "These buckets are so Saturday. They’re no six-function…",
+      "description": "These buckets are so…",
+      "date": "2026-12-14",
+      "topics": [],
+      "_words": "are buckets function multipail no saturday six so these theyre",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://jeffpaul.com/2026/11/oh-im-not-arguing-im-explaining-why-im/",
+      "title": "OH: I’m not arguing, I’m explaining why I’m…",
+      "description": "OH: I’m not…",
+      "date": "2026-11-27",
+      "topics": [],
+      "_words": "im arguing explaining not oh right why",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://jeffpaul.com/2026/11/daymark-is-my-social-app-for-wordpress/",
+      "title": "Daymark is my social app for WordPress",
+      "description": "I built myself a social app, Daymark , and as of today anyone can install it from the WordPress.org plugin directory. TL;DR: Daymark is your own social app where you…",
+      "date": "2026-11-20",
+      "topics": [
+        "social-media"
+      ],
+      "_words": "and i my to your a social app built can daymark from it networks out phone post site the you able add anyone as be calm chronological click con directly directory dont dr end feed few follow friends have in install is myself of on one org own photo plugin publish pull syndicate take that then tl today up use want wanted where why wordpress words",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "20": 1
+      }
+    }
+  ]
+}

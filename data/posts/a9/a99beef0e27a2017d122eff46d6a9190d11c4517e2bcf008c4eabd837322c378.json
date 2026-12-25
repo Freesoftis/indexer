@@ -1,0 +1,58 @@
+{
+  "url": "https://rpadovani.com/feed",
+  "posts": [
+    {
+      "link": "https://rpadovani.com/handling-escalations",
+      "title": "Handling high-stakes escalations when every option is bad",
+      "description": "Anyone who has actually sat in an escalation with VPs and a frustrated customer CTO knows that it is a fantasy. When critical deadlines are blowing up, the room…",
+      "date": "2026-10-27",
+      "topics": [
+        "management"
+      ],
+      "description_html": "<p><strong>Anyone who has actually sat in an escalation with VPs and a frustrated customer CTO knows that it is a fantasy.</strong></p><p>When critical deadlines are blowing up, the room doesn'…</p>",
+      "_words": "a in and is it that want 4 about actually an anyone architecture are away be before better blowing but complex contributor could critical cto customer day deadlines designing distributed docs doesnt escalation everything fantasy frustrated go has ic individual into knows larger magical makes more morning most moving or peacetime people plan role room sat sensible solid solution staff+ systems the they think tomorrow up vps wartime when who with you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://rpadovani.com/large-scale-changes",
+      "title": "Moving dozens of teams without a mandate",
+      "description": "If you have ever worked in a large engineering organization, you have seen this happen before: someone spots a real, systemic problem. They spend months writing a…",
+      "date": "2026-10-15",
+      "topics": [
+        "teams"
+      ],
+      "description_html": "<p>If you have ever worked in a large engineering organization, you have seen this happen before: someone spots a real, systemic problem. They spend months writing a sou…</p>",
+      "_words": "a have in and for it months teams the they you 4 57 6 acknowledged asking author before closed completely deadline directors engineering engineers ever every few from get happen if ignored is large later month off office on open organization problem proposal queue real seen senior sign solution someday someone sound spend spots systemic this three ticket tickets tracking two will with work worked writing",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rpadovani.com/k8s-doesnt-care-about-uptime",
+      "title": "Kubernetes doesn't care about your uptime",
+      "description": "Your stateful pod sits in a 'Terminating' state, blocked by the same system that you chose to keep it alive. This is when you realize that Kubernetes doesn't…",
+      "date": "2026-02-07",
+      "topics": [
+        "kubernetes",
+        "containers"
+      ],
+      "description_html": "<p>Your stateful pod sits in a 'Terminating' state, blocked by the same system that you chose to keep it alive. This is when you realize that Kubernetes doesn't actually…</p>",
+      "_words": "it availability kubernetes that to your a about and data in integrity when will you actually agent alive always assume blocked by care cares chose doesnt doubt hardware healthy high however is k8s keep leaves like magic move often over pod prioritizes protect realize sacrifice same sits state stateful system terminating the this treat uptime we workloads",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

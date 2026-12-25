@@ -1,0 +1,60 @@
+{
+  "url": "https://www.eater.com/rss/index.xml",
+  "posts": [
+    {
+      "link": "https://www.eater.com/dining-out/1009407/eater-staff-2026-best-restaurant-moments",
+      "title": "The Eater Staff’s Year in Martinis, Burritos, and Bathroom Selfies",
+      "description": "The stats are in: We found so many new favorites this year, and we’re giving you the inside scoop As 2026 draws to a close, our annual period of self-reflection…",
+      "date": "2026-12-17",
+      "topics": [
+        "restaurants",
+        "pubs-and-bars"
+      ],
+      "description_html": " The stats are in: We found so many new favorites this year, and we’re giving you the inside scoop <p>As 2026 draws to a close, our annual period of self-reflection unfol…</p>",
+      "_words": "our the we and many so of on stats this to were year 2026 a all annual are as at best bloom british choices close dining draws eat eater fare favorites food footsteps found from giving going in inside knew lattes matcha momentum much music new observat or over period picked pore pub reflect reflection retrace satiated scoop self sip spotify strava surprised that trends unfolds up us who years you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.eater.com/news/1010292/resy-is-back-after-major-service-outage",
+      "title": "‘Twas the Night Without Resy",
+      "description": "A massive Resy outage had busy restaurants restoring to pen and paper | Getty Images “How’s the Resy situation?” I asked the host at the entrance of a new Manhattan…",
+      "date": "2026-12-17",
+      "topics": [
+        "restaurants"
+      ],
+      "description_html": " A massive Resy outage had busy restaurants restoring to pen and paper | Getty Images <p>“How’s the Resy situation?” I asked the host at the entrance of a new Manhattan r…</p>",
+      "_words": "the a and at of all had host one paper resy seats she this to was asked bar busy clearly count drinks entrance folded frazzled front getty gotten hand he her house hows i id images in is it last manhattan massive more new night offered outage over pen piece place prior restaurant restaurants restoring scene sharpie sighed situation tentatively though time two w waved where",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.eater.com/news/1009746/resy-outage-suspicious-activity",
+      "title": "It’s Not Just You: Resy’s Down Due to ‘Suspicious Activity’",
+      "description": "Resy is a major player in the online reservation space | Getty Images Update: As of 2:13 a.m. on Thursday, Resy stated that it was incrementally bringing services…",
+      "date": "2026-12-17",
+      "topics": [
+        "outages",
+        "ddos"
+      ],
+      "description_html": " Resy is a major player in the online reservation space | Getty Images <p><em>Update: As of 2:13 a.m. on Thursday, Resy stated that it was incrementally bringing services bac…</em></p>",
+      "_words": "the to resy a as of online access company is m 11 13 16 2 9 afternoon allow and app attributed back bookings bringing completely december disruption down gain getty has images in incrementally it major massive on player publicly reservation reservations restaurants restored resyos service services space starting stated still suspicious that their thursday update was website wednesday with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    }
+  ]
+}

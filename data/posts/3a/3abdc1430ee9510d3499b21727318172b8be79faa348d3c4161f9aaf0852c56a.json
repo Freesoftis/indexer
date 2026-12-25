@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.griffens.net/rss/",
+  "posts": [
+    {
+      "link": "https://blog.griffens.net/blog/trying-to-fix-complicated-problems/",
+      "title": "Trying to fix complicated problems",
+      "description": "One day I watched a video where David Pruess goes through an analysis of a chess position (David is an amazing chess teacher and commentator), and he goes through…",
+      "date": "2026-06-11",
+      "topics": [
+        "chess"
+      ],
+      "description_html": "<p>One day I watched a video where David Pruess goes through an analysis of a chess position (David is an amazing <a href=\"https://www.youtube.com/playlist?list=PLCSLcYMvj-sFxn5WXe46lFvy0Z3bTv_pu\">chess teacher</a> and commentator), and he goes through lik…</p>",
+      "_words": "and a an chess goes is david of one player position the through white advanced amazing analysis at be because before clearly commentator conclusion day detail doing dozen everywhere funny gives he i idk kind knows less like little looks losing miscalculates moves must out pointing pruess random reverses talented teacher that theyre this up video watched well what where winning",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.griffens.net/blog/science-metrics-working-together/",
+      "title": "Science, metrics, and working together",
+      "description": "There is a perception of conflict between the scientist and the bureaucrat. The scientist, in the purest form, wants to uncover impactful knowledge about the world.…",
+      "date": "2025-12-20",
+      "topics": [
+        "science"
+      ],
+      "description_html": "<p>There is a perception of conflict between the scientist and the bureaucrat. The scientist, in the purest form, wants to uncover impactful knowledge about the world. T…</p>",
+      "_words": "the to of a bureaucrat its scientist about abstract ahead an and any apply apprec beautiful between build but by conflict course create cure devastating discovering dna effectively elegant experts far field finally form future illness impactful in into is it knowledge lacks learn long new only other perception purest reveals simple structure theory there time uncover up utility wants when which whole world",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://blog.griffens.net/blog/being-useful-when-you-least-expect-it/",
+      "title": "Being useful when you least expect it",
+      "description": "Automation At an old job I was responsible for managing survey data related to a clinical trial. The data was important for later analysis, but also for the actual…",
+      "date": "2025-10-06",
+      "topics": [
+        "data-analysis",
+        "data-science"
+      ],
+      "description_html": "<h2>Automation</h2> <p>At an old job I was responsible for managing survey data related to a clinical trial. The data was important for later analysis, but also for the actual ad…</p>",
+      "_words": "the of was a data for my to analysis and had job study that we work actual administration adverse also an at automation because building bulk but clinical dat do drop enrollment even events expertise flow from i important later main managing minimal monitored most nice old other out phd rates related required responsible statistician survey team things though track trial up",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

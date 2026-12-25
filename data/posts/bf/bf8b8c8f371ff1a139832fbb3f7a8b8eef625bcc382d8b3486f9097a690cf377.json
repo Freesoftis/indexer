@@ -1,0 +1,57 @@
+{
+  "url": "https://justtesting.org/feed",
+  "posts": [
+    {
+      "link": "https://justtesting.org/a/3mwdfeghhxy23-accelerate-your-numeric-code-in-haskell-at-munihac-2026",
+      "title": "Accelerate your numeric code in Haskell at MuniHac 2026",
+      "description": "I’ll present a keynote on Accelerate on 9 October at the MuniHac 2026 Haskell Hackathon. Here is the abstract of the talk. Accelerate is a library to achieve high…",
+      "date": "2026-09-25",
+      "topics": [
+        "haskell",
+        "performance",
+        "monads"
+      ],
+      "description_html": "<p>I’ll present a keynote on <a href=\"https://www.acceleratehs.org/\">Accelerate</a> on 9 October at the <a href=\"https://munihac.de/2026.html\">MuniHac 2026</a> Haskell Hackathon. Here is the abstract of the talk.</p><blockquote><p>Accelerate is a library to achieve high perf…</p></blockquote>",
+      "_words": "accelerate a is on the to you achieve and by code high in level 2026 9 abstract algorithms as at but cpu doesnt encouraging for forcing found functional gpu graphics guessed hackathon haskell here ill it keynote learning library low machine monadic multicore munihac need numeric october of pay performance present price purely simulations such systems talk there this those write",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://justtesting.org/a/3mtpblfgfjz23-swiftui-is-functional",
+      "title": "SwiftUI is functional",
+      "description": "SwiftUI is functional Scaling modern user interfaces is hard. GUI libraries simplify getting complex interfaces on the screen, but keeping UI state in sync with…",
+      "date": "2026-08-22",
+      "topics": [
+        "swiftui",
+        "ui"
+      ],
+      "description_html": "<p></p><p><a href=\"https://media.ccc.de/v/bob11-2026-swift-ui-chakravarty\">SwiftUI is functional</a></p><p>Scaling modern user interfaces is hard. GUI libraries simplify getting complex interfaces on the screen, but keeping UI state in sync with applic…</p>",
+      "_words": "a is state the application avoiding interfaces keeping ui with activity and architectures asynchronous but by callback can challenge changes complex controller data e exacerbated functional g getting glitches gui hard hell in into led libraries loss m model modern modular network nightmare of on plethora preventing quickly scaling screen simplify software starting swiftui sync this to turn user view while",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://justtesting.org/a/3mtpa2ycqs323-a-blog-for-applicative-code",
+      "title": "A blog for Applicative Code",
+      "description": "Applicative Code (@code.applicative.co) IDE for functional programming on macOS • currently in…",
+      "date": "2025-10-31",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<p><a href=\"https://bsky.app/profile/code.applicative.co\">Applicative Code (@code.applicative.co)</a></p><p>IDE for functional programming on macOS • currently in be…</p>",
+      "_words": "applicative beta code for in a functional ide programming account address an and bluesky co currently dm email follow interested invitation is just macos now on sports testflight testing the to",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

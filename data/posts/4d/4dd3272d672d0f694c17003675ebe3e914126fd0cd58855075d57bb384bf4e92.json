@@ -1,0 +1,60 @@
+{
+  "url": "https://jon.sprig.gs/blog/feed",
+  "posts": [
+    {
+      "link": "https://jon.sprig.gs/blog/post/8443",
+      "title": "How do you advertise your meetups?",
+      "description": "This is a question to those who organise meetups [1] (especially those who organise tech meetups), how do you let people know your events are on? For context, since…",
+      "date": "2026-12-16",
+      "topics": [
+        "meetup",
+        "social-media",
+        "gatherings"
+      ],
+      "description_html": " <p>This is a question to those who organise meetups [1] (especially those who organise tech meetups), how do you let people know your events are on?</p> <p>For context, since T…</p>",
+      "_words": "to for meetups a and do how it on organise people since those who you your 1 2 2015 2020 about are attention bot communities context core couldnt devolved especially even events existing facebook feels going got groups in into is know let like linkedin much no optimised place prioritised question rather recruiters rely so swamp target tech tell than theres this today twitter when worse",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jon.sprig.gs/blog/post/8241",
+      "title": "EFS-CSI-Driver and the curse of the missing (deleted) PVC in #Kubernetes",
+      "description": "A colleague at work mentioned seeing this log in some security logs: User: arn:aws:sts::123456789012:assumed-role/eks-cluster-efs/1111111111111111111 is not…",
+      "date": "2026-02-10",
+      "topics": [
+        "aws"
+      ],
+      "description_html": " <p>A colleague at work mentioned seeing this log in some security logs:</p> <pre><code>User: arn:aws:sts::123456789012:assumed-role/eks-cluster-efs/1111111111111111111 is not authorize…</code></pre>",
+      "_words": "the efs that assumed csi for i logs role simple to 1111111111111111111 123456789012 a applied arn at authorized aws be checked cluster colleague con controller deleteaccesspoint driver eks elasticfilesystem iam in is it its log mentioned missing must never not oh on perform permission pods policy provisioner resource security seeing some specifically specified sts thats this thought user was we when work",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jon.sprig.gs/blog/post/8184",
+      "title": "Meetup with my tech community of the 2000-2010s – Catching up with GeekUp",
+      "description": "Last night, I met with a group of friends that I’d not seen for probably 10 years, and it was glorious. In 2006, I was relatively fresh-faced in the North-West Tech…",
+      "date": "2025-10-31",
+      "topics": [
+        "friendship"
+      ],
+      "description_html": " <p>Last night, I met with a group of friends that I’d not seen for probably 10 years, and it was glorious.</p> <p>In 2006, I was relatively fresh-faced in the <a href=\"https://technw.uk\">North-West Tech C…</a></p>",
+      "_words": "a in and of for was years bar community geekup i id it met my north up 10 2002 2006 about above been couple developers different ended faced feet few finally finding fresh friends geeky glorious group groups had hearing home last many mash monthly moved night nook not period probably relatively room seen small spent tech that the time under web west with",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

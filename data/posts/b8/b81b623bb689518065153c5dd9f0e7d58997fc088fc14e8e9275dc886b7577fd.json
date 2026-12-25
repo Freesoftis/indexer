@@ -1,0 +1,46 @@
+{
+  "url": "https://www.tsiosophy.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.tsiosophy.com/2026/09/four-scenic-views-of-jingling/",
+      "title": "Four Scenic Views of Jingling",
+      "description": "Tong Zhengxiang 童正祥 and Cheng Yuanbin 程遠斌 An essay dedicated to the life and work of Doctor…",
+      "date": null,
+      "_words": "and of the jingling on tong zhengxiang 童正祥 1945 2025 a an appeared cheng continue dedicated doctor eminent essay first four life lu master native old post reading scenic scholar son tea to tsiosophy views work yu yuanbin 程遠斌 陸羽",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.tsiosophy.com/2026/03/the-orchid-pavilion-preface/",
+      "title": "The Orchid Pavilion Preface",
+      "description": "In the ninth year of the Yonghe reign, the guichou cycle, at the onset of the end of spring,…",
+      "date": null,
+      "_words": "the of at in on orchid pavilion able appeared continue cycle end first for gather guichou here kuaiji mount ninth onset post preface purification reading reign ritual shanyin spring tsiosophy we year yonghe",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.tsiosophy.com/2025/12/listening-for-silence/",
+      "title": "Listening for Silence",
+      "description": "Among the literati and aristocracy of dynastic China, the art of tea was a culinary and cultural…",
+      "date": null,
+      "topics": [
+        "tea"
+      ],
+      "_words": "of the and a activity among ancient appeared aristocracy art chefs china continue creative cuisine culinary cultural de developed dynastic first for from import listening literati on physicians post practices primary pursuit reading silence social tea that tsiosophy was",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "4": 1
+      }
+    }
+  ]
+}

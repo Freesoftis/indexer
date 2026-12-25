@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.herlein.com/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.herlein.com/post/signage-npu-signageos-rebuttal/",
+      "title": "Can Signage Players Run AI on the NPU? Yes. A Reply to signageOS",
+      "description": "signageOS just published a white paper on on-device AI in digital signage, and its headline is “The AI is already in the device. Most apps can’t reach it…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>signageOS just published a white paper on on-device AI in digital signage, and its headline is “The AI is already in the device. Most apps can’t reach it yet.”…</p>",
+      "_words": "the in is its on device it a ai already and cant door open reach another app apps at brightsign browser but didnt digital documented exactly half headline holds if insist just knocking listed locked most npu of one only paper players published right signage signageos source test that thats theres they under we web what white yet you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blog.herlein.com/post/superpowers-claude-code-ab-test/",
+      "title": "Superpowers Coding Skills Considered Harmful?",
+      "description": "Last week I read that the Superpowers plugin is probably making AI coding agents slower and worse . I use Superpowers every day. So does my company, partly…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>Last week I read that the <a href=\"https://github.com/obra/superpowers\">Superpowers</a> plugin is <a href=\"https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/\">probably making AI coding agents slower and worse</a>. I use Superpowers every day. So does my company, partly because…</p>",
+      "_words": "i the superpowers and as every it run same so times to with about agents ai because claude code coding company cost day does each five get go got headless in is last long making models much my nearly not off on partly perfect plugin probably put read recommended result score shrug slower something task test that thats three took twice two use week without worse",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.herlein.com/post/review-agent-skills-before-installing/",
+      "title": "Review Agent Skills Before You Install Them",
+      "description": "A skill isn’t documentation. It’s instructions your AI agent will follow, on your machine, with your permissions, often without asking you first. So before I hand…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>A skill isn’t documentation. It’s instructions your AI agent will follow, on your machine, with your permissions, often without asking you first. So before I hand one…</p>",
+      "_words": "i a and the with your asking claude it once one review scanner skill this to you agent agents aguara ai before both built by checks clean documentation exactly first follow for found hand inspect instructions isnt its like machine matter my neither often on pack passed permissions reading really replaces so something static still thing twice uncomfortable was week will without",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://petewarden.com/feed/",
+  "posts": [
+    {
+      "link": "https://petewarden.com/2026/12/06/hitting-rock-bottom/",
+      "title": "Hitting rock bottom",
+      "description": "As you might know it’s been a tough few months on my side . Overall I’m fine, I am in an amazingly privileged position relative to 99.99% of the world, and I’ve had…",
+      "date": "2026-12-06",
+      "topics": [
+        "gaming"
+      ],
+      "_words": "a and as to 99 an been its my of the with 000 5 able adding am amazingly amount another anyone around being blast bohemia builder come dance diving features few fine first from giving had i ii im in incredible into is ive kept kingdom know like me medieval might mod months most npcs on overall people player position privileged recently relative salvation side spirits stories support thats thing tough up voices world you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://petewarden.com/2026/11/12/moonshine-is-dead-long-live-moonshine/",
+      "title": "Moonshine is dead, long live Moonshine",
+      "description": "A few months ago I had to fire everyone at my startup . I’m proud of what we accomplished, but after four years and $12m in investment we couldn’t find the revenue…",
+      "date": "2026-11-12",
+      "topics": [
+        "startups"
+      ],
+      "_words": "to we a and i had couldnt enough find for my the 12m able accomplished acquisition after ago an at but by cofounder compelling continue either everyone fast few fire four ge go growth hurts im in into investment investors liquidation little lot me months nabbed needed of on openai or problems proud recovery relying respected revenue route so solve startup team this vcs was wasnt what with years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://petewarden.com/2026/09/10/why-the-software-industry-needs-a-lot-of-regulation/",
+      "title": "Why the software industry needs a lot of regulation",
+      "description": "Structural engineers have a physical stamp that they apply to plans they approve, and if a building falls down due to design problems, they’re directly and…",
+      "date": "2026-09-10",
+      "topics": [
+        "software",
+        "software-engineering",
+        "software-industry"
+      ],
+      "_words": "that and of they a engineers in people the to 1928 400 accountability anywhere apply approve are around blood building can code dam deploy design directly dont down due even failure falls francis have heres hundreds i if it killed kills level licensin near or personally physical plans problems regulations responsible right say software st stamp structural sustainable thats theyre think until wasnt why without written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

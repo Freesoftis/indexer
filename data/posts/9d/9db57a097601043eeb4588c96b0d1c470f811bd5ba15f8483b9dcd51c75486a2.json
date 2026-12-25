@@ -1,0 +1,48 @@
+{
+  "url": "https://priorprobability.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://priorprobability.com/2026/12/19/62915/",
+      "title": null,
+      "description": null,
+      "date": "2026-12-19",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://priorprobability.com/2026/12/18/friday-film-all-things-are-photographable/",
+      "title": "Friday film: All things are photographable",
+      "description": "Do you like taking pictures? Check out this…",
+      "date": "2026-12-18",
+      "topics": [
+        "photography"
+      ],
+      "description_html": " <p>Do you like taking pictures? Check out this 2018…</p>",
+      "_words": "of 2018 american check do documentary feature garry length life like north out photographer pictures street taking the this winogrand you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://priorprobability.com/2026/12/17/probability-puzzle-number-12-bertrands-box-paradox/",
+      "title": "Probability puzzle number 12: Bertrand’s box paradox",
+      "description": "Bertrand’s Box Paradox (named after the French mathematician Joseph Bertrand) is a classic probability puzzle in which there are three identical boxes as follows:…",
+      "date": "2026-12-17",
+      "topics": [
+        "coins"
+      ],
+      "description_html": " <p><strong><a href=\"https://en.wikipedia.org/wiki/Bertrand%27s_box_paradox\">Bertrand’s Box Paradox</a></strong> (named after the French mathematician Joseph Bertrand) is a classic probability puzzle in which there are three identical boxes as follows:</p> <ol> <li>One…</li></ol>",
+      "_words": "the box coin one contains g gold is s a and boxes coins in probability silver that two after another are as at bertrand bertrands classic follows french here identical if inside into joseph looking mathematician named of other out paradox problem pull puzzle random reach remaining same there third three what which without you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "18": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://qoppac.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://qoppac.blogspot.com/2026/11/introducing-true-backtesting.html",
+      "title": "Introducing True Backtesting",
+      "description": "How should you backtest a new trading strategy idea? Yeah, yeah. I hear you say. I know how to do this. I've read all your books mate. Twice. And everything on the…",
+      "date": "2026-12-15",
+      "topics": [
+        "testing",
+        "strategy"
+      ],
+      "description_html": "<p><b>How should you backtest a new trading strategy idea?</b></p><p><i>Yeah, yeah. I hear you say. I know how to do this. I've read all your books mate. Twice. And everything on the blo…</i></p>",
+      "_words": "i to need that use you a all how should the yeah and avoid backtest backward be bias blog blogposts books data do doesnt elucidated everything expanding fitting forward have hear idea if improvement in is ive know like look looking mate methods new on or out read recent robust rolling say significant statistically strategy sure survivorship then this those trading twice window works your",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://qoppac.blogspot.com/2026/11/ai-for-systematic-traders-this-is-least.html",
+      "title": "AI for systematic traders - this is the least stupid way to do it.",
+      "description": "Anyone who has spent more than 5 nano seconds following me on social media or listening to me waffle on during podcasts will know there are a few things that I am…",
+      "date": "2026-12-02",
+      "topics": [],
+      "description_html": "<p> Anyone who has spent more than 5 nano seconds following me on social media or listening to me waffle on during podcasts will know there are a few things that I am not…</p>",
+      "_words": "a and the also are at energy is me of on one other they things using 100 5 ai am anyone arent as both common crypto donald during elon environment fan few firmly following for has have i in increasing inside know least like listening media more musk nano not or podcasts renewable resources seconds sit social spent terrible than that them there these thing time to trump two usage waffle we well when who will",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://qoppac.blogspot.com/2026/11/fitting-blunt-instrument-weights.html",
+      "title": "Fitting blunt instrument weights",
+      "description": "This is ... pauses to check... post #12 in my 2026 series on portfolio optimisation. And it will be the last! But don't be sad, I'll be following it up with some…",
+      "date": "2026-11-23",
+      "topics": [
+        "optimization"
+      ],
+      "description_html": "<p> This is ... pauses to check... post #12 in my 2026 series on portfolio optimisation. And it will be the last! But don't be sad, I'll be following it up with some post…</p>",
+      "_words": "the and be my on autofitter it last optimisation post posts will with 1 11 12 2 2026 3 a at best briefly but check clustering code correlations data dont few fitting following hinted ill implement in instruments is its ive lets more new of pauses portfolio practice prediction previous project random rules sad series since some summarise this times to trading up which work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

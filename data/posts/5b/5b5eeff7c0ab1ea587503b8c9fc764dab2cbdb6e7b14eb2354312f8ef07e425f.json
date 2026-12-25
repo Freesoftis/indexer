@@ -1,0 +1,51 @@
+{
+  "url": "https://elizabethtai.com/feed/",
+  "posts": [
+    {
+      "link": "https://elizabethtai.com/2026/12/06/bullet-journaling-stopped-working-for-me-next-step-multiple-planners/",
+      "title": "Bullet journaling stopped working for me. Next step: multiple planners?",
+      "description": "Why bullet journals stopped working…",
+      "date": "2026-12-06",
+      "topics": [
+        "journaling",
+        "planning"
+      ],
+      "description_html": "Why bullet journals stopped working…",
+      "_words": "why and best bullet for forward i instead is journals me multiple planners stopped the think way working",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://elizabethtai.com/2026/12/02/dec-2026-seriously-this-is-not-an-ai-blog/",
+      "title": "Dec 2026: Seriously, this is not an “AI blog”",
+      "description": "What…",
+      "date": "2026-12-01",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "What I've…",
+      "_words": "been far ive so to up what",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://elizabethtai.com/2026/11/29/using-ai-to-break-down-my-essays-into-atomic-notes/",
+      "title": "Using AI to break down my essays into ‘atomic notes’",
+      "description": "I've struggled to adopt Luhmann’s atomic-note method…",
+      "date": "2026-11-29",
+      "topics": [
+        "ai-writing",
+        "building-with-ai"
+      ],
+      "description_html": "I've struggled to adopt Luhmann’s atomic-note method bec…",
+      "_words": "atomic ideas ive to adopt ai always because but clarified essays extract i if luhmanns method naturally note recurring struggled through use what",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://fazle.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://fazle.dev/blog/why-i-built-a-boring-ai-company/",
+      "title": "Why I built a boring AI company in the age of ChatGPT",
+      "description": "tldr: Every founder I know is building AI agents and copilots. I built a QA automation company. While vibe coding and AI coding tools are accelerating development,…",
+      "date": "2026-04-14",
+      "topics": [
+        "vibe-coding",
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p><strong>tldr:</strong> Every founder I know is building AI agents and copilots. I built a QA automation company. While vibe coding and AI coding tools are accelerating development, no…</p>",
+      "_words": "ai coding is the vibe and are i 183k 2026 a accelerating afternoon age agents an asking automation bugs building built catches claude code company copilot copilots cursor development engineers entire every everywhere f features founder from generate github has in its know language monthly natural nobodys of opportunity pair programming prompts qa real searches stakes table thats tldr to tools using went while who",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "8": 1
+      }
+    }
+  ]
+}

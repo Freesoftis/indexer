@@ -1,0 +1,53 @@
+{
+  "url": "https://www.jochen.fyi/feed.xml",
+  "posts": [
+    {
+      "link": "https://jochen.fyi/posts/how-do-you-stop-being-a-rust-novice",
+      "title": "How do you stop being a Rust novice?",
+      "description": "How do you stop being a Rust novice? You read the Book and you can write structs, traits, generics, iterators, and lifetimes. Rustlings taught you syntax and…",
+      "date": "2026-09-24",
+      "topics": [
+        "rust"
+      ],
+      "_words": "and you rust stop the to while working a across advent an at be being book books bounded can code codebase concepts do evolving exercises exercism fluency for forces generics how however improved is iterators lifetimes long maintain model next novice obvious of or org ownership point problems rarely read resources rusta rustlings some step structs subsystems syntax taught tend term their these traits well with write your",
+      "_counts": {
+        "0": 5,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://jochen.fyi/posts/relocate",
+      "title": "Relocate",
+      "description": "Relocate Our trip to relocate from Los Angeles to Chicago began in late summer, when I won an auction for a Ford E250 on eBay. The van came in with only 88,359 miles…",
+      "date": "2020-11-20",
+      "topics": [],
+      "_words": "the a in it came i to with and as on relocate van 359 88 an angeles arizona auction back based began buying by ceiling chicago curbside delivery did e250 ebay equipped ever extended for ford from high include late left lift los luck miles modified my never only our person photos push rust seeing solely summer though top tracked trip vers vim was well what wheelchair when win without won zero",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jochen.fyi/posts/los-angeles-river",
+      "title": "Los Angeles River",
+      "description": "Los Angeles River Long before the Los Angeles River became a pop culture backdrop, it was the reason Los Angeles could exist at all. Only after it was controlled,…",
+      "date": "2020-10-20",
+      "topics": [
+        "california",
+        "rivers"
+      ],
+      "_words": "the river and angeles city it los could from was 1930s a after all at backdrop became before channeled concrete controlled culture decades engineered exist flooding for gabriel grow iconic in into la life lined long made manage mountains now of only overlooked pop possible protect reason safely san seasonal shapes snowmelt still straightened submission to wheth with",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "10": 1
+      }
+    }
+  ]
+}

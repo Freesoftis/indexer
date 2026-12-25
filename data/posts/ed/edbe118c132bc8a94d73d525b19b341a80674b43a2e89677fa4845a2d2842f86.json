@@ -1,0 +1,49 @@
+{
+  "url": "https://thinc.blog/feed/",
+  "posts": [
+    {
+      "link": "https://thinc.blog/2026/12/18/climate-debunking-all-over-again/",
+      "title": "Climate Debunking All Over Again",
+      "description": "Incredible to watch this contemporary debunking of a climate denial meme I disposed of 15 years ago – but as the saying…",
+      "date": "2026-12-18",
+      "topics": [
+        "climate-change"
+      ],
+      "description_html": "Incredible to watch this contemporary debunking of a climate denial meme I disposed of 15 years ago – but as the saying goes…",
+      "_words": "a to and climate debunking is of the 15 again ago all as billions born but contemporary continue denial disinformation disposed disseminate every goes have i if ignorance incredible it media meme minute on over platforms pliable reading renewable resource saying spend still sucker there this video walks watch years you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://thinc.blog/2026/12/16/pbs-lessons-from-nepals-disastrous-debris-flow/",
+      "title": "PBS: Lessons from Nepal’s Disastrous Debris Flow",
+      "description": "Could something like…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "Could something like t…",
+      "_words": "america could happen in like north out something this turns yes",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://thinc.blog/2026/12/16/offshore-wind-winds-up-for-winter/",
+      "title": "Offshore Wind Winds Up for Winter",
+      "description": "El Niño winters are unpredictable, but increased variability of the jet stream means that polar vortex intrusions and intense…",
+      "date": "2026-12-16",
+      "topics": [
+        "wind",
+        "el-nino"
+      ],
+      "description_html": "El Niño winters are unpredictable, but increased variability of the jet stream means that polar vortex intrusions and intense Nor’Easters…",
+      "_words": "and are for in of power that the a always area because burning but continue el england enormous high increased intense intrusions is its jet means new nino noreasters offshore oil on overreliance particularly periods polar possible prices production reading regard stream tapping thats tight unpredictable up variability vortex vulnerable why wind winds winter winters",
+      "_counts": {
+        "0": 2,
+        "8": 1
+      }
+    }
+  ]
+}

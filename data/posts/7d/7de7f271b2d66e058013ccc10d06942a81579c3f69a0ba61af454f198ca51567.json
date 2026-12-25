@@ -1,0 +1,35 @@
+{
+  "url": "https://posts.joedmin.cz/index.xml",
+  "posts": [
+    {
+      "link": "https://posts.joedmin.cz/posts/how-i-started-with-repairs/",
+      "title": "How I started with repairs",
+      "description": "About how I got…",
+      "date": "2026-03-15",
+      "_words": "about electronics got how i into repairing small",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://posts.joedmin.cz/posts/i-bought-a-hammock/",
+      "title": "I bought a hammock",
+      "description": "How I bought…",
+      "date": "2024-07-05",
+      "_words": "and bought how i it might to too want why you",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://posts.joedmin.cz/posts/byte-order-mark/",
+      "title": "Byte Order Mark",
+      "description": "What happens…",
+      "date": "2024-02-23",
+      "_words": "code does expect happens it not what when your",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

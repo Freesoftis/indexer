@@ -1,0 +1,58 @@
+{
+  "url": "https://daringfireball.net/feeds/main",
+  "posts": [
+    {
+      "link": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+      "title": "The Talk Show: ‘Scheme Theorists’",
+      "description": "Nilay Patel returns to the show and we look back at 2026, the year when absolutely nothing happened in tech. Sponsored by: Coax - Defeat the…",
+      "date": "2026-12-19",
+      "topics": [
+        "conference-talks"
+      ],
+      "description_html": " <p>Nilay Patel returns to the show and we look back at 2026, the year when absolutely nothing happened in tech.</p> <p></p> <p><strong>Sponsored by:</strong></p> <ul> <li><a href=\"https://coaxtheapp.com/\">Coax</a> - Defeat the tyra…</li></ul>",
+      "_words": "the and by coax one or with year 2026 50 absolutely at back best box breakfast channel choice code defeat easy eating emby encoded encoder factor flame for free get happened healthy in item jellyfin last look made mp3 newest nilay nothing of off patel per plex relax returns server show sponsored supplies surf talkshow50off tech to tyranny we when while worlds your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://mastodon.social/@marcoarment/117804529493248057",
+      "title": "FLAME — Marco Arment’s New MP3 Encoder",
+      "description": "Marco Arment: I made Fable, Neon, Astra, and a Mac Studio work together to DRAMATICALLY improve the 35-year-old MP3 format. Introducing FLAME: higher-quality MP3…",
+      "date": "2026-12-19",
+      "topics": [
+        "audio"
+      ],
+      "description_html": " <p>Marco Arment:</p> <blockquote> <p>I made Fable, Neon, Astra, and a Mac Studio work together to DRAMATICALLY improve the 35-year-old MP3 format.</p> <p>Introducing FLAME: higher-quality MP3 enco…</p></blockquote>",
+      "_words": "the i at atp flame 64 a and github https in kbps mp3 open to 07 2 31 35 722 96 arment astra browser but com comparison download dramatically encoded encoding even fable fi fm format from gist havent heres higher improve interactive introducing it listened mac made marco marcoarment neon old or page perused possible quality story studio than there this thought together with work year yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go",
+      "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+      "description": "Allison Johnson, writing for The Verge (gift link): What makes it so appealing is that it sits somewhere between a chatbot and pure voice commands. It doesn’t just…",
+      "date": "2026-12-19",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <p>Allison Johnson, writing for The Verge (gift link):</p> <blockquote> <p>What makes it so appealing is that it sits somewhere between a chatbot and pure voice commands. It doesn’t just li…</p></blockquote>",
+      "_words": "it a to and that between do for the there what with you allison already appealing are billion brainstorm but can chatbot chatbots commands complete different doesnt exactly gift hits i if incomplete information is its johnson just like lines link listen look makes not plans pure read ready really roughly say setting siri sits snag so somewhere task three timer vacation verge voice ways work writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

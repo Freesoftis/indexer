@@ -1,0 +1,46 @@
+{
+  "url": "http://feeds.bbci.co.uk/sport/cricket/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+      "title": "Brook defended after ugly dismissal in first Test",
+      "description": "Emilio Gay defends Harry Brook after the England…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Emilio Gay defends Harry Brook after the England vice…",
+      "_words": "the africa after against an brook captain day defends dismissal emilio england first gay harry in johannesburg of on south succumbs test three to ugly vice",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/sounds/play/p0pv5tps?at_medium=RSS&at_campaign=rss",
+      "title": "Test Match Special Podcast",
+      "description": "Emilio Gay gives his…",
+      "date": "2026-12-19",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": "Emilio Gay gives his thoug…",
+      "_words": "the after at day emilio gay gives his of test third thoughts wanderers",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+      "title": "Emotional Root leads England before Ackerman ton",
+      "description": "Joe Root’s emotional century pushes his England team closer…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Joe Root’s emotional century pushes his England team closer t…",
+      "_words": "a in ackerman africa against century closer despite emotional england first from his joe marques pushes response roots scintillating significant south team test the to ton win",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

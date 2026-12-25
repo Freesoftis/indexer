@@ -1,0 +1,59 @@
+{
+  "url": "https://alexmay.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://alexmay.co.uk/2026/12/07/autumn-update-2026/",
+      "title": "Autumn Update 2026",
+      "description": "Introduction It’s been a difficult write this one… time wise. I started something in July, then things kept changing before I could finish it… setbacks, more to say,…",
+      "date": "2026-12-07",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": " <h2>Introduction</h2> <p>It’s been a difficult write this one… time wise. I started something in July, then things kept changing before I could finish it… setbacks, more to say,…</p>",
+      "_words": "i to this have write been blog but had one say so a all and anything as be before changing concisely conversations could couldnt didnt different difficult finish im in into introduction is it its july just kept left long main more much my only outlet periods posts really run setbacks should something started that then theyve things three time together tried unable unsaid want wanted wise",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://alexmay.co.uk/2026/05/06/spring-update-2026/",
+      "title": "Spring Update 2026",
+      "description": "Here’s the latest update, a chronology sort of blog post. The first section was written in Feb or early March, but before I could publish it, there was a worse…",
+      "date": "2026-05-06",
+      "topics": [],
+      "description_html": " <p><em>Here’s the latest update, a chronology sort of blog post. The first section was written in Feb or early March, but before I could publish it, there was a worse period…</em></p>",
+      "_words": "a of and its the bit blog feb heres in march more post was written also april as back before but chronology complete could due early etc ever first for happened i interested is it ive just lag latest like messy mixing mostly my now oh on or period publish put reflections scrappy section so some sort strange tenses there this those thoughts to up update well what with worse writing",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://alexmay.co.uk/2026/05/04/its-mostly-just-strange/",
+      "title": "It’s mostly just strange",
+      "description": "Back in February I collected notes for a new blog post about my thoughts and psychological experience of illness in the last month or two. This was partly about…",
+      "date": "2026-05-04",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": " <p><em>Back in February I collected notes for a new blog post about my thoughts and psychological experience of illness in the last month or two. This was partly about shari…</em></p>",
+      "_words": "i and of the a about blog experience in my notes over partly post so thoughts again anyway as at back collected digital dont february few for gathe getting got head illness instead is it last least month months most never new on onto or out paper properly psychological round same sharing something soon that there think this thought to two up upload was will would writing",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

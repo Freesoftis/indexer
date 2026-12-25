@@ -1,0 +1,54 @@
+{
+  "url": "https://evilmartians.com/chronicles.atom",
+  "posts": [
+    {
+      "link": "https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no",
+      "title": "4 questions to ask before fixing an AI reviewer's findings, and the humanness of saying \"no\"",
+      "description": "Authors: Ekaterina Shibakova, Engineer, and Travis Turner, Tech Editor Topics: AI, DX, Coding agent training, AI-built apps, Coding agent benchmarks, Agentic…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<strong>Authors: </strong>Ekaterina Shibakova, Engineer, and Travis Turner, Tech Editor<strong>Topics: </strong>AI, DX, Coding agent training, AI-built apps, Coding agent benchmarks, Agentic developme…",
+      "_words": "ai agent coding a prs reviewers to 4 about agentic an and apps are ask authors before benchmarks built but code commenting defensive development dx editor ekaterina engineer everything exists find finding fixes fixing from half hundred illustrate in isnt larger most my o of on project questions recent reviewer running several shibakova so solely some started stop tech the they topics training travis turner will worth your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code",
+      "title": "3 things to protect when agents are writing disposable code",
+      "description": "Authors: Varya Nekhina, Account Manager, Andrew Kozin, Engineer, and Travis Turner, Tech Editor Topics: AI, Rails, AI-built apps, Ruby on Rails, Coding agent…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<strong>Authors: </strong>Varya Nekhina, Account Manager, Andrew Kozin, Engineer, and Travis Turner, Tech Editor<strong>Topics: </strong>AI, Rails, AI-built apps, Ruby on Rails, Coding agent training,…",
+      "_words": "code agent ai and coding rails what writing account agentic always andrew apps at authors becomes been benchmarks better built but cheaper controlling development dimensions disposable easy editor engineer explore for getting happens if is its kozin longer maintain maintaining manager nekhina no of on postgresql quality ruby space state tech than thats three time to topics training travis turner varya we weve when years",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site",
+      "title": "Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site",
+      "description": "Authors: Rita Klubochkina, Senior Engineer, Team Lead, Nina Torgunakova, Engineer, and Travis Turner, Tech Editor Topics: AI, DX, Real-time and LLM streaming, LLMs,…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<strong>Authors: </strong>Rita Klubochkina, Senior Engineer, Team Lead, Nina Torgunakova, Engineer, and Travis Turner, Tech Editor<strong>Topics: </strong>AI, DX, Real-time and LLM streaming, LLMs, Ja…",
+      "_words": "and a agents ai an engineer read server agent also api as ask authors b can chatgpt check checks claude coding commonly dx editor every evil failed fix for free from gave how in it jamstack klubochkina lead llm llms logs martians mcp nina now one order our own page people priority prompt real rita runs scanner scores senior streaming team tech ten the time to topics torgunakova travis turner us visibility websites well your",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "8": 1
+      }
+    }
+  ]
+}

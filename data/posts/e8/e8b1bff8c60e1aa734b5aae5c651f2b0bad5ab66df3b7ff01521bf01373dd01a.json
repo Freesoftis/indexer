@@ -1,0 +1,57 @@
+{
+  "url": "https://www.namtao.com/feed",
+  "posts": [
+    {
+      "link": "https://www.namtao.com/it-s-not-wasted-data/",
+      "title": "It's Not Wasted Data",
+      "description": "Hi friends, my name is Tris. I've gone for a walk today to remind myself what the real world is: It's not desks and screens My social media timeline or hearing the…",
+      "date": "2026-12-15",
+      "topics": [
+        "data"
+      ],
+      "description_html": "<p>Hi friends, my name is Tris.</p> <p>I've gone for a walk today to remind myself what the real world is:</p> <ul> <li>It's not desks and screens</li> <li>My social media timeline or</li> <li>hearing the op…</li></ul>",
+      "_words": "is the real world different it its life my to 1 a about actually all always and bright desks doesnt easy even every exist experience feel five for friends gone guys hearing hi if in ive like media most myself name not of old opinions or outside part predominantly reality rectangle remind same screens single small social thing things think this though through timeline today tris variou walk what you",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.namtao.com/nb/",
+      "title": "No Boilerplate Home",
+      "description": "[!QUOTE] \"Fast, technical videos\" Scripts for my talks on the YouTube channel. up to the 43rd are in https://github.com/0atman/noboilerplate , then I switched to…",
+      "date": "2026-12-15",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<blockquote> <p>[!QUOTE]</p> <h1><em>\"Fast, technical videos\"</em></h1> </blockquote> <p>Scripts for my talks on the YouTube channel.<br> up to the 43rd are in <a href=\"https://github.com/0atman/noboilerplate\">https://github.com/0atman/noboilerplate</a>, then I switched to publi…</p>",
+      "_words": "the com github i on are at https is it my obsidian scripts then to using videos 0atman 43rd 4k all and audio build c channel each fast fm for good here in md namtao namtaoproductions new noboilerplate parts presenterm previous publishing quote reaper repo rust screenshot site slide splice switched take talks technical them these this up video with writing youtube",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.namtao.com/0rwx/",
+      "title": "The 0RWX Framework",
+      "description": "WE HAVE TO TALK ABOUT HOW TO TALK ABOUT AI Data centres, water use, job losses- What the hell is happening, and more importantly: HOW do we talk about it sensibly? I…",
+      "date": "2026-11-10",
+      "topics": [
+        "ai-infrastructure"
+      ],
+      "description_html": " <h1>WE HAVE TO TALK</h1> <h2>ABOUT HOW TO TALK ABOUT AI</h2> <p>Data centres, water use, job losses-<br> What the hell is happening, and more importantly: HOW do we talk about it sensibly?<br> I…</p>",
+      "_words": "to about talk the have i with 0 a ai and can explain framework how is we 0rwx 1 2 3 but calling centres current data do dont e ead easy ecute even familiarity former happening hell help hopefully im importantly it job just latter losses mental more n ne of passing r rite sensibly simple state tech think this those time use w water what which work x you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

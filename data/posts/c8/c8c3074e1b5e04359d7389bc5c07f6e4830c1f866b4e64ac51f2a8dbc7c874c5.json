@@ -1,0 +1,51 @@
+{
+  "url": "https://stevenjaycohen.com/journal.atom",
+  "posts": [
+    {
+      "link": "https://stevenjaycohen.com/journal/may-i-know-you",
+      "title": "may i know you",
+      "description": "why when captured by your gaze do all thoughts retreat from my…",
+      "date": "2026-04-13",
+      "topics": [],
+      "description_html": " <p>why when captured by your gaze do all thoughts retreat from my…</p>",
+      "_words": "and i all am artifice away better both by captured do from gaze know left may melt mind my pretense retreat revealing thoughts truths unseen unspoken when why without words you your",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://stevenjaycohen.com/journal/on-stealing-coffee",
+      "title": "on Stealing Coffee",
+      "description": "The last thing that I ever thought I would be posting about is Donation Fraud, but circumstances demand otherwise... For nearly as long as this site has been online,…",
+      "date": "2025-10-22",
+      "topics": [
+        "coffee",
+        "fundraising"
+      ],
+      "description_html": " <p>The last thing that I ever thought I would be posting about is Donation Fraud, but circumstances demand otherwise...</p> <p>For nearly as long as this site has been online,…</p>",
+      "_words": "a the to and as been i coffee for no site there way 2025 able about ad ads adsubtract an around back be blocker but buy cant choose circumstances content demand donation ever few fraud great has hat have having here is issue last links long me monetize nearly october of online otherwise pass posting pressure readers really saying so thanks that thing this thought until use was while would written",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://stevenjaycohen.com/journal/the-pineapple-checkbox-was-the-last-straw",
+      "title": "The pineapple checkbox was the last straw",
+      "description": "\"We’ve also faced intense criticism and even personal attacks against a number of Automatticians from members of the “community” who want Matt and others to step…",
+      "date": "2025-01-11",
+      "topics": [],
+      "description_html": " <p>\"We’ve also faced intense criticism and even personal attacks against a number of Automatticians from members of the “community” who want Matt and others to step away…</p>",
+      "_words": "and the care i is of who automattic criticism dont faced from intense to what a able about actually against also an asinine at attacks automatticians away bit blog caused code community do even fact have issue matt member members number official on one others personal point project push right senior some step team that their this want was weve writes wrong yes you your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

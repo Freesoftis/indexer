@@ -1,0 +1,58 @@
+{
+  "url": "https://www.erikminkel.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.erikminkel.com/2026/01/27/deploy-to-mac-mini-with-kamal/",
+      "title": "Deploy to Mac mini with Kamal",
+      "description": "I'm sure if you're a developer, or on a team with a bunch of developers you might have some old hardware laying around that's still useful. In my case, I've demoted…",
+      "date": "2026-01-27",
+      "topics": [
+        "mac",
+        "deployment"
+      ],
+      "description_html": "<p>I'm sure if you're a developer, or on a team with a bunch of developers you might have some old hardware laying around that's still useful. In my case, I've demoted m…</p>",
+      "_words": "to a i it my of the an in its m2 old recently some amount application around been bunch but case closet decided demoted deploy developer developers directly down fair hardware have having hideous if im installed ive kamal laying lightly mac me might mini not on or path play pro projects push put ram server set since stage still sure tah team that thats there took used useful variant via with you youre",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.erikminkel.com/2025/12/31/production-sqlite-powered-by-litestream-with-rails-8/",
+      "title": "Production SQLite powered by Litestream with Rails 8",
+      "description": "Let's get into it. Ruby on Rails 8 and SQLite in production. Words only a couple years ago that would get you laughed out of the room. I've been leaning on SQLite…",
+      "date": "2025-12-31",
+      "topics": [
+        "sqlite",
+        "ruby"
+      ],
+      "description_html": "<p>Let's get into it. Ruby on Rails 8 and SQLite in production. Words only a couple years ago that would get you laughed out of the room. I've been leaning on SQLite sin…</p>",
+      "_words": "of a and it sqlite you get in litestream on replicate ruby that the to with 2018 8 ago allows alot around batteries been before comes commands community couple database doing folks follow for fully great havent heard heres if included into its ive kamal laughed leaning lets one only out plan production rails redundancy restore room since th tool utilizing words work would years your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.erikminkel.com/2024/06/24/easy-postgres-backups/",
+      "title": "Easy Postgres backups",
+      "description": "An often overlooked area when you're standing up your application infrastructure is what to do in the face of disaster. How will you recover from data loss? What can…",
+      "date": "2024-06-24",
+      "topics": [
+        "backups"
+      ],
+      "description_html": "<p>An often overlooked area when you're standing up your application infrastructure is what to do in the face of disaster. How will you recover from data loss? What can…</p>",
+      "_words": "in you a do post this to will your application can loss of standing up what aid an and area back backu cover data different disaster everything face fast from future getting go help helps how ill infrastructure is kamal later majority manage mitigate now often on online over overlooked postgresql quickly recover self small thank that the two vps way ways when with youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "9": 2,
+        "16": 1
+      }
+    }
+  ]
+}

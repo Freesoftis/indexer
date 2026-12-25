@@ -1,0 +1,54 @@
+{
+  "url": "https://isthisit.nz/index.xml",
+  "posts": [
+    {
+      "link": "https://isthisit.nz/posts/2026/quieter-landscapes/",
+      "title": "Quieter Landscapes",
+      "description": "Hush I. When sorting through my photographs from a recent trip I saw there two distinct styles of photography. One was the immediately-appealing-to-the-eye dramatic…",
+      "date": "2026-12-14",
+      "topics": [
+        "photography"
+      ],
+      "description_html": " <h4>Hush I.</h4> <p>When sorting through my photographs from a recent trip I saw there two distinct styles of photography. One was the immediately-appealing-to-the-eye dramatic l…</p>",
+      "_words": "the i a of in and more photographs to am appealing are at blog colour complex compositions develop distinct dramatic earlier eye for frame from generally going here high hush immediately landscape landscapes light like looking lot mackenzie my myself noise on one or p photography put range recent saw shared shots sorting straightforward style styles there these through trip trying two visual was way when with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://isthisit.nz/posts/2026/mackenzie-landscapes/",
+      "title": "Mackenzie Landscapes",
+      "description": "Whether you like it or not. Mt Cook. Enhance. Mt Sefton.…",
+      "date": "2026-11-26",
+      "topics": [],
+      "description_html": " <h4>Whether you like it or not.</h4> <h4>Mt Cook.</h4> <h4>Enhance.</h4> <h4>Mt Sefton.</h4> <h4>Enhance.</h4>…",
+      "_words": "mt alexandrina enhance power b ben cook dobson glacier glen hill i ii it like lyon not ohau or sefton shingle station tasman tekapo valley whether you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://isthisit.nz/posts/2026/melbourne-photography-xvii/",
+      "title": "Melbourne Photography XVII",
+      "description": "A morning walk in the Dandenongs with a 50mm lens on my digital camera. Coupled with an overdose-worthy…",
+      "date": "2026-10-02",
+      "topics": [
+        "photography"
+      ],
+      "description_html": " <p>A morning walk in the Dandenongs with a 50mm lens on my digital camera. Coupled with an overdose-worthy amou…</p>",
+      "_words": "a with look on the to 50mm amount an and at camera closer coupled dandenongs detail digital drawn fantastic for from have having i image in infinite inspiration lens matte morning my of one out overdose paper preset printed processing results sketched still them these this walk while worthy",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

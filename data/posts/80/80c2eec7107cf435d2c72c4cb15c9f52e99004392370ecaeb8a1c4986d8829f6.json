@@ -1,0 +1,59 @@
+{
+  "url": "https://samuelfitoussi.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://samuelfitoussi.com/posts/vibe-coding-an-ai-detector",
+      "title": "Vibe-coding an AI detector",
+      "description": "This write-up was a joint work between Fable 5.2 and myself, tightly edited by me. The underlying work was way more Fable 5.2's than mine, it therefore knew better…",
+      "date": "2026-12-01",
+      "topics": [
+        "llms",
+        "vibe-coding"
+      ],
+      "description_html": "<p><em>This write-up was a joint work between Fable 5.2 and myself, tightly edited by me. The underlying work was way more Fable 5.2's than mine, it therefore knew better wh…</em></p>",
+      "_words": "5 a and fable was 2 i it some the therefore up way with work write 2s ai around better between building by can code detector did disempowerment do edited fully fun gradual had help him if joint knew letting me mine more myself network neural no not of one read readers reliable so sparks surprisi sympathize than there this tightly to training underlying understand vibe want we what without works you",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://samuelfitoussi.com/posts/LLM-impostor-benchmark",
+      "title": "Which LLM best pretends to be Sonnet ?",
+      "description": "Who best convinces Claude Sonnet 5.5 that it, too, is Sonnet 5.5? I had a lot of fun building this benchmark. GPT Astra is a more convincing Sonnet 5.5 than Sonnet…",
+      "date": "2026-11-14",
+      "topics": [
+        "benchmarks",
+        "openai"
+      ],
+      "description_html": "<p>Who best convinces Claude Sonnet 5.5 that it, too, is Sonnet 5.5? I had a lot of fun building this benchmark. GPT Astra is a more convincing Sonnet 5.5 than Sonnet 5.…</p>",
+      "_words": "5 sonnet a is the benchmark by i if in it to 5s account already an and another anthropic are astra banned best building claude convinces convincing de detail from fun gathered got gpt had identify impostor itself lab llm lot manage more my of openrouter opus other players replacing room saturate saturated sonnets than that their they this three too tried twin two when who win wins with",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://samuelfitoussi.com/posts/cambridge-union-benchmark",
+      "title": "The Cambridge Union Benchmark",
+      "description": "Which AI would win a debating competition? I had some fun building this benchmark! Eleven LLMs face each other at the Cambridge Union, on motions that have really…",
+      "date": "2026-11-11",
+      "topics": [
+        "benchmarks",
+        "ai"
+      ],
+      "description_html": "<p>Which AI would win a debating competition? I had some fun building this benchmark! Eleven LLMs face each other at the Cambridge Union, on motions that have really bee…</p>",
+      "_words": "the two a each in llms of other over this to would 1 168 ai all an another answer as at audience been benchmark building by cambridge ch church churchill competition complicity debated debating deliver deserve does duels eating eleven face from fun go had have hero his house i is meat members motions murder not on one opening past really rounds some speakers speech status ten that then there union way which win years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

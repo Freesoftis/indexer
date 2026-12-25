@@ -1,0 +1,57 @@
+{
+  "url": "https://pablofarias.com/rss/",
+  "posts": [
+    {
+      "link": "https://pablofarias.com/ai-agents-are-making-software-more-like-biology/",
+      "title": "AI Agents Are Making Software More Like Biology",
+      "description": "Most software people are taught in kindergarten about the separation between the application and the database layers. This is what we were told when learning…",
+      "date": "2026-02-16",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>Most software people are taught in kindergarten about the separation between the <strong>application </strong>and the <strong>database </strong>layers.</p>This is what we were told when learning software…",
+      "_words": "and a are code data in the application database is it layers lives logic software this to we about all although an between bit both business can connect dat development do even existing frown hard interchangeable into kindergarten learning like most new of oil paradigm people separation sometimes states taught that told uncoupled upon water were what when you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://pablofarias.com/learning-biology-as-a-software-developer/",
+      "title": "Learning Biology as a Software Developer",
+      "description": "After 30 years of programming and with all the annoying AI madness I felt like learning something entirely new. With biohacking being a huge interest of mine for the…",
+      "date": "2025-11-10",
+      "topics": [
+        "biology"
+      ],
+      "description_html": "<p>After 30 years of programming and with all the annoying AI madness I felt like learning something entirely new.</p><p>With biohacking being a huge interest of mine for the p…</p>",
+      "_words": "of the to i with and course for on years 30 a advanced after ai all also annoying are basics being biochemistry biohacking biology both but by certificate challenge close couple decided edx entirely felt finishing first free harvard harvards have huge im interest learn learning like madness mine mitochondria more new now online past pay principles programming something starte started take them very when you",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://pablofarias.com/how-to-instantly-reduce-stress/",
+      "title": "How to instantly reduce stress",
+      "description": "There was a lot I was hoping to achieve in 2024. Some of it was achieved, some wasn't, as it often the case. One thing that often pops up in these goal buckets is to…",
+      "date": "2024-11-27",
+      "topics": [
+        "stress"
+      ],
+      "description_html": "<p>There was a lot I was hoping to achieve in 2024. Some of it was achieved, some wasn't, as it often the case.</p><p>One thing that often pops up in these goal buckets is to \"…</p>",
+      "_words": "often to was i in my of 2024 all as it lower more out some things those up a achieve achieved also aspirations be bodys buckets but case catch creative definitely didnt do for friends goal goals happier have hoping how is learn less lot make me not notes one only or physiological planned pops stress stressed such that the there these thing wasnt what will with write",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "18": 1
+      }
+    }
+  ]
+}

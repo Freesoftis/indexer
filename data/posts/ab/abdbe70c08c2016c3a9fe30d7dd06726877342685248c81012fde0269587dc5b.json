@@ -1,0 +1,55 @@
+{
+  "url": "https://theluddite.org/feed.rss",
+  "posts": [
+    {
+      "link": "https://theluddite.org/post/stop-using-mbfc.html",
+      "title": "Stop using Media Bias/Fact Check in research",
+      "description": "This project began as a post about a year ago, in which we followed the provenance of the data from a study about misinformation until, at the bottom, we found Media…",
+      "date": "2026-07-01",
+      "topics": [
+        "journalism",
+        "research-studies"
+      ],
+      "description_html": "<p><i> This project began as a <a href=\"https://theluddite.org/post/spectacle-of-computation.html\">post</a> about a year ago, in which we followed the provenance of the data from a study about misinformation until, at the bottom, we found Media…</i></p>",
+      "_words": "the a bias media and check fact of about upon we 000 10 abstract academic ago amount as at began bottom credibility dat data examination factuality followed for found from further guy him in is it just mbfc misinformation out post project provenance purports quantify reporting research rests resulting roughly some sources study surprising that there this to turned until which year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://theluddite.org/post/replika-update.html",
+      "title": "A reply to Maples et al.'s reply to our reply to \"Loneliness and suicide mitigation for students using GPT3-enabled chatbots\": Part 1",
+      "description": "This is yet another update to a previous post about Maples et al.'s study. If you haven't read that one, you will be missing some context, but you will pick up…",
+      "date": "2026-05-01",
+      "topics": [
+        "chatbots",
+        "chatgpt"
+      ],
+      "description_html": "<p><i> This is yet another update to <a href=\"https://theluddite.org/post/replika.html\">a previous post</a> about Maples et al.'s study. If you haven't read that one, you will be missing some context, but you will pick up enough…</i></p>",
+      "_words": "you a that this al as et maples on one post response s to will 1 2024 2025 about after along also and another be blog but chatbots context early enabled enough finally for go gpt3 havent i if in is its journal loneliness make missing mitigation november of own pick previous published read reply sense shortly should some students study suicide the their up update using was we with writing wrote yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://theluddite.org/post/short-break.html",
+      "title": "Taking a Break",
+      "description": "The Luddite is taking a break and will be back sometime late fall (in…",
+      "date": "2025-09-01",
+      "topics": [],
+      "description_html": "<p> <i>The Luddite</i> is taking a break and will be back sometime late fall (in t…</p>",
+      "_words": "a the all and back be break buymeacoffee com consider fall for hemisphere if in is it late leaving liked luddite northern options or reading sometime stripe subscribing taking thanks tip will you",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

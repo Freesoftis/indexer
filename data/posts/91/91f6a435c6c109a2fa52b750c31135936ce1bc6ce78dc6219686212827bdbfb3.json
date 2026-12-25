@@ -1,0 +1,60 @@
+{
+  "url": "https://dx13.co.uk/index.atom",
+  "posts": [
+    {
+      "link": "https://dx13.co.uk/articles/2026/08/31/august-ai-research-favourites/",
+      "title": "August '26 AI research favourites",
+      "description": "Time for some of my favourite AI papers I’ve read this month. I’d like to write about neat research more, but we’ll see how it goes. For this month, we’ll look at:…",
+      "date": "2026-08-31",
+      "topics": [
+        "chatbots",
+        "ai",
+        "ai-and-books"
+      ],
+      "description_html": "<p>Time for some of my favourite AI papers I’ve read this month. I’d like to write about neat research more, but we’ll see how it goes. For this month, we’ll look at:</p> <ul> <li><a href=\"https://alignment.anthropic.com/2026/psm/\">Th…</a></li></ul>",
+      "_words": "this as the to ai assistants for in it like model month persona selection way well why 2026 about act ais at be behave but confusion explain favourite february goes how humans id injection ive ju little look might more my neat no of one paper papers pre presents prompt questions read research role see some text that their theory time training use we when will write written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://dx13.co.uk/articles/2026/08/17/load-balancing-with-rendezvous-hashing/",
+      "title": "Load balancing with... Rendezvous Hashing",
+      "description": "About a month ago I wrote about consistent hashing . It’s a neat way for a set of nodes to agree on the placement of something without coordinating with each other.…",
+      "date": "2026-08-17",
+      "topics": [
+        "hashing"
+      ],
+      "description_html": "<p>About a month ago I wrote about <a href=\"https://dx13.co.uk/articles/2026/07/05/load-balancing-with-consistent-hashing/\">consistent hashing</a>. It’s a neat way for a set of nodes to agree on the placement of something without coordinating with each other. Fo…</p>",
+      "_words": "a for consistent hashing of the to about its set without 1996 1997 ago agree algorithm alternative an backend balancers component coordinating each example frontend h i in information introduced is like load month neat need nodes older on other particular pinning placement problem redis rendezvous server session slightly something store than this users using vs way with wrote",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://dx13.co.uk/articles/2026/07/17/link-perhaps-go-doesnt-leave-atomic-performance-on-the-table/",
+      "title": "Perhaps Go doesn't leave atomic performance on the table after all",
+      "description": "In Memory ordering of atomics in Rust and Go , I described how Go and Rust differ in that Rust allows choosing from a variety of memory ordering guarantees for…",
+      "date": "2026-07-17",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "<p>In <a href=\"https://dx13.co.uk/articles/2026/05/10/memory-ordering-in-rust-and-go/\">Memory ordering of atomics in Rust and Go</a>, I described how Go and Rust differ in that Rust allows choosing from a variety of memory ordering guarantees for atomic…</p>",
+      "_words": "and go rust the you for i in of ordering leaves memory on a allows atomic atomics best but choice choices choosing described design differ emblematic ended figure from full gives gos guarantees has how however is just makes menu one optimisations out performance situation so some table that thats there think this to variables variety whereas while why your",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "10": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "url": "http://www.producthunt.com/feed",
+  "posts": [
+    {
+      "link": "https://www.producthunt.com/products/agentrail-2",
+      "title": "Agentrail",
+      "description": "Analytics, Evals &…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p> Analytics, Evals &amp; Ga…</p>",
+      "_words": "agent ai analytics discussion evals for gateway link users",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.producthunt.com/products/wring",
+      "title": "Wring 2.0",
+      "description": "Redact secrets before you…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <p> Redact secrets before you…</p>",
+      "_words": "ai before discussion into link mac offline on paste redact secrets you your",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.producthunt.com/products/heygen",
+      "title": "HeyGen Identity Vault",
+      "description": "Protect your likeness…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <p> Protect your likeness fro…</p>",
+      "_words": "ai avatar creation discussion from likeness link protect unauthorized your",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

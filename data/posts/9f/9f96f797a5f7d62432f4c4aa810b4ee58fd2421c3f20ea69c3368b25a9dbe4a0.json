@@ -1,0 +1,62 @@
+{
+  "url": "https://www.trovster.com/blog/posts.xml",
+  "posts": [
+    {
+      "link": "https://www.trovster.com/blog/2026/12/music-in-2026-new-bands",
+      "title": "Music in 2026: New Bands",
+      "description": "This year, I didn't discover as many new bands as last , but there was still a steady stream of new music to listen to. I continued to add them to my playlists, with…",
+      "date": "2026-12-15",
+      "topics": [
+        "music",
+        "ai-music"
+      ],
+      "description_html": "<p>This year, I didn't discover as many <a href=\"https://www.trovster.com/blog/2025/12/music-in-2025-new-bands\">new bands as last</a>, but there was still a steady stream of new music to listen to. I continued to add them to my playlists, with <a href=\"https://www.trovster.com/music/lists/pop-punk-2026\">p…</a></p>",
+      "_words": "i to a and new ai as in listen music my over punk real the there were with 30 50 add although annoyingly are artists arts bands but continued day definite didnt discover emotions felt few found gaining generated has it job last liked many no of out people place playlists pop realised skate steady still stories stream that them then they this tracks unease use was when why year",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.trovster.com/blog/2026/12/music-in-2026-summary",
+      "title": "Music in 2026: Summary",
+      "description": "In 2026 , I listened to over 35k songs and went to a handful of gigs. I continued to discover new bands , and I built a new music stories section to highlight data…",
+      "date": "2026-12-14",
+      "topics": [
+        "music",
+        "albums"
+      ],
+      "description_html": "<p> In <a href=\"https://www.trovster.com/music/stats/2026\">2026</a>, I listened to over <em>35k songs</em> and went to a handful of gigs. I continued to <a href=\"https://www.trovster.com/blog/2023/01/discovering-music\">discover new bands</a>, and I built a new <a href=\"https://www.trovster.com/music/stats/2026\">music stories</a> section to highlight data and…</p>",
+      "_words": "i to and music section a in new 2026 continued list listens my stories the 257 35 35k add added albums an bands built covers data discover each events every expanded from fun gigs had handful highlight highlights interesting interface listened made month more of on over own redesigning some songs ticket told useful week went with year",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "4": 4,
+        "5": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.trovster.com/blog/2026/12/vibe-coding-3d-projects",
+      "title": "Vibe Coding 3D Projects",
+      "description": "Earlier this year, I wrote about my experiences using LLMs for web development , mainly from a professional perspective. I've also been using these tools for some of…",
+      "date": "2026-12-08",
+      "topics": [
+        "vibe-coding",
+        "3d-graphics"
+      ],
+      "description_html": "<p>Earlier this year, I wrote about <a href=\"https://www.trovster.com/blog/2026/04/my-llm-code-journey\">my experiences using LLMs for web development</a>, mainly from a professional perspective. I've also been using these tools for some of m…</p>",
+      "_words": "i for projects all development from ive my of the three using web 3d a about also and are away be been blown by coded considered could created different do earlier experiences heavily hours however initial javascript llms mainly on personal perspective professional quite r rather recently reliant rendering results side some spent subsequently these this tools type usually vibe was which wrote year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

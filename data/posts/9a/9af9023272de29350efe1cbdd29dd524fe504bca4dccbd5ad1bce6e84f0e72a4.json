@@ -1,0 +1,52 @@
+{
+  "url": "https://www.juststeveking.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.juststeveking.com/articles/2026-year-in-review/",
+      "title": "2026 in Review",
+      "description": "A hundred and thirteen articles, six series, a video…",
+      "date": "2026-12-18",
+      "topics": [
+        "year-in-review",
+        "reading"
+      ],
+      "description_html": "A hundred and thirteen articles, six series, a video c…",
+      "_words": "and a what 2026 actually articles built course differently do hundred i id in job new people read series six thirteen video wrote",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.juststeveking.com/articles/laravel-go-validation-errors-as-problem-details/",
+      "title": "Laravel Go's validation errors, as problem details",
+      "description": "Laravel Go is a brand new framework, and its API errors still…",
+      "date": "2026-12-10",
+      "topics": [
+        "laravel"
+      ],
+      "description_html": "Laravel Go is a brand new framework, and its API errors still c…",
+      "_words": "a and that 9457 api back brand client come costs details errors framework function go heres in is its laravel laravels makes new old one problem rfc shape still the them what",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.juststeveking.com/articles/why-i-joined-serpapi/",
+      "title": "Why I Joined SerpApi",
+      "description": "I'm SerpApi's PHP developer advocate now. Why I took the…",
+      "date": "2026-12-10",
+      "topics": [
+        "php"
+      ],
+      "description_html": "I'm SerpApi's PHP developer advocate now. Why I took the rol…",
+      "_words": "and php the use advocate already an can developer developers easier expect from i im inside me now role sdk serpapi serpapis thats to took tools what why you",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

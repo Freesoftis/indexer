@@ -1,0 +1,54 @@
+{
+  "url": "https://katharinabrunner.de/feed/",
+  "posts": [
+    {
+      "link": "https://katharinabrunner.de/2026/12/omeka-s-merging-two-items/",
+      "title": "Omeka S: Merging two items",
+      "description": "The goal: Merging two objects/items and add all related data of the deleted ID to the other one. Just like in Wikidata.…",
+      "date": "2026-12-07",
+      "topics": [
+        "merging",
+        "data-duplication"
+      ],
+      "description_html": " <p>The goal: Merging two objects/items and add all related data of the deleted ID to the other one. Just like in Wikidata. <br><br>Neccessary…</p>",
+      "_words": "id the and to choose deduplicate items one url which 119202 21312 add admin all by com data delete deleted done either filter goal https in internal item just keep like merge merging module neccessary objects of or other related resources search select selected then those two via wikidata workflow",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://katharinabrunner.de/2026/12/omeka-s-filter-values-in-a-ressource-template/",
+      "title": "Omeka S: Filter Values in a Ressource Template",
+      "description": "As much as I love Omeka S, one thing is annoying: The manual gathering of metadata for a certain object needs to much time. Too much clicking and filtering is…",
+      "date": "2026-12-07",
+      "topics": [],
+      "description_html": " <p>As much as I love Omeka S, one thing is annoying: The manual gathering of metadata for a certain object needs to much time. Too much clicking and filtering is involve…</p>",
+      "_words": "the a for is much resource template as certain of only that advanced and annoying are based be can clicking creator dcterms example filtering following gathering i idea improvement in involved items linked love manual matching metadata module needs object omeka on one or organizations persons properties query resources restrict s slight so thing time to too use values workflow",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://katharinabrunner.de/2026/08/how-to-date-in-chinese/",
+      "title": "How to date in Chinese",
+      "description": "Wer ein Auge auf lesbische Popkultur hat, weiß es wahrscheinlich schon. Für alle anderen: Diesen Sommer gab’s die erste chinesische, lesbische Datingshow. „LeLaLes:…",
+      "date": "2026-08-18",
+      "topics": [],
+      "description_html": " <p>Wer ein Auge auf lesbische Popkultur hat, weiß es wahrscheinlich schon. Für alle anderen: Diesen Sommer gab’s die erste chinesische, lesbische Datingshow. <a href=\"https://www.youtube.com/playlist?list=PLxMWQgRUlODaMvk_TXLAn7GmIrIG2XpRD\">„LeLaLes: F…</a></p>",
+      "_words": "die in funf lesbische nicht 000 50 alle als anderen ashley auf auge china chinesische chinesischen crowdfunding da datingshow dem denn diesen dollar ein eingeladen episoden erste es finanziert fluid folgen fur gabs gedreht hat j kamen kickstarter lelales love mehr plattform popkultur produzentin queerness regime schon selbst so sommer taugt tee thailand uber und us verhaftet wahrscheinlich weiß wer wird wurde wurden zensiert zum zusammen",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://commandpattern.org/feed/atom/",
+  "posts": [
+    {
+      "link": "https://commandpattern.org/2026/06/04/getting-used-to-being-wrong/",
+      "title": "Getting Used to Being Wrong",
+      "description": "Hey it has been a while. I really wanted to post something to back pedal on the last post Just One More Prompt … Let’s just say something happened in December of…",
+      "date": "2026-06-04",
+      "topics": [
+        "ai-agents"
+      ],
+      "_words": "the in and has happened i it just last of on one post something to you 2025 a again agentic agents all anyways back be became been better calling coding december ego engineering entire finally grinding hey im is its lets life long machine more not often pedal prompt really running say span spend stable studying than that time tool vibe wanted was what while wont wrong year your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://commandpattern.org/2025/09/02/just-one-more-prompt-draft/",
+      "title": "Just One More Prompt",
+      "description": "Why do drug dealers and software companies both call their customers “users”? Not all of us have been enamored with the token spewing monster that has taken over the…",
+      "date": "2025-09-05",
+      "topics": [],
+      "_words": "that the and around been current do i of over so a admit all am approaching are artificial back be between both call companies customers dealers discourse drug enamored entire feelings genai generative has have idea ill intelligence its ive limits methods monster my not on our post productivity pseudo really scientific software spewing taken than their think this token us users waffling we were why will with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://commandpattern.org/2025/05/16/a-year-into-the-hackathon-24/",
+      "title": "A YEAR INTO THE HACKATHON `24",
+      "description": "We started this project about a year ago. We thought it would be easy. There was an event GOAT CONF ONE where we were doing a hackathon for the GENAi Photo booth.…",
+      "date": "2025-05-16",
+      "topics": [
+        "hackathons",
+        "simulations"
+      ],
+      "_words": "the a was we an built easy event it project this about ago ai also and around as assembled barbosa be being boasting booth but by car chuck commented concept conf cool developed do doing er for from genai goat hackathon hardware is jetracer jetston known leatherback nano nvidia one photo racer rc reality really renan should sim2real simulation started still there thought to too were where would year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://quomodocumque.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://quomodocumque.wordpress.com/2026/12/19/show-report-cicloderiva-mecheras-en-miami/",
+      "title": "Show report: Cicloderiva, Mecheras en Miami",
+      "description": "When I am visiting a new city for work I sometimes like to go to a rock show and see bands I’ve never heard of, and I’m in Santiago, Chile, so last night I went to a…",
+      "date": "2026-12-19",
+      "topics": [
+        "concerts"
+      ],
+      "description_html": " <p>When I am visiting a new city for work I sometimes like to go to a rock show and see bands I’ve never heard of, and I’m in Santiago, Chile, so last night I went to a…</p>",
+      "_words": "a and i to bands for is of rock there which all am anniversary as at big brigante called casagrande chile city discos events exactly go guess h heard house im in indie ive label last like maybe more never new night not nunoa other out parties people place really rented same santiago see show showcase showcases so sometimes started such suggests the twelve venue visiting was we well went were when work",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://quomodocumque.wordpress.com/2026/12/14/good-old/",
+      "title": "Good Old",
+      "description": "While we’re talking “literary fiction.” The probability this is actually the case is as small as a bug viewed from orbit, but I like to imagine that the people at…",
+      "date": "2026-12-14",
+      "topics": [
+        "fiction"
+      ],
+      "description_html": " <p>While we’re talking “literary fiction.” The probability this is actually the case is as small as a bug viewed from orbit, but I like to imagine that the people at Goo…</p>",
+      "_words": "the as is to a and at it neon people that which about actually affectionately after all an because bug but case david entity every fiction figured foster from good google got has i imagine in language like linear literary model named newish non of old once orbit probability processes reason refer referencing same small story talking their they this thus title used using viewed wallace way were while who word would",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://quomodocumque.wordpress.com/2026/12/14/switzy/",
+      "title": "Switzy",
+      "description": "“Perhaps this was what our true selves looked like — a wobbling, colorless mass, about the size of a baseball, trembling and mute. A combination of fats and sugars.”…",
+      "date": "2026-12-14",
+      "topics": [
+        "literature"
+      ],
+      "description_html": " <p>“Perhaps this was what our true selves looked like — a wobbling, colorless mass, about the size of a baseball, trembling and mute. A combination of fats and sugars.”</p> <p>…</p>",
+      "_words": "a of the and about baseball dessert fats good id is mute novel size sugars this what be by call clines colorless combination created description emma explanatory from guess implication in like looked m mass means not our out perhaps phasing queasy register selves switzy trembling true unreality very wait was whole why wobbling would",
+      "_counts": {
+        "0": 6,
+        "3": 5,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

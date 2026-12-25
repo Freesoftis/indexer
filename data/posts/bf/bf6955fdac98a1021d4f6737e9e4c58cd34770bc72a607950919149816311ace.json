@@ -1,0 +1,62 @@
+{
+  "url": "http://www.blarg.ca/rss",
+  "posts": [
+    {
+      "link": "https://blarg.ca/2026/08/18/foenix-a2560k",
+      "title": "Foenix A2560K",
+      "description": "I never did end up writing all that much about the A2560K that I originally received back in December 2024. This is a \"new retro\" computer created by Stefany Allaire…",
+      "date": "2026-08-18",
+      "topics": [
+        "hardware",
+        "cpus"
+      ],
+      "description_html": "<p>I never did end up writing all that much about the <a href=\"https://c256foenix.com/a2560k/\">A2560K</a> that I originally received back in December 2024. This is a \"new retro\" computer created by Stefany Allaire…</p>",
+      "_words": "the is that i a an created on this which with 2024 68000 a2560k a2560k60 about all allaire also amongst are back based by change computer cpu december did end f256k fiddling fly for fun however in includes it just k60 keyboard later leds like mc68lc060 motorola much never new normally not originally others poke received retro s several specifically stefany suffix thus to up variant was who writing",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blarg.ca/2026/08/10/gentoo-on-ovh",
+      "title": "Gentoo on OVH",
+      "description": "A couple months ago I switched my hosting provider from Hetzner to OVH . And actually truth be told I was quite happy with Hetzner. I cannot think of a single issue…",
+      "date": "2026-08-10",
+      "topics": [
+        "virtualization",
+        "self-hosting"
+      ],
+      "description_html": "<p>A couple months ago I switched my hosting provider from <a href=\"https://www.hetzner.com/\">Hetzner</a> to <a href=\"https://www.ovhcloud.com/\">OVH</a>. And actually truth be told I was quite happy with Hetzner. I cannot think of a single issue I…</p>",
+      "_words": "i with a for hetzner them to was from had happy linode my of or switched that the time 2023 actually ago also and be been but cannot couple decade despite different during greatly having hosting hosts in issue last long me migrated months one over ovh performance physical pretty provider quite single so suffered think told truth two unre vm who year",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://blarg.ca/2026/03/29/thoughts-on-ai",
+      "title": "Thoughts on AI",
+      "description": "I don't like where the tech industry (and, really, the world at large) is going with LLM's (a.k.a. \"AI\"). There. I said it. *phew!* For all of the two people who…",
+      "date": "2026-03-29",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": "<p>I don't like where the tech industry (and, really, the world at large) is going with <a href=\"https://en.wikipedia.org/wiki/Large_language_model\">LLM's</a> (a.k.a. \"AI\").</p> <p>There. I said it. <em>*phew!*</em></p> <p>For all of the two people who migh…</p>",
+      "_words": "i the a on this ai big here is of really all also and another around at because compelled dont even every feel footer for found going had id if industry isnt it k large like llms might my not noticed occasionally page people phew post pretty probably quotes rather read said site some suppose surprise tech technol tell text that there they things though to topic two use where who with words world write",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://www.the-geyser.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.the-geyser.com/song-you-oughta-know/",
+      "title": "Song: “You Oughta Know”",
+      "description": "From Alanis Morissette’s third album, 1995’s massive Jagged Little Pill , “You Oughta Know” is rumored to be about the singer’s relationship with Dave Coulier, the…",
+      "date": "2026-12-18",
+      "topics": [
+        "song-lyrics",
+        "songs"
+      ],
+      "description_html": "<p>From Alanis Morissette’s third album, 1995’s massive <em>Jagged Little Pill</em>, “You Oughta Know” is rumored to be about the singer’s relationship with Dave Coulier, the act…</p>",
+      "_words": "the and is she show to when with 1995s a about actor alanis album along be best bullwinkle coulier dave deal demo didnt for from full hand have his house impression in interest it jagged joey know known label labels little madonnas major massive maverick morissette morissettes my off on only oughta perfect pill played pocket record recorded records relationship rumored shopped singers some song their third turned tv was who you",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.the-geyser.com/this-weeks-texted-discoveries-54/",
+      "title": "This Week’s Texted Discoveries",
+      "description": "For the remainder of 2026, this will be a subscriber-only feature after the first few items. Subscribe to Support TIME's Person of the Year Is a Piracy Kingpin At…",
+      "date": "2026-12-17",
+      "topics": [
+        "books"
+      ],
+      "description_html": "<p>For the remainder of 2026, this will be a subscriber-only feature after the first few items. </p> <a href=\"https://www.the-geyser.com/this-weeks-texted-discoveries-54/#/portal/signup\">Subscribe to Support</a> <a href=\"https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/?ref=the-geyser.com\">TIME's Person of the Year Is a Piracy KingpinAt both…</a>",
+      "_words": "and of to the books a destroy in is millions this 2026 after ai amodei an anthropic army at be book both buy buying chains company considered contractors dario feature few first for hiring how illegally involved items kingpin libraries me meta only openai or order papers person personally piracy planned private remainder scan small subscribe subscriber support times torrenting train was will year",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.the-geyser.com/this-story-has-it-all/",
+      "title": "“This Story Has It All”",
+      "description": "You can almost hear Stefon: This story has it all. Scandal. AI. Science. Nobel Prizes. Fraud. Data. And a pro-billionaire kink nerd from Silicon Valley. Of course,…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>You can almost hear Stefon:</p><blockquote>This story has it all. Scandal. AI. Science. Nobel Prizes. Fraud. Data. And a pro-billionaire kink nerd from Silicon Valley. </blockquote><p>Of course, I’m…</p>",
+      "_words": "and of a data from kauffman that the with 700 about ai all almost billionaire blacklight break can careful claim claims coming course definitely derik developer evaluation fast fraud generator has hear hes identified im in is it its kink like look loud million more move nerd nobel nowhere number out over papers prizes pro random require sampled scandal science silicon stefon story talking than their thi this valley values what you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

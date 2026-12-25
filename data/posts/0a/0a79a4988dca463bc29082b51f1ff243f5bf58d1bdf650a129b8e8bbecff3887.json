@@ -1,0 +1,62 @@
+{
+  "url": "https://nemecek.be/blog/feed/rss",
+  "posts": [
+    {
+      "link": "https://nemecek.be/blog/214/new-friendly-place-to-share-updates-about-your-indie-apps",
+      "title": "New friendly place to share updates about your indie apps",
+      "description": "Have you ever tried sharing your indie app on Reddit? If so, did your post get removed soon due to “self-promotion”? Plenty of indie devs know this pain. I wanted a…",
+      "date": "2026-02-02",
+      "topics": [
+        "indieweb",
+        "apps"
+      ],
+      "description_html": " Have you ever tried sharing your indie app on Reddit? If so, did your post get removed soon due to “self-promotion”? Plenty of indie devs know this pain.<p></p> <p>I wanted a p…</p>",
+      "_words": "to app a indie of and have i is share subreddit this updates you your about after apps content create creating decided dedicated developers devs did discovering due ever for freely get go if ind indieappnews just know launches my new not on one other pain place plenty post promotion r reddit removed self sharing significant so soon that the tons tried types unless users wanted way",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://nemecek.be/blog/209/swiftui-kfimage-notes",
+      "title": "SwiftUI KFImage notes",
+      "description": "This is not traditional “how to” blog post. I quite like the Kingfisher library and use it in multiple apps. However I often forget how exactly to arrange view…",
+      "date": "2025-01-06",
+      "topics": [
+        "swiftui",
+        "images"
+      ],
+      "description_html": " This is not traditional “how to” blog post. I quite like the Kingfisher library and use it in multiple apps. However I often forget how exactly to arrange view modifi…",
+      "_words": "i to am and it this blog how in is my not so the using a afraid apps arrange but can check code component create decided doing entirely exactly forget found grab however isnt just k kfimage kingfisher library like modifiers multiple next of often optimal or possible post quite reasonably ship snippet snippets some swiftui that time traditional two usage use used view well when which with work",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://nemecek.be/blog/208/getting-view-size-in-swiftui-without-geometryreader",
+      "title": "Getting view size in SwiftUI without GeometryReader",
+      "description": "Recently I needed to know size of SwiftUI container to layout horizontal carousel. The reason was to have one items always at least a tiny bit visible so users can…",
+      "date": "2024-11-26",
+      "topics": [
+        "ios",
+        "swiftui",
+        "screen-resolution"
+      ],
+      "description_html": " Recently I needed to know size of SwiftUI container to layout horizontal carousel. The reason was to have one items always at least a tiny bit visible so users can re…",
+      "_words": "i to and started can find for geometryreader looking of the with a alternative always am another anyway are at avoid behavior bit by carousel container expecting frustrated got have horizontal is it items its know layout least many needed nothing one or perhap problems quickly reason recently reliably rest scrolling size so solution sort swiftui there tiny trying users visible was whenever which why",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

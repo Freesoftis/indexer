@@ -1,0 +1,60 @@
+{
+  "url": "https://www.asty.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.asty.org/still-loving-ovhcloud-for-my-dedicated-server-hosting-and-floating-ips-make-it-so-much-easier/",
+      "title": "Still loving OVHCloud for my dedicated server hosting, and floating IPs make it so much easier.",
+      "description": "Ok I think I need to focus more on smaller scale articles. I'm psyching myself out thinking of all the things I should add to an article, and should focus on what I…",
+      "date": "2026-01-31",
+      "topics": [
+        "self-hosting",
+        "servers"
+      ],
+      "description_html": " <p>Ok I think I need to focus more on smaller scale articles. I'm psyching myself out thinking of all the things I <em>should</em> add to an article, and should focus on what I <em>n…</em></p>",
+      "_words": "i to and on a add focus for just myself need run should that the all an article articles bare been blog com control current e entirely few git have heres history host hosting im linux machines metal more my name nextcloud of ok out ovh ovhcloud proxmox psyching repos rock scale server services situation smaller solid they things think thinking this use various very virtual what with yea",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.asty.org/im-between-articles-right-now-but-heres-what-im-thinking-about-spoilers-its-bad-smartphones/",
+      "title": "I'm between articles right now, but here's what I'm thinking about (spoilers, it's bad smartphones)",
+      "description": "Hello. I see now the pattern I have been falling into a lot on this blog: being someone who does not run this website to support myself full time, I tend to write…",
+      "date": "2025-09-28",
+      "topics": [
+        "smartphones"
+      ],
+      "description_html": " <p>Hello. I see now the pattern I have been falling into a lot on this blog: being someone who does not run this website to support myself full time, I tend to write abo…</p>",
+      "_words": "i on the about article as is something this to a absolutely already am an and been being blog but case complete current currently discussed does doesnt else falling feel find full get hate have hello how into issue its ive like lot my myself not now often passionate pattern rather really run see smartphones someone stall start started state support tend than that them things time topic website who write",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.asty.org/everyone-should-start-using-grayjay-for-youtube-and-twitch-consumption-asap/",
+      "title": "GrayJay is a fantastic option for YouTube and Twitch viewing on desktop and mobile.",
+      "description": "Recent GrayJay builds have been pretty solid on desktop, but the Android version had been quite stable and functional for many months now. And it supports a ton of…",
+      "date": "2025-09-13",
+      "topics": [
+        "youtube",
+        "apps"
+      ],
+      "description_html": " <p></p> <p>Recent GrayJay builds have been pretty solid on desktop, but the Android version had been quite stable and functional for many months now. And it supports a ton of ad…</p>",
+      "_words": "on a been for grayjay the all and android app especially it many months now of recent stable accounts additional alpha be builds but crackdown desk desktop family functional give had has have in incredibly look may me mobile one platforms pretty quick quite reminder software solid still supports technically that things time to ton version video while with youtubes",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://jasper.tandy.is/rating.rss",
+  "posts": [
+    {
+      "link": "https://jasper.tandy.is/rating/dune-part-two-3",
+      "title": "Dune Part Two",
+      "description": "Rating: 🤷 Category: Cinema URL: imdb.com Maybe I wasn't feeling it today,…",
+      "date": "2026-12-15",
+      "topics": [
+        "dune",
+        "movies"
+      ],
+      "description_html": "<p><strong>Rating: </strong>🤷<br><strong>Category: </strong>Cinema<br><strong>URL: </strong><a href=\"https://www.imdb.com/title/tt15239678/\">imdb.com</a></p><p>Maybe I wasn't feeling it today, who…</p>",
+      "_words": "i but today was acting amazing and are audio category cinema com dune feeling hammy have imdb into irritatingly it knows may maybe much not rating recently this too url visuals wasnt watched who",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://jasper.tandy.is/rating/dune-part-one-3",
+      "title": "Dune: Part One",
+      "description": "Rating: 🤩 Category: Cinema URL: imdb.com Still pretty much perfect. I love the pacing so much. When I did my A-levels, I had a media studies (I know, shut up)…",
+      "date": "2026-12-05",
+      "topics": [
+        "dune",
+        "movies"
+      ],
+      "description_html": "<p><strong>Rating: </strong>🤩<br><strong>Category: </strong>Cinema<br><strong>URL: </strong><a href=\"https://www.imdb.com/title/tt1160419/\">imdb.com</a></p><p>Still pretty much perfect. I love the pacing so much. When I did my A-levels, I had a media studies (I know, shut up) teacher wh…</p>",
+      "_words": "i a and to the at much so 4dx all applicable apply as banquet category cinema cinematic coke com did dune for give glad godfather got had hallucinatory id if im imax imdb impeccably is it its know levels loud love media my of pacing pauls perfect pretty rating really referred see senses shut sound still studies surround teacher that they think this treat up url used wanted was when whispering who wonder wrap you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://jasper.tandy.is/rating/blade-runner-2049-2",
+      "title": "Blade Runner 2049",
+      "description": "Rating: 🤩 Category: Cinema URL: imdb.com One of my top films, and was great to see…",
+      "date": "2026-11-30",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p><strong>Rating: </strong>🤩<br><strong>Category: </strong>Cinema<br><strong>URL: </strong><a href=\"https://www.imdb.com/title/tt1856101/\">imdb.com</a></p><p>One of my top films, and was great to see it…</p>",
+      "_words": "and big films it the to was because boomy cant category charlotte cinema com for get great home imdb incredible loud makes me my never of on one rating screen see something sound stand then top url use want",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

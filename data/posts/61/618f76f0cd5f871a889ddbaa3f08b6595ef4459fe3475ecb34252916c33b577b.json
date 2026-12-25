@@ -1,0 +1,58 @@
+{
+  "url": "https://codecut.ai/feed/",
+  "posts": [
+    {
+      "link": "https://codecut.ai/ty-vs-mypy-pyright-pyrefly/",
+      "title": "ty vs mypy, Pyright, and Pyrefly: Is ty Ready to Be Your Default?",
+      "description": "Table of Contents Introduction Built for Speed Built for Accuracy Built for Easy Fixes Adopt It in an Existing Project What ty Still Misses Final Thoughts…",
+      "date": "2026-12-07",
+      "topics": [
+        "type-systems",
+        "python"
+      ],
+      "description_html": "<p>Table of Contents</p> <p><a href=\"https://codecut.ai/ty-vs-mypy-pyright-pyrefly/#introduction\">Introduction</a><br> <a href=\"https://codecut.ai/ty-vs-mypy-pyright-pyrefly/#built-for-speed\">Built for Speed</a><br> <a href=\"https://codecut.ai/ty-vs-mypy-pyright-pyrefly/#built-for-accuracy\">Built for Accuracy</a><br> <a href=\"https://codecut.ai/ty-vs-mypy-pyright-pyrefly/#built-for-easy-fixes\">Built for Easy Fixes</a><br> <a href=\"https://codecut.ai/ty-vs-mypy-pyright-pyrefly/#adopt-it-in-an-existing-project\">Adopt It in an Existing Project</a><br> <a href=\"https://codecut.ai/ty-vs-mypy-pyright-pyrefly/#what-ty-still-misses\">What ty Still Misses</a><br> <a href=\"https://codecut.ai/ty-vs-mypy-pyright-pyrefly/#final-thoughts\">Final Thoughts</a></p> <p>Introductio…</p>",
+      "_words": "for a and built it type as checkers has introduction is more of python accuracy adopt after ai an assistants at become been before by cheap checker code coding contents default deterministic easy existing fail fast final fixes flags gets important in merged misses mypy now our project quick reviewer run runtime second several skim speed still table that the thoughts ty what would written you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://codecut.ai/duckdb-vs-polars-larger-than-ram/",
+      "title": "DuckDB 2.0 vs Polars 2.2: Which Is Better for Big Data?",
+      "description": "Table of Contents Introduction What Is Spilling to Disk? Results at a Glance Group-By Performance Join Performance Conclusion Introduction When a group-by or join…",
+      "date": "2026-12-01",
+      "topics": [
+        "duckdb",
+        "sql-joins"
+      ],
+      "description_html": "<p>Table of Contents</p> <p><a href=\"https://codecut.ai/duckdb-vs-polars-larger-than-ram/#introduction\">Introduction</a><br> <a href=\"https://codecut.ai/duckdb-vs-polars-larger-than-ram/#what-is-spilling-to-disk\">What Is Spilling to Disk?</a><br> <a href=\"https://codecut.ai/duckdb-vs-polars-larger-than-ram/#results-at-a-glance\">Results at a Glance</a><br> <a href=\"https://codecut.ai/duckdb-vs-polars-larger-than-ram/#group-by-performance\">Group-By Performance</a><br> <a href=\"https://codecut.ai/duckdb-vs-polars-larger-than-ram/#join-performance\">Join Performance</a><br> <a href=\"https://codecut.ai/duckdb-vs-polars-larger-than-ram/#conclusion\">Conclusion</a></p> <p>Introduction<br> When a group-by or join nee…</p>",
+      "_words": "group a by polars to both disk duckdb for introduction is it join memory or performance spill vs when 2 able advantage an and as at been bys can cant conclusion contents covered does engine fail gave glance has have if in joins means might more needs now of over pandas query results run spilling table than that the tight too tools what which x years you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://codecut.ai/typesafe-jev-vs-rapidfuzz-sentence-transformers/",
+      "title": "TypeSafe Jev vs RapidFuzz vs Sentence Transformers for Duplicate Records",
+      "description": "Table of Contents Introduction Setup Match Names That Look Alike with RapidFuzz Match Meaning with Sentence Transformers Ask Jev Which Product Is the Same Combine…",
+      "date": "2026-11-11",
+      "topics": [
+        "natural-language-processing",
+        "jev"
+      ],
+      "description_html": "<p>Table of Contents</p> <p><a href=\"https://codecut.ai/typesafe-jev-vs-rapidfuzz-sentence-transformers/#introduction\">Introduction</a><br> <a href=\"https://codecut.ai/typesafe-jev-vs-rapidfuzz-sentence-transformers/#setup\">Setup</a><br> <a href=\"https://codecut.ai/typesafe-jev-vs-rapidfuzz-sentence-transformers/#rapidfuzz\">Match Names That Look Alike with RapidFuzz</a><br> <a href=\"https://codecut.ai/typesafe-jev-vs-rapidfuzz-sentence-transformers/#sentence-transformers\">Match Meaning with Sentence Transformers</a><br> <a href=\"https://codecut.ai/typesafe-jev-vs-rapidfuzz-sentence-transformers/#jev\">Ask Jev Which Product Is the Same</a><br> <a href=\"https://codecut.ai/typesafe-jev-vs-rapidfuzz-sentence-transformers/#combine\">Combine Sen…</a></p>",
+      "_words": "and sentence transformers with fuzzy handled introduction jev match matching meaning same smith the which a alike approach article ask catches combine compared contents different embeddings four from i in is it john jon look names of order previous product rapidfuzz regex setup should similarity table text that to tools typo typos use word words you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

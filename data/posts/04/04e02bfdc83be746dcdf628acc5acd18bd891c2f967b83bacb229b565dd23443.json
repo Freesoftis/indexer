@@ -1,0 +1,60 @@
+{
+  "url": "https://incognitocat.me/feed/?type=rss",
+  "posts": [
+    {
+      "link": "https://incognitocat.me/privacy-strategy-separation/",
+      "title": "Privacy Strategy: Separation",
+      "description": "We have recently been reminded of the old proverb: \"Don't put all your eggs in one basket.\" This guidance applies to almost every part of our digital lives, yet most…",
+      "date": "2026-12-18",
+      "topics": [
+        "privacy",
+        "digital-life",
+        "security"
+      ],
+      "description_html": "<p></p> <p>We have recently been reminded of the old proverb: \"Don't put all your eggs in one basket.\" This guidance applies to almost every part of our digital lives, yet most…</p>",
+      "_words": "of are all entity for recently that the their this to you your 100 a almost applies basket been consid convenience digital do dont eggs entirely every exactly example experienced fails financial firsthand group guidance have held if in left lives most old on one or our part people principal proverb put relying reminded resilience resources retirement sake single still tied us vulnerable we when who with yet",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://incognitocat.me/dont-panic-a-calm-consumers-playbook-for-cyber-threats/",
+      "title": "Don’t Panic: A Calm Consumer’s Playbook for Cyber Threats",
+      "description": "Some days can feel exactly like being back at work in corporate IT. Open any news site or scroll through your social media feed, and the cybersecurity headlines…",
+      "date": "2026-12-11",
+      "topics": [
+        "security",
+        "data-breaches",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p></p> <p>Some days can feel exactly like being back at work in corporate IT. Open any news site or scroll through your social media feed, and the cybersecurity headlines arriv…</p>",
+      "_words": "and a another has is the actually agencies any are arrive at back been being beside breached browsers but can company computers corporate cybersecurity day days devices discovered emergency exactly fast feed feel frequent gone government headlines home in it like major media more news offline open or patches phones point pushed received relentless scroll service site smart social some that through to too updates vulnerability we wish work your zero",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://incognitocat.me/in-the-lab-odds-and-ends/",
+      "title": "In the Lab: Odds and Ends",
+      "description": "It's that time of year again. Mother Nature starts throwing out temperatures like lottery numbers (22, 65, 43, and so on). The leaves change into a beautiful array…",
+      "date": "2026-12-03",
+      "topics": [
+        "christmas",
+        "seasons"
+      ],
+      "description_html": "<p></p> <p>It's that time of year again. Mother Nature starts throwing out temperatures like lottery numbers (22, 65, 43, and so on). The leaves change into a beautiful array of…</p>",
+      "_words": "and out the into its of so time up year 22 43 65 a after again another array be beautiful before bringing change colors dealt decorations dont dragging dropping each even fall family figuring fixing food havent heading holidays improving joking leaves lights like lottery mother much nature needing numbers on one our popping start starts stopped temperatures that this throwing to too we were why winter with work yes",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

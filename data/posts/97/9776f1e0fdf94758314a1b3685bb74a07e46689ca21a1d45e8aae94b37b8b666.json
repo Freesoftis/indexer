@@ -1,0 +1,51 @@
+{
+  "url": "https://ramimac.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://ramimac.me/nemesiis-aftermath",
+      "title": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",
+      "description": "Wiz Research used agentless scanning to find…",
+      "date": "2026-12-15",
+      "topics": [
+        "cyberattacks",
+        "security"
+      ],
+      "description_html": "Wiz Research used agentless scanning to find Nemes…",
+      "_words": "000 6 across agentless and attackers cloud commands exact executed exploitation find iis more nemesiis research scanning servers than the to used wiz",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://ramimac.me/2026/12/02/aof/",
+      "title": "Nations Respond to Agentic Offensive Frameworks",
+      "description": "A globe of the national governments that have publicly addressed…",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "A globe of the national governments that have publicly addressed…",
+      "_words": "a addressed agentic agents ai and artex attacks by cairn country cyberstrikeai every frameworks globe governments have its links national of offensive pentagi publicly statements that the to",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://ramimac.me/aof-intent-ids",
+      "title": "Inside Agentic Offensive Frameworks: Intent IDs",
+      "description": "Numbered \"Intent IDs\" from ARTEX and Cairn show up in…",
+      "date": "2026-11-25",
+      "topics": [
+        "security",
+        "logging"
+      ],
+      "description_html": "Numbered \"Intent IDs\" from ARTEX and Cairn show up in vict…",
+      "_words": "and to artex attacker breaks cairn down from how ids in installations intent logs numbered pacing separate show signal the them tool track up use victim where",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

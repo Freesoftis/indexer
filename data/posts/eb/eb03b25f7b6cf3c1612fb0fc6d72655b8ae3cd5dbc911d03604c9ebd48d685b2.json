@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ceos3c.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.ceos3c.com/ai/aws-emulator-claude-code/",
+      "title": "AWS Emulator with Claude Code: Test AWS Locally Without an Account",
+      "description": "AWS Emulator with Claude Code: I ran AWS's…",
+      "date": "2026-12-12",
+      "topics": [
+        "aws",
+        "s3-storage"
+      ],
+      "description_html": "AWS Emulator with Claude Code: I ran AWS's free…",
+      "_words": "a and claude code emulator 501 against aws awss build dynamodb free hit i it let local ran real s3 service with",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.ceos3c.com/ai/modern-web-guidance-claude-code/",
+      "title": "Modern Web Guidance in Claude Code: I Ran legacy-scan on My Astro Blog",
+      "description": "I ran Modern Web Guidance's legacy-scan on my…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": "I ran Modern Web Guidance's legacy-scan on my Astr…",
+      "_words": "and 0 16 310 astro blog claude code findings gave guidances i legacy modern my of on one posts ran read scan skill task the web with without",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.ceos3c.com/security/kali-linux-2026-3-new-tools/",
+      "title": "Kali Linux 2026.3 New Tools Hands-On: RustScan, Katana and Dalfox in One Recon Pipeline",
+      "description": "Kali Linux 2026.3 new tools tested in a Docker…",
+      "date": "2026-12-10",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "Kali Linux 2026.3 new tools tested in a Docker…",
+      "_words": "a in 2026 3 and crawling dalfox docker dvwa finding kali katana lab linux new nmap qsreplace real rustscan tested timings tools vs xss",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

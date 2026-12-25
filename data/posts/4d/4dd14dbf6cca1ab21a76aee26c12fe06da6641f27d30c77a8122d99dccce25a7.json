@@ -1,0 +1,58 @@
+{
+  "url": "https://www.rohandey.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.rohandey.com/writings/proofs-over-tests/",
+      "title": "Proofs Over Tests",
+      "description": "In 2009 a team at NICTA finished proving that the seL4 microkernel does what its specification says. About 10,000 lines of C took roughly 200,000 lines of proof and…",
+      "date": "2026-11-03",
+      "topics": [
+        "formal-verification"
+      ],
+      "description_html": "<p>In 2009 a team at NICTA finished proving that the seL4 microkernel does what its specification says. About 10,000 lines of C took roughly 200,000 lines of proof and y…</p>",
+      "_words": "of the and that 000 a argument for in it lines only years 10 200 2009 about afford against at both but by c can dead does ends fifteen finished formal from growing if is isabelle its killed language microkernel models most nicta now people proof proving roughly same says sel4 share since small specialists specification systems team technology think took verification was what who work works write you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.rohandey.com/writings/ai-too-cheap-to-meter-part-2/",
+      "title": "AI Too Cheap to Meter - (Part 2)",
+      "description": "In Part 1 , we looked at how AI makes intelligence cheap, where scarcity moves and how work and firms get reorganised. Those changes ripple up into the wider…",
+      "date": "2026-10-03",
+      "topics": [
+        "ai-business",
+        "economics"
+      ],
+      "description_html": "<p>In <a href=\"https://rohandey.com/writings/ai-too-cheap-to-meter-part-1\">Part 1</a>, we looked at how AI makes intelligence cheap, where scarcity moves and how work and firms get reorganised. Those changes ripple up into the wider economy.…</p>",
+      "_words": "and abundance prices all at how measurement money part the three what 1 ai an arriving bad between built changes cheap could covers d deflation does economy firms from gains get good in intelligence into is jobs looked macroeconomics makes moves on output owns questions relationships reorganised ripple scarcity shock stable stop tests this those to up vs we where who wider work",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.rohandey.com/writings/ai-too-cheap-to-meter-part-1/",
+      "title": "AI Too Cheap to Meter - (Part 1)",
+      "description": "In 1954, Lewis Strauss , the chairman of the US Atomic Energy Commission predicted that nuclear power would make electricity \"too cheap to meter.\" That never…",
+      "date": "2026-09-01",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": "<p>In 1954, <strong>Lewis Strauss</strong>, the chairman of the US Atomic Energy Commission predicted that nuclear power would make electricity \"too cheap to meter.\" That never happened…</p>",
+      "_words": "a needed of that the and energy product with 1954 ai all as atomic been behind bottleneck breaks but chairman cheap commission contract diagnosis doctor electricity engineers every for foundational happened happening has history human in institution intelligence is it just lawyer lewis make meter never now nuclear power predicted recorded service skilled software something strauss team thinking to too us would",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

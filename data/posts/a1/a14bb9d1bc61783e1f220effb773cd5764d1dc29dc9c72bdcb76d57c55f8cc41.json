@@ -1,0 +1,60 @@
+{
+  "url": "https://www.ubermotive.com/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://www.ubermotive.com/?p=619",
+      "title": "The Bedford Road Car Park is a Revenue Trap",
+      "description": "There’s a newly opened car park on Bedford Rd in Ringwood next to the railway station. It’s one of many new car parks being built near train stations. There’s a…",
+      "date": "2026-11-20",
+      "topics": [
+        "parking",
+        "revenue"
+      ],
+      "description_html": " <p>There’s a newly opened car park on Bedford Rd in Ringwood next to the railway station. It’s one of many new car parks being built near train stations. There’s a diffe…</p>",
+      "_words": "a car the park trap and as bedford funded in its of parks station theres affair at being big build built by constructed contrast difference does federal governments how is it many mooroolbark near nearby new newly next on one opened out part premeditated previous project railway rd revenue ringwood road rorts stations such that thought to train victorias was well were work",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.ubermotive.com/?p=606",
+      "title": "Lilydale Line Trip Time Delta",
+      "description": "Here’s a thing I threw together in an attempt to visualise what’s wrong with the timetable for the Lilydale line. A measure in common use is the time between…",
+      "date": "2026-06-13",
+      "topics": [
+        "railways",
+        "transportation"
+      ],
+      "description_html": " <p>Here’s a thing I threw together in an attempt to visualise what’s wrong with the timetable for the Lilydale line. A measure in common use is the time between services…</p>",
+      "_words": "the is time a in to and lost metric services 30 all an apart are attempt between common day doesnt east easy except faster for grasp here heres hoddle horrible i it its lilydale line measure middle minutes move of on or others paint picture platform richmond so some standing stations stopping than thing threw timetable together trains use visualise whats whether whole with wrong youre",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.ubermotive.com/?p=578",
+      "title": "The Maddening Number of Signposts",
+      "description": "The latest iteration to the signage on Maroondah Highway in Croydon North. Over the Easter long weekend, the traffic conditions have changed yet again at one of…",
+      "date": "2026-04-03",
+      "topics": [
+        "signage"
+      ],
+      "description_html": " The latest iteration to the signage on Maroondah Highway in Croydon North. <p>Over the Easter long weekend, the traffic conditions have changed yet again at one of Croyd…</p>",
+      "_words": "the to and from h im limit on signage speed 40km 80 about again are at be being busiest changed com comically complain conditions croydon croydons dead deserving dropoff during easter giveaway going have highway however in intersections is iteration km know large latest long maroondah north not now of one over overnumerous pickup reduced school they times today traffic unreasonable vicroads weekend when will yet",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

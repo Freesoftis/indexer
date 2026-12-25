@@ -1,0 +1,61 @@
+{
+  "url": "https://jaydlawrence.dev/rss/",
+  "posts": [
+    {
+      "link": "https://jaydlawrence.dev/ai-the-perfect-tool-for-prototyping-greenfield-projects/",
+      "title": "AI: The perfect tool for prototyping greenfield projects",
+      "description": "At my day job as a full-time Staff Software Engineer, we are starting to slowly and carefully integrate AI tools like Claude Code into our workflow. We have to be…",
+      "date": "2026-05-21",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p>At my day job as a full-time Staff Software Engineer, we are starting to slowly and carefully integrate AI tools like Claude Code into our workflow. We have to be res…</p>",
+      "_words": "to and code we ai are at automated be for our patterns tools a as bash because best can carefully check claude consistency day enforce engineer errors existing features full have implement integrate into job keep like maintain mostly my need new not occasion on places quality reserved reviews scripts slowly so software staff starting tests the they time use used wher whole within work workflow writing",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jaydlawrence.dev/joining-forces-with-ai-a-chrome-extension-in-minutes/",
+      "title": "Joining forces with AI: A Chrome extension in minutes",
+      "description": "The story begins with watching videos on Rumble. Rumble locals has live chat on their videos that are live or were previously live. Currently, there is no way to…",
+      "date": "2023-05-16",
+      "topics": [
+        "chatgpt",
+        "livestreams",
+        "web-video"
+      ],
+      "description_html": "<p>The story begins with watching videos on Rumble.</p><p>Rumble locals has live chat on their videos that are live or were previously live. Currently, there is no way to remov…</p>",
+      "_words": "the i live chat to a block on remove rumble that video videos about am and application are begins ch chatgpt css currently developer edit element enter fix go has hearing how however html interface is know locals making max no or page previously remember removing so someone story their there updating user using watch watching way web were when width with",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jaydlawrence.dev/a-nerf-gun-mod-raising-the-next-generation-of-makers/",
+      "title": "A Nerf Gun Mod: Enabling the next generation of Makers",
+      "description": "This week, I took my oldest son to the nearby 3D Printing and Maker meetup. He loved it and was inspired to make something. I encouraged him to think of some ideas…",
+      "date": "2023-04-07",
+      "topics": [
+        "firearms"
+      ],
+      "description_html": "<p>This week, I took my oldest son to the nearby 3D Printing and Maker meetup. He loved it and was inspired to make something. I encouraged him to think of some ideas an…</p>",
+      "_words": "and he to i the with me would came him his that this 3d 6 a alre already also an appreciated attachment attention be darts day design detail determined drawing encouraged fit for gun had help idea ideas inspired into it know let loved make maker meetup my nearby nerf next number of oldest optimum presented printing project so some something son think took up was week well what",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "6": 3,
+        "8": 2,
+        "13": 1
+      }
+    }
+  ]
+}

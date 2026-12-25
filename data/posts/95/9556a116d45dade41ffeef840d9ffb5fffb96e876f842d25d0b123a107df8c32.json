@@ -1,0 +1,57 @@
+{
+  "url": "https://www.fabian.fyi/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.fabian.fyi/2026/12/atsc-time-chapter-2.html",
+      "title": "ATSC Time Chapter 2",
+      "description": "As a previous ATSC time traveler, the next step was to build the ATSC-to-NTP multicast pipeline… After my proof-of-concept in chapter one demonstrated the capture of…",
+      "date": "2026-12-19",
+      "topics": [
+        "protocols",
+        "time-sync"
+      ],
+      "description_html": " <p>As a previous ATSC time traveler, the next step was to build the ATSC-to-NTP multicast pipeline…</p><a></a> <p>After my <a href=\"https://www.fabian.fyi/2026/09/time-for-atsc-time.html\">proof-of-concept in chapter one</a> demonstrated the capture of…</p>",
+      "_words": "the to time a and atsc its of was 5905 after air as below broadcast build capture chapter compliant concept consistently demonstrated dna exact get handle i impress in is isnt it just legacy mental model multicast my network next nostalgia ntp one output over paradigms pipeline previous programming proof protocol raw retro return rfc same serious simultane step stt system table this three traveler unpacked which wire",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.fabian.fyi/2026/09/time-for-atsc-time.html",
+      "title": "Time for ATSC Time",
+      "description": "Capture time from an ATSC broadcast as a step towards having another independent local network clock… …wholly separate from the inexpensive USB-based GPS receiver…",
+      "date": "2026-12-19",
+      "topics": [
+        "time-sync",
+        "gps"
+      ],
+      "description_html": "<p>Capture time from an ATSC broadcast as a step towards having another independent local network clock…</p> <a></a> <p>…wholly separate from the inexpensive <a href=\"https://www.u-blox.com/en/product/neo-7-series\">USB-based GPS receiver</a> cur…</p>",
+      "_words": "a from as atsc based in the an broadcast gps positioning system time to 0 13905 2020 2023 3 alternative another background bps by capture clock currently executive for global group having here independent inexpensive local machine made national network order partially presentation proposal receiver response retro satellite separate step terrestrial towards usb use was wholly",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.fabian.fyi/2025/09/archaic-whimsy.html",
+      "title": "Archaic Whimsy",
+      "description": "The « 10 PRINT » book, published in 2012, inspired me to write my own port of the venerable random maze generator as an homage to bygone Commodore BASIC days.…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>The «<a href=\"https://10print.org/\">10 PRINT</a>» book, published in 2012, inspired me to write my own port of the venerable random maze generator as an homage to bygone Commodore BASIC days.</p><a></a><p>Technicall…</p>",
+      "_words": "in the and this a an my to 10 1980s 2012 8 accompanying as basic been bit book bygone collection commodore compiled computers days emulation evok fashioned faux fun generator good graphic had homage if inspired instead isnt its lines machine magazine maze me modern no nonetheless of old on own physical port post print published random remain retro scan still technically tested type venerable was while write written yet",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://tdurrie.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://tdurrie.wordpress.com/2026/10/06/how-opera-became-a-circus/",
+      "title": "HOW OPERA BECAME A CIRCUS",
+      "description": "Last Saturday, I saw the Met in HD showing of their new production of Mozart’s Cosí fan tutte . This is one marvelous opera, crammed full of some of Mozart’s best…",
+      "date": "2026-10-06",
+      "topics": [
+        "theatre",
+        "live-performances"
+      ],
+      "_words": "of the in opera was a mozarts setting this what with 1950s along and as believe best by circus complex coney cosi crammed da described did director emotions fan full having hd i idea illuminate is island last libretto like lorenzo marvelous mcdermott met new one or perfect phelim point ponte production relationships saturday saw shifting showing so some somehow sw sword that their tutte would",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://tdurrie.wordpress.com/2026/09/21/bread-and-circuses/",
+      "title": "BREAD AND CIRCUSES",
+      "description": "For a few weeks I was puzzled over how it was that suddenly thousands of people were going nuts about soccer, spending hundreds and thousands of dollars to watch…",
+      "date": "2026-09-21",
+      "topics": [
+        "football",
+        "rome"
+      ],
+      "_words": "and of the every i it people that thousands was a about across ancient ardently are arises bread but by came century circuses constant coverage dollars entertainment few first following food for from game going grouchy how hundreds if in juvenal matches media nuts observation out over player poet puzzled rome satirist soccer spending subject suddenly supplied their then this to watch weeks were who with witnessed",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://tdurrie.wordpress.com/2026/07/08/yay-team-and-then-some/",
+      "title": "YAY TEAM! –AND THEN SOME",
+      "description": "There was a time when soccer was a pleasant and enjoyable game player by kids and local grownup teams. Several hundred people would go to the stadium to cheer on…",
+      "date": "2026-07-09",
+      "topics": [
+        "sports",
+        "world-cup",
+        "football"
+      ],
+      "_words": "a of was and in the by for game soccer to 19 1904 as association ball cheer countries de enjoyable europe european federation fifa foot football formed games go group growing grownup home hundred individual inspiring international kids local national nations often olympic on part people player pleasant pride rules sense setting seven several specific stadium standard team teams their there time way when would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "11": 1
+      }
+    }
+  ]
+}

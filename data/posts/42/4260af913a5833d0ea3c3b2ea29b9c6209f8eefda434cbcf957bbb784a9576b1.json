@@ -1,0 +1,52 @@
+{
+  "url": "https://manualdousuario.net/en/feed/",
+  "posts": [
+    {
+      "link": "https://manualdousuario.net/en/ai-agents-muse-dots-duet/",
+      "title": "I don’t know what to ask an AI agent",
+      "description": "The other day, people in Brazil came across a beige little figure sitting on top of the Meta AI icon in WhatsApp. What is that thing? It’s Jolly, the mascot of Muse,…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "meta-ai"
+      ],
+      "description_html": "<p>The other day, people in Brazil came across a beige little figure sitting on top of the Meta AI icon in WhatsApp. What is that thing? It’s Jolly, the mascot of Muse,…</p>",
+      "_words": "the in it of ai brazil is meta muse top a across agent and answer apps artificial at been before beige came can cant chart day december downloaded early figure follow front had i icon intelligence its jolly launched little mascot metas most never new no obvious on other people put ra remove september sitting somewhere spot states that thing to took united up what whatsapp where you",
+      "_counts": {
+        "0": 10,
+        "1": 7,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://manualdousuario.net/en/annas-archive-end/",
+      "title": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. T",
+      "description": "Anna’s Archive The statement appears on the Anna’s Archive sites/mirrors. Until now, it was the…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p><strong>Anna’s Archive</strong></p> <p>The statement appears on the Anna’s Archive sites/mirrors. Until now, it was the larges…</p>",
+      "_words": "the annas archive books on a ai and appears as business day destroying feed for guess happens humanity i it keep labs language largest meanwhile mirrors models nothing now of open papers planet repository sad scientific sites statement their to until usual was",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://manualdousuario.net/en/cloud-lab/",
+      "title": "Cloud lab",
+      "description": "Volumetric clouds in WebGL 2, right in your browser. There are plenty…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>Volumetric clouds in WebGL 2, right in your browser. There are plenty…</p>",
+      "_words": "in the clouds your 2 a and are around browser controls few fly get head is let of open parameters plenty plus presets project right scene source that there to volumetric webgl you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

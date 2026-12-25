@@ -1,0 +1,41 @@
+{
+  "url": "https://vildravn.eu/index.xml",
+  "posts": [
+    {
+      "link": "https://vildravn.eu/posts/wow-forever-news-api/",
+      "title": "Finding \"hidden\" Blizzard news feeds",
+      "description": "I wanted to have a news feed of just World of Warcraft:…",
+      "date": "2026-10-11",
+      "_words": "to i it news of a be blizzard difficult discord feed forever had have in just makes more my ought out server so than turns use wanted warcraft wireshark world",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://vildravn.eu/posts/the-winds-of-change/",
+      "title": "The Winds of Change",
+      "description": "Life circumstances and stress have kept me from paying much mind to my…",
+      "date": "2026-07-12",
+      "_words": "and but have its new a at away been chipping circumstances completely custom few for from go i kept lets life look me mind mine much my not over past paying perfect site stress the to weeks whats",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://vildravn.eu/posts/november-musings/",
+      "title": "November Musings",
+      "description": "It’s the end of November, and the first snow of the season reminds me another…",
+      "date": "2025-11-29",
+      "topics": [],
+      "_words": "of the a end is its almost and another anything at barely collection different first havent here i in lets me november organized post reminds season since snow something this thoughts try while written year",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

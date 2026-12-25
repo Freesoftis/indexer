@@ -1,0 +1,56 @@
+{
+  "url": "https://www.lazutkin.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.lazutkin.com/blog/2026-12-15-sub-objects-and-views",
+      "title": "Sub-objects and views",
+      "description": "Sub-objects and views build on fluent interfaces and immutable objects. They restrict an API to a subset of sane…",
+      "date": "2026-12-15",
+      "topics": [
+        "apis",
+        "object-oriented"
+      ],
+      "description_html": "<p>Sub-objects and views build on fluent interfaces and immutable objects. They restrict an API to a subset of sane m…</p>",
+      "_words": "and apis methods objects properties a an api build chatty designs developer especially every fall fluent for groups i ides immutable in interfaces into know logical many of on restrict sane should sub subset suggestions suits techniques that these they think to types views which who with",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.lazutkin.com/blog/2026-12-08-spotting-a-good-one",
+      "title": "Spotting a good one",
+      "description": "The last post in this series left open source looking mostly rough and mostly abandoned, with a…",
+      "date": "2026-12-08",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": "<p><a href=\"https://www.lazutkin.com/blog/2026-11-10-open-source-honestly\">The last post in this series</a> left open source looking mostly rough and mostly abandoned, with a fe…</p>",
+      "_words": "the i a good in mostly abandoned and before burden depend do enough fair few follow havent here how is its last left looking maintenance met mix of on one ones open or post practical projects rough series so something source tell this up whether with yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.lazutkin.com/blog/2026-12-01-fluent-and-immutable",
+      "title": "Fluent design and immutable objects",
+      "description": "A fluent interface lets us chain calls on an object, and it costs almost nothing to provide. Immutable objects fix the biggest of its deficiencies…",
+      "date": "2026-12-01",
+      "topics": [
+        "object-oriented"
+      ],
+      "description_html": "<p>A fluent interface lets us chain calls on an object, and it costs almost nothing to provide. Immutable objects fix the biggest of its deficiencies a…</p>",
+      "_words": "and a apis developer in on us with almost an at biggest build calls chain chatty cost costs deficiencies designs especially every experience fix fluent for functionality groups i immutable interface intermediate it its know let lets logical many memory methods natural nothing object objects of package properties provide save should states techniques the them these they think to together who",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

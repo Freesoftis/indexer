@@ -1,0 +1,60 @@
+{
+  "url": "https://surfingcomplexity.blog/feed/",
+  "posts": [
+    {
+      "link": "https://surfingcomplexity.blog/2026/12/14/on-the-foolishness-of-on-the-foolishness-of-natural-language-programming/",
+      "title": "On the foolishness of ‘On the foolishness of ‘natural language programming”‘",
+      "description": "It’s only very recently in the history of programming, really only within the last couple of years, that we are able to effectively generate useful code by providing…",
+      "date": "2026-12-15",
+      "topics": [
+        "programming-languages",
+        "programming"
+      ],
+      "description_html": " <p>It’s only very recently in the history of programming, really only within the last couple of years, that we are able to effectively generate useful code by providing…</p>",
+      "_words": "the as of to code in language natural only programming really 1960s a able actually american an and are at back been but by compute couple decades does dream effectively engineering far feel for generate get have history industry input interface is it its last late least like llm magic mid old out prompt providing quite recently software that those us useful using very we who within working years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/",
+      "title": "Buildkite incident – Nov 11, 2026",
+      "description": "Today’s incident writeup comes to us from Buildkite , which is a continuous-integration-as-a-service company. If you work in tech, you’ve dealt with these systems…",
+      "date": "2026-12-14",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>Today’s <a href=\"https://www.buildkitestatus.com/incidents/vm95hj4pycv7\">incident writeup</a> comes to us from <a href=\"https://buildkite.com/home/\">Buildkite</a>, which is a continuous-integration-as-a-service company. If you work in tech, you’ve dealt with these systems befo…</p>",
+      "_words": "a the to and as code git is job of or server that up you actions automatically batch before build buildkite by changes comes commits common company continuous dealt does drive essentially from github if in incident integration its jenkins jobs llms most new push pushing runs schedules service sort system systems tech then these thing todays trigger us volume way which with work writeup your youve",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://surfingcomplexity.blog/2026/11/18/incidents-in-the-news/",
+      "title": "Incidents in the news",
+      "description": "This was a big week for IT incidents making it into the news. I wanted to take a moment and capture links on what’s been reported on each of these so far. Microsoft…",
+      "date": "2026-11-19",
+      "topics": [
+        "incidents",
+        "microsoft-365"
+      ],
+      "description_html": " <p>This was a big week for IT incidents making it into the news. I wanted to take a moment and capture links on what’s been reported on each of these so far. </p> <ol> <li>Microsoft 3…</li></ol>",
+      "_words": "nov 13 17 fri tue 16 a incidents it mon of on the these to 12 365 according agency and anthropic apple attacks been big capture chase cybersecurity each faa far for ground i into involved is jpmorgan links making marriott microsoft moment national news none note reported reporting security services so stop take that there this thu united wanted was week whats while workday",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

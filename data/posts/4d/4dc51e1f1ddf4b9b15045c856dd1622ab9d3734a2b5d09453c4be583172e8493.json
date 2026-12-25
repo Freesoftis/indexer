@@ -1,0 +1,59 @@
+{
+  "url": "https://jakespurlock.com/feed/",
+  "posts": [
+    {
+      "link": "https://jakespurlock.com/2026/12/apple-should-fix-the-iphone-duos-blank-page-problem/",
+      "title": "Apple Should Fix the iPhone Duo’s Blank Page Problem",
+      "description": "The best part of the iPhone Duo is opening it. You unfold it, the 7.6-inch inner screen lights up, and for a second it feels like you’re holding a tiny iPad. Then…",
+      "date": "2026-12-16",
+      "topics": [
+        "apps",
+        "iphone"
+      ],
+      "description_html": " <p>The best part of the iPhone Duo is opening it. You unfold it, the 7.6-inch inner screen lights up, and for a second it feels like you’re holding a tiny iPad. Then you…</p>",
+      "_words": "the a and it three you an app apps conversation is select 6 7 are article best big button content corner day duo every feels for greets here holding i inch inner into ipad iphone left lights like little messages mine my no nothing of on open opened opening own part rectangles rss screen second selected sidebar slack then tiny today top tucked unfold up use white with youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jakespurlock.com/2026/10/anf-validator/",
+      "title": "ANF Validator: Catch Apple News Format Errors Before Apple Does",
+      "description": "I built a small VS Code extension that checks Apple News Format article.json files while you work on them. It’s called ANF Validator, and it’s free on the Visual…",
+      "date": "2026-10-01",
+      "topics": [],
+      "description_html": " <p>I built a small VS Code extension that checks Apple News Format <code>article.json</code> files while you work on them. It’s called ANF Validator, and it’s free on the <a href=\"https://marketplace.visualstudio.com/items?itemName=whyisjake.anf-validator\">Visual Stud…</a></p>",
+      "_words": "on and seth a apple i its news rubenstein the this to 1 2026 afternoon ai an anf app applenews are article built called cant checks code come crash desktop doesnt engineer extension files fixed format free gate get github going golden heres hey in it json junior like mac marketplace morning october preview sethrubenstein small so studio that them update validator visual vs when while with work yall you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jakespurlock.com/2026/07/walkup-dj-1-5-spotify-lock-screen-controls/",
+      "title": "WalkUp DJ 1.5: Spotify and Lock Screen Controls",
+      "description": "WalkUp DJ 1.5 is out. Two things in this release, and they both come from the same place: watching how the app actually gets used in a dugout, which is almost never…",
+      "date": "2026-07-22",
+      "topics": [
+        "djing",
+        "spotify",
+        "music"
+      ],
+      "description_html": " <p><strong>WalkUp DJ 1.5 is out.</strong> Two things in this release, and they both come from the same place: watching how the app actually gets used in a dugout, which is almost never t…</p>",
+      "_words": "the is a and i in 1 app dj from music they walkup your 0 5 actually almost assumed at baseball both build come desk dugout every for gets give got here heres hit how if it lineup lock my never new out pictured place plate play player release roster run runs same screen softball song standing step t teams thing things this to two up used version walk watching way when which whoever wrong youre",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://halcy.de/blog/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Mastodon.py is 10 years old!",
+      "description": "Mastodon.py is a Python library that I maintain that aims to implement the full breadth of the API for the Mastodon microblogging platform . It is now 10 years old -…",
+      "date": "2026-11-24",
+      "topics": [
+        "mastodon"
+      ],
+      "description_html": "<p><a href=\"https://github.com/halcy/Mastodon.py\">Mastodon.py</a> is a Python library that I maintain that aims to implement the full breadth of the <a href=\"https://docs.joinmastodon.org/api/\">API for the Mastodon microblogging platform</a>. It is now 10 years old - t…</p>",
+      "_words": "mastodon the a for of py 23 anniversary i is that to 0100 10 2016 29 30 3000 aims also an anything api are at be breadth but ca commit dependents doing facts few first forks full github has have homeassistant implement in it library long maintain maybe microblogging more most not nov now old on only other places platform python release so some thats this those time was wed which years you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Thirty one frogs",
+      "description": "I’ve been wanting to do visual art and especially 3D a bit more again (beyond demoscene stuff ), and October is traditionally a month to do that kind of thing. I…",
+      "date": "2026-11-04",
+      "topics": [],
+      "description_html": " <p>I’ve been wanting to do visual art and especially 3D a bit more again (beyond <a href=\"https://demozoo.org/sceners/3845/\">demoscene stuff</a>), and October is traditionally a month to do that kind of thing. I wasn’…</p>",
+      "_words": "a to and do just go i it kind mastodon of that with 1 3d actua aeva again art at been beyond bit but by call came conveniently day demoscene did dream especially every find gamedev glocktober gun in inktober is ive joke kinktober list me model month more mutuals october offhand on place post prompt someones start straight stuff sure the theme then thing traditionally up view visual wanting wasnt well what",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Mastodon.py in the browser!",
+      "description": "Today, I learned that PyScript exists. PyScript is, at its core, some rigging to make Pyodide , a WebAssembly port of the CPython Python interpreter, real easy to…",
+      "date": "2026-11-03",
+      "topics": [
+        "python",
+        "shell-scripting",
+        "web-development"
+      ],
+      "description_html": "<p>Today, I learned that <a href=\"https://pyscript.net/\">PyScript</a> exists. PyScript is, at its core, some rigging to make <a href=\"https://pyodide.org/en/stable/\">Pyodide</a>, a WebAssembly port of the CPython Python interpreter, real easy to use…</p>",
+      "_words": "the a is of and can i pyscript python script that to as at client code core cpython depending dom easy exists for have horrifying immediate in include inside interact interpreter it its just kind learned make me now obviously one or port proper put py pyodide question real rigging rules run scripting side some tag thing think this today tool type use valid was web webassembly website with works you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://jaredharley.com/rss/",
+  "posts": [
+    {
+      "link": "https://jaredharley.com/titan-ii-missile-silo-control-room/",
+      "title": "Titan II Missile Silo Control Room",
+      "description": "I came across Beth Mathews' post, \"Why So Many Control Rooms Were Seafoam Green\" , and the post image of the post immediately made me think of some pictures I took…",
+      "date": "2026-04-07",
+      "topics": [
+        "colors"
+      ],
+      "description_html": "<p>I came across Beth Mathews' post, <a href=\"https://bethmathews.substack.com/p/why-so-many-control-rooms-were-seafoam?ref=jaredharley.com\">\"Why So Many Control Rooms Were Seafoam Green\"</a>, and the post image of the post immediately made me think of some pictures I took bac…</p>",
+      "_words": "post and beth color green mathews seafoam the control fire i industrial many of red rooms so theory were why about across all back be behind beths birren buttons calls came coding design emergency faber february flammable image immediately in liquids made me on out pictures protection s should some stop talks think took work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "8": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://jaredharley.com/simulating-a-glowing-fireplace/",
+      "title": "Simulating a glowing fireplace",
+      "description": "David Capper wrote a simply fantastic blog post detailing how he took a long string of WS2812B LEDs and an RP2040 and turned it into a glowing fireplace simulation.…",
+      "date": "2026-04-06",
+      "topics": [
+        "leds"
+      ],
+      "description_html": "<p>David Capper <a href=\"https://davidcapper.dev/posts/fire-string?ref=jaredharley.com\">wrote a simply fantastic blog post</a> detailing how he took a long string of WS2812B LEDs and an RP2040 and turned it into a glowing fireplace simulation. T…</p>",
+      "_words": "a an and rp2040 the fireplace glowing his how i post work able around be bits black blog body building by capper custom david detailing details duplicate ember fantastic fire has have he id if interactive into is it led leds long of on pi pico powered project radiation raspberry showing sim simply simulating simulation simulations sitting some string to took turned unused w which with wonder wrote ws2812b",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jaredharley.com/narcissus/",
+      "title": "Narcissus",
+      "description": "A stark black and white photo of a yellow daffodil My…",
+      "date": "2026-03-20",
+      "topics": [
+        "flowers"
+      ],
+      "description_html": "A stark black and white photo of a yellow daffodil<p>My daffodils…</p>",
+      "_words": "a and the be behind black bloomed daffodil daffodils far from genus getting have here hurry in is ive learned my narcissus of photo spring stark tulips white wont yellow",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

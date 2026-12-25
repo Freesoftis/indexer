@@ -1,0 +1,52 @@
+{
+  "url": "https://nationalpost.com/feed/",
+  "posts": [
+    {
+      "link": "https://nationalpost.com/news/canada/jewish-groups-decry-ottawas-refusal-to-extradite-professor-found-guilty-of-synagogue-bombing/",
+      "title": "Jewish groups decry Ottawa’s refusal to extradite professor found guilty of synagogue bombing",
+      "description": "In November 2008, the RCMP arrested Diab…",
+      "date": "2026-12-19",
+      "topics": [
+        "arrests"
+      ],
+      "description_html": "In November 2008, the RCMP arrested Diab f…",
+      "_words": "and in 2008 a arrested diab extradited following france from he november prison rcmp request spent the three was years",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://nationalpost.com/news/canada/three-experts-on-cybersecurity-say-the-key-is-to-prepare-not-panic/",
+      "title": "Three experts on cybersecurity say the key is to prepare, not panic",
+      "description": "'We have to interpret this ... not as a…",
+      "date": "2026-12-19",
+      "topics": [
+        "security"
+      ],
+      "description_html": "'We have to interpret this ... not as a sign…",
+      "_words": "to the a all as bank buy cash costco go have interpret not or paper rush signal this toilet we withdraw",
+      "_counts": {
+        "0": 7,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://nationalpost.com/longreads/winter-canadians/",
+      "title": "Bracing for winter: How enduring the season binds Canadians together",
+      "description": "The Canadian winter can be a season of…",
+      "date": "2026-12-19",
+      "topics": [
+        "winter"
+      ],
+      "description_html": "The Canadian winter can be a season of rec…",
+      "_words": "a of be but can canadian for immigrants indoors its new or passage recreation retreat rite season the time to winter",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

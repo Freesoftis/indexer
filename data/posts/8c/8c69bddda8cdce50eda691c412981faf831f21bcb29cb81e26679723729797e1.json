@@ -1,0 +1,38 @@
+{
+  "url": "https://www.traudt.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.traudt.dev/blog/youngfinanceadvice/",
+      "title": "My Financial Advice to My Younger Self",
+      "description": "What I would have done…",
+      "date": null,
+      "_words": "i 18 19 am currently done financially have turned what when would",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.traudt.dev/blog/siteperformance/",
+      "title": "My Site's Performance",
+      "description": "My reasons for the…",
+      "date": null,
+      "_words": "for the and better changes hosting my performance reasons tabi theme to",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.traudt.dev/blog/speedwaymotors/",
+      "title": "My Speedway Motors Summer Internship Experience",
+      "description": "My experience with my…",
+      "date": null,
+      "_words": "my 2024 at experience internship motors over speedway summer with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

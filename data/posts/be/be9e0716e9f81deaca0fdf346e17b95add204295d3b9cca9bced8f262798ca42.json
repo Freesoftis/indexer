@@ -1,0 +1,53 @@
+{
+  "url": "https://nathansnelgrove.com/feeds/feed.atom",
+  "posts": [
+    {
+      "link": "https://nathansnelgrove.com/2026/12/dave-smyths-design-process-interviews",
+      "title": "Dave Smyth’s design process interviews",
+      "description": "Designer Dave Smyth has spent 2026 interviewing designers about their process and how it’s changed over the years. Interviewees include Manuel Moreale…",
+      "date": "2026-12-18",
+      "topics": [
+        "interviews",
+        "designers"
+      ],
+      "description_html": " <p>Designer Dave Smyth has spent 2026 <a href=\"https://davesmyth.com/interviews\">interviewing designers</a> about their process and how it’s changed over the years. Interviewees include Manuel Moreale…</p>",
+      "_words": "and to dave i is love read the this 2026 about among burr cant changed chimero com davesmyth designer designers email emma frank from get goal hamid has how if in include interviewed interviewees interviewing interviews its like link manuel more moreale my naz open others over places process reply secret series several smyth someday spent suggestions their vain via wait with would years",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://nathansnelgrove.com/2026/12/the-web-is-losing-its-personality",
+      "title": "The web is losing its personality",
+      "description": "Ahmad Shadeed writes about a problem as old as WordPress themes: the web is losing its personality . This…",
+      "date": "2026-12-18",
+      "topics": [
+        "the-web",
+        "website-redesign"
+      ],
+      "description_html": " <p>Ahmad Shadeed writes about a problem as old as WordPress themes: <a href=\"https://ishadeed.com/article/web-personality/\">the web is losing its personality</a>.</p> <p>This is…</p>",
+      "_words": "a ahmad and as design is about also because bland boring breaks com down email favourite he how interesting into ishadeed it its link losing my nerdery novel of old personality problem reply shadeed something sort take the themes this though turn via web website wordpress would writes",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://nathansnelgrove.com/2026/12/7-css-features-for-writing-concise-code",
+      "title": "7 CSS features for writing concise code",
+      "description": "As always, CSS Tricks has the…",
+      "date": "2026-12-18",
+      "topics": [
+        "css"
+      ],
+      "description_html": " <p>As always, <a href=\"https://css-tricks.com/7-css-features-for-concise-code/\">CSS Tricks has the goods</a>…</p>",
+      "_words": "css tricks a always are as com email goods has link lot me new of reply the these to via",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

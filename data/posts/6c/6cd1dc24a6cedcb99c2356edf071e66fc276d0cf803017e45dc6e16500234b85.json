@@ -1,0 +1,60 @@
+{
+  "url": "https://nadreck.me/feed/",
+  "posts": [
+    {
+      "link": "https://nadreck.me/2026/12/hello-internet-friends/",
+      "title": "Hello, internet friends",
+      "description": "It’s been getting a fair bit of discourse, so you may have already seen it, but today’s xkcd ( https://xkcd.com/3338/ ) is really something. For younger generations,…",
+      "date": "2026-12-16",
+      "topics": [
+        "internet",
+        "digital-life"
+      ],
+      "description_html": " <p>It’s been getting a fair bit of discourse, so you may have already seen it, but <a href=\"https://xkcd.com/3338/\">today’s xkcd</a> (<a href=\"https://xkcd.com/3338/\">https://xkcd.com/3338/</a>) is really something. For younger generations, th…</p>",
+      "_words": "of a and but the early for have it its may those xkcd you 3338 again already been bit com days definitely desperately dialup discourse eternally exactly experience fair find generations getting gut had https i im in internet is kids lost not one online punch really remember reminder seen so something sort starting sure surprises that they to todays us want was weve what who younger zero",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://nadreck.me/2026/12/ai-crawlers-are-stupid/",
+      "title": "AI Crawlers are Stupid",
+      "description": "This is a bit of a niche rant, but bear with me. I’ve been taking a look at site traffic recently – more specifically, consumed bandwidth rather than user visits.…",
+      "date": "2026-12-15",
+      "topics": [
+        "web-crawlers",
+        "ai-hype"
+      ],
+      "description_html": " <p>This is a bit of a niche rant, but bear with me. I’ve been taking a look at site traffic recently – more specifically, consumed bandwidth rather than user visits. Wha…</p>",
+      "_words": "of a is that are been crawlers like me more than these traffic ai all at bandwidth basic bear bit bright but by cancer consumed driving getting gist hammered home its ive look lot magnitude naive newer niche not now orders part previously proliferating rant rather really recently right site sites specifically stupid taking talking the this to user very visits were what while with yes",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://nadreck.me/2026/12/longevity-of-links/",
+      "title": "Longevity (of links)",
+      "description": "Old Blogspot links outlived the ones on personal domains by Peng, found via Bluesky. Some really interesting data – it’s looking at links from one source (Hacker…",
+      "date": "2026-12-15",
+      "topics": [
+        "links",
+        "blogging"
+      ],
+      "description_html": " <p><a href=\"https://blog.peng.ly/blogspot-outlives-your-own-domain/\">Old Blogspot links outlived the ones on personal domains</a> by Peng, found via Bluesky. Some really interesting data – it’s looking at links from one source (Hacker News…</p>",
+      "_words": "links a at the actually blogspot it its of pretty so think about and anecdotally are be bluesky but by com data domains few found from good hacker honestly how i if impressive interesting is least litmus little looking many may means news old on one ones organize outlived overall p peng personal ratio really skewed some source still structure surviving that they things thoughts via wordpress working you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

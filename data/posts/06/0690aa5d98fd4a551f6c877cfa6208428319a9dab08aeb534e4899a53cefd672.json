@@ -1,0 +1,59 @@
+{
+  "url": "https://www.davidketcheson.info/posts.xml",
+  "posts": [
+    {
+      "link": "https://www.davidketcheson.info/2026/11/30/nodepy_1.2.0.html",
+      "title": "NodePy Release version 1.2.0",
+      "description": "I’ve just released a new version of my package NodePy, which is devoted to analysis of numerical ODE solvers. It’s a substantial update: it modernizes the test…",
+      "date": "2026-11-29",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <p>I’ve just released a new version of my package NodePy, which is devoted to analysis of numerical ODE solvers. It’s a substantial update: it modernizes the test framew…</p>",
+      "_words": "of the a conditions fixes it modules order to were 000 73 about also analysis and are as auto automatically be bug code devoted docs framework generated generation handled how important includes incomplete is its ive just lines missing modernizes my new nodepy number numerical ode out overhauls package previously python released solvers some stored substantial test they those totaling turned two update version which",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.davidketcheson.info/2020/03/22/SIR_interactive.html",
+      "title": "Modeling Coronavirus part V – try the model yourself",
+      "description": "As a follow up to this series of posts, here is a version of the SIR model that you can experiment with directly on this page, without needing to know any computer…",
+      "date": "2020-03-21",
+      "topics": [
+        "pandemics"
+      ],
+      "description_html": " <p>As a follow up to this series of posts, here is a version of the SIR model that you can experiment with directly on this page, without needing to know any computer pr…</p>",
+      "_words": "the of and is this you 0 a here model on posts series that to with 01 1 25 already any are arrived as at beginning beta browser can computer directly experiment follow fractions havent i if in inputs know move needing page population programming range read recommend recomputed sir sliders so solution start step topic up value version viewof without your",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.davidketcheson.info/2020/03/20/SIR_exponential.html",
+      "title": "Modeling Coronavirus part IV – understanding exponential growth",
+      "description": "This is my fourth post on modeling the Coronavirus epidemic. I recommend starting with the first post and reading them in order. So far, we’ve learned about the SIR…",
+      "date": "2020-03-19",
+      "topics": [
+        "infectious-diseases",
+        "pandemics",
+        "differential-equations"
+      ],
+      "description_html": " <p>This is my fourth post on modeling the Coronavirus epidemic. I recommend starting with <a href=\"https://www.davidketcheson.info/2020/03/17/SIR_model.html\">the first post</a> and reading them in order.</p> <p>So far, we’ve <a href=\"https://www.davidketcheson.info/2020/03/17/SIR_model.html\">learned about the SIR m…</a></p>",
+      "_words": "the in post to and epidemic model some this with about additional at available been combined coronavirus countries data detour effective end exponential far first fourth further get going growth have help how i ideas into is judge learned mathematical mitigation modeling my now of on order predict reading recommend secon sir so starting strategies that them try understanding us used well were weve will",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

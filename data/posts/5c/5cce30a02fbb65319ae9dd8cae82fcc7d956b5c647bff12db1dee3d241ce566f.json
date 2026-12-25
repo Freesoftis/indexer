@@ -1,0 +1,64 @@
+{
+  "url": "http://feeds.feedburner.com/TheProgrammersParadox",
+  "posts": [
+    {
+      "link": "http://theprogrammersparadox.blogspot.com/2026/12/the-politics-of-software-development.html",
+      "title": "The Politics of Software Development",
+      "description": "Big ‘enterprise’ software projects frequently run into trouble. They’ve been encountering the same problems over and over again since the 60s, nothing we seem to do…",
+      "date": "2026-12-17",
+      "topics": [
+        "software-engineering",
+        "software",
+        "software-industry"
+      ],
+      "description_html": "Big ‘enterprise’ software projects frequently run into trouble. They’ve been encountering the same problems over and over again since the 60s, nothing we seem to do a…",
+      "_words": "to of software the a and into is lot over set together 60s again all as been big build changes coherent come complicated decide developers development do encountering enterprise equipment expensive frequently fundamentals glue it large nothing one people piece problem problems projects run same seem since starts takes th that them theyve time trouble underlying up we what with work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://theprogrammersparadox.blogspot.com/2026/12/clarity.html",
+      "title": "Clarity",
+      "description": "A big part of readability is for code to express its intent as clearly as possible. There is a lot to unpack in that sentence. At some lower level, code is just a…",
+      "date": "2026-12-10",
+      "topics": [
+        "programming",
+        "code"
+      ],
+      "description_html": "A big part of readability is for code to express its intent as clearly as possible.<br><br>There is a lot to unpack in that sentence.<br><br>At some lower level, code is just a crazy…",
+      "_words": "of a is code that there to as assembled at by just layers lot and are basic big billions built clearly computer course crazy decades express fo follow for in instructions intent its large least level lines lower machinery many medium millions on over part people possible precisely probably readability sentence set sized some support system things tools top unpack various will",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://theprogrammersparadox.blogspot.com/2026/12/memoization.html",
+      "title": "Memoization",
+      "description": "Computers can patiently grind through lots of tiny little calculations. They can remember a massive number of things. In the information age, they have access to an…",
+      "date": "2026-12-03",
+      "topics": [
+        "computing"
+      ],
+      "description_html": "Computers can patiently grind through lots of tiny little calculations. They can remember a massive number of things. In the information age, they have access to an u…",
+      "_words": "of they to as a and can have spread the access act age all allows amount an are became between both calculations communication complete computers conduits data for grind groups how in information instruct interconnected knowledge little lots machines massive more number on or other out over patiently people physical printers remember robots smaller store such tasks them things this through tiny unbelievable world",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

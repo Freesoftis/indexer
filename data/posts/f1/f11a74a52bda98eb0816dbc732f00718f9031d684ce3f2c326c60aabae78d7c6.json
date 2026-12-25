@@ -1,0 +1,36 @@
+{
+  "url": "https://tomasztunguz.com/index.xml",
+  "posts": [
+    {
+      "link": "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
+      "title": "A Violent Rotation Beneath the Surface",
+      "description": "Half of public software companies gained no value in 2026,…",
+      "date": "2026-12-18",
+      "topics": [
+        "software"
+      ],
+      "description_html": "Half of public software companies gained no value in 2026,…",
+      "_words": "software 2026 a application but companies flat from gained half hides hyperscalers in into median no of public rotation security semiconductors that value violent",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
+      "title": "From Chat to Agents to Exploration",
+      "description": "AI usage evolves through three stages : single-turn chat, parallelized agents, &…",
+      "date": "2026-12-17",
+      "topics": [
+        "chatbots",
+        "swarms"
+      ],
+      "description_html": "AI usage evolves through three stages : single-turn chat, parallelized agents, &amp; exp…",
+      "_words": "a add agents ai as blockers board can chat coordinator dependencies escalate evolves exploratory human it learns pairs parallelized shared single so stage stages swarm swarms task tasks the third three through to track turn usage with",
+      "_counts": {
+        "0": 4,
+        "1": 1
+      }
+    }
+  ]
+}

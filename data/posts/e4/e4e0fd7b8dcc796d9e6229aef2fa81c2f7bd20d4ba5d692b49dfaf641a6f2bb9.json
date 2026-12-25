@@ -1,0 +1,61 @@
+{
+  "url": "https://sports.yahoo.com/rss/",
+  "posts": [
+    {
+      "link": "https://sports.yahoo.com/mens-college-basketball/articles/josh-hubbard-leads-mississippi-state-235100121.html",
+      "title": "Josh Hubbard Leads Mississippi State To Victory in Thrilling Finish",
+      "description": "Photo by: Petre Thomas Mississippi State basketball earned an impressive nonconference victory on Saturday, defeating VCU 90-86 in a competitive matchup at the Von…",
+      "date": "2026-12-19",
+      "topics": [
+        "college-sports",
+        "sports"
+      ],
+      "description_html": "Photo by: Petre Thomas<p>Mississippi State basketball earned an impressive nonconference victory on Saturday, defeating VCU 90-86 in a competitive matchup at the Von Bra…</p>",
+      "_words": "the a and in mississippi on state to vcu victory 4 86 9 90 alabama an at basketball behind braun break build bulldogs by center competitive consecutive defeating delivered earned entered escaped from game had heading holiday hubbard huntsville impressive improved into it its josh looking matchup mattered momentum most nonconference performance petre photo s saturday season second spectacular they thomas von when which with won",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sports.yahoo.com/nfl/live/bears-bills-score-live-updates-week-15-highlights-stats-235000233.html",
+      "title": "Bears vs. Bills live updates, inactives, where to watch: Josh Allen, Caleb Williams face off in battle of star QBs in Week 15",
+      "description": "The main attraction. Could we be seeing a preview of Super Bowl LXI in this bout between the AFC's No. 1 and NFC's No. 2 teams? Both the Chicago Bears and Buffalo…",
+      "date": "2026-12-19",
+      "topics": [
+        "american-football",
+        "nfl"
+      ],
+      "description_html": "<p>The main attraction. Could we be seeing a preview of Super Bowl LXI in this bout between the AFC's No. 1 and NFC's No. 2 teams? Both the Chicago Bears and Buffalo Bil…</p>",
+      "_words": "the and 2 at to 1 has head in no of williams with 11 20 528 7 a ability afcs allen are arms attraction be bears best between bills both bout bowl buffalo caleb chicago could duel et for here highmark is josh legs lxi m main meet move new nfcs nfl offer orchard p park preview quarterback saturday seeing sit stadium sticks story strong super teams their this thrown two we will yards york",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://sports.yahoo.com/nfl/articles/josh-jobe-seahawks-vs-eagles-234645170.html",
+      "title": "Josh Jobe OUT for Seahawks vs. Eagles with knee injury",
+      "description": "Seattle Seahawks cornerback Josh Jobe walked into the Seahawks locker room near the end of the first half of Saturday's Week 15 matchup against the Philadelphia…",
+      "date": "2026-12-19",
+      "topics": [
+        "american-football",
+        "sports-injuries",
+        "sports-drafts"
+      ],
+      "description_html": "<p><a href=\"https://sportsdata.usatoday.com/football/nfl/teams/seattle-seahawks/361\">Seattle Seahawks</a> cornerback <a href=\"https://www.seahawks.com/team/players-roster/josh-jobe/\">Josh Jobe</a> walked into the Seahawks locker room near the end of the first half of Saturday's Week 15 matchup against the <a href=\"https://sportsdata.usatoday.com/football/nfl/teams/philadelphia-eagles/354\">Philadelphia Eagle…</a></p>",
+      "_words": "the seahawks bell of at cornerback end field gregg into jobe locker on room walked 11 15 19 2026 3 against co covering dansby december eagles financial first game gbellseattle half has https josh kjr lincoln m matchup michael near news noticed now out p philadelphia pst rookie s saturdays seattle site t toward tweeted vvlwmoegab week whos",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

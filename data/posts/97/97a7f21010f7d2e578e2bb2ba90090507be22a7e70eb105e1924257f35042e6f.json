@@ -1,0 +1,52 @@
+{
+  "url": "https://gamov.io/index.xml",
+  "posts": [
+    {
+      "link": "https://gamov.io/projects/talk-dirty-to-me/",
+      "title": "Talk Dirty to Me for English and Russian Dictation",
+      "description": "Dictate in English and Russian, even in…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "Dictate in English and Russian, even in the…",
+      "_words": "the and in your at audio cursor dictate english even locally mac puts russian same sentence text transcribes",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://gamov.io/projects/delta-shift/",
+      "title": "Monitor Mac Builds and Coding Agents with Delta Shift",
+      "description": "Leave a build running overnight on your Mac.…",
+      "date": "2026-12-17",
+      "topics": [
+        "mac",
+        "telegram"
+      ],
+      "description_html": "Leave a build running overnight on your Mac.…",
+      "_words": "a on agent build can coding delta disk if input leave low mac needs or overnight ping running runs shift space telegram you your",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://gamov.io/projects/vibekey-driver/",
+      "title": "VibeKey Driver for macOS",
+      "description": "Use the Ulanzi VibeKey with Claude Code and…",
+      "date": "2026-12-17",
+      "topics": [
+        "vibe-coding",
+        "mac"
+      ],
+      "description_html": "Use the Ulanzi VibeKey with Claude Code and…",
+      "_words": "the to agent and been claude code codex dial in jump longest mac on press rex thats ulanzi use vibekey waiting with your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

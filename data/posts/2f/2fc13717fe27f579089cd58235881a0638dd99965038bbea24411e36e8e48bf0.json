@@ -1,0 +1,61 @@
+{
+  "url": "https://vermaden.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://vermaden.wordpress.com/2026/12/15/valuable-freebsd-15-2-release-updates/",
+      "title": "Valuable FreeBSD 15.2-RELEASE Updates",
+      "description": "Official FreeBSD 15.2-RELEASE announcement have just dropped and its available – 15.2-RELEASE Release Notes here. In this article I gathered most valuable additions…",
+      "date": "2026-12-15",
+      "topics": [
+        "bsd"
+      ],
+      "description_html": "<p>Official FreeBSD 15.2-RELEASE announcement have just dropped and its available – <a href=\"https://freebsd.org/releases/15.2R/relnotes/\">15.2-RELEASE Release Notes</a> here. In this article I gathered most valuable additions t…</p>",
+      "_words": "freebsd release 15 2 and have i notes the these will 14 5 additions also announcement article available by case check des differences dropped errata for from full gathered gladly hardware here improvements in introduce its just lists mailing most now of official on org overview platforms please reorganize shared supported that this to valuable were",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://vermaden.wordpress.com/2026/12/14/valuable-news-2026-12-14/",
+      "title": "Valuable News – 2026/12/14",
+      "description": "The Valuable News weekly series is dedicated to provide summary about news, articles and other interesting stuff mostly but not always related to the UNIX/BSD/Linux…",
+      "date": "2026-12-14",
+      "topics": [
+        "blogs",
+        "reading"
+      ],
+      "description_html": "<p>The <em>Valuable News</em> weekly series is dedicated to provide summary about news, articles and other interesting stuff mostly but not always related to the UNIX/BSD/Linux s…</p>",
+      "_words": "the to is i information internet news on 1 about always amount and articles at bsd but dedicated everyday focus get grep hence here idea important inform interesting it just linux massive mentioning mostly need needs not of one only other overload provide providing put related series something streams stuff stumble such summary systems that thus today unix upon using valuable various we weekly what whenever without worth",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://vermaden.wordpress.com/2026/12/07/valuable-news-2026-12-07/",
+      "title": "Valuable News – 2026/12/07",
+      "description": "The Valuable News weekly series is dedicated to provide summary about news, articles and other interesting stuff mostly but not always related to the UNIX/BSD/Linux…",
+      "date": "2026-12-07",
+      "topics": [
+        "blogs",
+        "reading"
+      ],
+      "description_html": "<p>The <em>Valuable News</em> weekly series is dedicated to provide summary about news, articles and other interesting stuff mostly but not always related to the UNIX/BSD/Linux s…</p>",
+      "_words": "the to is i information internet news on 1 about always amount and articles at bsd but dedicated everyday focus get grep hence here idea important inform interesting it just linux massive mentioning mostly need needs not of one only other overload provide providing put related series something streams stuff stumble such summary systems that thus today unix upon using valuable various we weekly what whenever without worth",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

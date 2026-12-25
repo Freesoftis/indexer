@@ -1,0 +1,55 @@
+{
+  "url": "https://seblog.nl/feed.rss",
+  "posts": [
+    {
+      "link": "https://seblog.nl/2026/12/13/1/week-50",
+      "title": "Week 50 of 2026: Rust",
+      "description": "Week 50 of 2026: Rust This week’s title is a wordplay, because in Dutch it means “rest” and “tranquility”. But also, it’s the programming language this blog is…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<h1><a href=\"https://seblog.nl/2026/12/13/1/week-50\">Week 50 of 2026: Rust</a></h1><p>This week’s title is a wordplay, because in Dutch it means “rest” and “tranquility”. But also, it’s the programming language this blog is “runnin…</p>",
+      "_words": "by is the this all also blog in it to 2026 50 6 a adjusting after ai and at aurelius because bell but change co continued dutch e5 en ethan existentie finished first for having hooks how im its just language leven marcus means meditation met mollick no not of on php programming rather read really rest running rust s1 say see slimmere started still these time title tranquility watched week weeks werken which will wordplay you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://seblog.nl/2026/12/10/2/we-re-back",
+      "title": "We’re back!",
+      "description": "We’re back! As you may have heard, there was a vulnerability in PHP, announced on 20 October. A lot of sites went down that day and the following one, turning off…",
+      "date": "2026-12-10",
+      "topics": [
+        "kirby-cms",
+        "php",
+        "website-redesign"
+      ],
+      "description_html": "<h1><a href=\"https://seblog.nl/2026/12/10/2/we-re-back\">We’re back!</a></h1><p>As you may have heard, there was a vulnerability in PHP, announced on 20 October. A lot of sites went down that day and the following one, turning off PHP…</p>",
+      "_words": "a of the and one this was as in on php running site sites version were 2 20 2013 again announced around back blog chose complete day down due few following from h have heard heavily hours i kirby lot may modified most not october off painful patched precaution previous rewrite route stack stemmed swapping that them there those to turning up vulnerability went you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://seblog.nl/2026/12/10/1/drommer-jeg",
+      "title": "Gisteravond scrollde ik uit verveling diep",
+      "description": "Gisteravond scrollde ik uit verveling diep door mijn Youtube-feed heen. Het algoritme had dit door, want het begon oude meuk voor te stellen tussen de steeds…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>Gisteravond scrollde ik uit verveling diep door mijn Youtube-feed heen. Het algoritme had dit door, want het begon oude meuk voor te stellen tussen de steeds randomer…</p>",
+      "_words": "het ik een mijn van dat de door uit was 2011 aanbevelingen algoritme als anna begon cursus deluxe diep direct dit docent drømmer en feed gisteravond had heen herkende is jeg johnny ken meer meuk niet nog nordell nummer omstreeks ook oude randomer scrollde steeds stellen te terug tijd tip totaal tussen vergeten vermoedde verveling volgde vond voor voorbeeld waar want wat weet wordende youtube zo zowel zweeds",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

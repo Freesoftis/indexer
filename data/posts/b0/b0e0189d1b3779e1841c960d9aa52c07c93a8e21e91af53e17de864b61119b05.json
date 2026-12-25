@@ -1,0 +1,56 @@
+{
+  "url": "https://blog.bembel.net/feed/",
+  "posts": [
+    {
+      "link": "https://blog.bembel.net/2026/12/own-your-phone/",
+      "title": "Own Your Phone …",
+      "description": "… is preparing a draft European Citizens’ Initiative (ECI) calling for stronger consumer rights over smartphones and other general-purpose computing devices. Its…",
+      "date": "2026-12-18",
+      "topics": [
+        "security",
+        "eu-policy",
+        "smartphones"
+      ],
+      "description_html": " <p>… is preparing a draft <a href=\"https://citizens-initiative.europa.eu/\">European Citizens’ Initiative (ECI)</a> calling for stronger consumer rights over smartphones and other general-purpose computing devices. Its cent…</p>",
+      "_words": "a as can initiative is people phone able alternative and argues argument be bootloaders buy calling central checks citizens computer computing consumer decide device devices draft eci european for general integrity it its just lock manufacturers many on open operatin operating or other over personal preparing prevent proprietary purpose rights runs services should simple smartphones source stronger such system that the they to using which while who",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://blog.bembel.net/2026/02/kmymoney-5-2-2-released/",
+      "title": "KMyMoney 5.2.2 released",
+      "description": "Overview The KMyMoney 5.2.2 release contains numerous bug fixes and improvements to enhance stability, usability, and performance of KMyMoney. The focus has been on…",
+      "date": "2026-02-22",
+      "topics": [
+        "bugs",
+        "software-releases"
+      ],
+      "description_html": " <h2>Overview</h2> <p>The KMyMoney 5.2.2 release contains numerous bug fixes and improvements to enhance stability, usability, and performance of KMyMoney. The focus has been on a…</p>",
+      "_words": "and crash the improvements 2 been bug closing fixed fixes kmymoney on stability when 5 514619 addressing available changes code contains crashes data enhance fixing focus handling has have improving interface is issues le major mirrors multiple numerous of overview performance release resolved scenarios source split to usability user various view wide world",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.bembel.net/2025/12/my-job-as-family-admin-or-linux-rules-the-house/",
+      "title": "My “job” as family admin or Linux rules the house",
+      "description": "Last week on Dec 26 we had the yearly family admin day and a day later 39C3 (the 39th Computer Chao Congress) started. I usually try to watch interesting talks about…",
+      "date": "2025-12-31",
+      "topics": [],
+      "description_html": " <p>Last week on Dec 26 we had the yearly <a href=\"https://www.heise.de/hintergrund/FamilyAdminDay-Der-Feiertag-des-familiaeren-Technikbetreuers-11124804.html\">family admin day</a> and a day later <a href=\"https://events.ccc.de/congress/2025/hub/de/schedule\">39C3</a> (the 39th Computer Chao Congress) started. I usually try to watch interesting talks about…</p>",
+      "_words": "i the and to a about admin as at day family most of 10 2024 26 39c3 39th add akademy all are available campaign chao computer congress dec end engineering enjoyed had hardware have if in interesting job join joseph last later list met my not on one ones person presenters recordings referr reminded reverse security spot started talk talks try usually wanted was watch watching we week when while will yearly",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

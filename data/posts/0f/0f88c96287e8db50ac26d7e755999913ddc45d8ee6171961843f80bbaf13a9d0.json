@@ -1,0 +1,58 @@
+{
+  "url": "https://profalexreid.com/feed/",
+  "posts": [
+    {
+      "link": "https://profalexreid.com/2026/12/18/proof-of-learning-and-the-ai-forward-university/",
+      "title": "Proof of learning and the AI-forward university",
+      "description": "Earlier this week, SUNY published a draft AI policy . I am going to examine some of its features in the context of themes I have been discussing here. I am…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-in-education",
+        "ai",
+        "ai-regulation"
+      ],
+      "description_html": " <p>Earlier this week, SUNY published a draft AI <a href=\"https://www.suny.edu/about/leadership/board-of-trustees/meetings/webcastdocs/Reso_Responsible_AI_Leadership.pdf\">policy</a>. I am going to examine some of its features in the context of themes I have been discussing here. I am especially…</p>",
+      "_words": "ai i in the am and here of some this with a accountability actions addendum addresses are been beings by completed conjunction context depends discussing draft earlier especially examine features for going have however human interested it italicized its learning made must on operations or passages policy produce published responsible rest sounds suny suppose systems teaching that themes to ultimate week which work",
+      "_counts": {
+        "0": 4,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://profalexreid.com/2026/12/16/how-does-pedagogy-proceed-from-here-the-ai-forward-university-and-the-erosion-of-trust/",
+      "title": "How does pedagogy proceed from here? The AI-forward university and the erosion of trust",
+      "description": "I doubt many of my university colleagues would be surprised to discover that faculty attitudes toward AI vary by discipline. Neither is it surprising that those…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai",
+        "ai-in-education",
+        "ai-business"
+      ],
+      "description_html": " <p>I doubt many of my university colleagues would be surprised to discover that faculty attitudes toward AI vary by discipline. Neither is it surprising that those disci…</p>",
+      "_words": "is the ai and are by in that those a arts as at attitudes be board business can chart colleagues college communications computer discipline disciplines discover doubt embrace engineering expl faculty february greatest health here how humanities i investigate it least many most my neither of or reported research rhetoricians science sciences screenshot skepticism surprised surprising this to toward university vary was we what while who with would",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://profalexreid.com/2026/11/23/indiscrete-structures-and-the-price-of-discretion/",
+      "title": "indiscrete structures and the price of discretion",
+      "description": "“Discrete Structures” is a foundational topic, and often an undergraduate course title, in computer science. Discrete structures are mathematical structures and…",
+      "date": "2026-11-23",
+      "topics": [
+        "computing"
+      ],
+      "description_html": " <p>“Discrete Structures” is a foundational topic, and often an undergraduate course title, in computer science. Discrete structures are mathematical structures and conce…</p>",
+      "_words": "and in structures to course discrete mathematical principles the a addition addresses algorithms allow an are as be computation computational computer concepts data depends digital discretization discussed foundational functions graphs i including is kittler last material my of often on operations post processes relation relations science sets that title topic transf undergraduate underlying",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

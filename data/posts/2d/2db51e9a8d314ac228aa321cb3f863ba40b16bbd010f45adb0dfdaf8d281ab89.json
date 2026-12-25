@@ -1,0 +1,62 @@
+{
+  "url": "https://blog.domenic.me/atom.xml",
+  "posts": [
+    {
+      "link": "https://domenic.me/how-we-didnt-start-the-scaling/",
+      "title": "“We Didn't Start the Scaling”",
+      "description": "If you want to skip the narrative buildup and go straight to the songs and music videos, here you go . I’ve always had a soft spot for music that chronicles history.…",
+      "date": "2026-09-26",
+      "topics": [
+        "songs",
+        "music"
+      ],
+      "description_html": "<p><em>If you want to skip the narrative buildup and go straight to the songs and music videos, <a href=\"https://domenic.me/we-didnt-start-the-scaling/\">here you go</a>.</em></p> <p>I’ve always had a soft spot for music that chronicles history. I…</p>",
+      "_words": "the a of and go had history music my to you 1949 1989 20th allusions always billy buildup by century chronicle chronicles class classic core course day didnt down fast few fire first for genre have here i if in into is its ive joels lights memory mon narrative paced playing rhyming russians series skip soft songs spot start sting straight teacher that turned via videos walking want was we with world",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://domenic.me/agentic-coding-setup/",
+      "title": "My Agentic Coding Setup, July 2026",
+      "description": "Since breaking free of my corporate shackles , I’ve gotten to experiment with a variety of approaches to AI-assisted development. After months of tinkering, I’m…",
+      "date": "2026-07-23",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>Since <a href=\"https://domenic.me/retirement/\">breaking free</a> of <a href=\"https://domenic.me/metr-ai-productivity/#my-prior-ai-coding-experience\">my corporate shackles</a>, I’ve gotten to experiment with a variety of approaches to AI-assisted development. After months of tinkering, I’m quite…</p>",
+      "_words": "and of to a that are be have i it my some this will with after ai approaches assisted at breaking but capture changing corporate current development does experiment fast fond free friends gotten happy illusions im in ive least might months no not nugget play posts quite scrolling seem setup shackles share since talking techniques things through timeless tinkering variety very want widespread wisdom x",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://domenic.me/windows-native-dev/",
+      "title": "Windows Native App Development Is a Mess",
+      "description": "I’m a Windows guy; I always have been. One of my first programming books was Beginning Visual C++ 6 , which crucially came with a trial version of Visual C++ that my…",
+      "date": "2026-03-22",
+      "topics": [
+        "app-development",
+        "windows",
+        "dotnet"
+      ],
+      "description_html": "<p>I’m a Windows guy; I always have been. One of my first programming books was <a href=\"https://archive.org/details/beginningvisualc00hort/mode/2up\">Beginning Visual C++ 6</a>, which crucially came with a trial version of Visual C++ that my t…</p>",
+      "_words": "my a i on c++ came first net of visual was windows 0 1 6 after although always and at been beginning being books c# cheating computer could crucially even family forms from fronte gearing guy have im install into job mfc mostly neopets old one out parents programming programs remember rewrite self shop ten that the through to tome trial university up vacation version very way when which with worked working year",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

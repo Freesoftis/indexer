@@ -1,0 +1,59 @@
+{
+  "url": "https://replicationindex.com/feed/",
+  "posts": [
+    {
+      "link": "https://replicationindex.com/2026/12/17/test-length-bigger-is-not-always-better/?utm_source=rss&utm_medium=rss&utm_campaign=test-length-bigger-is-not-always-better",
+      "title": "Test Length: Bigger is Not Always Better",
+      "description": "Burisch, M. (1997). Test length and validity revisited. European Journal of Personality , 11 (4), 303-315.…",
+      "date": "2026-12-17",
+      "topics": [
+        "testing",
+        "personality"
+      ],
+      "description_html": "<p>Burisch, M. (1997). Test length and validity revisited. <em>European Journal of Personality</em>, <em>11</em>(4), 303-315. <a href=\"https://doi.org/10.1002/(SICI)1099-0984(199711)11:4%3C303::AID-PER292%3E3.0.CO;2-#\">https://doi.org/10.1002/(SICI)1099-0984(199711)11:4&lt;303::AID-…</a></p>",
+      "_words": "of the 11 303 4 article burisch by more personality this validity 0 0984 10 1002 1099 1997 199711 2 3 315 a adding aid an and at automatically blog but co does doi european features former hamburg https important is items journal length longer m main make making matthias measures message not on or org per292 post professor questionnaires revisited sici test tests that them underappreciated university",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://replicationindex.com/2026/12/13/the-open-personality-instrument-validation-project-opivp/?utm_source=rss&utm_medium=rss&utm_campaign=the-open-personality-instrument-validation-project-opivp",
+      "title": "The Open Personality Instrument Validation Project (OPIVP)",
+      "description": "Validity Can Be Measured A persistent problem in personality psychology is the use of sum scores without adequate evidence of their construct validity. That is, to…",
+      "date": "2026-12-13",
+      "topics": [
+        "personality"
+      ],
+      "description_html": "<h2>Validity Can Be Measured</h2> <p>A persistent problem in personality psychology is the use of sum scores without adequate evidence of their construct validity. That is, to wh…</p>",
+      "_words": "to a is of validity construct evidence measure sum that the what without 2006 2010 2020 adequate allow alternative among an as attempts be borsboom can choice choose comparative does earlier extent flake fried have in informed intended it make measured measures often persistent personality problem provide psychology researchers result same schimmack score scores their them use would",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://replicationindex.com/2026/12/01/fake-novelty-a-solution-to-an-old-problem/?utm_source=rss&utm_medium=rss&utm_campaign=fake-novelty-a-solution-to-an-old-problem",
+      "title": "Fake Novelty: A Solution to an Old Problem.",
+      "description": "Scientific progress depends on the accumulation of evidence. New studies are valuable when they resolve uncertainties, challenge established findings, or provide…",
+      "date": "2026-12-02",
+      "topics": [
+        "research-studies",
+        "research",
+        "science"
+      ],
+      "description_html": "<p>Scientific progress depends on the accumulation of evidence. New studies are valuable when they resolve uncertainties, challenge established findings, or provide more…</p>",
+      "_words": "the new of this are findings more scientific studies they to accumulation achieve actually an and apparent as challenge contribution creates depends diminish effects established estimates evidence however ignore important incentive is novelty on one or precise present previous pro progress provide publication research resolve rewards simple surprisingly system than that uncertainties valuable way when would",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

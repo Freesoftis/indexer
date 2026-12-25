@@ -1,0 +1,54 @@
+{
+  "url": "https://kadhar.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://kadhar.dev/blog/micro-frontends-migrate-monolith",
+      "title": "Moving a Monolith to Micro-Frontends, One Route at a Time",
+      "description": "No big rewrite: copy one route into its own Next.js app, forward it behind a switch with…",
+      "date": "2026-12-15",
+      "topics": [
+        "networking"
+      ],
+      "description_html": "No big rewrite: copy one route into its own Next.js app, forward it behind a switch with…",
+      "_words": "the a with copy and answers app apps at back behind between big book buffet chapter demo every forward into it its js last link next no of old one own remove request rewrite rewrites route split step switch test way who",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://kadhar.dev/blog/micro-frontends-testing",
+      "title": "Testing Micro-Frontends: What to Test When Apps Ship Apart",
+      "description": "Unit tests inside each app, a contract test between host and remote, Playwright smoke tests…",
+      "date": "2026-12-14",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "Unit tests inside each app, a contract test between host and remote, Playwright smoke tests t…",
+      "_words": "tests and on test the a after against an app apps between built catches contract demo deploy each every failure host inside interactive it own playwright production purpose remote run running same servers smoke testing that their unit which with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://kadhar.dev/blog/micro-frontends-failure-isolation",
+      "title": "Failure Isolation in Micro-Frontends: When One App Goes Down",
+      "description": "Four ways a remote fails, an error boundary around each one, timeouts and retries that fit the…",
+      "date": "2026-12-14",
+      "topics": [
+        "reliability"
+      ],
+      "description_html": "Four ways a remote fails, an error boundary around each one, timeouts and retries that fit the fa…",
+      "_words": "and error an failure one the tsx a app around boundary browser by checks demo each fails failures fit for four from global health interactive offline pages recovery remote reporting retries route splits taking tested that timeouts ways with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

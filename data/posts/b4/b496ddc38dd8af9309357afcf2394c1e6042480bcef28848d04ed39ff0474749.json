@@ -1,0 +1,61 @@
+{
+  "url": "https://frontendmasters.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/",
+      "title": "Versioning SQLite Schemas in Cloudflare Durable Objects",
+      "description": "Cloudflare’s Durable Objects are an incredibly interesting, useful feature. I’ve written about them a few times in the past: they’re a nice complement to…",
+      "date": "2026-12-18",
+      "topics": [
+        "sqlite",
+        "data-storage"
+      ],
+      "description_html": " <p>Cloudflare’s Durable Objects are an incredibly interesting, useful feature. I’ve written about them a <a href=\"https://blog.master.dev/durable-objects-on-cloudflare/\">few</a> <a href=\"https://blog.master.dev/making-the-most-of-vercels-ai-sdk-with-cloudflare-durable-objects/\">times</a> in the past: they’re a nice complement to Cloudflare’s…</p>",
+      "_words": "a of storage and any cloudflares durable have in sqlite that the about an are box come complement different discussed discussing even feature few form here identities incredibly interesting is ive kv legacy new nice not note object objects out past persistent post serverless stable support than them there they theyre this times to useful uses version websocket were whats with without workers written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.master.dev/safari-27-3/",
+      "title": "Safari 27.3",
+      "description": "Looks like a banger release for Safari to close out the year. There is tons more than this, but these stood out to me: Users can force a site into Dark Mode even if…",
+      "date": "2026-12-18",
+      "topics": [
+        "browsers",
+        "dark-mode"
+      ],
+      "description_html": " <p><a href=\"https://webkit.org/blog/18661/webkit-features-for-safari-27-3/\">Looks like a banger release</a> for Safari to close out the year. There is tons more than this, but these stood out to me:</p> <ul> <li>Users can force a site into Dark Mode even if i…</li></ul>",
+      "_words": "a it to and for if looks the dark function is item like mode out adds almost as attr banger but can close do doesnt dont even force full have how im into just list marker markers me more nice obvious of one own power powerful random re release respect safari sentence site stood style such support than that there these this tons u user users way will year you your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blog.master.dev/overshooting-linear/",
+      "title": "Overshooting 1.0 in linear() for Fun and Profit",
+      "description": "I was watching a talk by Jules Miocene in Amsterdam (a few years ago?!) where she was showing off how some of the extra fancy work she does can inform/enhance the…",
+      "date": "2026-12-16",
+      "topics": [
+        "ui-components",
+        "animation",
+        "icons"
+      ],
+      "description_html": " <p>I was watching a talk by <a href=\"https://miocene.io/\">Jules Miocene</a> in Amsterdam (a few years ago?!) where she was showing off how some of the extra fancy work she does can inform/enhance the mor…</p>",
+      "_words": "a the of she was does icon in its little practical sidebar work ago also amsterdam and animated animation another by can click closes design doing down enhance extra fancy few gitlabs has heres how i icons indicating inform it jules l line miocene more off one open rectangle rounded showing some specifically system talk that things those video watching wee what where with years you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

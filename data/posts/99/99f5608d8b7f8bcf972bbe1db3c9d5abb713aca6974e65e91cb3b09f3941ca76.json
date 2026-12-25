@@ -1,0 +1,59 @@
+{
+  "url": "https://tmpod.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://tmpod.dev/blog/kotlin-static-api/",
+      "title": "Kotlin \"Static\" APIs",
+      "description": "I have been developing for the PvP Legacy Minecraft server for a while now. Starting with a revamped Discord bot and then moving onto plugins and other tools, Kotlin…",
+      "date": "2026-03-23",
+      "topics": [
+        "kotlin",
+        "programming-languages"
+      ],
+      "description_html": "<p>I have been developing for the <a href=\"https://pvplegacy.net\">PvP Legacy</a> Minecraft server for a while now. Starting with a revamped Discord bot and then moving onto plugins and other tools, Kotlin…</p>",
+      "_words": "i a and in of be been by for have it my the to while will always annotation any apis because bot both codebases consumed designing despite developing dipping discord dominance ended explore faced has hopefully how java kotlin languages legacy minecraft most moving now onto or other our perhaps plugins post preference problem processing pvp revamped server solving some starting then this toes tools up useful with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://tmpod.dev/blog/workspace/",
+      "title": "How I use my computer",
+      "description": "Hello hello again! After reading the (somewhat) recent post [1] by my fellow blogger, Daniel , I felt like writing a bit about my general workflow on the computer.…",
+      "date": "2025-02-28",
+      "topics": [
+        "computers",
+        "hardware",
+        "computer-mice"
+      ],
+      "description_html": "<p>Hello hello again!</p> <p>After reading the <a href=\"https://d-rens.xyz/blog/little-efforts-that-make-life-easier\">(somewhat) recent post</a><a href=\"https://tmpod.dev/blog/workspace/#fn-1\">[1]</a> by my fellow blogger, <a href=\"https://d-rens.xyz\">Daniel</a>, I felt like writing a bit about my general workflow on the computer. You…</p>",
+      "_words": "i the in use with and computer hello how my post what 1 15 2019 a about after again already an basics bit blogger but by can check daniel detail e edition fellow felt fusion general go hardware ill interact keyboard l19 late lets like monitors more mouse on ordered out over own page physically reading recent said software somewhat start this wares which workflow writing xmg you",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://tmpod.dev/blog/writing-motivation/",
+      "title": "Motivation to write",
+      "description": "On February 2023, I published my first post on this blog, after a major visual and technical overhaul. In that post, I said I’d try to continue posting somewhat…",
+      "date": "2024-10-03",
+      "topics": [],
+      "description_html": "<p>On February 2023, I published my first post on this blog, after a major visual and technical overhaul. In that post, I said I’d try to continue posting somewhat frequ…</p>",
+      "_words": "to post a i in that first it my on posting the this you 2023 about after and as blog c can check continue cool day didnt discovered even exactly explain fact february frequently go hoping id ideas if im is just major make me next of one out over overhaul plan pretty published random really said should some somewhat sparse step technical tell thing took try very visual was well which year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

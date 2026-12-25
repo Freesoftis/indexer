@@ -1,0 +1,59 @@
+{
+  "url": "https://amoenus.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://amoenus.dev/my-approach-to-ai-assisted-blogging",
+      "title": "My Approach to AI-Assisted Blogging",
+      "description": "I am giving this blog another shot. Over the past few years, I've slowly adopted more and more AI into my workflow as the technology evolved. That shift led me to a…",
+      "date": "2026-06-10",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>I am giving this blog another shot. Over the past few years, I've slowly adopted more and more AI into my workflow as the technology evolved.</p> <p>That shift led me to a s…</p>",
+      "_words": "the i and to more my that want a about actually adopted again ai am another are as before blog but chat dead decisions development ends error evolved exactly few getting giving hidden human in insights into is ive led make me messy now over p past private publishing realization share shift shot slowly software specific stark start surfacing talk technology this those trapped trial valuable what windows with workflow world years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://amoenus.dev/swagger-dark-theme",
+      "title": "Turn Swagger Theme to the Dark Mode",
+      "description": "So you have Swagger integrated into your .NET Core Web API application. Maybe even using my previous guide . And now you want to customize it a bit. I prefer my UI’s…",
+      "date": "2021-06-25",
+      "topics": [
+        "dark-mode",
+        "customization",
+        "themes"
+      ],
+      "description_html": "<p>So you have Swagger integrated into your .NET Core Web API application. Maybe even using my <a href=\"https://amoenus.dev/swagger-for-dotnet-core-webapi\">previous guide </a>. And now you want to customize it a bit.</p> <p>I prefer my UI’s…</p>",
+      "_words": "a i to for it my so swagger the want you add am and api app application are bit change changes configure core cs css customize dark default enable even files folder from guide have here immediately in injection integrated into luckily make maybe method need net now predominantly prefer presented previous screen startup static structure support supports swaggerui that theme tweaks uis usestaticfiles using we web when white with your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://amoenus.dev/swagger-for-dotnet-core-webapi",
+      "title": "How to integrate Swagger UI in a .NET Core Web API application | Amoenus Dev",
+      "description": "Swagger tooling allows you to generate beautiful API documentation, including a UI to explore and test operations, directly from your routes, controllers and models.…",
+      "date": "2020-09-03",
+      "topics": [
+        "apis",
+        "openapi"
+      ],
+      "description_html": "<p><a href=\"https://swagger.io/\">Swagger</a> tooling allows you to generate beautiful API documentation, including a UI to explore and test operations, directly from your routes, controllers and models.…</p>",
+      "_words": "to api your and core for from net swagger web you a add allows app application aspnetcore beautiful but change changes class code configure controllers cs directly documentation enable explore generate i iapplicationbuilder including install integration is it models modify need nuget of openapiinfo operations package project requires routes setting simple some startup statement swashbuckle test the tooling ui up using will",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

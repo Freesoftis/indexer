@@ -1,0 +1,53 @@
+{
+  "url": "https://wrongtool.kostadis.com/feed/",
+  "posts": [
+    {
+      "link": "https://wrongtool.kostadis.com/how-ai-has-broken-our-security-by-attacking-the-kitchen-not-the-food/",
+      "title": "how ai has broken our security by attacking the kitchen, not the food.",
+      "description": null,
+      "date": "2026-12-16",
+      "topics": [
+        "ai-security"
+      ],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://wrongtool.kostadis.com/how-to-bring-down-the-global-economy-without-ai/",
+      "title": "How to bring down the global economy without ai",
+      "description": "I have been trying to get people to pay attention to this problem for a long time, but I have decided it is no longer worth the effort. I might as well put it in the…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-risks"
+      ],
+      "description_html": " <p>I have been trying to get people to pay attention to this problem for a long time, but I have decided it is no longer worth the effort. I might as well put it in the…</p>",
+      "_words": "i to a it the have in is people risk this about ago ai am and apocalypse are as attention been but cannot compared concerns conventional critical decided did disaster do domain effort facing fact for get going has industry irrelevant joke know long longer me might no not nothing of pay problem public put recovery say security several so sort struck that they thinking those time trying was well what while with worth years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://wrongtool.kostadis.com/nutanixist-33-what-is-the-ai-infrastructure-stack-and-why-is-nci-unique-and-a-unique-place-to-work/",
+      "title": "nutanixist 33 what is the AI infrastructure stack, and why is nci unique and a unique place to work?",
+      "description": "Nutanix built an on-premises token factory. And because it built one, I took the time to build a tool that cost me zero tokens. It was the kind of thing I wouldn’t…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": " <p>Nutanix built an on-premises token factory. And because it built one, I took the time to build a tool that cost me zero tokens. It was the kind of thing I wouldn’t ha…</p>",
+      "_words": "the of that and me so tokens a an at because built cost heres i is it on premises use using was 100 ai build building can capex company demo demoing done else factory for hard have high instead kind look model nutanix one opportunity our reality scale software something stack thing think this time to token too took tool what wouldnt you zero",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "22": 1
+      }
+    }
+  ]
+}

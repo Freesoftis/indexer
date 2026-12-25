@@ -1,0 +1,57 @@
+{
+  "url": "https://outl.app/rss.xml",
+  "posts": [
+    {
+      "link": "https://outl.app/blog/a-blur-is-not-a-statement-of-intent",
+      "title": "a blur is not a statement of intent",
+      "description": "Pick a suggestion in LanguageTool's card and the correction landed nowhere. The window never lost focus: LanguageTool blurs the textarea through the macOS…",
+      "date": "2026-12-19",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "Pick a suggestion in LanguageTool's card and the correction landed nowhere. The window never lost focus: LanguageTool blurs the textarea through the macOS Accessibili…",
+      "_words": "the a and focus about as blur fix user 1 accessibility api apply back because blurs by card caused committed correction deliberately desktop does editor event every had hands imagined in is it key landed languagetool languagetools later leaving lost macos ms never not nowhere only outls pick questions read save stealer suggestion textarea that three through time types unmounted was which who window",
+      "_counts": {
+        "0": 11,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://outl.app/blog/no-network-permission-and-outl-made-the-request",
+      "title": "no network permission, and outl made the request",
+      "description": "Plugin API 1.1 added a read-later hook and plugin-drawn page views to outl. The plugin still gets no network permission, and the host now makes an outbound request…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "Plugin API 1.1 added a read-later hook and plugin-drawn page views to outl. The plugin still gets no network permission, and the host now makes an outbound request on…",
+      "_words": "the and a plugin to 1 address host is later page read about added allowlist an any api approved behalf client ctx dns documented domain drawn every fetch gate gets has hole hook hop inverted it its itself makes nets network no nobody non now on outbound outl pasted per permission pins public rebinding refuses request resolves still stricter strings that url user vetted vie views which while",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://outl.app/blog/drag-a-page-around-the-graph",
+      "title": "drag a page around the graph and see what comes with it",
+      "description": "The outl desktop app has a graph view: every page and every journal day a dot, every link a line, over the whole window. Open it from the button with three linked…",
+      "date": "2026-12-15",
+      "topics": [
+        "graphs"
+      ],
+      "description_html": "The outl desktop app has a graph view: every page and every journal day a dot, every link a line, over the whole window. Open it from the button with three linked dot…",
+      "_words": "a the from to and every it page button dot graph line link app are arrow at bar box centre chord cmd ctrl dashed day desktop dots down drag draws filter for has header in is journal keyboard linked list local no on one only open or outl over p pages pointer scroll see shows side solid tag there three tied top view walk which whole window with zoom",
+      "_counts": {
+        "0": 10,
+        "1": 8,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "13": 1
+      }
+    }
+  ]
+}

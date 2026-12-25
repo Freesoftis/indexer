@@ -1,0 +1,57 @@
+{
+  "url": "https://www.purehokum.co.uk/rss/",
+  "posts": [
+    {
+      "link": "https://www.purehokum.co.uk/what-is-the-lovecraft-investigations/",
+      "title": "What is the Lovecraft Investigations?",
+      "description": "In case you're here for unrelated reasons, or in case…",
+      "date": "2026-12-05",
+      "topics": [
+        "gaming",
+        "videos"
+      ],
+      "description_html": "<p>In case you're here for unrelated reasons, or in case yo…</p>",
+      "_words": "case in or you a another asked deeper dive do for get here i just made question reasons slightly the to unrelated video want youre yourself",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.purehokum.co.uk/the-lovecraft-investigations-in-paris/",
+      "title": "The Lovecraft Investigations in Paris",
+      "description": "A couple of weeks ago, we were in Paris,…",
+      "date": "2026-11-10",
+      "topics": [
+        "paris"
+      ],
+      "description_html": "<p>A couple of weeks ago, we were in Paris, recording…</p>",
+      "_words": "the of we a ago and bits couple for heres in investigations lovecraft made new paris pieces recording season some video weeks were",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.purehokum.co.uk/cartoon-gravity-47/",
+      "title": "Cartoon Gravity 47",
+      "description": "I haven't been writing very much on Pure Hokum of late, because I've been writing too much everywhere else. Between scripts for the new series of The Lovecraft…",
+      "date": "2026-11-08",
+      "topics": [
+        "cartoons",
+        "youtube",
+        "videos"
+      ],
+      "description_html": "<p>I haven't been writing very much on Pure Hokum of late, because I've been writing too much everywhere else. Between scripts for the new series of The Lovecraft Invest…</p>",
+      "_words": "and i the to been do is much of on which writing absolutely addicted am any anything be because between blinking cursor dreams else everywhere face for has have havent hokum invading investigations it ive last late littl lovecraft making may more my necessary never new now other projects pure re scripts series started than that then theres these thing thought too tweaks various very want with would writes youtube",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

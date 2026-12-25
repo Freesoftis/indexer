@@ -1,0 +1,46 @@
+{
+  "url": "https://indepth.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://indepth.dev/posts/2150/en/reading-mixed-features-how-weights-bias-and-relu-work-together/",
+      "title": "Reading mixed features: how weights, bias, and ReLU work together",
+      "description": "How reading directions, bias, ReLU,…",
+      "date": "2026-12-13",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "How reading directions, bias, ReLU, a…",
+      "_words": "a activation and bias directions features help how in neurons reading relu respond shared sparsity to vector",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://indepth.dev/posts/2142/en/inside-an-attention-head-from-embeddings-to-next-token-predictions/",
+      "title": "Inside an attention head: from embeddings to next-token predictions",
+      "description": "A worked skip-trigram example showing…",
+      "date": "2026-11-26",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "A worked skip-trigram example showing h…",
+      "_words": "a an and attention contribute example head how keys let prediction queries showing skip to trigram values worked",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://indepth.dev/posts/2145/en/understanding-residual-connections-identity-and-learned-updates/",
+      "title": "Understanding residual connections: identity and learned updates",
+      "description": "A fresh exploration of…",
+      "date": "2026-11-19",
+      "topics": [],
+      "description_html": "A fresh exploration of resid…",
+      "_words": "a and connections exploration fresh identity learned mappings of residual updates",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

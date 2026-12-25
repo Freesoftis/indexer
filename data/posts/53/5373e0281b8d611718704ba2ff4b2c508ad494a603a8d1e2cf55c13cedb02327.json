@@ -1,0 +1,56 @@
+{
+  "url": "https://msgtrail.com/posts_feed",
+  "posts": [
+    {
+      "link": "https://msgtrail.com/posts/why-the-last-column-of-the-dagapeyeff-cipher-stands-apart",
+      "title": "Why the last column of the D’Agapeyeff cipher stands apart",
+      "description": "In my earlier analysis of Alexander d’Agapeyeff’s 1939 cryptogram, I set aside the final three zeros and read the remaining digits in pairs. That gave me 196 pairs…",
+      "date": "2026-11-21",
+      "topics": [
+        "database-tables",
+        "numbers"
+      ],
+      "_words": "the in of 14 first i interior pairs that thirteen to values 1939 196 a alexander analysis and appear arrange aside but call column columns contain copying cryptogram dagapeyeffs digit digits distinct each earlier eight ending entries final fourteen gave have ill just last me my nowhere one pair possible read remaining right row s set slip square suppose test three wanted was which zeros",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://msgtrail.com/posts/how-ai-and-llms-can-personalize-learning-without-adding-more-teachers",
+      "title": "How AI and LLMs can personalize learning without adding more teachers",
+      "description": "I wrote this blog post in response to this tweet: https://x.com/eduleadership/status/1890519400907698462 I responded by writing:…",
+      "date": "2026-11-08",
+      "topics": [
+        "ai-in-education",
+        "education",
+        "llms"
+      ],
+      "_words": "the com https i learning of status this to x 1890519400907698462 1892678981876396451 a ability ai all approach at blog by create driven education eduleadership every experiences fits follows hackteck have however in individual introduction is language large llms models needs now one pace particularly personalized post regardless responded response rise same size student taught their tools traditional tweet we where with writing wrote",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://msgtrail.com/posts/unmasking-the-dagapeyeff-cipher-xv-the-recipe-not-the-message",
+      "title": "Unmasking the D’Agapeyeff Cipher (XV, the recipe, not the message)",
+      "description": "A short update, because the pessimistic take from part XIV has now been stress-tested properly, and it survived in an unexpected way. Since the last post, the work…",
+      "date": "2026-06-10",
+      "topics": [
+        "cryptography"
+      ],
+      "_words": "the a from i in is it of what 14 1939 32 720 against an and asked asking because been by candidate cipher core decryption doable does each fingerprint flipped grammar hand has indistinguishable instead judged last machine now on one output part pessimistic post procedure procedures properly published reconstruction say searched short simplest since st statistically stress survived take tested to unexpected update way whose work xiv",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

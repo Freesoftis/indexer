@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.varn.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.varn.dev/2026/11/21/moving-to-codeberg-and-statichosteu.html",
+      "title": "Moving to Codeberg and Statichost.eu",
+      "description": "Back when I ran my own development shop (2009-2021), I paid for a dedicated VPS server to host all of my sites. Since it was just me, I wasn’t really worried about…",
+      "date": "2026-11-21",
+      "topics": [
+        "self-hosting",
+        "codeberg",
+        "git"
+      ],
+      "description_html": "<p>Back when I ran my own development shop (2009-2021), I paid for a dedicated VPS server to host all of my sites. Since it was just me, I wasn’t really worried about gi…</p>",
+      "_words": "i it my to a for of since the time was wasnt when work 2009 2021 about all and any ass back backups but changing complicated course dedicated deployment development entire everything flash forward ftp git host in is just locally me money n needed or own paid pain patterns ran real really redo redundant repos server shop simply sites that then today up vps with workflow worried worth would yes you yourself",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.varn.dev/2026/11/01/uses-update-deprotoning.html",
+      "title": "\"Uses\" Update: De-Protoning",
+      "description": "After the debacle last week with Proton and their CEO not only having AI psychosis but also just being a general ass all around, I decided that I can’t support a…",
+      "date": "2026-11-01",
+      "topics": [
+        "proton-mail"
+      ],
+      "description_html": "<p>After the <a href=\"https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/\">debacle last week</a> with Proton and their CEO not only having AI psychosis but also just being a general ass all around, I decided that I can’t support a comp…</p>",
+      "_words": "proton and i that their to a all but do only so after ai also around as ass being cant ceo claims comes company could debacle decided deep digging drive employees especially find for general get had having it just last mail not of off on one privacy psychosis really replacements security some suite support the three tools treats unlimited used values vpn was way week when with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.varn.dev/2026/09/11/never-forget.html",
+      "title": "\"Never forget\"",
+      "description": "It’s wild to me how time passes, and that the 9/11 attacks took place 25 years ago. Though I didn’t know anyone involved, thankfully, in the attacks themselves, like…",
+      "date": "2026-09-11",
+      "topics": [
+        "terrorism"
+      ],
+      "description_html": "<p>It’s wild to me how time passes, and that the 9/11 attacks took place 25 years ago. Though I didn’t know anyone involved, thankfully, in the attacks themselves, like…</p>",
+      "_words": "i the a time at in its and attacks to 11 25 30 9 ago alive all american anyone but college company day development didnt ever every experiences felt few fl forget going have hours how involved just know leaves like me mind my normally of our own passage passes place points sharing since tallahassee thankfully that themselves then though took was we web week while wild wont work working worth would years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "10": 1
+      }
+    }
+  ]
+}

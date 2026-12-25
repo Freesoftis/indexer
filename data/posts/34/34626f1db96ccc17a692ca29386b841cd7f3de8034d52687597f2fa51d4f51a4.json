@@ -1,0 +1,50 @@
+{
+  "url": "https://kerkour.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://kerkour.com/hacked-2027",
+      "title": "How are you going to get hacked in 2027?",
+      "description": "Between the tsunami of critical vulnerabilities and the…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "Between the tsunami of critical vulnerabilities and the daily…",
+      "_words": "the 2026 a about almost and at been between boring breaches change climate companies critical daily data forget hasnt it made major me of tsunami vulnerabilities wars year",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://kerkour.com/embedded-rust-quickstart-embassy",
+      "title": "Getting started with embedded Rust and Embassy",
+      "description": "A few years ago, I attempted to build hardware projects using ESP32…",
+      "date": "2026-12-16",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "A few years ago, I attempted to build hardware projects using ESP32…",
+      "_words": "and a ago attempted between build but custom esp32 experience few hardware i incomplete libraries microcontrollers painful processors projects rust so that the to toolchains using was weird years",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://kerkour.com/crypto-fast-cpu",
+      "title": "Modern CPUs are fast, don't listen to cryptographic advice from 2015",
+      "description": "With the recent joint announcement by the NSA and AI…",
+      "date": "2026-12-14",
+      "topics": [
+        "cryptography",
+        "elliptic-curves"
+      ],
+      "description_html": "With the recent joint announcement by the NSA and AI companies…",
+      "_words": "the and curves to 256 ai announcement are bigger bit by companies cryptography elliptic from joint migrate not nsa people post quantum recent sure urging with world",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://tauraamui.site/feed.xml",
+  "posts": [
+    {
+      "link": "https://tauraamui.site/blog/tsv-a-tour-with-real-footage",
+      "title": "TSV: a tour, with real footage",
+      "description": "Every NVR I've come across, the open source ones anyway (Frigate, ZoneMinder, Shinobi, Moonfire), is built the same way. The video goes in one place, and everything…",
+      "date": "2026-12-11",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>Every NVR I've come across, the open source ones anyway (Frigate, ZoneMinder, Shinobi, Moonfire), is built the same way. The video goes in one place, and everything i…</p>",
+      "_words": "the and in video a at database file goes is ive nvr same about across all another anyway as big boxes built closed closest come couldnt doesnt else events every everything find footage frigate happened hard have i inside it itself knows like live looked moonfire one ones open place point pretty shinobi somewhere source that they thing this tsv way what when works zoneminder",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://tauraamui.site/blog/why-i-wrote-my-own-cctv-format",
+      "title": "Why I wrote my own CCTV format",
+      "description": "I have a camera on my drive. What I want from it is simple: \"show me every car today\", quickly, from a box that does other things too. Every NVR I tried answers that…",
+      "date": "2026-12-05",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>I have a camera on my drive. What I want from it is simple: \"show me every car today\", quickly, from a box that does other things too. Every NVR I tried answers that…</p>",
+      "_words": "a the i and every file in camera database events from is per right segment that answers box by car container does drive each f files followed footage for have hour hunt it me moment my nvr of on one other pile query question quickly same search seek share show simple sit sits so starts steps things to today too tried tsv two video want what where with wrote",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://tauraamui.site/blog/minecraft-prism-rollback-bug",
+      "title": "When rollback brings the blocks back",
+      "description": "I run a small Minecraft server for my family. Like a lot of server owners, I use Prism to log every block change and roll back griefing and accidents. The command I…",
+      "date": "2026-11-06",
+      "topics": [],
+      "description_html": "<p>I run a small Minecraft server for my family. Like a lot of server owners, I use <strong>Prism</strong> to log every block change and roll back griefing and accidents. The command I u…</p>",
+      "_words": "i the a of this 100 always and back blocks id it like server use 10m accidents area assumed at been block building change command did doesnt every everything family few for found griefing how in is last least log lot me means minecraft minutes most my ne not out owners p player pr prism put r red roll rollback run since small something symptom tauraamui ten test that to undo was within yesterday",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://bojidar-bg.dev/blog.xml",
+  "posts": [
+    {
+      "link": "https://bojidar-bg.dev/blog/2026-12-15-hello-new-website/",
+      "title": "Hello new website!",
+      "description": "Hello new website! Soo.... this article is a few week late, but today I finally switched the DNS around to let you see my new website, and... Um, what's that, you…",
+      "date": "2026-12-16",
+      "topics": [
+        "personal-websites",
+        "website-redesign"
+      ],
+      "description_html": " <h1>Hello new website!</h1> <p>Soo.... this article is a few week late, but today I finally switched the DNS around to let you see my new website, and...<br><br> Um, what's that, you are…</p>",
+      "_words": "website a the is and you article first i let me new old same sir that to what all an are around as but changed content design dns domain eyes few finally for gives got hello hrmph html it its late like my o only ookay philosophical question saying see soo start switched thats things this through today um walk week whats without",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://bojidar-bg.dev/blog/2025-08-28-joining-xee/",
+      "title": "Joining forces on Xee",
+      "description": "Joining forces on Xee, a Rust XPath/XSLT library Update (2026-12-16): This ended up lasting only a few months. I started a job, while Xee's maintainer started using…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": " <h1>Joining forces on Xee, a Rust XPath/XSLT library</h1> <p><strong>Update (2026-12-16):</strong> This ended up lasting only a few months. <a href=\"https://bojidar-bg.dev/blog/2025-12-11-new-job/\">I started a job</a>, while Xee's maintainer started using A…</p>",
+      "_words": "the a and i is it on started xee 12 16 2026 ablating ai an ana around article as be been contribute dependency ended few for forces former google great hacker had has hope job joining killing lasting latter library maintainer making mastodon me media months more my news only open posts recently reducing rounds rust seen servo severely so social that this time titled to top up update using web while would xees xpath xslt",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://bojidar-bg.dev/blog/2025-07-24-browse-by-tags/",
+      "title": "You can now browse my site by tags!",
+      "description": "You can now browse my site by tags! Ever since I saw the way Irregular Webcomic lets one browse through the list of strips by tag (\"theme\"), I knew I wanted to do…",
+      "date": "2026-12-16",
+      "topics": [
+        "tags",
+        "blogging"
+      ],
+      "description_html": " <h1>You can now browse my site by tags!</h1> <p>Ever since I saw the way <a href=\"https://www.irregularwebcomic.net\">Irregular Webcomic</a> lets one browse through the list of strips by tag (\"theme\"), I knew I wanted to do som…</p>",
+      "_words": "i a for of that the blog browse by can each have link list my next previous tag articles between build complex didnt do enough ever having idea if insists instead irregular is knew lets like moving now one only saw separate similar simple since site skip something sort sounds strips successive system tags theme through to too wanted way webcomic website which wildly you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

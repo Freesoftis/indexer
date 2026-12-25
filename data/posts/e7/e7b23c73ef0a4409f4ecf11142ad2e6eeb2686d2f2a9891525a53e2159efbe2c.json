@@ -1,0 +1,56 @@
+{
+  "url": "https://augmentedcode.dev/rss/",
+  "posts": [
+    {
+      "link": "https://augmentedcode.dev/english-third-language-ai/",
+      "title": "Ban AI Slop, Not AI Help With English",
+      "description": "A senior manager has the idea and pauses mid-presentation to search for the right English word. Anna Bertoldini called that moment \"the silent tax of working in a…",
+      "date": "2026-11-03",
+      "topics": [
+        "ai-slop",
+        "ai-writing"
+      ],
+      "description_html": "<p>A senior manager has the idea and pauses mid-presentation to search for the right English word. <a href=\"https://www.linkedin.com/in/annabertoldini/?ref=augmentedcode.dev\">Anna Bertoldini</a> called that moment <a href=\"https://www.linkedin.com/posts/viktorianer_german-russian-english-activity-7393701372854128641-0nRO?ref=augmentedcode.dev\">\"the silent tax of working in a non…</a></p>",
+      "_words": "the english i in to a ai and at for german have posts with 11 13 2026 anna answer articles back before bertoldini called communities has helping here idea language llms mainly manager march me mid moment my native nobody non nothing now of online pauses phrase posted presentation published right russian school search senior silent since slop started switched tax th that went word worked working years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://augmentedcode.dev/my-startup-stack/",
+      "title": "A Startup Stack With No Credits to Expire",
+      "description": "Most lists of software and cloud services for startups are lists of credit programs, and the top tiers often need backing from a venture fund or an accelerator.…",
+      "date": "2026-10-18",
+      "topics": [
+        "startups",
+        "billing"
+      ],
+      "description_html": "<p>Most lists of software and cloud services for startups are lists of credit programs, and the top tiers often need backing from a venture fund or an accelerator. <a href=\"https://github.com/enterprise/startups?ref=augmentedcode.dev\">GitHu…</a></p>",
+      "_words": "and a startups an bill credits for lists my of the to 12 accelerator add apply approved apps are backing blog cloud credit ends every from fund funded ghost github grants grows hetzner i jumps last list m months most need no often on only or partner prices program programs rails rent run runs servers services so software stack startup that then they through tiers top two up user venture when with without you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://augmentedcode.dev/claude-fable-5-nonprofit-spec-kit/",
+      "title": "Plan With the Frontier Model, Build With the Cheap One",
+      "description": "A youth astronomy non-profit I volunteer for needs member records, invoices, donation receipts, and payment reconciliation handled by something better than a shared…",
+      "date": "2026-07-06",
+      "topics": [],
+      "description_html": "<p>A youth astronomy non-profit I volunteer for needs member records, invoices, donation receipts, and payment reconciliation handled by something better than a shared s…</p>",
+      "_words": "the a and club donation for i of payment receipts reconciliation something 10 actually add astronomy at behind better by cheapest checked crm custom day developers features first handled invoices is management member month needed needs non off on ons out paid profit ran rate reach records sat separate shared shelf spreadsheet subscription than that tier too tools top volunteer youth",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

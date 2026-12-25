@@ -1,0 +1,56 @@
+{
+  "url": "https://randycoulman.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://randycoulman.com/blog/2026/10/12/automatiq-transmission/",
+      "title": "Automatiq Transmission",
+      "description": "This week, I start my new job at Automatiq ! As I wrote in early May , I was laid off from Mechanical Orchard earlier this year. After a several month job search,…",
+      "date": "2026-10-12",
+      "topics": [
+        "elixir"
+      ],
+      "description_html": " <p>This week, I start my new job at <a href=\"https://www.automatiq.com/\">Automatiq</a>!</p> <p>As <a href=\"https://randycoulman.com/blog/2026/05/04/looking-for-a-new-role/\">I wrote in early May</a>, I was laid off from <a href=\"https://www.mechanical-orchard.com/\">Mechanical Orchard</a> earlier this year. After a several month job search, I’m h…</p>",
+      "_words": "a i im with as automatiq everyone job new on this ticket to working after always and at automation be deeply earlier early elixir every focus for forward found from grateful happy ill in is ive laid learning looking lot may mechanical month my of off opportunitie orchard out platform polyglot powers reached resale role say search seller several start team that there type was week who wrote year",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://randycoulman.com/blog/2026/05/04/looking-for-a-new-role/",
+      "title": "Looking For a New Role",
+      "description": "If you need someone who can lead software teams in shipping high-quality, sustainable software, mentor newer developers, work effectively with stakeholders, and…",
+      "date": "2026-05-04",
+      "topics": [
+        "community"
+      ],
+      "description_html": " <p>If you need someone who can lead software teams in shipping high-quality, sustainable software, mentor newer developers, work effectively with stakeholders, and gener…</p>",
+      "_words": "a and time to you can i its my of people software with work accomplish amazing an as at be brilliant come developers effectively empathetic end enjoyed for force from generally got great group has high if in last lead learned lets look mechanical mentor multiplier need newer next orchard put quality really shipping someone stakeholders sustainable talk teams the there together ton week what whats when who",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://randycoulman.com/blog/2024/10/16/mix-test-interactive/",
+      "title": "Mix test.interactive",
+      "description": "mix test.interactive is an interactive test runner for Elixir’s ExUnit . It automatically runs your tests using mix test whenever you save a change to your code or…",
+      "date": "2024-10-16",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <p><a href=\"https://hexdocs.pm/mix_test_interactive/readme.html\"><code>mix test.interactive</code></a> is an interactive test runner for Elixir’s <code>ExUnit</code>. It automatically runs your tests using <code>mix test</code> whenever you save a change to your code or tes…</p>",
+      "_words": "test a to it mix interactive ive of or tests the while you your about ago allows almost an and appearance appreciate arguments automatically background change code come development doing driven elixirs exunit for four i in initial interactively is languages modify never number other passed podcast project publicized released runner runs save than this using version w whenever written years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

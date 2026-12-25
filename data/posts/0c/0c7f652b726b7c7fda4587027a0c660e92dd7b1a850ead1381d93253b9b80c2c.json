@@ -1,0 +1,58 @@
+{
+  "url": "https://www.provos.org/index.xml",
+  "posts": [
+    {
+      "link": "https://www.provos.org/p/one-month-running-a-claude-adviser/",
+      "title": "One Month Running a Claude Adviser Across Three Agent Runtimes and Three OSes",
+      "description": "In my previous post on Tasklease , I described a three-machine setup for building FluxShot Editor, my node-based VFX compositor, across macOS, Linux, and Windows.…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>In <a href=\"https://www.provos.org/p/coordinating-ai-agents-across-operating-systems/\">my previous post on Tasklease</a>, I described a three-machine setup for building FluxShot Editor, my node-based VFX compositor, across macOS, Linux, and Windows. Task…</p>",
+      "_words": "a and on agent my runs tasklease test to across an another app based both building carries checks claims cloudflare commit compositor described display durable editor fast fluxshot for from ga gui https i in inbox installed is linux machine macos merge messages node objects os outbound packaging post pr pre previous py queue r2 remote running script setup static suites task that three through tiered verify vfx where windows worker",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.provos.org/p/coordinating-ai-agents-across-operating-systems/",
+      "title": "Coordinating Codex and Claude Across macOS, Linux, and Windows",
+      "description": "I’m building FluxShot Editor, a node-based VFX compositor for macOS, Linux, and Windows, with help from both Claude and Codex. The macOS and Linux versions are…",
+      "date": "2026-11-16",
+      "topics": [
+        "ai-coding",
+        "mac"
+      ],
+      "description_html": "<p>I’m building FluxShot Editor, a node-based VFX compositor for macOS, Linux, and Windows, with help from both Claude and Codex. The macOS and Linux versions are almost…</p>",
+      "_words": "and a linux macos on the to windows with agent codex its needed requests work almost also are based both building but changes claude complete compositor connections editor fit flight fluxshot for from gpu had help im in interrupted it know lot machine needs node of other port pull results session still survive test their those versions vfx whether working",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "9": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.provos.org/p/price-of-insecurity/",
+      "title": "Price of Insecurity: Why Most Companies Choose To Be Insecure",
+      "description": "Corporate insecurity has persisted for decades for reasons unrelated to technology. For most companies, the rational business choice has been to prioritize revenue…",
+      "date": "2026-10-31",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<p>Corporate insecurity has persisted for decades for reasons unrelated to technology. For most companies, the rational business choice has been to prioritize revenue gr…</p>",
+      "_words": "to for engineering has revenue security a alerts almost and ar are be been breach business buy ceos choice cisos companies corporate customers decades dozens fix fundamental growth impossible insecurity investment issues launches like metrics most new of over party persisted prevented prioritize product products quarterly rational reasons requests requiring rewarded score technology tends the third triage unrelated whereas while",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

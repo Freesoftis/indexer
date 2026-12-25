@@ -1,0 +1,60 @@
+{
+  "url": "https://findbrydon.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://findbrydon.com/elsewhere/i-built-my-first-company-because.html",
+      "title": "I built my first company because I couldn't find my place within existing jobs and companies.",
+      "description": "I built my first company because I couldn't find my place within existing jobs and companies. This week I read a story in Stuart Brown's book, Play. A girl couldn't…",
+      "date": "2026-12-18",
+      "topics": [
+        "small-business"
+      ],
+      "description_html": "<p>I built my first company because I couldn't find my place within existing jobs and companies.</p> <p>This week I read a story in Stuart Brown's book, Play. A girl couldn't s…</p>",
+      "_words": "her i a the and couldnt he in mother my of room so this to was with wrong are at be because book browns builders built companies company dance dancer daughters doctor existing find first for founders girl har jobs many meet not nothing on out place play put radio read said school she shes sick sit stepped still story stuart they took want watched week within working your",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://findbrydon.com/elsewhere/i-used-to-think-i-needed.html",
+      "title": "I used to think I needed an investor's yes before I was allowed to build my business.",
+      "description": "I used to think I needed an investor's yes before I was allowed to build my business. Raising capital has never been a required milestone for building a great…",
+      "date": "2026-12-17",
+      "topics": [
+        "software",
+        "investing",
+        "startups"
+      ],
+      "description_html": "<p>I used to think I needed an investor's yes before I was allowed to build my business.</p> <p>Raising capital has never been a required milestone for building a great busines…</p>",
+      "_words": "a you the to business for i before build of software that allowed an and as been building capital computing construction cost could decades ecosystem falling fast feel founder fund fundamental funding great had has investors is it its lot make milestone money my need needed never now paid press raising real required start think this underneath understand used venture was work yes",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://findbrydon.com/elsewhere/its-a-full-house-at-royal.html",
+      "title": "It's a full house at Royal City Brewing & Beer Hall in #Guelph today, and I'm thankful to be in it.",
+      "description": "It's a full house at Royal City Brewing & Beer Hall in #Guelph today, and I'm thankful to be in it. Most of my week happens through a screen. Calls, Signal, posts…",
+      "date": "2026-12-16",
+      "topics": [
+        "conversations",
+        "meeting-people"
+      ],
+      "description_html": "<p>It's a full house at Royal City Brewing &amp; Beer Hall in #Guelph today, and I'm thankful to be in it.</p> <p>Most of my week happens through a screen. Calls, Signal, posts lik…</p>",
+      "_words": "a and in is someone to at i im me over the them they this ago an be beer before book brewing calls can city coffee connected conversations day different doing else for full grateful guelph hall happens has hour house how it its keep like lunch meet met most my nobody of on one or others our own posts room royal same say screen see signal start thankful their through today walks week with word",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

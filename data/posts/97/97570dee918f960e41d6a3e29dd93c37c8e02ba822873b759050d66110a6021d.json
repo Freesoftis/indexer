@@ -1,0 +1,52 @@
+{
+  "url": "https://seroter.com/feed/",
+  "posts": [
+    {
+      "link": "https://seroter.com/2026/12/18/daily-reading-list-december-18-2026-931/",
+      "title": "Daily Reading List – December 18, 2026 (#931)",
+      "description": "That’s a wrap (I think) on work for 2026. I’ll still drip out a few reading lists between now and January 1st, but I’m excited to dial back the day-to-day work for a…",
+      "date": "2026-12-19",
+      "topics": [
+        "reading"
+      ],
+      "description_html": " <p>That’s a wrap (I think) on work for 2026. I’ll still drip out a few reading lists between now and January 1st, but I’m excited to dial back the day-to-day work for a…</p>",
+      "_words": "and a thats to blog day for gemini the work 1st 2026 4 affordable agent an another are autonomous back best between but cadence class couple describe dial drip engineering excited factory fast few garry garrys gbrain gstack helium hes how i ill im in intense introducing january lists model now of on only our out pace reading release relentless runs software still systems tan th think using weeks with word wrap",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://seroter.com/2026/12/17/daily-reading-list-december-17-2026-930/",
+      "title": "Daily Reading List – December 17, 2026 (#930)",
+      "description": "I’m thinking about what projects I’ll quietly work on during these next two weeks. I’m off work, and going to mostly focus on family and fun. But I’ve got a couple…",
+      "date": "2026-12-18",
+      "topics": [
+        "reading"
+      ],
+      "description_html": " <p>I’m thinking about what projects I’ll quietly work on during these next two weeks. I’m off work, and going to mostly focus on family and fun. But I’ve got a couple of…</p>",
+      "_words": "and the to work a during im it ive of on projects what about agents an any areas article been blog break but christmas couple done each either excellent explore family focus fun go going got happens has highlights hood ill language limit makes meaning mostly next off one orchestrating planning post quietly really right rust sense side strengths these thinking this truly two under use vs weeks where you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://seroter.com/2026/12/16/daily-reading-list-december-16-2026-929/",
+      "title": "Daily Reading List – December 16, 2026 (#929)",
+      "description": "Flying back home. If I squint at today’s list, I see a theme around what’s after hello-world with AI systems: governance, security, optimization. [blog] Advancing…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": " <p>Flying back home. If I squint at today’s list, I see a theme around what’s after hello-world with AI systems: governance, security, optimization.</p> <p>[blog] <strong><a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">Advancing fro…</a></strong></p>",
+      "_words": "a that the and blog i in of this with advancing after ai appears around art at author back but changed characteristic chrome cyber defense demanded dramatic everything find finds fix flying focuses frontier gemini governance great hasnt he hello home if is issues knows leaders list many now on optimization point proof right security see shift squint state systems tech theme titanium to todays truly using were whats work world",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

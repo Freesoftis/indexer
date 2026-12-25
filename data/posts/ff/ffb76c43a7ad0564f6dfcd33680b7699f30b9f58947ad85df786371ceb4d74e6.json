@@ -1,0 +1,62 @@
+{
+  "url": "https://blog.artemiev.org/rss/",
+  "posts": [
+    {
+      "link": "https://blog.artemiev.org/home-assistant-house-tracking/",
+      "title": "I Connected Everything. Even the Dishwasher.",
+      "description": "I think I've reached the point where almost every device in the house makes me ask the same question: can I connect it to Home Assistant? And the worst part is that…",
+      "date": "2026-12-14",
+      "topics": [
+        "smart-home",
+        "gadgets",
+        "automation"
+      ],
+      "description_html": "<p>I think I've reached the point where almost every device in the house makes me ask the same question: can I connect it to Home Assistant?</p><p>And the worst part is that th…</p>",
+      "_words": "i the almost and assistant every home house how in is it that to about after answer articles ask automating automation began can connect could device devices different discovered dozens found from gradually into its ive led make makes manufacturers me more my one our part point previous problems question reached same specific started then think together two usually way where with work worst wrote yes",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.artemiev.org/programming-is-dead-long-live-engineering/",
+      "title": "Programming Is Dead. Long Live Engineering",
+      "description": "I've been developing software for many years, and over that time, I've arrived at a rather contradictory conclusion. Programming, as I knew it, is dead. And I'm not…",
+      "date": "2026-12-07",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<p>I've been developing software for many years, and over that time, I've arrived at a rather contradictory conclusion. Programming, as I knew it, is dead. And I'm not g…</p>",
+      "_words": "and i it a been for is ive programming the an architectures arrived as at but code complex conclusion contradictory creating creative dead designing developing do enjoy finding from going has im incredibly itself knew like looks love many me miss never new not outside over point profession rather really sign software solutions something sometimes still systems that time to unconventional understanding what writing years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.artemiev.org/modular-winamp-magnetic-connections/",
+      "title": "Turning Winamp Windows Into Physical Modules",
+      "description": "When I wrote The Feeling of Pressing Play , I wanted a Winamp with buttons I could press and a volume control I could feel under my fingers. I had no idea what the…",
+      "date": "2026-11-30",
+      "topics": [
+        "music-software",
+        "esp32"
+      ],
+      "description_html": "<p>When I wrote <a href=\"https://blog.artemiev.org/the-feeling-of-pressing-play/\">The Feeling of Pressing Play</a>, I wanted a Winamp with buttons I could press and a volume control I could feel under my fingers. I had no idea what the thi…</p>",
+      "_words": "i a and the for like play buttons could my pause using volume wanted winamp with at balance builds control esp32 even feel feeling few fingers had idea indicators interface look looked much no of on one original phone physical press pressing repeat screen separate shuffle slider small smaller sounded thing too touchscreen under what when would wrote",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

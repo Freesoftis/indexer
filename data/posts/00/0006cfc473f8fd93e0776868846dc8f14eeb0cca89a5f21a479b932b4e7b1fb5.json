@@ -1,0 +1,64 @@
+{
+  "url": "https://www.fitzsim.org/blog/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://www.fitzsim.org/blog/?p=840",
+      "title": "Glove82",
+      "description": "I have been using the Glove80 keyboard for a few years now, and it suits me very well. I have some quibbles about the software 1 and hardware. This blog post is…",
+      "date": "2026-08-31",
+      "topics": [
+        "keyboards",
+        "keybindings"
+      ],
+      "description_html": " <p>I have been using the Glove80 keyboard for a few years now, and it suits me very well.</p> <p>I have some quibbles about the software<a href=\"https://www.fitzsim.org/blog/?p=840#footnote1\">1</a> and hardware. This blog post is about…</p>",
+      "_words": "the i keyboard and have keys about extra for hardware height this to 1 12mm a add an are at been blog could decision design detailed f1 f10 f11 f12 few fixing function glove80 has if in is it me mind no now of personally portability post prefer quibbles reduce software some suits th them there through using very was well why wondered would wouldnt years",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.fitzsim.org/blog/?p=797",
+      "title": "gfx1201 on POWER9",
+      "description": "AI GoF disclaimer: I don’t expect this blog post to contribute to frontier AI gain-of-function research or I would refrain from publishing it. Please consider…",
+      "date": "2026-01-18",
+      "topics": [
+        "pc-hardware",
+        "open-source-ai"
+      ],
+      "description_html": " <p><em>AI GoF disclaimer: I don’t expect this blog post to contribute to frontier AI gain-of-function research or I would refrain from publishing it. Please consider support…</em></p>",
+      "_words": "to i of the ai have for frontier it research risks a always and around been blog but card compute consider contribute debates disclaimer discourse dont doom expect experiment from function gain gfx803 gof ii improve is language made miri mitigate models now on open or out please post publishing quality refrain rocm support supporting talos that this try use wanted wanting weights with would",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.fitzsim.org/blog/?p=767",
+      "title": "Lisp ELF toolkit",
+      "description": "I recently needed to generate an ELF binary with both RPATH and RUNPATH entries. I could not figure out how to produce this using linker command line arguments. I…",
+      "date": "2025-04-18",
+      "topics": [
+        "software-libraries"
+      ],
+      "description_html": " <p>I recently needed to generate an <code>ELF</code> binary with both <code>RPATH</code> and <code>RUNPATH</code> entries. I could not figure out how to produce this using linker command line arguments.</p> <p>I was…</p>",
+      "_words": "i elf with a and to an could library linker lisp loaded rpath slime using 1 arguments attempting binary both buffer but c command common considering created empty entries figure file first found gcc generate how inspect inspector it line looking m my needed not out produce promising ql quickload read recently repl runpath script stub switched that the then this was x",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

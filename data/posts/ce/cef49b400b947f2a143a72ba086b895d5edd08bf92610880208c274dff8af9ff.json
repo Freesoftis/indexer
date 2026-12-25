@@ -1,0 +1,59 @@
+{
+  "url": "https://horkan.com/feed",
+  "posts": [
+    {
+      "link": "https://horkan.com/2026/12/12/the-state-of-the-cyber-nation-ten-years-of-the-ncsc-and-the-challenge-of-the-next-decade",
+      "title": "The State of the Cyber Nation: Ten Years of the NCSC and the Challenge of the Next Decade",
+      "description": "Ten years after the establishment of the National Cyber Security Centre, Britain possesses considerable national cyber security capability, yet significant…",
+      "date": "2026-12-12",
+      "topics": [
+        "security"
+      ],
+      "description_html": " <p>Ten years after the establishment of the National Cyber Security Centre, Britain possesses considerable national cyber security capability, yet significant challenges…</p>",
+      "_words": "the and cyber national between of security after argues article balance britain capability centre challenges commercial considerable creation development entrepreneurial erosion establishment evolution examines fragmented funded government innovation institutional it job ncscs possesses publicly relationship remain resilie responsibilities services significant skills support sustainable ten that this years yet",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://horkan.com/2026/12/11/a-national-cyber-action-plan-is-not-a-national-cyber-capability",
+      "title": "A National Cyber Action Plan Is Not a National Cyber Capability",
+      "description": "Britain’s National Cyber Action Plan sets welcome ambitions but exposes serious contradictions between policy and delivery. Successful startup programmes are…",
+      "date": "2026-12-11",
+      "topics": [
+        "security",
+        "digital-policy"
+      ],
+      "description_html": " <p>Britain’s National Cyber Action Plan sets welcome ambitions but exposes serious contradictions between policy and delivery. Successful startup programmes are disappea…</p>",
+      "_words": "cyber the and are in national action ambitions attack being between britains but capabilities capability contradictions cost crisis delivery diluted disappearing economic entr exposes genuine highlights industrial initiatives investment jaguar land midlands of over particularly plan policy prevention prioritising programmes regional remain requires response rover serious sets specialist startup successful sustained underdeveloped welcome west",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://horkan.com/2026/12/10/from-cyber-policy-to-cyber-practice-opening-birmingham-city-universitys-cyber-defence-lab",
+      "title": "From Cyber Policy to Cyber Practice: Opening Birmingham City University’s Cyber Defence Lab",
+      "description": "Reflections on delivering the keynote at Birmingham City University’s new Cyber Defence Lab, the UK’s National Cyber Action Plan, supply chain resilience and…",
+      "date": "2026-12-10",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": " <p>Reflections on delivering the keynote at Birmingham City University’s new Cyber Defence Lab, the UK’s National Cyber Action Plan, supply chain resilience and bridging…</p>",
+      "_words": "the and cyber contents a birmingham education gap introduction accessible action ai at between bridging bringing chain city day defence delivering emerging employment for further had i industry keynote lab launch making more national new of on particularly plan privileg proud reading reflections resilience risk risks security skills supply table timely together uks universitys yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

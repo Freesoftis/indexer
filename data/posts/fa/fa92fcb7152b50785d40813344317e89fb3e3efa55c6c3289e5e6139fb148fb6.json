@@ -1,0 +1,56 @@
+{
+  "url": "https://nik.art/feed/",
+  "posts": [
+    {
+      "link": "https://nik.art/marketing-a-little-too-early/",
+      "title": "Marketing a Little Too Early",
+      "description": "The day before the card show where I vended for the first time began, the organizers posted a big ad online about the next one. My gut reaction was that it felt out…",
+      "date": "2026-12-19",
+      "topics": [
+        "marketing",
+        "exhibitions"
+      ],
+      "description_html": " <p>The day before the card show <a href=\"https://nik.art/lessons-from-my-first-card-show-as-a-vendor/\">where I vended for the first time</a> began, the organizers posted a big ad online about the next one. My <a href=\"https://nik.art/gut-first-information-second/\">gut reaction</a> was that it felt out o…</p>",
+      "_words": "the a about it because current event in next one out was ad and announcement be before began being big but card created day door during even felt first for four from gut happened hasnt hindsight however i immediately months more my not now of online organizers people place play point posted proved ran reaction show smart so talk talking th that this time to vended visible when where why",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://nik.art/ai-documents-at-work/",
+      "title": "AI Documents at Work",
+      "description": "When it comes to planning, AI is like a helium machine: It’ll blow up even the smallest idea to the size of your head and bigger. You throw in three starting points…",
+      "date": "2026-12-18",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": " <p>When it comes to planning, AI is like a helium machine: It’ll blow up even the smallest idea to the size of your head and bigger. You throw in three starting points f…</p>",
+      "_words": "the to a in and for generate it itll lies like not of your 18 60 accept ai ais as bigger blow comes course coworker each even final get hand head helium hey humans idea immediately immense is look lot machine new next online outline output page pages planning points power problem result seconds six size smallest so started starting straight tendency them three throw up when why work you",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://nik.art/throwing-the-wool-into-the-fire/",
+      "title": "Throwing the Wool Into the Fire",
+      "description": "There used to be a time when tracking my to-dos on little slips of paper worked fine. I’d grab a piece of paper, write down the next five to ten things I had to get…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": " <p>There used to be a time when tracking my to-dos on little slips of paper worked fine. I’d grab a piece of paper, write down the next five to ten things I had to get d…</p>",
+      "_words": "a to it of on the and but done dos i id list next paper sometimes then took was always arrive as at be before bigger course crossed day digital down fine five fully get grab had items keep little more move my never off old one or perfect piece slips so start system tackled ten them there they things time tracking ultimately used week well were when worked would write",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "19": 1
+      }
+    }
+  ]
+}

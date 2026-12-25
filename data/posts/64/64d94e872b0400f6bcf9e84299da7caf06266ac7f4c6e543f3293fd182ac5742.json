@@ -1,0 +1,62 @@
+{
+  "url": "https://blog.delightql.org/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.delightql.org/post/2026/12/05/functions-as-tables/",
+      "title": "Functions as Tables",
+      "description": "TL;DR The delightql programming language tries to unify the syntax for tables and functions to show their close relationship. When functions branch via conditions,…",
+      "date": "2026-12-05",
+      "topics": [
+        "functions",
+        "sql",
+        "programming-languages"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong></p> <p>The delightql programming language tries to unify the <strong>syntax</strong> for tables and functions to show their close relationship. When functions branch via conditions, th…</p></blockquote>",
+      "_words": "grade the to conditions functions 70 75 80 90 a an and are arms as b branch c case close d delightql determin determinism dr else f favors for if implicit involves language logic modeled non often one other over programming provide relational relationship result results rows semantic show switch syntactically syntax table tables temporal that their these this tl tries typical unify via vs when",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://blog.delightql.org/post/2026/11/06/treesitter-as-compiler-front-end/",
+      "title": "Why Treesitter?",
+      "description": "The delightql language implementation uses the tree-sitter parser generator as its front-end. The TLDR for this decision is simple: keep the tooling tied directly to…",
+      "date": "2026-11-06",
+      "topics": [
+        "parsing",
+        "programming-languages",
+        "trees"
+      ],
+      "description_html": "<p>The delightql language implementation uses the tree-sitter parser generator as its front-end.</p> <p>The TLDR for this decision is simple:</p> <ol> <li>keep the tooling tied directly to…</li></ol>",
+      "_words": "the of for i is language this exact grammar one same source to truth use a and as can create decision delightql directly end explains explanatory formal front generator highlighting implementation in its just keep languages neovim ob parse parser points post rest self simple sitter specification syntax text that these think tied tldr tooling tree two uses",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blog.delightql.org/post/2026/10/23/squinglish-sqls-inconsistent-calling-conventions/",
+      "title": "Squinglish: SQL's Inconsistent Calling Conventions",
+      "description": "One of the main motivations for writing delightql was to provide a more consistent syntax for querying a database. There have been many criticisms raised about SQL’s…",
+      "date": "2026-10-23",
+      "topics": [
+        "sql"
+      ],
+      "description_html": "<p>One of the main motivations for writing delightql was to provide a more <strong>consistent</strong> syntax for querying a database.</p> <p>There have been many criticisms raised about SQL’s…</p>",
+      "_words": "for a is the and syntax calling convention more of there about abstraction are been both bugbear but classically consistent criticisms database delightql function functions have implicit inconsistent invoking main many motivations my no nothing one opaque operations order particular predicates provide querying raised relational reusability sqls subroutine than these to true useful was writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    }
+  ]
+}

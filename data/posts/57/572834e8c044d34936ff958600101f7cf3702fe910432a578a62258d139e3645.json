@@ -1,0 +1,50 @@
+{
+  "url": "https://karamatli.com/index.xml",
+  "posts": [
+    {
+      "link": "https://karamatli.com/posts/git-repository-in-dropbox-corruption/",
+      "title": "Why Git repositories in Dropbox get corrupted, and how to sync them safely",
+      "description": "Keeping a Git repo in Dropbox, Google Drive, iCloud Drive, or OneDrive mostly works, until it doesn’t. Git keeps a repo consistent by changing its many small files…",
+      "date": "2026-12-14",
+      "topics": [
+        "git"
+      ],
+      "description_html": "Keeping a Git repo in Dropbox, Google Drive, iCloud Drive, or OneDrive mostly works, until it doesn’t. Git keeps a repo consistent by changing its many small files in…",
+      "_words": "a git that and by drive files in its order repo apps back branches built bundle but careful changing closes come commits consistent deleted doesnt done drop dropbox end file gaps gits google hand i icloud ignore instead it keeping keeps leaves local lock maintainer many missing mostly objects of off onedrive or own pointing refs repocapsule server silently small suggested sync syncing the them to tool until up works",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://karamatli.com/posts/network-isolated-kvm-sandbox-ai-agents/",
+      "title": "Network-restricted, hardened Linux VMs for AI agents and untrusted code",
+      "description": "Between supply chain attacks and increasingly capable AI coding agents, you’re already running code you’ve never read, with your own privileges. Instead of…",
+      "date": "2026-07-21",
+      "topics": [
+        "ai-security",
+        "virtualization",
+        "ai-agents"
+      ],
+      "description_html": "Between supply chain attacks and increasingly capable AI coding agents, you’re already running code you’ve never read, with your own privileges. Instead of sandboxing…",
+      "_words": "the and a agents kvm sandbox vm with actually address ai all already any attacks between boundary but can capable chain code coding command companion containers creates development editor environment hardened has host increasingly individual inside instead internet lan network never no of one or other own plain private privileges put reach read route running sandboxing supply that to tool tools verifies whole your youre youve",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://karamatli.com/phd-thesis/",
+      "title": "PhD Thesis",
+      "description": null,
+      "date": "2001-01-01",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://jamiemetzl.com/feed/",
+  "posts": [
+    {
+      "link": "https://jamiemetzl.com/educating-peak-humans-in-the-age-of-ai/",
+      "title": "Educating Peak Humans in the Age of AI",
+      "description": "I’ve been thinking a lot recently about the fantastic education I received and the essential role it has played in virtually every aspect of my life. Now that our…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai",
+        "ai-in-education"
+      ],
+      "description_html": " <p>I’ve been thinking a lot recently about the fantastic education I received and the essential role it has played in virtually every aspect of my life. Now that our inc…</p>",
+      "_words": "my of the a and education i has it me that thinking able about appreciation are around as aspect aspects at b been best better capable deep depths develop essential even every explore fantastic helped human humanist humanity in increasingly its ive life lot machines more now our own place played received recently replicate responsibilities richer role some to understand value virtually within world",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jamiemetzl.com/reimagining-cancer-care-in-the-age-of-ai-and-biotechnology/",
+      "title": "Reimagining Cancer Care in the Age of AI and Biotechnology",
+      "description": "I was deeply honored to be invited as the opening keynote speaker last week for the San Antonio Breast Cancer Symposium (SABCS), the largest breast cancer gathering…",
+      "date": "2026-12-14",
+      "topics": [
+        "cancer",
+        "medicine",
+        "biology"
+      ],
+      "description_html": " <p>I was deeply honored to be invited as the opening keynote speaker last week for the <a href=\"https://sabcs.org/\">San Antonio Breast Cancer Symposium</a> (SABCS), the largest breast cancer gathering i…</p>",
+      "_words": "the cancer and as breast i of to was 000 12 a antonio be bringing could deeply des experts explore extraordinary for fundamentally future gathering health healthcare honored how human in invited it keynote largest last leading oncologists oncology opening opportunity other professionals researchers reshape sabcs san some speaker symposium technological today together transformations underway week with wonderful world worlds",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jamiemetzl.com/when-intelligence-takes-form-the-future-of-ai-and-robotics/",
+      "title": "When Intelligence Takes Form: The Future of AI and Robotics",
+      "description": "One of the great ironies of our emerging age of artificial intelligence is that machines can today solve mathematical problems that would stump most humans but…",
+      "date": "2026-12-02",
+      "topics": [
+        "ai",
+        "ai-business"
+      ],
+      "description_html": " <p>One of the great ironies of our emerging age of artificial intelligence is that machines can today solve mathematical problems that would stump most humans but strugg…</p>",
+      "_words": "that activities of a for humans is perform physical the we age ago almost are artificial austrian born but can challenging child computers consider decades easier emerging go granted great hans intellectually intelligence ironies machines many mathematical moravec most noting observed old one our phenomenon problems roboticist solve struggle stump takes than there thinking this three to today without would year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

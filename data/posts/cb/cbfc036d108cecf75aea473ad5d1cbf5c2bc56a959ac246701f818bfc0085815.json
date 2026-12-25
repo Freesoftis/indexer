@@ -1,0 +1,48 @@
+{
+  "url": "https://www.themoscowtimes.com/rss/news",
+  "posts": [
+    {
+      "link": "https://www.themoscowtimes.com/2026/12/19/at-least-9-injured-in-fire-at-moscow-restaurant-during-christmas-brunch-a812576",
+      "title": "At Least 9 Injured in Fire at Moscow Restaurant During Christmas Brunch",
+      "description": "The fire at the Butler restaurant near…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "The fire at the Butler restaurant near Patriarch…",
+      "_words": "a the at butler childrens entertainer fire magic near patriarchs performed ponds reportedly restaurant started that trick went when wrong",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
+      "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
+      "description": "The facility is part of the Defense Ministry’s 413th Military Hospital,…",
+      "date": "2026-12-19",
+      "topics": [
+        "hospitals"
+      ],
+      "description_html": "The facility is part of the Defense Ministry’s 413th Military Hospital, w…",
+      "_words": "of the and 413th as centers defense facility for full has hospital ill invasion is key military ministrys one part rehabilitation russias scale served since soldiers treatment ukraine which wounded",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.themoscowtimes.com/2026/12/19/ukrainian-drones-reportedly-target-major-russian-helicopter-plant-in-rostov-on-a812572",
+      "title": "Ukrainian Drones Reportedly Target Major Russian Helicopter Plant in Rostov-on-Don",
+      "description": "Rostvertol, which has been in operation for nearly 90…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Rostvertol, which has been in operation for nearly 90 yea…",
+      "_words": "the mi 26 26t 90 and been civilian for has heavy helicopter in is its lift manufacturer nearly of only operation rostvertol serial variant which worlds years",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

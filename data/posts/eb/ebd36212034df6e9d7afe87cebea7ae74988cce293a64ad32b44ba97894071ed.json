@@ -1,0 +1,62 @@
+{
+  "url": "https://mindthenerd.com/rss/",
+  "posts": [
+    {
+      "link": "https://mindthenerd.com/my-love-hate-relationship-with-ai-as-a-solo-developer/",
+      "title": "My Love-Hate Relationship with AI as a Solo Developer",
+      "description": "My Love-Hate Relationship with AI as a Solo Developer 2:00 a.m. The cursor blinks. My sanity does not. I've been staring at this screen for six hours. Yesterday,…",
+      "date": "2026-03-15",
+      "topics": [
+        "using-ai",
+        "ai-coding",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p><strong>My Love-Hate Relationship with AI as a Solo Developer</strong></p><p><strong>2:00 a.m. The cursor blinks. My sanity does not.</strong></p><p>I've been staring at this screen for six hours. Yesterday, everyt…</p>",
+      "_words": "the my a another ai and been i is with 00 2 angle application as asked at back blinks cheerfully clean complete conversation cursor darker deeper developer do does everything expen fine for gets golden hate hole hours ive like logic look love m more nonsense not producing prompt queries rabbit relationship retriever sanity screen scroll six solo staring taxes thats theory this through to try worked yesterday yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mindthenerd.com/the-four-tier-system-for-deep-focus-how-to-structure-your-time-once-your-projects-are-sorted/",
+      "title": "The Four-Tier System for Deep Focus: How to Structure Your Time Once Your Projects Are Sorted",
+      "description": "Part 2 of 2 - Read Part 1 The Night I Chose Coffee Last week, this article didn't happen. It was supposed to. I had the outline and the evening planned on Thursday…",
+      "date": "2026-02-23",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p><strong>Part 2 of 2 -</strong><a href=\"https://mindthenerd.com/the-ancient-secret-to-focus-why-your-projects-stall-and-how-to-fix-it/\"><strong> Read Part 1</strong></a></p><h2><strong>The Night I Chose Coffee</strong></h2><p>Last week, this article didn't happen.</p><p>It was supposed to. I had the outline and the evening planned on Thursday night…</p>",
+      "_words": "the night 2 a and i it my on part to tuesday week 1 about an article bled brain business call came care chose coffee customer didnt evening everything get had happen if ill in into is isnt lamp last next of option outline planned read relationship reshuffling saying setup so sunlight supposed tea tells that then this thursday urgent urgently warm was wednesd where which work writer writing you youre",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mindthenerd.com/the-ancient-secret-to-focus-why-your-projects-stall-and-how-to-fix-it/",
+      "title": "The Ancient Secret to Focus: Why Your Projects Stall (And How to Fix It)",
+      "description": "Part 1 of 2 The Question Nobody Really Asks A few days ago, someone asked me: “ How do you get so many projects done at once? And where do you even find the time?” I…",
+      "date": "2026-02-08",
+      "topics": [
+        "side-projects",
+        "productivity"
+      ],
+      "description_html": "<p><em>Part 1 of 2</em></p><h2><strong>The Question Nobody Really Asks</strong></h2><p>A few days ago, someone asked me: “<em>How do you get so many projects done at once? And where do you even find the time?”</em></p><p>I smil…</p>",
+      "_words": "i the a do time and at dont question because but find once projects really you 1 2 about ago all am an answer asked asks create days didnt done even few gave gesture get have heres honest how importantly it know many me most nobody not observation of one part passing polite shrugged smiled so someone them truth was wasnt wh where",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "9": 2,
+        "16": 1
+      }
+    }
+  ]
+}

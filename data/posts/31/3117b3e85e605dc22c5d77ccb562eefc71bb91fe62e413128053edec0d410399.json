@@ -1,0 +1,58 @@
+{
+  "url": "https://devcyc.life/rss/",
+  "posts": [
+    {
+      "link": "https://devcyc.life/reviews-on-ai/",
+      "title": "Reviews on AI",
+      "description": "Hello, I'm Michael Sun , building Metaessen which can manage bookmarks, notes, or tasks practically and be used as a bookmark manager or note-taking app. Since the…",
+      "date": "2026-11-23",
+      "topics": [
+        "ai",
+        "using-ai"
+      ],
+      "description_html": "<p>Hello, I'm <a href=\"https://x.com/metaessen/?ref=devcyc.life\">Michael Sun</a>, building <a href=\"https://metaessen.com/?ref=devcyc.life\">Metaessen</a> which can manage bookmarks, notes, or tasks practically and be used as a bookmark manager or note-taking app.</p><p>Since the AI c…</p>",
+      "_words": "and ai a i it or programming the to about according after analysis app as avoid based be become began bookmark bookmarks building can companies confronting deceptive domain done experiences feelings find flooding has have hello im impossible in instinctive lot manage manager marketing metaessen michael my note notes of other practically since sun taking tasks temporary that things thinking this threat used using whether which with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://devcyc.life/one-a4-paper-in-the-virtual-world-4096-characters/",
+      "title": "One A4 paper in the virtual world -- 4096 characters",
+      "description": "Hi, I'm Michael Sun , the author of Metaessen which can manage bookmarks, notes, or tasks practically by simulating the real world. I encountered one problem when I…",
+      "date": "2026-11-19",
+      "topics": [],
+      "description_html": "<p>Hi, I'm <a href=\"https://x.com/metaessen/?ref=devcyc.life\">Michael Sun</a>, the author of <a href=\"https://metaessen.com/?ref=devcyc.life\">Metaessen</a> which can manage bookmarks, notes, or tasks practically by simulating the real world.</p><p>I encountered one problem when I des…</p>",
+      "_words": "the of number to character limit metaessen stored text by i is purpose whether and author bookmarks can design designed encountered hi if im limitation main manage michael notes one or originally philosophy practically problem real reasonable required simulating solve sun tasks whats when which world",
+      "_counts": {
+        "0": 11,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://devcyc.life/current-ai-is-like-the-film-company-producing-tv-series-or-movies/",
+      "title": "Current AI is like the film company producing TV series or movies",
+      "description": "Hey, how are you? I'm Michael Sun , the author of the resource manager Metaessen which can manage bookmarks, notes, tasks, project, etc. Intelligence is like…",
+      "date": "2026-06-23",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>Hey, how are you? I'm <a href=\"https://x.com/metaessen/?ref=devcyc.life\">Michael Sun</a>, the author of the resource manager <a href=\"https://metaessen.com/?ref=devcyc.life\">Metaessen</a> which can manage bookmarks, notes, tasks, project, etc.</p><p><strong>Intelligence</strong> is like yourself,…</p>",
+      "_words": "the is of or company experiences film in intelligence like output real world a actors ai are artificial author bookmarks by can creates current directors embedded enacted etc false films format guidance hey how im into it manage manager metaessen michael notes own practice project reality resource scrip simulated sun tasks this under which you your yourself",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

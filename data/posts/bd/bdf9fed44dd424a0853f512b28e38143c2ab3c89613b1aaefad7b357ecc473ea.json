@@ -1,0 +1,61 @@
+{
+  "url": "https://eshumarneedi.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://eshumarneedi.com/2026/12/15/stop-trying-to-make-computer.html",
+      "title": "Stop Trying to Make Computer Use Agents Happen",
+      "description": "Casey Newton, writing at Platformer : Skydive is a new way to control your computer with your voice, and since launching on Monday it has been the talk of the…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>Casey Newton, <a href=\"https://www.platformer.news/openais-skydive-feels-like-the-future/?ref=platformer-newsletter\">writing</a> at <em>Platformer</em>:</p> <blockquote> <p>Skydive is a new way to control your computer with your voice, and since launching on Monday it has been the talk of the timeline…</p></blockquote>",
+      "_words": "the to on and skydive a each he it of your agent animate at attach badges been booth casey computer control few floating friday game going got hard has his invoked is its keep laptop launching mac monday move name new newton next not opened over paper photo platformer play player rock scissors score screen seconds see since som talk time timeline told voice was way weinstein why winning with writing",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://eshumarneedi.com/2026/12/14/apple-indefinitely-delays-live-rewind.html",
+      "title": "Apple Indefinitely Delays Live Rewind and Siri Recap Over Privacy Concerns",
+      "description": "Chance Miller, reporting for 9to5Mac : Apple is postponing the release of its two new Audio Intelligence features for Apple Watch. In a statement to 9to5Mac, the…",
+      "date": "2026-12-14",
+      "topics": [
+        "siri",
+        "watches"
+      ],
+      "description_html": " <p>Chance Miller, <a href=\"https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/\">reporting</a> for <em>9to5Mac</em>:</p> <blockquote> <p>Apple is postponing the release of its two new Audio Intelligence features for Apple Watch.</p> <p>In a statement to 9to5Mac, the compa…</p></blockquote>",
+      "_words": "apple and the to watch 9to5mac audio features for in intelligence is of public statement 12 4 a address apples as available beta chance company convenient delaying developers feedback full he it its launch live miller new o offers postponing prints recap refine release remain reporting rewind says series siri testers that them two ultra users will works",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://eshumarneedi.com/2026/12/13/the-safe-ai-act-is.html",
+      "title": "The SAFE AI Act Is a Good Start",
+      "description": "Section 802 of the SAFE AI Act (a backronym of “Safe and Accountable Federal Evaluations of Artificial Intelligence Act”), a bill to regulate the artificial…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-risks",
+        "ai-regulation"
+      ],
+      "description_html": " <p>Section 802 of the <a href=\"https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\">SAFE AI Act</a> (a backronym of “Safe and Accountable Federal Evaluations of Artificial Intelligence Act”), a bill to regulate the artificial intellige…</p>",
+      "_words": "of a the to act and artificial for injuries intelligence safe 1 802 accountable action ai all any are backronym be bill california care cause defamation degree democrat developer evaluations except exercised factually federal foreseeable frontier if industry jacobs liable model office p party reasonably regardless regulate representative respect sara section shall third via with",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

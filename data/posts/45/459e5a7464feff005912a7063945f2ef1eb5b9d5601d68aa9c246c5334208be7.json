@@ -1,0 +1,57 @@
+{
+  "url": "https://rossabaker.com/index.xml",
+  "posts": [
+    {
+      "link": "https://rossabaker.com/notes/december-adventure-2026-12-18/",
+      "title": "December Adventure, 2026: Day 18",
+      "description": "Yesterday was fun, and today was less so. My nix derivation, which publishes the site, was broken for multiple reasons that I didn’t notice yesterday. I had to…",
+      "date": "2026-12-19",
+      "topics": [
+        "svg"
+      ],
+      "description_html": "<p>Yesterday was fun, and today was less so. My nix derivation, which publishes the site, was broken for multiple reasons that I didn’t notice yesterday.</p> <p>I had to rewrit…</p>",
+      "_words": "was my the for i had in page site which yesterday a all and because broken by caught checking concatening connect derivation didnt english exported exporting fun haunt html interesting into is it languages leaking less licenses link loading most multiple nix notice now once only problem pseudeoelement publishes reasons rewrite running so started svg table that them to today together top",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rossabaker.com/notes/december-adventure-2026-12-17/",
+      "title": "December Adventure, 2026: Day 17",
+      "description": "Today was fun . I replaced a Hugo shortcode with a <cromulent-icon> tag. From there, I could pattern match on the sxml and write plain Scheme to interpret and expand…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>Today was <strong>fun</strong>. I replaced a Hugo shortcode with a <code>&lt;cromulent-icon&gt;</code> tag. From there, I could pattern match on the sxml and write plain Scheme to interpret and expand t…</p>",
+      "_words": "a the and cromulent another i icon in is to with an been begin but cleaned cleaner could day dealing deterministic expand for from fun got haunt have html hugo id im inline instead interpret into introducing its match moving my namespace non of on pattern plain problem reader reference replaced scheme shortcode starts stripped svg sxml tag tags that there this today until up w3c was why would write xml",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rossabaker.com/notes/december-adventure-2026-12-16/",
+      "title": "December Adventure, 2026: Day 16",
+      "description": "Migrated a couple more slash pages to Haunt without incident. The next hurdle is the /connect page, with its Hugo short codes. I had a few Org macros that each…",
+      "date": "2026-12-17",
+      "topics": [
+        "hugo",
+        "icons"
+      ],
+      "description_html": "<p>Migrated a couple more slash pages to Haunt without incident. The next hurdle is the <code>/connect</code> page, with its Hugo short codes. I had a few Org macros that each genera…</p>",
+      "_words": "the hugo a haunt shortcode that to an i icon in or with and are can case checks codes connect couple cromulent custom each either element elisp exporting few function generated generates had hurdle im incident into is it its latter macro macros migrated more next now of one org page pages pipeline process ran reduced replacing rewrite short slash so those were whether without",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

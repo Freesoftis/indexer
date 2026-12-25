@@ -1,0 +1,58 @@
+{
+  "url": "https://karnwong.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/",
+      "title": "Linux Distro does matter for software development",
+      "description": "Well, sort of. For most software, you probably don't notice that you are using a different distro when working on them, but when the distro does get in your way, you…",
+      "date": "2026-12-16",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>Well, sort of. For most software, you probably don't notice that you are using a different distro when working on them, but when the distro does get in your way, you…</p>",
+      "_words": "distro you different its on a derivatives get is it most package the when also and another apt arch are based because but cant common constantly debian difference distros dnf does dont e entails fedora for has in manager many miss nag notice obvious of pacman probably software sort that them uses using versions way well what which will with working youll your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/",
+      "title": "Apparently you can use SIG's agent-sandbox for ephemeral VMs",
+      "description": "If you run agents in production, you definitely should utilize sandboxes. Without sandboxes, your agents can roam free, and probably try to do funny things you don't…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-agents",
+        "sandboxing",
+        "virtualization"
+      ],
+      "description_html": "<p>If you run agents in production, you definitely should utilize sandboxes. Without sandboxes, your agents can roam free, and probably try to do funny things you don't…</p>",
+      "_words": "a agents and sandbox you has if on other sandboxes things to your access agent already among approve be board can collaborate coordinate definitely do dont fit for free funny great how in info instance is kubernetes message more mount my network of previous probably production public restricted roam run running should talk tasks team this tldr topic try use utilize with without works would",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/",
+      "title": "In-place postgres upgrade with CloudNativePG",
+      "description": "Background For workloads requiring persistent data (read: data isn't lost when you restart a service), the said persistent data has to be written somewhere. Storing…",
+      "date": "2026-12-08",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<h2>Background<a href=\"https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/#background\"></a> </h2> <p>For workloads requiring persistent data (read: data isn't lost when you restart a service), the said persistent data has to be written somewhere. Storing d…</p>",
+      "_words": "data but to which a an be database for is isnt means persistent sqlite workloads you actual as background by can concurrent databas disk doesnt embedded files get harder has heavy higher ideal it itll its latency lost need on query raw read requiring restart said service somewhere sql still storing support the there this use when with works write writes written youll",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

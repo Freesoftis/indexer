@@ -1,0 +1,62 @@
+{
+  "url": "https://john.onolan.org/rss/",
+  "posts": [
+    {
+      "link": "https://john.onolan.org/ampcode/",
+      "title": "The next jump",
+      "description": "In my experience over the past few years of building software using AI tools, I've found that it follows a relatively consistent pattern. Discover tool or workflow,…",
+      "date": "2026-12-15",
+      "topics": [
+        "using-ai",
+        "ai-and-jobs",
+        "ai-coding"
+      ],
+      "description_html": "<p>In my experience over the past few years of building software using AI tools, I've found that it follows a relatively consistent pattern.</p><ul><li>Discover tool or workflow, un…</li></ul>",
+      "_words": "a of ai the as i in my new that tools you advancement and any building can capability career comfortable complacent consistent discover everything evolution experience felt few follows for found full get has into it ive level limits mostly normal now or other over past pattern plateau possible psychosis reach realize relatively remember repeat settling software technology thats tool unlike unlocking using while workflow years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://john.onolan.org/i-built-a-cli-for-ghost/",
+      "title": "I built a CLI for Ghost",
+      "description": "Recently, I've found my preferred way to interact with lots of products is getting Claude to use a CLI tool, and then just talking to it out loud about what I want…",
+      "date": "2026-03-23",
+      "topics": [
+        "command-line"
+      ],
+      "description_html": "<p>Recently, I've found my preferred way to interact with lots of products is getting Claude to use a CLI tool, and then just talking to it out loud about what I want to…</p>",
+      "_words": "to it i a and cli in be just out see tool what 10+ about an available but by called claude could doing essentially everything exercise expected for found getting ghost ghst happen if interact interesting is its ive like lot lots loud made makes mcp more mostly my of our own preferred product products recently so spent talking than the then this turned ui use want was way weve with would years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://john.onolan.org/open-source-in-the-age-of-ai/",
+      "title": "Open Source in the age of AI",
+      "description": "Early 2026 is a very weird time to be an open source maintainer. On the one hand, the burden of codebase maintenance has dropped dramatically. Small teams with long…",
+      "date": "2026-02-26",
+      "topics": [
+        "open-source",
+        "open-source-ai"
+      ],
+      "description_html": "<p>Early 2026 is a very weird time to be an open source maintainer. </p><p>On the one hand, the burden of codebase maintenance has dropped dramatically. Small teams with long t…</p>",
+      "_words": "the of open source a are hand on some to 2026 ability accomplish achieves an and any at be before built burden changing codebase degree dramatically dropped dynamics early ever face foundations has have increasingly industry is lists long looking maintainer maintenance more now o one other point project projects rapidly reality shaky small software success teams than that time todo upon very weird will with",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

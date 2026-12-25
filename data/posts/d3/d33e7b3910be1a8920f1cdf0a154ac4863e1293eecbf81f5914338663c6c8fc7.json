@@ -1,0 +1,60 @@
+{
+  "url": "https://journeysthroughglass.net/rss/",
+  "posts": [
+    {
+      "link": "https://journeysthroughglass.net/my-wallpaper-moves/",
+      "title": "My Wallpaper Moves",
+      "description": "I've been using my MacBook Pro more recently, since the screen on my Framework broke and I haven't got around to ordering the new part yet. But I've come across a…",
+      "date": "2026-08-03",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>I've been using my MacBook Pro more recently, since the <a href=\"https://x.com/chrishannah/status/2070908456718967271/photo/1?ref=journeysthroughglass.net\">screen on my Framework broke</a> and I haven't got around to ordering the new part yet. But I've come across a new…</p>",
+      "_words": "and an ive my on wallpaper but got much new spending the to a accent across after animated app around aside been broke can changing colour come do framework from generally great has havent i macbook machine macos more move not now of omarchy ordering part pro r recently ricing screen setting since thanks that theres they time tons too unixporn using wallpapers wallspace years yet you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://journeysthroughglass.net/a-month-with-omarchy/",
+      "title": "A Month with Omarchy",
+      "description": "I wrote in September that I was starting a new journey , with a new Framework laptop that was running Omarchy . I wasn't sure how I'd report back on my experience,…",
+      "date": "2025-10-12",
+      "topics": [
+        "framework-laptop",
+        "laptops"
+      ],
+      "description_html": "<p>I wrote in September that I was <a href=\"https://journeysthroughglass.net/a-new-journey/\">starting a new journey</a>, with a new Framework laptop that was running <a href=\"https://omarchy.org/?ref=journeysthroughglass.net\">Omarchy</a>. I wasn't sure how I'd report back on my experience, but…</p>",
+      "_words": "a i my that and as framework is its new omarchy pc was 13 2 albeit all back been both browse but computers current do experience for gaming good got have how id in installed ive journey just laptop month mostly now of on opinions over play primarily probably purchased really recently report right running seeing september share starting still stock sure the these time to use wasnt web with world wrote",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://journeysthroughglass.net/a-new-journey/",
+      "title": "A New Journey",
+      "description": "I started this blog as a way to document my journey about using the iPad Pro more. Specifically because of the iPadOS 26 announcement. I wrote about how that went at…",
+      "date": "2025-09-13",
+      "topics": [
+        "ipad",
+        "framework-laptop"
+      ],
+      "description_html": "<p>I started this blog as a way to document my journey about using the iPad Pro more. Specifically because of the iPadOS 26 announcement. I <a href=\"https://journeysthroughglass.net/i-need-to-talk-about-the-ipad-again/\">wrote about how that went</a> at…</p>",
+      "_words": "i the to about want a because journey my new of this using 13 26 am and announcement as at august blog but chose computer computers control could detailed document end enjoy essence every everything experienc framework hours how in ipad ipados is its learn more now omarchy on one out pro reason running so specifically spend started that things try way went what which with writing wrote",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://cybereality.com/feed/",
+  "posts": [
+    {
+      "link": "https://cybereality.com/first-commercial-release-on-degine-cute-desktop-pet/?utm_source=rss&utm_medium=rss&utm_campaign=first-commercial-release-on-degine-cute-desktop-pet",
+      "title": "First Commercial Release on Degine, Cute Desktop Pet",
+      "description": "Managed to put together a quick mini-game in a weekend, all using Gemini Neon on my AMD tablet. This was an idea I’ve been playing with for a while, for a simple…",
+      "date": "2026-12-09",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": " <p>Managed to put together a quick mini-game in a weekend, all using Gemini Neon on my AMD tablet. This was an idea I’ve been playing with for a while, for a simple “des…</p>",
+      "_words": "a my for game on was and been day desktop in tablet to with 2 2d about all amd an antigravity at bigger but coding decided doing ended first focused full gemini getting google had hand hours idea ive just last like managed mini moved neon one pet physics planning playing projects prototy put quick rig simple so spent the this together too try up using vibe week weekend while whole windows without",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://cybereality.com/first-real-time-look-at-degine-with-the-polygirl-demo-release/?utm_source=rss&utm_medium=rss&utm_campaign=first-real-time-look-at-degine-with-the-polygirl-demo-release",
+      "title": "First Real-Time Look at Degine with the POLYGIRL Demo Release",
+      "description": "After 3 years of coding, finally got out a real-time demo for my solo OpenGL engine, Degine. There’s a couple 3D projects in production, and POLYGIRL is the first…",
+      "date": "2026-11-23",
+      "topics": [
+        "graphics-programming",
+        "creative-coding",
+        "3d-graphics"
+      ],
+      "description_html": " <p>After 3 years of coding, finally got out a real-time demo for my solo OpenGL engine, Degine. There’s a couple 3D projects in production, and POLYGIRL is the first thi…</p>",
+      "_words": "a and can demo for i on out polygirl theres 3 3d after andres but by chat coding compatibility couple degine desktop devices engine finally first fix games got graphics had hernandez in including interactivity io iphone is it itch its launched live mark mini mobile more my need now of opengl planned primarily production projects real runs so solo start still the thing though time to try voice webgl what which with years you yourself",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://cybereality.com/3d-media-player-rendepth-revamped/?utm_source=rss&utm_medium=rss&utm_campaign=3d-media-player-rendepth-revamped",
+      "title": "3D Media Player Rendepth Revamped",
+      "description": "Rendepth just got a massive update, basically revamping the whole app. This is my 3D media player for viewing of both native stereo 3D media content, or really any…",
+      "date": "2026-10-13",
+      "topics": [
+        "3d-graphics",
+        "videos",
+        "software-releases"
+      ],
+      "description_html": " <p>Rendepth just got a massive update, basically revamping the whole app. This is my 3D media player for viewing of both native stereo 3D media content, or really any st…</p>",
+      "_words": "3d the a is of or and for in media new photo really rendepth video viewing 2d additions any app as basically blu both browser but companion content converted do dvd end features from got higher into just license lot many massive my native other packed playback player plus pro quite ray require revamping sites standard stereo streaming support this update watching web whole with youtube",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

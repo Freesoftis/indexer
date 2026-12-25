@@ -1,0 +1,51 @@
+{
+  "url": "https://zackproser.com/rss/feed.xml",
+  "posts": [
+    {
+      "link": "https://zackproser.com/blog/granola-claude-code-meeting-to-test",
+      "title": "Turn Granola Meeting Notes Into a Failing Test With Claude Code",
+      "description": "Use two conflicting Granola meeting notes in…",
+      "date": "2026-12-15",
+      "topics": [
+        "testing",
+        "bugs"
+      ],
+      "description_html": "Use two conflicting Granola meeting notes in Claud…",
+      "_words": "the acceptance an and claude code conflicting example failure fix granola in meeting notes python reproduce run test to two use verify write",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://zackproser.com/blog/inside-fragbreak",
+      "title": "Inside Fragbreak, a Multiplayer Shooter You Can Play in a Browser",
+      "description": "Join a round of Fragbreak and follow a shot from your mouse to…",
+      "date": "2026-12-10",
+      "topics": [
+        "multiplayer-games",
+        "game-development"
+      ],
+      "description_html": "Join a round of Fragbreak and follow a shot from your mouse to…",
+      "_words": "a and the agents build cloudflare code coding first follow fragbreak from game hours how in join made match mouse of playable possible reusable round server shot to workos your",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://zackproser.com/blog/fragbreak-google-sign-in-workos-authkit",
+      "title": "How Fragbreak Remembers Your Score",
+      "description": "How a round of Fragbreak becomes a…",
+      "date": "2026-12-09",
+      "topics": [],
+      "description_html": "How a round of Fragbreak becomes a playe…",
+      "_words": "the a becomes career first fragbreak from headshot how laptop medal next of on players rank round to waiting",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

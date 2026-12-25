@@ -1,0 +1,55 @@
+{
+  "url": "https://p-b-p-b.github.io/feed",
+  "posts": [
+    {
+      "link": "https://p-b-p-b.github.io/blog/2026/we-need-different-ais/",
+      "title": "Dario is right that AIs fail together. That’s why we need different ones.",
+      "description": "Everyone using the safest model might be very unsafe. Everyone rightly wants to run their AI agents on the safest model available. But when everyone does, millions…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-risks"
+      ],
+      "description_html": "<p><em>Everyone using the safest model might be very unsafe.</em></p> <p>Everyone rightly wants to run their AI agents on the safest model available. But when everyone does, millions of…</p>",
+      "_words": "everyone model of the agents ai and cannot copies on safest that a amodei among anthropics available balance be become but can ceo concluded conspire coordinate could count dario does each easily fail far has in man may might millions monitors more one other our power rightly run same see share spots strangers systems than their those to together unsafe using very wants warned ways we weak when with",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://p-b-p-b.github.io/blog/2026/lachesis-part-1/",
+      "title": "Lachesis: Proving GPU kernels in Lean (Part 1)",
+      "description": "TL;DR We present Lachesis , a formal model of PTX, the language of GPU kernels, and prove kernels race-free, fault-free, deadlock-free, and correct within an…",
+      "date": "2026-12-15",
+      "topics": [
+        "gpu"
+      ],
+      "description_html": " <h2>TL;DR</h2> <ul> <li>We present <a href=\"https://github.com/builtin-pb/lachesis\">Lachesis</a>, a formal model of PTX, the language of GPU kernels, and prove kernels race-free, fault-free, deadlock-free, and correct within an explicit…</li></ul>",
+      "_words": "kernels a and free of the we hardware in is ptx tests 26 about along ambiguity ambiguous an bound bugs correct deadlock defined directly dr each error explicit fault formal gpu into it knowledge lachesis language lean leveraging librar manual many model on only or orderings over pair present prose prove race rely reported settle silent that then thousand tl translate way well which with within",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://p-b-p-b.github.io/blog/2026/robodojo/",
+      "title": "What does RoboDojo really simulate?",
+      "description": "We read one robot benchmark's simulator link by…",
+      "date": "2026-11-17",
+      "topics": [
+        "simulations"
+      ],
+      "description_html": "We read one robot benchmark's simulator link by link…",
+      "_words": "it link the almost at benchmarks by every from one other read real robot says score simulates simulator something step than to we what world",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://herbertlui.net/feed/",
+  "posts": [
+    {
+      "link": "https://herbertlui.net/fourth-trip-to-shanghai/",
+      "title": "Fourth trip to Shanghai",
+      "description": "This post was unintentionally concise, limited by time and energy: The next stop, after Hangzhou and Jingdezhen , was Shanghai. My family and I visited Fotografiska,…",
+      "date": "2026-12-13",
+      "topics": [
+        "china",
+        "photography",
+        "travel"
+      ],
+      "description_html": " <p>This post was unintentionally concise, limited by time and energy:</p> <p>The next stop, after <a href=\"https://herbertlui.net/first-trip-to-hangzhou/\">Hangzhou</a> and <a href=\"https://herbertlui.net/first-trip-to-jingdezhen/\">Jingdezhen</a>, was Shanghai. My family and I visited Fotografiska, w…</p>",
+      "_words": "and i was before it me of shanghai so that the to a about after are as being by candida candidas city concise delighted detailed dress energy exhibiting fall family felt fotografiska going hangzhou has heard hofers hote humbles id interesting into jingdezhen large leave like limited makes many my never next on photos post some stop them there things this time unintentionally up visited want which work",
+      "_counts": {
+        "0": 5,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://herbertlui.net/first-trip-to-jingdezhen/",
+      "title": "First trip to Jingdezhen",
+      "description": "After our trip to Hangzhou , my family and I recently visited Jingdezhen, a relatively small city in China known for its heritage in ceramics. Our hotel was very…",
+      "date": "2026-12-12",
+      "topics": [
+        "pottery",
+        "painting",
+        "china"
+      ],
+      "description_html": " <p>After <a href=\"https://herbertlui.net/first-trip-to-hangzhou/\">our trip to Hangzhou</a>, my family and I recently visited Jingdezhen, a relatively small city in China known for its heritage in ceramics.</p> <p>Our hotel was very new,…</p>",
+      "_words": "a and of our the did felt i in like pottery we where after art artists at avenue balanced between ceramic ceramics chic china city class designed family for hangzhou heritage hospitable hotel it its jingdezhen known little marketplace merchants most my new one painted pleasant porcelain recently relatively room small so spent studio studios surprise taoxichuan templated time to trip very visited was well",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://herbertlui.net/first-trip-to-hangzhou/",
+      "title": "First trip to Hangzhou",
+      "description": "I’m on a trip to China. The first stop was Hangzhou, where my family and I walked the West Lake. This was a place where emperors and political leaders came to hold…",
+      "date": "2026-12-11",
+      "topics": [
+        "china"
+      ],
+      "description_html": " <p>I’m on a trip to China. The first stop was Hangzhou, where my family and I walked the West Lake. This was a place where emperors and political leaders came to hold im…</p>",
+      "_words": "was to a and i the where are hangzhou across also as based before books bookstore came china collectively come companies deepseek dragons emerging emperors family first from hold huge id im important in including introduced je known lake leaders little many meetings my never on or place political recovering relax several six still stop tech there they this tianmuli trip tsutaya unwind visited walked we west",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "9": 1
+      }
+    }
+  ]
+}

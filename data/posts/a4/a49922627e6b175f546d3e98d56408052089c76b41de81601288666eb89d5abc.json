@@ -1,0 +1,58 @@
+{
+  "url": "https://slaptijack.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://slaptijack.com/articles/test-a-runbook-with-a-first-time-responder.html",
+      "title": "Test a Runbook With a First-Time Responder",
+      "description": "A runbook can look finished to everyone who already knows how to recover the service. Give it to the engineer who just joined the on-call rotation and you get a…",
+      "date": "2026-12-18",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>A runbook can look finished to everyone who already knows how to recover the service. Give it to the engineer who just joined the on-call rotation and you get a diffe…</p>",
+      "_words": "the a to call can it on test they who again already and between command customer dashboard different do does engineer everyone facing find finished get give happens how if is joined just know knows let look most numbered of opens operation or ordinary part queue reader recover revealing right role rotation runbook search second see service started steps succeeds their them this tries watching what whether working you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://slaptijack.com/articles/reconcile-missed-webhooks-against-the-source-of-truth.html",
+      "title": "Reconcile Missed Webhooks Against the Source of Truth",
+      "description": "The webhook endpoint is healthy again. A customer who paid during the outage still sees an expired subscription. The provider has the right subscription state, and…",
+      "date": "2026-12-16",
+      "topics": [
+        "customer-service",
+        "outages"
+      ],
+      "description_html": "<p>The webhook endpoint is healthy again. A customer who paid during the outage still sees an expired subscription. The provider has the right subscription state, and yo…</p>",
+      "_words": "a the and subscription access customer during endpoint has healthy outage provider your about again an back be billing but checks copy database deliveries expired fictional for get is keeps local might nothing on one othe out owns paid particular retry right sees service some state status still suppose tells there this timed way webhook when who will wrong you",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://slaptijack.com/articles/who-owns-the-alert-after-a-service-moves.html",
+      "title": "Who Owns the Alert After a Service Moves?",
+      "description": "The service catalog says the Fulfillment team owns the shipment worker. Fulfillment can deploy it and sees its dashboards. The first time the worker falls behind…",
+      "date": "2026-12-14",
+      "topics": [
+        "alerting"
+      ],
+      "description_html": "<p>The service catalog says the Fulfillment team owns the shipment worker. Fulfillment can deploy it and sees its dashboards. The first time the worker falls behind afte…</p>",
+      "_words": "the and a call can commerce fulfillment has it on page service worker acceptance after answer assigns behind but catalog changed dashboards deploy engineer eventually falls fictional figures first get handoff hands incident its lands of old one open out owns receiving rotation says sees shipment still systems team test that thats time to transfer useful whom work",
+      "_counts": {
+        "0": 14,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

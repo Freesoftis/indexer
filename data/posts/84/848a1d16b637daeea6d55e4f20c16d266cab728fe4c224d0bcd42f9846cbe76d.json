@@ -1,0 +1,61 @@
+{
+  "url": "https://www.brickstackr.com/posts?format=rss",
+  "posts": [
+    {
+      "link": "https://www.brickstackr.com/posts/everything-is-not-about-everything-else",
+      "title": "Everything is not about everything else.",
+      "description": "One of the more alienating aspects of American society is the way everything has to be about everything else. You can’t “just” do anything. Everything has to be…",
+      "date": "2026-11-14",
+      "topics": [
+        "americans",
+        "surveillance"
+      ],
+      "description_html": "<p>One of the more alienating aspects of American society is the way everything has to be about everything else. </p><p>You can’t “just” do anything. Everything has to be track…</p>",
+      "_words": "the to and everything of are be has into a about against alienating all american any anything aspects at basically bunch bureaucracies but cameras cant count designed do else favored feeds field flock given have huge is it its just like moment money more normati objectives one people playing political redundant revolt society started systems that things this tilt toward tracked trackers up way whatever with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.brickstackr.com/posts/a-belated-invite-to-irl",
+      "title": "A belated invite to IRL",
+      "description": "It’s been a busy summer for me - I started a new job at a different company but also I was able to set up an exhibit with a lot of my best art pieces at a public…",
+      "date": "2026-08-07",
+      "topics": [
+        "art",
+        "exhibitions",
+        "photography"
+      ],
+      "description_html": "<p>It’s been a busy summer for me - I started a new job at a different company but also I was able to set up an exhibit with a lot of my best art pieces at a public libr…</p>",
+      "_words": "a i at of but display exhibit in library lot on pieces public that the up 07 2026 22 30 able also an are art be been before best better busy clarita com company different everything exhibition explorer for had here https information it its job me my new official outdoor photos santa santaclaritaarts september set setting socal solo some started summer taken to until valencia was will wish with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.brickstackr.com/posts/normies-in-space",
+      "title": "Normies in space",
+      "description": "NASA absolutely crushed it with the Artemis mission, and it’s a huge victory for the theory that normal people can go to space and have a good time. For too long,…",
+      "date": "2026-04-15",
+      "topics": [
+        "moon-missions"
+      ],
+      "description_html": "<p>NASA absolutely crushed it with the Artemis mission, and it’s a huge victory for the theory that normal people can go to space and have a good time.</p><p>For too long, spac…</p>",
+      "_words": "a the and that to for government it or space with 20 absolutely all are artemis be been beyond by can cant contractors counter crushed cultural culture day dei discourse do dominated earth everyone get go good has have hours huge humans in its job long macho man mission narrative nasa needs normal of on out people sissy sleeps tent theory this time too typical victory wannabe weenie whatever works you",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://www.kodziak.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.kodziak.com/blog/agent-ready-repo-testing/",
+      "title": "How to Make Your Repo Agent-Ready for Testing",
+      "description": "An agent-ready repo lets a coding agent prove its own change with one command, read the result, and not get past the check by editing it. For testing that comes down…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>An agent-ready repo lets a coding agent prove its own change with one command, read the result, and not get past the check by editing it. For testing that comes down…</p>",
+      "_words": "the and one that a agent an app by comes command its past with agents are cannot change check coding commands demo down e2e editing env exact exits failures fast file for from gates get i in it lets locators md node not on own port produ prove quiet read readable ready repo result role runs shop six small starts suite talk tested testing things this to two var way written",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.kodziak.com/blog/claude-code-e2e-testing/",
+      "title": "Claude Code E2E Testing With Playwright: A Setup That Works",
+      "description": "To get Claude Code to do e2e testing properly, give it one command that runs the Playwright suite and exits, write that command into AGENTS.md, and allow exactly…",
+      "date": "2026-12-16",
+      "topics": [
+        "testing",
+        "claude-code",
+        "ai-agents"
+      ],
+      "description_html": "<p>To get Claude Code to do e2e testing properly, give it one command that runs the Playwright suite and exits, write that command into AGENTS.md, and allow exactly that…</p>",
+      "_words": "the and it runs that a command one agents app in on suite to 16 2026 all allow cart claude code come coupon december demo did do e2e exactly exits fail file first fixed from get give had here into line md mostly my node not numbers ones passing per permissions playwright properly quoted run shop small test testing three watched with without write wrote",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.kodziak.com/blog/playwright-mcp-vs-cli/",
+      "title": "Playwright MCP vs CLI: I Measured Both With Claude Code",
+      "description": "In my runs with Claude Code, Playwright MCP cost slightly less than Playwright CLI for the same browser task, not more. Over 12 runs MCP averaged about $0.06 to…",
+      "date": "2026-12-16",
+      "topics": [
+        "mcp",
+        "command-line"
+      ],
+      "description_html": "<p>In my runs with Claude Code, Playwright MCP cost slightly less than Playwright CLI for the same browser task, not more. Over 12 runs MCP averaged about $0.06 to $0.07…</p>",
+      "_words": "and on the 0 a cli for mcp 12 about not playwright runs shell task with 06 07 08 16 2026 agent all answer app averaged below browser can claude clients code commands correct cost december demo everything exploration has in less long measured more my one over per person pick rerun returned ru same slightly small so story than three to token want was where without workflow you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

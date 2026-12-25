@@ -1,0 +1,60 @@
+{
+  "url": "https://vanja.io/rss/",
+  "posts": [
+    {
+      "link": "https://vanja.io/anthropic-rattle/",
+      "title": "Don't Read the Code",
+      "description": "A technical walkthrough of proofloop: Claude writes the code and the proof, the AnTT kernel decides every round, a gate refuses each shortcut, and a person reads…",
+      "date": "2026-12-19",
+      "topics": [
+        "rust",
+        "math-proofs",
+        "formal-verification"
+      ],
+      "description_html": " A technical walkthrough of proofloop: Claude writes the code and the proof, the AnTT kernel decides every round, a gate refuses each shortcut, and a person reads only…",
+      "_words": "a the and code on proof rust 17 after anthropic antt b bet building claude correct critical day december decides each every for formal gate github i is it its kernel language like llms looks most of only person plainly proofloop put rattle readme reads refuses research round says secure shortcut software spec states take technical technology that verification walkthrough wants when wherever word would write writes your",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://vanja.io/universal-basic-compute/",
+      "title": "Paid in Compute",
+      "description": "Universal basic income starts with one question: who pays? Universal basic compute changes what gets paid. Instead of a monthly check, every person would own a slice…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business",
+        "openai"
+      ],
+      "description_html": "<p>Universal basic income starts with one question: who pays? Universal basic compute changes what gets paid. Instead of a monthly check, every person would own a slice…</p>",
+      "_words": "a it to is of what ai and basic openais own question slice the universal 2024 answer arithmetic as away but capacity ceo changes check compute deserves every founders gets give has here income instead keeps like monthly now one or paid paper part partly pays person policy returned right sell since so sounds starts startup three today use welfare who with worlds worth would",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://vanja.io/claude-code-best-practices-harness/",
+      "title": "Who Says No Now",
+      "description": "Who Says No Now: a short animated film about a self-running AI harness, told as a night-shift railway yard. On 16 December, Lydia Hallie published Rethinking Claude…",
+      "date": "2026-12-18",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": " Who Says No Now: a short animated film about a self-running AI harness, told as a night-shift railway yard. <p>On 16 December, Lydia Hallie published <a href=\"https://claude.dev/blog/rethinking-claude-code-best-practices/?ref=vanja.io\">Rethinking Claude C…</a></p>",
+      "_words": "a the about and in no best claude her is now on practices run to 16 ai animated approve as at be blog check claim code december dev developer every film for hallie harness hours line longer lot lydia models more night one opening parallel prompt published railway rethinking running say says self sessions setup shift short steer step there theyre told used who whole words yard year your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://modulovalue.com/feed",
+  "posts": [
+    {
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "description": "I found three bugs in the syntax of Rattle , a new Rust-like language from Anthropic whose parser is formally verified. Anthropic released it yesterday as a research…",
+      "date": "2026-12-18",
+      "topics": [
+        "bugs",
+        "parsing"
+      ],
+      "description_html": "<p>I found three bugs in the syntax of <a href=\"https://github.com/anthropics/rattle\">Rattle</a>, a new Rust-like language from Anthropic whose parser is formally verified. Anthropic released it yesterday as a research p…</p>",
+      "_words": "a bugs is it the 1 and anthropic c in of parser rattle verified with 0 about accepts allow an antt are as assistant can char contracts f file fn formally found from have here how i its joke language like match new old one patterns preview proof proofs rejects released replace research rust syntax there this three together u8 unreachable whose written yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "description": "I wanted to learn more about SIMD. The best camera programming language is the one that's with you that you know . For me that is Dart, and its SIMD support was…",
+      "date": "2026-12-04",
+      "topics": [
+        "low-level-programming"
+      ],
+      "description_html": "<p>I wanted to learn more about SIMD. <a href=\"https://barrypopik.com/blog/the_best_camera_is_the_one_thats_with_you_photography_adage\">The best camera programming language is the one that's with you that you know</a>. For me that is Dart, and its SIMD support was <a href=\"https://stackoverflow.com/questions/77201568/dart-simd-extensions-int32x4-float32x4-going-crazy-slow-in-aot-different-re\">incomp…</a></p>",
+      "_words": "and one a i is simd to about dart it know that the you 100 14 3 ascii at best better by camera contributing darts enough everything for from here ho in incomplete its language later learn learned loop many me meaningfully missing more on pieces post problem programming prs rewrite scalar see small so step story support take thats this time validation vectorized wanted was we with works write",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://modulovalue.com/blog/touch-id-for-sudo/",
+      "title": "You can use Touch ID for sudo",
+      "description": "I got tired of typing my password every time I ran my agents ran sudo , so I switched it to Touch ID. Now a small prompt shows up. You can set this up in about a…",
+      "date": "2026-11-29",
+      "topics": [
+        "sudo"
+      ],
+      "description_html": "<p>I got tired of typing my password every time I ran my agents ran <code>sudo</code>, so I switched it to Touch ID. Now a small prompt shows up. You can set this up in about a minut…</p>",
+      "_words": "a you i pam apple are asks it macos my ran so sudo that the up about agents and authentication called can changes config even every file fingerprint for from got id in inherited instead local minute module modules now of on password pluggable prompt provides say sensor set ships shows since small sonoma survives switched system theres this tid time tired to touch turning typing unix updates whether who",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

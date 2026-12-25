@@ -1,0 +1,60 @@
+{
+  "url": "https://goncalorodrigues.com/feed",
+  "posts": [
+    {
+      "link": "https://goncalorodrigues.com/blog/how-dieter-rams-of-braun-shaped-design",
+      "title": "How Dieter Rams of Braun Shaped Design",
+      "description": "An Apple iPhone and an IKEA sofa may not seem related, but they have probably been influenced by the same source: Dieter Rams and a company called Braun . Rams…",
+      "date": "2026-12-10",
+      "topics": [
+        "furniture"
+      ],
+      "description_html": "<p>An Apple iPhone and an IKEA sofa may not seem related, but they have probably been influenced by the same source: <a href=\"https://en.wikipedia.org/wiki/Dieter_Rams\">Dieter Rams</a> and a company called <a href=\"https://en.wikipedia.org/wiki/Braun_(company)\">Braun</a>. Rams turned…</p>",
+      "_words": "the and i his rams an braun company dieter into same 94 a admire apple apply been biggest brands but by called decades design doing for found have heres histor ideas ikea in industrial influenced iphone is later legacy may more my not now old own principles probably really recommend related searched seem set shape sofa source standard start still that they to try turned what when work years you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://goncalorodrigues.com/blog/ten-arguments-for-deleting-your-social-media-accounts-right-now-by-jaron-lanier",
+      "title": "Ten Arguments for Deleting Your Social Media Accounts Right Now by Jaron Lanier",
+      "description": "The last book I read was Ten Arguments for Deleting Your Social Media Accounts Right Now by Jaron Lanier. Lanier is a computer scientist and virtual reality pioneer.…",
+      "date": "2026-12-09",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>The last book I read was <a href=\"https://www.jaronlanier.com/tenarguments.html\">Ten Arguments for Deleting Your Social Media Accounts Right Now</a> by Jaron Lanier. Lanier is a computer scientist and virtual reality pioneer.…</p>",
+      "_words": "and media our social the a arguments book he i lanier my ten to accounts across am are argues as behavior by computer data deleting designed for from harms health here how ideas is it jaron last made main manipulate me mental now of own personal pioneer platforms privacy profit read reading reality rethink right scientist sharing show society that tries use virtual was whole your",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://goncalorodrigues.com/blog/visited-the-load-zx-spectrum-museum",
+      "title": "Visited the LOAD ZX Spectrum Museum",
+      "description": "Last week I visited the LOAD ZX Spectrum Museum in Cantanhede, Portugal. The LOAD ZX Museum is dedicated to the ZX Spectrum , which was my first personal computer…",
+      "date": "2026-11-18",
+      "topics": [
+        "zx-spectrum",
+        "museums"
+      ],
+      "description_html": "<p>Last week I visited the <a href=\"https://loadzx.com/en/\">LOAD ZX Spectrum Museum</a> in Cantanhede, Portugal.</p> <p>The LOAD ZX Museum is dedicated to the <a href=\"https://en.wikipedia.org/wiki/ZX_Spectrum\">ZX Spectrum</a>, which was my first personal computer and…</p>",
+      "_words": "the and museum zx portugal sinclair spectrum a also first from in load timex which based beyond brand but cantanhede company computer computers created dedicated displays equipment for i is its last lo manufactured many my organized other people personal research small spain that to uk under visited was week well with",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

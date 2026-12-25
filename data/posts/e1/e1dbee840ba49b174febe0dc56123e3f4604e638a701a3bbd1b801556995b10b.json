@@ -1,0 +1,63 @@
+{
+  "url": "https://drmollytov.smol.pub/atom.xml",
+  "posts": [
+    {
+      "link": "https://drmollytov.smol.pub/2026-12-15",
+      "title": "a brief thought on grief",
+      "description": "The winter holidays are hardest for me. Thanksgiving was my husband's favorite holiday; his birthday was in early December; and then there's Christmas, when the…",
+      "date": "2026-12-15",
+      "topics": [
+        "grief",
+        "holidays"
+      ],
+      "description_html": "<p>The winter holidays are hardest for me. Thanksgiving was my husband's favorite holiday; his birthday was in early December; and then there's Christmas, when the whole…</p>",
+      "_words": "and i the that was for is love my a all are birthday bitter but christmas cleaning crams cry crying december decorations during early family farmhouse favorite few fungible grief had happened hard hardest have his holiday holidays husband husbands in inexhaustible into it just kind like loss makes me not of on one putting realized really so still stop sunday thanksgiving then theres thing this to up when whole winter",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://drmollytov.smol.pub/2026-12-14",
+      "title": "all the narnia books, ranked",
+      "description": "I recently re-read The Chronicles of Narnia for the first time since childhood. I got \"old enough to start reading fairy tales again.\" And then I ranked them. by…",
+      "date": "2026-12-14",
+      "topics": [
+        "fantasy",
+        "reading",
+        "books"
+      ],
+      "description_html": "<p>I recently re-read The Chronicles of Narnia for the first time since childhood. I got \"old enough to start reading fairy tales again.\" And then I ranked them. </p> <h2>by publ…</h2>",
+      "_words": "the and i of 1 2 3 4 5 boy caspian his horse lion magicians nephew prince voyage wardrobe witch 6 7 again battle by chair childhood chronicles chronologically date dawn enough fairy first for got last narnia old publication ranked re read reading recently silver since start tales them then time to treader",
+      "_counts": {
+        "0": 17,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://drmollytov.smol.pub/2026-12-11",
+      "title": "four months into overhauling my eating and exercise: observations",
+      "description": "About four months ago, I decided to (a) get into the habit of daily exercise by exercising on the days I was not exercising, as well as on the days I did, and (b)…",
+      "date": "2026-12-11",
+      "topics": [
+        "fitness",
+        "diet"
+      ],
+      "description_html": "<p>About four months ago, I decided to (a) get into the habit of daily exercise by exercising on the days I was not exercising, as well as on the days I did, and (b) ove…</p>",
+      "_words": "i the and my as by days diet exercising if in making on to a about ago amazing b back bearing because bike can capitalism cheese coming daily decided did eggs exercise f fix food for four from get habit hate high ingredients into keeps ldl like load longer love months no not observations of overhaul posts previous prompt recipes scenes see some story that trail want was well which whole would you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

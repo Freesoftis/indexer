@@ -1,0 +1,54 @@
+{
+  "url": "https://maxkapur.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://maxkapur.com/posts/2026-12-16-paltry-github/",
+      "title": "My paltry GitHub",
+      "description": "Sometimes I look at my GitHub profile and think: There should be more than this. Nothing I’ve uploaded there is what I would consider a major project. By time and…",
+      "date": "2026-12-16",
+      "topics": [
+        "github"
+      ],
+      "description_html": " <p>Sometimes I look at my <a href=\"https://github.com/maxkapur\">GitHub profile</a> and think: There should be more than this. Nothing I’ve uploaded there is what I would consider a major project. By time and com…</p>",
+      "_words": "and my i this at but code github is ive more on the there to 1 a about approac be best beyond blog bug by caring cd check ci codebases commit consider count decided format have interdisciplinary its job large like look looked major me medium mostly not nothing of part profile project releases ruff should sometimes stop stuff text than that think time tracking uploaded what wishes with worked would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://maxkapur.com/posts/2026-12-16-links-purple/",
+      "title": "Visited links are purple now",
+      "description": "For like, ever, this site has had green links. At some point, I conceded that visited links deserved a different…",
+      "date": "2026-12-16",
+      "topics": [
+        "links"
+      ],
+      "description_html": " <p>For like, ever, this site has had green links. At some point, I conceded that visited links deserved a different co…</p>",
+      "_words": "a this for green i links visited activate and at better browser checks color completionist conceded darker defaults deserved different ever go got had has instinct is like my notes now ok on one people perhaps point posts purple read right settled site slightly some that the think to will you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://maxkapur.com/posts/1970-01-01-formats-masterpost/",
+      "title": "Formats masterpost",
+      "description": "Here is a post with all kinds of crazy formatting so that I can test out my CSS. Heading alpha Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam ipsa…",
+      "date": "2026-12-05",
+      "topics": [
+        "css",
+        "bugs"
+      ],
+      "description_html": " <p>Here is a post with all kinds of crazy formatting so that I can test out my CSS.</p> <h1>Heading alpha</h1> <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam ipsa d…</p>",
+      "_words": "adipisicing aliquam amet consectetur dolor elit heading ipsa ipsum laboriosam lorem sit the a ab accusantium all alpha alt animi atque bravo can crazy css ctrl cumque delete dignissimos doesnt du ducimus element excepturi formatting here i is keyboard kinds laudantium make mess my non numquam of optio out perspiciatis post quasi quis sed similique so spacing sure test that up voluptatum with",
+      "_counts": {
+        "0": 2,
+        "13": 1
+      }
+    }
+  ]
+}

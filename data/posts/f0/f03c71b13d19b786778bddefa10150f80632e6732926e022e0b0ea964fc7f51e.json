@@ -1,0 +1,52 @@
+{
+  "url": "https://biblioklept.org/feed/",
+  "posts": [
+    {
+      "link": "https://biblioklept.org/2026/12/18/jacques-abeilles-cult-novel-the-statuary-gardens-is-a-surreal-existentialist-tinged-fantasia/",
+      "title": "Jacques Abeille’s cult novel The Statuary Gardens is a surreal, existentialist-tinged fantasia",
+      "description": "Men grow statues in the strange country of Jacques Abeille’s 1982 novel The Statuary Gardens . They cultivate their stone figures in enormous walled estates, tending…",
+      "date": "2026-12-18",
+      "topics": [
+        "book-reviews",
+        "books"
+      ],
+      "description_html": "<p></p> <p>Men grow statues in the strange country of Jacques Abeille’s 1982 novel <em>The Statuary Gardens</em>. They cultivate their stone figures in enormous walled estates, tending a…</p>",
+      "_words": "the and in abeilles gardens its novel of statuary they 1982 an arrangements as civilization contained contrees country cultivate customs cycle des discovers earth emerge enormous estates figures finally first from gradually grow has histories jacques journeys land made men peculiar pruning seemingly self social sprawling statues stone strange sustain tending that their them to traveler unnamed wa walled",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://biblioklept.org/2026/12/10/untitled-door-carlos-morago/",
+      "title": "Untitled (Door) — Carlos Morago",
+      "description": "Untitled…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "Untitled (Door…",
+      "_words": "1954 b by carlos door morago untitled",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://biblioklept.org/2026/12/06/list-with-no-name-for-m-and-n-and-chris-adrian/",
+      "title": "List with no name (for M. and N. and Chris Adrian)",
+      "description": "You wake up Saturday morning and scroll through Bluesky and you see that the novelist Chris Adrian has passed away; in fact he’d passed away a few weeks ago, but his…",
+      "date": "2026-12-06",
+      "topics": [
+        "obituaries"
+      ],
+      "description_html": "<ol> <li>You wake up Saturday morning and scroll through Bluesky and you see that the novelist Chris Adrian has passed away; in fact he’d passed away a few weeks ago, but his…</li></ol>",
+      "_words": "you and in the a adrian adrians away childrens chris his hospital only passed was were when 2007 28 56 ago also angel back better bluesky but collection death died fact few gobs grief has have he hed important just liked made morning novel novelist novels now probably public read really saturday scroll see that through to twenties up wake weeks wouldnt your",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

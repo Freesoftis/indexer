@@ -1,0 +1,41 @@
+{
+  "url": "https://jordanreger.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://jordanreger.com/blog/delete-mail-app/",
+      "title": "Delete the mail app",
+      "description": "I deleted the mail app from my phone the other day, and I have barely touched my phone since. I’ve also removed the browser, which definitely is an integral part of…",
+      "date": "2026-08-07",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>I deleted the mail app from my phone the other day, and I have barely touched my phone since. I’ve also removed the browser, which definitely is an integral part of t…</p>",
+      "_words": "the i a in app but honestly its ive mail my phone that 8 almost also an analog and backstory barely been being believe browser cabin culprit day definitely deleted digital dumb embarrassing etc for from have im integral interested internet is know little living main no not now of other part phones pretty productivity removed since stupid term this touched was well whatever which with woods years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jordanreger.com/blog/ui-conformity/",
+      "title": "The age of UI conformity",
+      "description": "I’ve spent a lot of time in Apple’s ecosystem. The hardware is beautifully crafted, the software not so much. At least not anymore. Preface One of my hobbies is…",
+      "date": "2026-03-01",
+      "topics": [
+        "apple",
+        "smartphones"
+      ],
+      "description_html": "<p>I’ve spent a lot of time in Apple’s ecosystem. The hardware is beautifully crafted, the software not so much. At least not anymore.</p> <h2>Preface</h2> <p>One of my hobbies is tryin…</p>",
+      "_words": "the of and didnt i is my not that things 1 9 a all any anymore apples are at beautifully crafted daily devices different dont ecosystem etc experiments favorite found fun glass google hardware hobbies in ive last least light long lot m most much niche one operating phone phones plan preface quickly rather so software some sometimes spent systems them these theyre though time trying use usually very were work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

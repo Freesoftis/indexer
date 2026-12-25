@@ -1,0 +1,61 @@
+{
+  "url": "https://kean.blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://kean.blog/post/release-testing-with-agents",
+      "title": "Release Testing with Agents",
+      "description": "I always liked the idea of UI test automation. In practice, it never quite worked for me: the tests were flaky, expensive to maintain, and covered too few scenarios…",
+      "date": "2026-11-10",
+      "topics": [
+        "testing",
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>I always liked the idea of UI test automation. In practice, it never quite worked for me: the tests were flaky, expensive to maintain, and covered too few scenarios w…</p>",
+      "_words": "for and the as few it me to too 1 2024 27s agents along always are assertions automation but came capable cast cheaper contexts covered drive early enough ever expensive flaky handle i idea in ive lets like liked long made maintain mcp models never now of pocket practical practice quite recently scenarios server simulator since so some sonnet strides teams test testing tests them they ui until use wanted wasnt were with worked xcode",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://kean.blog/post/pr-reviews-are-for-humans",
+      "title": "Bring Receipts",
+      "description": "Agents write most of my code now, and they open most of my PRs too. And almost every repo I work in has an AI reviewer waiting for them, like CodeRabbit , Copilot ,…",
+      "date": "2026-10-29",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Agents write most of my code now, and they open most of my PRs too. And almost every repo I work in has an AI reviewer waiting for them, like <a href=\"https://www.coderabbit.ai\">CodeRabbit</a>, <a href=\"https://github.blog/changelog/2025-04-04-copilot-code-review-now-generally-available/\">Copilot</a>, or…</p>",
+      "_words": "and of one review a code every for i it most my open pr the to 1 agent agents ai almost an another anthropics backwards be bugs but change coderabbit copilot course designed do does fair find go has humans in is its like machines mimic now only opens or process prs real repo reviewer reviewers should taught them then these they think through too took until wait waiting we why work write",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://kean.blog/post/pocket-casts-iphone-duo",
+      "title": "Pocket Casts on iPhone Duo",
+      "description": "When Apple announced iPhone Duo, we had a couple of weeks to get Pocket Casts ready for the launch, no device to test on, and no native apps to look at for examples…",
+      "date": "2026-10-25",
+      "topics": [
+        "iphone",
+        "ios"
+      ],
+      "description_html": "<p>When Apple announced iPhone Duo, we had a couple of weeks to get Pocket Casts ready for the launch, no device to test on, and no native apps to look at for examples –…</p>",
+      "_words": "the and to on a no apple bar duo for of was when adopting after announced app apps area at biggest casts couple device earlier edge examples excited few get glass had helping horizontal i id iphone is it launch liquid look months native new pill pocket pressure ready right safe screen stack status surprise switched tab take team test toolbars tv unfold ver we weeks with you",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

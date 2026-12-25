@@ -1,0 +1,61 @@
+{
+  "url": "https://www.beren.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.beren.io/2026-12-15-Rereading-Vetta/",
+      "title": "Rereading Vetta",
+      "description": "Author’s note : Short and off-the-cuff post, take everything with an ample helping of salt Recently I went back to Shane Legg’s old blog at Vetta to look up a…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-and-books"
+      ],
+      "description_html": "<p><strong>Author’s note</strong>: <em>Short and off-the-cuff post, take everything with an ample helping of salt</em></p> <p>Recently I went back to Shane Legg’s old blog at <a href=\"https://www.vetta.org/\">Vetta</a> to look up a predicti…</p>",
+      "_words": "a and the of to at for i things up 1 ai although ample an archive authors back become blog capsule clear couple cuff date distracted ended everything famously few firstly getting guess helping his history into is its leggs look me most note now o obviously off old point post pre prediction predictions re reading recently salt shane short somebody starting struck take time vetta went were what when whole with wonderful",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.beren.io/2026-12-13-An-Outside-View-of-Intellectual-Progress/",
+      "title": "An Outside View of Intellectual Progress",
+      "description": "There is an intuition I have always had, which comes upon me suddenly sometimes when I am alone and all is very quiet, of just how tiny a drop the sum total of all…",
+      "date": "2026-12-13",
+      "topics": [
+        "critical-thinking",
+        "the-mind"
+      ],
+      "description_html": "<p>There is an intuition I have always had, which comes upon me suddenly sometimes when I am alone and all is very quiet, of just how tiny a drop the sum total of all ou…</p>",
+      "_words": "the of is to all and how i in it just scale so that a about absurd alone always am an appreciate are comes compared drop except exist flashes future had hard have if intuition knowledge me minds muc much ocean our possible quiet seriously sometimes start sudden suddenly sum there these think tiny total understanding universe upon utterly vast vertiginous very viscerally what when which will you",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.beren.io/2026-12-12-Economic-Disempowerment-Does-Not-Guarantee-Impoverishment/",
+      "title": "Economic Disempowerment Does Not Guarantee Impoverishment",
+      "description": "Often in discussions about the likely results of AI, a common concern and failure mode is human obsolescence which then leads to humans being cut off from power and…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-risks",
+        "ai",
+        "consumerism"
+      ],
+      "description_html": "<p>Often in discussions about the likely results of AI, a common concern and failure mode is human obsolescence which then leads to humans being cut off from power and n…</p>",
+      "_words": "and of the to a ai human humans power this ultimately about ais an as autonomous bargaining being but can common concern cut discussions displacing dramatically econom economic economy emergent even extinction failure from in is lead leading leads like likely misaligned mode necessary obsolescence occur off often our over paperclipper rather reality resources results singleton slowly taking then vanishing which will without",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://feeds2.feedburner.com/SmallBusinessTrends",
+  "posts": [
+    {
+      "link": "https://smallbiztrends.com/marketing-sales-training-program/",
+      "title": "Compare Marketing Sales Training Programs for Your Business",
+      "description": "Choosing a sales training program in 2027 starts with your team’s deal size, sales roles, and coaching capacity. Compare Force Management for complex enterprise…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>Choosing a <strong>sales training program</strong> in 2027 starts with your team’s deal size, sales roles, and coaching capacity. Compare <a href=\"https://www.forcemanagement.com/\">Force Management</a> for <strong>complex enterprise deals</strong>…</p>",
+      "_words": "for and a force management sales teams training your 2027 ai because before best building by capacity check choice choosing coaching commit compare complex cost current deal deals depend design each enterprise fit gap in jbarrows key may on overlooks pipeline plan powered practice program programs reinforcement retorio richardson roles saas sdr size starts suits tailored takeaways the winning with workshops you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://smallbiztrends.com/order-fulfillment-software/",
+      "title": "Best Order Fulfillment Software Solutions for Small Businesses",
+      "description": "Choosing fulfillment software for 2027 starts with your order volume, sales channels, and shipping needs . Compare ShipBob , Logiwa WMS , Extensiv , Zoho Inventory ,…",
+      "date": "2026-12-19",
+      "topics": [
+        "ecommerce",
+        "shipping-software"
+      ],
+      "description_html": "<p>Choosing <strong>fulfillment software</strong> for 2027 starts with your order volume, sales channels, and <strong>shipping needs</strong>. Compare <a href=\"https://www.shipbob.com/\">ShipBob</a>, <a href=\"https://www.logiwa.com/\">Logiwa WMS</a>, <a href=\"https://www.extensiv.com/\">Extensiv</a>, <a href=\"https://www.zoho.com/inventory/\">Zoho Inventory</a>, and <a href=\"https://shiphero.com/\">S…</a></p>",
+      "_words": "and your for inventory shipbob the to 2027 3pl a based bottlenecks brands can channels choosing cloud compare control current each ecommerce extensiv fulfillment growth integrations key limiting logiwa match n narrow needs next options order plans platform pricing returns sales seeking setup shiphero shipping so software solve starts step suits takeaways that then tools tracking volume warehouse with without wms you zoho",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://smallbiztrends.com/what-is-guerrilla-marketing/",
+      "title": "What Is Guerrilla Marketing? How It Works for Small Businesses",
+      "description": "Guerrilla marketing helps you promote a product or service with creative, unexpected tactics instead of relying on a large advertising budget. You might turn a bus…",
+      "date": "2026-12-19",
+      "topics": [
+        "marketing"
+      ],
+      "description_html": "<p>Guerrilla marketing helps you promote a product or service with <strong>creative, unexpected tactics</strong> instead of relying on a large advertising budget. You might turn a bus st…</p>",
+      "_words": "a attention into or product with you advertising an and audience branded brief budget bus but buzz by can careful choosing clear creative demonstration display guerrilla helps idea in instead interact invite large lasting marketing message might of on out people place plannin promote public relying right service setting simple spark stage stand start stop surprise tactics takes that the to turn turning unexpected unusual where will your",
+      "_counts": {
+        "0": 9,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

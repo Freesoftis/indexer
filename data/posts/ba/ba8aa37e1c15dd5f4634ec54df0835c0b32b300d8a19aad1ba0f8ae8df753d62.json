@@ -1,0 +1,51 @@
+{
+  "url": "https://ajkueterman.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://ajkueterman.com/notes/2026-12-11-1",
+      "title": "Note: Fri Dec 11 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "description": "I've been trying to think about what excites me about software these days. In the past, it was unlocking some functionality or design in a unique way by coding. In a…",
+      "date": "2026-12-11",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p>I've been trying to think about what excites me about software these days. In the past, it was unlocking some functionality or design in a unique way by coding. In a…</p>",
+      "_words": "it the to in or that a about be do i was way accomplish act ai and are assisted bar been but by can coding completion could couldnt days design didnt either excites extremely feels functionality how if ive just learning like llms lowering me now of oh other otherwise past people pushing response software some something straightforward these think this too trying unique unlocking valuable were what would",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ajkueterman.com/notes/2026-11-30-1",
+      "title": "Note: Mon Nov 30 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "description": "I've been out on leave for…",
+      "date": "2026-11-30",
+      "topics": [
+        "thanksgiving"
+      ],
+      "description_html": "<p>I've been out on leave for…</p>",
+      "_words": "on absence been continued for has in ive leave my out thanksgiving the world",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://ajkueterman.com/notes/2026-11-16-1",
+      "title": "Note: Mon Nov 16 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "description": "Great photography goes…",
+      "date": "2026-11-16",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<p>Great photography goes such…</p>",
+      "_words": "a goes great in interesting long photography powerful stories such telling way",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.baldurbjarnason.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.baldurbjarnason.com/2026/poverty-of-software/",
+      "title": "The Poverty of Software",
+      "description": "One of my major frustrations with the modern software environment is how little we have of actually useful and productive software, outside a few highly specific…",
+      "date": "2026-11-28",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>One of my major frustrations with the modern software environment is how little we have of actually useful and productive software, outside a few highly specific nich…</p>",
+      "_words": "a software is of actually have little productive we also an and around as cloud data deterioration do environment few frustrations generic had highly how hybrid in li local major mess messy model modern more my niches now offerings one our out outside overabundance poorly preexisting seen service shitty specific steady than the thought ui unreliable useful usually weve which with word wordpress wrap",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.baldurbjarnason.com/2026/black-friday-2026/",
+      "title": "Black Friday sale!",
+      "description": "This sale is now over. Original post is below. For this Black Friday I’m offering a 50% discount on my books, the premium newsletter, and the bundle that includes…",
+      "date": "2026-11-27",
+      "topics": [
+        "book-sales",
+        "selling",
+        "black-friday"
+      ],
+      "description_html": "<p>This sale is now over. Original post is below.</p> <p>For this Black Friday I’m offering a 50% discount on my books, the premium newsletter, and the bundle that includes all…</p>",
+      "_words": "the of and for is sale this you a are books like my sales 50 about all appreciate below bills black both bundle but can could discount friday i if im important includes it just living making most much newsletter not now offering on one original others our over pays post premium really selling so spread that those todays us want what where who whose word would writing year",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.baldurbjarnason.com/notes/photos/brief-winter-snow/",
+      "title": "Brief winter snow",
+      "description": "Snow came and went here in Hveragerði, but not without me capturing a few…",
+      "date": "2026-11-25",
+      "topics": [
+        "winter",
+        "snow"
+      ],
+      "description_html": "<p>Snow came and went here in Hveragerði, but not without me capturing a few sh…</p>",
+      "_words": "i but in of snow a and both came can cant capturing choose dont few first have here horses hveragerði just make me mind my not one prefer publish realised shots the then to two up went which without",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

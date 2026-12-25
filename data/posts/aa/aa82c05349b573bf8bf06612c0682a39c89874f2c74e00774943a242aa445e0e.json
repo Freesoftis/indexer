@@ -1,0 +1,60 @@
+{
+  "url": "https://medium.com/feed/airtable-eng",
+  "posts": [
+    {
+      "link": "https://medium.com/airtable-eng/rebuilding-omni-a-coding-agent-for-airtable-c53e541c2030?source=rss----103630b30187---4",
+      "title": "Rebuilding Omni: A Coding Agent for Airtable",
+      "description": "We released Omni in the summer of 2025, an AI agent for Airtable apps. It could search your data, create tables and interfaces and automations, and for the most part…",
+      "date": "2026-10-26",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>We released Omni in the summer of 2025, an AI agent for Airtable apps. It could search your data, create tables and interfaces and automations, and for the most part…</p>",
+      "_words": "it a and agent omni but for in of the to users was we 2025 about ai airtable an apps automations bit by confused could create cumbersome data defined easily even felt found interfaces its llms lubricated most off one our part path previously prompt pushed reality released route router search sent spec stunted summer system tables that underneath veneer well which who worked workflow would wrote your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://medium.com/airtable-eng/moving-airtables-android-data-layer-out-of-a-webview-with-a-small-team-and-no-feature-freeze-0503a160b6ad?source=rss----103630b30187---4",
+      "title": "Moving Airtable’s Android data layer out of a WebView, with a small team and no feature freeze",
+      "description": "By Steven Meliopoulos and Oren Freiberg Airtable’s Android app drew almost all of its screens natively, but for eleven years the layers beneath ran in an invisible…",
+      "date": "2026-10-08",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<p>By Steven Meliopoulos and Oren Freiberg</p><p>Airtable’s Android app drew almost all of its screens natively, but for eleven years the layers beneath ran in an invisible ins…</p>",
+      "_words": "the app but a airtables all almost an android its layer native of to was years ago and approach as beneath bring by client created data drew effective eleven entirely first for freiberg functionality in initially inside instance invisible it layers made meliopoulos mobile more natively oren our possible quickly ran rich screens state steven ten than ui unusual users web webview when with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://medium.com/airtable-eng/supporting-realtime-query-updates-in-our-new-multi-threaded-backend-327259b2d019?source=rss----103630b30187---4",
+      "title": "Supporting Realtime Query Updates in Our New Multi-Threaded Backend",
+      "description": "Continuing in our series documenting Airtable’s move to our new proprietary Rust in-memory database ( [1] , [2] ), this post covers how we migrated our realtime…",
+      "date": "2026-09-03",
+      "topics": [
+        "real-time",
+        "queries",
+        "databases"
+      ],
+      "description_html": "<p>Continuing in our series documenting Airtable’s move to our new proprietary Rust in-memory database (<a href=\"https://medium.com/airtable-eng/rewriting-our-database-in-rust-f64e37a482ef\">[1]</a>, <a href=\"https://medium.com/airtable-eng/instant-schema-changes-in-airtables-new-database-6998d04b9675\">[2]</a>), this post covers how we migrated our realtime engine t…</p>",
+      "_words": "the to of our a database in new on realtime this 1 2 airtable airtables all an and architecture are backs base cell changes clients compatibili connected continuing core covers documenting edit edits engine ensuring full how instantly it its large magic makes memory migrated move multi other piece post proprietary reflected request rust schema series serving simple spans threaded top updates user we when work",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

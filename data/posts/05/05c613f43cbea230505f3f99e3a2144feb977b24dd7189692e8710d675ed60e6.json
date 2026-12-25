@@ -1,0 +1,59 @@
+{
+  "url": "https://beantin.net/rss/",
+  "posts": [
+    {
+      "link": "https://beantin.net/search-is-changing-seo-aio/",
+      "title": "Search is changing - is your website keeping up?",
+      "description": "The unavoidable topic right now is AI. Much speculation has been written about AI \"taking our jobs\" or \"changing the world\", even destroying it. They might all be…",
+      "date": "2026-03-30",
+      "topics": [
+        "search",
+        "ai-search",
+        "ai-business"
+      ],
+      "description_html": "<p>The unavoidable topic right now is AI. Much speculation has been written about AI \"taking our jobs\" or \"changing the world\", even destroying it. They might all be rig…</p>",
+      "_words": "the ai has is of search about and been impact right speculation all already as be changed changing chatgpt claude copilot destroying direct especially even extent gemini google in introduction it jobs might modest much not now or our perplexity quite results since something such summaries taking talk that they to tools topic unavoidable we when which world written",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://beantin.net/talk-to-users/",
+      "title": "Talk to users!",
+      "description": "When did your organisation last do any user research? When did you last talk to real people? How do the answers to those questions feel? I know that I've worked with…",
+      "date": "2025-10-17",
+      "topics": [],
+      "description_html": "<p>When did your organisation last do any user research? When did you last talk to real people?</p><p>How do the answers to those questions feel?</p><p>I know that I've worked with or…</p>",
+      "_words": "to an answer research the did do feel its last me organisation that too user when where with all answers any as avoid be been can consuming difficult dont even excuses exp find grimace how i immature is ive kinds know long make makes need of organisations people practice questions real summarised talk those time uneasy way we will worked worse you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://beantin.net/accessibility-is-90-percent-design/",
+      "title": "Accessibility is 90% design",
+      "description": "A common view is that digital accessibility is something that developers and engineers will take care of. The stereotypical view of a designer's role in…",
+      "date": "2025-06-13",
+      "topics": [
+        "accessibility"
+      ],
+      "description_html": "<p>A common view is that digital accessibility is something that developers and engineers will take care of. The stereotypical view of a designer's role in accessibility…</p>",
+      "_words": "the is accessibility of a and group community designers that this view arrm be called care common contrast couldnt design designer developers digital engineers from further getting guide has in job levels lies mapping most purpose responsibilities responsibility right role roles something stereotypical take teams to truth w3c web will with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

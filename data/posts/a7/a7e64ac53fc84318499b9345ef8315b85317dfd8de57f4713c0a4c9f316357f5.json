@@ -1,0 +1,42 @@
+{
+  "url": "https://mostlime.pages.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://mostli.me/blog/i-trained-a-chess-engine-on-14-dollars/",
+      "title": "I Trained a Chess Model on Just $14",
+      "description": "I recently created my own hybrid-transformer model trained specifically to plan implicitly rather than explicitly, called the Liquid Chess Model. The model and its…",
+      "date": "2026-03-12",
+      "topics": [
+        "chess",
+        "transformers"
+      ],
+      "description_html": "<p>I recently created my own hybrid-transformer model trained specifically to plan implicitly rather than explicitly, called the Liquid Chess Model.</p> <p>The model and its we…</p>",
+      "_words": "chess model the a is and architecture at hybrid lcm liquid mostlime of this transformer ais are available backbone based both bots called comes created efficient explicitly faster from highly i implicitly interface its language lfm2 models most my off one own plan playable playground rather recently specifically than that to trained unlike weights what with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://mostli.me/blog/my-first-blog-post/",
+      "title": "My First Blog Post",
+      "description": "Hi! Welcome to my first blog post. Here, I’ll explain to you who I am, why I made a blog, and what I’m going to post here. Who am I? I go by Mostlime, but my real…",
+      "date": "2025-12-23",
+      "topics": [
+        "personal-websites"
+      ],
+      "description_html": "<p>Hi! Welcome to my first blog post. Here, I’ll explain to you who I am, why I made a blog, and what I’m going to post here.</p> <h3>Who am I?</h3> <p>I go by Mostlime, but my real nam…</p>",
+      "_words": "a i in im my to am and blog engineering here is myself of post software who writing year 17 among any areas art as beliefs believer but by central explain firm first focus go going hi high hobby ill interested involving karo long lot made mostlime music name old other real school senior six spend subject teaching time welcome what while why with you",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "19": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://www.techguy.at/feed/",
+  "posts": [
+    {
+      "link": "https://www.techguy.at/entra-app-secret-expired-triage-checklist/",
+      "title": "Expired Entra App Secret: Triage Checklist and How to Prevent a Repeat",
+      "description": "An application starts failing to sign in. Nobody changed anything. The cause turns out to be a client secret on an Entra app registration that reached its end date.…",
+      "date": "2026-12-19",
+      "topics": [
+        "microsoft-entra",
+        "authentication",
+        "apps"
+      ],
+      "description_html": "<p>An application starts failing to sign in. Nobody changed anything. The cause turns out to be a client secret on an Entra app registration that reached its end date. T…</p>",
+      "_words": "a an is it the to app entra in not registration again and anything application article assignment au2mator be by cause change changed client date day deliberately does end expiring failing find followed for german guide happen happens inventory its list longer matching nobody of on out own owner post primer reached rotate script secret secrets sequence short sign so starts that this triage turns version what with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.techguy.at/entra-app-secret-abgelaufen-notfall-und-praevention/",
+      "title": "Entra-App-Secret abgelaufen: Notfallablauf und Prävention",
+      "description": "Eine Anwendung meldet plötzlich Anmeldefehler, niemand hat etwas geändert, und am Ende steckt ein abgelaufenes Client-Secret einer Entra-App-Registrierung dahinter.…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>Eine Anwendung meldet plötzlich Anmeldefehler, niemand hat etwas geändert, und am Ende steckt ein abgelaufenes Client-Secret einer Entra-App-Registrierung dahinter. D…</p>",
+      "_words": "app ein entra mit und abgelaufenes am anleitung anmeldefehler anschließender anwendung artikel auf ausfuhrliche beitrag bewusst checkliste client dahinter das der die dieser eine einer ende englisch englische erkennen etwas expiring fehlercode find geandert grundlagenartikel hat hier in inventur ist kein meldet niemand notfallablauf own owner plotzlich praventions refe registration registrierung rotate secret secrets skript sondern steckt steht symptom zuweisung",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.techguy.at/external-user-lifecycle-management-guest-account-expiry/",
+      "title": "The External Consultant Who Still Had Access Three Years After the Project Ended",
+      "description": "I have seen the same pattern at several companies the first time I went through the full list of guest accounts in Entra ID: a significant portion of them belong to…",
+      "date": "2026-12-14",
+      "topics": [
+        "microsoft-entra"
+      ],
+      "description_html": "<p>I have seen the same pattern at several companies the first time I went through the full list of guest accounts in Entra ID: a significant portion of them belong to e…</p>",
+      "_words": "the external access at ended first i of or project whose years a accounts after ago appeared aut belong companies consultant consultants customer entra even freelancers full guest had have id in lifecycle list management months never on one partners pattern portion post posts releated revoked roughly same seen several significant still techguy them three through time to user was went who with yet",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

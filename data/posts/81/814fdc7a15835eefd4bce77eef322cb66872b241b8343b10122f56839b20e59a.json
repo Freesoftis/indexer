@@ -1,0 +1,57 @@
+{
+  "url": "https://pydevtools.com/handbook/index.xml",
+  "posts": [
+    {
+      "link": "https://pydevtools.com/handbook/how-to/how-to-use-uv-to-speed-up-tox/",
+      "title": "How to use uv to speed up tox",
+      "description": "tox spends most of its time creating virtual environments and installing…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><a href=\"https://pydevtools.com/handbook/reference/tox/\">tox</a> spends most of its time creating virtual environments and installing depend…</p>",
+      "_words": "tox and uv both changing creating cutting dependencies environments how ini installing its matrix most note of or overhead pip plugin replaces run spends test that the time virtual virtualenv with without write you your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://pydevtools.com/handbook/reference/direnv/",
+      "title": "direnv: Per-Directory Environment Variables for Python",
+      "description": "direnv is a shell extension that loads and unloads environment variables based on the current working directory. It reads a per-directory .envrc file when entering a…",
+      "date": "2026-12-18",
+      "topics": [
+        "environment-variables",
+        "folders",
+        "python"
+      ],
+      "description_html": "<p>direnv is a shell extension that loads and unloads environment variables based on the current working directory. It reads a per-directory <code>.envrc</code> file when entering a…</p>",
+      "_words": "a and directory is on the cd direnv environment envrc it loads shell unloads variables when activate agnostic although based current entering environments export extension features file folder from global in into key language leaving out per polluting project projects provides python reads reverts settings specific st that them to used virtual widely without working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://pydevtools.com/handbook/explanation/what-is-cpythons-jit-compiler/",
+      "title": "What is CPython's JIT Compiler?",
+      "description": "CPython ’s JIT compiler is an experimental feature that translates frequently executed Python bytecode into machine code while a program runs. Official GIL-enabled…",
+      "date": "2026-12-17",
+      "topics": [
+        "python",
+        "software"
+      ],
+      "description_html": "<p><a href=\"https://pydevtools.com/handbook/reference/cpython/\">CPython</a>’s JIT compiler is an experimental feature that translates frequently executed Python bytecode into machine code while a program runs. Official GIL-enabled mac…</p>",
+      "_words": "code cpython to a and bytecode into is it jit python runs source without an anything asking builds by changes compact compiler compiles default developers disabled enabled executed experimental faster feature frequently gil goal how its leave machine macos make no of official or over program releases requires rewrite runtimes s set successive switch that the translates using while windows",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

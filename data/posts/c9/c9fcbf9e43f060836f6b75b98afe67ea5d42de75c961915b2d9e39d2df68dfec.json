@@ -1,0 +1,61 @@
+{
+  "url": "https://www.blackoctopus.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://blackoctopus.org/#zero",
+      "title": "Made With Bones!",
+      "description": "Zero Kama - The Secret Eye of L.A.Y.L.A.H. I first got into this tape back in the late 80 's when I was still pretty young. Back then I thought the story behind it…",
+      "date": "2026-07-03",
+      "topics": [
+        "music"
+      ],
+      "description_html": " <p></p><p></p> <p><b>Zero Kama - The Secret Eye of L.A.Y.L.A.H.</b></p> <p>I first got into this <b>tape</b> back in the late <b>80</b>'s when I was still pretty young. Back then I thought the story behind it was…</p>",
+      "_words": "the i a of was and back first for had in l tape time 80 again album an at behind bones built cemetery charnel coolest dark discovering ever eye fit from got h heard house human idea instruments into it kama late listened many music musical mysterious one or out perfectly pretty recently s secret someone still stolen story that them then things this thought to when with y years young zero",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blackoctopus.org/#mercury",
+      "title": "Mercury",
+      "description": "Here is a shot of Venus, Jupiter, and Mercury in the skies of Whittier , California I took tonight on a whim with my iPhone . Sometimes just going outside and…",
+      "date": "2026-06-10",
+      "topics": [
+        "venus",
+        "astronomy"
+      ],
+      "description_html": " <p>Here is a shot of Venus, Jupiter, and <b>Mercury</b> in the skies of <b>Whittier</b>, California I took tonight on a whim with my <b>iPhone</b>.</p> <p></p><p></p> <p>Sometimes just going outside and <b>looking</b> u…</p>",
+      "_words": "a the and i is of in my case jupiter nice tonight took venus was above all any as astronomy at below binoculars break california cans chart curb equipment eyes first going got had help here image into iphone its just looking mercury need occasionally on out outside pair reminder shot skies some sometimes star to top trash up when which whim whittier with without you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "6": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blackoctopus.org/#debt",
+      "title": "Debt",
+      "description": "Ah, Debt ! Today is a special day. For the first time since my early 20 s, I am officially debt free. Yep, I paid off my final credit card, and once I got serious…",
+      "date": "2026-06-06",
+      "topics": [
+        "debt",
+        "personal-finance"
+      ],
+      "description_html": " <p>Ah, <b>Debt</b>!</p> <p>Today is a special day. For the first time since my early <b>20</b>s, I am officially <b>debt</b> free.</p> <p>Yep, I <b>paid</b> off my final credit card, and once I got serious about…</p>",
+      "_words": "a i debt to about and credit is it its loans my normal of the 20 ah always am anyone aside believe bills car card cards day dime dont early expenses explain feeling final first for free from got hard just life like living money months not off officially once only other owe owing p paid part personal raised rent s serious since six special strange thing time today took utilities were yep youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

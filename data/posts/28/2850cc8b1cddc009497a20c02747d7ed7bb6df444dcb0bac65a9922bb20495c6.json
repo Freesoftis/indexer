@@ -1,0 +1,60 @@
+{
+  "url": "https://mathenchant.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://mathenchant.wordpress.com/2026/12/18/numbers-at-play/",
+      "title": "Numbers at Play",
+      "description": "You get surreal numbers by playing games. I used to feel guilty in Cambridge that I spent all day playing games, while I was supposed to be doing mathematics. Then,…",
+      "date": "2026-12-18",
+      "topics": [
+        "math"
+      ],
+      "description_html": " <blockquote> <p><em>You get surreal numbers by playing games. I used to feel guilty in Cambridge that I spent all day playing games, while I was supposed to be doing mathematics. Then, w…</em></p></blockquote>",
+      "_words": "i games playing that to you human is numbers or surreal all as be belief by cambridge cant claimed conway cultural culture day discovered distinctively doing dutch feel get guilty his huizinga huma in johan john just math mathematics nature not our play realized species spent subscribe supposed the then theorist understand understanding urge used was when whether while without",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://mathenchant.wordpress.com/2026/10/18/on-beyond-omega/",
+      "title": "On Beyond Omega!",
+      "description": "Because most people stop at the Z But not me! — On Beyond Zebra!, by Dr. Seuss A mysterious gentleman offers to give you a bag containing as many coins of any…",
+      "date": "2026-10-18",
+      "topics": [
+        "infinity",
+        "coins"
+      ],
+      "description_html": " <p><em>Because most people stop at the Z<br>But not me!</em></p> <p>— On Beyond Zebra!, by Dr. Seuss</p> <p>A mysterious gentleman offers to give you a bag containing as many coins of any denomina…</p>",
+      "_words": "a the many you as bag coins gentleman i of to 20 about any apiece ask at b because beyond billion but by can cant containing currency denomination do double dr eagles easy enlarge ever finitely for give head his hopefully how infinitely into itself magic make me million most mysterious no not offers oh on only people problem put quarters room s says seuss shaking stop that them u want will worth z zebra",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://mathenchant.wordpress.com/2026/08/19/solving-the-flat-cube/",
+      "title": "Solving the Flat Cube",
+      "description": "This looks like a Rubik’s Cube, but it’s not: It seems that an open-cab truck filled to the brim with Rubik’s Cubes hit a bump in the road, causing some of the cubes…",
+      "date": "2026-08-19",
+      "topics": [
+        "trucks"
+      ],
+      "description_html": " <p>This looks like a Rubik’s Cube, but it’s not:</p> <a href=\"https://mathenchant.wordpress.com/wp-content/uploads/2026/08/flattened.jpg\"></a> <p>It seems that an open-cab truck filled to the brim with Rubik’s Cubes hit a bump in the road, causing some of the cubes…</p>",
+      "_words": "the a of cube cubes to it its looks pieces rubiks that truck an and are bed brim bump bus but by cab call causing different dimensional each filled flat flattened form got happened hit i in kind later like magic mere moments not one only onto open out over plastic puzzle rhom road roadway run school seems some something spill stuck this those three together unexpected when with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

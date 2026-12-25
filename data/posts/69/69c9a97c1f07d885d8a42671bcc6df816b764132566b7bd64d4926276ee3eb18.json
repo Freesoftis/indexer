@@ -1,0 +1,60 @@
+{
+  "url": "https://www.fpaynter.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.fpaynter.com/2026/11/pi5-power-down-when-on-charge/",
+      "title": "Pi5 Power-down When on Charge",
+      "description": "Posted 29 November 2026 While working with my new vision-enhanced robot, I have noticed that it takes forever to recharge the batteries because the Raspberry Pi5…",
+      "date": "2026-12-18",
+      "topics": [
+        "battery-life"
+      ],
+      "description_html": " <p>Posted 29 November 2026</p> <p>While working with my new vision-enhanced robot, I have noticed that it takes forever to recharge the batteries because the Raspberry Pi5 ‘bra…</p>",
+      "_words": "the pi5 i recharge robot that to when with 0 2026 29 4a a arent around batteries battery because brain charge chat current down drain draws during else enhanced everything for forever from grok have is isnt it its levels looking monitors more motors my needed new noticed november periods pi posted raspberry really recharging revealed running shut so started takes teensy ten than times vision ways while working",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.fpaynter.com/2026/11/new-wheel-tires-for-walle/",
+      "title": "New Wheel & Tires for WallE",
+      "description": "A significant problem exposed by the initial floor testing is that WallE had real trouble getting over the doorsill between my office and the kitchen spaces. The…",
+      "date": "2026-12-18",
+      "topics": [
+        "robotics",
+        "doors"
+      ],
+      "description_html": " <p>A significant problem exposed by the initial floor testing is that WallE had real trouble getting over the doorsill between my office and the kitchen spaces. The door…</p>",
+      "_words": "the to and a doorsill robot by is it significant almost backing between but direction doorjamb doorway either exposed floor for front get getting had hit humans hump if imperceptible initial into isnt kitchen my new of office on over perfectly problem real recover represents scanning side spaces square stuck tends testing that trouble try up veer walle wheels when will",
+      "_counts": {
+        "0": 11,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.fpaynter.com/2026/10/porting-lidar-based-find-best-direction-to-vision-enhanced-robot/",
+      "title": "Porting LIDAR-based ‘Find Best Direction’ to Vision-Enhanced Robot",
+      "description": "Posted 13 October 2026 While working on my new ‘vision-enhanced’ robot project, it became apparent the the OAK-D Lite camera was not the best tool for handling a…",
+      "date": "2026-11-26",
+      "topics": [
+        "computer-vision",
+        "robotics"
+      ],
+      "description_html": " <p>Posted 13 October 2026</p> <p>While working on my new ‘vision-enhanced’ robot project, it became apparent the the OAK-D Lite camera was not the best tool for handling a ‘stu…</p>",
+      "_words": "the robot a and camera i lidar to 13 2026 after apparent became best better by c change condition control could d direction distance distances enhanced experimentation facing find for found front handling has into it lite manual movement moving my needs new nosed not oak october of on posted project rear reported sensor some something stuck that tool turn under vision vl53l1x was watch where while working",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://mfaulk.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://mfaulk.github.io/2026/05/29/advantage360-left-half.html",
+      "title": "Fixing an Intermittent Left-Half Failure on the Kinesis Advantage360",
+      "description": "A follow-up to my earlier post on programming a Dvorak layout for the Advantage360. Same keyboard, different…",
+      "date": null,
+      "_words": "the a advantage360 it my of post same and day diagnosed different dropping dvorak earlier engine few fixed follow for half how i if is kb360 keyboard layout left not on out pro problem programming seeing short smartset started thing this times to up version what wired youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://mfaulk.github.io/2026/01/29/advantage360.html",
+      "title": "Dvorak with the Kinesis Advantage360",
+      "description": "This post shows how to program a Dvorak layout for the wired Kinesis Advantage360 by directly editing a layout file. Note that the…",
+      "date": null,
+      "_words": "a layout the advantage360 contoured dvorak for keyboard kinesis advantage been by choice co completely configuration described different directly editing file from has here home how keyboards make many my note now of post process professional program row shows that this to uses very wired wireless with years",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://mfaulk.github.io/2026/01/13/transformers.html",
+      "title": "Deep Learning: Transformers",
+      "description": "This post is a detailed look at the original Transformer. We’ll be working through the…",
+      "date": null,
+      "_words": "and the a be this transformer able architecture at by comfortable component detailed diagram each end feel implementation in intuition is look original own post pytorch run should through to train well with working you your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

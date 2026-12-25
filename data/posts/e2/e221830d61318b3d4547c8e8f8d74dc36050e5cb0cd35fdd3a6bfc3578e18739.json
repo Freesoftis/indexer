@@ -1,0 +1,37 @@
+{
+  "url": "https://matthewrocklin.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://matthewrocklin.com/starting-over-twenty-again/",
+      "title": "Starting Over - Twenty Again",
+      "description": "AI has made modern skills irrelevant…",
+      "date": null,
+      "_words": "a olds year 20 40 ai be can feel good has in irrelevant like made makes modern skills that thing this way",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://matthewrocklin.com/frisky-xarray/",
+      "title": "Frisky and Xarray Example",
+      "description": "Let's run Xarray workloads…",
+      "date": null,
+      "topics": [],
+      "_words": "a built dask frisky i in lets new on run rust scheduler thing this workloads xarray",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://matthewrocklin.com/ai-2026-06/",
+      "title": "Updated Thoughts on AI",
+      "description": "Six months into AI-assisted work, the biggest…",
+      "date": null,
+      "_words": "agents ai and assisted biggest broad come context converge cross domain feedback from gains help into months reasoning six systems that the work",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

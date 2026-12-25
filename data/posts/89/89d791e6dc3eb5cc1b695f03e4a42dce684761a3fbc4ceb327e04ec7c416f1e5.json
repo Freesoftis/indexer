@@ -1,0 +1,54 @@
+{
+  "url": "https://cinemasojourns.com/feed/",
+  "posts": [
+    {
+      "link": "https://cinemasojourns.com/2026/12/15/master-of-the-house/",
+      "title": "Master of the House",
+      "description": "In December of 2026, the Los Angeles Film Critics Association announced their list of…",
+      "date": "2026-12-15",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "In December of 2026, the Los Angeles Film Critics Association announced their list of…",
+      "_words": "the of as their 2026 achievement and angeles announced annual arturo association award best career continue critics december director film films his in list los mexican reading recipients ripstein this time well were wife year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://cinemasojourns.com/2026/12/10/i-put-a-spell-on-you/",
+      "title": "I Put a Spell on You",
+      "description": "New York City has played host to a lot of esoteric fringe groups over the years…",
+      "date": "2026-12-10",
+      "topics": [
+        "witches"
+      ],
+      "description_html": "New York City has played host to a lot of esoteric fringe groups over the years…",
+      "_words": "and over that to 1958 a believe bell book candle city continue could covens esoteric fringe groups hard has host in its lot metropolis new not of place played reading so takes the thrive which witchcraft years york",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://cinemasojourns.com/2026/12/05/invitation-to-debauchery/",
+      "title": "Invitation to Debauchery",
+      "description": "The 1970s were a glorious time for fans of Eurotrash movies, especially for those who…",
+      "date": "2026-12-05",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "The 1970s were a glorious time for fans of Eurotrash movies, especially for those who pref…",
+      "_words": "the of for 1970s a among and continue erotici especially eurotrash examples famous fans film from giallo glorious include italy latter more movies offerings poliziottesco prefer reading some specialized subgenre those time were which who",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      }
+    }
+  ]
+}

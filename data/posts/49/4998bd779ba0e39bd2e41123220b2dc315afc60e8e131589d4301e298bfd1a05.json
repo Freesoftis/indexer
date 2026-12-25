@@ -1,0 +1,55 @@
+{
+  "url": "https://granary.io/url?input=html&output=atom&url=https://jamesg.blog/longform-feed/",
+  "posts": [
+    {
+      "link": "https://jamesg.blog/2026/12/19/morning-haiku",
+      "title": "Morning haiku",
+      "description": "In the minutes after waking up, with my phone in my hand, and drifting…",
+      "date": "2026-12-19",
+      "topics": [
+        "weather"
+      ],
+      "description_html": "In the minutes after waking up, with my phone in my hand, and drifting…",
+      "_words": "in and my with a after between birds decided dipped drifting glass haiku hand harmonise i minutes morn night on phone raindrops rest sky song still the to up wakefulness waking write",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://jamesg.blog/2026/12/19/100-questions",
+      "title": "100 Questions",
+      "description": "This post, my response to the \"100 Questions for Webmasters\" challenge, is my project for Day 19 of December Adventure. I was inspired to write this after seeing the…",
+      "date": "2026-12-19",
+      "topics": [
+        "personal-websites",
+        "websites",
+        "the-web"
+      ],
+      "description_html": "This post, my response to the \"100 Questions for Webmasters\" challenge, is my project for Day 19 of December Adventure. I was inspired to write this after seeing the…",
+      "_words": "my i the this and been challenge for have im is on to website websites 1 100 19 2 a adventure after altalenaes art creative day december early few fi history how in inspired interested introduce james last long making months most of others over please post project questions recently response seeing since study swiftie teens think was web webmasters write writing you yourself",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://jamesg.blog/2026/12/18/december-adventure-18",
+      "title": "December Adventure (Day 18): Haibun, from (of) Attunement",
+      "description": "Familiar places seen at new times reveal unappreciated dimensions. Layers of a place appear with the rhythms of Day. The hours change. ⁂ ⁂ ⁂ Look…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "Familiar places seen at new times reveal unappreciated dimensions. Layers of a place appear with the rhythms of Day. The hours change. ⁂ ⁂ ⁂ Look arou…",
+      "_words": "of the new times to a air always appear around as at atmosphere blue buildings celestial change closer crescent day dimensions distance energy eras familiar flow fresh friday full glows here high home hours in is layers look music nights perspectives place places point presence receding reveal rhythms season seen shine soft streets unappreciated up view walked walking what with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

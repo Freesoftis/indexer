@@ -1,0 +1,54 @@
+{
+  "url": "https://www.france24.com/en/rss",
+  "posts": [
+    {
+      "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+      "title": "Nigeria faces widespread electricity outage",
+      "description": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours…",
+      "date": "2026-12-19",
+      "topics": [
+        "nigeria",
+        "electricity"
+      ],
+      "description_html": " In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours…",
+      "_words": "in of a and are into nigeria 48 again also arabs arriving as at collapse country crisis darkness deeper driving drought edition famine flee food forced grid hours just leaves leaving millions much national niger nomadic plunged power risk second sudan the thousands to tonights war without",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+      "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+      "description": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime…",
+      "date": "2026-12-19",
+      "topics": [
+        "israel",
+        "protests",
+        "israeli-politics"
+      ],
+      "description_html": " Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minis…",
+      "_words": "government the against in minister new prime and anti arab aviv benjamin citizens crowd earlier eisenkot everywhere fight for former gadi gathered his israeli largest month netanyahu of office on protest protesters rally rivals saturday since streets targeting tel their this thousands to told took violence warned while yet",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+      "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+      "description": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into t…",
+      "_words": "the a and in israeli on syria 2024 al assad bashar between buffer called counterpart deployed fall for foreign four golan has heights his into investigation israel killed led minister monitored nations nepalese nepals occupied of peacekeepers saturday since strike syrian that to troops un united wednesday zone",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

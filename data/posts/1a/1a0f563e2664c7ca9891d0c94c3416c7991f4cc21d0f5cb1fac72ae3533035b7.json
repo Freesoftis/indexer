@@ -1,0 +1,39 @@
+{
+  "url": "https://ahmedsiam.com/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://ahmedsiam.com/posts/no-one-owe-you-anything/",
+      "title": "No One Owe You Anything",
+      "description": "Humans developed social contracts for their own selfish interests. Being alerted all the time to protect myself is not practical so I will develop a social contract…",
+      "date": "2026-12-18",
+      "topics": [
+        "legal",
+        "estate-planning"
+      ],
+      "description_html": "<p>Humans developed social contracts for their own selfish interests. Being alerted all the time to protect myself is not practical so I will develop a social contract w…</p>",
+      "_words": "the i social you a contract end for if in is not their to when will able alerted all am and being between break certain contracts develop developed ending even every example exchange humans intentionally interests l life like lose mine my myself neighbors obligation obligations occasions of own practical promise protect right rights selfish sleep so that them then they time trade where with wont",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ahmedsiam.com/posts/my-first-post-and-writing-plans/",
+      "title": "My first post and writing plans",
+      "description": "This is my first post in this blog and I think it will be useful to share what I will write about during the next months. Here are some…",
+      "date": "2025-04-19",
+      "topics": [],
+      "description_html": "<p>This is my first post in this blog and I think it will be useful to share what I will write about during the next months.</p> <p>Here are some tit…</p>",
+      "_words": "in to and my are how i this using what will about an as atom be blog c++ cli debian during experience experimental feed feel first follow free here icu4c if interested intern internationalize internship irc is it mastodon me months next or post share some stay subscribe such the think titles tools topics tuned useful web why write written you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

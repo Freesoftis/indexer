@@ -1,0 +1,59 @@
+{
+  "url": "https://williamdare.com/feed/",
+  "posts": [
+    {
+      "link": "https://williamdare.com/2026/09/21/the-shortness/",
+      "title": "The shortness",
+      "description": "My sister had her fourth child today. Even though she was pregnant for 9 months, the moment the baby is born everything changes, for her, for her kids, for the…",
+      "date": "2026-09-22",
+      "topics": [
+        "parenting"
+      ],
+      "_words": "is the another family for my her a and daughter life of sister there to 9 altered are baby birthday born changes child death different dynamics even everything extended feed fourth friends fro grand had hand hold i in it kids loved moment months mouth naive never niece ones permanence pregnant same sense she so think though today was",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "6": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://williamdare.com/2026/09/12/contours/",
+      "title": "Contours",
+      "description": "I’m in a bar. A local bar. Near our Airbnb. We’re in an Airbnb because we’re renovating our house, and have been for the last five months. I’m five beers deep, plus…",
+      "date": "2026-09-13",
+      "topics": [
+        "villages"
+      ],
+      "_words": "the i local folk have im in my what a airbnb and bar boys contours five life not our were about am an because been beers boy buffalo but by children deep dont exactly fiddle for from go house it last like looks means months near no of out outside particular pitch plus populated renovating ten that thinking wings with word",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "9": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://williamdare.com/2026/02/13/side-wey/",
+      "title": "side wey",
+      "description": "I’m sitting sideways on my old leather Churchill chair, looking into the kitchen. The lights are on, my son is blowing his wooden train horn while murmuring to my…",
+      "date": "2026-02-13",
+      "topics": [
+        "sleep",
+        "noses",
+        "health"
+      ],
+      "_words": "i my the to around is kitchen night on still woke 10 7 across are as bed been blowing but chair churchill cold congested did enough even fairly fighting french his horn if im into its ive last leather lights looking more murmuring nose of old pers prepares quarter seem shake she sideways sitting sleep slept son stubborn than think this though through throughout toast train well went while wife wooden yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

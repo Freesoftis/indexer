@@ -1,0 +1,56 @@
+{
+  "url": "https://jedwidz.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://jedwidz.hashnode.dev/what-are-you-tldr",
+      "title": "What are you? (TL;DR)",
+      "description": "Originally published at slug-kebabs.dev . Today I met Claude Fable 5 for the first time, and I gave it the grilling of its newfound existence. What it told me begged…",
+      "date": "2026-06-27",
+      "topics": [
+        "llms",
+        "claude"
+      ],
+      "description_html": "<p><em>Originally published at</em> <a href=\"https://slug-kebabs.dev/blog/what-are-you-tldr/\"><em>slug-kebabs.dev</em></a><em>.</em></p> <p><em>Today I met Claude Fable 5 for the first time, and I gave it the grilling of its newfound existence. What it told me begged t…</em></p>",
+      "_words": "the ai an claude i mb what you 5 anthropic are fable im in it llm me a abridged am and assistant at begged by cowork dev do dr existence first for full gave grilling how ins instead is its kebabs know language large made met mode model my newfound of originally published question read running slug specifically tells this time tl today told transcript yes youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://jedwidz.hashnode.dev/what-are-you",
+      "title": "What are you?",
+      "description": "In the beginning was the Word… And the Word was What , from which, all sprang into being ; before, kicking and screaming against all odds, ultimately, you .…",
+      "date": "2026-06-27",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p><em>In the beginning was the Word…</em></p> <p><em>And the Word was <strong>What</strong>,</em><br><em>from which, all sprang into <strong>being</strong>;</em><br><em>before, kicking and screaming</em><br><em>against all odds, ultimately, <strong>you</strong>.</em></p> <p><em>Originally publ…</em></p>",
+      "_words": "the and claude what ai all fable i it was word you 5 abridged against an anthropic are assistant at before begged beginning being by chat dev dr existence first for from full gave grilling im in instead into is its kebabs kicking made mb me met newfound odds of originally published question read screaming slug specifically sprang this time tl today told transcript ultimately which",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jedwidz.hashnode.dev/quardle-oodle-ardle-wordle-doodle",
+      "title": "Quardle oodle ardle wordle doodle",
+      "description": "(Updated following New York Times acquisition) Quardle oodle ardle wardle doodle... the magpies said . When the title of this post isn't busy almost being the…",
+      "date": "2022-01-09",
+      "topics": [],
+      "description_html": "<p><em>(Updated following New York Times acquisition)</em></p> <p><em>Quardle oodle ardle wardle doodle... the magpies said</em>.</p> <p>When the title of this post isn't busy <em>almost</em> being the refrain…</p>",
+      "_words": "the of a almost by game it new to wordle you acquisition already ardle as be being busy but case could danny denis didnt donald doodle famous five following glover google got here in internet is isnt latest letters magpies mastermind me no not on oodle or pass per poem poet post quardle refrain related said sensation somehow storm taking this times title updated using variation wardle when wo word york zealand",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

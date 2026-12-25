@@ -1,0 +1,62 @@
+{
+  "url": "https://perishablepress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth/",
+      "title": "Chrome AI Features Wasting Much Bandwidth",
+      "description": "🔎 Finally solved the mystery . At some point this year (around a few months ago), my bandwidth/data usage went thru the roof. Figured out it was Chrome’s recent AI…",
+      "date": "2026-11-20",
+      "topics": [
+        "chrome"
+      ],
+      "description_html": "<p>🔎 Finally <a href=\"https://x.com/perishable/status/2123272927252738098\">solved the mystery</a>. At some point this year (around a few months ago), my bandwidth/data usage went thru the roof. Figured out it was Chrome’s recent AI fea…</p>",
+      "_words": "the ai bandwidth settings a and innovations it my on after ago all around at chrome chromes data device disabled disabling dont everything f features few figured finally find for got here i immediate immediately is leakage months mystery needless of out page point recent relief roof screenshot simply solved some stopped stuff take that then this thru under usage was went word year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://perishablepress.com/9g-firewall/",
+      "title": "9G Firewall",
+      "description": "Hello! Just a quick post to let you know that the 9th version of my nG Firewall is in development. The 9G Firewall is not yet public , so if you encounter anyone…",
+      "date": "2026-10-29",
+      "topics": [
+        "firewalls",
+        "angular",
+        "mobile-networks"
+      ],
+      "description_html": "<p>Hello! Just a quick post to let you know that the <strong>9th version</strong> of my <a href=\"https://perishablepress.com/ng-firewall/\">nG Firewall</a> is in development. The 9G Firewall is <strong>not yet public</strong>, so if you encounter anyone claim…</p>",
+      "_words": "firewall the 9g is are to for in post so they you 9th a actually and anyone because claiming confusion counterfeit develo development encounter find generation hello hijacked if incorrect information it just know let likely looking my name necessary next ng not of otherwise own people possible project public quick someone summary that their this unfortunately version when yet",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://perishablepress.com/check-404-urls-database/",
+      "title": "Check 404 URLs in Database",
+      "description": "There are many ways to do this. I wanted the quickest and easiest. I run Yourls on several sites to create shortlinks for my books . Each instance of Yourls contains…",
+      "date": "2026-09-26",
+      "topics": [
+        "urls",
+        "links"
+      ],
+      "description_html": "<p>There are many ways to do this. I wanted the quickest and easiest. I run <a href=\"https://perishablepress.com/protect-yourls-login-page/\">Yourls</a> on several sites to create shortlinks for <a href=\"https://books.perishablepress.com/\">my books</a>. Each instance of Yourls contains m…</p>",
+      "_words": "to i and books for my of a check each in links many page s the this url wanted yourls 404 800+ after are best break broken change chore contains contents create current do easiest instance is it keep like may me mileage on other over overview post quick quickest run several share shortlinks sites so technique tend that there time types vary way ways works your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "20": 1
+      }
+    }
+  ]
+}

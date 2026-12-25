@@ -1,0 +1,58 @@
+{
+  "url": "https://www.petkovsky.sk/rss/",
+  "posts": [
+    {
+      "link": "https://www.petkovsky.sk/how-i-became-a-moneygram-scammer-by-replying-to-my-own-email/",
+      "title": "How I Became a MoneyGram Scammer by Replying to My Own Email",
+      "description": "An adventure involving Synology MailPlus, SpamAssassin, Rspamd, and the surprisingly complicated business of adding two numbers together. There are few things more…",
+      "date": "2026-12-17",
+      "topics": [
+        "email",
+        "scams",
+        "spam"
+      ],
+      "description_html": "<p><em>An adventure involving Synology MailPlus, SpamAssassin, Rspamd, and the surprisingly complicated business of adding two numbers together.</em></p><p>There are few things more sat…</p>",
+      "_words": "and are few mailplus more server synology the there things your adding adventure after also an antivirus at business choices complicated configuration dkim dmarc effective else email enough entertained everyone filtering gone got has house i in involving its keep life long making me numbers of options own protection question rspamd run running satisfying spam spamassassin spf surprisingly t than tls to together two you",
+      "_counts": {
+        "0": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.petkovsky.sk/how-i-made-my-internet-faster-by-making-it-slower/",
+      "title": "How I Made My Internet Faster by Making It Slower",
+      "description": "An unnecessarily elaborate Sunday morning adventure involving TCP, a MikroTik router, several European data centres, and the counterintuitive benefits of telling…",
+      "date": "2026-12-13",
+      "topics": [
+        "internet-speed",
+        "network-protocols",
+        "web-performance"
+      ],
+      "description_html": "<p><em>An unnecessarily elaborate Sunday morning adventure involving TCP, a MikroTik router, several European data centres, and the counterintuitive benefits of telling comp…</em></p>",
+      "_words": "of a to morning sunday tcp the adventure an and are benefits calm centres coffee comes computers connection contemplate counterintuitive cup data december decided disappointment do down elaborate enjoy european existence family hundred i in internet investigate involving make many meaning megabits mikrotik my naturally on pancakes perfectly reasonable retransmissions router several spend telling there things three time unnecessarily with your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.petkovsky.sk/everything-is-awesome-until-your-certificate-expires/",
+      "title": "Everything Is Awesome Until Your Certificate Expires",
+      "description": "How saving €89 a year turned into a distributed certificate management platform, a VPN migration, and an unexpected adventure into the depths of DNS. There is a…",
+      "date": "2026-11-24",
+      "topics": [
+        "tls"
+      ],
+      "description_html": "<p><em>How saving €89 a year turned into a distributed certificate management platform, a VPN migration, and an unexpected adventure into the depths of DNS.</em></p><p>There is a partic…</p>",
+      "_words": "a and that with 89 an distributed into invoice of adventure annual at automate can certificate comes deployment depths dns engineer evenings for get have homelab how i irrationality is it kind later life looks management migration normal on opens particular pay person platform presented probably running saving several software system terminal the their there they thinks turned unexpected vpn would year",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "url": "https://designinto3d.com/feed/",
+  "posts": [
+    {
+      "link": "https://designinto3d.com/2026/11/07/rabbeted-box-designer-app-proof-of-concept/",
+      "title": "Rabbeted Box Designer App — proof of concept",
+      "description": "Recently, flet.dev (a Python GUI toolkit which more-or-less makes the Dart UI Flutter available to Python) reached the 1.0 milestone. Using it, I was able to make an…",
+      "date": "2026-11-07",
+      "topics": [
+        "fabrication"
+      ],
+      "_words": "a box to which and available create dev flet https or python the 0 1 able affords an app as at be bicqwc3aul carbide cutout dart depth diameter download dxf file flutter gi gui height i imported into is it less lid make makes may milestone more none now of page parameters reached recently run set simple sliding so stock studio template thickness this tool toolkit type ui used using was web when width",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://designinto3d.com/2026/02/18/carbide-create-839-adds-support-for-layers-from-dxfs/",
+      "title": "Carbide Create 839 adds support for layers from DXFs",
+      "description": "Just announced:…",
+      "date": "2026-02-18",
+      "topics": [],
+      "_words": "a carbide create in layers 101187 839 affords announced beta carbide3d com community dxf file for https it just mapping name of same support t the to",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://designinto3d.com/2025/08/12/linear-and-rotate-extrude/",
+      "title": "Linear and Rotate Extrude",
+      "description": "The current implementation has a 90 degree arc being stepped through 1 degree at a time — adding 2D outlines of tools will simplify this down to a single operation…",
+      "date": "2025-08-12",
+      "topics": [
+        "rotation",
+        "generative-art",
+        "fabrication"
+      ],
+      "_words": "of outlines 2d a and the tools are being degree extrude such using will 1 90 added adding arc as at be by commands complement complex current currently down for full greatly has implementation implemented in is linear once operation place profiles rotate roundover said shafts shapes similarly simplified simplify single stepped that this through time to updated versions when",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

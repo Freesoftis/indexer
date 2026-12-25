@@ -1,0 +1,54 @@
+{
+  "url": "https://api.cogley.jp/feed.xml",
+  "posts": [
+    {
+      "link": "https://cogley.jp/posts/01M8N15SDKKKQJ4V251VSM1NCJ",
+      "title": "**Copilot app affects your PC performance** If y…",
+      "description": "Copilot app affects your PC performance If your PC has been feeling slow lately, Copilot might be the…",
+      "date": "2026-11-30",
+      "topics": [
+        "performance"
+      ],
+      "description_html": "<p><strong>Copilot app affects your PC performance</strong></p> <p>If your PC has been feeling slow lately, Copilot might be the…</p>",
+      "_words": "copilot pc and blog en on performance the your 20260522 affects also app available be been can cause co cpu esolia feeling h has how https if impact japanese jp lately learn memory might posts slow unexpected usage version windows",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://cogley.jp/posts/01M74S2ZK17VM7YZE3NPMWXYNV",
+      "title": "**Why restarting your PC fixes many problems: A s…",
+      "description": "Why restarting your PC fixes many problems: A simple explanation Why do IT support teams often say “Please…",
+      "date": "2026-11-11",
+      "topics": [
+        "restarts"
+      ],
+      "description_html": "<p><strong>Why restarting your PC fixes many problems: A simple explanation</strong></p> <p>Why do IT support teams often say “Please re…</p>",
+      "_words": "it restarting why your blog en fixes how many pc 20260528 a also and article available co computer do esolia explains explanation https issues japanese jp often on please posts problems restart say simple support teams the this version works",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://cogley.jp/posts/01M5GKP4187RJ2DWXHQFHB1NE8",
+      "title": "**Critical PHP flaws: five questions to ask your…",
+      "description": "Critical PHP flaws: five questions to ask your web team today Two critical PHP vulnerabilities let attackers…",
+      "date": "2026-10-22",
+      "topics": [
+        "php"
+      ],
+      "description_html": "<p><strong>Critical PHP flaws: five questions to ask your web team today</strong></p> <p>Two critical PHP vulnerabilities let attackers ru…</p>",
+      "_words": "critical php blog en on to web 20261022 act also and ask attackers available co code esolia five flaws has https japanese japans jp let minister own owners posts prime questions run servers site team the their today two unpatched urged version vulnerabilities vulnerability your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

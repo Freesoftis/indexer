@@ -1,0 +1,52 @@
+{
+  "url": "https://robynfaithwalsh.com/latest/rss/",
+  "posts": [
+    {
+      "link": "https://robynfaithwalsh.com/latest/tis-the-season-return-to-sam-leipers-podcast/",
+      "title": "Tis the Season! Return to Sam Leiper's Podcast",
+      "description": "I returned to Sam Leiper's…",
+      "date": "2026-12-14",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": "<p>I returned to Sam Leiper's podc…</p>",
+      "_words": "to canonical check i it last leipers nativity out podcast returned sam stories talk week",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://robynfaithwalsh.com/latest/origins-published-in-russian/",
+      "title": "Origins published in Russian",
+      "description": "If you can read Russian or just like snazzy book covers, pick up my…",
+      "date": "2026-11-25",
+      "topics": [
+        "russia",
+        "religion"
+      ],
+      "description_html": "<p>If you can read Russian or just like snazzy book covers, pick up my <em>…</em></p>",
+      "_words": "9798901272282 academic academicstudiespress book can christian com covers early https if in just like literature my of or origins pick press read russian snazzy studies the translation up with www you",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://robynfaithwalsh.com/latest/new-publication-the-last-romantics-or-reclaiming-the-muse/",
+      "title": "New Publication: The Last Romantics: Or, Reclaiming the Muse",
+      "description": "Braun & Hughes/The Politics of Classification, 15. The Last Romantics: Or, Reclaiming the Muse | Religion Resource Hub | Equinox Publishing In the final chapter,…",
+      "date": "2026-11-02",
+      "topics": [
+        "philosophy"
+      ],
+      "description_html": "<a href=\"https://www.equinoxpub.com/projects/abstracts-hub/resource-collection/the-politics-of-classification/resource/braun-hughes-the-politics-of-classification-15?ref=robynfaithwalsh.com\">Braun &amp; Hughes/The Politics of Classification, 15. The Last Romantics: Or, Reclaiming the Muse | Religion Resource Hub | Equinox PublishingIn the final chapter, “The…</a>",
+      "_words": "the or and in last muse of reclaiming romantics walsh 15 academic american an analysis are argues artist artistic author braun century chapter classification entertaining equinox european examples faith final from hub hughes intel intellectual lectual nineteenth politics productions provides publishing relation religion resource robyn romanticism smart st taking that their to transcendentalism we",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

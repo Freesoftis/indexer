@@ -1,0 +1,54 @@
+{
+  "url": "https://sync.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://sync.bearblog.dev/internet-friends/",
+      "title": "Internet friends",
+      "description": "I'm pretty disconnected from whatever goes on in the larger internet spaces nowadays, but I was aware enough to see people post the latest XKCD and share it around.…",
+      "date": "2026-12-18",
+      "topics": [
+        "digital-life"
+      ],
+      "description_html": "<p>I'm pretty disconnected from whatever goes on in the larger internet spaces nowadays, but I was aware enough to see people post the latest <a href=\"https://xkcd.com/3338\">XKCD</a> and share it around. (…</p>",
+      "_words": "the i and it of to but dont in on was a around atomize aware be being comic comments depressed disconnected do end enough felt focusing from generally get goes hope im immense instead internet know larger latest like lot nowadays often part people post power pretty reached read rss see share shared spaces story technofascists think this time unless us usually via want whatever where wield with xkcd you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://sync.bearblog.dev/rubiks-cube/",
+      "title": "rubik's cube",
+      "description": "Re-memorizing how to…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p>Re-memorizing how to solve…</p>",
+      "_words": "a after ago cube having how it memorized memorizing re rubiks solve to years",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://sync.bearblog.dev/two-years/",
+      "title": "Two years",
+      "description": "I've been in a Christmas mood lately. This is pretty unusual for me; I don't dislike the holiday, but I'm not really fond of all the wrapping around it. I'm…",
+      "date": "2026-12-11",
+      "topics": [
+        "christmas",
+        "holidays"
+      ],
+      "description_html": "<p>I've been in a Christmas mood lately.</p> <p>This is pretty unusual for me; I don't dislike the holiday, but I'm not really fond of all the wrapping around it. I'm exhausted…</p>",
+      "_words": "of i the a for im all by christmas in it many this too am and around been bit but capitalistic caught different dislike dont exhausted fond generally guess hearing holiday is ive lately like listening long loop me month mood myself nature not on overly people pretty quickly radio really repeated repulsed retail same six solid somethings songs stretches though time tired to unusual wrapping year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

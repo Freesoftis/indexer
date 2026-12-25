@@ -1,0 +1,61 @@
+{
+  "url": "https://lifehacker.com/rss",
+  "posts": [
+    {
+      "link": "https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS",
+      "title": "I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week",
+      "description": "We may earn a commission from links on this page. Deal pricing and availability subject to change after time of publication. As Lifehacker's deals writer, I'm always…",
+      "date": "2026-12-18",
+      "topics": [
+        "prices",
+        "sales-deals"
+      ],
+      "description_html": "<p>We may earn a commission from links on this page. Deal pricing and availability subject to change after time of publication.</p><p>As Lifehacker's deals writer, I'm always l…</p>",
+      "_words": "the and on 3 a now this 1080p 4 44 99 after air airpods all always apple as at availability bargains best blink camera can change colorsoft commission core cuts deal deals earn find for friday from highlights im its ive kindle kit laptops lifehackers links looking m5 macbook major may module more of other outdoor page price pricing publication rounded sales se speakers subject sync tech that time to tvs up watch we weeks with writer you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://lifehacker.com/health/what-that-health-age-score-actually-means?utm_medium=RSS",
+      "title": "That 'Health Age' Score Is Really Just Vanity Points",
+      "description": "We may earn a commission from links on this page. Apple is the most recent company to assign you a fictional “age” based on your fitness habits, but it’s not the…",
+      "date": "2026-12-18",
+      "topics": [
+        "age-verification",
+        "health-tracking",
+        "health"
+      ],
+      "description_html": "<p>We may earn a commission from links on this page.</p><p>Apple is the most recent company to assign you a fictional “age” based on your fitness habits, but it’s not the only…</p>",
+      "_words": "a age the health and apple apps as but i is on to we adding adjustment any app assign at based been commission company concept dismissed earn even few fictional first fitness from gimmick habits has have in its link links may metric metrics most need no not now one only other over page past positioning proven recent redesigned talk that their think this ultrahuman useful using which whoop years you your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://lifehacker.com/tech/google-restricting-logged-out-search-results?utm_medium=RSS",
+      "title": "Google Is Now Restricting Search Results If You're Logged Out (but There's a Workaround)",
+      "description": "If you want to do a deep search in Google, you now have to be logged in to your Google Account. Google is implementing restrictions on anonymous searches , requiring…",
+      "date": "2026-12-18",
+      "topics": [
+        "google",
+        "search"
+      ],
+      "description_html": "<p>If you want to do a deep search in Google, you now have to be logged in to your Google Account. <a href=\"https://www.androidauthority.com/google-search-require-login-3747502/\">Google is implementing restrictions on anonymous searches</a>, requiring u…</p>",
+      "_words": "to and google in you do if is logged of on or page search searches the their users a abuse account against anonymous anyway as automated be beyond but change deep deeper desired find first fourth has have implementing likely many notice now protect requiring restrictions result results said scraping second sign spam stay such supposed this view want wont your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

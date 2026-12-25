@@ -1,0 +1,58 @@
+{
+  "url": "http://googleonlinesecurity.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://security.googleblog.com/2026/04/ai-threats-in-wild-current-state-of.html",
+      "title": "AI threats in the wild: The current state of prompt injections on the web",
+      "description": "Posted by Thomas Brunner, Yu-Han Liu, Moni Pande At Google, our Threat Intelligence teams are dedicated to staying ahead of real-world adversarial activity,…",
+      "date": "2026-04-23",
+      "topics": [
+        "ai-security",
+        "security",
+        "ai-risks"
+      ],
+      "description_html": "Posted by Thomas Brunner, Yu-Han Liu, Moni Pande<br><p>At Google, our Threat Intelligence teams are dedicated to staying ahead of real-world adversarial activity, proactivel…</p>",
+      "_words": "a are for ipi is of the threat to activity actors actually adversarial adversaries agents ahead ai and anticipating as at attack before brunner but by can community compromise danger dedicated discussed emerging exploiting google han impact indirect injection intelligence it liu moni monitoring now our pande posted primary priority proactively prompt real right security staying target teams th they thomas threats top users vector while widely world yu",
+      "_counts": {
+        "0": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "http://security.googleblog.com/2026/04/bringing-rust-to-pixel-baseband.html",
+      "title": "Bringing Rust to the Pixel Baseband",
+      "description": "Posted by Jiacheng Lu, Software Engineer, Google Pixel Team Google is continuously advancing the security of Pixel devices. We have been focusing on hardening the…",
+      "date": "2026-04-10",
+      "topics": [
+        "rust",
+        "firmware"
+      ],
+      "description_html": "Posted by Jiacheng Lu, Software Engineer, Google Pixel Team <p>Google is continuously advancing the security of Pixel devices. We have been focusing on hardening the cel…</p>",
+      "_words": "pixel the google advancing against is modem of on security 10 9 a associated baseband been by cellular complex continuously deploying devices discussion engineer existing exploitation firmware focusing following for further hardening have in its jiacheng lu measures memory mitigations our posted previous proactive range recognizing risks rust safety shipped software team vulnerabilities we with within",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html",
+      "title": "Protecting Cookies with Device Bound Session Credentials",
+      "description": "Posted by Ben Ackerman, Chrome team, Daniel Rubery, Chrome team and Guillaume Ehinger, Google Account Security team Following our April 2024 announcement , Device…",
+      "date": "2026-04-09",
+      "topics": [
+        "cookies",
+        "security"
+      ],
+      "description_html": "Posted by Ben Ackerman, Chrome team, Daniel Rubery, Chrome team and Guillaume Ehinger, Google Account Security team <p> Following our April 2024 <a href=\"https://blog.chromium.org/2024/04/fighting-cookie-theft-using-device.html\">announcement</a>, Device Boun…</p>",
+      "_words": "chrome in session team a and our security theft to 146 2024 account ackerman an announcement april availability ben bound by combat credentials daniel dbsc device efforts ehinger entering expanding following for forward google guillaume is landscape macos modern now on ongoing posted prevalent project public release remains represents rubery significant step t the this threat upcoming users which windows",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

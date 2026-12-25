@@ -1,0 +1,47 @@
+{
+  "url": "https://yalinpala.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://yalinpala.dev/blog/from-litany-to-contract/",
+      "title": "From Litany to Contract: Vibe Coding and the Tech-Priests",
+      "description": "What Warhammer 40K's Tech-Priests can teach us…",
+      "date": "2026-11-26",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "What Warhammer 40K's Tech-Priests can teach us about…",
+      "_words": "40ks about and building can coding contracts engineering knowledge loss of priests software teach tech the through trust us verifiable vibe warhammer what",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://yalinpala.dev/blog/a-few-updates/",
+      "title": "A Few Updates",
+      "description": "I left my job, started a small…",
+      "date": "2026-10-03",
+      "topics": [],
+      "description_html": "I left my job, started a small comp…",
+      "_words": "a started and apps changed company here i is job left made my small third this two what year",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://yalinpala.dev/blog/gorege/",
+      "title": "gorege: A Small Rule Engine for Go",
+      "description": "I built a small Go library for…",
+      "date": "2026-05-14",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "I built a small Go library for f…",
+      "_words": "it a and built does evaluation first for go heres how i library match rule small what works",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

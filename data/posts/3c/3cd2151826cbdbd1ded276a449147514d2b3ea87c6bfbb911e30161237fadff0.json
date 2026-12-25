@@ -1,0 +1,58 @@
+{
+  "url": "https://blog.danwald.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.danwald.me/the-waterline-model",
+      "title": "The Waterline model",
+      "description": "When a team struggles, it's tempting to blame a person. The waterline model says start at the surface and only dive deeper once the shallow water is clear. From…",
+      "date": "2026-12-11",
+      "topics": [
+        "leadership"
+      ],
+      "description_html": "<p>When a team struggles, it's tempting to blame a person. The waterline model says start at the surface and only dive deeper once the shallow water is clear.</p> <p>From surfa…</p>",
+      "_words": "the a and how person surface to what at between blame broken clashing clear conflict decisions deeper depth dive does done dynamics everyone expectations flows friction from get goals ignores individual information interpersonal is its know leadership like looks made model once one only or ownership people punishes rewards roles says shallow start structure struggles styles team tempting trust two unresolved water waterline when",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.danwald.me/the-four-phases-of-retirement",
+      "title": "The four phases of retirement",
+      "description": "Dr. Moynes breaks down the 4 phases of retirement, and the goal is reaching the last one. Vacation phase that lasts about a year, where you do what you want Lost…",
+      "date": "2026-12-04",
+      "topics": [
+        "retirement"
+      ],
+      "description_html": "<p>Dr. Moynes breaks down the 4 phases of retirement, and the goal is reaching the last one.</p> <ol> <li><strong>Vacation</strong> phase that lasts about a year, where you do what you want</li> <li><strong>Lost</strong> phas…</li></ol>",
+      "_words": "and you the where can do in it phase result 4 a about also anxiety at breaks decline depression disappointment divorce down dr error failure fear feel find goal good hopelessness identity is last lasts lose lost making meaning mental moynes of one phases physical power purpose reaching realize reinve relationships retirement routine that things though to trial vacation want what year youre",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.danwald.me/effective-presentations",
+      "title": "Effective presentations",
+      "description": "Most tech talks are about showing something: a tool, an architecture, a demo. That makes them revelation talks, where you present your work in a way that delights…",
+      "date": "2026-11-26",
+      "topics": [
+        "presentations",
+        "prompt-engineering"
+      ],
+      "description_html": "<p>Most tech talks are about showing something: a tool, an architecture, a demo. That makes them revelation talks, where you present your work in a way that delights and…</p>",
+      "_words": "a the it or your an and demo talks tech that wonder work about architecture are artist audience boring c clear delights dynamic finished flow gets giving images in inspires inventions is just like makes mistakes moments most needs new not of present process reveal revelation see series share showing something studio tease them throughline to tool tour walk wants way where with working you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

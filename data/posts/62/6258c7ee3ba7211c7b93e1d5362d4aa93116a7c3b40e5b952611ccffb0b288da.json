@@ -1,0 +1,58 @@
+{
+  "url": "https://medium.com/feed/full-stack-architecture",
+  "posts": [
+    {
+      "link": "https://medium.com/full-stack-architecture/reusable-claude-skills-as-a-living-codebase-7fc3e204e31a?source=rss----7ddf416a7f74---4",
+      "title": "Reusable Claude Skills as a Living Codebase",
+      "description": "Share and continuously improve skills, rules, agents and hooks across every repository you work in by pointing CLAUDE_CONFIG_DIR at a git repository of your Claude…",
+      "date": "2026-09-20",
+      "topics": [
+        "claude",
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": "<p>Share and continuously improve skills, rules, agents and hooks across every repository you work in by pointing <em>CLAUDE_CONFIG_DIR</em> at a git repository of your Claude co…</p>",
+      "_words": "claude and components a in of repository your across agents at by config continuously dir git hooks improve rules skills the work authoring bradford cam continuous cycle edit every flow for imp not opinionated photo point pointing projects re real separate share tldr use you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "22": 1
+      }
+    },
+    {
+      "link": "https://medium.com/full-stack-architecture/a-probable-future-for-open-source-software-a84526b4c4f6?source=rss----7ddf416a7f74---4",
+      "title": "A Probable Future for Open Source Software",
+      "description": "When every capability has been distilled into its own atomic open source project, building an application is just choosing what to compose. Photo by Iain . AI will…",
+      "date": "2026-05-24",
+      "topics": [
+        "open-source",
+        "open-source-ai"
+      ],
+      "description_html": "<p>When every capability has been distilled into its own atomic open source project, building an application is just choosing what to compose.</p>Photo by <a href=\"https://unsplash.com/@photoken123\"><strong>Iain</strong></a>.<p>AI will drive…</p>",
+      "_words": "open source will atomic capability of projects 100 a access ai an and application become been being bios building built by checksum choosing compose data deduplication development device distilled drive drivers each etc every examples for form generation has hype iain into is its just log logic most own patterns photo project purpose retry rotation routines single slug structures take the to verification what when",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://medium.com/full-stack-architecture/i-will-no-longer-program-without-chatgpt-by-my-side-3f8268b48b68?source=rss----7ddf416a7f74---4",
+      "title": "I Will no Longer Program Without ChatGPT by My Side.",
+      "description": "ChatGPT helps provide code snippets, but right now, it's much better at helping with documentation and explaining business domains. Update: Three Years Later I’ve…",
+      "date": "2025-12-12",
+      "topics": [
+        "chatgpt"
+      ],
+      "description_html": "<p>ChatGPT helps provide code snippets, but right now, it's much better at helping with documentation and explaining business domains.</p><h3>Update: Three Years Later</h3><p>I’ve gone…</p>",
+      "_words": "code i my the and have later llm this update with without actually am an article at been better business but by chatgpt constantly documentation domains explaining final from getting given gone helping helps however interaction its ive linter llms longer me months much no now of one perfect power program provide remains right sentiment should side snippets source super three title touching true will year years",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

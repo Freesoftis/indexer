@@ -1,0 +1,54 @@
+{
+  "url": "https://dominikschwind.com/links/feed",
+  "posts": [
+    {
+      "link": "https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures",
+      "title": "Thailand says goodbye to Queen Sirikit – in pictures",
+      "description": "Thousands have gathered in Bangkok for the…",
+      "date": "2026-12-17",
+      "topics": [
+        "thailand"
+      ],
+      "description_html": " <blockquote>Thousands have gathered in Bangkok for the five-d…</blockquote>",
+      "_words": "the for in 2025 93 age at bangkok ceremony cremation day died five gathered have mother october of outstanding queen thousands who",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://xkcd.com/3338/",
+      "title": "Internet Friends",
+      "description": "Everyone is praising and linking to the latest XKCD…",
+      "date": "2026-12-17",
+      "topics": [
+        "internet"
+      ],
+      "description_html": " <p>Everyone is praising and linking to the latest XKCD a…</p>",
+      "_words": "the and been has always everyone for good internet is it latest linking machines magic never of people praising reason to xkcd",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.nme.com/lists/end-of-year/best-songs-2026-3978405",
+      "title": "THE 50 BEST SONGS OF 2026",
+      "description": "Every year, putting together this list feels impossible – and every year, we get it done. Read NME's list of…",
+      "date": "2026-12-14",
+      "topics": [
+        "music"
+      ],
+      "description_html": " <blockquote>Every year, putting together this list feels impossible – and every year, we get it done. Read NME's list of the…</blockquote>",
+      "_words": "of i list this to every songs the year 2026 a agree always am an and any best bunch clearly do done expand feels get glad good hardly have horizon impossible it know listening music my nmes now old on putting quite read some thats them though together way we",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

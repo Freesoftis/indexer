@@ -1,0 +1,59 @@
+{
+  "url": "https://davidrutland.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://davidrutland.com/2026/04/12/no-mans-land-by-richard-k-morgan.html",
+      "title": "No Man’s Land by Richard K Morgan",
+      "description": "I’ve been sporadically reading Richard K Morgan novels for the last quarter century, since he first flew above my radar with Altered Carbon in 2002, and its sequels,…",
+      "date": "2026-04-11",
+      "topics": [
+        "book-series"
+      ],
+      "description_html": "<p></p> <p>I’ve been sporadically reading Richard K Morgan novels for the last quarter century, since he first flew above my radar with Altered Carbon in 2002, and its sequels,…</p>",
+      "_words": "the and i a by characters few in of with 2002 above all also altered angels are at bad been black broken came carbon century devoured exceptions first flew followed for forces furies has he his humanity humanly inhuman it its ive k last loved man market morgan morgans my none novels offset out point quarter quirks radar read reading richard sequels since some sporadically that them themselves very when which woken work years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://davidrutland.com/2026/04/02/The-Empusium-by-Olga-Tokarczuk.html",
+      "title": "The Empusium by Olga Tokarczuk.",
+      "description": "There’s a kind book in which the writing style is very staid and correct, and focuses on events, conversations, and vivid descriptions. The Empusium, by Olga…",
+      "date": "2026-04-01",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": "<p></p> <p>There’s a kind book in which the writing style is very staid and correct, and focuses on events, conversations, and vivid descriptions. The Empusium, by Olga Tokarczu…</p>",
+      "_words": "a and the book for of health in is its according account altitude are at but by conversations correct cover descriptions eastern elemen empusium european events features focuses gentle gentlemen guesthouse hat high horror kind much olga on persons resort skeleton sketch some spa staid stay story style such sure there theres to tokarczuk tuberculosis very vivid wearing which womans writing young",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://davidrutland.com/2026/02/13/same-time-next-year-at-the-little-theatre-in-birkenhead.html",
+      "title": "Same Time, Next Year at the Little Theatre in Birkenhead",
+      "description": "Have you been to the cinema lately? it’s not cheap. Before cinema, there was theatre, repertory theatre, and am-dram. While many theatres of all types have perished…",
+      "date": "2026-02-13",
+      "topics": [
+        "theatre",
+        "cinemas"
+      ],
+      "description_html": "<p></p> <p>Have you been to the cinema lately? it’s not cheap. Before cinema, there was theatre, repertory theatre, and am-dram.</p> <p>While many theatres of all types have perished a…</p>",
+      "_words": "and theatre the a have little not cinema is its of to you actually all although am an been before big birkenhead building carlton cheap church converted decayed dram especia few for grange heyday home in it lately many may notice on one past perished players pretty repertory road since some survived theatres their there these types walking was west when while",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

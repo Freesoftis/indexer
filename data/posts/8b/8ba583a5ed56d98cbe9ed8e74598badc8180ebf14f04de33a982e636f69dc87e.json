@@ -1,0 +1,59 @@
+{
+  "url": "https://www.lifewaza.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.lifewaza.com/posts/rehabbing-old-blog-posts-with-hermes/",
+      "title": "Rehabbing Old Blog Posts with Hermes",
+      "description": "My blog has gone through several iterations over the years, from hand-edited HTML, to a Python based CMS ( Zope + Plone ), a PHP site I wrote myself backed by MySQL…",
+      "date": "2026-12-04",
+      "topics": [
+        "blog-migration"
+      ],
+      "description_html": "<p>My blog has gone through <a href=\"https://www.lifewaza.com/posts/new-home/#past-homes-most-recent-first\">several iterations</a> over the years, from hand-edited HTML, to a <a href=\"https://www.python.org/\">Python</a> based CMS (<a href=\"https://zope.org/\">Zope</a> + <a href=\"https://plone.org/\">Plone</a>), a <a href=\"https://www.php.net/\">PHP</a> site I wrote myself backed by <a href=\"https://www.mysql.com/\">MySQL</a>, an…</p>",
+      "_words": "i a to the and from have my mysql over site things used after all as backed based be blog but by cms content edited enough gallery generally generator get gone good gotten hand happy has html hugo id im in instance iterations ive lost migrated move myself nev next now of one photos php place plone posts python quite several shared static stored text that through time up where with wrote years zope",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.lifewaza.com/llm-transcripts/rehabbing-old-blog-posts-with-hermes-round-two/",
+      "title": "Transcript: Rehabbing Old Blog Posts with Hermes Round Two",
+      "description": "Session transcript - my prompts verbatim, the agent’s replies condensed, with the names of other people left out of the two withdrawal sections. This is not the…",
+      "date": "2026-12-04",
+      "topics": [
+        "blogging",
+        "ai-agents"
+      ],
+      "description_html": " Session transcript - my prompts verbatim, the agent’s replies condensed, with the names of other people left out of the two withdrawal sections. This is not the post,…",
+      "_words": "the with 0 a agent blog hermes is of post transcript 1 164 4 agents along and condensed context deepseek discord driven flash goes here hooks hugo immich left library llm local machine metadata model my names not nous old on other out over own people pi pillow posts prompts raspberry rehabbing replies repos research running sections session strip that this tools two v4 verbatim wayback withdrawal",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.lifewaza.com/llm-transcripts/rehabbing-old-blog-posts-with-hermes/",
+      "title": "Transcript: Rehabbing Old Blog Posts with Hermes",
+      "description": "Session transcript - my prompts verbatim, the agent’s replies condensed, with other people’s names left out unless they are already in the published photo captions.…",
+      "date": "2026-12-04",
+      "topics": [
+        "blogging",
+        "ai-agents"
+      ],
+      "description_html": " Session transcript - my prompts verbatim, the agent’s replies condensed, with other people’s names left out unless they are already in the published photo captions. T…",
+      "_words": "the transcript with 0 4 agent hermes is post 1 164 2 3 a agents along already api are blog captions condensed context deepseek discord driven flash goes here hugo immich in left llm machine model my names not nous old on other out over peoples photo pi pillow posts prompts published raspberry rehabbing replies research rest running session sibling t that they this tools unless v4 verbatim wayback",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

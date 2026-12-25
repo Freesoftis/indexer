@@ -1,0 +1,56 @@
+{
+  "url": "https://yetanothermathprogrammingconsultant.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://yetanothermathprogrammingconsultant.blogspot.com/2026/11/a-note-on-variable-splitting.html",
+      "title": "A note on variable splitting: complementarity",
+      "description": "This note is about a well-known fact in linear programming: variable splitting and minimizing absolute values lead to complementarity pairs \\[\\begin{align}& r_i^{\\bf…",
+      "date": "2026-11-10",
+      "topics": [
+        "optimization"
+      ],
+      "description_html": " <p>This note is about a well-known fact in linear programming: variable splitting and minimizing absolute values lead to <b>complementarity pairs</b> \\[\\begin{align}&amp; r_i^{\\bf…</p>",
+      "_words": "i bf r a absolute 0 align in is linear of programming this about an and be begin can cdot complementarity deviation e end example fact ge have implementing known lad lead least lets look minimizing model modeling nonzero note one only pairs problem regression simple solution splitting technique the through to value values variable well",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://yetanothermathprogrammingconsultant.blogspot.com/2026/06/mixture-models-as-math-programming.html",
+      "title": "Mixture models as math programming problem",
+      "description": "We can formulate a linear least squares regression model as an optimization problem. This is not how these problems are solved in statistical packages. Often, they…",
+      "date": "2026-11-09",
+      "topics": [
+        "optimization"
+      ],
+      "description_html": " We can formulate a linear least squares regression model as an optimization problem. This is not how these problems are solved in statistical packages. Often, they us…",
+      "_words": "a we can is least need not optimization problem regression squares statistical to when add an another are as be benefit constraints decomposition directly does example formulate formulation from function here how in likelihood linear mathematical maximum model of often optimize or package packages pr problems qr real solved special support that the these they this unusual use useful where",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://yetanothermathprogrammingconsultant.blogspot.com/2026/11/should-solvers-ever-return-nonoptimal.html",
+      "title": "Should solvers ever return nonoptimal or infeasible solutions?",
+      "description": "While running experiments on a simple LP model [1], I wanted to see what Simplex solvers returned when they hit an iteration limit early on. Depending on the…",
+      "date": "2026-11-09",
+      "topics": [],
+      "description_html": "<p>While running experiments on a simple LP model [1], I wanted to see what Simplex solvers returned when they hit an iteration limit early on. Depending on the iteratio…</p>",
+      "_words": "i to a model on the gams infeasible intermediate iteration limit nonoptimal or wanted 1 an and at be cases certain complementarity could depending discuss early experiences experiments ga had here hit in look lp optimal pattern present reason returned running see simple simplex solutions solvers some specific status that they those verify want was what when while with xpress",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

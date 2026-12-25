@@ -1,0 +1,57 @@
+{
+  "url": "https://dsheiko.com/index.xml",
+  "posts": [
+    {
+      "link": "https://dsheiko.com/weblog/playwright-with-claude-code/",
+      "title": "Claude Code Writes My Playwright Tests. Do They Catch Bugs?",
+      "description": "You know how it goes with end-to-end tests. The feature is done, the reviewer is waiting, and the test gets a ticket of its…",
+      "date": "2026-12-16",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "You know how it goes with end-to-end tests. The feature is done, the reviewer is waiting, and the test gets a ticket of its own.…",
+      "_words": "the and is a end it of page to anyway before by clicks covers do done every exactly feature few filter flaky gets goes had half hand home how its know later login months next nobody on own release remembers reviewer site someone sprint suite supposed test tests through ticket tools two waiting was we what with you",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://dsheiko.com/weblog/sse-vs-websockets-when-the-connection-drops/",
+      "title": "SSE vs WebSockets: what happens when the connection drops",
+      "description": "Somebody dictates an account number to you over the phone. The line goes silent for a few seconds, then the voice is back, still dictating. You write down…",
+      "date": "2026-12-15",
+      "topics": [
+        "webhooks-websockets"
+      ],
+      "description_html": "Somebody dictates an account number to you over the phone. The line goes silent for a few seconds, then the voice is back, still dictating. You write down…",
+      "_words": "the a and you for in is number server account an are back blinks both breaks browser but can cant dictates dictating digits down established events few from goes have hole leave line messages middle missing network over phone pushing rest same seconds sent short silent somebody sse standards still stream tell then to too two voice way we websocket well when which write",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://dsheiko.com/weblog/getting-more-out-of-claude-code/",
+      "title": "Getting More out of Claude Code: Better Answers, Fewer Tokens",
+      "description": "You may have used VS Code for years and still open files by clicking through the explorer tree. Then one day a colleague…",
+      "date": "2026-12-10",
+      "topics": [
+        "claude-code",
+        "visual-studio-code"
+      ],
+      "description_html": "You may have used VS Code for years and still open files by clicking through the explorer tree. Then one day a colleague p…",
+      "_words": "the and a by code is all along back claude clicking colleague ctrl day explorer file files fix for get got hand have in installed it less letters may more most move much new nothing of on one open or p presses request same shortcut something still that then there three through tree type types us used vs was works years you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

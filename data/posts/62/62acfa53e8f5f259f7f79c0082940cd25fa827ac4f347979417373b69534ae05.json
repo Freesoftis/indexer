@@ -1,0 +1,61 @@
+{
+  "url": "https://mikesirota.com/feed/",
+  "posts": [
+    {
+      "link": "https://mikesirota.com/the-novel-that-will-not-end/",
+      "title": "The Novel That Will Not End",
+      "description": "The last book in the series also “spoke” to me a bit. You writers out there: perhaps you’ve had an experience like this. A couple of weeks ago I felt certain that…",
+      "date": "2026-12-14",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": "<p><strong>The last book in the series also “spoke” to me a bit.</strong></p> <p>You writers out there: perhaps you’ve had an experience like this. A couple of weeks ago I felt certain that the…</p>",
+      "_words": "the to a i an at book end for in jack me my of so that write ago all also am and because been bike bit but certain come couple exactly experience felt finish fun good had hand happen has how it itself knew last let like line miller moment much must mysteries new novel out outline path perhaps refuses senior series seven spoke still stories story there this was weeks why would writers you youve",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://mikesirota.com/billionaires-vs-millionaires-we-lose/",
+      "title": "Billionaires Vs. Millionaires…We Lose",
+      "description": "A dark day indeed. Last week, Major League Baseball’s owners locked out the membership of MLBPA (Major League Baseball Players Association) after many months of…",
+      "date": "2026-12-07",
+      "topics": [
+        "wealth",
+        "baseball",
+        "teams"
+      ],
+      "description_html": "<p>A dark day indeed. Last week, Major League Baseball’s owners locked out the membership of MLBPA (Major League Baseball Players Association) after many months of fruit…</p>",
+      "_words": "the a major to about have it league of owners something after agreement and appears association bargaining baseball baseballs be bet cap cba collective dark day do field fill fruitless i in indeed initiated insist issue last leagues level locked many membership mlbpa months negotiations new other out over players playing salary say simply sports stated successfully that their this upon week whats you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://mikesirota.com/new-book-another-update/",
+      "title": "New Book: Another Update",
+      "description": "The game is afoot! My new opus, Mysteries of the Bike Path ( A Jack Miller Senior Moment: Book Seven ), is nearly done. Well, first draft, anyway. I’ll write THE END…",
+      "date": "2026-11-30",
+      "topics": [
+        "book-releases",
+        "book-reviews"
+      ],
+      "description_html": "<p>The game is afoot! My new opus, <em>Mysteries of the Bike Path</em> (<em>A Jack Miller Senior Moment: Book Seven</em>), is nearly done. Well, first draft, anyway. I’ll write THE END wi…</p>",
+      "_words": "the of jack miller will a be bike book in is mysteries new 1942 afoot and anyway bizarre bli cake collection countrys couple done draft drafts end find first game ghost himself ill intrepid joining keeping moment most mountain my nearly next opus our participating path piece rider second senior seven third this title two unsolved wartime weeks well with within write",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

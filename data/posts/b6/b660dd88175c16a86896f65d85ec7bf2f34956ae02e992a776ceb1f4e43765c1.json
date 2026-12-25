@@ -1,0 +1,58 @@
+{
+  "url": "https://aien.me/rss/",
+  "posts": [
+    {
+      "link": "https://aien.me/tests-first-prompts-second-part-2/",
+      "title": "Tests First, Prompts Second (Part 2: From Spec to Production)",
+      "description": "From the tech spec to production: how Dossier turns rules into…",
+      "date": "2026-12-01",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "From the tech spec to production: how Dossier turns rules into c…",
+      "_words": "2 the why a agent an and any becomes before bug cant checks code dossier every exists first from how i ignore into of part production review rules spec tech test tests to turns",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://aien.me/tests-first-prompts-second-part-1/",
+      "title": "Tests First, Prompts Second (Part 1: Before the Code)",
+      "description": "Dossier, my self-hosted job search app, has more than 2,000 tests. I didn't write most of them. An agent did. That sounds like the start of a story about AI writing…",
+      "date": "2026-11-18",
+      "topics": [
+        "testing",
+        "ai-coding"
+      ],
+      "description_html": "<p>Dossier, my self-hosted job search app, has more than 2,000 tests. I didn't write most of them. An agent did.</p><p>That sounds like the start of a story about AI writing yo…</p>",
+      "_words": "i a in of that tests the before code most them write 000 2 about agent ai almost an and any anymore app as carry codebase days did didnt document documents dont dossier every first for has hosted id isnt it job like live more my name one plain repo said search self sentence sentences some sounds start started still story than their there theres think those was writing wrote you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://aien.me/is-vibe-coding-really-that-bad/",
+      "title": "Is Vibe Coding Really That Bad?",
+      "description": "Spend a few minutes on X, Reddit or Hacker News and you will see it. Someone shares a product they built, and the first comment is not about the product at all. It…",
+      "date": "2026-10-22",
+      "topics": [
+        "vibe-coding",
+        "programming"
+      ],
+      "description_html": "<p>Spend a few minutes on X, Reddit or Hacker News and you will see it. Someone shares a product they built, and the first comment is not about the product at all. It is…</p>",
+      "_words": "it and is the a by first in or product vibe you 2025 about accepting ai all almost an andrej at building built claude code coded coding comment compliment describing early every f few hacker ish karpathy less line looks means minutes never news not often on reading reddit see sentence shares software someone spend term than that they this to too two used want was went what will without writes x years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

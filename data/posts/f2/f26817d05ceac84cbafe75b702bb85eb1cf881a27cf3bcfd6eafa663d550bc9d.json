@@ -1,0 +1,55 @@
+{
+  "url": "https://k3jsj.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://k3jsj.net/modem-multiplexer-frequency-plan/",
+      "title": "A proposed plan for Modem Multiplexer testing on 40 m and 20 m",
+      "description": "A proposed frequency plan for testing new modems with the Modem Multiplexer: three…",
+      "date": "2026-12-18",
+      "topics": [
+        "modems"
+      ],
+      "description_html": "A proposed frequency plan for testing new modems with the Modem Multiplexer: three 5…",
+      "_words": "and band the hz m slots 20 2800 40 500 a above are arrl at below comments for frequency k3jsj modem modems multiplexer net new on pactor plan proposed safecomlink testing three to two up varac welcome wide with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://k3jsj.net/modem-multiplexer-beta2-released/",
+      "title": "Release: Modem Multiplexer v0.1.0-beta2 - Data2G keeps its sound devices",
+      "description": "Beta 2 of the Modem Multiplexer fixes a bug in beta 1 that cleared Data2G's…",
+      "date": "2026-12-14",
+      "topics": [
+        "modems"
+      ],
+      "description_html": "Beta 2 of the Modem Multiplexer fixes a bug in beta 1 that cleared Data2G's so…",
+      "_words": "the you a beta devices it multiplexer 1 2 and behaviour bug can cleared data2g data2gs every fixes if in is keeps modem need now of old on pick setting sound started that time turn",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://k3jsj.net/modem-multiplexer-beta1-released/",
+      "title": "Release: Modem Multiplexer v0.1.0-beta1 - VARA, Mercury and Data2G at once in VarAC",
+      "description": "The first beta of the Modem Multiplexer is out. It lets VarAC use VARA, Mercury and…",
+      "date": "2026-12-14",
+      "topics": [
+        "modems"
+      ],
+      "description_html": "The first beta of the Modem Multiplexer is out. It lets VarAC use VARA, Mercury and Data…",
+      "_words": "the modem and it on one out a an answers at beta call calls data2g does every first gateway go hears is lets listens mercury multiplexer of own pick radio rms same that time trimode use vara varac way you your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

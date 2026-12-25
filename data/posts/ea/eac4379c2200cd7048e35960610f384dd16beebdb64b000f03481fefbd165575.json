@@ -1,0 +1,56 @@
+{
+  "url": "https://analytixthinking.blog/feed/",
+  "posts": [
+    {
+      "link": "https://analytixthinking.blog/2026/07/24/blog-27-estimands-part-3b-what-is-the-itt-estimand-anyway/",
+      "title": "Blog 27 – Estimands Part 3B – What Is the ITT Estimand Anyway?",
+      "description": "It is difficult to define the intention-to-treat (ITT) effect, and thereby the ITT estimand, since the use of the ITT approach can involve treating patients with…",
+      "date": "2026-07-24",
+      "topics": [
+        "research-studies"
+      ],
+      "_words": "of the itt a is and approach different estimands for it many on this to with addendum ana analyzing because blogs can data define difficult e9 effect effects estimand how ich intention introduction involve mixture more originates part patients periods publication r1 sensitivity series since than thereby time topic treat treating treatment treatments use what",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://analytixthinking.blog/2026/07/14/blog-26-estimands-part-3a-what-is-the-question/",
+      "title": "Blog 26 – Estimands Part 3A – What Is the Question?",
+      "description": "Even with the publication of ICVH E9(R1) and so may efforts globally for explaining and implementing the estimand framework, too often statisticians, and clinical…",
+      "date": "2026-07-14",
+      "topics": [
+        "research-studies"
+      ],
+      "_words": "the and for i blog data efforts focus is my so acknowledgement by called clinical confounded content created e9 estimand even events explaining framework general get globally handle have how however icvh implementing in incomplete intercurrent it its lets may missing of often on or pronoun publication r1 researchers responsibility since statisticians take term their this throughout to too used what which with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://analytixthinking.blog/2026/07/02/no-25-estimands-part-2-what-exactly-is-an-estimand/",
+      "title": "No. 25 – Estimands Part 2 – What Exactly Is an Estimand?",
+      "description": "The word estimand has exploded into the vernacular of statistical thinking for clinical trials in the last decade or so. Where did it come from and why is it so…",
+      "date": "2026-07-02",
+      "topics": [
+        "research-studies"
+      ],
+      "_words": "the of and as by estimands fleming it so to 1 2025 24 al authors back background blog clinical come commentaries context continue decade did different do ensuing estimand et exploded for from groups has help historical i important in into is itt just last makes now on or paper part perspectives published sense sequel since some statistical term thinking three trials vernacular welcome well where why will with word",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

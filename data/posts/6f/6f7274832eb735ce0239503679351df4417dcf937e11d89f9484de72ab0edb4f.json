@@ -1,0 +1,52 @@
+{
+  "url": "https://isellsoap.net/rss/",
+  "posts": [
+    {
+      "link": "https://isellsoap.net/media/shows/the-king-of-queens-1998/",
+      "title": "📺 The King of Queens",
+      "description": "Deliveryman Doug Heffernan has a good life: He has a pretty wife…",
+      "date": "2026-12-18",
+      "topics": [
+        "actors"
+      ],
+      "description_html": " <p>Deliveryman Doug Heffernan has a good life: He has a pretty wife (Car…</p>",
+      "_words": "a has with and annoying arthur big carrie carries deliveryman doug email father friends good goofy he heffernan in it life moves pretty reply television them then to via watch which wife",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://isellsoap.net/media/shows/selling-sunset-2019/",
+      "title": "📺 Selling Sunset",
+      "description": "The elite real estate brokers at The Oppenheim Group…",
+      "date": "2026-12-17",
+      "topics": [
+        "sunsets",
+        "real-estate"
+      ],
+      "description_html": " <p>The elite real estate brokers at The Oppenheim Group se…</p>",
+      "_words": "the a affluent agent at brokers buyers drama elite email estate group in joins la life luxe new oppenheim ramps real reply sell team to up via when",
+      "_counts": {
+        "0": 5,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://isellsoap.net/media/shows/the-kardashians-2022/",
+      "title": "📺 The Kardashians",
+      "description": "Follow the Kardashian family as they celebrate new…",
+      "date": "2026-12-14",
+      "topics": [
+        "family"
+      ],
+      "description_html": " <p>Follow the Kardashian family as they celebrate new ve…</p>",
+      "_words": "and new as career celebrate email family follow goals kardashian motherhood navigate normal relationships reply the their they through ventures via",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

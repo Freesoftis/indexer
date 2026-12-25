@@ -1,0 +1,57 @@
+{
+  "url": "https://ubuntuhandbook.org/index.php/feed/",
+  "posts": [
+    {
+      "link": "https://ubuntuhandbook.org/index.php/2026/12/linux-mint-27-released-ubuntu-26-04-package-base-cinnamon-6-8/",
+      "title": "Linux Mint 27 Released! Ubuntu 26.04 Package Base & Cinnamon 6.8",
+      "description": "Linux Mint, the popular beginner friendly Linux Distribution, released new version 27 today! Linux Mint 27, code name “Adrien”, is the first major release since it…",
+      "date": "2026-12-18",
+      "topics": [
+        "linux",
+        "ubuntu"
+      ],
+      "description_html": "<p></p> <p>Linux Mint, the popular beginner friendly Linux Distribution, released new version 27 today!</p> <p>Linux Mint 27, code name “Adrien”, is the first major release since it sw…</p>",
+      "_words": "the 7 as linux release 0 27 6 amd distribution kernel mint new to 04 26 3 8 a adrien and base beginner better brings chips cinnamon code computers core cpus cycle deck desktop features fi first for friendly gaming gpus handheld include intel is it late legacy major name popular radeon released series since steam such support switched thanks today ubuntu version well wi with yearly zen",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ubuntuhandbook.org/index.php/2026/12/single-command-to-install-firefox-deb-or-flatpak-in-ubuntu/",
+      "title": "Single Command to Install Firefox DEB or Flatpak in Ubuntu",
+      "description": "For Ubuntu users who don’t like the pre-installed Firefox Snap package, Mozilla now provides an official script to make it easy to install the browser in DEB or…",
+      "date": "2026-12-18",
+      "topics": [
+        "firefox"
+      ],
+      "description_html": "<p></p> <p>For Ubuntu users who don’t like the pre-installed Firefox Snap package, Mozilla now provides an official script to make it easy to install the browser in DEB or Flatp…</p>",
+      "_words": "firefox to deb snap the ubuntu an for in it official package provides script with a along also and as browser command distributions dont easy edition empty flatpak format high install installed installing like linux make manually most mozilla need not now number only or other packaged pre preparation redirects rpm single support supports users version via who you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ubuntuhandbook.org/index.php/2026/12/ubuntu-27-04-snapshot-2-is-available-to-download/",
+      "title": "Ubuntu 27.04 Snapshot 2 is Available to Download",
+      "description": "The second monthly snapshot of Ubuntu 27.04, code-name Tenacious T-Rex, now is available to download for testing purpose. The next Ubuntu 27.04 will be a standard…",
+      "date": "2026-12-18",
+      "topics": [
+        "ubuntu"
+      ],
+      "description_html": "<p></p> <p>The second monthly snapshot of Ubuntu 27.04, code-name Tenacious T-Rex, now is available to download for testing purpose.</p> <p>The next Ubuntu 27.04 will be a standard rel…</p>",
+      "_words": "the 7 04 27 and available for gnome kernel linux release snapshot to ubuntu will with 2027 2028 22 3 5 51 52 6 9 a according april at be code desktop download everything far feature features goes if is it january latest monthly months name next notew nothing now of or particularly planned predictions purpose rex second ship so standard still support t tenacious testing this time until well",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://dougmejia.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://dougmejia.com/2026/12/18/winter-in-focus-day-tradition.html",
+      "title": null,
+      "description": "Winter In Focus | Day 11 - Tradition 📷 Every year, around this time, I listen to Patrick Stewart’s…",
+      "date": "2026-12-19",
+      "topics": [
+        "christmas",
+        "winter"
+      ],
+      "description_html": "<p>Winter In Focus | Day 11 - Tradition 📷</p> <p></p> <p>Every year, around this time, I listen to Patrick Stewart’s…</p>",
+      "_words": "tradition i of this year 11 a around best can carol challenge christmas day entire every family focus in it listen microblog my one patrick photography read remember rendition stewarts that the time to together version was winter winterinfocus",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://dougmejia.com/2026/12/17/winter-in-focus-day-anticipation.html",
+      "title": null,
+      "description": "Winter In Focus | Day 10 - Anticipation 📷 Nothing screams…",
+      "date": "2026-12-18",
+      "topics": [
+        "winter"
+      ],
+      "description_html": "<p>Winter In Focus | Day 10 - Anticipation 📷</p> <p></p> <p>Nothing screams <em>antici…</em></p>",
+      "_words": "anticipation 10 around challenge christmas day focus here in like microblog nothing photography presents screams the tree under winter winterinfocus wrapped",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://dougmejia.com/2026/12/16/winter-in-focus-day-spice.html",
+      "title": null,
+      "description": "Winter In Focus | Day 9 -…",
+      "date": "2026-12-17",
+      "topics": [
+        "winter"
+      ],
+      "description_html": "<p>Winter In Focus | Day 9 - Spic…</p>",
+      "_words": "spice 9 challenge day focus in microblog photography winter winterinfocus",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

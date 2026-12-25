@@ -1,0 +1,63 @@
+{
+  "url": "https://softologyblog.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://softologyblog.wordpress.com/2026/12/10/the-immersion-of-a-real-time-chat-bot/",
+      "title": "The Immersion of a Real-time Chat Bot",
+      "description": "Avatar Chat I have added a new real-time chat system called Avatar Chat into Visions of Chaos . You get an animated avatar character you can talk to in real-time and…",
+      "date": "2026-12-09",
+      "topics": [
+        "chatbots",
+        "voice-interfaces"
+      ],
+      "description_html": "<p><u>Avatar Chat</u></p> <p>I have added a new real-time chat system called Avatar Chat into <a href=\"https://softology.pro/voc.htm\">Visions of Chaos</a>. You get an animated avatar character you can talk to in real-time and g…</p>",
+      "_words": "chat real the and i time you a avatar get in to ai have is of responses talk added an animated as at based because called can changes chaos character feel for if interaction into it many more much natural new past post quick refer response she so system systems tested text this totally type verbal visions voice wait when",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "7": 3,
+        "12": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://softologyblog.wordpress.com/2026/11/17/ai-vs-programmers/",
+      "title": "AI vs Programmers",
+      "description": "AI vs Programmers Just a quick note on the dangers of the big AI systems. This post is only about smaller models you run locally. I have not heard of or seen these…",
+      "date": "2026-11-17",
+      "topics": [
+        "vibe-coding",
+        "ai",
+        "using-ai"
+      ],
+      "description_html": "<p><u>AI vs Programmers</u></p> <p><a href=\"https://softologyblog.wordpress.com/wp-content/uploads/2026/11/krea2_turbo_00004_.png\"></a></p> <p>Just a quick note on the dangers of the big AI systems. This post is only about smaller models you run locally. I have not heard of or seen these mo…</p>",
+      "_words": "they a do i models the ai and is not of these to you about always an any anything app are as ask based big can cloud code create dangers decide delete feel files for free have heard huggingface if just local locally make malicious me mistake much note on only or over paranoid possibility post programmers quick run safer seen smaller solution systems take than them then there this type using vibe vs when work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://softologyblog.wordpress.com/2026/11/14/strata/",
+      "title": "Strata",
+      "description": "Strata After being very impressed with the local Qwen 3.8 models using llama.cpp and Hermes the next step was a recommendation that I try Strata. Strata is another…",
+      "date": "2026-11-14",
+      "topics": [
+        "llms",
+        "ai",
+        "gpu"
+      ],
+      "description_html": "<p><u>Strata</u></p> <p>After being very impressed with the local Qwen 3.8 models using llama.cpp and Hermes the next step was a recommendation that I try Strata.</p> <p><a href=\"https://github.com/niko1221/strata\">Strata</a> is another AI…</p>",
+      "_words": "strata and models the with hermes is larger local much that you your 3 8 a after agents ai allows another any based being big by can change cloud complete cpp default first for gpu i impressed install llama locally needing next or payments physical qwen ram recommendation run runs skills so step system try usage use using very vram vs was when will without work",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

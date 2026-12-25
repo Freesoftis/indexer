@@ -1,0 +1,23 @@
+{
+  "url": "https://matthewprattguterl.com/feed/",
+  "posts": [
+    {
+      "link": "https://matthewprattguterl.com/2026/09/27/my-own-personal-ai-use-policy/",
+      "title": "My own personal AI use policy",
+      "description": "One day, a million robots fell from the sky, offering themselves up as the solution to a problem. I didn’t ask for these robots. Neither did you, probably. And I…",
+      "date": "2026-09-27",
+      "topics": [
+        "using-ai",
+        "ai"
+      ],
+      "_words": "a to i robots the didnt is problem that use well were after ai all and any as ask at day did either even everywhere fell for from here how impossible it its just later longer many mean might million needed neither new not now offering once one or people probably see short sky solution solving still stopped substi technology them themselves these they this up what while wonder worry worst you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

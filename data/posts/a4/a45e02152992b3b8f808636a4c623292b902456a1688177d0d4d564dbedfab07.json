@@ -1,0 +1,57 @@
+{
+  "url": "https://www.stevehargadon.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.stevehargadon.com/2026/12/the-open-invitation-how-human-wiring.html",
+      "title": "The Open Invitation: How Human Wiring Recruits Extractive Leaders, Stories, and Machines",
+      "description": "If you ever watched Cesar Millan’s Dog Whisperer show, there was a moment at the start of almost every episode that was hard not to laugh at. People whose households…",
+      "date": "2026-12-19",
+      "topics": [
+        "dogs",
+        "animals"
+      ],
+      "description_html": "<p>If you ever watched Cesar Millan’s <em>Dog Whisperer</em> show, there was a moment at the start of almost every episode that was hard not to laugh at. People whose households…</p>",
+      "_words": "the would to and at cesar dog of was a almost behaviorists calmly cameras control crew disaster domestic door episode ever every frantic from front hard his house households if impossible invite latest laugh millan millans modern moment not out owners people pull recount rightly save show spinning start television that their them there through unruly up veterinary visibly walk watched were whatever whisperer whose you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.stevehargadon.com/2026/12/ais-human-speed-limit-why-we-wont.html",
+      "title": "AI’s Human Speed Limit: Why We Won’t Change Fast Enough",
+      "description": "Most arguments about whether we are living through an AI bubble get stuck on a technical question: Will the models actually get good enough? I think that is the…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>Most arguments about whether we are living through an AI bubble get stuck on a technical question: <em>Will the models actually get good enough?</em></p> <p>I think that is the wrong…</p>",
+      "_words": "the on a are get is question to 900 about actually ai alphabet amazon an and arguments beings bubble buildout centers clock companies completely data delivers different dollar enough even expected good human hyperscalers i if it its like living meta microsoft models most of oracle powering promises remarkable roughly running share spend stuck technical technology than that think through todays track trillion use we whether will wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.stevehargadon.com/2026/12/tobacco-food-and-ai.html",
+      "title": "Tobacco, Food, and AI",
+      "description": "In 1928, a bright, ambitious pioneer of public relations named Edward Bernays published a book called Propaganda . Bernays was Sigmund Freud's double nephew , and he…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>In 1928, a bright, ambitious pioneer of public relations named Edward Bernays published a book called <em>Propaganda</em>. <a href=\"https://en.wikipedia.org/wiki/Edward_Bernays\">Bernays was Sigmund Freud's double nephew</a>, and he gr…</p>",
+      "_words": "a of bernays and at his 1928 about ambitious as barely behavior belonging book bright calculation called car conscious cool currents cynic decisions deeper desire did double edward era executives freuds grasped he himself human identity in least make most move named nephew not on or people pioneer propaganda public published rarely relations remarkably see sigmund something start status suspected that the they through unspoken villain was",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

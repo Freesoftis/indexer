@@ -1,0 +1,62 @@
+{
+  "url": "https://matduggan.com/rss/",
+  "posts": [
+    {
+      "link": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
+      "title": "Biking through your feelings in Copenhagen",
+      "description": "One of the joys of living in Denmark is the ever-growing collection of things Danes firmly believe about themselves that aren't true. Danes will repeat to you…",
+      "date": "2026-12-18",
+      "topics": [
+        "scandinavia",
+        "cycling",
+        "neighbourhoods"
+      ],
+      "description_html": "<p></p><p>One of the joys of living in Denmark is the ever-growing collection of things Danes firmly believe about themselves that aren't true. </p><p><br>Danes will repeat to you endless…</p>",
+      "_words": "you of the to they and are as danes in it like love talk true a about arent at believe candy caught child chitchat collection conversation danish denmark do endlessly endurin ever feel firmly first for ground growing how if is isnt joys just living long most myths one open people repeat shame shoplifting sigh small stare talking that themselves then these things unfriendly will wont would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
+      "title": "How Can I Prove This Wasn’t Written by an LLM?",
+      "description": "Recently I was notified that something I wrote was submitted to Hacker News. Since I don't submit my stuff there, I was as surprised as anyone. The thought \"what…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-writing",
+        "social-media"
+      ],
+      "description_html": "<p>Recently I was notified that something I wrote was submitted to Hacker News. Since I don't submit my stuff there, I was as surprised as anyone. The thought \"what have…</p>",
+      "_words": "i the to as my there was all be dont have if in it post stuff a and another anyone away bird but cage care communities deserve done for fully gear gin hacker head joints labori line news notified of off online passed people print private readers reason recently seem since something submit submitted surprised that this thought through transparent use what whatever world wrote",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "description": "Stay in technology long enough and you learn each company's tic. Fire the CEO, reorganize, rebrand, merge, it never matters. IBM ruins whatever it buys because it…",
+      "date": "2026-12-11",
+      "topics": [
+        "microsoft",
+        "companies"
+      ],
+      "description_html": "<p>Stay in technology long enough and you learn each company's tic. Fire the CEO, reorganize, rebrand, merge, it never matters. </p><p>IBM ruins whatever it buys because it tri…</p>",
+      "_words": "it to and can end its never the you a an apologiz at because but buys by ceo channel companys customer customers demand each employee employees enough every everyone features fire from get global good had ibm idea in into ive learn like long making matters merge new no nobody now of oracle own preemptively process progress rebrand reorganize ruins sales screwed seem seems slot stay survive technology that them tic tries up whatever when",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://fishbowl.pastiche.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://fishbowl.pastiche.org/2026/12/18/the-script-kiddie-ascended",
+      "title": "The Script Kiddie, Ascended",
+      "description": "Once upon a time we coarsely divided security attacks into “unsophisticated” and “sophisticated”. Unsophisticated attacks were the domain of the script kiddie. Find…",
+      "date": "2026-12-18",
+      "topics": [
+        "security",
+        "phishing",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>Once upon a time we coarsely divided security attacks into “unsophisticated” and “sophisticated”.</p><p>Unsophisticated attacks were the domain of the script kiddie. Find an…</p>",
+      "_words": "and the of or a attacks find them unsophisticated an at boilerplate click coarsely computers could deployed devices divided domain easily emails enough entire eventually exploitable exposed in internet into iot kiddie link on once one people personal phishing piece pwn quickly reasonably routers scan script security servers software sophisticated spam time to upon vulnerability we were widely will with would you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://fishbowl.pastiche.org/2026/11/29/thanks-for-coming-in-today-chatgpt",
+      "title": "Thanks for coming in today, ChatGPT",
+      "description": "I know a lot of AI boosters get big mad at the whole “stochastic parrot” thing, but it's good to remember…",
+      "date": "2026-11-29",
+      "topics": [
+        "ai-hype"
+      ],
+      "description_html": "<p></p><p>I know a lot of AI boosters get big mad at the whole “stochastic parrot” thing, but it's good to remember occasionally…</p>",
+      "_words": "can do the they a as fact parrot well what ai and any at big boosters but clue constructive criticism doing entirely get good have i in is its know lot mad miracle nobody not occasionally of remember stochastic takes thankfully that these theyre thing things to um understands whole",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://fishbowl.pastiche.org/2026/10/31/nine-video-games-part-one",
+      "title": "Nine Video Games (Part One)",
+      "description": "It's only an origin video game if it's from Origin Systems. Otherwise it's sparkling nostalgia. — me, on the socials. A meme went around a few weeks ago inviting…",
+      "date": "2026-10-31",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<blockquote><p>It's only an origin video game if it's from Origin Systems. Otherwise it's sparkling nostalgia. — <a href=\"https://bsky.app/profile/carl.fish/post/3mwetftbdoc2n\">me, on the socials.</a></p></blockquote><p>A meme went around a few weeks ago inviting peopl…</p>",
+      "_words": "the a different i its list am be if origin to will wizball 1987 64 about again ago an around ask at bad because commodore completing day few first forewarning from game games heres how inviting is later me meme nine nostalgia of on one only otherwise people posted posts series shaped slightly so socials sparkling systems that this three today video was weeks went who with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

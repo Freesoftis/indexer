@@ -1,0 +1,56 @@
+{
+  "url": "https://blog.jothamlim.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jothamlim.com/notes/2026-12-16-1244",
+      "title": "Learning -- Renaming the series",
+      "description": "Despite not updating this notes section, I am passively learning Rust on a daily basis. THere has been alot of unavailable business for the past week, and plenty…",
+      "date": "2026-12-16",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Despite not updating this notes section, I am passively learning Rust on a daily basis. THere has been alot of unavailable business for the past week, and plenty more…</p>",
+      "_words": "i a and it of rust the this to accountability advantage ahead alot am as at back basis been begin boot business but complete conceptual daily despite dev existing find for has have having hitting im is language learning level limiting low makes more my myself not notes on operating passively past plenty reflecting restrictive roadblocks section several should still subscription such system take there unavailable updating useful very week whilst with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jothamlim.com/notes/2026-12-07-0904",
+      "title": "Learning Programming Day 005",
+      "description": "Yesterday was a but fruitful -- I've gottena better understanding of strucuts, and reviewed a lot of my understanding of the brorow checker. It concerns me how much…",
+      "date": "2026-12-07",
+      "topics": [
+        "rust",
+        "programming"
+      ],
+      "description_html": "<ul> <li>Yesterday was a but fruitful -- I've gottena better understanding of strucuts, and reviewed a lot of my understanding of the brorow checker.</li> <li>It concerns me how much t…</li></ul>",
+      "_words": "of a and ive to but me my understanding ahead all are as async better blame borrow brorow by checker checking cognitively compared compelte concerns could familiarity few fruitful gottena great having hold how i in is it knwoing languages learnt lifetime lot mind much namely on other ownership p reviewed rusts simple spent strucuts tasks that the there this time traits tyring vim walls was whats worse yesterday",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jothamlim.com/notes/2026-12-06-1414",
+      "title": "Learning Programming Day 004",
+      "description": "Todya's lessons are structs, which reminds me of class-based, OOP in PHP. Going through this seciton should be quite easy. I remembered how fried my brain was…",
+      "date": "2026-12-06",
+      "topics": [
+        "programming",
+        "structs"
+      ],
+      "description_html": "<p>Todya's lessons are structs, which reminds me of class-based, OOP in PHP. Going through this seciton should be quite easy.</p> <p>I remembered how fried my brain was yesterd…</p>",
+      "_words": "and the i is lessons my self a are as associative baked based be been believe between brain buta class differences easy exercises fried fter functions going good has hence hopefully how in into it long me memeory methods nights of one oop other php quite referential remembered reminds rest same seciton seems should some struct structs struggling term test that this through to today todyas understand was well which yesterday yesterdays",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

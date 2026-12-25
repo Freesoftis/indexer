@@ -1,0 +1,59 @@
+{
+  "url": "https://bluedonkey.org/feed/",
+  "posts": [
+    {
+      "link": "https://bluedonkey.org/2026/06/01/local-llms-on-a-budget/",
+      "title": "Local LLMs on a Budget",
+      "description": "In recent years, artificial intelligence (AI) has become an integral part of our daily lives, whether from chatbots, virtual assistants or more sophisticated tools…",
+      "date": "2026-06-01",
+      "topics": [],
+      "description_html": " <p>In recent years, artificial intelligence (AI) has become an integral part of our daily lives, whether from chatbots, virtual assistants or more sophisticated tools li…</p>",
+      "_words": "the a in of home models run that there agentic ai an applications are artificial assistants at be become building but can chatbots choosing cloud coding daily different expensive first from hardware has increasingly inexpensive integral intelligence is like lives lot many more on open or our part recent relatively require right services sophisticated source step subscriptions system these to tools typically virtual way whether years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://bluedonkey.org/2025/04/30/2025-porsche-macan-4s-electric/",
+      "title": "2025 Porsche Macan 4S Electric",
+      "description": "While my Taycan was in for service, Porsche Walnut Creek loaned me a Macan 4S EV. For the last week, I’ve had the chance to live with the Macan, driving my daughter…",
+      "date": "2025-04-30",
+      "topics": [
+        "cars"
+      ],
+      "description_html": " <p>While my Taycan was in for service, <a href=\"https://www.porschewalnutcreek.com\">Porsche Walnut Creek</a> loaned me a Macan 4S EV. For the last week, I’ve had the chance to live with the Macan, driving my daughter t…</p>",
+      "_words": "the to in a my driving for had i it macan me that with 1000 17 400 4s 500 added along amazinghighway area around bay car cars chance creek cruz daughter drive ev few gave heavy her included ive last live loaned many miles music on other over performance porsche practice probably sadly santa service softball sons t taycan they though time too traffic walnut was week weekend when which while",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bluedonkey.org/2024/08/09/saal-digital-photo-book/",
+      "title": "Saal Digital Photo Book",
+      "description": "A few weeks ago I was sent a coupon to order an almost free professional line photo book . Creating the book was simple using their Mac software (they also have…",
+      "date": "2024-08-10",
+      "topics": [
+        "journaling",
+        "book-sales",
+        "printing"
+      ],
+      "description_html": " <p>A few weeks ago I was sent a coupon to order an almost free <a href=\"https://www.saal-digital.com/photo-book/professional-line/\">professional line photo book</a>. Creating the book was simple using their Mac software (they also have versio…</p>",
+      "_words": "a and the book was i 8 also an cover for have option photo they 30 acrylic ago almost android application back black chose coupon creating day directly faux few free handled in inside ios leather line mac metal next on opted order ordering page paper printed professional sent shipped silk simple software spine tested their to too using versions weeks windows with x",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

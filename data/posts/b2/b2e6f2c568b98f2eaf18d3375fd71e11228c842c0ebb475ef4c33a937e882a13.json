@@ -1,0 +1,59 @@
+{
+  "url": "http://thedarnedestthing.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://thedarnedestthing.com/thedarnedestthing/2025-11-26",
+      "title": "2025-11-26",
+      "description": "A font change. For the past two years this site’s font sported the unique reversed asymmetric lower case t —which has been common to the many dyslexic fonts released…",
+      "date": "2026-12-18",
+      "topics": [
+        "fonts",
+        "symbols"
+      ],
+      "description_html": "<p>A font change.</p> <p>For the past two years this site’s font sported the unique reversed asymmetric lower case <strong>t</strong>—which has been common to the many dyslexic fonts released o…</p>",
+      "_words": "the a to with font geometric its like subtle t added albeit an and asymmetric been case change clean combination combined common cross departure descending dyslexic feel flow fonts for frequency futura glyph has height in length line lower many marks of over overall past printed released renders return reversed shape sites sported stark stem that this time today two unique uniquely visual wave which wi x years",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://thedarnedestthing.com/thedarnedestthing/2023-10-16",
+      "title": "2023-10-16",
+      "description": "still more font changes. Though, it feels like the journey has finally reached an end, near full circle to a geometric sans serif font. While the Atkinson…",
+      "date": "2026-12-18",
+      "topics": [
+        "fonts",
+        "symbols"
+      ],
+      "description_html": "<p>still more font changes. Though, it feels like the journey has finally reached an end, near full circle to a geometric sans serif font.</p> <p>While the <em>Atkinson Hyperlegibl…</em></p>",
+      "_words": "the font a is geometric in it of strokes to various abandonment added air an anchoring atkinson bauhaus but by changes circle created end ereading favour feels finally find full gained glyph grote has here hooked hooks hyperlegible journey large like lost monospaced more my near now played provided reached return role sans serif some starker still that though towards tradition typefaces while with",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "http://thedarnedestthing.com/shadowsandlight/2023-03-04",
+      "title": "2023-03-04",
+      "description": "it’s rare to have an entry here. But 2023 appears to be a year of changes. This all started innocently in 2022 with the acquisition of a Supernote A5X .. the intent,…",
+      "date": "2026-12-18",
+      "topics": [
+        "reading"
+      ],
+      "description_html": "<p>it’s rare to have an entry here. But 2023 appears to be a year of changes.</p> <p>This all started innocently in 2022 with the acquisition of a <a href=\"https://supernote.com/\">Supernote A5X</a>.. the intent, t…</p>",
+      "_words": "a of the to and digital for in my with 2022 2023 a5x acquisition after all an analogue appears be being but changes deeper delve despite driver eink entry find fountain gravitating handwriting has have here i innocently intent into involvement its iv journaling keyboards layouts lifetime love myself optimizing pens primary rare reading rekindled started strangely supernote technology that their this thought towards typing using year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "url": "https://joeywang.github.io/feed",
+  "posts": [
+    {
+      "link": "https://joeywang.github.io/posts/learning-mode-for-everyday-work/",
+      "title": "I Want a Learning Mode for Everyday Work with AI",
+      "description": "If I ask AI for three ways to solve a problem, I’ll probably have an opinion about all three. I may even have a good reason for rejecting two of them. What I can’t…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai",
+        "ai-in-education",
+        "decision-making"
+      ],
+      "description_html": "<p>If I ask AI for three ways to solve a problem, I’ll probably have an opinion about all three. I may even have a good reason for rejecting two of them.</p> <p>What I can’t te…</p>",
+      "_words": "a i have to answer for id idea if of that the three what with wrong about afternoon ai all an ask asking before bothers cant come decisions do elses even fourth getting given good harder ill inside is it its ive know making may me minutes more much myself notice once opinion probably probl problem reason rejecting sensible solve somebody spent spot tell ten than them two up ways whether whole you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://joeywang.github.io/posts/choosing-local-models-and-agents/",
+      "title": "Choosing a Local Model and Agent for Real Work",
+      "description": "Audio summary: a short spoken summary of this post. Your browser does not support the audio element. Qwen4 found the blue asset. It also changed its name. The task…",
+      "date": "2026-12-10",
+      "topics": [
+        "audio",
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": " <p><strong>Audio summary:</strong> a short spoken summary of this post.</p> Your browser does not support the audio element. <p>Qwen4 found the blue asset. It also changed its name.</p> <p>The task wa…</p>",
+      "_words": "the a that 42 asset audio blue found i identifier item its kestrel summary to acts also and answer both browser but cant changed difference does element exact find hyphen ids inventory it looking model name nonbreaking not noticing of on one pass post preserve program qwen4 read returned right short spoken straight support task this tool up was with without wouldnt your",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://joeywang.github.io/posts/why-we-dont-read-assembly/",
+      "title": "Why We Don’t Read the Assembly: What AI Agents Can Borrow from Compilers",
+      "description": "Audio summary: a one-minute spoken version of this post. Your browser does not support the audio element. I don’t read the assembly every time I compile a program.…",
+      "date": "2026-12-03",
+      "topics": [
+        "assembly-language",
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": " <p><strong>Audio summary:</strong> a one-minute spoken version of this post.</p> Your browser does not support the audio element. <p>I don’t read the assembly every time I compile a program. So…</p>",
+      "_words": "the i keep a and audio latest progress source to v1 v2 agents ask assembly bothers browser but case coding compile could do does dont element every first here is it look me mean minute most newest not of one or over post produces program read received receiver recently second sees shoulder so spoken summary support that then this time two update updates v version want when why your",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

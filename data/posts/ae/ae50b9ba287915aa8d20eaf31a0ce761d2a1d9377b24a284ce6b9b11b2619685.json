@@ -1,0 +1,57 @@
+{
+  "url": "https://therenegadecoder.com/feed/",
+  "posts": [
+    {
+      "link": "https://therenegadecoder.com/blog/mourning-what-once-was/",
+      "title": "Mourning What Once Was",
+      "description": "At the risk of sounding like a broken record, I am so sick of generative AI. I’ve moved from speculating how it will ruin society to living the consequences. It’s…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-hype",
+        "ai-in-education"
+      ],
+      "description_html": "<a href=\"https://therenegadecoder.com/blog/mourning-what-once-was/\"></a> <p>At the risk of sounding like a broken record, I am so sick of generative AI. I’ve moved from speculating how it will ruin society to living the consequences. It’s tim…</p>",
+      "_words": "i as of the its to a ai can day eye far it see slop so about all am and aspect at bad becoming broken but complaining consequences contents cranky crushing doing effects every from generative how ill is ive jus keep know life like literally living maybe mourn moved my not old on once person promised record risk ruin sick society soul sounding speculating stop table teaching time was what will would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://therenegadecoder.com/teach/r-professors-is-right-college-teaching-is-painful-now/",
+      "title": "r/Professors Is Right: College Teaching Is Painful Now",
+      "description": "Lately, I've been getting some relief from…",
+      "date": "2026-12-11",
+      "topics": [
+        "teaching"
+      ],
+      "description_html": "<a href=\"https://therenegadecoder.com/teach/r-professors-is-right-college-teaching-is-painful-now/\"></a>Lately, I've been getting some relief from readin…",
+      "_words": "as been college confirmed from getting is ive lately latest my now on painful posts professors r reading relief some teaching the theory theyve",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://therenegadecoder.com/blog/you-shouldve-said-no/",
+      "title": "You Should’ve Said No",
+      "description": "This year, I took on a new responsibility as a STEP mentor. Turns out, I probably should’ve said no. Table of Contents A New Responsibility But, That's Not All…",
+      "date": "2026-12-04",
+      "topics": [
+        "making-money",
+        "mentorship"
+      ],
+      "description_html": "<a href=\"https://therenegadecoder.com/blog/you-shouldve-said-no/\"></a> <p>This year, I took on a new responsibility as a STEP mentor. Turns out, I probably should’ve said no. </p> <h2>Table of Contents</h2> <ul> <li><a href=\"https://therenegadecoder.com/blog/you-shouldve-said-no/#a-new-responsibility\">A New Responsibility</a> </li> <li><a href=\"https://therenegadecoder.com/blog/you-shouldve-said-no/#but-thats-not-all\">But, That's Not All</a> </li> <li><a href=\"https://therenegadecoder.com/blog/you-shouldve-said-no/#lesson-learned\">Lesson…</a></li></ul>",
+      "_words": "a i new responsibility as extra of opportunities some step to 000 5 all an and been but called cash chance contents earn have help home is ive kids know lately learned lesson me means mentor might money naturally nets no not on one out probably program purchased really recently said shouldve so something table taking that thats the this those tight took turns two was which with year you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

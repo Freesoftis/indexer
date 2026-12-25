@@ -1,0 +1,58 @@
+{
+  "url": "https://disconnect.blog/rss/",
+  "posts": [
+    {
+      "link": "https://disconnect.blog/ai-slop-is-infecting-the-holidays/",
+      "title": "AI slop is infecting the holidays",
+      "description": "If you listen to the songs, Christmas is supposed to be the most wonderful time of the year. There’s plenty of gift giving, merry-making, time with friends and…",
+      "date": "2026-12-14",
+      "topics": [
+        "holidays",
+        "ai-slop"
+      ],
+      "description_html": "<p>If you listen to the songs, Christmas is supposed to be the most wonderful time of the year. There’s plenty of gift giving, merry-making, time with friends and family…</p>",
+      "_words": "of the and this to year a ai from theres time an any at back be become break but christmas commonplace earlier family frenetic friends generated gift giving have holiday hopefully i if is keeps life listen making me menus merry modern most notion one opportunity pace plenty point posters proliferation pulling sadly slop songs spirit supposed sure take that thing usually walking was with wonderful you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://disconnect.blog/starlink-mobile-is-another-musk-power-grab/",
+      "title": "Starlink Mobile is another Musk power grab",
+      "description": "In October, Elon Musk’s Starlink was back in the news. Ukraine’s access to the satellite communications network had once again been curtailed , following a previous…",
+      "date": "2026-11-11",
+      "topics": [
+        "elon-musk"
+      ],
+      "description_html": "<p>In October, Elon Musk’s Starlink was back in the news. Ukraine’s access to the satellite communications network had <a href=\"https://www.npr.org/2026/10/24/nx-s1-6015482/ukraine-starlink-working-after-disruptions?ref=disconnect.blog\">once again been curtailed</a>, following a previous re…</p>",
+      "_words": "the in a government starlink that theres to us was 2022 about access again also are back been behind but by commercial communications countries curtailed defense donald elon fact following had has himself it know like lot musk musks name network news october offer on once one or oriented previous questions restriction satellite services starshield swirled there trump two ukraine ukraines under version we who",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://disconnect.blog/us-midterms-delivered-a-blow-to-techs-ai-ambitions/",
+      "title": "US midterms delivered a blow to tech’s AI ambitions",
+      "description": "There’s no question the US midterms elections delivered a blow to Donald Trump. The Democrats took not just the House and Senate back from the Republicans, but won a…",
+      "date": "2026-11-04",
+      "topics": [
+        "midterms"
+      ],
+      "description_html": "<p>There’s no question the US midterms elections delivered a blow to Donald Trump. The Democrats took not just the House and Senate back from the Republicans, but won a…</p>",
+      "_words": "the to a and but country in it just trump across ai ambitions back been bigger blow centers cover data delivered democrat democrats donald elections even from generative governors hard himsel house hyperscale imagine including industry its losers lost man midterms no not of orange potentially power previously question races republicans senate states tech than theres took us wasnt wave were who winning won wouldve",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

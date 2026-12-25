@@ -1,0 +1,60 @@
+{
+  "url": "https://www.testudotimes.com/rss/index.xml",
+  "posts": [
+    {
+      "link": "https://www.testudotimes.com/maryland-terps-basketball/97192/maryland-mens-basketball-falls-short-in-75-66-loss-to-south-carolina",
+      "title": "Maryland men’s basketball falls short in 75-66 loss to South Carolina",
+      "description": "Maryland men’s basketball defeated Alcorn State 117-57, recording its highest point total in a game since December 2000, at the XFINITY Center on Nov. 16, 2026. |…",
+      "date": "2026-12-19",
+      "topics": [
+        "sports",
+        "american-football"
+      ],
+      "description_html": " Maryland men’s basketball defeated Alcorn State 117-57, recording its highest point total in a game since December 2000, at the XFINITY Center on Nov. 16, 2026. | Lau…",
+      "_words": "the in and basketball early maryland mens to with 117 16 2000 2026 57 a alcorn andre answered as at baskets bell buzz called center coach cutting december defeated dj epstein field first foul game goals half head highest its late lauren lead made make mills needed nov on payne pharrel point points recording since six someone state step straight terps testudo three timeout times total trouble up wagner williams xfinity",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.testudotimes.com/maryland-terps-basketball/97185/maryland-mens-basketball-vs-south-carolina-game-thread-updates-highlights-more",
+      "title": "Maryland men’s basketball vs. South Carolina game thread: updates, highlights & more",
+      "description": "Maryland men’s basketball beat Morgan State 95-51 after a slow first half at Xfinity Center on December 15, 2026. | Lauren Epstein/Testudo Times Maryland men’s…",
+      "date": "2026-12-19",
+      "topics": [
+        "college-sports",
+        "sports"
+      ],
+      "description_html": " Maryland men’s basketball beat Morgan State 95-51 after a slow first half at Xfinity Center on December 15, 2026. | Lauren Epstein/Testudo Times <p>Maryland men’s basket…</p>",
+      "_words": "on the to at is maryland a back basketball be get looking mens morgan state testudo times 15 2026 500 51 8 95 above after and beat big broadcast center college december epstein first for from game half home indicate lauren m most network of p park projected reacts recent results season set slow survey takes ten that this tip track which will win xfinity",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.testudotimes.com/maryland-terps-womens-basketball/97190/takeaways-from-no-19-maryland-womens-basketballs-83-54-victory-over-umbc",
+      "title": "Takeaways from No. 19 Maryland women’s basketball’s 83-54 victory over UMBC",
+      "description": "The University of Maryland Women’s Basketball Team defeated Lehigh University 88-39 on Monday, December 7th at the Xfinity Center, College Park. | Jessie…",
+      "date": "2026-12-19",
+      "topics": [
+        "college-sports",
+        "sports"
+      ],
+      "description_html": " The University of Maryland Women’s Basketball Team defeated Lehigh University 88-39 on Monday, December 7th at the Xfinity Center, College Park. | Jessie Reider/Testu…",
+      "_words": "of the 0 maryland basketball center in on university womens xfinity 1 10 12th 19 3 39 6 7 7th 88 a after against american as at big college consecutive crowd day december defeated east field friday front game its jessie last lehigh monday moved no nonconference opponents out park past reider remains season sold students team ten terps testudo this times trip umbc undefeated unranked was",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

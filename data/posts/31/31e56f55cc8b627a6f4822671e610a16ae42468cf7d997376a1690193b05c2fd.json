@@ -1,0 +1,62 @@
+{
+  "url": "https://kickiniteasy.com/feed/",
+  "posts": [
+    {
+      "link": "https://kickiniteasy.com/summon-hero-new-look-new-logo-new-ui-better-mtg-cards/",
+      "title": "Summon Hero’s New Look – New Logo, New UI, and Better MTG Cards",
+      "description": "I’ve been working on Summon Hero again, and it got a pretty big refresh this week. There’s a new logo, a new UI style, a bunch of UX improvements and bugfixes, and a…",
+      "date": "2026-12-18",
+      "topics": [
+        "logos"
+      ],
+      "description_html": "<p>I’ve been working on <a href=\"https://summonhero.com/\">Summon Hero</a> again, and it got a pretty big refresh this week. There’s a new logo, a new UI style, a bunch of UX improvements and bugfixes, and a…</p>",
+      "_words": "a new the and it logo of all hero lot summon ui ux was again armor around been big bugfixes bunch busy but cards cool design does especially feel for got holding hood how i improvements in ive knight layout like looked makes mtg old on out pretty really refresh simpler small sparkles stuff style sword that theres this turned under week winged with working",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "3": 5,
+        "4": 4,
+        "5": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://kickiniteasy.com/i-updated-the-mlc-calculator/",
+      "title": "I Updated the MLC Calculator – Wheeled and Tracked Vehicles, Plus US and EU Road Limits",
+      "description": "I spent some time in Cursor updating an old app on Calculator Tools, and I’m pretty happy with how it turned out. It’s the Military Load Classification to Civilian…",
+      "date": "2026-11-24",
+      "topics": [
+        "cars",
+        "llms"
+      ],
+      "description_html": "<p>I spent some time in Cursor updating an old app on Calculator Tools, and I’m pretty happy with how it turned out. It’s the <a href=\"https://calculator.tools/app/military-load-classification-to-civilian-axle-load-converter-1696/\">Military Load Classification to Civilian Ax…</a></p>",
+      "_words": "and the it load a axle class eu i military on road standard us vehicle wheeled 16 all an app calculator civilian classification converter cursor even happy has how im in is its limits lists loads looks mlc nice old or out page pick pretty references right shows some spent tables that think time to tools tracked turned updating whether with within you",
+      "_counts": {
+        "0": 7,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://kickiniteasy.com/how-to-get-muse-and-connect-instagram/",
+      "title": "How to Get Muse and Connect Instagram and Instagram Messages",
+      "description": "This is part 1 of a short series about Muse , Meta’s personal AI agent. I wanted something practical: what it is, how you actually get it, and how to connect…",
+      "date": "2026-11-20",
+      "topics": [
+        "meta-ai",
+        "instagram"
+      ],
+      "description_html": "<p>This is part 1 of a short series about <a href=\"https://muse.ai/\">Muse</a>, Meta’s personal AI agent. I wanted something practical: what it is, how you actually get it, and how to connect Instagram…</p>",
+      "_words": "is the and how it muse part a actually agent ai get i metas personal started to what 1 112 2 3 58 about actio anyway article built bundled calls can check connect connectors could dms for getting help ill in including instagram link of official own pages piece practical series short skills something steps take that this today tools wanted with you",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "7": 2,
+        "18": 1
+      }
+    }
+  ]
+}

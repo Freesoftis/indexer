@@ -1,0 +1,56 @@
+{
+  "url": "https://www.sixpixels.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.sixpixels.com/articles/archives/six-links-that-make-you-think-862/",
+      "title": "Six Links That Make You Think #862",
+      "description": "Is there one link, story or idea that stopped you this week… and made you think, “someone else needs to see this”? My friends: Alistair Croll ( Just Evil Enough ,…",
+      "date": "2026-12-19",
+      "topics": [
+        "links"
+      ],
+      "description_html": "<p><strong>Is there one link, story or idea that stopped you this week… and made you think, “someone else needs to see this”?<br></strong></p> <p>My friends: <a href=\"https://www.twitter.com/acroll\">Alistair Croll</a> (<a href=\"https://justevilenough.com/\">Just Evil Enough</a>, <a href=\"http://www.solveforinteresting.com/\">Solve…</a></p>",
+      "_words": "and of a interesting link made one the this week you ago alistair analytics author bits books chair croll each else enough evil for foundation friends fwd50 hbs hugh i idea is just lean librivox mcguire my needs once or other others pact pressbooks rebus scaletechconf see share simple solve some someone somet startupfest stopped story strata that there think tilt to us windmill with would years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.sixpixels.com/articles/archives/what-if-experience-is-holding-us-back/",
+      "title": "What If Experience Is Holding Us Back?",
+      "description": "Like you, I’ve been thinking a lot (maybe too much) about AI and the work that we do. The question I am working on (both philosophically and practically) is this:…",
+      "date": "2026-12-17",
+      "topics": [
+        "building-with-ai"
+      ],
+      "description_html": "<p><strong>Like you, I’ve been thinking a lot (maybe too much) about AI and the work that we do.</strong></p> <p>The question I am working on (both philosophically and practically) is this: How…</p>",
+      "_words": "i and the would ai build business how if my what a about am are at been both but capable computational contributed could do doing existing from had has he incorporate increasingly into is it ive journal journalist knowing like lot maybe much not of on philosophically practically pulitze question scratch start starting street technologies that these thinking this to today too wall we were work working works you",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.sixpixels.com/articles/archives/lost-in-translation/",
+      "title": "Lost In Translation",
+      "description": "Is it possible that the language we’re using to build technology is becoming the very thing holding it back? I’ve been thinking about this for years. We have brains……",
+      "date": "2026-12-15",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p><strong>Is it possible that the language we’re using to build technology is becoming the very thing holding it back?</strong></p> <p>I’ve been thinking about this for years. We have brains……</p>",
+      "_words": "to and build is it ive that the using we about according ai back becoming been before brains but can code commands communicate computers created develop english expect for hands have holding humans if increasingly instructions keyboards language languages long often operate possible programming software sophisticated systems technology them these thing thinking this understand very were weve what with wondered words write years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

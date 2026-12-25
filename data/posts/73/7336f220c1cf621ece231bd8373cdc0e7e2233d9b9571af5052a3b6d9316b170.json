@@ -1,0 +1,57 @@
+{
+  "url": "https://simondobson.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/",
+      "title": "Programming languages: History and fundamentals",
+      "description": "Programming languages: History and fundamentals Jean Sammet. Programming languages: History and fundamentals . Prentice-Hall Series in Automatic Computation.…",
+      "date": "2026-12-02",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": " <h2>Programming languages: History and fundamentals</h2> <p> Jean Sammet. <i><a href=\"https://openlibrary.org/works/OL7269394W/Programming_Languages?edition=key%3A/books/OL58667994M\">Programming languages: History and fundamentals</a></i>. Prentice-Hall Series in Automatic Computation. Prentice-…</p>",
+      "_words": "and languages programming the fundamentals hall history i in of prentice this 1969 about an art attempt automatic before book books breadth came clear comparative computation design earliest entire eve implementation impressive into is jean know like linguistics love material no nowadays one really review sammet series state that their thinking to trying view would written",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://simondobson.org/2026/08/07/strange-behaviour-in-lisp-sub-typing/",
+      "title": "Unexpected (to me) behaviour in Lisp sub-typing",
+      "description": "Unexpected (to me) behaviour in Lisp sub-typing I just encountered some unexpected behaviour in how Common Lisp (or at least SBCL ) handles array sub-typing. Suppose…",
+      "date": "2026-08-07",
+      "topics": [
+        "lisp",
+        "structs",
+        "type-systems"
+      ],
+      "description_html": " <h2>Unexpected (to me) behaviour in Lisp sub-typing</h2> <p> I just encountered some unexpected behaviour in how Common Lisp (or at least <a href=\"https://sbcl.org\">SBCL</a>) handles array sub-typing. </p> <p> Suppose y…</p>",
+      "_words": "a in the 1 1a 2 3 and array behaviour can declaration lisp make sub this type typing unexpected we also an argument at be by checked common create default defstruct encountered get handles have how i initial instances integer it just least like me of omit or providing s sbcl simple some specified struct structure suppose to value will you",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "3": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://simondobson.org/2026/08/07/a-road-to-lisp-which-lisp/",
+      "title": "A road to Lisp -- Which Lisp?",
+      "description": "A road to Lisp: Which Lisp? A Road to Lisp: Which Lisp A blog post reviewing four dialects of Lisp that a beginner wanting to start with Lisp can choose: Common…",
+      "date": "2026-08-07",
+      "topics": [
+        "lisp"
+      ],
+      "description_html": " <h2>A road to Lisp: Which Lisp?</h2> <p> <a href=\"https://scotto.me/blog/2026-07-17-which-lisp/\">A Road to Lisp: Which Lisp</a> </p> <p> A blog post reviewing four dialects of Lisp that a beginner wanting to start with Lisp can choose: Common Lisp,…</p>",
+      "_words": "a lisp as of to which beginner dialect does is learning racket road scheme the about although and author blog but can choice choose clojure common course dialects doesnt elia elisp four he include initially interestingly it make matter matters might much n new not post present programming reviewing scotto start that think type wanting with you",
+      "_counts": {
+        "0": 8,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

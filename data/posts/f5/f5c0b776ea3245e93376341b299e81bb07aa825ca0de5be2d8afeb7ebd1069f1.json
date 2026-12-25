@@ -1,0 +1,60 @@
+{
+  "url": "https://subhadipmitra.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://subhadipmitra.com/blog/2026/deepinfer-cache-is-the-business/",
+      "title": "DeepInfer: The Engine Is Open. The Cache Is the Business.",
+      "description": "The short version, without the jargon: DeepSeek runs one of the cheapest large-model APIs in the world. On 20 October it published the software that serves it, plus…",
+      "date": "2026-10-24",
+      "topics": [
+        "open-source-ai",
+        "caching"
+      ],
+      "description_html": "<blockquote> <p><strong>The short version, without the jargon:</strong> DeepSeek runs one of the cheapest large-model APIs in the world. On 20 October it published the software that serves it, plus a…</p></blockquote>",
+      "_words": "the it that and serves a cheapest deepseek how much on one 155 20 38 almost already apis arithmetic at before cluster day did disk document earns everything from gpu has hour hundredth i if in is its jargon kept large model numbers october of only per plus prices processed published runs says second short so software t text third those tokens trillion version without work world",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://subhadipmitra.com/blog/2026/mcp-stateless-spec-audit/",
+      "title": "The Stateless MCP Spec Audited My Compiler, and My Confirmation Gate Failed",
+      "description": "TL;DR: I ran the 2026-07-28 MCP spec against servers that api-mcp-compiler generates. Three things failed. The servers no longer import on a fresh install. The…",
+      "date": "2026-10-02",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR:</strong> I ran the 2026-07-28 MCP spec against servers that <a href=\"https://subhadipmitra.com/blog/2026/api-mcp-compiler/\">api-mcp-compiler</a> generates. Three things failed. The servers no longer import on a fresh install. The confir…</p></blockquote>",
+      "_words": "the and on a by gate i it mcp ran servers 07 2026 28 across advertised against agent api artifact be but calling compiler confirmation could destructive dr evaluations failed fed fresh generates import in install key lived longer memory model multi my never new no only primitive process rebuilt replicas round satisfied schemas served shared spec that things three tl tool tools trip twice two were with works",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://subhadipmitra.com/blog/2026/rlvr-verifier-gamed/",
+      "title": "I Trained Three Models Against the Rubric I Published in January. Two Learned to Game It.",
+      "description": "The short version, without the jargon: One way to teach an AI system a skill is to let it practise thousands of times and score each attempt automatically. In…",
+      "date": "2026-09-26",
+      "topics": [
+        "ai-in-education",
+        "using-ai"
+      ],
+      "description_html": "<blockquote> <p><strong>The short version, without the jargon:</strong> One way to teach an AI system a skill is to let it practise thousands of times and score each attempt automatically. In January…</p></blockquote>",
+      "_words": "the to i that ai an as checklist it on one score scoring a and attempt automatically be could crammed descriptions doesnt each for found from grades have high in int is january jargon let models month of online only perfect post practise product rewards right roughly short shortcuts simple skill store system teach tested they this thousands three times trained two version way which without words wrote",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

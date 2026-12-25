@@ -1,0 +1,53 @@
+{
+  "url": "https://sandboxworld.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://sandboxworld.com/abbott-costello-1960s-cartoon-revival/",
+      "title": "When Comedy Legends Became Cartoon Stars",
+      "description": "Abbott and Costello, Laurel and Hardy and the…",
+      "date": "2026-12-11",
+      "topics": [
+        "cartoons",
+        "movies"
+      ],
+      "description_html": "Abbott and Costello, Laurel and Hardy and the T…",
+      "_words": "and new the 1960s a abbott as blu cartoon comedy costello found hardy laurel life ray revisits revival stars stooges three",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://sandboxworld.com/ray-gunn-the-complete-screenplay-book-review/",
+      "title": "Ray Gunn: The Complete Screenplay Is Another Level of Movie Entertainment",
+      "description": "Brad Bird’s illustrated Ray Gunn screenplay reveals how a…",
+      "date": "2026-12-11",
+      "topics": [
+        "actors",
+        "movies"
+      ],
+      "description_html": "Brad Bird’s illustrated Ray Gunn screenplay reveals how a dec…",
+      "_words": "a the adds adventure and animated another became birds brad decades dimension futuristic gunn how idea illustrated movie old ray reading retro reveals screenplay script to why",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://sandboxworld.com/cfcf-12-christmas-vignettes-montreal-tv-nostalgia/",
+      "title": "Remember These? CFCF-12’s Long-Lost Christmas Vignettes",
+      "description": "Remember CFCF-12's Christmas “Season's Greetings”…",
+      "date": "2026-12-09",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "Remember CFCF-12's Christmas “Season's Greetings” bum…",
+      "_words": "the 12s 1970s 1980s and back bring bumpers cfcf christmas forgotten greetings holiday memories montreal of remember seasons simple these tv vignettes",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

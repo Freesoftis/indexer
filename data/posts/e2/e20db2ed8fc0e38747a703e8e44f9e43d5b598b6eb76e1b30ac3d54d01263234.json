@@ -1,0 +1,59 @@
+{
+  "url": "https://www.littlemissdata.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.littlemissdata.com/blog/ai-trust-strategy",
+      "title": "Your AI Needs a Trust Strategy",
+      "description": "A little over a week ago my team shipped SwarmView to general availability. It gives customers a view into our agentic SOC: which AI agents worked an investigation,…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents",
+        "ai-business"
+      ],
+      "description_html": "<p>A little over a week ago my team shipped <a href=\"https://www.youtube.com/watch?v=Sje3adhytIE\">SwarmView </a>to general availability. It gives customers a view into our agentic SOC: which AI agents worked an investigation, w…</p>",
+      "_words": "a agents and our ai how in it of soc swarmview the them we against agentic ago along an analysts autonom availability best build by concluded customers data datasets design each every expert general give gives golden grew human inspired into investigation investigations is little logged major my one out over shipped step stepped take team test their to used view viewable week what where which with work worked",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.littlemissdata.com/blog/f1-aisoc",
+      "title": "Parallels of Precision: Race Day and the AI SOC",
+      "description": "The United States Grand Prix was at the Circuit of the Americas in Austin recently. This year I was able to head out on race day for the F1 Experience, which…",
+      "date": "2026-11-02",
+      "topics": [
+        "racing"
+      ],
+      "description_html": "<p>The United States Grand Prix was at the Circuit of the Americas in Austin recently. This year I was able to head out on race day for the F1 Experience, which included…</p>",
+      "_words": "the i in of a alpine and at bwt day pit race was able about americas arctic austin cars circuit cota crew crews cybersecurity dug experience f1 following for garage grand head how included is it learning official on once operation out part partner prix recently rehearse relationship runs so spent sport started states stops team that this through time to united walk watching which wolf year",
+      "_counts": {
+        "0": 12,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.littlemissdata.com/blog/ai-quality",
+      "title": "AI Quality Engineering Is Rising Faster Than the Labor Market Can Name It",
+      "description": "When I first started at Arctic Wolf, the team was already standing up a dedicated AI quality engineering group and moving some of our most talented engineers into…",
+      "date": "2026-09-20",
+      "topics": [
+        "ai-business",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p>When I first started at Arctic Wolf, the team was already standing up a dedicated <a href=\"https://arcticwolf.com/resources/blog/engineered-for-trust-how-we-built-the-ai-trust-engine/\">AI quality engineering</a> group and moving some of our most talented engineers into it.</p><p>…</p>",
+      "_words": "the it more of a building change quality to agents ai alongside already and any arctic at behaves build can capabilities cases customer dedicated discipline engineering engineers environments fast first get group handle how i into is just keep level means models most moving new on one our production right run ship some standing started system talented team that there those up updated used was well when without wolf work y you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

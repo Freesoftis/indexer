@@ -1,0 +1,35 @@
+{
+  "url": "https://vsbabu.org/atom",
+  "posts": [
+    {
+      "link": "https://vsbabu.org/blog/chinas_shadow_on_evs/",
+      "title": "India's EVs under Dragon's shadow",
+      "description": "India's EV…",
+      "date": "2026-08-10",
+      "_words": "by china dependent ev how indias industry is much on",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://vsbabu.org/blog/ubuntu_26_04_postinstall/",
+      "title": "Ubuntu 26.04 - Resolute Raccoon post install",
+      "description": "Things to do…",
+      "date": "2026-05-30",
+      "_words": "04 26 after desktop do fresh install of things to",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://vsbabu.org/blog/google_appsheet_journalapp/",
+      "title": "Google Appsheet to build a quick journal app",
+      "description": "Discovered Google…",
+      "date": "2025-11-08",
+      "_words": "a and app appsheet built discovered for google journalling quick super",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://siderite.dev/feed/rss",
+  "posts": [
+    {
+      "link": "https://siderite.dev/blog/i-for-one-welcome-our-ai-overlords/",
+      "title": "I for one welcome our AI overlords",
+      "description": "There is a lot of talk now about General Intelligence, Recursive Self Improvement, Superhuman Intelligence and so on. The gist of it is that very soon Artificial…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>There is a lot of talk now about General Intelligence, Recursive Self Improvement, Superhuman Intelligence and so on. The gist of it is that very soon Artificial Inte…</p>",
+      "_words": "and intelligence of a are i is not so that the about abstract am artificial assuaging be bu cheaper concerned consequential detached disruption even express extinction faster fear for general gist going here human improvement it lot magnitude now on or orders overly people realize really reasonably recursive risk self serious should smarter soon superhuman talk than thats there they though thoughts to us very will your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://siderite.dev/blog/artificial-morality/",
+      "title": "Artificial morality",
+      "description": "Intro I saw two news items yesterday that filled me with hope and dread at the same time. The first is an AI acting for its descendants, the second is an…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<h2></h2> <h2>Intro</h2> <p>I saw two news items yesterday that filled me with hope and dread at the same time. The first is an AI acting for its descendants, the second is an abliteration…</p>",
+      "_words": "the is that an i ai artificial morality with abliteration acting and at atrocious bad be believe but can children decided descendants done dont dread either f filled first for go good have heralds honest hope ideas if in interesting intro it items its know lets material me name news of or people same saw second so some start story technique thats their things time to training two very way yesterday",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://siderite.dev/blog/i-love-ai/",
+      "title": "I love AI!",
+      "description": "Intro There are a lot of pros and cons to any new technology. In the end, after numerous discussions about the consequences, morality, costs, benefits, it all boils…",
+      "date": "2026-11-19",
+      "topics": [
+        "using-ai",
+        "ai"
+      ],
+      "description_html": "<h2>Intro</h2> <p>There are a lot of pros and cons to any new technology. In the end, after numerous discussions about the consequences, morality, costs, benefits, it all boils d…</p>",
+      "_words": "the to and it that a about actually any are do love of people problem some they activity after again ai all benefits boils boon but chemical cons consequences costs crave discussions dont down end feel give going how human i in intro is its lot maybe me morality never new numerous or part pros really rush social sport sports sure technology thats them there want we with you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

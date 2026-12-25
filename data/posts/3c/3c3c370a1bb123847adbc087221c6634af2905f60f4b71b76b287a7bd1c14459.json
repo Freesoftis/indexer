@@ -1,0 +1,58 @@
+{
+  "url": "https://mariushosting.com/feed/",
+  "posts": [
+    {
+      "link": "https://mariushosting.com/how-to-install-bitgauge-on-your-ugreen-nas/",
+      "title": "How to Install BitGauge on Your UGREEN NAS",
+      "description": "BitGauge is a self-hosted, browser-based network speed test for measuring real throughput between a client browser and a server you control…",
+      "date": "2026-12-19",
+      "topics": [
+        "nas"
+      ],
+      "description_html": "BitGauge is a self-hosted, browser-based network speed test for measuring real throughput between a client browser and a server you control…",
+      "_words": "a and bitgauge browser for it nas on or server to about adapts after based between client confidence control device example fi focuses homelab honest hosted how install is lan measuring more network notices numbers over peak read real reporting result self separate speed steady test throughput transparent ugreen up vpn warm wi window you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://mariushosting.com/immich-v4-0-0-postgres-19-upgrade-on-synology-ugreen-nas/",
+      "title": "Immich v4.0.0: Postgres 19 Upgrade on Synology & UGREEN NAS",
+      "description": "A major release for your photo library always feels a bit like changing the tires on a tractor while the trailer is full of…",
+      "date": "2026-12-19",
+      "topics": [
+        "nas"
+      ],
+      "description_html": "A major release for your photo library always feels a bit like changing the tires on a tractor while the trailer is full of h…",
+      "_words": "the a on 0 immich of want you 18 19 2026 about also always bit but changing crate december ditch do family feels for full harvest into is library like major memories more nas newer not photo postgres read release released ride single smoother synology team tipping tires tractor trailer ugreen upgrade v4 while your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://mariushosting.com/docker-permissions-explained-puid-pgid-and-why-your-container-cannot-write/",
+      "title": "Docker Permissions Explained: PUID, PGID and Why Your Container Cannot Write",
+      "description": "There is a special kind of silence in the countryside when something should have happened and did not. The container is deployed,…",
+      "date": "2026-12-18",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "There is a special kind of silence in the countryside when something should have happened and did not. The container is deployed,…",
+      "_words": "the and a is container about app blank cannot countryside deployed did docker explained find happened have in it keeps kind log more not of open or page permissions pgid puid read refuses restarting running save says setting should shows silence single something special stack that then there to two when why words write yet you your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "5": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://www.chrisjmendez.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.chrisjmendez.com/2026/11/27/how-agents-will-change-the-daw/",
+      "title": "How agents will change the DAW, and why taste and community still matter",
+      "description": "I think the DAW is about to change more than it has since the studio moved into the computer. Agentic coding is already changing how software gets built, and agentic…",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>I think the DAW is about to change more than it has since the studio moved into the computer. Agentic coding is already changing how software gets built, and agentic…</p>",
+      "_words": "the you and is it change how i to agentic music recording a about already always an at built changing coding computer daw get gets hardest has hear inch industry into learn learned lis listen made mic mixing more move moved of on part pick place purpose records school since slow software studied studio taste than that think thornton tracking usc was what will wont",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "9": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.chrisjmendez.com/2026/05/16/agentic-tokens-as-applause/",
+      "title": "Compute Is the New Applause",
+      "description": "I was up late reading Who Is Government? , a collection Michael Lewis edited about the people who quietly keep the country running. One chapter stopped me. \"The…",
+      "date": "2026-05-16",
+      "topics": [
+        "archiving"
+      ],
+      "description_html": "<p>I was up late reading <em>Who Is Government?</em>, a collection Michael Lewis edited about the people who quietly keep the country running.</p> <p>One chapter stopped me. \"The Equali…</p>",
+      "_words": "the up a about archives its of on quietly they to who afford and asked but by cant chapter collection country did edited equalizer faded for government handwriting has help i is it keep late lewis me michael millions national nobody one opens own pages people problem public radical read reading records rest running sarah scanned showed sit so something staff stopped time type unread us volu vowell was",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.chrisjmendez.com/2026/04/29/ship-both/",
+      "title": "Ship Both",
+      "description": "Agentic coding does something strange. It makes indecision cheap. You’re no longer choosing between Product Path A or Product Path B. You’re shipping A and B before…",
+      "date": "2026-04-29",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Agentic coding does something strange.</p><p>It makes indecision cheap.</p><p>You’re no longer choosing between Product Path A or Product Path B.</p><p>You’re shipping A <em>and</em> B before your…</p>",
+      "_words": "to the a b before coding from path product that whats youre 2004 after agentic and around back between both changes cheap choosing classical coffee companies cools decision directions does downgrading fastest feasi feels go gps hard indecision it its like live longer makes mapquest movie no or printed question ran right seen shift shipping so something sticks still strange test this way weve your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

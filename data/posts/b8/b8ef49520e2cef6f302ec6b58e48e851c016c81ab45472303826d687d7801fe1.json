@@ -1,0 +1,56 @@
+{
+  "url": "https://vibhorkumar.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://vibhorkumar.wordpress.com/2026/11/21/relevance-is-not-permission-filter-first-vector-search-in-postgresql/",
+      "title": "Relevance Is Not Permission: Filter-First Vector Search in PostgreSQL",
+      "description": "The retrieval was perfect. That was the problem. Picture an internal assistant that answers employee questions from a shared document store. Someone asks a…",
+      "date": "2026-11-21",
+      "topics": [
+        "search",
+        "postgresql"
+      ],
+      "_words": "a no the was and chunks from that about an answers as asks assistant bonus built comes compensation component corrupted designed do document does employee every exactly finds for hallucinated hr index internal it meant model most of one only out perfect picture problem query question questions reasonable retrieval review search semantically shared similar someone store thats those timed timelines to vector what why worked",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://vibhorkumar.wordpress.com/2026/11/10/beyond-ai-buzzwords-four-questions-every-enterprise-leader-must-answer/",
+      "title": "Beyond AI Buzzwords: Four Questions Every Enterprise Leader Must Answer",
+      "description": "AI-First, AI-Ready, AI-Accountable, AI-Value-Driven. Four phrases now crowd enterprise strategy decks. They aren’t stages, and they aren’t interchangeable. They’re…",
+      "date": "2026-11-10",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "_words": "ai an problem and arent enterprise four of the they a about accountable answer banks building crowd data decks driven every first for have healthcare in insurers interchangeable isnt ive leader leadership little meaning met more most needs now organizations phrases piece platforms questions rarely ready same stages strategy tea telecoms than theyre to too twenty value vocabulary watch with work years",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://vibhorkumar.wordpress.com/2026/11/02/autonomous-postgres-at-pgconf-eu-2026-from-scripts-to-self-driving-and-the-primitives-in-between/",
+      "title": "Autonomous Postgres at PGConf.EU 2026: From Scripts to Self-Driving, and the Primitives in Between",
+      "description": "A morning in Valencia On Friday, 23 October 2026, the last day of PGConf.EU in Valencia, almost 40 practitioners, builders, and skeptics gave up a community-day…",
+      "date": "2026-11-02",
+      "topics": [
+        "postgresql"
+      ],
+      "_words": "the a and day i in is marc morning on ryan session valencia 2026 23 40 agenda almost already as ask autonomous booz builders but community couldnt eu friday gave has heard helped his how join last linster my not october of one organized own pgconf post postgres practitioners question reading real recommend reflections shape shared showcase skeptics take them this to today up us what working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

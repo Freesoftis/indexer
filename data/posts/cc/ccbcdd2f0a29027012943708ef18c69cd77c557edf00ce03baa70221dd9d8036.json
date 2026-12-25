@@ -1,0 +1,52 @@
+{
+  "url": "https://benswift.me/feed",
+  "posts": [
+    {
+      "link": "https://benswift.me/blog/2026/12/13/livecoding-o-holy-night-with-claude/",
+      "title": "Livecoding O Holy Night with Claude",
+      "description": "A screen recording of me and Claude…",
+      "date": "2026-12-13",
+      "topics": [
+        "claude",
+        "livestreams"
+      ],
+      "description_html": "A screen recording of me and Claude live…",
+      "_words": "a livecoding of and as claude demo extempore glitchy holy in me my new night o recording screen setup",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://benswift.me/blog/2026/11/25/even-faster-xtlang-compile-times/",
+      "title": "Even faster xtlang compile times",
+      "description": "More xtlang compiler work, plus deleting a…",
+      "date": "2026-11-25",
+      "topics": [
+        "benchmarks",
+        "audio"
+      ],
+      "description_html": "More xtlang compiler work, plus deleting a 3…",
+      "_words": "13 216s 3s 6s a aot audio compilation compiler deleting extempores from libraries more of plus sleep startup takes to work xtlang",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://benswift.me/blog/2026/11/25/live-coding-extempore-from-helix/",
+      "title": "Live coding Extempore from Helix",
+      "description": "Extempore now has a built-in language…",
+      "date": "2026-11-25",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "Extempore now has a built-in language se…",
+      "_words": "a in server and built coding config extempore few has helix just language lines live now nrepl of so takes",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

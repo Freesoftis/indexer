@@ -1,0 +1,61 @@
+{
+  "url": "https://www.davidgane.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.davidgane.com/one-thousand/",
+      "title": "One Thousand",
+      "description": "Last month I shared that I had begun a new practice. Writing 300 words a day, putting them into a folder, and planning to revisit the pile in a few months. After I…",
+      "date": "2026-12-01",
+      "topics": [
+        "writing",
+        "books"
+      ],
+      "description_html": "<p>Last month I shared that I had begun a new practice. Writing 300 words a day, putting them into a folder, and planning to revisit the pile in a few months.</p><p>After I sen…</p>",
+      "_words": "i the a to ago but in month no of that writing 300 across after and baty begun block book by came change chris courtesy day days defunct expected few folder founder had into it kate last less long me months national new newsletter not novel now photo pile plan planning plot practice problem putting revisit sent shared sixteen struggling than them took two wanted was way when with words write writers years",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.davidgane.com/a-leap-of-faith/",
+      "title": "A Leap of Faith",
+      "description": "If you've followed me the past few months, then you know I've been trying to write something bigger than the short fiction or poetry on my website. But I've also…",
+      "date": "2026-11-03",
+      "topics": [
+        "writing",
+        "books"
+      ],
+      "description_html": "<p>If you've followed me the past few months, then you know I've been trying to write something bigger than the short fiction or poetry on my website.</p><p>But I've also faced…</p>",
+      "_words": "the i my writing an but ive more past to with a also been bigger cant challenge faced felt few fiction finally fine followed get had happens id idea if im interest issues it know last longer me month months novels of old on only or partner perfectly personal planning poetry progressing seem short something stages than that then this those through trying waned was website work worked write wrote you youve",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.davidgane.com/building-the-novella/",
+      "title": "Building the novella",
+      "description": "Last month, I said I'd give myself a month to explore writing a novella. I'm happy to report that I've been writing, but it took some extra work before I even…",
+      "date": "2026-10-02",
+      "topics": [
+        "writing",
+        "books"
+      ],
+      "description_html": "<p>Last month, I said I'd give myself a month to explore writing a novella.</p><p>I'm happy to report that I've been writing, but it took some extra work before I even started.</p><p>…</p>",
+      "_words": "i writing a to about and it ive month my on started that the with always angie be been before behind books but challenge did even explore extra fiction finished finishing five followed give had happy have id im in is kid last let long me myself newsletter no novel novella one own problem quebec report road said september she some tell them this together took trip weve wont work worked you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

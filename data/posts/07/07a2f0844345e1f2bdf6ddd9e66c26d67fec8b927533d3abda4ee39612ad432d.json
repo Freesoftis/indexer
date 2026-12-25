@@ -1,0 +1,51 @@
+{
+  "url": "https://datalakehousehub.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://datalakehousehub.com/blog/agent-authorization-enforcement-points-lakehouse/",
+      "title": "Agent Authorization for the Lakehouse: On-Behalf-Of Roles vs In-Database Purpose Checks vs Catalog Policy",
+      "description": "Agent authorization can be enforced in three places. A governance layer can issue task-scoped,…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "Agent authorization can be enforced in three places. A governance layer can issue task-scoped, on-beh…",
+      "_words": "can the a access against agent agents authorization be before behalf catalog check database declared each enforced engine evaluate governance in issue lakehouses layer many more need of on operation or places policy purpose query roles scoped t table task three vending will",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://datalakehousehub.com/blog/iceberg-implementation-compatibility-report-theta-sketch-2026-12/",
+      "title": "The Iceberg Implementation Compatibility Report, December 2026: Theta Sketch NDV in Puffin Across Implementations",
+      "description": "Iceberg stores distinct-value estimates as Apache DataSketches Theta blobs in Puffin files. Every…",
+      "date": "2026-12-16",
+      "topics": [
+        "software"
+      ],
+      "description_html": "Iceberg stores distinct-value estimates as Apache DataSketches Theta blobs in Puffin files. Every eng…",
+      "_words": "and the blobs same 2026 apache as bytes covers datasketches december decode disag distinct engine estimate estimates every files iceberg implementations in must ndv puffin read reads report round stores that their them these theta this value values way where which write",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://datalakehousehub.com/blog/lakehouse-dependency-cve-ledger-december-2026/",
+      "title": "Lakehouse Dependency CVE Ledger, December 2026: Six Apache Polaris Advisories and What to Patch First",
+      "description": "Apache Polaris published six security advisories on December 4, 2026. One of them, CVE-2026-129974,…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "Apache Polaris published six security advisories on December 4, 2026. One of them, CVE-2026-129974, l…",
+      "_words": "0 2026 and 1 129974 4 8 9 a access advisories an apache are authenticated create credentials cve data december drop for incubating it its keep lets namespace of on one outside polaris privileges published receiving rename security six storage table them through user versions with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

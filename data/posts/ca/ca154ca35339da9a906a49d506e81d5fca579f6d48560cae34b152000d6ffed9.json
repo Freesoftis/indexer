@@ -1,0 +1,39 @@
+{
+  "url": "https://3starlearningexperiences.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://3starlearningexperiences.wordpress.com/2026/08/08/the-alpha-school-panacea-is-ai-school-a-learning-revolution-or-the-latest-educational-mirage/",
+      "title": "The Alpha School Panacea: Is AI-School a Learning Revolution or the latest Educational Mirage?",
+      "description": "The Alpha School Panacea: Is…",
+      "date": "2026-08-08",
+      "_words": "school the a ai alpha educational is latest learning mirage or panacea revolution",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://3starlearningexperiences.wordpress.com/2026/04/26/its-not-just-a-notification/",
+      "title": "It’s (Not) Just a Notification",
+      "description": "A notification on your phone, tablet, or…",
+      "date": "2026-04-26",
+      "_words": "a attention but hijacking interruption isnt just laptop learning notification of on or phone tablet temporary that threatens your",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://3starlearningexperiences.wordpress.com/2025/09/20/five-common-misconceptions-about-the-knowledge-rich-curriculum/",
+      "title": "Five Common Misconceptions About the Knowledge-Rich Curriculum",
+      "description": "What is a knowledge-rich curriculum? In any event not just…",
+      "date": "2025-09-20",
+      "_words": "and not a is just any curriculum elitist equity event facts for in it justice knowledge lever math matter of reading rich social strongest the thus ultimately what",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

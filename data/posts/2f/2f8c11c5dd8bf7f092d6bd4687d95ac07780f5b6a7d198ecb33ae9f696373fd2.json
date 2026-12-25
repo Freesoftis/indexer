@@ -1,0 +1,63 @@
+{
+  "url": "https://barefeetinthekitchen.com/feed/",
+  "posts": [
+    {
+      "link": "https://barefeetinthekitchen.com/little-things/",
+      "title": "The Little Things Newsletter #552 – Life, laughter, and lots of great food!",
+      "description": "Welcome to the weekend, my friends! The Christmas countdown is feeling very real and I’m looking forward to spending the next few days at home with my boys. I’m…",
+      "date": "2026-12-19",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " <p>Welcome to the weekend, my friends! The Christmas countdown is feeling very real and I’m looking forward to spending the next few days at home with my boys. I’m wrapp…</p>",
+      "_words": "the to christmas and with are forward im looking movies my of on today all any at be boys countdown days doomsday dune family feeling few for friends fun gifts going havent home is its kids last later list listening music new next o out real reaping saving seen so spending sunrise that them vacation very we weekend welcome were wrapping yet",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://barefeetinthekitchen.com/pfeffernusse-ice-cream/",
+      "title": "Pfeffernusse Ice Cream",
+      "description": "Pfeffernusse Ice Cream is infused with gingerbread spices and layered with pfeffernusse cookie chunks. Classic German spice cookies add cozy, nostalgic flavor to the…",
+      "date": "2026-12-03",
+      "topics": [
+        "cookies",
+        "desserts",
+        "food"
+      ],
+      "description_html": " <p>Pfeffernusse Ice Cream is infused with gingerbread spices and layered with pfeffernusse cookie chunks. Classic German spice cookies add cozy, nostalgic flavor to the…</p>",
+      "_words": "pfeffernusse cream i ice cookies a with in into the this add adulthood and base before chunks classic coffee cold cookie cozy creamy cup direction enjoy flavor form german gingerbread homemade hot infused is layered layers make nostalgic of recipe right spice spiced spices them time to usually vanilla was well went when",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "4": 4,
+        "5": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://barefeetinthekitchen.com/thanksgiving-sandwich/",
+      "title": "The Ultimate Thanksgiving Sandwich",
+      "description": "If you have a fridge full of leftovers, I need you to try this Thanksgiving Grilled Cheese Sandwich! Turkey, stuffing, green bean casserole, corn, mashed potatoes,…",
+      "date": "2026-11-24",
+      "topics": [
+        "sandwiches",
+        "holiday-food",
+        "food"
+      ],
+      "description_html": " <p>If you have a fridge full of leftovers, I need you to try this Thanksgiving Grilled Cheese Sandwich! Turkey, stuffing, green bean casserole, corn, mashed potatoes, an…</p>",
+      "_words": "and of the you a buttery cheese i its my sandwich so thanksgiving this about add all am are bean between bite but casserole corn cranberry crunchy dipping every excited for fridge full gives golden green grilled have humble if in leftovers like mashed melting more need not one opinion perfect piled potatoes quesadilla sauce slices some sourdough stuffing taste to toast try turkey two whole with",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://risky.biz/feeds/risky-business",
+  "posts": [
+    {
+      "link": "https://risky.biz/SOAPBOX114/",
+      "title": "Soap Box: AI assistants are being attacked via email",
+      "description": "In this sponsored Soap Box edition of the Risky Business podcast Patrick Gray chats with Sublime Security CEO and co-founder Josh Kamdjou about the latest email…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-security",
+        "ai-agents"
+      ],
+      "description_html": " <p>In this sponsored Soap Box edition of the Risky Business podcast Patrick Gray chats with Sublime Security CEO and co-founder Josh Kamdjou about the latest email attac…</p>",
+      "_words": "the of this about ai and assistants attack attacks far have is josh sublime a against all are at been before between box business but ceo change chat chats classes co edition email fascinating few founder going gray in just kamdjou kicking latest looking new observed patrick podcast risky security so soap some sponsored starting talks targeting team techniques that thats these through to where with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://risky.biz/RB864/",
+      "title": "Risky Business #864 -- IIS had a bad week",
+      "description": "On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the week’s cybersecurity news, including: IIS had a…",
+      "date": "2026-12-16",
+      "topics": [
+        "security"
+      ],
+      "description_html": " <p>On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the week’s cybersecurity news, including:</p> <ul> <li>IIS had a rough…</li></ul>",
+      "_words": "the to by cybersecurity gray much patrick security show weeks 2026 a about ai and aofs are bear brought cave chat companys deception el eo final for fruit goes hack had iis in including intelligence is james joined joins jon khoury leaderboard mark may more news on our political possible principal push researcher rough signs stupidest talk this threat through trick trump using way week weekly wilson woolworths you",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://risky.biz/RB863/",
+      "title": "Risky Business #863 -- Live from the apocalypse",
+      "description": "On this week’s show Patrick Gray and James Wilson are joined by Dmitri Alperovitch to talk through the week’s cybersecurity news, including: There might be something…",
+      "date": "2026-12-09",
+      "topics": [
+        "security",
+        "tech-executives"
+      ],
+      "description_html": " <p>On this week’s show Patrick Gray and James Wilson are joined by Dmitri Alperovitch to talk through the week’s cybersecurity news, including:</p> <ul> <li>There might be something…</li></ul>",
+      "_words": "to the this weeks all and are be by is much on show through 2026 2027 after alperovitch australian been brought budgets cisos crypto cybersecurity data dmitri get giant going gray has high in incidents including james joined might moon more news newsworthy number of owned panic patrick security should sideways something sondera spending supermarket talk them there too week what why wilson woolworths you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

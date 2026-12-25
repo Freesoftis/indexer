@@ -1,0 +1,58 @@
+{
+  "url": "https://jystewart.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://jystewart.net/blog/sustainability-sovereignty-security-dpga-2026/",
+      "title": "Sustainability, sovereignty and security at the DPGA meetings 2026",
+      "description": "Last month Public Digital colleague Sechi Kailasa and I were in Paris for the Digital Public Goods Alliance ’s Annual Members Meeting, co-hosted this year with the…",
+      "date": "2026-12-17",
+      "topics": [
+        "community",
+        "conferences"
+      ],
+      "description_html": "<p>Last month Public Digital colleague <a href=\"https://public.digital/about-pd/our-people/consultant/sechi-kailasa\">Sechi Kailasa</a> and I were in Paris for the <a href=\"https://www.digitalpublicgoods.net/\">Digital Public Goods Alliance</a>’s Annual Members Meeting, co-hosted this year with the Gov…</p>",
+      "_words": "of the a and digital for its public sechi than year alliance annual at be become co colleague community dpga each events favourite france good goods got government governments have hosted i in interactive is isnt it kailasa last making meeting members month more my nuanced one panels parade paris part people rarer rather s should space take team tell this time very were what where which will with working workshops you",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jystewart.net/blog/ms365-outage-what-must-leaders-change/",
+      "title": "MS365 Outage: What Must Leaders Change",
+      "description": "The major global Microsoft 365 outage in November 2026 brought a particular focus on the fragility that comes with high levels of technology dependency. Coinciding…",
+      "date": "2026-12-16",
+      "topics": [
+        "microsoft-365",
+        "digital-policy"
+      ],
+      "description_html": "<p>The major global Microsoft 365 outage in November 2026 brought a particular focus on the fragility that comes with high levels of technology dependency. Coinciding wi…</p>",
+      "_words": "a and in of on the to with 2026 365 an anxieties asked book brought by chains coinciding comes computing contribute cyber dependency digital focus fragility further gaps global heightened high i incidents initial it key levels major many microsoft november number offer opinion organisations other our outage outages particular piece revealed security significant some sovereignty supply technology that their then thoughts topic understanding was",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://jystewart.net/blog/annual-meetings-bangkok-2026/",
+      "title": "Bangkok annual meetings: AI, agency and the steps before procurement",
+      "description": "The IMF and World Bank Group Annual Meetings in Bangkok this year had the usual broad agenda, from resilience in an increasingly fragmented world to jobs and…",
+      "date": "2026-10-26",
+      "topics": [
+        "ai-business",
+        "thailand"
+      ],
+      "description_html": "<p>The IMF and World Bank Group Annual Meetings in Bangkok this year had the usual broad agenda, from resilience in an increasingly fragmented world to jobs and mobilisi…</p>",
+      "_words": "the and in broad on there were world a about agenda ai an annual architecture at bangkok bank big but came capital conversations dinners dominated economic emplo financial flavours fragmented from gets global group had imf impacts important increasingly investment it jobs meetings mobilising off over patterns potential private questions record resilience roundtables stage that this to two usual voice who year",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

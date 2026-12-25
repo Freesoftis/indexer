@@ -1,0 +1,52 @@
+{
+  "url": "https://chrisglass.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://chrisglass.com/2026/11/29/a-stack-of-journals/",
+      "title": "A stack of journals",
+      "description": "From the November newsletter : I was looking for a drawing of Heidelberg I made in 1989. The search had me flipping through old paper journals and the entries were…",
+      "date": "2026-12-18",
+      "topics": [
+        "journaling",
+        "writing"
+      ],
+      "description_html": " <p>From the <a href=\"https://chrisglass.beehiiv.com/p/november-2026\">November newsletter</a>:</p> <p>I was looking for a drawing of Heidelberg I made in 1989. The search had me flipping through old paper journals and the entries were onl…</p>",
+      "_words": "the about and i it a back can looking made me much of only 1989 an appre before contain days dialogue documenting down drawing entries existential familiar flipping for from got had hamper heidelberg hold holding how in inner into its journals laundry less like mind more myself newsletter november old on or our overflows paper search so talked through to ultimately vaguely value was were wonder",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://chrisglass.com/2026/12/01/taking-stock-2/",
+      "title": "Taking stock",
+      "description": "Wanted a picture of a spoon and didn’t like anything on the stock sites. Besides, where’s the fun…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " <p>Wanted a picture of a spoon and didn’t like anything on the stock sites. Besides, where’s the fun…</p>",
+      "_words": "the a like spoon an and anything besides blast break currently didnt edit email from fun i in into jerome lean listening midtones moment noise of on oscar out overly picture remove reply sites sometimes stock take that then to unwanted via wanted wheres",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://chrisglass.com/2026/12/01/caught-some-light-trees/",
+      "title": "Caught some light, trees",
+      "description": "December is here! It’s been here a while…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " <p>December is here! It’s been here a while actual…</p>",
+      "_words": "here a actually been behind but currently december email george get i is its listening prelude reply sometimes via while winston",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

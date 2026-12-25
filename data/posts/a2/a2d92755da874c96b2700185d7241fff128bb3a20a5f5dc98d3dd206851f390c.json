@@ -1,0 +1,45 @@
+{
+  "url": "https://myrrlyn.net/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://myrrlyn.net/blog/personal/flash-freeze",
+      "title": "Flash Freeze, Long Thaw",
+      "description": "This article…",
+      "date": "2026-01-25",
+      "topics": [],
+      "description_html": "This article c…",
+      "_words": "a article currently description lacks this",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://myrrlyn.net/blog/misc/pushing-boundaries",
+      "title": "Pushing Boundaries",
+      "description": "After-action report on a…",
+      "date": "2024-08-13",
+      "topics": [
+        "trails"
+      ],
+      "description_html": "After-action report on a…",
+      "_words": "a action after area boundary canoe in on report the trek waters wilderness",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://myrrlyn.net/blog/personal/petroion",
+      "title": "Petroion",
+      "description": "Reflections…",
+      "date": "2024-06-03",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "Reflections…",
+      "_words": "almost being maculine on reflections",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "url": "https://www.louisbouchard.ai/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.louisbouchard.ai/miguel-otero-pedrido-claude-code/",
+      "title": "How a Zapier ML Engineer Plans His Day With Claude Code",
+      "description": "Miguel Otero Pedrido walks me through the…",
+      "date": "2026-12-19",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "Miguel Otero Pedrido walks me through the servic…",
+      "_words": "he a ai and at batch decision generated how me miguel otero pedrido processing reviews service the through thumbnails uses walks wikis zapier",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.louisbouchard.ai/claude-scheduled-tasks-automation/",
+      "title": "Claude Scheduled Tasks: How I Automate My Work Without Losing Control",
+      "description": "I now run 37 scheduled jobs. How I start each…",
+      "date": "2026-12-16",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "I now run 37 scheduled jobs. How I start each one…",
+      "_words": "a i it on one 37 all an and board by each email eye how in into jobs keep now of review run scheduled skill start them thread turn",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.louisbouchard.ai/paul-iusztin-ai-workflow/",
+      "title": "How Paul Iusztin Uses AI Agents to Write and Code",
+      "description": "Paul Iusztin walks me through his Claude Code…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "Paul Iusztin walks me through his Claude Code wr…",
+      "_words": "he 22 a agent and articles asking claude code coding edits for his how iusztin me paul stops tests through walks when with workflow writing",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

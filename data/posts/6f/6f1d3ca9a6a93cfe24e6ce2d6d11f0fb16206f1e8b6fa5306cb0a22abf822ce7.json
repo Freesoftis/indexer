@@ -1,0 +1,44 @@
+{
+  "url": "https://bsky.app/profile/did:plc:6c7u7esym7o7jlljfueczrzg/rss",
+  "posts": [
+    {
+      "link": "https://bsky.app/profile/yaros.ae/post/3n4qwfw2csc2e",
+      "title": null,
+      "description": "Patt…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "Patte…",
+      "_words": "pattern swatches",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://bsky.app/profile/yaros.ae/post/3n4qpzgmwtk2s",
+      "title": null,
+      "description": null,
+      "date": "2026-12-16",
+      "topics": [],
+      "_words": "rects",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://bsky.app/profile/yaros.ae/post/3n4qkfcuda22s",
+      "title": null,
+      "description": "this reminds me, I need to be less modest and do more shilling of *my*…",
+      "date": "2026-12-15",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "this reminds me, I need to be less modest and do more shilling of *my*…",
+      "_words": "solitaire of 0 about and app apps be contains content do embedded i klondike less lisaui me microsoft modest more my need or other post quote reminds shilling this to version windows3",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

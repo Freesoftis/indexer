@@ -1,0 +1,54 @@
+{
+  "url": "https://leanmedia.org/feed/",
+  "posts": [
+    {
+      "link": "https://leanmedia.org/does-anyone-else-find-claude-duet-to-be-ridiculously-expensive/",
+      "title": "Does anyone else find Claude Duet to be ridiculously expensive?",
+      "description": "This content is from In 30 Minutes Guides . Earlier this month, Anthropic flipped on the meter for Claude Duet , its new personal agent. I was very surprised to see…",
+      "date": "2026-12-15",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "<p>This content is from <a href=\"http://in30minutes.com/\">In 30 Minutes Guides</a>.</p> <p>Earlier this month, Anthropic flipped on the meter for <a href=\"https://claude.com/product/claude-duet\">Claude Duet</a>, its new personal agent. I was very surprised to see how…</p>",
+      "_words": "was a i duet it of claude expensive on something the this up very 15 30 5 75 about agent anthropic asked assigned based bill content costs day days earlier eating flipped following for from guides had heres how in is its lightweight lot meter minutes month morning new or over per personal ran screenshot see set so surprised t tasks that there those to tokens took what why with wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://leanmedia.org/old-factory-machines-that-work-but-no-one-knows-how-to-operate-them/",
+      "title": "Old factory machines that work, but no one knows how to operate them",
+      "description": "This content is from In 30 Minutes Guides . I sometimes write about shop-floor OT — “operational technology” as opposed to IT, “information technology.” The old…",
+      "date": "2026-12-05",
+      "topics": [],
+      "description_html": "<p>This content is from <a href=\"http://in30minutes.com/\">In 30 Minutes Guides</a>.</p> <p>I sometimes write about shop-floor OT — “operational technology” as opposed to IT, “information technology.” The old factor…</p>",
+      "_words": "is old to and factory of technology the there this work 30 about an are as be business constant content custom decades design development example extreme floor from gear go guides i in information it keep left machine machines may minutes newer no one operational operators opposed or ot out places requiring retire retrofits running shop skilled sometimes struggles systems take their them vendors with wont write",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://leanmedia.org/amazons-broken-new-amazon-selling-experience/",
+      "title": "Amazon’s broken “New Amazon Selling Experience”",
+      "description": "This content is from In 30 Minutes Guides . Sellers have been up in arms about the new Amazon Seller Central, positioned as the “new Amazon Selling experience,”…",
+      "date": "2026-11-27",
+      "topics": [
+        "amazon"
+      ],
+      "description_html": "<p>This content is from <a href=\"http://in30minutes.com/\">In 30 Minutes Guides</a>.</p> <p>Sellers have been up in arms about the new Amazon Seller Central, positioned as the “new Amazon Selling experience,” which…</p>",
+      "_words": "the amazon to are back central in is new old seller this 30 about and arms as bad been content dashboard doe even experience features for from get guides have including insights inventory ive key looking main manage message minutes missing on or organized pay poorly positioned said scary screen screens sellers selling several so someone switch then theres they tried up version what which would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

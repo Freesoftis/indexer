@@ -1,0 +1,58 @@
+{
+  "url": "https://mwop.net/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://mwop.net/blog/2026-12-06-identifying-earliest-tag-containing-commit.html",
+      "title": "Identifying the Earliest Tag Containing A Commit Using the Git CLI",
+      "description": "I'm reviewing some security reports for Laminas, and needed to identify the earliest branch to patch. The GitHub UI has become so incredibly slow, and requires so…",
+      "date": "2026-12-06",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>I'm reviewing some security reports for <a>Laminas</a>, and needed to identify the earliest branch to patch. The GitHub UI has become so incredibly slow, and requires so man…</p>",
+      "_words": "the to i such and as line needed php so that a at become branch changed clicks command commands composer could couple decided dependency determine different do earliest explicit files for from get git github has id identify if im in incredibly information it json laminas learned many minor not of our patch pin previously reports requires reviewing security see slow some ui used versions was we when with",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://mwop.net/blog/2026-12-02-timing-long-processes.html",
+      "title": "Timing Long-Running Processes on Linux",
+      "description": "In my homelab, I've been setting up a number of scheduled jobs for things like backups, RAID consistency scans, and more. Some of these take longer than others, and…",
+      "date": "2026-12-02",
+      "topics": [
+        "unix-processes"
+      ],
+      "description_html": " <p>In my homelab, I've been setting up a number of scheduled jobs for things like backups, RAID consistency scans, and more. Some of these take longer than others, and s…</p>",
+      "_words": "and i in some to a how id it needed of others so started the they time when actively after am at backups because been cases consistency determine for hitting homelab identify if impact ive jobs learn like long longer more my number process put raid realized required run running same scans scheduled setting take than them these things this timeouts underestimated up were will",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://mwop.net/blog/2026-09-18-webmentions.html",
+      "title": "Web men tion support",
+      "description": "I've known about webmentions for years, as well as microformats; I've even included microformats in my markup for probably close to a decade at this point. But…",
+      "date": "2026-09-18",
+      "topics": [
+        "php",
+        "web-development"
+      ],
+      "description_html": " <p>I've known about <a href=\"https://indieweb.org/Webmention\">webmentions</a> for years, as well as <a href=\"https://microformats.org\">microformats</a>; I've even included microformats in my markup for probably close to a decade at this point. But accept…</p>",
+      "_words": "a and for it microformats to webmentions as been ive my php about accepting api at but by close decade did down ended even going great has hole how i idea implement in included inspired investigating its james just known like list long made markup mf2 myself never not owls point priority probably rabbit really seemed sending started the there this titcumb until up well while years",
+      "_counts": {
+        "0": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

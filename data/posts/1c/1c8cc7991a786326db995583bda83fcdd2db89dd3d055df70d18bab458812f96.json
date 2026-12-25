@@ -1,0 +1,54 @@
+{
+  "url": "https://thekingofgrabs.com/feed/",
+  "posts": [
+    {
+      "link": "https://thekingofgrabs.com/2026/12/19/chase-hq-2-special-criminal-investigation-zx-spectrum/",
+      "title": "Chase HQ II: Special Criminal Investigation, ZX Spectrum",
+      "description": "Called \"Chase HQ II\" on the Spectrum, this is a conversion of the…",
+      "date": "2026-12-19",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "Called \"Chase HQ II\" on the Spectrum, this is a conversion of the…",
+      "_words": "the 128k 1990 a arcade by called chase classic conversion criminal for from game hq ii in investigation is it ocean of on only published software special spectrum spectrums taito this was",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://thekingofgrabs.com/2026/12/19/flying-shark-zx-spectrum/",
+      "title": "Flying Shark, ZX Spectrum",
+      "description": "If you're going to going to convert an arcade shooter to the Spectrum, this is how you…",
+      "date": "2026-12-19",
+      "topics": [
+        "zx-spectrum",
+        "arcade-games"
+      ],
+      "description_html": "If you're going to going to convert an arcade shooter to the Spectrum, this is how you…",
+      "_words": "to arcade going of the 1987 a an and by convert cumming do dominic firebird flying graftgold how if in into is it john machine miniature published robinson shark shooter spectrum this toaplans turned version was which you youre",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://thekingofgrabs.com/2026/12/19/strike-force-cobra-zx-spectrum/",
+      "title": "Strike Force Cobra, ZX Spectrum",
+      "description": "Developed by Five Ways Software and published by Piranha (a sub-label of Macmillan) in…",
+      "date": "2026-12-19",
+      "topics": [
+        "zx-spectrum",
+        "game-combat"
+      ],
+      "description_html": "Developed by Five Ways Software and published by Piranha (a sub-label of Macmillan) in…",
+      "_words": "by a and force is of software 1986 action although based better beyond both cobra developed enigma five game games imho in isometric it label macmillan piranha published shadowfire similar strike sub team than those to ways",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

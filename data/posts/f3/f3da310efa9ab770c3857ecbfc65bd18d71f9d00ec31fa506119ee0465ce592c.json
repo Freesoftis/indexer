@@ -1,0 +1,60 @@
+{
+  "url": "https://kwojcicki.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://kwojcicki.github.io/blog/YOURE-PROMPTING-WRONG-P2",
+      "title": "You’re Prompting Wrong, Part 2",
+      "description": "As you advance your agentic usage beyond rote implementation and to multi hour ambiguous problem solving you’ll need to acquire a new skill set to succeed. These…",
+      "date": "2026-12-06",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>As you advance your agentic usage beyond rote implementation and to multi hour ambiguous problem solving you’ll need to acquire a new skill set to succeed. These skil…</p>",
+      "_words": "a the to you agent hour is not set skills solution that these when will your acquire advance agentic agents ambiguous an and as been beyond by cases certainty common edge either expectations full g give have implementation incomplete it later many matches missing mistakes multi need new off on or perfected problem produced providing return rote skill solving succeed task usage vertical with work youll",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://kwojcicki.github.io/blog/YOURE-PROMPTING-WRONG-P3",
+      "title": "You’re Prompting Wrong, Part 3",
+      "description": "Imagine you have a problem that has a well defined scope but has no clear path to success and instead will rely heavily on an extremely experimentation phase with…",
+      "date": "2026-12-06",
+      "topics": [
+        "swarms",
+        "problem-solving",
+        "ai-agents"
+      ],
+      "description_html": "<p>Imagine you have a problem that has a well defined scope but has no clear path to success and instead will rely heavily on an extremely experimentation phase with tri…</p>",
+      "_words": "a an agentic and for has or problem swarm you all ambitious are at be browser building but cases clear compiler course cyclical defined detangling difficult error experimentation extremely have heavily imagine incredibly instead math million no of on package packages path phase project reach reaching rely scale scope should solution solving success swarms that the these think thrive to trial well what where why will with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://kwojcicki.github.io/blog/YOURE-PROMPTING-WRONG-P1",
+      "title": "You’re Prompting Wrong, Part 1",
+      "description": "“Use a picture. It’s worth a thousand words.” is a classic adage yet it’s constantly ignored by engineers when prompting their LLMs. Yes LLMs used to be text only…",
+      "date": "2026-12-05",
+      "topics": [
+        "ai-writing",
+        "llms",
+        "chatbots"
+      ],
+      "description_html": "<p>“Use a picture. It’s worth a thousand words.” is a classic adage yet it’s constantly ignored by engineers when prompting their LLMs. Yes LLMs used to be text only but…</p>",
+      "_words": "a and to in text image is its llms the their accuracy adage ai an are as at be become but by chatbots classic constantly degree engineer engineers era get ignored incredible it modal more multi need now of only order over picture potential problem prompting requires same simple spatial stop that them they this thousand tier top treating true understanding unlock use used using way when with words worth yes yet you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

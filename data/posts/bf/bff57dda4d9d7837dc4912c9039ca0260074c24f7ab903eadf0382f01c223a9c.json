@@ -1,0 +1,61 @@
+{
+  "url": "https://davidnunez.com/rss/",
+  "posts": [
+    {
+      "link": "https://davidnunez.com/be-the-farm/",
+      "title": "Be the Farm",
+      "description": "Reports of the personal website's death have been greatly exaggerated, mostly by people who figure the AI models have already eaten everything worth reading, so why…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-writing",
+        "ai-search"
+      ],
+      "description_html": "<p>Reports of the personal website's death have been greatly exaggerated, mostly by people who figure the AI models have already eaten everything worth reading, so why b…</p>",
+      "_words": "the a have in of percent summary ai by click google people search they to traffic 1 15 8 about already an and at been bother death eaten everything exaggerated fell figure greatly inside its links models mostly personal point publishers publishing put reading reports single sites so source third through top visits website websites who why without worth",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://davidnunez.com/it-always-said-right/",
+      "title": "It Always Said Right",
+      "description": "In 1984 Tomy sold the Omnibot , a two-foot plastic robot butler with tank treads and a serving tray. In the commercials it brought you a soda and became your best…",
+      "date": "2026-12-10",
+      "topics": [
+        "robotics",
+        "toys",
+        "prices"
+      ],
+      "description_html": "<p>In 1984 Tomy sold the <a href=\"https://makezine.com/article/technology/robotics/omnibot-reborn-giving-a-1984-robot-butler-the-brain-it-was-promised/?ref=davidnunez.com\">Omnibot</a>, a two-foot plastic robot butler with tank treads and a serving tray. In the commercials it brought you a soda and became your best budd…</p>",
+      "_words": "a it the to you and around as children in sold with 1980s 1984 at attempted batteries became best boss brought buddy butler cartoons chewed clumsily commands commercials could did didnt disposable drove easily expectations fooled foot home like meet morning most much navi not omnibot plastic reality remote respond robot saturday say serving shall soda tank through tomy toys tray treads two watching we while your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://davidnunez.com/is-this-all-you-want-me-to-do/",
+      "title": "Is This All You Want Me to Do?",
+      "description": "Good morning. If you are reading this instead of spending time being grateful for things in your life on this holiday, you should put the phone down. That said, as…",
+      "date": "2026-11-26",
+      "topics": [
+        "holidays",
+        "parades"
+      ],
+      "description_html": "<p>Good morning. If you are reading this instead of spending time being grateful for things in your life on this holiday, you should put the phone down.</p><p>That said, as muc…</p>",
+      "_words": "of a the you as for in instead on this to ai are b balloons be being capitalism control day dispatch down due end extreme flying giant godzilla good grateful hallucinated has heres holiday id if is kiko life like macys metaphors minute morning much my new one out parade phone postponed puppy put quick rampage reading said should small so spending stage stairs thanksgiving that things thrilled time very watch weather york your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

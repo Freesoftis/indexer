@@ -1,0 +1,61 @@
+{
+  "url": "https://www.guywarner.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.guywarner.dev/ai-is-a-maintenance-issue",
+      "title": "AI Is a Maintenance Issue",
+      "description": "In two years a SOC 2 auditor is going to ask who approved the change, and half these companies are going to point at a chat window. AI is a maintenance issue. In the…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents",
+        "vibe-coding"
+      ],
+      "description_html": "<p>In two years a SOC 2 auditor is going to ask who approved the change, and half these companies are going to point at a chat window.</p> <p>AI is a maintenance issue. In the…</p>",
+      "_words": "and to the a going in is ai at he it of two were who years 2 21 agents an approved are ask auditor autonomous because c change charge chat code companies complete engineers failures got half issue jason just lemkin maintenance makes next one part plus point pushed quiet revenue rid runs saastr said says security see sense soc still these they this vibe vp vulnerabilities week window zero",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.guywarner.dev/rust-is-good-that-is-not-the-argument",
+      "title": "Rust Is Good. That Is Not the Argument.",
+      "description": "The pushback on Rust is not that Rust is bad. Read the people actually pushing back and almost none of them say that. They say maintenance. They say people. They say…",
+      "date": "2026-12-14",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>The pushback on Rust is not that Rust is bad. Read the people actually pushing back and almost none of them say that.</p> <p>They say maintenance. They say people. They say…</p>",
+      "_words": "the is of say a in rust that they 000 and benchmark it lines on people three 17 185 340 actually agents almost argument back bad because c cleanest curls daniel different during fits from going headline into keeps little maintenance none not november over own pushback pushing read stenberg them thing this those to turned version weeks who winning wrote years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.guywarner.dev/the-artisan-is-gone-from-the-homepage",
+      "title": "The Artisan Is Gone From the Homepage",
+      "description": "Laravel's homepage does not say artisan anymore. I checked. The word is not on the page. For over a decade the pitch was \"The PHP Framework for Web Artisans.\" That…",
+      "date": "2026-12-05",
+      "topics": [
+        "laravel",
+        "php"
+      ],
+      "description_html": "<p>Laravel's homepage does not say artisan anymore. I checked. The word is not on the page.</p> <p>For over a decade the pitch was \"The PHP Framework for Web Artisans.\" That wo…</p>",
+      "_words": "the a and for is it not framework page person that was who word ambitious anymore applications artisan artisans at build built cared checked code com customer decade did does exactly go has headline homepage hosting how i just laravel laravels leads line look now on one over php pitch platform ran read real rewrite rust said say scale tells web whether with work you",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

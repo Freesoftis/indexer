@@ -1,0 +1,56 @@
+{
+  "url": "https://hlfshell.ai/index.xml",
+  "posts": [
+    {
+      "link": "https://www.hlfshell.ai/posts/oh-hey-were-in-forbes/",
+      "title": "oh hey we're in forbes",
+      "description": "At the time of writing, I’m in the Qualcomm robotics division leading the AI Operations team. I’m extremely limited in what I can discuss openly, but the tldr atm is…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>At the time of writing, I’m in the Qualcomm robotics division leading the AI Operations team. I’m extremely limited in what I can discuss openly, but the <em><strong>tldr</strong></em> atm is…</p>",
+      "_words": "the and a as be but i im in of s to with ai also anything arms at atm been can data discuss division do dont essentially exhausting export extremely falls get group humanoids is it its la leading limited mo model more much my nice oh openly operations or purview qualcomm rl robotics so still such supervised talented team techniques that time tired tldr training under unsupervised via vla wam watching well what working writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.hlfshell.ai/posts/cyberpunk-boring-dystopia-exhibit-37/",
+      "title": "we got the boring cyberpunk dystopia - exhibit 37",
+      "description": "<p>Apparently renting water heaters is a thing. Which is&hellip; a particular level of being a jackass. <a…",
+      "date": "2026-12-17",
+      "topics": [
+        "tech-and-society",
+        "security"
+      ],
+      "description_html": "&lt;p&gt;Apparently renting water heaters is a thing. Which is&amp;hellip; a particular level of being a jackass. &lt;a href=\"https://arstechnica.com/gaming/2020/01/unauthorized-b…",
+      "_words": "a of p bread com future href https is more near the unauthorized water 01 114988 2020 4090s 799 and apparently appliances arstechnica awful be being coils continues could cyberpunk even futures gaming heater heaters hellip html iot it jackass let level make month news one particular prescient refugees renting replace rsquo rtx s sinister tale techspot thing to two uses what which with www",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.hlfshell.ai/posts/saudade/",
+      "title": "saudade",
+      "description": "<p style=\"text-align: center;\"> <a href=\"https://xkcd.com/3338/\"> <img src=\"/images/saudade/xkcd_3338.png\" alt=\"Opening panels of xkcd #3338\" width=\"618\"…",
+      "date": "2026-12-17",
+      "topics": [
+        "css"
+      ],
+      "description_html": "&lt;p style=\"text-align: center;\"&gt; &lt;a href=\"https://xkcd.com/3338/\"&gt; &lt;img src=\"/images/saudade/xkcd_3338.png\" alt=\"Opening panels of xkcd #3338\" width=\"618\" style=\"displ…",
+      "_words": "a xkcd 3338 p width auto center class code com href https i style text that 0 100 618 618px align alt blank block box comic display encapsulates height hopeful images img link look margin max more mourn noopener of opening panels perfectly png presents rel saudade so src target than toward which with",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "4": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

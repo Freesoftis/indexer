@@ -1,0 +1,58 @@
+{
+  "url": "https://bjoern.brembs.net/feed/",
+  "posts": [
+    {
+      "link": "https://bjoern.brembs.net/2026/12/national-academies-and-eu-on-replacing-academic-journals/",
+      "title": "National academies and EU on replacing academic journals",
+      "description": "In a remarkable convergence, not one but three organizations, the US National Academies of Science Engineering and Medicine (NASEM) the German Academy of Science…",
+      "date": "2026-12-10",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": " <p>In a remarkable convergence, not one but three organizations, the US National Academies of Science Engineering and Medicine (NASEM) the German Academy of Science (Leo…</p>",
+      "_words": "the and of their eu a nasem on science 1 able academic academies academy all announced be both but capture come communication community convergence corporate days december each engineering escape few german have how in infrastructure initiatives journals leopoldina may medicine national not one organizations other out own perspectives published releases remarkable scholarly three to us with within",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://bjoern.brembs.net/2026/07/posters-on-molecular-mediators-of-learning-dopamine-and-habit-formation-at-fens2026/",
+      "title": "Posters on molecular mediators of learning, dopamine and habit formation at #FENS2026",
+      "description": "This year, our entire lab is attending the FENS 2026 meeting in Barcelona. Four of our students present their projects on three posters. Graduate student Julia…",
+      "date": "2026-07-09",
+      "topics": [
+        "dopamine",
+        "neuroscience"
+      ],
+      "description_html": " <p>This year, our entire lab is attending the FENS 2026 meeting in Barcelona. Four of our students present their projects on three posters.</p> <p>Graduate student Julia Schulz…</p>",
+      "_words": "of the in our shows student 2026 a activated additional an and apkc appears attending aversive barcelona brain components contingently daniel discovers dohringer dopaminergic effect entire fens first fly four foxp genes graduate have her his identifying involving is julia lab learning masters meeting molecular motor neurons on optogenetics pathway population posters present projects schulz small students that their this three to via when work year",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://bjoern.brembs.net/2026/02/after-decades-of-debating-the-scientific-publishing-crisis-the-time-as-come-to-decide/",
+      "title": "After decades of debating the “scientific publishing crisis”, the time has come to decide.",
+      "description": "This is an English translation of my original German contribution to the Merkur Blog in response to the contributions by Gehring and Tautz . “Scientific publishing”…",
+      "date": "2026-02-19",
+      "topics": [
+        "publishing"
+      ],
+      "description_html": " <p><em>This is an English translation of my original German <a href=\"https://www.merkur-zeitschrift.de/2026/02/18/lange-wurde-ueber-die-krise-des-wissenschaftlichen-publikationssystems-debattiert-jetzt-sind-entscheidungen-faellig/\">contribution</a> to the Merkur Blog in response to the contributions by <a href=\"https://www.merkur-zeitschrift.de/artikel/shining-diamond-a-mr-80-1-20/\">Gehring</a> and <a href=\"https://www.merkur-zeitschrift.de/2026/01/30/diamond-ist-die-antwort-die-gegenwaertige-krise-des-wissenschaftlichen-publikationssystems-kann-ueberwunden-werden/\">Tautz</a>.</em></p> <p>“Scientific publishing” ma…</p>",
+      "_words": "the in of a is it to academia administration ai an and annually around beyond blog by contribution contributions crisis dollars driven english executive far first fraud gehring generating german has hundreds industry invoked its ivory largely like may merkur millions minor my not one orders original publishing reaches replication response revenues rung scientific second shape sound system taken tautz this tower translation trump",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "7": 1
+      }
+    }
+  ]
+}

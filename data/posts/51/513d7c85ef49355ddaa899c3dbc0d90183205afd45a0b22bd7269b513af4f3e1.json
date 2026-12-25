@@ -1,0 +1,52 @@
+{
+  "url": "https://michaelkleen.com/feed/",
+  "posts": [
+    {
+      "link": "https://michaelkleen.com/2026/12/18/lost-at-sligo-creek/",
+      "title": "Lost at Sligo Creek",
+      "description": "Model Lisa LaRoo on Sligo Creek. Something about…",
+      "date": "2026-12-18",
+      "topics": [
+        "lakes"
+      ],
+      "description_html": "Model Lisa LaRoo on Sligo Creek. Something about thi…",
+      "_words": "her instagram on about adventure appealed at com creek follow gurularoo laroo lisa model of sense setting sligo something this to wild www",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://michaelkleen.com/2026/12/11/with-you-came-silence/",
+      "title": "With You Came Silence",
+      "description": "Model Reese poses at Kilgore Falls in…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "Model Reese poses at Kilgore Falls in r…",
+      "_words": "at instagram com falls follow her in is kilgore kodachrome maryland model on poses reese rural this www",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://michaelkleen.com/2026/12/07/now-at-emerging-civil-war-the-curious-case-of-the-bull-run-musket/",
+      "title": "Now at Emerging Civil War: The Curious Case of the Bull Run Musket",
+      "description": "One of the most interesting topics I’ve had the opportunity to write about since I joined Emerging Civil War was…",
+      "date": "2026-12-07",
+      "topics": [
+        "military-history",
+        "local-history",
+        "museums"
+      ],
+      "description_html": "One of the most interesting topics I’ve had the opportunity to write about since I joined Emerging Civil War was…",
+      "_words": "the of attractions civil historic museum to war 000 170 5 a about at came emerging era had hollywood how i illinois in interesting it its ive joined journey like mile most musket one opportunity out reads roscoe script since something story this topics was write year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

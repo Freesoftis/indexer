@@ -1,0 +1,61 @@
+{
+  "url": "https://parameterfree.com/feed/",
+  "posts": [
+    {
+      "link": "https://parameterfree.com/2026/12/01/how-much-of-a-batch-does-it-take-to-change-the-gradient/",
+      "title": "How Much of a Batch Does It Take to Change the Gradient?",
+      "description": "This is the first post in my personal study of how LLMs work. If you read this blog or have spoken with me, you probably know how dissatisfied I am with how little…",
+      "date": "2026-12-01",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p><em> This is the first post in my personal study of how LLMs work. If you read this blog or have spoken with me, you probably know how dissatisfied I am with how little we…</em></p>",
+      "_words": "of the this how in training with a i little llms me you 2 507 about academic agents am and arrives at blog but coding decided dissatisfied each exist first follow have help if industrial inside investigate is it journey know knowledge labs language may model my myself or part personal pipeline post pre probably read run so some spoken study their to understand update we work world",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://parameterfree.com/2026/11/18/the-wrong-explanation-of-preconditioning/",
+      "title": "The Wrong Explanation of Preconditioning",
+      "description": "These days, preconditioners seem to be everywhere. In discussions of deep learning optimizers, we collect gradients, build matrices, take matrix roots, and call the…",
+      "date": "2026-11-18",
+      "topics": [
+        "machine-learning",
+        "matrices",
+        "optimization"
+      ],
+      "description_html": "<p>These days, preconditioners seem to be everywhere. In discussions of deep learning optimizers, we collect gradients, build matrices, take matrix roots, and call the r…</p>",
+      "_words": "the of to an and be deep diagonal in is learning matrices what adaptation algebra amount being block blog build but call can collect condition conditioned days discussions does everywhere exactly factored full geometry gradients i impressive involved it kronecker linear matrix mean myths one optimizers or post preconditioners present problem result roots seem take there these this we will",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://parameterfree.com/2026/05/02/multi-scale-expert-algorithm-to-tune-learning-rates/",
+      "title": "Multi-scale Expert Algorithm to Tune Learning Rates",
+      "description": "This time we consider an application of Online Mirror Descent (OMD) to the problem of prediction with multi-scale expert advice . In this setting, at each time step…",
+      "date": "2026-05-02",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>This time we consider an application of <a href=\"https://parameterfree.com/2019/09/26/online-mirror-descent-i-bregman-version/\">Online Mirror Descent (OMD)</a> to the problem of <em>prediction with multi-scale expert advice</em>.</p> <p>In this setting, at each time step ,…</p>",
+      "_words": "the a of expert in to with advice algorithm an loss setting this time actions after application associated at best consider descent distribution each experts goal here hindsight however incurs is learning losses minimize mirror multi observing omd online or over prediction probability problem regret respect scale selects set single step unlike usual vector we wit",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

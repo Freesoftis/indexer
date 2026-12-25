@@ -1,0 +1,59 @@
+{
+  "url": "https://nishparadox.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://nishparadox.com/research/weightmap/",
+      "title": "Weightmap: Training-Free Linear Maps Between Small and Large Language Models",
+      "description": "Backstory. I had been circling this idea for a while. My earlier project, ConceptGate [1] , reads and steers concepts inside one frozen model by treating a concept…",
+      "date": "2026-11-27",
+      "topics": [
+        "llms",
+        "open-source-ai"
+      ],
+      "description_html": " <blockquote> <p><strong>Backstory.</strong> I had been circling this idea for a while. My earlier project, <a href=\"https://nishparadox.com/research/conceptgate/\">ConceptGate</a> <a href=\"https://nishparadox.com/research/weightmap/#ref-conceptgate\">[1]</a>, reads and steers concepts inside one frozen model by treating a concept as…</p></blockquote>",
+      "_words": "a and in by direction model the whether 1 2 2026 3 across activations agent an as backstory barry been circling concept conceptgate concepts could different earlier early editing exists for frozen had hand i idea inside it its models my next no november of one programming project question reads reduced same showed simple small something space sparks steers then this training transfer treating was weight weights while with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://nishparadox.com/research/conceptgate/",
+      "title": "ConceptGate: Few-Shot Concept Reading and Steering in Frozen Language Models",
+      "description": "⚠ A living report, not peer reviewed, written with help from a generative model. The paper on Zenodo is the version of record. 📄 Paper:…",
+      "date": "2026-11-16",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <p> <strong>⚠</strong> A living report, not peer reviewed, written with help from a generative model. The paper on Zenodo is the version of record. </p> <p> 📄 Paper: <a href=\"https://doi.org/10.5281/zenodo.24287378\">doi.org/10.5281/zenodo.2428737…</a></p>",
+      "_words": "the a paper zenodo and both from is model models of report 10 24287378 5281 abstract activations as can code companion concept concepts deployed detect direction directions doi encode examples fa few form generative help how in interactive language living long many not often on one operators org peer record retraining reviewed so steer test their this to version want we with without written",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://nishparadox.com/research/decision-eval/",
+      "title": "decision-eval: An Opinionated Benchmark for Zero-Shot Decision Models",
+      "description": "Disclaimer. This is an opinionated, small-scale evaluation suite run by one person, not a leaderboard of record. Opinionated in which models are in: an open-weight…",
+      "date": "2026-10-16",
+      "topics": [
+        "decision-models",
+        "llms"
+      ],
+      "description_html": " <p><strong>Disclaimer.</strong> This is an opinionated, small-scale evaluation suite run by one person, not a leaderboard of record. Opinionated in which models are in: an open-weight mo…</p>",
+      "_words": "a the and are model models to an cheap has in one opinionated run 1b above as be behind by can change closed disclaimer each evaluation fast for hand have hosted is laptop leaderboard left name no not now numbers of on open out parameters person picked pricing prompt protoc read record same scale small snapshot so suite suites task this token tuned under uses was weight which wording",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://atilloy.com/index.xml",
+  "posts": [
+    {
+      "link": "https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/",
+      "title": "The short age of dragon riders",
+      "description": "Context Since approximately August of this year, the AI models available to the public have passed a threshold: in a proper harness, they are stronger than most…",
+      "date": "2026-11-16",
+      "topics": [
+        "ai-and-math"
+      ],
+      "description_html": "<h2>Context</h2> <p>Since approximately August of this year, the AI models available to the public have passed a threshold: in a proper harness, they are stronger than most theor…</p>",
+      "_words": "to the a are day models most of out physicists technical theoretical what able ai analytical and approximately as at august available blurry bulk but calculations carry complex concretely context counts doing during exactly expand harness have i in include included is it junior l likely myself now passed phds proper public since stronger take tasks than their they this threshold were work year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://atilloy.com/2026/04/25/news-habilitation-thesis/",
+      "title": "News: habilitation thesis",
+      "description": "After a long hiatus, I want to reactivate this blog. The latest (tough not so recent) piece of news is that I have defended my Habilitation thesis in January (2026).…",
+      "date": "2026-04-25",
+      "topics": [
+        "thesis"
+      ],
+      "description_html": "<p>After a long hiatus, I want to reactivate this blog. The latest (tough not so recent) piece of news is that I have defended my Habilitation thesis in January (2026).…</p>",
+      "_words": "i a of their thesis advisor can defended habilitation is more my not now officially phd students that the 2026 after already before blog bothering but co colleague compilation even everything finally had have hiatus in january latest long manage never news piece reactivate recent senior so supervise technically this to tough two usually want was without",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://atilloy.com/2024/09/09/reseaux-de-tenseurs-suprematie-et-probleme-a-n-corps/",
+      "title": "Réseaux de tenseurs, suprématie, et problème à N corps",
+      "description": "J’ai écrit un petit article dans Pour la Science sur les réseaux de tenseurs et le lien avec la suprématie quantique. J’ai essayé d’adopter un angle un peu différent…",
+      "date": "2024-09-09",
+      "topics": [],
+      "description_html": "<p>J’ai écrit un <a href=\"https://www.pourlascience.fr/sd/physique-theorique/reseaux-de-tenseurs-les-ordinateurs-classiques-contre-attaquent-26738.php\">petit article</a> dans <em>Pour la Science</em> sur les réseaux de tenseurs et le lien avec la suprématie quantique. J’ai essayé d’adopter un angle un peu différent…</p>",
+      "_words": "de dans des la les un article ce et jai le probleme quantique reseaux suprematie sur tenseurs a ainsi angle avec bataille cas cet comme corps dadopter different difficiles ecrit en essaye est incipit je lien linteret mentionnant mon n ne ordinateurs petit peu point pour principal principalement problemes pure quantiques quen quest rappelle resoudre s science vue",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

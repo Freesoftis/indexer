@@ -1,0 +1,56 @@
+{
+  "url": "https://thezvi.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/",
+      "title": "Trying to Avoid RSI and Misalignment",
+      "description": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive self-improvement.’ As with many such…",
+      "date": "2026-12-19",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "<p>OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive self-improvement.’</p> <p>As with many such state…</p>",
+      "_words": "as that a are i improvement it not of openai prevent recursive see self this to we with acceleration actually against alignment am and around automates being chen come contents covers do events full happy has head how is kai many misalignment new now official other out place positive post pursuing starts statement statements step still such table the they thing took trying various week well",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://thezvi.wordpress.com/2026/12/18/state-attorneys-general-sue-to-halt-ai-rd/",
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "description": "The attorneys general have a point. The AI labs are indeed acting irresponsibly. They have now figured out a way to sue the AI labs over this. At minimum, this was…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>The attorneys general have a point. The AI labs are indeed acting irresponsibly.</p> <p>They have now figured out a way to sue the AI labs over this. At minimum, this was su…</p>",
+      "_words": "the a to of ai and attorneys general have labs new this accusing acting allow are ask at bunch cecilia companies creating dangerous declarations extremely figured filed good hampshire i indeed irresponsibly island kang kentucky knowingly major mexico minimum now nytimes out over point products protect public questions rhode safeguards some sue sufficient suit take them they was way without written",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://thezvi.wordpress.com/2026/12/17/ai-199-lighting-a-fire/",
+      "title": "AI #199: Lighting a Fire",
+      "description": "The pace of AI developments continues to accelerate. In addition to my work finding a Chief of Staff, I am once again stepping up my attempts at triage across the…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>The pace of AI developments continues to accelerate. In addition to my work finding a Chief of Staff, I am once again stepping up my attempts at triage across the boa…</p>",
+      "_words": "the it of to a and like my things 3 6 accelerate across addition again ai am an are astra at attempts be board can caveats chief continues coverage developments do dropping excellent finding for got greatly had happened have i impressive in insufficiently is its last model newsworthy once openais or pace people really reception reducing release since some staff stepping strong talking that they time triage up very we what work writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

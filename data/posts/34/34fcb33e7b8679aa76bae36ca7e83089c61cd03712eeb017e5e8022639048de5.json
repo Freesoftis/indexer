@@ -1,0 +1,58 @@
+{
+  "url": "https://control-h.org/index.php/feed/",
+  "posts": [
+    {
+      "link": "https://control-h.org/index.php/2026/12/19/since-saturday/",
+      "title": "Since Saturday",
+      "description": "It’s Saturday morning, and I’ve filled my pill case, so on to writing. Saw this from TheFP talking about Christmas letters. Some nostalgia, naturally; you didn’t,…",
+      "date": "2026-12-19",
+      "topics": [
+        "email",
+        "outlook"
+      ],
+      "description_html": " <p>It’s Saturday morning, and I’ve filled my pill case, so on to writing.</p> <p>Saw <a href=\"https://www.thefp.com/p/ancient-wisdom-where-has-the-christmas\">this</a> from <a href=\"https://thefp.com\">TheFP</a> talking about Christmas letters. Some nostalgia, naturally; you didn’t, cou…</p>",
+      "_words": "and is my a an didnt email i oddity of on this to you about at attributable career case christmas could couldnt entry even family filled fix for from going h ha hell in infrastructure it its ive know letters lot mail members morning naturally nostalgia outlook pill probably professional relied saturday saw see so some t talking the thefp time today understanding upon was what with writing years yes your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://control-h.org/index.php/2026/12/18/write-along/",
+      "title": "Write Along",
+      "description": "It’s what I do. I’m listening to the next BARPod ep, to be released publicly later, which touched on the use of AI in writing. Fascinating to hear Katie’s worry…",
+      "date": "2026-12-18",
+      "topics": [
+        "email"
+      ],
+      "description_html": " <p>It’s what I do.</p> <p>I’m listening to the next <a href=\"https://www.blockedandreported.org/\">BARPod</a> ep, to be released publicly later, which touched on the use of AI in writing.</p> <p>Fascinating to hear Katie’s worry about…</p>",
+      "_words": "the email to in is a ai fascinating not of private read you about access across after apple barpod be completely do ep few for google having hear her i if im intertubes its katies later listening mailstore message microsoft next on public publicly released rfcs searching see specs stfw stop that them through touched traveled use what which whoever will worry writing y youll your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://control-h.org/index.php/2026/12/14/home-with-a-case-of-the-mondays/",
+      "title": "Home With A Case Of The Mondays",
+      "description": "I started plunking away some on Saturday night, but got distracted. Friday I left for Schenectady, New York for a college friend’s wedding. I had a good time, and…",
+      "date": "2026-12-14",
+      "topics": [
+        "walking"
+      ],
+      "description_html": " <p>I started plunking away some on Saturday night, but got distracted.</p> <p>Friday I left for Schenectady, New York for a college friend’s wedding. I had a good time, and I’m…</p>",
+      "_words": "i a all and at but dont for in it me probably see well anything away bit college condition didnt distracted do explains found friday friends good got had hadnt happy having he hide im immediately left my new night not on others people plunking really recognizing saturday schenectady seen should some someone started that time to trying twenty uncomfortable w walk was wasnt wedding why wrong years york",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "2": 2,
+        "14": 1
+      }
+    }
+  ]
+}

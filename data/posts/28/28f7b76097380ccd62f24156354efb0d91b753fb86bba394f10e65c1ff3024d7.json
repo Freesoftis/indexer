@@ -1,0 +1,53 @@
+{
+  "url": "https://kulkarniankita.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://kulkarniankita.com/conferences/ai-agent-toolkit-building-minions-react-paris",
+      "title": "AI Agent Toolkit for Building Minions",
+      "description": "Over the past year, I've built and shipped multiple AI-powered tools from communication copilots to SaaS assistants that think, act, and scale like real teammates.…",
+      "date": "2026-04-07",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "Over the past year, I've built and shipped multiple AI-powered tools from communication copilots to SaaS assistants that think, act, and scale like real teammates. In…",
+      "_words": "and i to what ai from ill my real stack that the across act age agents apps architecture assist assistants autonomous broke build builds built call can communication copilots data exact examples fetch full how in iterated ive js like make minions multiple next over own past powered saas scale share shipped show talk teammates these think this through toolkit tools trigger use users walk worked workflows year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://kulkarniankita.com/next.js/nextjs-performance-optimizations-you-need-to-fix-now",
+      "title": "7 Next.js Performance Mistakes Slowing Your App (2026)",
+      "description": "Fix the most common Next.js performance…",
+      "date": "2026-03-24",
+      "topics": [
+        "nextjs"
+      ],
+      "description_html": "Fix the most common Next.js performance mist…",
+      "_words": "and bloat bundle common data fix font from image js layout mistakes most next optimization performance shifts the to waterfalls",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://kulkarniankita.com/next.js/whats-new-in-nextjs-16-2",
+      "title": "What's New in Next.js 16.2: The AI Update That Changes Everything",
+      "description": "Next.js 16.2 is a massive update. AI success…",
+      "date": "2026-03-23",
+      "topics": [
+        "nextjs",
+        "ai"
+      ],
+      "description_html": "Next.js 16.2 is a massive update. AI success…",
+      "_words": "is 100 16 2 400x a ai and browser changes dev everything faster forwarding hit js log massive next rates startup success update",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

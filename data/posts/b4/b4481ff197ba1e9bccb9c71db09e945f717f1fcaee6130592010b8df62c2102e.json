@@ -1,0 +1,52 @@
+{
+  "url": "https://blog.thestateofme.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.thestateofme.com/2026/12/05/november-2026/",
+      "title": "November 2026",
+      "description": "Pupdate It’s been pretty dry, but the back end of the month has been cold , so the boys have been wearing their (new) coats a lot. Miniature Dachshunds Max and Milo…",
+      "date": "2026-12-05",
+      "topics": [],
+      "_words": "a the been back but coats id in new noticed that their was 7i amazon and andes bother boys broken cause cold crack cross dachshunds down dry easily end few fleece from funny green has have horizon huge i it its lot making max milo miniature month my noises not of one out pretty problem pupdate real relatively replaced rubber so strip strut symptom to tracked trainer turns wearing weeks which with",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.thestateofme.com/2026/11/06/domain-delegation-for-acme-tls-certificate-dns-01-challenges/",
+      "title": "Domain delegation for ACME TLS certificate DNS-01 challenges",
+      "description": "TL;DR The DNS you’re using for a given domain may not have a suitable API for automating DNS-01 challenges, but that can be worked around by delegating to a sub…",
+      "date": "2026-11-06",
+      "topics": [
+        "tls",
+        "dns",
+        "domain-names"
+      ],
+      "_words": "a that to 01 api be challenges dns domain for i not services the was would accessible acme already and around automating background but by caddy can certificates com decent delegating dr end example front given going has have hosted http id may need new no of on one planning problem publicly recently say setting so some somewhere sub suitable those tl tls up use used using werent work worked youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.thestateofme.com/2026/11/05/october-2026/",
+      "title": "October 2026",
+      "description": "Pupdate The month started out unusually warm and dry, so we got in some good long walks before the paths turn muddy. Miniature Dachshunds Max and Milo running along…",
+      "date": "2026-11-05",
+      "topics": [],
+      "_words": "the and of in got her month one parris rachel we a along as back been before brigstocke by club coats cold dachshunds dry early edinburgh end fans first fringe good had help husband is it long loved marcus mash max milo miniature muddy night on our out path paths pupdate report running seeing since so some started that their things to trips tuesday turn unusually use walks warm were wet weve with woodland",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

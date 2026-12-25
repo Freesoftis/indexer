@@ -1,0 +1,55 @@
+{
+  "url": "https://jarbus.net/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "I Predict Apple Will Open Their Platforms Within 5 Years",
+      "description": "I don’t usually make tech predictions on this blog, but let me cook for a sec: I predict Apple will open up iOS/iPadOS within the next 5 years to allow apps that: Do…",
+      "date": "2026-10-09",
+      "topics": [
+        "apps",
+        "apple"
+      ],
+      "_words": "not the to a do i android apple because but can of require that 5 99 ai allow an app approved apps be blog by chat compile cook develop developer developing dont edit essentially eu fee for ios ipados it its itself laptop let letters loading mac make me modify my need next on open other past predict predictions sec side spent ssh tech termux this two up usually via week will within year years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Software Engineering with a God",
+      "description": "USER: Help me make a fix for issue #2032 GOD: Happy to help! Issue #2032 reports an increasing number of natural disasters affecting the tropical regions. To address…",
+      "date": "2026-10-07",
+      "topics": [
+        "disasters",
+        "alerting"
+      ],
+      "_words": "to a issue 2032 and can early fix help i systems the this user warning address affecting alerts an approach at cause communities create develop disasters earthquake enhance faceted flood for forecasting god happy implement include includes increasing just make me mean multi natural no not number of provide regions reports risk that timely tropical underlying want warnings we weather workaround",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "My Remaining Use for Pen and Paper",
+      "description": "I care about practicality. I read books on an iPad and take notes on my laptop; in general, if I can avoid having another thing by replacing it with a digital copy,…",
+      "date": "2026-05-30",
+      "topics": [
+        "pens-and-pencils"
+      ],
+      "_words": "a i my and as but computers day digital for in it not of on paper pen practical to about an another anymore are arent avoid bet books by can care compared copy did digitally experience general having historical if ill ipad just laptop life many medium nicer notes only practicality read realize recently replacing role storage sure surface take the their thing thinking use uses with work",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "19": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://dev.profullstack.com/~anthony/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://dev.profullstack.com/~anthony/blog/291-post.html",
+      "title": "I Want to Be the Warren Buffett of Open Source",
+      "description": "I want to be the Warren Buffett of open source. Musk is how I…",
+      "date": "2026-12-17",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": "I want to be the Warren Buffett of open source. Musk is how I…",
+      "_words": "i buffett how is the to a and be build compounding head hold it moats musk never of office open pick selling source that thing tiny want warren what works",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://dev.profullstack.com/~anthony/blog/290-post.html",
+      "title": "I Want to Be the Elon Musk of Open Source",
+      "description": "I want to be the Elon Musk of open source and the world's…",
+      "date": "2026-12-17",
+      "topics": [
+        "open-source",
+        "goals"
+      ],
+      "description_html": "I want to be the Elon Musk of open source and the world's firs…",
+      "_words": "a and i the absurd an be being daydream elon first from goal how is it keep more musk of one open realistic solopreneur source than to trillionaire useful want why worlds",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://dev.profullstack.com/~anthony/blog/289-post.html",
+      "title": "pit.world/games: a page for every game, karma for every review",
+      "description": "pit.world/games is a directory of free browser games, and…",
+      "date": "2026-12-15",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "pit.world/games is a directory of free browser games, and…",
+      "_words": "it and games of a as browser directory every free game has in is its on own page pit players rate reviews signed threaded today upvote where world write",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

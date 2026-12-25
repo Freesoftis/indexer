@@ -1,0 +1,60 @@
+{
+  "url": "https://www.kelake.org/?format=rss",
+  "posts": [
+    {
+      "link": "https://www.kelake.org/blog/it-must-be-me",
+      "title": "It Must Be Me",
+      "description": "I've spent the past week migrating our email. It's a torturous affair, which explains why it took me a couple of years to get to it. I was guiding Sheryl through…",
+      "date": "2026-12-19",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>I've spent the past week migrating our email. It's a torturous affair, which explains why it took me a couple of years to get to it. I was guiding Sheryl through inst…</p>",
+      "_words": "it to a i the was email her how on our she account affair all and appear back because black brew but change coffee couple crooked doesnt explains get guiding hates impossible installing is its ive just know lungo mac machine magically me mentioned migrating noticed odd of past profile put said screen seems sheryl so spent through together took torturous tray tried week when which white why would years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.kelake.org/blog/o8395vqttmzuz3cbhhf1x4wojozgn7",
+      "title": "The Cabin in the Woods",
+      "description": "I may have mentioned this idea before. I'm sure I have. Whenever I visited home, which in those days meant spending time with my ailing mother, I would fantasize…",
+      "date": "2026-12-17",
+      "topics": [
+        "home-life"
+      ],
+      "description_html": "<p>I may have mentioned this idea before. I'm sure I have. Whenever I visited home, which in those days meant spending time with my ailing mother, I would fantasize abou…</p>",
+      "_words": "i in the and to a about have idea my ailing at back before buying cabin change chaos cities cottage could days distraction do escaping fantasize far from fundamentally goes had he his home im important least may meant mentioned mind mother of ontario or people played sit spending story sure teacher thats there this those time told trumpet uninterrupted visited way whatever whenever which with without woods work would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.kelake.org/blog/the-crad-kilodney-option",
+      "title": "The Crad Kilodney Option",
+      "description": "I spent an hour this morning considering paywalls. I believe in the open web and open standards, and I despise the controls Apple and other American tech companies…",
+      "date": "2026-12-15",
+      "topics": [
+        "firewalls"
+      ],
+      "description_html": "<p>I spent an hour this morning considering paywalls.</p><p>I believe in the open web and open standards, and I despise the controls Apple and other American tech companies hav…</p>",
+      "_words": "the i and far have of an in my one open other than a all american apple audience audiences available believe business but childrens companies considering controls deserve despise for freely gathered hour increase is ive joys larger limited making might morning paywalls place privilege profits put reaching shareholders skill smaller spent standards stories takes tech that their this to toll web writers",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

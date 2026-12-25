@@ -1,0 +1,53 @@
+{
+  "url": "http://approximateknowledge.net/feed.xml",
+  "posts": [
+    {
+      "link": "http://approximateknowledge.net/etym/2026/12/16/red.html",
+      "title": "red",
+      "description": "The primal color red is among the oldest words we can currently discern. It descends from reconstructed PIE h₁rowdʰós, meaning “red”. Its cousins range from Sanskrit…",
+      "date": "2026-12-16",
+      "topics": [
+        "colors"
+      ],
+      "_words": "from and color the this can red we words a among at by called came cousins currently descends discern each established for forward general h1rowdhos have in is it its lead lets long looking meaning name naturally of oldest other our over people pie primal range reconstructed rhudd rudhira rudyj russian sanskrit six tell they thousand through time to turn variety way welsh where wide will work years рудыи रधिर",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "http://approximateknowledge.net/misc/2026/11/27/federal-holidays.html",
+      "title": "A complete history of US federal holidays with citations in under five hundred words",
+      "description": "For nearly a hundred years after its founding, there were no US federal holidays. Each state observed its own holidays. This only started changing with the passage…",
+      "date": "2026-11-27",
+      "topics": [
+        "holidays"
+      ],
+      "_words": "day holidays on the to a bill federal for its observed state were years 1 16 168 1870 25 4 after an and attempt based be changing christmas commonly days dc december did down each employees established founding four hundred independence january july most nearly new no not of off officially only own paid passage pin specific started stat thanksgiving that there this those us which with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://approximateknowledge.net/etym/2026/11/24/wifi.html",
+      "title": "wifi",
+      "description": "The basic human need wifi isn’t an abbreviation for anything. A consortium of telecom companies that included 3Com, Lucent, and Nokia registered the commercial…",
+      "date": "2026-11-24",
+      "topics": [
+        "wifi"
+      ],
+      "_words": "fi the for in wi a alliance interbrand themselves weca with 1999 2003 3com abbreviation an and anything basic branding bulletin calling came commercial companies compatibility consortium developing ethernet firm had hi human included isnt its lucent name nascent need nokia of part registered renamed resemblance selected some tasked technology telecom that their to trademark up while who wifi wireless",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

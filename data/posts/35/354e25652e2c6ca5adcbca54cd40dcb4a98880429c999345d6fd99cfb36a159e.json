@@ -1,0 +1,44 @@
+{
+  "url": "https://seldo.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://seldo.com/posts/a-proposal-how-to-hire-junior-engineers-in-the-age-of-ai",
+      "title": "A proposal: how to hire junior engineers in the age of AI",
+      "description": "About six weeks ago I wrote We are all Product Engineers now , an exploration of what LLM-written code is doing to the job of…",
+      "date": null,
+      "_words": "the an talk to a i is new now of we weeks about after ago ai all and are at both by code development doing end engin engineer engineers ever exhortation exploration far few figure given have hire how into it ive job llm million most out post product quarter six software that turned views watched what which with written wrote york",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://seldo.com/posts/we-are-all-product-engineers-now",
+      "title": "We are all Product Engineers now",
+      "description": "Update: This is now available as an AI Engineer conference talk Just yesterday I published a very long post about the economics of…",
+      "date": null,
+      "_words": "that the a i of as had in long post this about ai an and argument available changed collapsed conference cost economics engineer equally equation first for grew has into is just led me meant mentioned now off on open part published software source talk tangent thirty time update variables very writing years yesterday",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://seldo.com/posts/nobody-pays-for-open-source-we-can-force-them-to",
+      "title": "Nobody pays for open source. We can force them to.",
+      "description": "The first time I thought it would be a good idea to write a blog post about the economics of open source was 2013, so this post has…",
+      "date": null,
+      "_words": "a the i works nothing of post that to was 2013 2022 4 about and basically be because been before blog closest consciousness depressing economics ended first for fucking good got has idea in into ios is it more my notes open rant sat so source stream then there this thought time today too when while with would write wrote years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

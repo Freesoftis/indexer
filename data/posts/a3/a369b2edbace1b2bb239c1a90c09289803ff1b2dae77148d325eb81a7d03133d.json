@@ -1,0 +1,56 @@
+{
+  "url": "https://pawel.orzech.me/rss/",
+  "posts": [
+    {
+      "link": "https://pawel.orzech.me/2026/12/14/untitled-4/",
+      "title": "(Untitled)",
+      "description": "I think I might be…",
+      "date": "2026-12-14",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>I think I might be cr…</p>",
+      "_words": "i and be crazy email enough might my own selfhost think to try",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://pawel.orzech.me/2026/12/10/10-12-2026/",
+      "title": "10/12/2026",
+      "description": "I don't want a todo app. I want a todo…",
+      "date": "2026-12-10",
+      "topics": [
+        "task-management"
+      ],
+      "description_html": "<p>I don't want a todo app. I want a todo tha…</p>",
+      "_words": "i want to a dont know todo what app been do does done has itself that",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://pawel.orzech.me/2026/12/01/01-12-2026/",
+      "title": "01/12/2026",
+      "description": "Google updated their Jetpack Compose so naturally I'm updating ALL of my apps to feature this new blur. I have some additional thoughts. I'm thinking about bringing…",
+      "date": "2026-12-01",
+      "topics": [
+        "ios",
+        "mobile-apps",
+        "apps"
+      ],
+      "description_html": "<p><a href=\"https://developer.android.com/blog/posts/jetpack-compose-november-2026-release?ref=pawel.orzech.me\">Google updated their Jetpack Compose</a> so naturally I'm updating ALL of <a href=\"https://play.google.com/store/apps/developer?id=Pawe%C5%82+Orzech&amp;ref=pawel.orzech.me\">my apps</a> to feature this new blur.</p><p>I have some additional thoughts. I'm thinking about bringing al…</p>",
+      "_words": "im apps i my of all android but ios is not on this to about additional and another anyway basing be because blur bringing changes compose data demand do enough feature feelings for google have if indie it jetpack just might more mostly much naturally new onto probably raw really saturated seems should so some still sure than the their them there theres thing thinking thoughts top updated updating with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

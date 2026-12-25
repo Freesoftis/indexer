@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.nikosbaxevanis.com/feed",
+  "posts": [
+    {
+      "link": "https://blog.nikosbaxevanis.com/2026/12/18/same-prompts-three-macs-480-trials-of-deepseek-v4-1-flash/",
+      "title": "480 Trials of DeepSeek V4.1 Flash",
+      "description": "Part 6 of Same Prompts, Three Macs . I gave DeepSeek V4.1 Flash 1017 this counting problem . Rearrange 1 through 9 so no number stays in place. Multiply each number…",
+      "date": "2026-12-18",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p><em>Part 6 of <a href=\"https://blog.nikosbaxevanis.com/2026/11/09/same-prompts-three-macs/\">Same Prompts, Three Macs</a>.</em></p> <p>I gave <a href=\"https://huggingface.co/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF\">DeepSeek V4.1 Flash 1017</a> this <a href=\"https://blog.nikosbaxevanis.com/2026/12/18/same-prompts-three-macs-480-trials-of-deepseek-v4-1-flash/#the-twelve-misses\">counting problem</a>. Rearrange 1 through 9 so no number stays in place. Multiply each number by…</p>",
+      "_words": "a i 1 16 687 minutes by flash number on six 1017 1214 17 312 4 6 8 9 after again and answer arrangements at coding counting deepseek division dr each five fresh gave give got half how in installed its k later local m macs many more multiply my new no of opened part place position problem prompts q2 rearrange remainder s same session so starting stays sum the third this three through tl took try v4 was with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.nikosbaxevanis.com/2026/11/09/same-prompts-three-macs/",
+      "title": "Same Prompts, Three Macs",
+      "description": "In the next couple of posts, I’m going to send the same prompts to the same models on three Macs and write down what the numbers say. Follow along and you’ll: see…",
+      "date": "2026-12-18",
+      "topics": [
+        "macbooks",
+        "mac",
+        "llms"
+      ],
+      "description_html": "<p>In the next couple of posts, I’m going to send the same prompts to the same models on three Macs and write down what the numbers say. Follow along and you’ll:</p> <ul> <li>see whe…</li></ul>",
+      "_words": "the a and same see to mac model models of on that what along answers benchmark clean closing control couple does down ended file follow gets going higher im in it laptop lid looked macs measured mode more next nothing numbers one or picks posts precision prompts reasonable restoring right say send showed smaller stacking studios test than this three two up where whether write youll",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.nikosbaxevanis.com/2026/12/04/the-vbr-of-model-files/",
+      "title": "The VBR of Model Files",
+      "description": "I run DeepSeek V4.1 Flash 1017 on an M5 Ultra Mac Studio with 256 GB of unified memory, served by llama.cpp , part of the Same Prompts, Three Macs setup. The file…",
+      "date": "2026-12-16",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p>I run <a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017\">DeepSeek V4.1 Flash 1017</a> on an <a href=\"https://www.apple.com/mac-studio/specs/\">M5 Ultra Mac Studio</a> with 256 GB of unified memory, served by <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>, part of the <a href=\"https://blog.nikosbaxevanis.com/2026/11/09/same-prompts-three-macs/\">Same Prompts, Three Macs</a> setup. The file that…</p>",
+      "_words": "the i of k q2 1 billion deepseek experts file fits flash ggml is it s that to v4 with 1017 16 256 748 a active an but by cpp down files fit from gave gb in keeps know llama m5 mac machine macs memory mixture model mxfp4 on only org orgs parameters part per projection prompts routed run same served setup stores studio three token tried two ultra unified up wanted what",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "20": 1
+      }
+    }
+  ]
+}

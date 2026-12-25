@@ -1,0 +1,47 @@
+{
+  "url": "https://www.eurogamer.net/?format=rss",
+  "posts": [
+    {
+      "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "description": "The ground-up remake of BioShock has passed…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <p>The ground-up remake of <a href=\"https://www.eurogamer.net/games/bioshock\">BioShock</a> has passed…</p>",
+      "_words": "the 1 a after at awards bioshock game ground has it less million more of passed read remake revealed than up was week wishlists",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "description": "Call of Duty: Modern…",
+      "date": "2026-12-19",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>Call of Duty: Modern Warfare…</p>",
+      "_words": "21st 4 call december duty free from is modern more now of play read to until warfare",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "description": "Halo is getting its first feature film and Warcraft…",
+      "date": "2026-12-19",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>Halo is getting its first feature film and Warcraft…</p>",
+      "_words": "and is a an as being between expanded feature film first getting halo into its more of part partnership read series skydance turned tv warcraft xbox",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

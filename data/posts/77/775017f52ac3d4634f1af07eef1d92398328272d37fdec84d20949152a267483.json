@@ -1,0 +1,60 @@
+{
+  "url": "https://www.foo.be/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.foo.be/2026/11/Offensive-Agency-in-MISP",
+      "title": "Monitoring agentic framework exposure with Offensive Agency and MISP",
+      "description": "In my previous post , I wrote about the infrastructure that makes agentic attacks possible. One practical question for defenders is which interfaces these frameworks…",
+      "date": "2026-11-22",
+      "topics": [
+        "security",
+        "ai-agents"
+      ],
+      "description_html": "<p>In <a href=\"https://www.foo.be/2026/11/From_SATAN_to_Agentic_Attacks.html\">my previous post</a>, I wrote about the infrastructure that makes agentic attacks possible. One practical question for defenders is which interfaces these frameworks e…</p>",
+      "_words": "and the for to data in internet its of tracker about agency agentic aggregate any apis appear assets attacks available consoles defenders expose exposed fafner frameworks i infrastructure interfaces is keyzee makes making methodolo my observations offensive one onyphe our own possible post practical previous publishes question records scan statistics thanks that these those underlying web whether which wrote",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.foo.be/2026/11/From_SATAN_to_Agentic_Attacks",
+      "title": "From SATAN to Agentic Attacks: We Keep Fearing the Tools, Not the Infrastructure",
+      "description": "Here we go again. The cybersecurity community has discovered another terrifying category of tools: agentic attack frameworks. ARTEX, Cairn, PentAGI, HexStrike, and…",
+      "date": "2026-11-21",
+      "topics": [
+        "security",
+        "ai-agents"
+      ],
+      "description_html": "<p>Here we go again. The cybersecurity community has discovered another terrifying category of tools: agentic attack frameworks. ARTEX, Cairn, PentAGI, HexStrike, and ot…</p>",
+      "_words": "are and the agentic attack of their to 1 activities again agents ai allow another artex as automate because but cairn category community concerns cybersecurity defensive detections discovered emerging exploitation feels frameworks go has headlines here hexstrike in initiatives intrusions lateral legitimate making movement multiplying others pentagi re reaction real reconnaissance reports such terrifying they tools track use we",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.foo.be/2026/08/Open-Source-Metrics",
+      "title": "How mature is this repository? My long quest for open-source software metrics",
+      "description": "How mature is this repository? My long quest for open-source software metrics For years, I have been looking for a reasonable answer to a deceptively simple…",
+      "date": "2026-08-14",
+      "topics": [
+        "github",
+        "commit-stats",
+        "open-source"
+      ],
+      "description_html": "<h1>How mature is this repository? My long quest for open-source software metrics</h1> <p>For years, I have been looking for a reasonable answer to a deceptively simple question:</p>…",
+      "_words": "for how the a i is and first have it looking mature open repository software source usually when an another answer at been can codeberg commit deceptively discover does encounter estimate forge github gitlab healthy last long man many metrics my obvious on or project quest question reasonable simple stars start things this time to usable was we whether years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

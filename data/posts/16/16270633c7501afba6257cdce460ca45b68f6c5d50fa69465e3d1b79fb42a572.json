@@ -1,0 +1,59 @@
+{
+  "url": "https://bryananthonio.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/",
+      "title": "What I Learned from Load Testing vLLM on Colab’s Free T4 GPU",
+      "description": "I recently benchmarked a vLLM server on Colab’s free T4 GPU to learn more about how LLM inference pipelines work. From this experience I learned one key principle:…",
+      "date": "2026-11-27",
+      "topics": [
+        "llms",
+        "gpu"
+      ],
+      "description_html": "<p>I recently benchmarked a vLLM server on Colab’s free T4 GPU to learn more about how LLM inference pipelines work.</p> <p>From this experience I learned one key principle: <strong>tu…</strong></p>",
+      "_words": "colab i inference server the notebook this a and in of running setup work about all an benchmarked between code colabs contents experience for free from future gpu how is key latency learn learned llm making more on one pipelines principle ran recently relevant requires results t4 takeaways throughput to tradeoff tuning used vllm workload",
+      "_counts": {
+        "0": 4,
+        "5": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bryananthonio.com/blog/testing-bm25-against-embeddings-on-49-questions-about-my-blog/",
+      "title": "Testing BM25 Against Embeddings on 49 Questions About My Blog",
+      "description": "I tested 7 retrieval methods on 49 questions about my blog to see which ones ranked relevant posts the highest. Surprisingly, the choice of the algorithm didn’t…",
+      "date": "2026-11-25",
+      "topics": [
+        "search"
+      ],
+      "description_html": " <p>I tested 7 retrieval methods on 49 questions about my blog to see which ones ranked relevant posts the highest. Surprisingly, the choice of the algorithm didn’t matte…</p>",
+      "_words": "the i as questions a had most of on post retrieval retriever right 3 49 7 about algorithm algorithms almost answer blog choice component contents didnt each evals every expected for found github highest how in interesting is its matter methods much my newer ones only posts ranked rankings relevant repo see set struggled surprisingly temporal tested that to top up what where which with",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://bryananthonio.com/blog/straight-line-predicts-how-fast-my-laptop-generates-llm-tokens/",
+      "title": "A Straight Line Predicts How Fast My Laptop Generates LLM Tokens",
+      "description": "My previous post ended on a cliffhanger. For the model Qwen2.5-0.5B, I found that the time per output token (TPOT) was roughly 9 ms for different prompt sizes. But I…",
+      "date": "2026-11-13",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p><a href=\"https://bryananthonio.com/blog/one-reason-input-tokens-are-cheaper-than-output-tokens/\">My previous post</a> ended on a cliffhanger. For the model Qwen2.5-0.5B, I found that the time per output token (TPOT) was roughly 9 ms for different prompt sizes. But I…</p>",
+      "_words": "the for i model llm memory my of on sizes that tpot 0 5 5b 9 a an at bandw bandwidth bottleneck but cliffhanger contents decode didnt different ended explanation explore found from gpu have in inference is ive language laptop large learned measured models ms output per phase post previous primary prompt qwen2 ram rate reads roughly since six this time to token varying was weights which why",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

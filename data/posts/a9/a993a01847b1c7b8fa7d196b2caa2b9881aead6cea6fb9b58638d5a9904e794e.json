@@ -1,0 +1,61 @@
+{
+  "url": "https://asundayofliberty.com/feed",
+  "posts": [
+    {
+      "link": "https://asundayofliberty.com/2026/12/18/lego-ergo-sum/",
+      "title": "Lego, Ergo Sum",
+      "description": "Sophie Haigney : The relationship between reader and writer has been infected with paranoia. The result is what feels like a kindergarten-level literary culture, one…",
+      "date": "2026-12-18",
+      "topics": [
+        "readers",
+        "authors"
+      ],
+      "description_html": "<p><a href=\"https://archive.ph/w7pyv\">Sophie Haigney</a>:</p> <blockquote><p>The relationship between reader and writer has been infected with paranoia. The result is what feels like a kindergarten-level literary culture, one i…</p></blockquote>",
+      "_words": "the of and is a in subset to with abide another appointed are basic been begging between by cheaters checkers constantly cops culture dignified extremely feels for game haigney has hypervigilance infected insists it kindergarten level like literary live lookout meanwhile motives none on one others paranoia people reader relationship result rules scolding self sophie that these this ulterior very wants what which who world writer",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://asundayofliberty.com/2026/12/17/what-a-fool-believes-he-reads/",
+      "title": "What a Fool Believes He Reads",
+      "description": "Sophie Haigney : But much of the distaste for AI-detection software seems to be a misdirection of a deeper discomfort with this degraded cultural environment.…",
+      "date": "2026-12-17",
+      "topics": [
+        "reading",
+        "readers"
+      ],
+      "description_html": "<p><a href=\"https://archive.ph/w7pyv\">Sophie Haigney</a>:</p> <blockquote><p>But much of the distaste for AI-detection software seems to be a misdirection of a deeper discomfort with this degraded cultural environment. Readers…</p></blockquote>",
+      "_words": "hate i a to but is of or reading that happening need the they what with ai anger be boredom cultural deeper degraded detection discomfort distaste double environment even find for haigney have it joy like might misdirection much myself not pangram people pleasure primary readers response seems software sometimes sophie sort suspicion technology text this visio",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "10": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://asundayofliberty.com/2026/12/16/not-here-but-anywhere/",
+      "title": "Not Here But Anywhere",
+      "description": "Cal Newport : What gives me hope is that these developments might lead to something better. A rebel internet, of sorts, built around niche communities too small to…",
+      "date": "2026-12-16",
+      "topics": [
+        "online-communities",
+        "social-media",
+        "internet"
+      ],
+      "description_html": "<p><a href=\"https://calnewport.com/the-internet-is-dying-maybe-thats-okay/\">Cal Newport</a>:</p> <blockquote><p>What gives me hope is that these developments might lead to something better. A <em>rebel internet,</em> of sorts, built around niche communities too small to be…</p></blockquote>",
+      "_words": "a to attention internet models of that accessible an and around as based be better between boredom bot built cal communities content developments for gives great hope humans i in instead is its joke language lead life like limits marked me might monetizing newport niche off on only or pain pendulum platforms publishing rebel rich said schopenhauer sites small something sorts subscription swings these though too training verified what worth",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

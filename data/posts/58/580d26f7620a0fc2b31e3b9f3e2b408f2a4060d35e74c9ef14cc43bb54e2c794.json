@@ -1,0 +1,56 @@
+{
+  "url": "https://kghosh.me/feed",
+  "posts": [
+    {
+      "link": "http://kghosh.me/blog/2026-q3",
+      "title": "2026 Q3",
+      "description": "Summer: Milestones, Moving Boxes, and a Very Long Hardware Queue Summer is supposed to be quiet. This one had a beach, a guinguette and an eclipse, but also the most…",
+      "date": "2026-09-30",
+      "topics": [],
+      "description_html": "<h3>Summer: Milestones, Moving Boxes, and a Very Long Hardware Queue</h3> <p>Summer is supposed to be quiet. This one had a beach, a guinguette and an eclipse, but also the most…</p>",
+      "_words": "a and hardware of the had in most moving summer this to was also an at be beach boxes but cardboard chasing done eclipse ever flight friends from group guinguette have home into is it itself ive job long lot making milestones my new offer on once one quarter queue quiet race relay reviewing side skill small specifying started supposed testing things turned very with work works",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://kghosh.me/blog/2026-q2",
+      "title": "2026 Q2",
+      "description": "Spring: Shipping Papers, Boards, Agents, and House Hunting This one was dense. Looking back at the list, it’s the quarter where a lot of long-running threads finally…",
+      "date": "2026-06-30",
+      "topics": [],
+      "description_html": "<h3>Spring: Shipping Papers, Boards, Agents, and House Hunting</h3> <p>This one was dense. Looking back at the list, it’s the quarter where a lot of long-running threads finally…</p>",
+      "_words": "the a and hunting of an house new on quarter second where agents ai amount at back boards dense different exist finally flavour for front gave half home into it its joined laptop list long looking lot me mix my offer one outside papers paperwork place running shipping spring started surprising taught that things this threads turned very visit visits vocabulary was we whole",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://kghosh.me/blog/2026-q1",
+      "title": "2026 Q1",
+      "description": "Winter Quarter: Benches, Boards and a Lot of Information Requirements The year started gently: a stack of half-read books finished over the break, a couple of…",
+      "date": "2026-03-31",
+      "topics": [],
+      "description_html": "<h3>Winter Quarter: Benches, Boards and a Lot of Information Requirements</h3> <p>The year started gently: a stack of half-read books finished over the break, a couple of project…</p>",
+      "_words": "a the of and it quarter started be because bench benches bit blue boards books break busy but calm couple cyanotypes documentation feeling finished four futures gently good half hardware information is january kind legos lot making now on one over pace pages piezos project proper read requirements set side stack test that thing things this to vague was wasnt winter with would written year yes",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "7": 1
+      }
+    }
+  ]
+}

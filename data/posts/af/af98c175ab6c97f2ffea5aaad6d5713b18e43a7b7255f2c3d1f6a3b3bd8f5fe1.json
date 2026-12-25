@@ -1,0 +1,58 @@
+{
+  "url": "http://www.marcusoft.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.marcusoft.net/2026/12/enjoying-ai-factories.html",
+      "title": "Working with an agentic software factory and enjoying it",
+      "description": "Software factories took away my joy. I’m just pressing enter all days. No one cares what is being built and if it is good or bad. I wish that was a made up quote -…",
+      "date": "2026-12-03",
+      "topics": [
+        "software-factories",
+        "product-management"
+      ],
+      "description_html": "<blockquote> <p>Software factories took away my joy. I’m just pressing enter all days. No one cares what is being built and if it is good or bad.</p> </blockquote> <p>I wish that was a made up quote - bu…</p>",
+      "_words": "is a i it and but can development factories good have joy manufacturing not of software the we 407 adapted all away bad being better built cares days developer dont enter find friend from if im its just let made make mine my news no on one or out pressing product pull quote sadly senior something spec still stories that them to took toward up us user wall was what wish",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.marcusoft.net/2026/11/what-if-the-team-was-two-people.html",
+      "title": "What if the team consisted of two people?",
+      "description": "The focus in product development now is a lot on output and making the individual product engineer more efficient. But in most interesting products I’ve been…",
+      "date": "2026-11-13",
+      "topics": [
+        "teams"
+      ],
+      "description_html": "<p>The focus in product development now is a lot on output and making the individual product engineer more efficient. But in most interesting products I’ve been involved…</p>",
+      "_words": "in the a and been building is more now of our people product 10 4 advent at breaks but can challenge coordinate development doesnt done down efficient engineer feature fingertips focus has hash hours how individual interesting involved ive kinda lot make making manage many most new o on out output power practices products rather really sense teams than that this together until usually we weeks when with you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.marcusoft.net/2026/11/my-screensavers-others.html",
+      "title": "My screensavers: Others",
+      "description": "A few years back I wrote about some of the sayings that I like so much that I have them as daily reminders, in the form of screen savers. Yesterday I was reminded by…",
+      "date": "2026-11-09",
+      "topics": [
+        "kindness"
+      ],
+      "description_html": "<p>A few years back I wrote about some of the sayings that I like so much that I have them as daily reminders, in the form of screen savers.</p> <p>Yesterday I was reminded by…</p>",
+      "_words": "the i and of a do good much others that about advice another as back bad be better blog business by career complex daily few form great have heres id in intended is it its jesus just kindness leadership like list now o on one out post pun reminded reminders savers sayings screen simple small so some something them thought to turn turns up useful very was what word would write wrote years yesterday",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

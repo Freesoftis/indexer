@@ -1,0 +1,58 @@
+{
+  "url": "https://lqdev.me/posts/feed.xml",
+  "posts": [
+    {
+      "link": "https://lqdev.me/posts/creating-music-videos-gpt-astra-63-2026-12-15",
+      "title": "Creating Music Videos with GPT 6.3 Astra",
+      "description": "Since the first time I heard the song Heroes by Flying Lotus, the opening track of his Flamagra album , it evoked many images in my mind. The opening feels like the…",
+      "date": "2026-12-15",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>Since the first time I heard the song Heroes by Flying Lotus, the opening track of his <a href=\"https://flyinglotus.bandcamp.com/album/flamagra\">Flamagra album</a>, it evoked many images in my mind. The opening feels like the vo…</p>",
+      "_words": "the i and a feels flying like of opening 3d about ai album an animation artist been before being better by cannon chaos cosmos creation day dont end evoked first flamagra for getting have heard heroes his however images in it ive knew known lotus many middle mind models my nothing or out part peacefully production settles shot since song still that this through time to towards track video void wasnt while",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://lqdev.me/posts/github-issue-publishing-workflow",
+      "title": "GitHub CMS Issue Publishing Workflow Overview and Reflections",
+      "description": "Most of my website is static. The content is Markdown, and I wrote a static site generator in F# to turn those files into the pages you see here. There are a few…",
+      "date": "2026-10-30",
+      "topics": [
+        "github-actions"
+      ],
+      "description_html": "<p>Most of my website is static. The content is Markdown, and I wrote a static site generator in F# to turn those files into the pages you see here. There are a few dyna…</p>",
+      "_words": "is the a i in my and but files form long markdown site static to activitypub also are around articles at azure code commit computer content dynamic f# few for functions generator git github here including into itself just more most notes of on p pages pieces posts protocol publish related repository see setup still than that them then there those turn vs website well works write writing wrote you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://lqdev.me/posts/mycelium-fediforum-ai-agents-open-social-infrastructure-04-2026",
+      "title": "Mycelium at FediForum: AI Agents Need Open Social Infrastructure",
+      "description": "Earlier today I had the opportunity to attend FediForum and talk about Mycelium during one of the sessions. This was the first time I had talked about it publicly,…",
+      "date": "2026-04-29",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Earlier today I had the opportunity to attend <a href=\"https://fediforum.org/2026-04/\">FediForum</a> and talk about Mycelium during one of the sessions. This was the first time I had talked about it publicly, wh…</p>",
+      "_words": "the i about to earlier had it made of relevant this time timing a agents and anthropics attend because been claude could deal during exciting experiment fediforum felt first framing have in lot more morning mycelium not one open opportunity pe people post project publicly read represented see sense sessions social spend talk talked technologies that thinking today wanted was whether which who why",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

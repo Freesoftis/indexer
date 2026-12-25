@@ -1,0 +1,63 @@
+{
+  "url": "https://deinde.dev/feed/",
+  "posts": [
+    {
+      "link": "https://deinde.dev/blog/a-new-u-boot-phase-in-48-lines-mon-a-secure-monitor/",
+      "title": "A new U-Boot phase in 48 lines: MON, a secure monitor",
+      "description": "U-Boot builds several programs from one source tree. TPL, VPL and SPL each do a little set-up and load the next one, and U-Boot proper comes last, with the command…",
+      "date": "2026-12-18",
+      "topics": [
+        "bootloaders",
+        "secure-boot"
+      ],
+      "description_html": " <p>U-Boot builds several programs from one source tree. TPL, VPL and SPL each do a little set-up and load the next one, and U-Boot proper comes last, with the command li…</p>",
+      "_words": "the and boot of one u a build each its last list own with adding boots builds c comes command conc configuration deinde directory do every few finding for from headers history in into is kconfig knew line little load logic meant most next over phase phases place programs proper python series set several so source spl system these tools tpl tree up vpl was which written",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://deinde.dev/blog/a-loop-that-documents-and-tests-u-boots-commands/",
+      "title": "A loop that documents and tests U-Boot’s commands",
+      "description": "U-Boot has a few hundred shell commands. Many grew up over two decades without a documentation page, without a test, or both, and most parse their arguments by hand.…",
+      "date": "2026-12-15",
+      "topics": [
+        "command-line",
+        "ai-agents"
+      ],
+      "description_html": " <p>U-Boot has a few hundred shell commands. Many grew up over two decades without a documentation page, without a test, or both, and most parse their arguments by hand.…</p>",
+      "_words": "a the command that and are page test without write agent ai an arguments as boot both bounded by code commands decades documentation each elses everyone few for getopt good grew hand has hundred hundreds in is its job jobs loop makes many most move of on options or over parse parsed pos read running runs same sandbox shell signature small so their them then there these this to two u up way well work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://deinde.dev/blog/making-binman-faster/",
+      "title": "Making binman faster",
+      "description": "Binman runs near the end of almost every U-Boot build, so it needs to be quick: when buildman builds a series across many boards, a slow binman adds up quickly. A…",
+      "date": "2026-12-11",
+      "topics": [
+        "testing",
+        "build-times",
+        "performance"
+      ],
+      "description_html": " <p>Binman runs near the end of almost every U-Boot build, so it needs to be quick: when buildman builds a series across many boards, a slow binman adds up quickly. A rec…</p>",
+      "_words": "the a binman slow builds is it of series boards in quick so test tests up 1 18 770 about across adds almost and at be because binmans boot build buildman cpu do end every finding for instead itself many measures near needs no not on own parts practice quickly real recent runs seconds show single slower some speeds substantially suite to u when where",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "16": 1
+      }
+    }
+  ]
+}

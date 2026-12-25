@@ -1,0 +1,56 @@
+{
+  "url": "https://lex00.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://lex00.github.io/posts/infra-control-planes-need-no-infra/",
+      "title": "Infra control planes need no infra",
+      "description": "Control planes reveal your infra landscape. Sadly, they tend to bring their own infra along instead of leaning on the things your org already…",
+      "date": "2026-12-10",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Control planes reveal your infra landscape. Sadly, they tend to bring their own infra along instead of leaning on the things your org already…</p>",
+      "_words": "a it the your already and control infra who along apply approved as bring changed combo copy database do engineers for git golden hammer has history hosts how in instead keeps landscape leaning ledgers literal many need of on org own path plane planes reach records reflexively reveal sadly second service some tend their they things to what whoever with you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://lex00.github.io/posts/port-your-favorite-2d-rom-to-the-browser/",
+      "title": "Port your favorite 2D ROM to the browser",
+      "description": "Game Printer turns a 2D ROM you own into a browser game that matches the…",
+      "date": "2026-11-27",
+      "topics": [
+        "gaming",
+        "game-development"
+      ],
+      "description_html": "<p><a href=\"https://lex00.github.io/games/\">Game Printer</a> turns a 2D ROM you own into a browser game that matches the origina…</p>",
+      "_words": "a frame game into original the you 115 2d browser can clips donkey drawn edit every for in its kong matches matching new of on over own plain printer recorded rom rules text that turns with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://lex00.github.io/posts/the-properties-of-iac-that-nobody-escapes/",
+      "title": "The properties of IaC that nobody escapes",
+      "description": "Using “IaC” to mean “Terraform” defines the whole practice by a single implementation. It also conveniently lets a vendor sell convergence as a new category.…",
+      "date": "2026-11-24",
+      "topics": [
+        "terraform"
+      ],
+      "description_html": "<p>Using “IaC” to mean “Terraform” defines the whole practice by a single implementation. It also conveniently lets a vendor sell convergence as a new category.</p> <p>Co…</p>",
+      "_words": "the it a and as convergence drift iac something terraform to also apart are before by came category chef code community config configuration conveniently converges converging declaration declared declares defines describe implementation infrastructure lets lives long machines management mean new of on out practice puppet sell single state term two using vendor was wherever whole",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

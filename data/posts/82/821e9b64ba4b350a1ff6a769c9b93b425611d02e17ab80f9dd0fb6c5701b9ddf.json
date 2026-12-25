@@ -1,0 +1,59 @@
+{
+  "url": "https://matthew-johnston.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://matthew-johnston.com/parkrun-pacers-run-a-little-fast/",
+      "title": "Parkrun pacers prefer to run a little fast",
+      "description": "I paced at parkrun for the first time on Saturday and came in four seconds early. To find out whether that was any good, I collected two years of results for every…",
+      "date": "2026-12-12",
+      "topics": [
+        "running"
+      ],
+      "description_html": "<p><em>I paced at parkrun for the first time on Saturday and came in four seconds early. To find out whether that was any good, I collected two years of results for every UK…</em></p>",
+      "_words": "and seconds early i of the two at for in on out paced parkrun runs years 00 10 19 2 31 311 32 5 56 6 66 80 across any average bang between came coldhams collected common december dr every find finished first four good is just median much pacers pacing pretty ran rather results run saturday target that thats their thirds time tl to uk under was were whether within would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://matthew-johnston.com/how-parkrun-pacers-is-built/",
+      "title": "Code golf for parkrun pacers: 21 million results, one round trip a page",
+      "description": "My first round of code golf to maximise speed, minimise page size and optimise database storage. TL;DR parkrun pacers is one Flask app and Postgres, on the same…",
+      "date": "2026-12-11",
+      "topics": [
+        "postgresql",
+        "data-processing"
+      ],
+      "description_html": "<p><em>My first round of code golf to maximise speed, minimise page size and optimise database storage.</em></p> <p><strong>TL;DR</strong></p> <ul> <li><a href=\"https://parkrun-pacers.matthew-johnston.com/?utm_source=blog\">parkrun pacers</a> is one Flask app and Postgres, on the same £20-a…</li></ul>",
+      "_words": "of and on the a by claude in is my one page size 20 21 5 60 900 all app arrays as code commits database day dr each earnest event every first fit flask for gave golf i into it maximise mb me million minimise morning nearly not optimise ordinary other pacers packing parkrun postgres projects public quarter reason results round row rows same side speed started storage sunday thats though tl to tuesday vm was written year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://matthew-johnston.com/launching-parkrun-pacers/",
+      "title": "Launching parkrun pacers: Facebook, Reddit and WhatsApp",
+      "description": "Lessons from launching my first personal microsite: I shared parkrun pacers on Reddit and Facebook on Tuesday, about a thousand people came, and Reddit banned me for…",
+      "date": "2026-12-10",
+      "topics": [
+        "page-views",
+        "social-media",
+        "facebook"
+      ],
+      "description_html": "<p><em>Lessons from launching my first personal microsite: I shared <a href=\"https://parkrun-pacers.matthew-johnston.com/?utm_source=blog\">parkrun pacers</a> on Reddit and Facebook on Tuesday, about a thousand people came, and Reddit banned me for…</em></p>",
+      "_words": "and about on reddit 1 a facebook i my of parkrun shared site the tuesday visitors 000 050 15 158 365 4 500 8 all arrived at banned by came click december dr first for from had half hours it launching lessons linking me microsite morning no pacers page people personal post posts r rate referrer same sent those thousand three through thursday times tl to two viewed views wa was with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

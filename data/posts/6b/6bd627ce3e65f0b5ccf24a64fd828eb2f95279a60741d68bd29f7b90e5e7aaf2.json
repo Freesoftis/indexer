@@ -1,0 +1,54 @@
+{
+  "url": "https://www.math.columbia.edu/~dejong/wordpress/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://www.math.columbia.edu/~dejong/wordpress/?p=5033",
+      "title": "No AI for now",
+      "description": "Please for now do not have your AI leave comments or leave comments containing material written by AI or have your AI do pull requests or submit pull requests…",
+      "date": "2026-10-21",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p>Please for now do not have your AI leave comments or leave comments containing material written by AI or have your AI do pull requests or submit pull requests contain…</p>",
+      "_words": "ai or the by comments have you a and are containing do for leave material project pull requests stacks that written your about at box continue fix fixing found future hand i if improvement intend into least near not noticed now of please reading similarly small something submit things to typed updating very welcome while yourself",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "22": 1
+      }
+    },
+    {
+      "link": "https://www.math.columbia.edu/~dejong/wordpress/?p=5022",
+      "title": "Stacks project website slow",
+      "description": "We’re having problems with bots hammering the site. For example since this morning we’ve got 65 thousand requests for bibliography items (and it isn’t noon yet). As…",
+      "date": "2026-05-22",
+      "topics": [
+        "bots",
+        "backend-performance",
+        "web-scraping"
+      ],
+      "description_html": "<p>We’re having problems with bots hammering the site. For example since this morning we’ve got 65 thousand requests for bibliography items (and it isn’t noon yet). As w…</p>",
+      "_words": "bibliography bots a are as for new problem requests the this 65 700 90 all and any botnet crawler due each entire entries example frustrating going got hammering have having heavy idiotic is isnt it items its kind means more morning noon not of only problems requesting since site smart some than that thats there these thousand to traffic understand we web were weve while wild with would yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.math.columbia.edu/~dejong/wordpress/?p=5018",
+      "title": "Update",
+      "description": "OK, I went through all of the…",
+      "date": "2026-01-30",
+      "topics": [],
+      "description_html": "OK, I went through all of the com…",
+      "_words": "of the a all and brand comments enjoy have i new ok project stacks through version we went",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

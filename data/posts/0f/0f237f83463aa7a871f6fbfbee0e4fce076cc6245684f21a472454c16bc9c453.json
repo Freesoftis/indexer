@@ -1,0 +1,58 @@
+{
+  "url": "https://yasendinkov.com/index.xml",
+  "posts": [
+    {
+      "link": "https://nibble.blog/posts/godotcon-2026-clone-wars-reupload-scams/",
+      "title": "Godot Games: Defending Against Reupload Scams",
+      "description": "At GodotCon Amsterdam 2026 , I gave a talk called The Clone Wars: Defending Godot Games From Reupload Scams . It was about something nobody wants to put on their…",
+      "date": "2026-06-04",
+      "topics": [
+        "scams",
+        "gaming",
+        "godot"
+      ],
+      "description_html": "<p>At <strong>GodotCon Amsterdam 2026</strong>, I gave a talk called <strong>The Clone Wars: Defending Godot Games From Reupload Scams</strong>. It was about something nobody wants to put on their game-d…</p>",
+      "_words": "a game and are games godot hands into it its of people peoples to 2026 about accessible also amsterdam at called clone curious defending dev easy exporting from gave get godotcon guts i in interested is lot makes modders nobody on open or other others pretending put puts repack researchers reupload roadmap scams some something stealing talk the their theirs those unfortunately wants wars was wonderfully your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://nibble.blog/posts/tilesets_4/",
+      "title": "Tilesets and Makefiles Part 4: Less is more",
+      "description": "Previously we added some shading to our height maps. But in order to give our sets more character, we want to able to adjust the feel of the template more easily.…",
+      "date": "2025-12-18",
+      "topics": [
+        "customization"
+      ],
+      "description_html": "<p>Previously we added some shading to our height maps. But in order to give our sets more character, we want to able to adjust the feel of the template more easily. Tha…</p>",
+      "_words": "to for our we of the a and more nice set so template able added adjust all are big bone but ca character different distilling duplication easily edit feel fewer from funky gbstudio give godot have height however im in kinds levels like making maps means now on order platforms previously requriements revision sets shading some terrain that these tiles ton up variation variations want was with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://nibble.blog/projects/glass-bead/",
+      "title": "Glass Bead",
+      "description": "A daily word-association game. You get eight words in a circle and have to connect them in the right order. Wrong guesses and hints…",
+      "date": "2001-01-01",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>A daily word-association game. You get eight words in a circle and have to connect them in the right order. Wrong guesses and hints…</p>",
+      "_words": "in and the to with a azure javascript net storage table you 8 add also asp association backend bead bluesky built can circle compare connect core daily eight frontend game games get glass guesses handles have hints is leaderboards order plain play right score scores sign them time word words wrong your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

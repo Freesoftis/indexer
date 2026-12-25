@@ -1,0 +1,59 @@
+{
+  "url": "https://avishek.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://avishek.net/2026/12/15/yet-another-monad-tutorial-part-1.html",
+      "title": "Yet another Monad tutorial: Part One",
+      "description": "In this post, we will introduce the core ideas surrounding monads, building up from functors and applicatives. We will set up a useful (if imprecise) mental model to…",
+      "date": "2026-12-14",
+      "topics": [
+        "monads",
+        "type-systems",
+        "haskell"
+      ],
+      "description_html": "<p><em>In this post, we will introduce the core ideas surrounding monads, building up from functors and applicatives. We will set up a useful (if imprecise) mental model to…</em></p>",
+      "_words": "in the up we will and applicatives boxes ideas of to a about aspects attempt build building canonical constructions core deferring details elementary enforcement following from functo functors getting haskell if imprecise instead introduce intuition lisp lost mental model monads normally on operations post say set static surrounding syntax that them these think this through type useful while with without work youd",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://avishek.net/2026/11/25/continuations-racket.html",
+      "title": "Continuation Passing Style in Lisp, Computation Order, and Difference Lists",
+      "description": "In this post, we build up Continuation Passing Style (CPS) from scratch in Racket, starting from basic addition and working up to recursion over nested lists. Along…",
+      "date": "2026-11-24",
+      "topics": [
+        "formal-logic",
+        "programming-languages"
+      ],
+      "description_html": "<p><em>In this post, we build up Continuation Passing Style (CPS) from scratch in Racket, starting from basic addition and working up to recursion over nested lists. Along t…</em></p>",
+      "_words": "in a and from how up we boxes is this to way addition along at basic build built by can chain code compilers contents continuation continuations control cps early engineering exits finish flow help i introduce language lists looking mental model nested of over passing plan post programming racket recursion represent scratch starting style technique the then unwound useful visualise which within working writing you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://avishek.net/2026/11/15/lambda-calculus-y-combinator.html",
+      "title": "Y Combinators for Fun and (No) Profit",
+      "description": "In this post, we discuss the Y Combinator (no, not the company!) and attempt to gently introduce you to the derivation of the construct through small bite-sized…",
+      "date": "2026-11-14",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p><em>In this post, we discuss the Y Combinator (no, not the company!) and attempt to gently introduce you to the derivation of the construct through small bite-sized refac…</em></p>",
+      "_words": "the to combinator in simple y a and infinite is loop not you an attempt be bite can company construct contents derivation discuss done effort enough example first function functional gently if into introduce it lambda languages making most no of on or path ported post racket recursive refactoring replace run scheme sized small steps this through we why with without λ",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

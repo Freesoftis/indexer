@@ -1,0 +1,51 @@
+{
+  "url": "https://rfcorner.in/index.xml",
+  "posts": [
+    {
+      "link": "https://rfcorner.in/posts/tarang-trx/",
+      "title": "TARANG TRX: A First Look",
+      "description": "Meet TARANG TRX , a 5W+ CW and digital transceiver I've been iterating on. Here's a first look at the board. More on the design…",
+      "date": "2026-12-17",
+      "topics": [
+        "radio"
+      ],
+      "description_html": "<p>Meet <strong>TARANG TRX</strong>, a 5W+ CW and digital transceiver I've been iterating on. Here's a first look at the board. More on the design i…</p>",
+      "_words": "a the and cw in on tarang to trx 19 2026 5w+ 65x65mm affected at been blow board dec design digital do face features first future has have heres hyper isolate it iterating ive look meet modern more post results rugged seems simple simulation some still tcxo thermal thermally tiny transceiver up update we wont work your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://rfcorner.in/posts/local-ai-coding-tool-mac/",
+      "title": "Local AI Coding on >= Mac M4",
+      "description": "Run a local AI coding assistant on an Apple Silicon Mac with oMLX and OpenCode. Local models keep your code private and give you control over the models you use.…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p><em>Run a local AI coding assistant on an Apple Silicon Mac with oMLX and OpenCode.</em></p> <p>Local models keep your code private and give you control over the models you use. You'…</p>",
+      "_words": "and with local an code coding models need on you 15 35b 404 48 4bit 70 a a3b abliterated ai amazing apple assistant body but close completely control error for gb get give homebrew i it keep later m m4 mac macbook macos mlx model morning my no omlx opencode or over pi private pro qwen4 ram randomly run sec shiftedx silicon something status stopped the this to tokens too usable use very was we working youll your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://rfcorner.in/posts/the-trouble-with-web-hosting-on-a-mac-mini/",
+      "title": "The trouble with web hosting on a Mac mini",
+      "description": "My M4 Mac mini kept writing to…",
+      "date": "2026-12-08",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "My M4 Mac mini kept writing to it…",
+      "_words": "mini my to an at hosting i idle intel its kept m4 mac moved n150 pc so ssd web writing",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

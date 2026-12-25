@@ -1,0 +1,44 @@
+{
+  "url": "https://foswret.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://foswret.com/posts/chair/",
+      "title": "Wooden Chair Construction",
+      "description": "I have two identical folding chairs that I really like. I do not remember where they came from, but they are nice pieces of…",
+      "date": null,
+      "_words": "i in they and are chairs into is nice of that all another appealing aspect beautifully but buy came cannot completely design do feel folding folds from furniture have havent identical it like local not oak one other pieces plane really remember seen simply since sit some something store this to two up walk where which worn you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://foswret.com/posts/calendar-generator/",
+      "title": "Printable Calendar Generator",
+      "description": "A project that has caught my attention recently has been a printable calendar generator . Calendars that you can typically pick up…",
+      "date": null,
+      "_words": "a can but calendar calendars has if that the what you your also are attention be been caught create different digital do does economical fit generator i in it layout li maintain more my needs nice not nurturing obviously of one out physicality pick printable printing project recently store these to typically up want which",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://foswret.com/posts/kafka/",
+      "title": "Kafka on the Shore",
+      "description": "I had once mentioned in passing to some others that I had planned to write a short story. I described my vision in brief detail, and…",
+      "date": null,
+      "_words": "i had of read the to in me murakami my one that a actually and anything before brief but by copy day described detail esqe for friend friends hadnt have heard him his it kafka lent mentioned name on once others out passing planned pointed same shore short since some sounded story th thanks then very vision write",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

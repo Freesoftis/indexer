@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.thepixelary.com/rss",
+  "posts": [
+    {
+      "link": "https://blog.thepixelary.com/post/835211620290609152",
+      "title": "How to properly measure LLM speed (Finale)",
+      "description": "I started this series with the goal of debunking why claims you see on social media like “1200tk/s on a single GPU” can be true but grossly misleading at the same…",
+      "date": "2026-12-06",
+      "topics": [],
+      "description_html": "<p>I started this <a href=\"https://blog.thepixelary.com/tagged/llm\">series</a> with the goal of debunking why claims you see on social media like “1200tk/s on a single GPU” can be true but grossly misleading at the same tim…</p>",
+      "_words": "on to the with 1200tk 3 a at how model of performance qwen s various we 27b 35b 6 8 are be benchmark build but can claims debunking decoding dense dgx easy game goal going gpu grossly i is it like llm looked measure media metric misleading moe options our own previously properly prove run same see series single social spark specul speculative speed started this those time today true well why you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.thepixelary.com/post/835193941124153344",
+      "title": "How to properly measure LLM speed (Part 3)",
+      "description": "In the previous 2 sections, we looked at the performance of Qwen 3.8 27B dense model as well as the Qwen 3.6 35B MoE model , and learned that we can get 5-15x…",
+      "date": "2026-12-05",
+      "topics": [
+        "llms",
+        "llm-inference"
+      ],
+      "description_html": "<p>In the previous 2 sections, we looked at the <a href=\"https://blog.thepixelary.com/post/835133506110750720/how-to-properly-measure-llm-speed\">performance of Qwen 3.8 27B dense model</a> as well as the <a href=\"https://blog.thepixelary.com/post/835143254148284416/how-to-properly-measure-llm-speed-part-2\">Qwen 3.6 35B MoE model</a>, and learned that we can get 5-15x throughp…</p>",
+      "_words": "the we and as 2 3 code learned model of or qwen speculative that to 15x 27b 35b 4x 5 6 8 a accuracy also are at being by can changes concurrently decoding dense depends dflash due eaiser from generating get in increase looked lot moe mtp multiple nature on performance predict previous prose requests running sections speedup structured such techniques their throughput token using well whether with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://blog.thepixelary.com/post/835143254148284416",
+      "title": "How to properly measure LLM speed (Part 2)",
+      "description": "In the previous post we explored the performance characteristic of a dense LLM model (Qwen 3.8 27B). This was a common LLM architecture at the time. Meta’s Llama 3.1…",
+      "date": "2026-12-05",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>In the <a href=\"https://blog.thepixelary.com/post/835133506110750720/how-to-properly-measure-llm-speed\">previous post </a>we explored the performance characteristic of a dense LLM model (Qwen 3.8 27B). This was a common LLM architecture at the time. Meta’s Llama 3.1…</p>",
+      "_words": "a the model to 3 700gb dense in is llm of single through token weights 1 2024 27b 8 all architecture at can characteristic common entire expensive explored folks for generate got instead it llama massive massively means memory metas needs no performance post previous qwen read reading realized released route smart so soon specifi specific that this time tokens was wasteful we which wonder you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

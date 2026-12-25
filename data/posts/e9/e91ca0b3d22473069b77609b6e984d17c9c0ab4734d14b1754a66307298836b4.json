@@ -1,0 +1,58 @@
+{
+  "url": "https://www.spletzer.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.spletzer.com/2026/12/capacity-planning-is-weird-now/",
+      "title": "Capacity Planning is Weird Now",
+      "description": "The Fortune Teller, Georges de La Tour, CC0, via Wikimedia Commons . I can’t estimate my way out of a paper bag these days, and I think I’m not alone. This…",
+      "date": "2026-12-12",
+      "topics": [
+        "time-management",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p> <em>The Fortune Teller, Georges de La Tour, CC0, via <a href=\"https://commons.wikimedia.org/wiki/File:The_Fortune-Teller_MET_DT36.jpg\">Wikimedia Commons</a>.</em></p> <p>I can’t estimate my way out of a paper bag these days, and I think I’m not alone. This phenomenon…</p>",
+      "_words": "a and think i is not out take that the things we ability affecting ai alone are assistance bag because been belief beyond cant capacity cc0 commons day days de do done engineering estimate expected for forever fortune georges get getting hard has im implementation la more my of paper paradi phenomenon planning quickly should small stretched such teams teller than themselves these this to tour truly via way wikimedia will",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.spletzer.com/2026/12/autocompact-at-400k-feels-about-right/",
+      "title": "Autocompact at 400k Feels About Right",
+      "description": "Plimsoll mark, Niels Johannes, CC BY-SA 4.0 , via Wikimedia Commons . A Plimsoll mark, or load line, is painted on a ship’s hull to show how deep the ship can safely…",
+      "date": "2026-12-05",
+      "topics": [
+        "context-windows"
+      ],
+      "description_html": "<p> <em>Plimsoll mark, Niels Johannes, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Plimsoll_mark.jpg\">Wikimedia Commons</a>.</em></p> <p><em>A Plimsoll mark, or load line, is painted on a ship’s hull to show how deep the ship can safely si…</em></p>",
+      "_words": "the a to is hull it line loaded mark plimsoll ship this 0 1m 4 400k above after an autocompact away before but by can cc claude code commons context continues deep default despite fact fr how i in ive johannes load long models morning niels offered on once option or overloaded painted past sa safely set ships show since sit some stay support that tried updating via was water well wikimedia window",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.spletzer.com/2026/11/rediscovering-small-batch-flow/",
+      "title": "Rediscovering Small Batch Flow",
+      "description": "The sign in our laundry room. Our house isn’t exactly plastered with farmhouse-style word art signs like “Live, Laugh, Love,” but we do have this slightly…",
+      "date": "2026-11-24",
+      "topics": [
+        "signage",
+        "laundry"
+      ],
+      "description_html": "<p> <em>The sign in our laundry room.</em></p> <p>Our house isn’t exactly plastered with farmhouse-style word art signs like “Live, Laugh, Love,” but we do have this slightly tongue-in-c…</p>",
+      "_words": "in laundry our do for have how i know many room the you a about above an and art ask bad but cheek clothes day days doing dont entire exactly farmhouse find forbid god going hanging house if isnt laugh let like live love me of one or over pictured pile plastered previously sign signs situation slightly style this those time to tongue unfortunate up we weeks who will with word wrote y your youre yourself",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

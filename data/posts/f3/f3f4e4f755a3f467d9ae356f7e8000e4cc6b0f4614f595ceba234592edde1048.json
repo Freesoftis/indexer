@@ -1,0 +1,52 @@
+{
+  "url": "https://rogerstringer.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://rogerstringer.com/blog/2026-in-the-posts-i-wrote",
+      "title": "2026, in the posts I wrote",
+      "description": "I didn't plan this year. Reading back through what I published,…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "I didn't plan this year. Reading back through what I published,…",
+      "_words": "a i in agents all and anyway back cloudflare didnt fall frontend has it new of on plan products published reading run shape small spring stack summer the this through what year",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://rogerstringer.com/blog/summarize-video-gpt-6-3-astra-tldr",
+      "title": "Summarize a Video, Not Just a Page: Adding GPT-6.3 Astra Video Input to My TLDR Tool",
+      "description": "I tested GPT-6.3 Astra native video input against…",
+      "date": "2026-12-16",
+      "topics": [
+        "videos",
+        "transcripts"
+      ],
+      "description_html": "I tested GPT-6.3 Astra native video input against trans…",
+      "_words": "it what 3 6 against ai and astra caught clips cost gateway gotchas gpt i input minute native on only per short summaries tested the three transcript video",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://rogerstringer.com/blog/gpt-6-luna-model-swap-eval",
+      "title": "I Switched My AI Features to GPT-6 Luna. Did the Answers Get Better?",
+      "description": "A small, honest eval after a model swap: 14 real…",
+      "date": "2026-12-16",
+      "topics": [
+        "openai",
+        "llms"
+      ],
+      "description_html": "A small, honest eval after a model swap: 14 real pages…",
+      "_words": "a 6 and gpt luna 14 5 after blind cost eval floor honest judge latency model my noise on pages real small summarizer swap through with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://www.nextbigfuture.com/feed",
+  "posts": [
+    {
+      "link": "https://www.nextbigfuture.com/2026/12/all-spacex-investors-must-know-these-terafab-shocking-secrets.html",
+      "title": "ALL SPACEX Investors Must Know These TeraFab Shocking SECRETS",
+      "description": "Everyone keeps counting GPUs, but the real ceiling on Elon Musk’s AI buildout is memory. With memory demand…",
+      "date": "2026-12-19",
+      "topics": [
+        "computer-memory"
+      ],
+      "description_html": "Everyone keeps counting GPUs, but the real ceiling on Elon Musk’s AI buildout is memory. With memory demand growin…",
+      "_words": "memory growing 1 20 200 70 a ai and at be breaks brian buildout but ceiling counting demand down elon everyone giga gpus hynix is keeps logic million month more musks nikkei not of on only per planned read real reports samsung sk supply terafab terafabs teralab texas that the wafers why will with year",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.nextbigfuture.com/2026/12/spacex-wins-by-nearly-monopolizing-latest-and-greatest-chips-china-loses.html",
+      "title": "Spacex Wins by Nearly Monopolizing Latest and Greatest Chips – China Loses",
+      "description": "A popular video argues that AI has become a commodity, that Chinese labs have driven token prices below…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "A popular video argues that AI has become a commodity, that Chinese labs have driven token prices below what…",
+      "_words": "that a is the ai and commodity has of token an arbitrage argues become below bottom by cheapest chinese driven electricity energy half have hyperscalers inference labs margins market more need now play popular prices read right us video what whoever won",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.nextbigfuture.com/2026/12/next-week-spacex-grok-4-8-and-early-january-grok-4-9-and-grok-5-in-late-january.html",
+      "title": "Next Week SpaceX Grok 4.8 and Early January Grok 4.9 and Grok 5 in Late January",
+      "description": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet…",
+      "date": "2026-12-18",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet…",
+      "_words": "grok 4 and 1 3 8 in is next releases rl to week 2 7 7t 8t a about as but by data delayed finishes has improved improvement leading looped major model months more moves much not over read rebuild then training was which yet",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

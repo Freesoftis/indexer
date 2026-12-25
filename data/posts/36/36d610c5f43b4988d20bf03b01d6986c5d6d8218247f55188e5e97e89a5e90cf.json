@@ -1,0 +1,63 @@
+{
+  "url": "https://www.tomkranz.com/blog1?format=rss",
+  "posts": [
+    {
+      "link": "https://www.tomkranz.com/blog1/text-message-codes-are-a-convenience-feature-and-theyre-a-weak-second-factor",
+      "title": "SMS codes: a convenience feature, not a strong authentication method",
+      "description": "Most banks now ask you to \"turn on two-factor\" to protect your account. For most of us, that means the same setup: enter your password, wait for a six-digit code by…",
+      "date": "2026-12-17",
+      "topics": [
+        "messaging",
+        "passwords",
+        "mobile-networks"
+      ],
+      "description_html": "<p>Most banks now ask you to \"turn on two-factor\" to protect your account. For most of us, that means the same setup: enter your password, wait for a six-digit code by t…</p>",
+      "_words": "a and is that the to banks code enter for it its message most password sms text your account adopted alone already an ask because behind better by convenience cryptocurrency digit easy everyone exchanges facto factor feature however logic makes means networks now of on owns phone protect reality same second send sense setup six social than too turn two us wait weak you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.tomkranz.com/blog1/post-quantum-panic-part-1-what-happened",
+      "title": "Making sense of the post-quantum panic, Part 1 - What happened and where we are",
+      "description": "For a few days at the start of December 2026, encryption - the maths that keeps your card payments and emails private - led the news. Rumours that an AI lab had…",
+      "date": "2026-12-07",
+      "topics": [
+        "cryptography",
+        "post-quantum"
+      ],
+      "description_html": "<p>For a few days at the start of December 2026, encryption - the maths that keeps your card payments and emails private - led the news. Rumours that an AI lab had broke…</p>",
+      "_words": "the to a and for of you an at that whether your 2026 act agency ai algorithms all any biggest broken business called card companies data days december eight emails encryption everyone few had hurry if immediate it keeps know lab led maths most move national need new news nsa org payments private probably puts ran risk rumours run security signed start statement tech then this urging us want weekend",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.tomkranz.com/blog1/i-left-30-branded-usb-sticks-in-a-bowl-at-reception-and-all-30-came-back-to-the-ciso",
+      "title": "I left 30 branded USB sticks in a bowl at reception and all 30 came back to the CISO",
+      "description": "Some years ago, I was working for a client, supporting their employee security training, when I left a large wicker bowl full of USB memory sticks in the reception…",
+      "date": "2026-11-24",
+      "topics": [
+        "usb",
+        "gadgets",
+        "security"
+      ],
+      "description_html": "<p>Some years ago, I was working for a client, supporting their employee security training, when I left a large wicker bowl full of USB memory sticks in the reception ar…</p>",
+      "_words": "the and a i in their to 30 bowl for of script stick sticks them when ago alert an area asking box building came ciso client companys computer each employee full had installed into it large left logo memory on one part people plugged popped printed put ran reception return security small some someone supporting taking test thanking training up usb was wicker working years",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

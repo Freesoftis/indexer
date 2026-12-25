@@ -1,0 +1,46 @@
+{
+  "url": "https://blog.jj5.net/blog/feed/",
+  "posts": [
+    {
+      "link": "https://blog.jj5.net/blog/2026/12/20/free-mathematics-resources/",
+      "title": "Free mathematics resources",
+      "description": "Published Books – J.S. Milne Pete L. Clark’s…",
+      "date": "2026-12-19",
+      "topics": [
+        "math",
+        "physics"
+      ],
+      "description_html": "<p>Published Books – J.S. Milne Pete L. Clark’s Exposit…</p>",
+      "_words": "appeared blog books clarks contract expositions expository first free j johns keith l mathematics milne on papers pete post published resources s the",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://blog.jj5.net/blog/2026/12/18/design-your-electronic-circuit-layout-with-this-unique-method/",
+      "title": "Design Your Electronic Circuit Layout With This Unique Method",
+      "description": "The post Design Your Electronic…",
+      "date": "2026-12-17",
+      "topics": [
+        "electronics"
+      ],
+      "description_html": "<p>The post <a href=\"https://blog.jj5.net/blog/2026/12/18/design-your-electronic-circuit-layout-with-this-unique-method/\">Design Your Electronic Ci…</a></p>",
+      "_words": "appeared blog circuit design electronic first johns layout method on post the this unique with your",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://blog.jj5.net/blog/2026/12/16/a-delicate-balancing-act/",
+      "title": "A delicate balancing act",
+      "description": "The post A delicate…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>The post <a href=\"https://blog.jj5.net/blog/2026/12/16/a-delicate-balancing-act/\">A delicate b…</a></p>",
+      "_words": "a act appeared balancing blog delicate first johns on post the",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

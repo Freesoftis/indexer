@@ -1,0 +1,56 @@
+{
+  "url": "https://hjalli.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://hjalli.com/posts/how-a-neural-network-learns/",
+      "title": "From noise to unbeatable: how a neural network learns",
+      "description": "An explorable explanation From noise to unbeatable: how a neural network learns A network teaching itself tic-tac-toe in your browser. 23 Nov 2026 EN 17 min read The…",
+      "date": "2026-11-23",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p></p> <p>An explorable explanation</p> <h1>From noise to unbeatable: how a neural network learns</h1> <p>A network teaching itself tic-tac-toe in your browser.</p> 23 Nov 2026EN17 min read <p>The pi…</p>",
+      "_words": "the a network are as at how neural of picture 0 1 17 18 2026 23 32 64 above an and any below board bottom browser circles comes complete details drawn each en explanation explorable for from good hover in inputs is itself layers learns min neurons noise nov number or over part posi position rating read representing single small tac teaching them thinks tic tiles to toe top two unbeatable your",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://hjalli.com/posts/hvernig-laerir-tauganet/",
+      "title": "Hvernig lærir tauganet?",
+      "description": "Gagnvirk útskýring Hvernig lærir tauganet? Í þessari grein kennir lítið tauganet sjálfu sér að spila myllu í vafranum þínum. 23 Nov 2026 IS 18 mín lestur In English…",
+      "date": "2026-11-23",
+      "topics": [],
+      "description_html": "<p></p> <p>Gagnvirk útskýring</p> <h1>Hvernig lærir tauganet?</h1> <p>Í þessari grein kennir lítið tauganet sjálfu sér að spila myllu í vafranum þínum.</p> 23 Nov 2026IS18 mín lestur<a href=\"https://hjalli.com/posts/how-a-neural-network-learns/\">In English</a> <p>Mynd…</p>",
+      "_words": "i að sem tauganet 18 eru laginu litið teiknaðir 0 1 2026 23 32 64 a af bendilinn borðinu e efst english er eða flisar fyrir fyrsta fært gagnvirk getur grein hana heild her hringir hvernig hvert in inntak inntok is kennir lestur litlar log lysa lærir min myllu myndin nanari neuron neðan nov ofan og seinna ser sinni sja sjalfu spila stoðunni synir taugungum til tvo upplysingar utskyring vafranum yfir þessari þinum þu",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://hjalli.com/posts/fifteen-years-on-one-map/",
+      "title": "15½ years on one map",
+      "description": "I’ve kept a daily journal since March 2011. Nearly every single day. Most entries are a dozen terse bullets: who I met, what I worked on, where we had dinner. Among…",
+      "date": "2026-10-29",
+      "topics": [
+        "travel",
+        "greenland-iceland",
+        "journeys"
+      ],
+      "description_html": "<p>I’ve kept a daily journal since March 2011. Nearly every single day. Most entries are a dozen terse bullets: who I met, what I worked on, where we had dinner. Among o…</p>",
+      "_words": "a i the 1 are days on they where 2011 238 33 336 35 381 5 721 833 among and around away bullets close countries daily data day dinner dozen earth entries every four from had here home iceland in is ive journal kept km little local location makes maps march met minutes most nearly of other over places record right show since single small territories terse that there things three throu times to travel travelled was we what who worked years",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

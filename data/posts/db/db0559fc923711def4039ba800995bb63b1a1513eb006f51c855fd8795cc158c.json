@@ -1,0 +1,57 @@
+{
+  "url": "https://visible-quality.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://visible-quality.blogspot.com/2026/12/blogging-behind-calendar-doors.html",
+      "title": "Blogging behind calendar doors",
+      "description": "As Maaret is working hands-free due to a broken bone, she resorted to writing this blog post AI-assisted, unlike the other ones, where she is, well, or has been,…",
+      "date": "2026-12-18",
+      "topics": [
+        "blogging",
+        "calendars"
+      ],
+      "description_html": "<p><em>As Maaret is working hands-free due to a broken bone, she resorted to writing this blog post AI-assisted, unlike the other ones, where she is, well, or has been, adam…</em></p>",
+      "_words": "writing been the a december doors has i in is one she to 24 adamant advent ai an and as assisted at because behind blog bone broken calendar cgi day due else engineering every everything finland for free gap hands have here it its just lendar maaret made more much not of on ones or other our post pretty qe quality quiet resorted self somewhere stopped team then this unlike well where working xmas",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://visible-quality.blogspot.com/2026/12/how-far-left-can-you-shift-testing.html",
+      "title": "How far left can you shift - testing before the RFP goes out",
+      "description": "I just wrapped up an assignment that I want to write about in enough detail that someone else could follow the method. I can't tell you anything about the client or…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>I just wrapped up an assignment that I want to write about in enough detail that someone else could follow the method. I can't tell you anything about the client or w…</p>",
+      "_words": "i the what a about that has into is it left of or producing shift tell to was you an and anne anything are assignment buying came can cant charrett client could detail else enough follow had how in just marie me method new onboarding out person project putting relearn so someone stuck stuff testing they ultimate up want way while with wont worked wrapped write",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://visible-quality.blogspot.com/2026/10/ideation-and-oracles-where-ai-does.html",
+      "title": "Ideation and oracles - where AI does better than testers",
+      "description": "As I was preparing for my PNSQC keynote 'Better together: Humans, AI and the next quality benchmark', I went back on my social media timelines on the public notes I…",
+      "date": "2026-10-19",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>As I was preparing for my PNSQC keynote 'Better together: Humans, AI and the next quality benchmark', I went back on my social media timelines on the public notes I h…</p>",
+      "_words": "i was in the and my on ai better first for had one particular that time 11 20 2018 2023 as back benchmark case chatgpt colleagues did digesting doing few hard humans ideation it item keynote later making media new next note notes out pnsqc preparing public quality research rounds saw second social stood taken testing than then this timelines together two went when years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

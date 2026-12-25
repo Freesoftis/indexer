@@ -1,0 +1,59 @@
+{
+  "url": "https://catseye.tc/feeds/atom_30_news.xml",
+  "posts": [
+    {
+      "link": "https://catseye.tc/article/News#introducing-slopforge",
+      "title": "Introducing SlopForge",
+      "description": "Given the tumultuous landscape we are entering, not just in software development, we at Cat's Eye Technologies felt we should hold an articulated position on AI. So…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai",
+        "ai-slop"
+      ],
+      "description_html": "<p>Given the tumultuous landscape we are entering, not just in software development, we at Cat's Eye Technologies felt we should hold an articulated position on AI. So w…</p>",
+      "_words": "ai we an cats eye in technologies are statement the to use which allows alternate and anti articulated at channel development distributed do entering felt for given have hold how is just landscape make may neither nor not of on outlines particular position pro projects published refer short should slopforge so software this through tumultuous unreconstructed us you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://catseye.tc/article/News#an-unlikely-interpreter",
+      "title": "An Unlikely Interpreter",
+      "description": "The experimental programming language Unlikely , which conflates continuations with objects and insists on dependency injection of classes, was designed in 2009, but…",
+      "date": "2026-08-18",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>The experimental programming language <a href=\"https://catseye.tc/node/Unlikely\">Unlikely</a>, which conflates continuations with objects and insists on dependency injection of classes, was designed in 2009, but u…</p>",
+      "_words": "a and has it classes in interpreter of the 100 2009 although an analyzer b been beginnings built but changed complete conflates continuations correctly dependency designed does enough examples experimental forloop fragmentary had implementation injection insists is language leaves namely not now objects on only out parser programming run some static that to unlikely until was well which whileloop with working written",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://catseye.tc/article/News#burro-turing-completeness-proof-found-using-claude",
+      "title": "Burro Turing-completeness proof found using Claude",
+      "description": "See, \"Claude solves decades-long open problem about computational power of experimental programming language\" would be far too sensationalist a headline. But \"Random…",
+      "date": "2026-08-02",
+      "topics": [
+        "turing",
+        "claude-code"
+      ],
+      "description_html": "<p>See,</p> <blockquote> <p>\"Claude solves decades-long open problem about computational power of experimental programming language\"</p> </blockquote> <p>would be far too sensationalist a headline. But</p> <blockquote> <p>\"Random…</p></blockquote>",
+      "_words": "a claude about as be i no was would 4 8 and at better both burro but cares code compiler complete computational cowardly debug decades dull e experimental far found from gettin headline in informative is it language long me moderate much my nature nerd of one open opus power problem programming proof random range really see sensationalist sides solves something suiting that the thrown to tomatoes too turing uses using went with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

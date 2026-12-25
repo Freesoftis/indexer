@@ -1,0 +1,57 @@
+{
+  "url": "https://darrensmusicblog.com/feed/",
+  "posts": [
+    {
+      "link": "https://darrensmusicblog.com/2026/12/09/this-weeks-featured-artist-singer-songwriter-maria-quinn-new-ep-meltwater/",
+      "title": "This week’s featured artist: singer-songwriter Maria Quinn – new EP ‘Meltwater’",
+      "description": "Maria Quinn is a Glasgow-based singer-songwriter, composer, arranger and pianist, whose work spans song, film and spoken word. As a solo artist, her debut album,…",
+      "date": "2026-12-09",
+      "topics": [
+        "music",
+        "singers",
+        "albums"
+      ],
+      "_words": "a and album of her solo the to 2023 along arrangements arranger artist as attracted based beautiful childhood closure compelling composer day debut drew early experiences favourable featuring film from glasgow in inventiveness is maria memories number paid pianist present quinn quinns released reviews second set singer skimming song songs songwriter spans spoken storytelling that tribute was were which whose with word work",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://darrensmusicblog.com/2026/12/06/live-review-airforce-alcatrazz-raven-girlschool-at-the-carlisle-hastings-4-12-26/",
+      "title": "Live review: Airforce, Alcatrazz, Raven, Girlschool at the Carlisle, Hastings 4/12/26",
+      "description": "Following a late change of venue due to technical issues, the Carlisle rock pub played host to a night of ‘80s metal when the Winter Metal Meltdown tour hit Hastings…",
+      "date": "2026-12-06",
+      "topics": [
+        "drums"
+      ],
+      "_words": "of a the with airforce and doug metal to was 1986 80s albeit alcatrazz an bass been bill bumper carlisle change chop completely core drummer due ex following formed girlschool guitarist has hastings hatton hit host i impre in iron issues it late maiden material meltdown night number over pitman played player pub raven rock sampson technical that their this tour unfamiliar venue vocalists week when winter years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://darrensmusicblog.com/2026/12/04/ship-of-fools-the-new-single-from-nwobhm-legends-thunderstick/",
+      "title": "‘Ship of Fools’ – the new single from NWOBHM legends Thunderstick",
+      "description": "‘Ship of Fools’ is the latest single from the legendary New Wave of British Heavy Metal (NWOBHM) band Thunderstick , taken from their upcoming album Smoke ‘n’…",
+      "date": "2026-12-04",
+      "topics": [
+        "music"
+      ],
+      "_words": "the of a new their album fools from is ship single 2023 acclaimed an autumn band bands battered british crew darkest delves dramatic during fighting first follows for galleon haunted heavy highly horrors into latest legendary lockdown mariners marks metal mirrors music n night nwobhm ocean on released sanity sea since smoke song storm taken tale that this thunderstick unholy upcoming wave",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

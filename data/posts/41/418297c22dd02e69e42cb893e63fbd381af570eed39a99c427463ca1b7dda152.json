@@ -1,0 +1,53 @@
+{
+  "url": "https://hiran.in/feed.xml",
+  "posts": [
+    {
+      "link": "https://hiran.in/bookmarks/routines-club/",
+      "title": "Bookmarks: Routines Club",
+      "description": "The news of Warren Buffett’s death took me down a…",
+      "date": "2026-12-02",
+      "topics": [
+        "bookmarks",
+        "warren-buffett"
+      ],
+      "description_html": "<p>The news of Warren Buffett’s death took me down a rab…</p>",
+      "_words": "of the a all and buffetts daily death down from has his hole i kinds landed many me more news on page people rabbit routine site took visit warren",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://hiran.in/reading/chronicles-from-the-land-of-the-happiest-people-on-earth/",
+      "title": "Reading: Chronicles from the Land of the Happiest People on Earth",
+      "description": "M.T. is reading this one on the cover of Vayanakkaran M.T, and that’s how it got into my antilibrary . It’s a dark and very funny story, in a dystopia…",
+      "date": "2026-11-28",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": "<p>M.T. is reading this one on the cover of Vayanakkaran M.T, and that’s how it got into my <a href=\"https://hiran.in/antilibrary/\">antilibrary</a>. It’s a dark and very funny story, in a dystopia th…</p>",
+      "_words": "a and it of in is its m one t that the to 100+ antilibrary around beauty been book books break connects corruption cover dark doesnt dystopia faith far feel fiction from funny gets got happens how i into later little live long lot my needs on other ours pages power read reading since sitting story thats this together us vayanakkaran very view what while",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://hiran.in/bookmarks/a-conversation-with-jony-ive/",
+      "title": "Bookmarks: A conversation with Jony Ive",
+      "description": "Jony Ive on making, and how making with…",
+      "date": "2026-11-24",
+      "topics": [],
+      "description_html": "<p>Jony Ive on making, and how making with…</p>",
+      "_words": "making you and care does how ive job jony meet never of on page people saying thank the to visit will with",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

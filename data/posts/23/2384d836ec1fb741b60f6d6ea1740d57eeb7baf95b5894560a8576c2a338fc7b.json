@@ -1,0 +1,55 @@
+{
+  "url": "https://charlesvillard.co/rss.xml",
+  "posts": [
+    {
+      "link": "https://charlesvillard.co/blog/losing-time-to-adhd/",
+      "title": "Losing time to ADHD",
+      "description": "It's day 18 of Blogvent! That's been 18 times so far that I've posted a blog every day of December. And I'm quite tired. Okay, I already used that bit .…",
+      "date": "2026-12-19",
+      "topics": [
+        "adhd",
+        "blogging"
+      ],
+      "description_html": "<p>It's day 18 of Blogvent! That's been 18 times so far that I've posted a blog every day of December. And I'm quite tired.</p> <p>Okay, I already used that <a href=\"https://charlesvillard.co/blog/sometimes-its-just-easier-to-not/\">bit</a>. Unfortunately,…</p>",
+      "_words": "its that the 18 a adhd an bit blog day it ive of quite something this times to about already and been better blogvent but called december discuss else every explain fact far flies for give gotten hasnt i im in interesting me multimedia okay on opportunity out people piece posted put radar simulator so straits talked thats tired today tries under unfortunately used week when worse",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://charlesvillard.co/blog/frustrations/",
+      "title": "Frustrations",
+      "description": "Day 17 of Blogvent. One post a month through December. You know the drill, moving on. I'm rushing this one out because a bug kept me from logging in. It's…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Day 17 of Blogvent. One post a month through December. You know the drill, moving on.</p> <p>I'm rushing this one out because a bug kept me from logging in. It's frustrating…</p>",
+      "_words": "i a in its this because been from great im logging one post the tinacms 17 admin again ago an and any apparently blog blogvent bug can computer configured day december do drill error except for frustrated frustrating good got has host is issu kept know last log me month moving myself never of on out reiterate reliable rushing site solid they through tonight two use work years you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://charlesvillard.co/blog/my-thoughts-exactly/",
+      "title": "My thoughts exactly",
+      "description": "It's day 16 of Blogvent, where I'm posting once a day for the month of December. I want to be Randall Munroe when I grow up. An engineer, physics grad, and author,…",
+      "date": "2026-12-17",
+      "topics": [
+        "blogging",
+        "comics"
+      ],
+      "description_html": "<p>It's day 16 of Blogvent, where I'm posting once a day for the month of December.</p> <p>I want to be Randall Munroe when I grow up.</p> <p>An engineer, physics grad, and author, Ra…</p>",
+      "_words": "the about of to a and be day i one randall 16 ability absurdity also an author based behind blogvent but cartoonist collective comics curiosity december deep dependencies engineer express few for frames grad grow happens has have he heard his im its like memes might month munroe nothing on once or physics posting science sentiments some standards sti technology this unique up want when where with within xkcd you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

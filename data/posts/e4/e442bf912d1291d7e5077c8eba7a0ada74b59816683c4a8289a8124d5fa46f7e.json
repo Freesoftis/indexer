@@ -1,0 +1,58 @@
+{
+  "url": "https://bluerenga.blog/feed/",
+  "posts": [
+    {
+      "link": "https://bluerenga.blog/2026/12/18/colditz-ponten-1981/",
+      "title": "Colditz (Ponten, 1981)",
+      "description": "(For some background on Colditz Castle, you may want to read these posts first which include discussion of a board game that will come up today.) This is a VIC-20…",
+      "date": "2026-12-18",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>(For some background on Colditz Castle, you may want to read <a href=\"https://bluerenga.blog/tag/escape-from-colditz/?order=ASC\">these posts first</a> which include discussion of a board game that will come up today.)</p> <p>This is a VIC-20 gam…</p>",
+      "_words": "in a that the avontuur dracula dutch game of time to was 20 2005 and another are attempts audio author back background bad board but castle colditz come commercially considered copy didn discussion earlier files first for games hans has himself i include is just know lost may nijmegen on one only peter ponten posts pull read recently released resulted some these this today up vic want way which while will you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://bluerenga.blog/2026/12/15/operation-sescuballi-both-past-and-future/",
+      "title": "Opération “Sescuballi”: A Labyrinth That Contained Both Past and Future",
+      "description": "( Continued from my previous post .) Brief recap: Opération “Sescuballi” was intended as a “virtual labyrinth” where you sneak into an enemy base to steal seven…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>(<a href=\"https://bluerenga.blog/2026/12/08/operation-sescuballi-1982/\">Continued from my previous post</a>.)</p> <p>Brief recap: Opération “Sescuballi” was intended as a “virtual labyrinth” where you sneak into an enemy base to steal seven microfi…</p>",
+      "_words": "a and labyrinth 9 are closed is of the you an as at base both brief by chosen complex contained continued dark doors either enemy entrances ever four from go grid i imagined in intended into labyrinths locked maze mazes microfilms my one open operation or past post previous randomly recap rooms sescuballi seven sneak some start steal that to turning twisting unlocked various virtual was where which widening with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://bluerenga.blog/2026/12/08/operation-sescuballi-1982/",
+      "title": "Opération “Sescuballi” (1982)",
+      "description": "In order to fill the gap France has in regard to information on strategic and tactical simulation games, the F.F.J.S.S.T has decided to publish a journal devoted to…",
+      "date": "2026-12-08",
+      "topics": [
+        "rpg",
+        "wargames",
+        "gaming"
+      ],
+      "description_html": "<blockquote><p>In order to fill the gap France has in regard to information on strategic and tactical simulation games, the F.F.J.S.S.T has decided to publish a journal devoted to w…</p></blockquote>",
+      "_words": "the in to and of f france has on s 1 1982 a all as assume at basic belli borderlands but casus decided devoted dragons dungeons earlier editorial fill forms francois french froideval game games gap his information issue it its j journal keep known looking marcela might moreau official one order printing printings publish really regard set simulation started strategic t tactical vazh wargaming was when with",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

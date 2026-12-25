@@ -1,0 +1,59 @@
+{
+  "url": "https://readingrecluse.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://readingrecluse.bearblog.dev/cece-by-emmelie-prophete/",
+      "title": "\"Cécé\" by Emmelie Prophète",
+      "description": "Translated from French into English by Aidan Rooney. This book isn't out yet, but will be in February 2027. I received an early review copy from the publisher (thank…",
+      "date": "2026-12-18",
+      "topics": [
+        "novel-plots",
+        "book-reviews"
+      ],
+      "description_html": "<p></p> <p><br> Translated from French into English by Aidan Rooney.</p> <p>This book isn't out yet, but will be in February 2027. I received an early review copy from the publisher (thank…</p>",
+      "_words": "the an in but from her power this 2027 a after aidan and are as be book by city constantly copy daily devastating early english february french gangs government grandmother growing haitian have i interesting into isnt life lives local losing more of out outskirts parents protagonist publisher read received recently resulting review rooney struggles t than thank too translated unpredictable up violent waged was where will without yet you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://readingrecluse.bearblog.dev/centroeuropa-by-vicente-luis-mora/",
+      "title": "🌟 \"Centroeuropa\" by Vicente Luis Mora",
+      "description": "Translated from Spanish into English by Rahul Bery. This is exactly the kind of book I love reading: in-depth historical fiction, an unreliable narrator, intriguing…",
+      "date": "2026-12-14",
+      "topics": [
+        "book-reviews",
+        "books"
+      ],
+      "description_html": "<p></p> <p><br> Translated from Spanish into English by Rahul Bery.</p> <p>This is exactly the kind of book I love reading: in-depth historical fiction, an unreliable narrator, intriguing m…</p>",
+      "_words": "of a to the as book i in is it make reading small this all an and be being bery by circumstances days depth english exactly feudalism fiction first for from hard historical into intriguing its kind land last love loved magical moving multiple mysterious narrator one owners person plot possible prussia rahul realism right sliver slowly spanish story town transform translated trying unreliable was when work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://readingrecluse.bearblog.dev/my-dreadful-body-by-egana-djabbarova/",
+      "title": "\"My Dreadful Body\" by Egana Djabbarova",
+      "description": "Translated from Russian into English by Lisa C. Hayden. A literary fiction that reads exactly like a memoir. The protagonist tells the story of her life as someone…",
+      "date": "2026-12-13",
+      "topics": [
+        "russia"
+      ],
+      "description_html": "<p></p> <p><br> Translated from Russian into English by Lisa C. Hayden.</p> <p>A literary fiction that reads exactly like a memoir. The protagonist tells the story of her life as someone fr…</p>",
+      "_words": "the a body her and from in into life of parts that affected are as azerbaijani bonds by c chapters chronic community cultural divided each english exactly examines family fiction has have hayden how i illness like liked lisa literary memoir more norms often one or part played protagonist reads religious role russia russian so someone specific story tells tense these threatening traditional translated use way",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

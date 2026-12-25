@@ -1,0 +1,59 @@
+{
+  "url": "https://developsense.com/feed",
+  "posts": [
+    {
+      "link": "https://developsense.com/blog/2026/12/curioser-and-curios",
+      "title": "Curioser and Curios",
+      "description": "When we’re testing, we discover bugs, risks, issues, and curios. What’s a curio? You’ve probably just encountered one. I’m going to leave the…",
+      "date": "2026-12-11",
+      "topics": [
+        "testing",
+        "bugs"
+      ],
+      "description_html": "When we’re testing, we discover bugs, risks, issues, and curios. What’s a curio? You’ve probably just encountered one. I’m going to leave the answer…",
+      "_words": "a testing the were bugs information of we what when with and answer are bear bit bug curio curios decision discover doing encountered for gathering going im in informing intention is issues it jerry just kinds leave me more namespace neatly obviously one probably put rapid read risks software though to unresolved weinberg well whats youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://developsense.com/blog/2026/12/the-pluralization-prybar",
+      "title": "The Pluralization Prybar",
+      "description": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It’s…",
+      "date": "2026-12-08",
+      "topics": [
+        "naming",
+        "vocabulary",
+        "truth"
+      ],
+      "description_html": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It’s f…",
+      "_words": "the a in asked of thinking truths waits when you acting ago and are as bach call character consider critical do expressed fairly film get have hearing heuristic how i interview its james little long more namespace one or pluralization plurals prybar rapid read reading said simple software something testing that thing to tom truth was we youre",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://developsense.com/blog/2026/11/yeah-i-know-stop-bugging-me",
+      "title": "Yeah, I Know. Stop Bugging Me.",
+      "description": "I have an observation: people all over the world are cranky and short-tempered these days. Of course, much of that is due to big, serious…",
+      "date": "2026-11-03",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "I have an observation: people all over the world are cranky and short-tempered these days. Of course, much of that is due to big, serious th…",
+      "_words": "and of people are as bugs that the 1 a about all an been being big catastrophe climate coding course cranky days due economy effort errors feeling freedom have havent heard i in is it like looming lot more much observation over politics privacy read serious severity short tempered their these they things think time to undermined were world",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

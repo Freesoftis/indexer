@@ -1,0 +1,55 @@
+{
+  "url": "https://blog.mirrorfolio.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.mirrorfolio.com/the-ralph-loop-an-engineering-grade-pattern-for-reliable-ai-assisted-software-development",
+      "title": "The Ralph Loop: An Engineering-Grade Pattern for Reliable AI-Assisted Software Development",
+      "description": "The first week with AI coding feels like magic. By week three, you’re diffing files wondering who approved architectural decisions that no one remembers making. The…",
+      "date": "2026-01-18",
+      "topics": [
+        "using-ai",
+        "ai-coding"
+      ],
+      "description_html": "<p>The first week with AI coding feels like magic. By week three, you’re diffing files wondering who approved architectural decisions that no one remembers making. </p> <h2>The U…</h2>",
+      "_words": "the ai and ground middle on one uncomfortable week an approved architectural are assisted by coding context currently decisions development diffing drifting engineering expensive failure feels files first for hallucinations hand in inconsistent is leaders like magic making modes most no obvious other outputs poorly productivity remembers report sits subtle sys teams that three understood upside who with wondering youre",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.mirrorfolio.com/500-milliseconds-to-midnight-a-builders-post-mortem-of-the-xz-backdoor",
+      "title": "500 Milliseconds to Midnight: A Builder's Post-Mortem of the XZ Backdoor",
+      "description": "One of the most sophisticated supply chain attacks in history was discovered because of a 500-millisecond delay. A half-second lag in an SSH login—a fractional…",
+      "date": "2025-12-12",
+      "topics": [],
+      "description_html": "<p>One of the most sophisticated supply chain attacks in history was discovered because of a 500-millisecond delay. A half-second lag in an SSH login—a fractional anomal…</p>",
+      "_words": "a the was of and in it just we what 500 an anomaly another attacks backdoor because between by ca came chain close compromise curious delay deliberate developer discovered fractional from global half happened history how is lag learn login millisecond moment most multi must not noticed one only potential quo second single sophisticated ssh status stood story supply that thing this utils vulnerability wait xz year",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.mirrorfolio.com/shai-hulud-worm-attack-how-the-npm-ecosystem-got-hit-and-what-builders-should-do",
+      "title": "Shai-Hulud Worm Attack: How the npm Ecosystem Got Hit and What Builders Should Do",
+      "description": "1. Setting the Stage: A New Breed of Supply Chain Attack The Shai-Hulud campaign represents a critical evolution in supply chain threats, moving beyond isolated…",
+      "date": "2025-12-10",
+      "topics": [
+        "supply-chain-security",
+        "security"
+      ],
+      "description_html": "<h3>1. Setting the Stage: A New Breed of Supply Chain Attack</h3> <p>The Shai-Hulud campaign represents a critical evolution in supply chain threats, moving beyond isolated packa…</p>",
+      "_words": "a the and attack chain is of package supply to 1 another backdoors beyond breed campaign compromise contagion core credentials critical developer development establish evolution hulud import in infrastructure isolated it just like malicious modern moving new not persistent propagating represents self setting shai sophisticated spread stage steal strategic targeting that this threat threats tools trusted weaponizes workflows worm",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

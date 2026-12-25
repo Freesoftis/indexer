@@ -1,0 +1,61 @@
+{
+  "url": "https://www.flickfeast.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://www.flickfeast.co.uk/reviews/film-reviews/avengers-doomsday/",
+      "title": "Avengers: Doomsday (2026) – Film Review",
+      "description": "The Multiverse Saga in Marvel’s Cinematic Universe may be only five years old, but it has spanned over 30 cinematic and Disney+ projects. The saga was to conclude…",
+      "date": "2026-12-16",
+      "topics": [
+        "superheroes"
+      ],
+      "description_html": " <p>The Multiverse Saga in Marvel’s Cinematic Universe may be only five years old, but it has spanned over 30 cinematic and Disney+ projects. The saga was to conclude wit…</p>",
+      "_words": "the and saga to after be but cinematic disney+ kang multiverse of 2023 30 a ant arrest as avengers bad big conclude due dynasty fired five for future has his in instalments it jonathan laid loki looked majors man marvel marvels may mcu mcus next notable old only over path projects quantumania return show spanned such uncertain universe until vete villain was wasp with years",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.flickfeast.co.uk/reviews/film-reviews/the-further-mis-adventures-of-cliff-booth-review/",
+      "title": "The Further Mis-adventures of Cliff Booth (2026) – Film Review",
+      "description": "With The Further Mis-adventures of Cliff Booth , David Fincher joins a very exclusive club. One that only contained Tony Scott, Oliver Stone, and Robert Rodriguez.…",
+      "date": "2026-12-13",
+      "topics": [
+        "movies",
+        "sequels",
+        "actors"
+      ],
+      "description_html": " <p>With <em>The Further Mis-adventures of Cliff Booth</em>, David Fincher joins a very exclusive club. One that only contained Tony Scott, Oliver Stone, and Robert Rodriguez. The…</p>",
+      "_words": "to a film the and have his of adventures after been booth by cliff club colla contained could david decided decree directed directing due exclusive feature final fincher for further he hollywood however imposed in joins membership mis oliver once one only pass pitts prerequisite pseudo qts quentin retiring robert rodriguez scott screenplay self sequel stone suggestion tarantino tenth that this time tony torch upon very with written",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.flickfeast.co.uk/reviews/film-reviews/dune-part-three/",
+      "title": "Dune: Part Three (2026) – Film Review",
+      "description": "In 2023, cinema audiences experienced a rare phenomenon as two hugely anticipated films were released on the same day. The event, coined “Barbieheimer”, saw…",
+      "date": "2026-12-09",
+      "topics": [
+        "dune",
+        "movies",
+        "sequels"
+      ],
+      "description_html": " <p>In 2023, cinema audiences experienced a rare phenomenon as two hugely anticipated films were released on the same day. The event, coined “Barbieheimer”, saw audiences…</p>",
+      "_words": "as the to a audiences but cinema day on only released same set three was were 2023 also and anticipated avengers award barbie barbieheimer be big close coined contenders counterprogramming denis does doomsday draws dune event experienced films flock hugely in instance itself later name not of oppenheimer part phenomenon projects rare repeat saw this trilogy two villeneuves years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "16": 1
+      }
+    }
+  ]
+}

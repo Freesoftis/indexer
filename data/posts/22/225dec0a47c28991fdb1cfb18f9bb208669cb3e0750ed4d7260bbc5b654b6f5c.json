@@ -1,0 +1,58 @@
+{
+  "url": "https://fungus.zone/posts_feed",
+  "posts": [
+    {
+      "link": "https://fungus.zone/posts/my-favourite-puzzle-in-big-walk-so-far",
+      "title": "My Favourite Puzzle in Big Walk (So Far)",
+      "description": "UPDATE 2026-11-10: Yesterday, in response to the slew of IGF-submitted games being made with AI this year, a group of jury members released a statement detailing…",
+      "date": "2026-11-10",
+      "topics": [
+        "ai-games"
+      ],
+      "description_html": " <blockquote> <p><strong>UPDATE 2026-11-10:</strong> Yesterday, in response to the slew of IGF-submitted games being made with AI this year, a group of jury members <a href=\"https://bsky.app/profile/mrsambarlow.bsky.social/post/3mzvzjbrkdk2g\">released a statement</a> detailing thei…</p></blockquote>",
+      "_words": "of in the a with ai all and for statement their this to 10 11 2026 against agree any attempts back being clear concise decisions detailing game games generative group i igf industry instead is issue it jury made members not on other points public pushing reasoning released remaining response silent slew solidarity sphere stand strong submitted that them update use voting way within workers year yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://fungus.zone/posts/within-and-between-on-sex-dreams-love-and-the-consideration-of-art",
+      "title": "Within & Between: On Sex, Dreams, Love, and the Consideration of Art",
+      "description": "For this post, I became a paid supporter of Cam Marshall ’s comic work via their Patreon . I love Matchmaker and Flying Saucer Video , and I feel like their stories…",
+      "date": "2026-07-04",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <blockquote><p>For this post, I became a paid supporter of <a href=\"https://bsky.app/profile/littlegoodfrog.online\">Cam Marshall</a>’s comic work via <a href=\"https://www.patreon.com/cw/littlegoodfrog\">their Patreon</a>. I love <em>Matchmaker</em> and <em>Flying Saucer Video</em>, and I feel like their stories occu…</p></blockquote>",
+      "_words": "and i a dreams films love of or post sex their this with work after another appropriately became cam cams check comic dag done drømmer each energy feel financially flying for go goblin haugeruds humour johan kj lgbtq+ like look manic marshall matchmaker more occupy out paid patreon please s saucer similar so space stories storyteller support supporter the titled to trilogy via video watching youre",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://fungus.zone/posts/i-made-a-flickgame",
+      "title": "I Made a Flickgame!",
+      "description": "For this post, a donation was made to The Cartoonist Cooperative , a non-profit, member-run guild open to all comic artists (in a professional or casual capacity)…",
+      "date": "2026-07-01",
+      "topics": [
+        "comics",
+        "indie-games"
+      ],
+      "description_html": " <blockquote><p>For this post, a donation was made to <a href=\"https://cartoonist.coop/\">The Cartoonist Cooperative</a>, a non-profit, member-run guild open to all comic artists (in a professional or casual capacity) with…</p></blockquote>",
+      "_words": "a and the of comics made to all artists by can capacity careers cartoonist casual comic cooperative creators donate donation festival flickgame for from game globally goal guild have here highlights i improving in ink inspired it k latest laura little m may member michael month new newsletter nib non open or post posts professional profit protecting run runs supporting that their they this through using was with workers you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

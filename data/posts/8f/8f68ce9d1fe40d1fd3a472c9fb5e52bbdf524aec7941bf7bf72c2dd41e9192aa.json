@@ -1,0 +1,60 @@
+{
+  "url": "https://rajeevpentyala.com/feed/",
+  "posts": [
+    {
+      "link": "https://rajeevpentyala.com/2026/12/16/track-copilot-studio-agent-consumption-with-power-platform-for-admins-v2-connector/",
+      "title": "Track Copilot Studio Agent Consumption with Power Platform for Admins V2 Connector",
+      "description": "As an admin, you might want to know how many Copilot Credits each agent consumes. Power Platform admin center shows this data, but only for a 30-day reporting…",
+      "date": "2026-12-16",
+      "topics": [
+        "data",
+        "ai-coding"
+      ],
+      "description_html": " <p>As an admin, you might want to know how many <strong>Copilot Credits</strong> each agent consumes. <strong>Power Platform admin center</strong> shows this data, but only for a 30-day reporting window.…</p>",
+      "_words": "copilot power you a actions admin and cloud for in it know platform reports the this to use 30 admins agent alerts an as automate build but by can center connector consumes credit credits data day did download each exporting flow flows generate getting hand has how into lets many means might only or own post reporting shows studio these usage v2 want we will window workflows your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://rajeevpentyala.com/2026/12/15/power-apps-fix-you-cant-open-apps-in-this-environment-issue/",
+      "title": "Power Apps | Fix ‘You can’t open apps in this environment’ issue",
+      "description": "This article describes how to resolve the ‘CannotLaunchAppInEnvironment’ error that occurs when a user opens a shared Power Apps app. Scenario I created a Copilot…",
+      "date": "2026-12-15",
+      "topics": [
+        "apps",
+        "debugging"
+      ],
+      "description_html": " <p>This article describes how to resolve the ‘CannotLaunchAppInEnvironment’ error that occurs when a user opens a shared Power Apps app.</p> <h4>Scenario</h4> <p>I created a <strong>Copilot Man…</strong></p>",
+      "_words": "the a i app link user environment in power selected shared to with administrator an and apps article associated can cannotlaunchappinenvironment cmr copilot copy could created describes error group has how is managed my occurs open opens org organization people platform resolve role runtime s scenario security sent sharing that then this under use when who whole your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://rajeevpentyala.com/2026/12/10/step-by-step-agent-builder-use-dataverse-data-as-knowledge/",
+      "title": "Step by Step | Agent Builder – Use Dataverse data as knowledge",
+      "description": "Agent Builder is a tool in Microsoft 365 Copilot for building agents. You describe what the agent should do, give it instructions, and add knowledge such as…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-agents",
+        "data-platforms"
+      ],
+      "description_html": " <p><strong><a href=\"https://learn.microsoft.com/microsoft-365/copilot/extensibility/agent-builder\">Agent Builder</a></strong> is a tool in <strong>Microsoft 365 Copilot</strong> for building agents. You describe what the agent should do, give it instructions, and add knowledge such as SharePoin…</p>",
+      "_words": "agent in the and as business dataverse such to you your 365 a accounts active add agents an answers applications ask availability back build builder building can connects copilot data describe do each files for from general give instructions iq is it knowledge language links me microsoft my now of plain post questions record records sharepoint should show that this tool users we what with work",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

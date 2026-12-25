@@ -1,0 +1,56 @@
+{
+  "url": "https://ianbarber.blog/feed/atom/",
+  "posts": [
+    {
+      "link": "https://ianbarber.blog/2026/12/18/ml-books-videos-and-newsletters-for-the-holidays/",
+      "title": "ML books, videos and newsletters for the holidays",
+      "description": "Many folks have a break coming up 1 and want to either learn a bit more about how the models they use actually work, get deeper into the engineering, or get a gift…",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <p>Many folks have a break coming up<a href=\"https://ianbarber.blog/2026/12/18/ml-books-videos-and-newsletters-for-the-holidays/#fn-9198e7e4-9a0f-4051-b463-0636289fa11f\">1</a> and want to either learn a bit more about how the models they use actually work, get deeper into the engineering, or get a gift for…</p>",
+      "_words": "a and an are build for from get how model models scratch the work 1 2026 about actually annotated background bit books break by coming deeper does effectively either engineering engineers extended folks gift have here into karpathys language large learn lets links many ml more of or particularly raschka reasoning recs seb so software some someone these they to understanding up use version want who without",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/",
+      "title": "All Models Are Hardware Co-Design",
+      "description": "There has been a lot of chatter about how frontier models are eroding hardware moats 1 , but that significantly underestimates the compounding benefit of being the…",
+      "date": "2026-12-15",
+      "topics": [
+        "llms",
+        "hardware"
+      ],
+      "description_html": " <p>There has been a lot of <a href=\"https://finance.yahoo.com/technology/ai/articles/ai-written-chip-code-threatens-150743418.html?guccounter=1\">chatter</a> about how frontier models are eroding hardware moats<a href=\"https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/#fn-c453689f-5aae-4a76-b36c-2c0372839f70\">1</a>, but that significantly underestimates the compounding benefit of being the hard…</p>",
+      "_words": "hardware the a about but in lottery of to 1 2020 agents and are available back because been being benefit chatter compounding creating describe does eroding essay frontier happen has have hooker how idea increasingly introduces is it kernels lot made moats model models not on portable research researchers sara significantly software suited term that there this train underestimates vacuum when wins wrote",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://ianbarber.blog/2026/12/10/platos-llm/",
+      "title": "Plato’s LLM",
+      "description": "Back in the 70s Eugene Fama came up with the Efficient Markets Hypothesis , which basically says that stock market prices already reflect all available information.…",
+      "date": "2026-12-10",
+      "topics": [
+        "stock-market"
+      ],
+      "description_html": " <p>Back in the 70s Eugene Fama came up with the <a href=\"https://www.jstor.org/stable/2325486\">Efficient Markets Hypothesis</a>, which basically says that stock market prices already reflect all available information. Th…</p>",
+      "_words": "that the efficient in markets of says this which you 70s a absolutely all already an are at available back basically because buy came can cant convenient discuss emh eugene example fama for form from fund happen hypothesis idea index indicate information is it just looking market maybe means not past people picking pr prices profit rather reflect spend stock stocks strength tend terms than things time to up weak with yet",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

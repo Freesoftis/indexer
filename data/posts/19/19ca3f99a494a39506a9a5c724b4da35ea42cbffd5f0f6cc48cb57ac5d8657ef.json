@@ -1,0 +1,57 @@
+{
+  "url": "https://chiptron.eu/feed/",
+  "posts": [
+    {
+      "link": "https://chiptron.eu/token-theft-how-ai-can-put-you-in-debt-and-how-to-protect-yourself/?utm_source=rss&utm_medium=feed&utm_campaign=blog",
+      "title": "Token theft: How AI can put you in debt and how to protect yourself",
+      "description": "A bill for more than a million Czech crowns – about $45,000. I recently came across one like that in a social media post. Someone…",
+      "date": "2026-12-17",
+      "topics": [
+        "auth-tokens",
+        "ai-business"
+      ],
+      "description_html": "<p>A bill for more than a million Czech crowns – about $45,000. I recently came across one like that in a social media post. Someone had…</p>",
+      "_words": "a account and i like the tokens 000 45 about access across ai basically bill burning came could crowns czech electricity except for gained had happen how immediately in instead is its media million more of on one owners post power recently resource service social someone something source stolen than that theft their this through to was whether wondered",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://chiptron.eu/esp32-div-a-pocket-tool-for-wi-fi-bluetooth-sub-ghz-and-infrared-with-esp32-s3/?utm_source=rss&utm_medium=feed&utm_campaign=blog",
+      "title": "ESP32-DIV: a pocket tool for Wi-Fi, Bluetooth, Sub-GHz and infrared with ESP32-S3",
+      "description": "Almost everything communicates wirelessly these days: routers, headphones, garage door remotes, Zigbee sensors, work ID cards.…",
+      "date": "2026-12-11",
+      "topics": [
+        "esp32",
+        "wifi"
+      ],
+      "description_html": "<p>Almost everything communicates wirelessly these days: routers, headphones, garage door remotes, Zigbee sensors, work ID cards.…</p>",
+      "_words": "you an around device div esp32 in open source to aims air all almost built cards com combine communicates days different door everything garage handheld happening headphones https id if is need one phone remotes routers see sensors several sized spotify the them these tools usually want whats wirelessly work zigbee",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://chiptron.eu/solidcraft-open-source-parametric-cad-in-rust-that-can-also-be-controlled-by-an-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=blog",
+      "title": "SolidCraft: open-source parametric CAD in Rust that can also be controlled by an AI agent",
+      "description": "There aren’t many free parametric CAD programs for makers. FreeCAD can do a lot, but you have to learn to live with its interface.…",
+      "date": "2026-12-11",
+      "topics": [
+        "cad",
+        "rust"
+      ],
+      "description_html": "<p>There aren’t many free parametric CAD programs for makers. FreeCAD can do a lot, but you have to learn to live with its interface. F…</p>",
+      "_words": "to its but cad free fusion in is parametric source use a an and appeared arent autodesk can changing comfortable currently do early entirely for freecad github has have interface it learn license limitations live lot makers many more october on open personal program programs rust solidcraft starter there with written you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

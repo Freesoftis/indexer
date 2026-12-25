@@ -1,0 +1,46 @@
+{
+  "url": "https://aonemd.com/index.xml",
+  "posts": [
+    {
+      "link": "https://aonemd.com/notes/2025-12-26-0833/",
+      "title": "2025-12-25 09:32",
+      "description": "ChatGPT Is…",
+      "date": "2025-12-26",
+      "topics": [],
+      "_words": "a blurry chatgpt is jpeg of the web",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://aonemd.com/notes/2025-08-30-1739/",
+      "title": "2025-08-30 17:36",
+      "description": "I Know When You’re Vibe Coding : I don’t care how the code got in your IDE. I want you to care. I want people to care about…",
+      "date": "2025-08-30",
+      "topics": [
+        "vibe-coding",
+        "llms"
+      ],
+      "_words": "i care to the want about them people and are build but code coding consistency created dont effects engineering for got have how ide in know llms long marvels need not of productionize prototypes quality respect software still term their utmost vibe we when whove work you your youre",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://aonemd.com/notes/2025-07-02-2006/",
+      "title": "2025-07-02 20:05",
+      "description": "Beware…",
+      "date": "2025-07-02",
+      "topics": [],
+      "_words": "beware complexity merchants the",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

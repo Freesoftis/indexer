@@ -1,0 +1,60 @@
+{
+  "url": "https://www.julianbaggini.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.julianbaggini.com/a-race-not-worth-winning/",
+      "title": "An AI Race Not Worth Winning",
+      "description": "Bumping into an old acquaintance recently, I joked that we should start talking about AI straightaway, as these days that’s what I always end up discussing anyway.…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai",
+        "using-ai"
+      ],
+      "description_html": " <p>Bumping into an old acquaintance recently, I joked that we should start talking about AI straightaway, as these days that’s what I always end up discussing anyway. Th…</p>",
+      "_words": "i of that the if im into is to you about acquaintance afford ai also always an any anyway as away because bored bumping call can cant changing days death despite discussing end fact for freela going however ignorance in joked landscape length like look lost most old on one professions quickly recently should slip so start straightaway subject such suspect talking thats these this those time track up us we what whats with youve",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.julianbaggini.com/the-happiness-recession-is-no-cause-for-alarm/",
+      "title": "Riding out the happiness recession",
+      "description": "However accurate happiness measures are, they are a distraction from life’s true priorities. They are supposed to help guide government policy…",
+      "date": "2026-12-09",
+      "topics": [
+        "happiness",
+        "public-policy"
+      ],
+      "description_html": " <blockquote> <p>However accurate happiness measures are, they are a distraction from life’s true priorities. They are supposed to help guide government policy an…</p></blockquote>",
+      "_words": "as they to are a in is its of the accurate aim and article at better business but can citizens deep distraction doesnt domestic enable feel flourish from give government gross guardian guide happiness harm help how however inside it lifes long many measures much no others policy priorities product state supposed target task than them true want way we whatever",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.julianbaggini.com/the-food-marketing-truth-gap/",
+      "title": "The Food Marketing Truth Gap",
+      "description": "What is the ‘truth gap’ in UK food marketing, why does it exist and how we might begin to close it? I chaired a lively conversation on these issues with Dan Parker,…",
+      "date": "2026-12-08",
+      "topics": [
+        "nutrition"
+      ],
+      "description_html": " <p>What is the ‘truth gap’ in UK food marketing, why does it exist and how we might begin to close it? I chaired a lively conversation on these issues with Dan Parker, C…</p>",
+      "_words": "and of the food advertising for in it marketing 25 a at authority begin brands chaired chief close complaints conversation council dan director does ethics executive exist gap has how i investigations is issues largest lively lockwood many might miles on parker part power previously roots routes s series standards these to truth uk veg was we webinar webinars what who why with worked worlds years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://vorushin.github.io/feed",
+  "posts": [
+    {
+      "link": "https://vorushin.github.io/blog/research-engineers-ai-labs",
+      "title": "Research Engineers in AI labs",
+      "description": "I often get asked what kind of work research engineers in AI labs like Google DeepMind do. Mostly in the context of software engineers considering getting a job in…",
+      "date": "2026-11-26",
+      "topics": [
+        "software-engineering",
+        "ai-business",
+        "ai-and-jobs"
+      ],
+      "description_html": "I often get asked what kind of work research engineers in AI labs like Google DeepMind do. Mostly in the context of software engineers considering getting a job in on…",
+      "_words": "of a in the ai and classical data engineering engineers i labs software storing work asked caching considering context deepmind designing difference do environments eval frontier get getting google is job kind like maintaining metrics mostly neo often on one querying queues research rl rpc running servers serving stack storages system systems there ton training updating what writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://vorushin.github.io/blog/intro",
+      "title": "About me",
+      "description": "My name is Roman Vorushin. I am a Member of Technical Staff at an AI lab, training frontier models. I fell in love with ML and AI back…",
+      "date": "2026-11-26",
+      "topics": [
+        "ai-business",
+        "llms"
+      ],
+      "description_html": "<p></p> <p>My name is Roman Vorushin. I am a Member of Technical Staff at an AI lab, training frontier models.</p> <p>I fell in love with ML and AI back in…</p>",
+      "_words": "i in ai and technical a am class ml org to training 2011 about an andrew archived articles artificial at back blog english fell frontier have here intelligence is lab legendary llm longer love member models moocs my name ng norvig now of peter roman russian sebastian staff thanks the thrun used vorushin with writing",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://vorushin.github.io/blog/best-explanations-llms",
+      "title": "Best explanations of how LLMs work",
+      "description": "I maintain a set of best explanations1 of how LLMs train and work. “LLMs” here is a broad term for the frontier models that create value in 2026. They have more…",
+      "date": "2026-06-07",
+      "topics": [
+        "llms",
+        "using-ai"
+      ],
+      "description_html": "I maintain a set of best explanations1 of how LLMs train and work. “LLMs” here is a broad term for the frontier models that create value in 2026. They have more compo…",
+      "_words": "a are llms the explainers of universal language models that they 2026 and best biological broad but claim components conjecture considering core create creativity deutsch explain explanations1 for frontier have here how humans i in is just maintain model more necessary non on opposite powerful set stoch substrate term than thats their to train use value work world",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "7": 2,
+        "11": 1
+      }
+    }
+  ]
+}

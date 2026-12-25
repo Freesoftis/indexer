@@ -1,0 +1,63 @@
+{
+  "url": "https://www.ethanepperly.com/index.php/feed/",
+  "posts": [
+    {
+      "link": "https://www.ethanepperly.com/index.php/2026/05/20/low-rank-approximation-toolbox-generalized-nystrom-approximation/",
+      "title": "Low-Rank Approximation Toolbox: Generalized Nyström Approximation",
+      "description": "Today, I want to talk about the generalized Nyström approximation, which I regard as the one of the “big three” approaches to constructing a low-rank approximation…",
+      "date": "2026-05-20",
+      "topics": [
+        "optimization",
+        "linear-algebra",
+        "applied-math"
+      ],
+      "description_html": " <p>Today, I want to talk about the generalized Nyström approximation, which I regard as the one of the “big three” approaches to constructing a low-rank approximation to…</p>",
+      "_words": "of the a approximation to and i it with 1 about algebra analysis approaches as big bounds camano chris conditions constructing error faster for generalized is joel joint least linear low matrices matrix meyer mine nystrom one papers possible random randomized rank raphael recent regard sharp sharpest sketched squares structured subject talk this three today tropp two under understanding want what which works",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.ethanepperly.com/index.php/2026/03/03/note-to-self-trace-estimation-with-tensor-products/",
+      "title": "Note to Self: Trace Estimation with Tensor Products",
+      "description": "Let be random vectors and let denote their tensor product . Assume the vectors are isotropic , in the sense that The vector inherits the isotropy property as well .…",
+      "date": "2026-03-03",
+      "topics": [
+        "linear-algebra",
+        "statistics",
+        "estimation"
+      ],
+      "description_html": " <p>Let be random vectors and let denote their <a href=\"https://en.wikipedia.org/wiki/Kronecker_product\">tensor product</a>. Assume the vectors are <a href=\"https://en.wikipedia.org/wiki/Isotropy\">isotropic</a>, in the sense that </p><p> </p>The vector inherits the isotropy property as well . As…",
+      "_words": "the trace as is variance a and estimator let of this vector vectors addressed an are assume avron be been blog bounding by can consequence denote equi estimate estimation for form frequent haim has in inherits isotropic isotropy matrix meyer on product property question random raphael sense such tensor that their to topic unbiased use was we well what",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.ethanepperly.com/index.php/2026/01/16/the-other-markovs-inequality/",
+      "title": "The Other Markov’s Inequality",
+      "description": "If a polynomial function is trapped in a box, how much can it wiggle? This question is answered by Markov’s inequality , which states that for a degree- polynomial…",
+      "date": "2026-01-16",
+      "topics": [
+        "numerical-methods"
+      ],
+      "description_html": " <p>If a polynomial function is trapped in a box, how much can it wiggle? This question is answered by <a href=\"https://en.wikipedia.org/wiki/Markov_brothers%27_inequality\">Markov’s inequality</a>, which states that for a degree- <a href=\"https://en.wikipedia.org/wiki/Polynomial\">polynomial</a> tha…</p>",
+      "_words": "is a it polynomial that this box by can degree first for how if inequality its square the trapped wiggle 1 and answered as bound close come derivative do fastest function holds in into know loose love maps markovs measured much of or polynomials question saturating states them tight to very we whi which within",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "20": 1
+      }
+    }
+  ]
+}

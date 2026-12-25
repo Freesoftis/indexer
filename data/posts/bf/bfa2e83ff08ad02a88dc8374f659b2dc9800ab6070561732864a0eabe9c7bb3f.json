@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.christoolivier.com/feed",
+  "posts": [
+    {
+      "link": "https://blog.christoolivier.com/p/mcp-servers-that-mutate-your-platforminfrastruct",
+      "title": "MCP servers that mutate your platform/infrastructure",
+      "description": "Just when you think we have finally learned some hard won lessons... The AI industrial complex is here tripping over piles of cash shouting “hold my beer!”. Of all…",
+      "date": "2026-04-26",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>Just when you think we have finally learned some hard won lessons... The AI industrial complex is here tripping over piles of cash shouting “hold my beer!”.</p><p>Of all the…</p>",
+      "_words": "of the to all days have my when you a ai be beer cash changes cloud complex daftest deployed deployment encountered engineers finally got half hard has having here hold i idea industrial infrastructure is it just knuckle learned lessons machine make mcp on or out over piles platform production remember ride saying servers shouting some them there things think those thought tripping up was we where white with won works your",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.christoolivier.com/p/bugs-in-gemini-enterprise-that-will",
+      "title": "Bugs in Gemini Enterprise that will break your custom agents",
+      "description": "There is a lot of excitement about Gemini Enterprise, especially if you run in GCP circles. The pitch is simple: Build with Google’s Agent Development Kit (ADK),…",
+      "date": "2026-02-08",
+      "topics": [
+        "gemini",
+        "ai-agents"
+      ],
+      "description_html": "<p>There is a lot of excitement about Gemini Enterprise, especially if you run in GCP circles. The pitch is simple: Build with Google’s Agent Development Kit (ADK), depl…</p>",
+      "_words": "agent is it and enterprise gemini to you a the about add adk assume at been before build but circles complex deploy development encounter engine especially excited excitement expose for gcp get googles great if in ive kit lets like look lot might of perfect pipeline pitch production publish ready run simple sounds space spe that there this too via vision we what when with workflows",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.christoolivier.com/p/are-we-losing-touch-with-reality",
+      "title": "Are we losing touch with reality?",
+      "description": "I was scrolling Hacker News over the weekend when a comment stopped me dead in my tracks. For a moment I stared at it in disbelief, not knowing if what I am reading…",
+      "date": "2026-01-06",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>I was scrolling Hacker News over the weekend when a comment stopped me dead in my tracks. For a moment I stared at it in disbelief, not knowing if what I am reading i…</p>",
+      "_words": "was a comment i the be can coding if in into is it of about ai am and are as assistants at back but dead disbelief engineers epic for from full getting hacker have how imagine industry knowing labelle lively lots made me moment moved my news not on opinions or other our over people positions post reading scrolling section sincere someone stared stopped to tracks trollcraft used weekend what when who whos you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

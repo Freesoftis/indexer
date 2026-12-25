@@ -1,0 +1,64 @@
+{
+  "url": "https://lonelygirlphenomenology.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://lonelygirlphenomenology.bearblog.dev/path-finding/",
+      "title": "Path Finding",
+      "description": "Undiscoverable post for personal use. 节选自《许子东现代文学课》 Excerpted from Xu Zidong on Modern Chinese Literature Translated by Claude Translator’s note: Xu Zidong (许子东,…",
+      "date": "2026-12-19",
+      "topics": [
+        "china",
+        "chinese-culture",
+        "chinese-language"
+      ],
+      "description_html": "<p>Undiscoverable post for personal use.</p> <p>节选自《许子东现代文学课》<br> Excerpted from Xu Zidong on Modern Chinese Literature <br> Translated by Claude<br> Translator’s note:<br> Xu Zidong (许子东, born…</p>",
+      "_words": "in by chinese literature modern excerpted for from shanghai xu zidong 1954 2018 a an and are at better book born claude compulsory course critic drawn english except first here his historian is joint known lectures lingnan literary names note of on people personal pinyin post published publishing surname the translated translators twelve undiscoverable use was 节选自 许子东 许子东现代文学课",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://lonelygirlphenomenology.bearblog.dev/chinese-incels/",
+      "title": "Chinese Incels",
+      "description": "I’m not religious but I’m spiritual. I swear that everything written in this piece about myself is true and everything else that I discuss here is true to my…",
+      "date": "2026-12-18",
+      "topics": [
+        "china",
+        "bear-blog",
+        "spirituality"
+      ],
+      "description_html": "<p>I’m not religious but I’m spiritual. I swear that everything written in this piece about myself is true and everything else that I discuss here is true to my knowledg…</p>",
+      "_words": "the i is my that to about and on only this bear email everything im in myself swear true with all being beings believe blog bloggers but communicate discuss divine domain else exception first has here herman higher knowledge listed me not of page piece power proton punish readers religious spiritual use whichever written you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "6": 3,
+        "11": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://lonelygirlphenomenology.bearblog.dev/chinese-incels-2/",
+      "title": "Chinese Incels",
+      "description": "I’m not religious but I’m spiritual. I swear that everything written in this piece about myself is true and everything else that I discuss here is true to my…",
+      "date": "2026-12-18",
+      "topics": [
+        "china",
+        "bear-blog",
+        "spirituality"
+      ],
+      "description_html": "<p>I’m not religious but I’m spiritual. I swear that everything written in this piece about myself is true and everything else that I discuss here is true to my knowledg…</p>",
+      "_words": "the i is my that to about and on only this bear email everything im in myself swear true with all being beings believe blog bloggers but communicate discuss divine domain else exception first has here herman higher knowledge listed me not of page piece power proton punish readers religious spiritual use whichever written you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "6": 3,
+        "11": 2,
+        "20": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://vuedose.dev/rss",
+  "posts": [
+    {
+      "link": "https://vuedose.dev/guides/how-we-built-our-blog-as-a-full-static-site-with-nuxt-storyblok-and-tailwindcss/",
+      "title": "How we built our blog as a full-static site with Nuxt, Storyblok and TailwindCSS",
+      "description": "This is not just a guide for learning how to create a blog with modern technologies such as Nuxt, Storyblok and TailwindCSS. It's also not another tutorial where the…",
+      "date": "2026-10-05",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<p>This is not just a guide for learning how to create a blog with modern technologies such as Nuxt, Storyblok and TailwindCSS. It's also not another tutorial where the…</p>",
+      "_words": "a this story the to and by how is not out step 0 2 also another as author blog blue built concepts create creates creating design development finely for from go guide in its just learning modern narutodos nuxt of on other pet production project random reading ready show site storyblok such tailwindcss technologies tells that thought through tutorial very vuedose we website where with words youll youre yourself",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://vuedose.dev/the-new-provide-inject-in-vue-3/",
+      "title": "The new Provide and Inject in Vue 3",
+      "description": "In Vue we use props to pass data between components. However, in more complex applications, we may need to pass data across multiple layers to a lower level…",
+      "date": "2022-07-18",
+      "topics": [
+        "ui-components",
+        "dependency-injection"
+      ],
+      "description_html": "<p>In Vue we use <code>props</code> to pass data between components.</p> <p>However, in more complex applications, we may need to pass data across multiple layers to a lower level component…</p>",
+      "_words": "to data in of pass component components more problems props the these we a access across also application applications are arise as be because between bypassed can cases certain complex consuming developers down drilling even for however is known lack layers level libraries lower may multiple need needing or pattern plugins prop providing severe such them themselves this use vue with without",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://vuedose.dev/the-101-guide-to-script-setup-in-vue-3/",
+      "title": "The 101 guide to Script Setup in Vue 3",
+      "description": "With the release of the Composition API, the new component option setup has also made its way into Vue. With this, we no longer need other options in most cases and…",
+      "date": "2022-06-20",
+      "topics": [],
+      "description_html": "<p>With the release of the Composition API, the new component option <code>setup</code> has also made its way into Vue. With this, we no longer need other options in most cases and w…</p>",
+      "_words": "the and of setup component definecomponent options other ref script this vue with write you all also api can cases code components composition const count default export focused from function get has idea import in into is its lang longer made most need new no numbe old option our release rid simpler so that to ts unnecessary want way we within wrapper",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

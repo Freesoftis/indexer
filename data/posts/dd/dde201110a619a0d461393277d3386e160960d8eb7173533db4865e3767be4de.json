@@ -1,0 +1,52 @@
+{
+  "url": "https://alexleung.ca/feed",
+  "posts": [
+    {
+      "link": "https://alexleung.ca/blog/a-desktop-for-my-website/",
+      "title": "A Desktop for My Website",
+      "description": "I turned my blog into a folder and put my…",
+      "date": "2026-12-15",
+      "topics": [
+        "desktops",
+        "blogging"
+      ],
+      "description_html": "I turned my blog into a folder and put my too…",
+      "_words": "my and in a blog folder games i into links old posts programs put resizable still the those to tools turned windows work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://alexleung.ca/blog/chips-challenge-engine-in-the-browser/",
+      "title": "Bringing Chip’s Challenge to the Browser With Tile World",
+      "description": "Tile World already had the Windows rules in C. I…",
+      "date": "2026-12-02",
+      "topics": [
+        "puzzles"
+      ],
+      "description_html": "Tile World already had the Windows rules in C. I use…",
+      "_words": "the in already and around art bay built c controls had i original patch puzzles rules run them then tile to touch used webassembly windows world",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://alexleung.ca/blog/ac-load-flow-newton-raphson/",
+      "title": "Solving AC Load Flow with Newton–Raphson in the Browser",
+      "description": "AC load flow, or power flow, finds a network’s bus voltages and…",
+      "date": "2026-11-07",
+      "topics": [],
+      "description_html": "AC load flow, or power flow, finds a network’s bus voltages and li…",
+      "_words": "and a flow it ac browser built bus by finds flows hand hard how i is line load network networks newton or out power raphson responds shows solves the to tool voltages with work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

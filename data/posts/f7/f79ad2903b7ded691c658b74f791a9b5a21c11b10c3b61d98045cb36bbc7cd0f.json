@@ -1,0 +1,58 @@
+{
+  "url": "https://vyruss.org/blog/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://vyruss.org/blog/pg_statviz-1.3-lock-wait-analysis-postgresql-19.html",
+      "title": "pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays",
+      "description": "The holidays are almost here, and I'm excited to announce release 1.3 of pg_statviz as a small gift for everyone who looks after PostgreSQL servers. pg_statviz is a…",
+      "date": "2026-12-18",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p><a href=\"https://vyruss.org/blog/images/pg_statviz_1.3_hero_large.png\"></a></p> <p>The holidays are almost here, and I'm excited to announce <a href=\"https://github.com/vyruss/pg_statviz/releases/tag/v1.3\"><strong>release 1.3</strong></a> of <a href=\"https://github.com/vyruss/pg_statviz/\"><strong><code>pg_statviz</code></strong></a> as a small gift for everyone who looks after PostgreSQL servers. <code>pg_statviz</code> is a l…</p>",
+      "_words": "a pg for statviz 1 3 and of postgresql snapshots the 19 after ai almost announce are as ask assisted built charts companion cumulative database everyone excited expands extension gift here holidays if im inside into is it its keeps lightweight lock lockwait looks module new on postgresqls python release reports series servers small stat statistics support t that those time to turns utility view who with you your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://vyruss.org/blog/radar-radar-analyst-diagnosing-postgresql-from-one-zip-file.html",
+      "title": "radar + radar-analyst: diagnosing PostgreSQL from one zip file",
+      "description": "At PGConf.EU 2026 in Valencia, I presented radar + radar-analyst: Agentless Diagnostic Snapshots for PostgreSQL , and the recording is now on my YouTube channel.…",
+      "date": "2026-12-14",
+      "topics": [
+        "postgresql",
+        "radar"
+      ],
+      "description_html": "<p><a href=\"https://vyruss.org/blog/images/radar_hero_large.png\"></a></p> <p>At <a href=\"https://2026.pgconf.eu/\">PGConf.EU 2026</a> in Valencia, I presented <strong><a href=\"https://www.postgresql.eu/events/pgconfeu2026/schedule/session/8013-radar-radar-analyst-agentless-diagnostic-snapshots-for-postgresql/\">radar + radar-analyst: Agentless Diagnostic Snapshots for PostgreSQL</a></strong>, and the recording is now on my YouTube channel.</p> <p>Durin…</p>",
+      "_words": "radar the analyst a agentless and blog diagnostic for i in is my on post postgresql snapshots was we what 2026 another answer around asked at channel dia during eu guardrails here how ill it llm no now one pdf pgconf presented promise put q recording slides so someone there time tried valencia view whether why worked write youtube",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://vyruss.org/blog/postgres-scot-dec-2026-data-vault-pg19-whats-next-for-jan.html",
+      "title": "postgres.scot December 2026: Data Vault, PostgreSQL 19 & what's next for January 2027",
+      "description": "Calum Miller and his talk, Data Vault in the age of AI Our last meetup of 2026 took place on Thursday, December 10th, at the University of Edinburgh's Old College .…",
+      "date": "2026-12-11",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p><a href=\"https://vyruss.org/blog/images/dec2026_hero.jpg\"></a> <em>Calum Miller and his talk, Data Vault in the age of AI</em></p> <p>Our last meetup of 2026 took place on Thursday, December 10th, at the University of Edinburgh's <a href=\"https://maps.app.goo.gl/ePKsBFAz5zLcBhGp8\">Old College</a>. Th…</p>",
+      "_words": "and of the a calum data with in miller on our pizza slonik 10th 2026 age ai as at business college consummate decades december director dressed edinburghs engineering evening experience expert festive first for founder his how is it last meetup millersoft old place scottish season should slide software speaker started talk three thursday took university vault was welcome",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

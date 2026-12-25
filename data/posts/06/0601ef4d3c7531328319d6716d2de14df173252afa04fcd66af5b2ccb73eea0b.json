@@ -1,0 +1,63 @@
+{
+  "url": "https://www.curbside.tv/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.curbside.tv/blog/ev-across-america",
+      "title": "Driving across the U.S. in an E.V. - the challenges, the successes, the reality",
+      "description": "My experience driving an EV cross country Can you drive an electric vehicle across the country? That was the question I pondered recently and the only way to…",
+      "date": "2026-04-25",
+      "topics": [
+        "electric-vehicles",
+        "driving"
+      ],
+      "description_html": "<h1>My experience driving an EV cross country</h1><p>Can you drive an electric vehicle across the country? That was the question I pondered recently and the only way to actually…</p>",
+      "_words": "to a an i the drive ev it across and country do only was 200 about actually adverts after all anything but can corvair cross driving electric especially experience five from gasser ill im is just like love makes me mile mod my nuts of okay pondered question range rat recently resto rod see shoe states that think those vehicle want wanted way well what why with would yes you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.curbside.tv/blog/dodge-deora",
+      "title": "Dodge Deora - a custom and a concept",
+      "description": "Some concept cars just stay in the minds of those who have seen them and one of those is the 1967 Dodge Deora. Perhaps the popularity was spurred by this concept…",
+      "date": "2021-03-07",
+      "topics": [
+        "cars"
+      ],
+      "description_html": "<p>Some concept cars just stay in the minds of those who have seen them and one of those is the 1967 Dodge Deora. Perhaps the popularity was spurred by this concept bein…</p>",
+      "_words": "the was of a but concept deora it 1967 and cars dodge in just one those a100 actually as at autorama award awards based being by certainly compact cool cre custom debuting detroit different first have honored hot including is mattels minds nine on or perhaps pickup popularity really ridler seen some spurred stay that them this wasnt wheels who won",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.curbside.tv/blog/fitzpatrick-packard",
+      "title": "The Fitzpatrick Packard in the Joe Bortz collection",
+      "description": "Superstar automotive designers like Harley Earl, Raymond Loewy and Virgil Exner all have a secret. While they can start and even oversee some great designs they…",
+      "date": "2020-06-08",
+      "topics": [
+        "cars",
+        "collecting"
+      ],
+      "description_html": "<p>Superstar automotive designers like Harley Earl, Raymond Loewy and Virgil Exner all have a secret. While they can start and even oversee some great designs they usual…</p>",
+      "_words": "and the in of bortz collection designers have is joe other packard so they 1950 a actually all automotive can cars craftspeople designs different dream earl engineers even exceptional exner first fitzgerald fitzpatrick fo from great happen harley how ideas incredible it like loewy make many oversee raymond secret some start stunning superstar swarms take them those usually virgil while who",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

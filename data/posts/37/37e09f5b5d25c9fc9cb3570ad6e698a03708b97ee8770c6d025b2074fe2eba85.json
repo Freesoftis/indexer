@@ -1,0 +1,60 @@
+{
+  "url": "https://macanorak.com/rss/",
+  "posts": [
+    {
+      "link": "https://macanorak.com/apples-uk-encryption-battle-takes-another-extraordinary-turn/",
+      "title": "Apple’s UK iCloud Encryption Battle Takes Another Extraordinary Turn",
+      "description": "There’s something increasingly Monty Pythonesque about Apple’s ongoing dispute with the UK government over encrypted iCloud data. It’s a little like the Argument…",
+      "date": "2026-12-18",
+      "topics": [
+        "apple",
+        "icloud"
+      ],
+      "description_html": "<p>There’s something increasingly Monty Pythonesque about Apple’s ongoing dispute with the UK government over encrypted iCloud data. It’s a little like the <a href=\"https://www.youtube.com/watch?v=TpQlyUjp3vM&amp;pp=ygUPYXJndW1lbnQgY2xpbmlj&amp;ref=macanorak.com\">Argument Clin…</a></p>",
+      "_words": "the a about apple argument government it of to with an and apples argue best capability challenge clinic confirm could data deny determined dispute encrypted everything except had having icloud increasingly insisting is issued its like little monty neither nor notice ongoing order over part pythonesque r secret seems sketch something spent stonewalling substance tcn technical that theres trying two uk whether years",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://macanorak.com/the-uk-wants-to-write-the-rules-for-an-ai-revolution-it-doesnt-control/",
+      "title": "The UK Wants to Write the Rules for an AI Revolution It Doesn’t Control",
+      "description": "The UK is very interested in AI safety. The national conversation has moved beyond excitement about productivity, economic growth and whatever clever things the…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-regulation",
+        "ai-risks",
+        "ai"
+      ],
+      "description_html": "<p>The UK is very interested in AI safety. The national conversation has moved beyond excitement about productivity, economic growth and whatever clever things the lates…</p>",
+      "_words": "the who ai and can is it to uk a about accepted advances andy back beyond burnham centre clever controls conversation current deposed do economic excitement faster gets getting growth happens has hasnt his if in interested into itself keen kingdom latest like loss manage mini models monarch moved much national now of prime productivity put quite rules safety set stage stuff than things uncomfortable very we were what whatever",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://macanorak.com/just-because-you-can-build-an-app-doesnt-mean-you-want-to/",
+      "title": "Everyone Can Build an App Now. Most People Still Won’t.",
+      "description": "In his recent piece on the threat agentic AI may pose to Apple’s existing software model, Jason Snell makes an observation: the people currently experimenting with…",
+      "date": "2026-12-15",
+      "topics": [
+        "using-ai",
+        "app-development",
+        "ai-agents"
+      ],
+      "description_html": "<p>In his <a href=\"https://sixcolors.com/post/2026/12/apple-apps-ios-and-the-agentic-ai-threat/?ref=macanorak.com\">recent piece</a> on the threat agentic AI may pose to Apple’s existing software model, Jason Snell makes an observation: the people currently experimenting with th…</p>",
+      "_words": "the snell to with ai and people adopters agentic agents an apples apps are as bleeding building currently dispatches early edge enjoy enthusiasts existing experimenting exploring from future g his in its jason latest limits makes mark may model not observation of on piece population pose possible provide pushing recent representative responding software suggests technology they theyre threat tools us was whats who wider",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

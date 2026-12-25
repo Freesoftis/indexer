@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.faridnsh.ninja/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.faridnsh.ninja/fast-and-secure-cloud-delivery-in-regulated-industries",
+      "title": "Fast and Secure Cloud Delivery in Regulated Industries",
+      "description": "I've been working on AWS infrastructure platform teams for more than five years now. A general problem I keep coming back to is how to balance security, freedom, and…",
+      "date": "2026-06-16",
+      "topics": [
+        "cloud",
+        "aws"
+      ],
+      "description_html": "<p>I've been working on AWS infrastructure platform teams for more than five years now. A general problem I keep coming back to is how to balance security, freedom, and…</p>",
+      "_words": "to and it do in is problem teams the we a about also an aws back balance be been before bigger build cloud coming deploy efficiently else enabling enough even everything five for freedom general guardrail have having how i industries infrastructure isnt ive keep know let me more now on platform productivity prove regulated reliable s secure security shows so someone than this up what where while without word working years",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.faridnsh.ninja/mob-programming-an-enigma-machine-a-coding-dojo-experiment",
+      "title": "Mob Programming an Enigma Machine: A Coding Dojo Experiment",
+      "description": "Last night, I went to a Coding Dojo meetup event on Meetup.com, Programming Dojo Utrecht meetup, hosted by Rentman! They advertised that we were going to do…",
+      "date": "2026-05-14",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<p>Last night, I went to a Coding Dojo meetup event on Meetup.com, <a href=\"https://www.meetup.com/programming-dojo-utrecht\">Programming Dojo Utrecht</a> meetup, hosted by Rentman! They advertised that we were going to do something…</p>",
+      "_words": "a dojo i meetup part programming to was and going in mob on what about actually advertised before by called chaotic code coding com curious do event followed format group hackathon had happen hosted how joined last never night of or out pan people puzzle rentman scie single so something story that they together tried up utrecht we went were whole working would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.faridnsh.ninja/unraveling-aurora-dsql-pricing",
+      "title": "Unraveling Aurora DSQL Pricing",
+      "description": "Aurora DSQL has been in general availability, but it is still a new service and there are many unknowns about it. The pricing model is also new and different from…",
+      "date": "2026-04-28",
+      "topics": [
+        "pricing",
+        "aws"
+      ],
+      "description_html": "<p>Aurora DSQL has been in general availability, but it is still a new service and there are many unknowns about it. The pricing model is also new and different from oth…</p>",
+      "_words": "and the i in it to 2025 aurora been dsql is new so there a about added also appear are around availability available aws billing but detailed did different docs earlier experiment formulas from general had has have here how late later majority many model not november october of other practice pricing service services something speculate still they this understand unknowns update wanted were work works",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

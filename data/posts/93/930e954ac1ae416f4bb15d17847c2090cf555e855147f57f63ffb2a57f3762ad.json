@@ -1,0 +1,45 @@
+{
+  "url": "https://acko.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://acko.net/blog/curvature-beziers/",
+      "title": "Curvature Beziers",
+      "description": "Improving on a timeless recipe The bezier curve is a staple of CAD and computer graphics. Like Bic pens, the design is decades old…",
+      "date": null,
+      "_words": "the and in bezier a by curve is of 1959 1960s animation appeal as at bic cad casteljau choice computer conceived de decades default design enduring everywhere find graphics illustration improving its lies like often old on only or paul pens pierre recipe refined renault s staple them theyre timeless tools various youll",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://acko.net/blog/the-l-in-llm-stands-for-lying/",
+      "title": "The L in \"LLM\" Stands for Lying",
+      "description": "On Evitability in Use of AI If the hype is to be believed, software development as we know it is over. Strangely though, despite now…",
+      "date": null,
+      "_words": "the of it and as hype is a ai amounts barely be being believed despite development did drives enormous ever evitability feel function gigaton if in infrastructure into its know llm look metric money mostly now on over poured powered results same software strangely surrounding technology theres they though to tooling undeniable use w we years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://acko.net/blog/html-is-dead-long-live-html/",
+      "title": "HTML is Dead, Long Live HTML",
+      "description": "Rethinking DOM from first principles Browsers are in a very weird place. While WebAssembly has succeeded, even on the server, the…",
+      "date": null,
+      "_words": "the a dom is you 10 access accessing ago apis are as asked browsers but client did enthusiasts even feels first from glue has in it its js just largely minimal native not on only option place principles problem question rethinking same server solved some still succeeded tell that to very via want wasm web webassembly weird while why will with would years",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

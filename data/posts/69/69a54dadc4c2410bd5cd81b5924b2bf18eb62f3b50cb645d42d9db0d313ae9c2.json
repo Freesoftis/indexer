@@ -1,0 +1,38 @@
+{
+  "url": "https://www.philipzucker.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.philipzucker.com/mixed_prefix_unification/",
+      "title": "Unification Under Mixed Prefix with Ordered Rigid and Meta Vars",
+      "description": "It is a fairly ubiquitous phenomenon that you have unification variables with stuff they are…",
+      "date": "2026-12-11",
+      "_words": "stuff they in is to variables a about allowed and are arent cant come constraints contain context even fairly from have it not notion of often phenomenon reflected scoping should solve talk that the these turn ubiquitous unification which with you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.philipzucker.com/forest_terms3/",
+      "title": "Atomic Type Theory and Renouncing Forest Terms",
+      "description": "An idea I’ve been interested in…",
+      "date": "2026-11-30",
+      "_words": "an and been features finitize idea in interested is ive of out stripping the them theory to try type",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.philipzucker.com/knuckle5/",
+      "title": "Knuckledragger Update: Halmos Set Theory, Pretty Printing, and Emotions",
+      "description": "Got a fresh wind on Knuckledragger…",
+      "date": "2026-11-27",
+      "_words": "a com https knuckledragger as assistant fresh github got kdrag library my on philzook58 proof python shallow wind www z3",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://www.petra-wille.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.petra-wille.com/blog/a-look-at-the-year-ahead",
+      "title": "What I’m dedicating 2027 to: A look at the year ahead",
+      "description": "It's that time of year again! Every December, I take a moment to look back at the past 12 months and to look ahead to the next ones. (If you'd like to read last…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>It's that time of year again! Every December, I take a moment to look back at the past 12 months and to look ahead to the next ones. (If you'd like to read last year’…</p>",
+      "_words": "of the to a and at i it its look next that year 12 2026 52nd about again ahead as back been can client course december didnt dreaming edition end ended entered every evolution feet few final find finishing heart here if last leadership like long loo mail moment months my on ones own past phase planned product programs read sent standing take teams term their things time was wed while with years you youd",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.petra-wille.com/blog/what-most-roadmaps-get-wrong",
+      "title": "The False Sense of Predictability: What Most Roadmaps Get Wrong (And What to Do Instead)",
+      "description": "It’s planning season again. Budgets are being negotiated, and in many product organizations, next year's roadmap is being put together right now. Over the last few…",
+      "date": "2026-12-03",
+      "topics": [
+        "predictions",
+        "software-engineering",
+        "product-management"
+      ],
+      "description_html": " <p>It’s planning season again. Budgets are being negotiated, and in many product organizations, next year's roadmap is being put together right now. Over the last few we…</p>",
+      "_words": "of a and the being came few next roadmap to with across again all are at attached budgets committed companies date different each engineering example far features had how i in into is it its last like lists long looked many negotiated not now organizations over planning product put question reaching release right roadmaps season set teams textbook that them these they together two unfortunately up very weeks year years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.petra-wille.com/blog/what-i-brought-home-from-lagos",
+      "title": "What I Brought Home from Lagos",
+      "description": "When Chidi Afulezi , Nkem Nweke and Christian Idiodi invited me to the Inspire Africa Conference in Lagos , I knew right away that I wanted to go. I'm the one who…",
+      "date": "2026-11-25",
+      "topics": [
+        "nigeria",
+        "africa"
+      ],
+      "description_html": "<p>When <a href=\"https://www.linkedin.com/in/cafulezi/\">Chidi Afulezi</a>, <a href=\"https://www.linkedin.com/in/nkemnweke/\">Nkem Nweke</a> and <a href=\"https://www.svpg.com/team/christian-idiodi/\">Christian Idiodi</a> invited me to the <a href=\"https://www.inspireafricaconference.com/\">Inspire Africa Conference in Lagos</a>, I knew right away that I wanted to go. I'm the one who keeps…</p>",
+      "_words": "the and of out for i people to knew me product than we who africa afulezi as away because bubble build building chidi christian conference country different do else every everyone get go idiodi im important in inspire invited it just keeps lagos live lives many more nkem now nweke often one organization products reminding right that their then users very wanted was when why",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

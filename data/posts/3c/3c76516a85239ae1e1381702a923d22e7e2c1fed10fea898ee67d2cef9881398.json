@@ -1,0 +1,57 @@
+{
+  "url": "https://www.perbang.dk/feed/",
+  "posts": [
+    {
+      "link": "https://www.perbang.dk/esp32-ble-detection-system/",
+      "title": "Project: ESP32 BLE Presence, Device Learning & Location System",
+      "description": "1. Project purpose Build a distributed Bluetooth Low Energy (BLE) detection system integrated with Home Assistant. The system will use one or more ESP32 devices…",
+      "date": "2026-10-02",
+      "topics": [
+        "esp32",
+        "smart-home",
+        "bluetooth"
+      ],
+      "description_html": " <h2>1. Project purpose</h2> <p>Build a distributed Bluetooth Low Energy (BLE) detection system integrated with Home Assistant.</p> <p>The system will use one or more ESP32 devices runni…</p>",
+      "_words": "devices assistant ble esp32 home the a as is system 1 allowi and are assigned bedroom bluetooth build database detect detection device distributed each energy entrance esphome familiar for garage hallway integrated kitchen learning living location low main maintaining more nearby observations one or physical project purpose report responsible room running scanners such to use which will with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.perbang.dk/setup-a-vinyl-cutter-in-linux/",
+      "title": "Howto: Setup a vinyl cutter / plotter in Linux using Inkscape",
+      "description": "This Linux setup guide is tested with a Redsail RS720C on Ubuntu and Linux Mint. Note on Inkscape extensions (Inkcut / others) No additional Inkscape extensions were…",
+      "date": "2026-04-19",
+      "topics": [],
+      "description_html": " <p>This Linux setup guide is tested with a Redsail RS720C on Ubuntu and Linux Mint.</p> <p><strong>Note on Inkscape extensions (Inkcut / others)</strong></p> <p>No additional Inkscape extensions were…</p>",
+      "_words": "inkscape this setup the extensions for in inkcut linux on redsail rs720c with 1 a additional and built cutter cutters directly export functionality guide guides however if important installe installing is jobs like mint necessary no not note of or others plot plotters recommend remove required sending snap some tested to tools ubuntu using version vinyl was were works",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.perbang.dk/exploring-the-clc-color-space-in-3d/",
+      "title": "Exploring the CLC Color Space in 3D",
+      "description": "The CLC (Chroma–Luma Cone) Color Space is a geometric, RGB-derived model designed to make color visualization more intuitive. Unlike traditional 2D representations…",
+      "date": "2025-11-28",
+      "topics": [
+        "digital-color",
+        "colors"
+      ],
+      "description_html": " <p>The CLC (Chroma–Luma Cone) Color Space is a geometric, RGB-derived model designed to make color visualization more intuitive. Unlike traditional 2D representations li…</p>",
+      "_words": "clc to a chroma color colors cone h hsv rgb with 0 1 255 2d 3d allowing and are between brightness channel converted derived designed double each easier explore for from geometric how hsl hue in inputs into intuitive is like luma make manipulation maps meaningful model more or ranging relationships representations space standard starts structure the these traditional unlike values visualization visually way works you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://ablerism.micro.blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://ablerism.micro.blog/2026/12/17/i-am-going-to-drag.html",
+      "title": null,
+      "description": "I am going to drag myself…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>I am going to <em>drag</em> myself t…</p>",
+      "_words": "to am but cell drag every for going gym hibernate i myself the wants weeks",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://ablerism.micro.blog/2026/12/15/the-regret-economy.html",
+      "title": "the regret economy",
+      "description": "Derek Thompson : “In this interpretation, the problem with social media isn’t that it’s a guilty pleasure; the problem is that, for many people, it is hardly what…",
+      "date": "2026-12-16",
+      "topics": [
+        "obsession",
+        "regret"
+      ],
+      "description_html": "<p><a href=\"https://substack.com/home/post/p-225503928\">Derek Thompson</a>:</p> <p>“In this interpretation, the problem with social media isn’t that it’s a guilty pleasure; the problem is that, for many people, it is hardly what any…</p>",
+      "_words": "i a that and is pleasure the between conflict guilty it problem 21st about agency all any at bad but called century choice condition deeper derek didnt enjoy existential feel for friends hadnt hardly have in interpretation isnt its joy like many media more much my or people philosopher pride produces psychologist show social spe telling this thompson very what wish with would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ablerism.micro.blog/2026/12/12/i-have-so-much-to.html",
+      "title": null,
+      "description": "I have so much to tell you all about the birthing and dying architecture studio.…",
+      "date": "2026-12-12",
+      "topics": [
+        "schools",
+        "cakes"
+      ],
+      "description_html": "<p>I have so much to tell you all about the birthing and dying architecture studio. Shown…</p>",
+      "_words": "cake have i the about accomplishment all an and apparently architecture arranged birthing called could decor dying eye from group here lol loved more much not shown side so some something students studio tell that this to writer you",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

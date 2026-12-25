@@ -1,0 +1,56 @@
+{
+  "url": "https://chriswarrick.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://chriswarrick.com/blog/2026/05/06/certified-100-percent-slop/",
+      "title": "Certified 100% Slop",
+      "description": "Recently, a port of Notepad++ to macOS has been making the rounds online, mainly due to the project using the Notepad++ name without permission and in breach of the…",
+      "date": "2026-05-06",
+      "topics": [],
+      "_words": "the to of github in is it notepad++ port trademark a account accounts after ai all and anthropics any are attention authors been belongs breach but claude contributors deserve dispute does down due has its just llm macos mainly making middle name nextpad++ one online or original page permission project recently renamed rounds section slop specifically there this three use using was way without",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://chriswarrick.com/blog/2026/03/04/docker-in-wsl-a-no-frills-guide/",
+      "title": "Docker In WSL: A No-Frills Guide",
+      "description": "Docker is great, but how do you run Linux containers on Windows? In WSL, of course. The Docker Desktop application is certainly an option, but it eats up a lot of…",
+      "date": "2026-03-04",
+      "topics": [
+        "wsl",
+        "docker"
+      ],
+      "_words": "docker it of up also an but course desktop is its ram the to windows with wsl you 2 2026 598 a after all and application based basic because certainly chatbot consumption containers do does eats electron great gui has how if in installer integration just less linux llm lot makes mb on option really run set simpler some something straightforward takes thanks want what",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://chriswarrick.com/blog/2026/02/16/i-wrote-yet-another-blog-generator/",
+      "title": "I Wrote YetAnotherBlogGenerator",
+      "description": "Writing a static site generator is a developer rite of passage. For the past 13 years, this blog was generated using Nikola . This week, I finished implementing my…",
+      "date": "2026-02-16",
+      "topics": [
+        "python",
+        "programming-languages",
+        "static-site-generators"
+      ],
+      "_words": "is the for i it why a but generator no this to would 13 and blog c# code continue developer do ecosystem either especially fast find finished fun generated happy have how im implementing in itself language longer me might my named nikola not noticed of ok out own packaging passage past python reading rite site static that unoriginally use using was week with writing years yetanotherbloggenerator you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

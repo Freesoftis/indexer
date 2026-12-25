@@ -1,0 +1,42 @@
+{
+  "url": "https://blog.qskousen.info/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.qskousen.info/is-alignment-ruining-ai",
+      "title": "Is alignment ruining AI?",
+      "description": "Let’s get this out of the way first: I understand why alignment exists, and I think that to a degree it is important. If someone can open up your model and say “hack…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-risks",
+        "llms"
+      ],
+      "description_html": "<p>Let’s get this out of the way first: I understand why alignment exists, and I think that to a degree it is important. If someone can open up your model and say “hack…</p>",
+      "_words": "that a and is are the to alignment be can i if it llms model my problem someone your ai belief big competitor current degree do easily exists first from get great hack harass impacting important lets need negatively of off online open out powerful practices providers races safeguards said say some they think this tools understand up used usefulness way why",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://blog.qskousen.info/why-not-discord",
+      "title": "Why not Discord?",
+      "description": "You probably got here from a link from one of my projects that links to my self-hosted Fluxer instance, because you were wondering “Why don’t you just use Discord…",
+      "date": "2026-10-17",
+      "topics": [
+        "discord"
+      ],
+      "description_html": "<p>You probably got here from a link from one of my projects that links to my <a href=\"https://chat.syf.me/invite/T2JOigIZ\">self-hosted</a> <a href=\"https://fluxer.app\">Fluxer</a> instance, because you were wondering “Why don’t you just use Discord for…</p>",
+      "_words": "discord a that use you community everyone fluxer from is my nearly the to why account all and answer as because blog can central communities dont else exists for got has here hosted i in instance issue it join just like link links main needed of one over place post pri probably problems projects question self so this ubiquitous update were who with wondering would your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

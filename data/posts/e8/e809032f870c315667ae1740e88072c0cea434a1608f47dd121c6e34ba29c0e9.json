@@ -1,0 +1,50 @@
+{
+  "url": "https://www.dirtyfeed.org/feed/",
+  "posts": [
+    {
+      "link": "https://www.dirtyfeed.org/2026/12/closedown/",
+      "title": "Closedown",
+      "description": "What’s the most important thing happening in the world of the BBC this week? No, not this , don’t be silly. We are allergic to the news agenda around here. No, the…",
+      "date": "2026-12-17",
+      "topics": [],
+      "_words": "the as bbc is 24 dont for news no of she this years 1 10 15pm 16th 5 a after agenda allergic aly alyson and announcer are around bbcs be biggest but channels continuity december director final happening her here i important in into leaving link lovely most network not on one ot playout pointless really silly slorach sounds tell that thing those to was we week whats with worked world yes",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.dirtyfeed.org/2026/12/edith-squared/",
+      "title": "Edith2",
+      "description": "If you’re unlucky enough to have a certain kind of brain, you have one of those shows. You know, the kind which far too many of your thoughts are filtered through.…",
+      "date": "2026-12-05",
+      "topics": [
+        "shows",
+        "television"
+      ],
+      "_words": "of for its the you a by doctor have isnt kind to which who about always an any are at awful be brain british buffy can certain decades development directly dwarf enough far filtered genre given how if inspired just know lot made many me now one others over point rarely red seeing seems show shows some television tell there this those thoughts through too unhelpful unlucky what worked your youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.dirtyfeed.org/2026/12/sounds-like-christmas/",
+      "title": "Sounds Like Christmas",
+      "description": "Since at least 2010, I’ve been threatening to put together a Christmas mix of various fun tracks which I enjoy. So far, I have resolutely failed to achieve this.…",
+      "date": "2026-12-01",
+      "topics": [],
+      "_words": "of a to christmas four i making than 2010 2026 achieve actually amount at audacity been brand by compilations darrell doing enjoy failed far for friend fun good has have in include instalment ive least less maclaine magical managed meanwhile mix mixes my new no often overlooked prodding put rather release resolutely same simply since so something songs that the thing this those threatening time together total tracks various warily which",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

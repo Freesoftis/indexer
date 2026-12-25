@@ -1,0 +1,44 @@
+{
+  "url": "https://www.gauravmakhecha.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.gauravmakhecha.com/posts/2026/what-s-the-best-way-to-keep-two/",
+      "title": "What's the best way to keep two computers in sync?",
+      "description": "What's the best way to keep two computers in sync? Asking for myself. Setting up a new laptop and…",
+      "date": "2026-12-02",
+      "_words": "a the and are in way asking best computers correctly dotfiles effort especially everything few for git i is it keep laptop managing more moving myself new obvious on plus repo setting surprises sync taking than things thought time to two up usual whats when you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.gauravmakhecha.com/posts/2026/you-can-t-learn-swimming-by-attending/",
+      "title": "You can't learn swimming by attending a session on swimming",
+      "description": "You can't learn swimming by attending a session on swimming. Same goes for selling a car. So, an…",
+      "date": "2026-11-25",
+      "_words": "the a ai in swimming added an and arena attending automobile by cant car company customer different does for goes it learn on our person persona play plays role sales same selling session so something teaching their they to tool trainer training tried you",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.gauravmakhecha.com/posts/2026/we-upgrade-our-code-dependencies-every-few-weeks/",
+      "title": "We upgrade our code dependencies every few weeks",
+      "description": "We upgrade our code dependencies every few weeks. AI models need it even more often. Last month, a…",
+      "date": "2026-11-18",
+      "topics": [],
+      "_words": "5 18 haiku as it its of same the version we 1 20th 4 9 a ai at big brother came claude code cost dependencies even every few gave last models month more need new often our out previous questions score sonnet upgrade weeks",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

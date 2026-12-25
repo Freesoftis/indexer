@@ -1,0 +1,57 @@
+{
+  "url": "https://www.popsci.com/arcio/rss/",
+  "posts": [
+    {
+      "link": "https://www.popsci.com/environment/international-landscape-photographer-of-the-year-2026-winners/",
+      "title": "16 breathtaking images from International Landscape Photographer of the Year 2026",
+      "description": "Only in Yemen’s Socotra archipelago can you find native Dragon blood trees ( Dracaena cinnabari ). The iconic trees look a bit like upside down umbrellas and make…",
+      "date": "2026-12-19",
+      "topics": [
+        "landscapes"
+      ],
+      "description_html": " <p>Only in Yemen’s Socotra archipelago can you find native Dragon blood trees (<em>Dracaena cinnabari</em>). The iconic <a href=\"https://www.popsci.com/learn-to-identify-trees/\">trees</a> look a bit like upside down umbrellas and make for t…</p>",
+      "_words": "the a of trees and blood dragon for landscape photographer socotra terwindt adenium archipelago below bit by can captured cinnabari dazzling desert down dracaena earned find framed iconic image in international like look make max milky native netherlands obesum only perfect prestigious rose seen stunning subject title to traveled tree two umbrellas under upside way yemen yemens you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.popsci.com/environment/chesapeake-bay-dead-zone-report-2026/",
+      "title": "Chesapeake Bay performs well on its annual ‘Dead Zone’ report card",
+      "description": "While a dead zone appears in Chesapeake Bay every year, this year’s was one of the smallest and most short-lived since records began in 1985. Dead zones are the…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <p>While a <a href=\"https://www.popsci.com/science/gulf-of-mexico-dead-zone/\">dead zone</a> appears in Chesapeake Bay every year, this year’s was one of the smallest and most short-lived since records began in 1985.</p> <p>Dead zones are the resul…</p>",
+      "_words": "and dead in the can zones as bay chesapeake its of or oxygen size zone 1985 2026 a activity annual appears aquatic are be began by card change come decrease either every go harm has human hypoxia hypoxic less life lived most natural one overall peak records report result short showed since smallest than that they this triggered usual was water way well when while year years",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.popsci.com/diy/how-to-block-content-protect-kids-netflix-tech-tips/",
+      "title": "The parent’s guide to blocking content on Netflix",
+      "description": "Netflix has lots of great content, with plenty of it geared toward kids. If you’re looking to keep youngsters entertained and educated, point them to titles like…",
+      "date": "2026-12-19",
+      "topics": [
+        "netflix",
+        "kids-online-safety",
+        "children"
+      ],
+      "description_html": " <p>Netflix has lots of great content, with plenty of it geared toward kids. If you’re looking to keep youngsters entertained and educated, point them to titles like <em>Sesa…</em></p>",
+      "_words": "and kids the to as blocking content for of them with you your a accounts adjust arent at based be best can children come default educated entertained even far foolproof from geared go great has hilda hours however if it keep like looking lots may netflix on or plenty point profile restrictions sesame settings shows sorted specific street that theyll titles toward unsuitable want whats youngsters youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

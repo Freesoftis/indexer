@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.lorenzano.eu/rss/",
+  "posts": [
+    {
+      "link": "https://blog.lorenzano.eu/f-strings-for-pulsar-and-pharo/",
+      "title": "F-Strings for Pulsar (and Pharo)",
+      "description": "In Pharo, as in Smalltalk in general, building a string with dynamic parts means gluing pieces together: 'Hello, ' , name , '! You have ' , unreadCount , ' unread…",
+      "date": "2026-09-29",
+      "topics": [
+        "strings"
+      ],
+      "description_html": "<p>In Pharo, as in Smalltalk in general, building a string with dynamic parts means gluing pieces together:</p><pre><code>'Hello, ' , name , '! You have ' , unreadCount , ' unread mess…</code></pre>",
+      "_words": "the in string a you interpolation and are as building called code commas community constant dynamic expressions f fills for from general gluing hard have hello hunting i inherited is it lets line literal means messages middle name naming not of often parts pharo pieces python read sentences separate smalltalk strings text that think to together unread unreadcount we what with write",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://blog.lorenzano.eu/git-rivera-graph-in-pulsar/",
+      "title": "Git Rivera graph in Pulsar",
+      "description": "As part of the work on Pulsar, I recently implemented a Pharo version of git-rivera , a very efficient text-based Git log graph viewer written in Go. I wanted to use…",
+      "date": "2026-09-22",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>As part of the work on Pulsar, I recently implemented a Pharo version of <a href=\"https://github.com/0xf0xx0/git-rivera?ref=blog.lorenzano.eu\">git-rivera</a>, a very efficient text-based Git log graph viewer written in Go.</p><p>I wanted to use th…</p>",
+      "_words": "the a in git i pharo pulsar and graph implemented is of on part that version approach as based bindings commit component directly efficient generated generator go history important integrated integration its lazily libgit2 log project provides recently repositories river rivera same so spec text to tool traverses use using very viewer wanted with work written",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.lorenzano.eu/pulsar-at-esug-2026/",
+      "title": "Pulsar at ESUG 2026",
+      "description": "At ESUG this year —2026, for those reading this from the future— I presented Pulsar , a new IDE for Pharo, with a strong focus on coding. That may sound like an…",
+      "date": "2026-09-07",
+      "topics": [],
+      "description_html": "<p>At ESUG this year —2026, for those reading this from the future— I presented <strong>Pulsar</strong>, a new IDE for Pharo, with a strong focus on coding.</p><p>That may sound like an obvious…</p>",
+      "_words": "the a for it an focus from generative ide in obvious of on pulsar so this to tools 2026 after agents all and at but can ce change close code coding comes days doing esug fairly form future help i idea is like may navigate new not perhaps pharo presented programmers programming rad reading reborn should simple sound stay strong system that these thing those understand while with year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "18": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "url": "https://rss.bacon.boutique/bimblingbybike.rss",
+  "posts": [
+    {
+      "link": "https://bimblingbybike.com/blog/bimbling-by-anything-but-bike",
+      "title": "Bimbling By Anything But Bike",
+      "description": "We’ve not ridden our bikes for ages. Like, a month or so. Given that we didn’t own a car for some years prior to leaving Blighty, this is unheard of (aside from…",
+      "date": "2026-12-13",
+      "topics": [
+        "cycling"
+      ],
+      "description_html": "We’ve not ridden our bikes for ages. Like, a month or so. Given that we didn’t own a car for some years prior to leaving Blighty, this is unheard of (aside from durin…",
+      "_words": "our we a for of to weve about bikes getting not the ages aside becks bik blighty but by car change course covid didnt domain during encounter fallen from funny given here how in into is leaving like long misinformation month need needed or over own pack part point prior protracted quite reached received ridden ship since so some sparked that there this unheard way web were where with years yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://bimblingbybike.com/blog/cruising",
+      "title": "Cruising",
+      "description": "“Cruising” means different things to different people. To me, I thought it would only ever mean driving around seafronts in souped-up motors. Something I am…",
+      "date": "2026-12-10",
+      "topics": [
+        "travel",
+        "air-travel",
+        "oceans"
+      ],
+      "description_html": "“Cruising” means different things to different people. To me, I thought it would only ever mean driving around seafronts in souped-up motors. Something I am delighted…",
+      "_words": "to i in a am different it life mean on other over the this we would alongside and around as by choices choose cross cruising delighted driving environmental ever fly folk for fully gas getting guzzling have imagined is lavish made many me means motors my never not of only people point posts previous reasons say seafronts seas ship sits something souped stack that things thought touched up weve with ye",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://bimblingbybike.com/blog/cycle-magazine",
+      "title": "Cycle Magazine",
+      "description": "As Cycling UK members, we used to love receiving our copy of Cycle magazine in the post. The magic of leafing through pages in a comfy chair, with a cuppa, was hard…",
+      "date": "2026-12-10",
+      "topics": [
+        "cycling",
+        "magazines"
+      ],
+      "description_html": "As Cycling UK members, we used to love receiving our copy of Cycle magazine in the post. The magic of leafing through pages in a comfy chair, with a cuppa, was hard t…",
+      "_words": "a of the to about in cycling have it magazine was we an and anothe are article as beat been chair comfy copy crammed cuppa cycle edition especially everyday full got hard i inspiration inspiring is leafing long love lyrical magic members november october our pages passionate post published real receiving so source stories subject tales through travellers treat uk used wax when with wrote you",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

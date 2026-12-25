@@ -1,0 +1,43 @@
+{
+  "url": "https://dailyexplorations.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://dailyexplorations.bearblog.dev/learning-the-elephant/",
+      "title": "Learning the elephant",
+      "description": "In between sets, taking off the make up, and the costume of the bear.…",
+      "date": "2026-12-12",
+      "topics": [],
+      "_words": "the bear elephant in of and between breathing costume hands holding into last make mask mounting my new off out sets shedding skin stepping taking up while",
+      "_counts": {
+        "0": 8,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://dailyexplorations.bearblog.dev/will-i-or-wont-i/",
+      "title": "Will I or Won't I",
+      "description": "Will I go…",
+      "date": "2026-11-21",
+      "topics": [],
+      "_words": "i did yes exploring go there will",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://dailyexplorations.bearblog.dev/hold-the-line/",
+      "title": "Hold the line",
+      "description": "Steady hand, balancing the ball…",
+      "date": "2026-11-19",
+      "topics": [],
+      "_words": "the as balancing ball breathe everything hand is it of on pyramid relax should steady top",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://vijay.eu/index.xml",
+  "posts": [
+    {
+      "link": "https://vijay.eu/projects/exfiltration-simulator/",
+      "title": "AI Agent Exfiltration Simulator",
+      "description": null,
+      "date": "2026-12-17",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://vijay.eu/projects/apex-alpine/",
+      "title": "Apex Alpine",
+      "description": null,
+      "date": "2026-12-16",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://vijay.eu/posts/model-audit-skill/",
+      "title": "Catch silent model downgrades in Claude Code",
+      "description": "How do you know Claude Code doesn’t silently downgrade Fable 5 to Opus for some of your tasks? Recently Anthropic restored access to Fable 5 with a twist. From their…",
+      "date": "2026-07-04",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p></p> <p>How do you know Claude Code doesn’t silently downgrade Fable 5 to Opus for some of your tasks?</p> <p>Recently Anthropic restored access to Fable 5 with a twist. From their <a href=\"https://www.anthropic.com/news/redeploying-fable-5\">…</a></p>",
+      "_words": "to how opus requests shows 4 5 8 a do fable in know sent some that the with you access ago and answer anthropic blocked blog built claude code commands context cost days debugging doesnt dont downgrade fable5 few for from get i is it many might mind model of post question quota recently restored set silently spend started tasks their twist understood usage were when your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

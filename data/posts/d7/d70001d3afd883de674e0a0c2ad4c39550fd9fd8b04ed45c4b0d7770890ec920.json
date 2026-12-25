@@ -1,0 +1,64 @@
+{
+  "url": "https://jasonfrels.com/feed/",
+  "posts": [
+    {
+      "link": "https://jasonfrels.com/2026/12/05/fall-colors-the-polarized-edition/",
+      "title": "Fall Colors: The Polarized Edition",
+      "description": "I went out to Inks Lake, ostensibly to shoot wildlife I suppose, but as I was hiking near the edge of the lake looking for osprey and whatnot, I found the golden…",
+      "date": "2026-12-05",
+      "topics": [
+        "photography",
+        "autumn"
+      ],
+      "description_html": " <p>I went out to Inks Lake, ostensibly to shoot wildlife I suppose, but as I was hiking near the edge of the lake looking for osprey and whatnot, I found the golden hour…</p>",
+      "_words": "the i to a and in lake my as for it of on 200mm 24 about also animals around backpack be but carrying case cloud cross dared edge fit focused foliage forgot found golden had happened have hiking hour inks lens light looking luck near opposite osprey ostensibly out polarizer reflected set shining shoot shore sky so sunset suppose that trees tripod up was went whatnot while wildlife would",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jasonfrels.com/2026/11/28/golden-hour-and-sunset/",
+      "title": "Golden Hour and Sunset",
+      "description": "I have a couple of photos from an overlook at the Balcones Canyonlands National Wildlife Refuge taken while hiking a few days ago. I have shot photos from the…",
+      "date": "2026-11-28",
+      "topics": [
+        "sunsets",
+        "photography",
+        "autumn"
+      ],
+      "description_html": " <p>I have a couple of photos from an overlook at the Balcones Canyonlands National Wildlife Refuge taken while hiking a few days ago. I have shot photos from the overloo…</p>",
+      "_words": "the a i across and from have in many of overlook photos sunlight taken to afternoon ago an areas as at balcones canyonlands clouds contrasting couple days during enjoy especially few first for golden had hiking hour is it land late layers leaving light national natural overhead passing place raked refuge shadows shot so stop thro times valley wait warm was were while wildlife windows",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://jasonfrels.com/2026/11/11/sleat-peninsula-in-the-rain/",
+      "title": "Sleat Peninsula in the Rain",
+      "description": "My last full day at the Isle of Skye it rained almost the entire day. And not just a light rain, a steady soaking rain. I had plans to drive somewhere but it was…",
+      "date": "2026-11-11",
+      "topics": [
+        "weather",
+        "hiking"
+      ],
+      "description_html": " <p>My last full day at the Isle of Skye it rained almost the entire day. And not just a light rain, a steady soaking rain. I had plans to drive somewhere but it was rain…</p>",
+      "_words": "the i and to a it rain was day go got in afternoon almost area at awoke began but car chose close decided do down drive drove entire even first for full get had hard hiking if isle just kept last light looked mid my not of on out peninsula place places plans rained raining relatively restless skye sleat so soaked soaking something somewhere stayed steady there until up when where",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "4": 3,
+        "8": 2,
+        "12": 1
+      }
+    }
+  ]
+}

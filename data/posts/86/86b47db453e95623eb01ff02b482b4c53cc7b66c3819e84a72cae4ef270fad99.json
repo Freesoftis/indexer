@@ -1,0 +1,51 @@
+{
+  "url": "https://overtag.dk/_blog/blog/rss/",
+  "posts": [
+    {
+      "link": "https://overtag.dk/v2/blog/pre-commit-in-docker/",
+      "title": "Running Pre-commit in Docker",
+      "description": "Make your \"pre-commit\" command run in a Docker container and reduce attack surface on your development system! You probably know pre-commit which is a super-popular…",
+      "date": "2026-04-05",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p><strong>Make your \"pre-commit\" command run in a Docker container and reduce attack surface on your development system!</strong></p> <p>You probably know <a href=\"https://pre-commit.com/\">pre-commit</a> which is a super-popular w…</p>",
+      "_words": "a and commit environment pre run isolated of required the your all an any as attack automatically command container could development docker fetch from git ha hooks if in install is it itll its know linters make node not on only or popular probably problem really reduce repository so software such suffer super surface system that these they to virtual vulnerability way which would you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://overtag.dk/v2/blog/django-project-structure/",
+      "title": "A primer on Django project structure",
+      "description": "Here's an example recipe for a Django project layout: src/ apps/ users/ project/ settings/ templates/ asgi.py, urls.py etc.. manage.py tests/ pyproject.yaml That's…",
+      "date": "2025-10-18",
+      "topics": [
+        "django",
+        "recipes"
+      ],
+      "description_html": "<p><strong>Here's an example recipe for a Django project layout:</strong></p> <pre><code>src/\n  apps/\n    users/\n  project/\n    settings/\n    templates/\n    asgi.py, urls.py etc..\n  manage.py\ntests/\npyproject.yaml\n</code></pre> <p>That's th…</p>",
+      "_words": "the project py recipe layout started that to with you a above actually an and apps as asgi basic blogs bootstrap but can codeberg command discuss django etc example food for get going heres how if make manage name note notice now parameter prototype pyproject quickly repo running serve settings sh source src startproject templates tests th thats try urls users want we were will yaml your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://overtag.dk/v2/blog/maintenance-venn/",
+      "title": "A Venn diagram of Open Source governance",
+      "description": null,
+      "date": "2024-07-02",
+      "topics": [
+        "open-source"
+      ],
+      "_words": "",
+      "_counts": {}
+    }
+  ]
+}

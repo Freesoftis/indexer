@@ -1,0 +1,60 @@
+{
+  "url": "https://krisshamloo.com/feed",
+  "posts": [
+    {
+      "link": "https://krisshamloo.com/blog/009",
+      "title": "dungeon cell",
+      "description": "Dungeon Cell is out today! It's my latest game and I'm really happy with how it turned out. It's launching at $3.99 on the App Store . That is a special launch…",
+      "date": "2026-12-15",
+      "topics": [
+        "dungeons",
+        "gaming"
+      ],
+      "description_html": " <p><a href=\"https://dungeoncell.com\">Dungeon Cell</a> is out today! It's my latest game and I'm really happy with how it turned out. It's launching at <a href=\"https://apps.apple.com/us/app/dungeon-cell-craft-a-village/id6845760372\">$3.99 on the App Store</a>. That is a special launch price,…</p>",
+      "_words": "a the and cell dungeon game is its crafting it never of out with 3 99 an app around as at be building design designed exploring features games give happy has how idea im in interesting ive latest launch launching lots lower magic my on other please price priced really seen setting so special store strange system table that today try turned unique using village will world your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://krisshamloo.com/blog/008",
+      "title": "irritation-driven development",
+      "description": "My gift and my curse is that I have a strong critical eye. Although I think the phrasing \"critical eye\" isn't quite right, maybe a better way to put it would be: a…",
+      "date": "2026-11-07",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": " <p>My gift and my curse is that I have a strong critical eye. Although I think the phrasing \"critical eye\" isn't <i>quite</i> right, maybe a better way to put it would be: a se…</p>",
+      "_words": "a is the to you and critical eye for i it my on sensitivity take waiting what although are around as at be better bothering build curse did engineering get gift has have how inefficiency isnt long many maybe me note phrasing problem project put quite right running served setup slow software something steps strong system that there think this too up way well were when work working would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://krisshamloo.com/blog/007",
+      "title": "a software engineering interview question I like: computing the median",
+      "description": "I have a number of questions in my quiver when I'm giving technical interviews to candidates. They are all of a similar flavor. I don't ask puzzle questions, I find…",
+      "date": "2026-05-03",
+      "topics": [
+        "averages",
+        "arrays",
+        "job-interviews"
+      ],
+      "description_html": " <p>I have a number of questions in my quiver when I'm giving technical interviews to candidates. They are all of a similar flavor. I don't ask puzzle questions, I find t…</p>",
+      "_words": "a i of questions that the an are ask have median to actually all and angles array at but buzz can candidate candidates deeper dont enter explore few find fizz flavor function give giving humble im in instead interviews like low minimum my number numbers program puzzle quiver reducing returns signal similar straightforward takes technical them they this topics value when which will with write you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

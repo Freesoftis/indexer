@@ -1,0 +1,64 @@
+{
+  "url": "https://sandervandevelde.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://sandervandevelde.wordpress.com/2026/12/18/connect-azure-iot-operations-to-github-copilot-in-activator/",
+      "title": "Connect Azure IoT Operations to GitHub Copilot in Fabricator",
+      "description": "Do you recognize this? You lose serious time while vibe coding because you left your desk while you thought the agent was doing its job, but it was waiting for you…",
+      "date": "2026-12-17",
+      "topics": [
+        "azure",
+        "ai-agents"
+      ],
+      "description_html": " <p>Do you recognize this?</p> <p>You lose serious time while vibe coding because you left your desk while you thought the agent was doing its job, but it was waiting for you to…</p>",
+      "_words": "you in this to answer for i so the visual was we while yes 2009 a activities agent agentic ambilights an and approach because broke broker build but can coding confirmation connected control could desk do doing explore fabricator foundation github had hooks instead it its job left lose mqtt post question recognize serious server short team thought time too topic use vibe waiting when work your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://sandervandevelde.wordpress.com/2026/12/03/using-fabricator-for-building-fabric-apps/",
+      "title": "Using Fabricator for building Fabric Apps",
+      "description": "Microsoft Fabric is mostly known as a low-code/no-code environment for data engineering, data analysis, and data science. If you wanted a more pro-code experience,…",
+      "date": "2026-12-03",
+      "topics": [
+        "textiles",
+        "python"
+      ],
+      "description_html": " <p>Microsoft Fabric is mostly known as a low-code/no-code environment for data engineering, data analysis, and data science.</p> <p>If you wanted a more pro-code experience, yo…</p>",
+      "_words": "fabric code data a in environment the of or pro to you about against analysis and apps as at bound boundaries can couple either engineering experience for functions i if ig is known last low microsoft months more mostly new no notebooks offers pyspark python rayfin science that use users using vibe wanted way we were with within working wrote",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://sandervandevelde.wordpress.com/2026/11/12/server-side-fabric-app-functions/",
+      "title": "Server-side Fabric App functions",
+      "description": "Azure IoT Operations is the new Edge platform for Azure IoT, part of Azure IoT vNext (Next to the MQTT support for Azure Event Grid namespaces and Microsoft Fabric…",
+      "date": "2026-11-12",
+      "topics": [
+        "azure",
+        "telemetry"
+      ],
+      "description_html": " <p>Azure IoT Operations is the new Edge platform for Azure IoT, part of Azure IoT vNext (Next to the MQTT support for Azure Event Grid namespaces and Microsoft Fabric Re…</p>",
+      "_words": "azure iot an to and event for operations the commands grid i instance mqtt of sending about already blog broker cloud comm connected edge fabric from how hub intelligence interact is many microsoft namespace namespaces new next on part platform posts previously real support telemetry these time vnext ways with wrote",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://sjl.us/feed/",
+  "posts": [
+    {
+      "link": "https://sjl.us/2026/12/18/the-education-of-a-side-chat/",
+      "title": "The Education of a Side Chat",
+      "description": "I run more than twenty bots, and I don’t write code. I’m retired. On December 17, 2026, Elad Gil, a venture investor and entrepreneur, published an article on X…",
+      "date": "2026-12-19",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <p>I run more than twenty bots, and I don’t write code. I’m retired. On December 17, 2026, Elad Gil, a venture investor and entrepreneur, published an article on X calle…</p>",
+      "_words": "and ai people the are he i in on or will 1 10x 17 2026 2027 99 a about acceleration adopt aggressively an article bots building called centers chatgpt claude code coming data december divides dont elad entrepreneur examples faster gil go groups has helped his how im instinct into investor it more muse native published retired run talk than them tools twenty up use using venture who write writes x",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://sjl.us/2026/12/05/the-first-reader/",
+      "title": "The First Reader",
+      "description": "Earlier this fall, a blurry photograph of a watershed interpretive panel came my way, the kind of panel you read standing on a trail, half in sun glare. I ran it…",
+      "date": "2026-12-05",
+      "topics": [],
+      "description_html": " <p>Earlier this fall, a blurry photograph of a watershed interpretive panel came my way, the kind of panel you read standing on a trail, half in sun glare. I ran it thro…</p>",
+      "_words": "the a wrong and in it of panel to was ai an ask blurry broad came checkable confident county credited crisp date earlier enhanced enhancement every existed fabricated fall generation glare got half i interpretive invented kind legible machine make man mateo miniature my never on p photograph ran read right san specific standing strokes sun supervisor text thats this through trail version watershed way were who you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sjl.us/2026/12/02/the-legibility-of-the-old-post/",
+      "title": "The Legibility of the Old Post",
+      "description": "I have written “As I mentioned last time, Paul’s story is a good reminder” a thousand times, and not once did a reader ask me which Paul. They didn’t have to. They…",
+      "date": "2026-12-02",
+      "topics": [
+        "apostle-paul"
+      ],
+      "description_html": " <p>I have written “As I mentioned last time, Paul’s story is a good reminder” a thousand times, and not once did a reader ask me which Paul.</p> <p>They didn’t have to. They kn…</p>",
+      "_words": "the a i me and have once they to who written years 2001 about across as ask at aws been blanks blog day did didnt enough executives fill followed for friend garman good had has ibm in is knew last long matt mentioned not off on packet paul pauls people reader reminder since stage stood story suggested switching table talk th then this thousand time times told ts visa waved way which wrote yesterday you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

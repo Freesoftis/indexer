@@ -1,0 +1,59 @@
+{
+  "url": "https://zeldman.com/feed/",
+  "posts": [
+    {
+      "link": "https://zeldman.com/2026/12/19/top-tasks-less-but-better/",
+      "title": "Top Tasks: Less, But Better",
+      "description": "Top tasks are what matter most to your customers. By identifying and continuously improving top tasks you will deliver a better customer experience and increased…",
+      "date": "2026-12-19",
+      "topics": [
+        "customers"
+      ],
+      "description_html": " <blockquote> <p>Top tasks are what matter most to your customers. By identifying and continuously improving top tasks you will deliver a better customer experience and increased orga…</p></blockquote>",
+      "_words": "and the are they customer now people tasks to top want what you a at been better between by changes continuously customers days deliver demanding device do ever experience extremely get going hand have identifying impatient improving increased its matter more most only organization organizational powerful relationship remembe skeptical than these theyve this through today value will worse your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://zeldman.com/2026/12/18/degilding-the-lily/",
+      "title": "Degilding the Lily",
+      "description": "I am once again begging you to learn how to code . For me, the best tool for designing things that will eventually live in the browser, is the browser itself. HTML…",
+      "date": "2026-12-18",
+      "topics": [
+        "programming",
+        "css"
+      ],
+      "description_html": " <blockquote> <p>I am once again <a href=\"https://piccalil.li/blog/the-time-for-designers-to-learn-to-code-is-now/\">begging you to learn how to code</a>. For me, the best tool for designing things that will eventually live in the browser, is the browser itself. HTML and…</p></blockquote>",
+      "_words": "the to learn how you and browser can css for html of 2026 5 a acid again am appeared are basics begging best code complicate days degilding design designing end eventually february figmas front hard i if in is it itself just lily live massively me not once open over panel people post riley scott semantic source stack style that these things tool tooling trip use variables will with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://zeldman.com/2026/12/13/the-tears-of-my-tracks/",
+      "title": "The Tears of my Tracks",
+      "description": "This morning I remixed two pieces from my upcoming LP “Side Three,” changed the performer credit from Jeffrey Zeldman to Sex Kittens (an imaginary band a la Nine…",
+      "date": "2026-12-13",
+      "topics": [
+        "music"
+      ],
+      "description_html": " <p>This morning I remixed two pieces from my upcoming LP “Side Three,” changed the performer credit from Jeffrey Zeldman to Sex Kittens (an imaginary band a la Nine Inch…</p>",
+      "_words": "and in lp music my the a an apple from i kittens new sex songs to after any attempted band barfed cant changed cover credit fai for have house imaginary impala inch including informed instantly jeffrey la manually many me mixdowns morning nails nine of ones own pancakes performer personal pieces place remixed removing side so spy tame that this three too two up upcoming upload whipped zeldman",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

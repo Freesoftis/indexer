@@ -1,0 +1,59 @@
+{
+  "url": "https://www.smashingmagazine.com/feed",
+  "posts": [
+    {
+      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "description": "Vibe coding is a modern term in the programming industry describing a new workflow in which coders use artificial intelligence (AI) to build websites and…",
+      "date": "2026-12-17",
+      "topics": [
+        "vibe-coding",
+        "accessibility"
+      ],
+      "description_html": "<p>Vibe coding is a modern term in the programming industry describing a new workflow in which coders use artificial intelligence (AI) to build websites and applications…</p>",
+      "_words": "and a the ai in with accessibility accumulates adjust algorithms applications artificial auditing based be because build but coders coding colloquial creates debt delivery describing disab editing experts faster for foundation generative industry intelligence interface is language large makes may miss models modern most new of on outputs people programming prompts rather rigorous term than times to usable use user vibe vibes websites what which workflow",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "description": "This article is a sponsored by TestMu AI Building a mobile application is only one part of the development process. The real challenge is finding and fixing bugs…",
+      "date": "2026-12-15",
+      "topics": [
+        "debugging",
+        "mobile"
+      ],
+      "description_html": "<p>This article is a sponsored by <a href=\"https://www.testmuai.com/\">TestMu AI</a></p> <p>Building a mobile application is only one part of the development process. The real challenge is finding and fixing bugs befo…</p>",
+      "_words": "is a and application debugging mobile the an before devices of part process real across affect ai app article behaves bugs building by challenge conditions correctly crucial development different exploring finding first fixing important in it lets network on one only operating plays role sponsored systems testmu that they this understand users verifying what why",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "description": "Remember when digital interfaces used to look like the real world? Buttons looked like physical buttons, calendars resembled leather-bound planners, and icons had…",
+      "date": "2026-12-11",
+      "topics": [
+        "design",
+        "liquid-glass"
+      ],
+      "description_html": "<p>Remember when digital interfaces used to look like the real world? Buttons looked like physical buttons, calendars resembled leather-bound planners, and icons had tex…</p>",
+      "_words": "of and buttons design in like that visual 2025 a almost apples away bound brought but calendars came circle clarity coming decoration digital dynamic e favor feel flat fluid full glass habit had has icons interfaces introduction june layered leather liquid look looked made motion much physical planners real reflections remember resembled simplicity stripped surfaces tangible textures the them then to translucent used when which world",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://www.lesswrong.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
+      "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "description": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of…",
+      "date": "2026-12-19",
+      "topics": [
+        "hacking",
+        "hacker-culture"
+      ],
+      "description_html": "<h2>Executive summary</h2><p>LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of rew…</p>",
+      "_words": "and reward 1 hacking i llms of on tasks the 14 2026 39 a answer behaviors between blind by capability developers evaluation evaluations examples executive explicit exploiting february finding from graders guidelines hack hidden horizon implicit in include investigate itself key metrs or post pursuing released score selected september sometimes spots strategies suite summary t tampering that they this time using violate well with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work",
+      "title": "\"America Winning AI\" frames that might plausibly work",
+      "description": "I’ve heard through the grapevine that some Republican leadership are coming around to “okay, it looks like for America to Win At AI, we do actually need…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai",
+        "ai-risks"
+      ],
+      "description_html": "<p>I’ve heard through the grapevine that some Republican leadership are coming around to “okay, it looks like for America to Win At AI, we do actually need safety/alignm…</p>",
+      "_words": "is that are we and difficult do dont how in interested know philosophically the this to about actually ai aligning alignment america around at but coming concrete excuses for frustrating grapevine hand heard i it ive leadership let like longwinded looks need not okay on one plans problem quite republican safety some superintelligence them they theyd through when why win",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse",
+      "title": "Fear and hate impair truth-seeking in AI discourse",
+      "description": "I consider myself a fearmonger, because the general public needs to hurry up and get more scared. — Liron Shapira, host of the Doom Debates podcast . A cunning…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai",
+        "ai-risks"
+      ],
+      "description_html": "<blockquote><p>I consider myself a fearmonger, because the general public needs to hurry up and get more scared.</p><p>— <a href=\"https://www.youtube.com/watch?v=4GbFng6htaQ&amp;lc=UgyfUzNnAT9cy_qckEp4AaABAg\"><i>Liron Shapira, host of the Doom Debates podcast</i></a><i>.</i></p></blockquote><p>A cunning strategy,…</p>",
+      "_words": "the to a and fear is more of able ai be because before but cease consider cunning debates depend doom fearmonger follows for from general generate get have host how human humans hurry i if it just killer liron mind minds much myself natural needs non on original ours perhaps podcast politics powerful public reasoning remember repurposed resources scared shapira straightforward strategy survive than this up value was we well went with",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

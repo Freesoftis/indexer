@@ -1,0 +1,56 @@
+{
+  "url": "https://wranglingintheantipodes.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://wranglingintheantipodes.wordpress.com/2026/01/25/exploring-scikit-maad-false-colour-spectrum-analysis/",
+      "title": "Exploring scikit-maad – False Colour Spectrum analysis",
+      "description": "Introduction In the previous (rather distant) blog post, I began an exploration of Python’s powerful soundscape analysis package, scikit-maad with a demonstration of…",
+      "date": "2026-01-24",
+      "topics": [
+        "colors",
+        "digital-color",
+        "audio"
+      ],
+      "_words": "of colour false with a an analysis exploration in maad post scikit soundscape spectrum the 24 are audio audiomoth began blog by can circadian continue demonstration distant easily examining familiar from going hour how i if introduction made not package periodic powerful previous pythons rather recordings render soundscapes spectrums summaries this to were what you youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://wranglingintheantipodes.wordpress.com/2025/07/06/exploring-scikit-maad-circadean-soundscape-rendering/",
+      "title": "Exploring scikit-maad – Circadian soundscape rendering",
+      "description": "Introduction For some time I’ve been meaning to get stuck into one of Python’s most powerful and prolific libraries for exploring soundscapes – scikit-maad . As…",
+      "date": "2025-07-06",
+      "topics": [
+        "audio"
+      ],
+      "_words": "and for of acoustic been has libraries maad my on python r regular scikit this to a almost analysis as basi blog but certainly ecology entirely explorations exploring focused get heart im in into introduction ive meaning most note now nowadays one performing place point powerful prolific pythons readers similar some soundscapes still stuck time tools up using valuable well why will workflows",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://wranglingintheantipodes.wordpress.com/2024/03/15/introduction-to-the-acoustic-diversity-index-adi/",
+      "title": "Introduction to the Acoustic Diversity Index (ADI)",
+      "description": "Over the last three years of maintaining this blog, there’s been a conspicuous absence in the acoustic index toolkit presented so far. Whilst the Bioacoustic Index…",
+      "date": "2024-03-15",
+      "topics": [
+        "audio"
+      ],
+      "_words": "the index acoustic a been and i this years absence aci across adi ago applying bi bioacoustic blog case complexity conspicuous could covered date demonstrated difference diversity far few find first fit for given hasnt have in indices introduced is last maintaining ndsi never normalised of over presented right so soundscape started studies theres three to toolkit when whilst why",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

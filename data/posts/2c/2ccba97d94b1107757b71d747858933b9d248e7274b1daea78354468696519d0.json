@@ -1,0 +1,48 @@
+{
+  "url": "https://www.engadget.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "description": "Capable of adding up to 200 miles of range in as…",
+      "date": "2026-12-19",
+      "topics": [
+        "electric-vehicles"
+      ],
+      "description_html": "Capable of adding up to 200 miles of range in as…",
+      "_words": "as of 15 200 adding any are can capable complicated ev everywhere in its little miles minutes range superchargers teslas them to up use",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+      "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+      "description": "Finding your show doesn't have to be a…",
+      "date": "2026-12-19",
+      "topics": [
+        "keyboards"
+      ],
+      "description_html": "Finding your show doesn't have to be a struggle.…",
+      "_words": "4k a about alternate an apple be doesnt easier finding for have keyboard know may not on screen show struggle that the theres to tv you your",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+      "description": "OpenAI's GPT-6.2 Astra named…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-art"
+      ],
+      "description_html": "OpenAI's GPT-6.2 Astra named t…",
+      "_words": "1808 2 22 6 an artist astra gpt in likely minutes named of openais sketchbook the unsigned",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

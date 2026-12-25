@@ -1,0 +1,54 @@
+{
+  "url": "https://blog.georeactor.com/rss/feed",
+  "posts": [
+    {
+      "link": "https://blog.georeactor.com/fiction-4",
+      "title": "A Bookworm",
+      "description": "The phone is ringing. It's been three years. I know what they are calling about. I could just - fuck it. \"Hello Judy\". \"Hello Ms. Callie\". A beat. \"You've seen that…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": " <p>The phone is ringing. It's been three years. I know what they are calling about. <br> I could just - fuck it.<br> \"Hello Judy\".<br> \"Hello Ms. Callie\".<br> A beat.<br> \"You've seen that t…</p>",
+      "_words": "i to was if know you a are come harper hello it movie no see the they us what with years yes youve about asking beat been callie calling can class could do dont five fuck going got have help in is its judy just let made me ms my of our phone ringing seen sure that thinking three wasnt welcome well when would",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "23": 1
+      }
+    },
+    {
+      "link": "https://blog.georeactor.com/afk-12-26b",
+      "title": "Weirder format ideas for 2027",
+      "description": "Recently, spurred on by FOMO in the post-quantum news, I told my coworkers some weird stories from my side quests. With my work commitments I haven't been able to…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": " <p>Recently, spurred on by FOMO in the post-quantum news, I told my coworkers some weird stories from my side quests. With my work commitments I haven't been able to cha…</p>",
+      "_words": "i my about and from in on with work a able after be been better but by chase commitments coworkers done down downtime during early expected finding fomo get havent ideas joining kamoʻoalewa made maybe miami might mo more mornings news next odd one or post practice project quantum quests random recently recording shorts side so some spurred stories that the times to told travel two video videos was weird what wondering would writing year",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.georeactor.com/books-12-26",
+      "title": "Globe-trotting Plant Hunting",
+      "description": "Luckily I was able to return to this book which was on my shelf for a long time. It's an older book so I was reluctant to travel with it, but it was just so…",
+      "date": "2026-12-08",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": " <p>Luckily I was able to return to this book which was on my shelf for a long time. It's an older book so I was reluctant to travel with it, but it was just so interesti…</p>",
+      "_words": "a to i it was and in an book cunningham so the which 1940s 1984 able ago almost are asia b became bit but connected copy david english explorer fairchild few find food for frank here homemaker hunter interesting isabel its just long lost luckily meyer my n older on plant reluctant return reviewed risked shelf shipley substitute taught teacher that this time travel tricky uber we with years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

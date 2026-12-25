@@ -1,0 +1,59 @@
+{
+  "url": "https://jakegoldsborough.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://jakegoldsborough.com/blog/2026/starting-company-named-moist/",
+      "title": "Building a Software Company Called Moist",
+      "description": "I started a software company called Moist. Well, depending on your definition of a company. There are no employees, investors, quarterly earnings calls, or…",
+      "date": "2026-12-19",
+      "topics": [
+        "companies",
+        "software"
+      ],
+      "description_html": "<p>I started a software company called Moist.</p> <p>Well, depending on your definition of a company.</p> <p>There are no employees, investors, quarterly earnings calls, or suspicious…</p>",
+      "_words": "a company i moist and called is it of on software the there which all apparently are as been but calls compelling days definition depending domain earnings employees encouragement even exist experiments for investors isnt ive my name need no optimistic or organizing particularly projections projects quarterly reason revenue some started suspiciously theres these to umbrella under well yes your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://jakegoldsborough.com/blog/2026/shadow-tower-part-three/",
+      "title": "Airports V2, Part 3: Actually, Sometimes Less Is More",
+      "description": "Last time, I said if some is good, more is better. Turns out that's not always what you want to hear from air traffic control. Naturally, I added more planes anyway.…",
+      "date": "2026-12-16",
+      "topics": [
+        "airports",
+        "aviation",
+        "air-travel"
+      ],
+      "description_html": "<p>Last time, I said if some is good, more is better. Turns out that's not always what you want to hear from air traffic control.</p> <p>Naturally, I added more planes anyway.</p> <p>…</p>",
+      "_words": "the a i to and from incoming is more needs out planes some added air airport always anyway are arrival better can circles control departing departures different flight fly get good has hear if it itself jok land last like local naturally not now of park pavement plane said scenario separate shadow six somewhere sorts sounds stands that thats there time tower traffic turns using want watch what while with you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jakegoldsborough.com/blog/2026/grind-meat-make-sausage/",
+      "title": "I Didn't Grind the Meat, but I Made the Sausage",
+      "description": "I've been having an unreasonable amount of fun designing things lately. Most recently, I decided that my throwaway email domain, pancakes.email , needed a website.…",
+      "date": "2026-12-15",
+      "topics": [
+        "sausages"
+      ],
+      "description_html": "<p>I've been having an unreasonable amount of fun designing things lately.</p> <p>Most recently, I decided that my throwaway email domain, <a href=\"https://pancakes.email\">pancakes.email</a>, needed a website. Not…</p>",
+      "_words": "a email of an it made not pancakes that theres to about amount and anthropomorphic as bad band been breakfast came creative decided dependencies designing diner domain drum eng exist feel feeling fictional foods fun having how i im ive jazz kit lately lingering most my needed playing product recently resident roadside rules sausage service software supposed things this throwaway unreasonable up website with yet",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

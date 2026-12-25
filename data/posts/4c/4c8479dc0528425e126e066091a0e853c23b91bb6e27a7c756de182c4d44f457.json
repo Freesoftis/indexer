@@ -1,0 +1,53 @@
+{
+  "url": "https://www.eninabox.art/rss.xml",
+  "posts": [
+    {
+      "link": "https://eninabox.art/blog/i-m-quitting-coding",
+      "title": "I'm quitting coding.",
+      "description": "Yup! I’m quitting coding. I’m writing this as a reminder to myself that I am not starting any more personal projects. I don’t have to, and that energy belongs…",
+      "date": "2026-12-19",
+      "topics": [
+        "programming",
+        "side-projects",
+        "engineering-careers"
+      ],
+      "description_html": "<p>Yup! I’m quitting coding. I’m writing this as a reminder to myself that I am not starting any more personal projects. I don’t have to, and that energy belongs somewhe…</p>",
+      "_words": "i a and coding of am as for im my school that to always any around been belongs big built club computers did dont else energy favori fucked games hackathons has have high in it joined kid last long lot made middle more myself not one opened part personal president projects quitting ran reminder somewhere starting technical technology the things this time two video was who with writing years yup",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://eninabox.art/art/chase-sb",
+      "title": "Chase sb",
+      "description": "This is an older storyboard I did in blender for one of…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "This is an older storyboard I did in blender for one of m…",
+      "_words": "blender in 100 an art at by classes comments did en eninabox for full i is made my of older on one res school storyboard storyboarding the this video watch",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://eninabox.art/art/internet-angel",
+      "title": "internet angel",
+      "description": "by en · full…",
+      "date": "2026-12-06",
+      "topics": [
+        "internet",
+        "art"
+      ],
+      "description_html": "<p>by en · <a href=\"https://eninabox.art/art/internet-angel\">full r…</a></p>",
+      "_words": "art by comments en eninabox full on res",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

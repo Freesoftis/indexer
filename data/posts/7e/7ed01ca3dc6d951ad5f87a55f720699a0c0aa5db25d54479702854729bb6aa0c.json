@@ -1,0 +1,62 @@
+{
+  "url": "https://peculiar.monster/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://peculiar.monster/blog/2026/2026-04-30-flowers/",
+      "title": "Flowers",
+      "description": "I continue to be one of the \"long-term unemployed.\" It sucks and job searching is hard and I'm getting desperate, to be completely honest. P. spent four days in the…",
+      "date": "2026-04-30",
+      "topics": [
+        "health",
+        "jobs",
+        "hospitals"
+      ],
+      "description_html": "<p>I continue to be one of the \"long-term unemployed.\" It sucks and job searching is hard and I'm getting desperate, to be completely honest.</p> <p>P. spent four days in the h…</p>",
+      "_words": "the and in to be i of spent was case days hard he his hospital it one p with a assigned better care cellulitis completely continue desperate did disease doctor four get getting good him honest im infectious insisting is ive job kept leg local long much my nasty part really right searching see such sucks term that those time too ultimately unemployed we when",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://peculiar.monster/blog/2026/2026-03-01-still-here/",
+      "title": "Still Here",
+      "description": "Is this thing on? I sometimes wonder that about myself. It's been 8 months since I was laid off and I still don't have a job and my unemployment has run out. This,…",
+      "date": "2026-03-01",
+      "topics": [
+        "leaving-jobs",
+        "labor-market",
+        "job-search"
+      ],
+      "description_html": "<p>Is this thing on?</p> <p>I sometimes wonder that about myself. It's been 8 months since I was laid off and I still don't have a job and my unemployment has run out. This, pr…</p>",
+      "_words": "and i a job this have is months my one time to work 8 about after been contract difficult dont eight even finding gotten had has hate im in include interview it its ive laid last long market moved myself nebraska never not now off on out part phone precisely predictably preferably run screen search since sometimes still such sucks term terrible that the thing unemployment was widening wonder",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://peculiar.monster/blog/2025/bland-white-dudes/",
+      "title": "Bland White Dudes",
+      "description": "written on Monday, July 21, 2025 Boarding the Acela in Boston to head back to Wilmington. Except for Amtrak staff, the train is empty. All seats are assigned, and…",
+      "date": "2025-07-25",
+      "topics": [],
+      "description_html": "<p><em>written on Monday, July 21, 2025</em></p> <p>Boarding the Acela in Boston to head back to Wilmington. Except for Amtrak staff, the train is empty. All seats are assigned, and the…</p>",
+      "_words": "to the my seat and i in bag has he his is on seats 2025 21 acela all allow amtrak are arrive as assigned at back because blandest blithely boarding boston calen can car change checking could dudes empty except for get head hes july me mine monday move next no not of prior quiet squish staff tell theres tossed train tried trip unassigned up when white wilmington working written",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

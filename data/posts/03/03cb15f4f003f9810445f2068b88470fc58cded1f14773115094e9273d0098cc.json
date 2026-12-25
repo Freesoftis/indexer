@@ -1,0 +1,57 @@
+{
+  "url": "https://sudoscience.blog/feed/",
+  "posts": [
+    {
+      "link": "https://sudoscience.blog/2026/12/06/i-switched-to-nixos-on-my-server/",
+      "title": "I Switched to NixOS! (On My Server)",
+      "description": "Out with the old, in with the new, I suppose. I switched my desktop and ThinkPad from Arch Linux and openSUSE Tumbleweed , respectively, to Gentoo on both systems ,…",
+      "date": "2026-12-07",
+      "topics": [
+        "nix",
+        "linux"
+      ],
+      "description_html": " <p>Out with the old, in with the new, I suppose.</p> <p>I switched my desktop and ThinkPad from <a href=\"https://sudoscience.blog/2023/03/10/how-i-accidentally-my-arch-installation/\">Arch Linux</a> and <a href=\"https://sudoscience.blog/2024/04/06/friendship-restarted-with-opensuse/\">openSUSE Tumbleweed</a>, respectively, to <a href=\"https://sudoscience.blog/2026/08/25/i-switched-to-gentoo/\">Gentoo on both systems</a>, and…</p>",
+      "_words": "and i the with a gentoo in its out that there things to while all annoying arch are at back bad barely be bit both bumpy but can control desktop doing end everything few flags from funny giving gotten havent here hiccups ive largely linux looked me more my new not old on opensuse or really respectively slightly suppose sure switched systems ta thinkpad times tumbleweed use used way works",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://sudoscience.blog/2026/11/30/my-nanowrimo-2026-results/",
+      "title": "My NaNoWriMo 2026 Results",
+      "description": "December has finally come, and with that, my NaNoWriMo attempt has officially ended for this year. Still, despite everything, I was too excited to wait to submit…",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": " <p>December has finally come, and with that, my NaNoWriMo attempt has officially ended for this year. Still, despite everything, I was too excited to wait to submit this…</p>",
+      "_words": "i of the and still to day december for has it nanowrimo november on that this a always as attempt been come daily decided despite ended everything excited existence finally first follow gone instead is its knew know last me my officially or organizations personal post regardless rules so submit thing throughout tomorrow tonight too tradition wait was we with writing year yes",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://sudoscience.blog/2026/11/18/i-used-the-unihertz-titan-2-elite-for-nearly-3-months/",
+      "title": "I Used the Unihertz Titan 2 Elite for Nearly 3 Months",
+      "description": "It’s no secret that I prefer keyboard phones over standard smartphones. I’ve written enough about BlackBerry on this site, and I’ve expressed how God’s year of 2026…",
+      "date": "2026-11-19",
+      "topics": [
+        "smartphones",
+        "android"
+      ],
+      "description_html": " <p>It’s no secret that I prefer keyboard phones over standard smartphones. I’ve <a href=\"https://sudoscience.blog/2023/05/19/the-fight-for-3rd-place-a-blackberry-10-retrospective/\">written enough about BlackBerry</a> on this site, and I’ve expressed <a href=\"https://sudoscience.blog/2026/02/22/were-in-a-keyboard-phone-renaissance/\">how God’s year of 2026 i…</a></p>",
+      "_words": "a i keyboard that the 2 blackberry is ive on phone titan to was 2026 about almost and android announced as clicks company dedicated elite enough esque expressed for gods going heard how however if it its long make no of over passport perfectly perked phones prefer previously renaissance running secret site slept smartphones standard successor this time timed unihertz up when why written year",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

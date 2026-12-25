@@ -1,0 +1,51 @@
+{
+  "url": "https://justin.searls.co/atom.xml",
+  "posts": [
+    {
+      "link": "https://justin.searls.co/takes/2026-12-19-16h58m25s/",
+      "title": "🔥 Could you imagine if Steve Jobs were alive…",
+      "description": "Could you imagine if Steve Jobs were alive today? Dude would be vibe coding 24 hours a day,…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>Could you imagine if Steve Jobs were alive today? Dude would be vibe coding 24 hours a day,…</p>",
+      "_words": "a alive if steve were 24 apples be benchmark bit coding could day demanding differently dude engineers happened have his hits hours imagine immediately improvements in jobs light obvious ship still that the then this today vibe would wouldnt you",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://justin.searls.co/casts/breaking-change-v59.0.1-jerod-santo-says-stop-making-open-source/",
+      "title": "🎙️ Breaking Change podcast v59.0.1 - Jerod Santo says Stop Making Open Source",
+      "description": "Direct link to podcast audio file My guest for today's 🔥 Hotfix 🔥 is Jerod Santo of Socket , where he hosts a brand new podcast called Socket Radio . Over the last…",
+      "date": "2026-12-18",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": " <p> <a href=\"https://podcast-cdn.searls.co/breaking-change/v59.0.1.mp3\">Direct link to podcast audio file</a> </p><p>My guest for today's 🔥<a href=\"https://justin.searls.co/posts/whats-the-hot-fix/\">Hotfix</a>🔥 is <a href=\"https://jerodsanto.net/\">Jerod Santo</a> of <a href=\"https://socket.dev\">Socket</a>, where he hosts a brand new podcast called <a href=\"https://socket.fm/\">Socket Radio</a>.</p> <p>Over the last twelve…</p>",
+      "_words": "i the a podcast to about for had he jerod say socket an and audio behind brand called can changelog come could count direct dont episode favor figured file get guest half heres his hosts hot hotfix hour is it jerods last link me more my new of on over picked previous radio really returned santo seven spent take than that this time times title todays trying twelve up was we what where with years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://justin.searls.co/takes/2026-12-18-16h11m50s/",
+      "title": "🔥 Editing a podcast and while Skydive immediately…",
+      "description": "Editing a podcast and while Skydive immediately shat the bed trying to drag EQ bells up…",
+      "date": "2026-12-18",
+      "topics": [
+        "audio"
+      ],
+      "description_html": "<p>Editing a podcast and while Skydive immediately shat the bed trying to drag EQ bells up and…</p>",
+      "_words": "and the from of that 3 6 a all amazing an astra audio bed bells channel down drag editing eq file immediately knew last logic logicx ol plain played podcast preview read saves settings shat skydive to trying up was whatever while worked you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

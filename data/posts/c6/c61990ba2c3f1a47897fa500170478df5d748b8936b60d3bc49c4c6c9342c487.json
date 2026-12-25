@@ -1,0 +1,58 @@
+{
+  "url": "https://bencallahan.com/feed.rss",
+  "posts": [
+    {
+      "link": "https://bencallahan.com/product-craft-in-the-age-of-ai-and-design-systems",
+      "title": "What is product craft in the age of AI and design systems?",
+      "description": "Ask a design system team how they’ll raise the quality of the products they support, and you’ll usually hear one of two options. The first is to make better…",
+      "date": "2026-07-05",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": " <p>Ask a design system team how they’ll raise the quality of the products they support, and you’ll usually hear one of two options. The first is to make better component…</p>",
+      "_words": "the quality to a better design is of products raise system team they actually and approve are ask aspiration authority both but can components defaults dont ds end first floor gates getting give good hear how improve in it just make more necessarily not one only opinionated options perhaps plans result second support these theyll tighten two up usually with youll",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://bencallahan.com/how-design-systems-offer-creative-safety-for-product-teams",
+      "title": "How design systems offer creative safety for product teams",
+      "description": "Before you read any further, answer one question, just to yourself: Does your design system create “ sameness” in the products that have adopted it? Now, I want you…",
+      "date": "2026-02-07",
+      "topics": [
+        "design-systems"
+      ],
+      "description_html": " <p>Before you read any further, answer one question, just to yourself:</p> <blockquote> <p>Does your design system create “sameness” in the products that have adopted it?</p> </blockquote> <p>Now, I want you to…</p>",
+      "_words": "the you in answer assume question a any design or some that to will about adopted and been before chasing cohesion consistency create creep defensiveness did does doesnt feel feeling for further generated have i ideal is it itself just now of one opposite our product products read reading right sameness system think this want weve wrong yes your yourself",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bencallahan.com/the-role-of-community-in-the-design-system-space",
+      "title": "The role of community in the design system space",
+      "description": "I’ve learned, over the years, to trust my instincts. A few years ago I felt the nudge to find more community in the design system space. I had joined Slack groups,…",
+      "date": "2026-01-18",
+      "topics": [
+        "design-systems",
+        "community"
+      ],
+      "description_html": " <p>I’ve learned, over the years, to trust my instincts. A few years ago I felt the nudge to find more community in the design system space. I had joined Slack groups, at…</p>",
+      "_words": "the and i in of a design felt my system to was were years about ago all at attended because community connecting context default else events everyone experience few find great groups had however instincts ive joined learned learning missing more nudge number over participated people really same scenarios slack small something space spoken still subject teaching these this trust w wasnt webinars which",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

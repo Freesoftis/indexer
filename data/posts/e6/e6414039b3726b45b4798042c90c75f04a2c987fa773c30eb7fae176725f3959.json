@@ -1,0 +1,23 @@
+{
+  "url": "https://thefoggiest.dev/feed",
+  "posts": [
+    {
+      "link": "https://thefoggiest.dev/2026/12/17/re-how-can-i-prove-this-wasnt-written-by-an-llm",
+      "title": "Re: How Can I Prove This Wasn’t Written by an LLM?",
+      "description": "A few days ago, Mathew Duggan wrote how he went through the experience of being accused of using AI to do his writing. He was appalled, and justifiably so. The blog…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>A few days ago, Mathew Duggan wrote how he went through the experience of being <a href=\"https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/\">accused of using AI</a> to do his writing. He was appalled, and justifiably so. The blog p…</p>",
+      "_words": "to a and the as experience few had have he i me of was able accused ago ai anonymous appalled appeared apps awful be before being blog code contributed created day days dismiss do duggan feels for his how in just justifiably lately llm long mathew mentioned others post question read researched similar slop so some someone that this thoughtful through touch u ubuntu using ut well went work writing wrote",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

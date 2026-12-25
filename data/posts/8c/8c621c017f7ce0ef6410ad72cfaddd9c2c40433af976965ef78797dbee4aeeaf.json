@@ -1,0 +1,63 @@
+{
+  "url": "https://mccaulay.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://mccaulay.co.uk/go2shell-rooting-home-assistant-through-ssdp/",
+      "title": "go2shell: Rooting Home Assistant through SSDP",
+      "description": "Introduction Home Assistant is one of the most widely deployed open-source home automation platforms. The Home Assistant Green appliance ships Home Assistant Core…",
+      "date": "2026-10-07",
+      "topics": [
+        "smart-home",
+        "software"
+      ],
+      "description_html": " <h2>Introduction</h2> <p><a href=\"https://www.home-assistant.io/\">Home Assistant</a> is one of the most widely deployed open-source home automation platforms. The Home Assistant Green appliance ships Home Assistant Core run…</p>",
+      "_words": "home assistant the a on at green in of to 2025 8123 aimed all and appliance arm automation box competition consumers container core deployed docker dont exposes full haos hundreds inside integrations introduction ireland is it its lan low most one open os platforms port power pwn2own run running server ships sits sm small source talks target ui want was web who widely wrapped",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mccaulay.co.uk/rcelitellm-litellm-1-83-14-chaining-an-environment-variable-leak-with-jinja2-ssti-for-remote-code-execution/",
+      "title": "RCEliteLLM – LiteLLM 1.83.14: Chaining an Environment Variable Leak with Jinja2 SSTI for Remote Code Execution",
+      "description": "Introduction LiteLLM is an open-source proxy server that provides a unified API gateway for over 100 large language model (LLM) providers. It acts as a middleman…",
+      "date": "2026-05-11",
+      "topics": [
+        "ai-coding",
+        "llms",
+        "proxies"
+      ],
+      "description_html": " <h2>Introduction</h2> <p><a href=\"https://github.com/BerriAI/litellm\">LiteLLM</a> is an open-source proxy server that provides a unified API gateway for over 100 large language model (LLM) providers. It acts as a middleman betw…</p>",
+      "_words": "a and as api litellm llm proxy that 100 access acts an anthropic application backends between can centralized deploy developers during endpoint features for gateway integrations introduction is it key language large like limiting management middleman model multiple observability ollama open openai organisations over providers provides providing rate research server services share single so source spend such teams through to tracking unified",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://mccaulay.co.uk/no-tokens-required-a-movie-power-virtual-reality-breakout-exploit/",
+      "title": "No Tokens Required: A Movie Power Virtual Reality Breakout Exploit",
+      "description": "During the summer in 2024, I went on holiday to Cornwall in the south of England. Whilst on holiday, I encountered multiple virtual reality (VR) arcade machines…",
+      "date": "2025-07-21",
+      "topics": [
+        "virtual-reality",
+        "arcade-games"
+      ],
+      "description_html": " <p>During the summer in 2024, I went on holiday to Cornwall in the south of England. Whilst on holiday, I encountered multiple virtual reality (VR) arcade machines brand…</p>",
+      "_words": "the a i in of and arcade as branded breakout england holiday on reality to virtual vr 2024 across after again allowing another at came coastal command company contained cornwall during encountered few however inspiredvr interface later machine machines me multiple north pla playnation pop prompt same south summer town vulnerability vulnerable was weeks went which whilst windows",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

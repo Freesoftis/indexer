@@ -1,0 +1,59 @@
+{
+  "url": "https://ajgraves.com/feed/",
+  "posts": [
+    {
+      "link": "https://ajgraves.com/latte-factor/",
+      "title": "Can a Cup of Coffee a Day Make You Rich?",
+      "description": "Around 2007, I started using a service called ShareBuilder, which was an online broker dealer that offered regular, automated, and dollar-based trades in the stock…",
+      "date": "2025-12-31",
+      "topics": [
+        "wealth",
+        "coffee"
+      ],
+      "description_html": "<p>Around 2007, I started using a service called ShareBuilder, which was an online broker dealer that offered regular, automated, and dollar-based trades in the stock ma…</p>",
+      "_words": "the a and of an automatic i millionaire sharebuilder which 2007 amount around automated bachs based becoming book broker called came care chapter david dealer dollar equity exclusive factor for his in including is just latte market offered on online paid perks plan recall regular rest service set signing some started stock that them they through titled took trades two up using version was with you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://ajgraves.com/email-bankruptcy/",
+      "title": "Declare Email Bankruptcy",
+      "description": "I have a bit of a problem. I’m a digital hoarder. That covers so many things, including email. I have several email accounts. All of them are chalk full of nonsense…",
+      "date": "2025-06-13",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>I have a bit of a problem.</p> <p>I’m a digital hoarder.</p> <p>That covers so many things, including email.</p> <p>I have several email accounts. All of them are chalk full of nonsense e…</p>",
+      "_words": "of a that i and email have ill it mailing my them then thousands will you account accounts across advertisements all are bad bit chalk come covers created digital emails enough for full go got hoarder ide im in including interest interests later list lists mail main many me name nonsense problem rule see several sign so some something tens the their things time unread up wane",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ajgraves.com/atomic-linux/",
+      "title": "Splitting The Atom",
+      "description": "Or, How I’m Rethinking My Linux Installs Splitting the atom was, quite possibly, one of the most daredevil things that mankind has ever attempted. After all, we had…",
+      "date": "2025-05-17",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<h2>Or, How I’m Rethinking My Linux Installs</h2> <p>Splitting the atom was, quite possibly, one of the most daredevil things that mankind has ever attempted. After all, we had o…</p>",
+      "_words": "the linux that atomic has in of or quite we you a after all and anyways atmosphere atom attempted available but called chain daredevil destroy distributions does doubts even ever fashion for gone had have hell how if ignite im immutable installs it less mankind mean most my none not one our possibly rather reaction rethinking similar so some sometimes splitting things to was wed well went what world",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

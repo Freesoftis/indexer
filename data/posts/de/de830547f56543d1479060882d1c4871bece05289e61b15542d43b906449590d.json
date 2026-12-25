@@ -1,0 +1,58 @@
+{
+  "url": "http://feeds.feedburner.com/GoogleOpenSourceBlog",
+  "posts": [
+    {
+      "link": "http://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
+      "title": "One open format for AI agent trajectories: why we're building ATIF v2.0 with Harbor",
+      "description": "by Pereira Braga and Michael Bleigh , Google Alex Shaw and Kobe Chen , Harbor When an AI agent works on a task, it leaves a record behind: the prompts it got, the…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>by Pereira Braga and Michael Bleigh, Google</p> <p>Alex Shaw and Kobe Chen, Harbor</p> <p>When an AI agent works on a task, it leaves a record behind: the prompts it got, the model…</p>",
+      "_words": "a and it the record that agent called three tools agents ai alex aligned an answer before behind bleigh braga by can chen debug evaluate every google got harbor harness harnesses is its kobe leaves maintain michael model models must next on own parsers pereira prompts read replies returned runs shaw simple task team teams them those to train trajectories trajectory way what when works writes",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://opensource.googleblog.com/2026/12/google-summer-of-code-2005-2026-two-decades-of-open-source-impact.html",
+      "title": "Google Summer of Code (2005–2026): Two decades of open source impact",
+      "description": "by Paige Bailey , Google DeepMind Stephanie Taylor , Google Open Source When Google Summer of Code (GSoC) launched in 2005, it was a modestly-scoped experiment: 410…",
+      "date": "2026-12-17",
+      "topics": [
+        "google"
+      ],
+      "description_html": " <p>by Paige Bailey, Google DeepMind</p> <p>Stephanie Taylor, Google Open Source</p> <p>When Google Summer of Code (GSoC) launched in 2005, it was a modestly-scoped experiment: 410 stu…</p>",
+      "_words": "google open source 000 a across gsoc organizations with 1 123 2005 2026 22 23 410 42 and bailey bet by code communities consecutive contributors countries deepmind editions engaged experienced experiment has in it launched maintainers mentoring modestly mor more newcomers of over paige pairing partnered scoped simple stephanie strengthen students summer taylor than that through unique was welcomed when would",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "http://opensource.googleblog.com/2026/12/announcing-cel-skills-empowering-ai-agents-to-author-test-debug-and-optimize-cel-expressions.html",
+      "title": "Announcing CEL Skills: Empowering AI agents to author, test, debug, and optimize CEL expressions",
+      "description": "by Tristan Swadell & Olena Huang , Common Expression Language Team We're excited to announce the open source release of CEL Skills , a collection of agent skills and…",
+      "date": "2026-12-16",
+      "topics": [
+        "programming-languages",
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": "<p>by Tristan Swadell &amp; Olena Huang, Common Expression Language Team</p> <a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm2vdXPrgA5SofDE-Y8UoZZ5BWmzEbDRVcrLuP_OMOniyzQ-qatiLhMHElZsBOBHW0jbGCQVcVeBOZfkLkb6f1ymZBgWRx1U7byX6OrQDZG2NQNvTvmEFNV9fICb_p__tLrY5AwCTlbbdNdr83a4BYst8bEkaYsEJ_pY2bP210_fBUXakqdvRqKO9ecQc/s1600/image.png\"></a> <p>We're excited to announce the open source release of <a href=\"https://github.com/cel-expr/skills\"><strong>CEL Skills</strong></a>, a collection of agent skills and co…</p>",
+      "_words": "and cel expression language to a common for of skills the access across agent announce applications by cloud collection command complete critical designed embedded enables engines ev excited from huang iam identity infrastructure is kubernetes line management non olena open portability powerful release safety security simplicity source speed swadell team tooling tristan turing were",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

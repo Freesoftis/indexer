@@ -1,0 +1,55 @@
+{
+  "url": "https://learnerncoffee.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://learnerncoffee.wordpress.com/2026/11/14/in-the-grand-scheme-of-things/",
+      "title": "In the Grand Scheme of Things",
+      "description": "There is something mildly unfair about hindsight. It arrives late, after the panic has settled, after the disappointment has lost some of its sharpness, and usually…",
+      "date": "2026-11-15",
+      "topics": [],
+      "_words": "the we that after has have it of about and apart arrives back changed closed did disappointment does door ex exhausted fell force had hindsight in is its late life lost luxury mildly not offer only onto opportunity ourselves out panic path perspective picture plan planned present rarely relationship see seeing settled sharpness some something stayed then there to trying unfair usually whole work",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://learnerncoffee.wordpress.com/2026/10/02/everything-we-think-age-is-supposed-to-mean/",
+      "title": "Everything We Think Age is Supposed to Mean",
+      "description": "A few days ago, I found myself thinking deeply about growing older. Not in a dramatic, existential-crisis kind of way. More in the quiet way these thoughts show up…",
+      "date": "2026-10-03",
+      "topics": [
+        "aging",
+        "childhood"
+      ],
+      "_words": "in a i the was about something that way with age ago already at changed comforting conversations crisis days deeply dramatic even existential few for found friend groups growing had has kind lived long maybe more myself not notice of often older people person quiet relationship room show slightly spoi still suddenly there these things thinking thoughts through time to trying understand up when who work you youngest your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://learnerncoffee.wordpress.com/2026/06/06/be-assertive-in-a-world-of-passive-aggressive/",
+      "title": "Be Assertive in a World of Passive Aggressive",
+      "description": "Few things frustrate me more than passive-aggressive communication. Not because it is difficult to spot. Most of us recognize it immediately. The sarcastic remarks…",
+      "date": "2026-06-07",
+      "topics": [
+        "toxic-behavior",
+        "apologies"
+      ],
+      "_words": "the is it are fine not passive someone that to when a actual address aggression aggressive because carrying clearly comments communicates communication confusion creates delayed difficult few frustrate frustrating guessing hidden im immediately indirect indirectly issue left makes me meant message more most never of or recognize remarks resentment responses sarcastic send somehow spot than they things us what you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

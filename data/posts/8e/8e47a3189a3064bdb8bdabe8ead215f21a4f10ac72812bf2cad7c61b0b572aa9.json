@@ -1,0 +1,61 @@
+{
+  "url": "https://drmike.xyz/index.xml",
+  "posts": [
+    {
+      "link": "https://drmike.xyz/posts/you-cannot-model-nps/",
+      "title": "You cannot model NPS!",
+      "description": "Introduction “You cannot model NPS” is something I’ve heard from more than one analytics team. The reasons vary. It’s too noisy, it’s driven by too many things, it…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <h2>Introduction</h2> <p>“You cannot model NPS” is something I’ve heard from more than one analytics team. The reasons vary. It’s too noisy, it’s driven by too many things, it li…</p>",
+      "_words": "the a model nps survey you 100 and comes from is it its of score too well actually after along analytics asked behaved by can cannot distribution driven has heard introduction investments ive just lives many more moves noisy on one perfectly reasons right scale sentence shouldnt someone something start summary team than their things to usually vary weird which with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://drmike.xyz/posts/what-meridian-makes-of-branded-search/",
+      "title": "What Google’s Meridian makes of branded search",
+      "description": "Introduction In Give the confounder its own equation I built a small simulation of a marketing mix where I know the truth. TV makes people search for your brand, the…",
+      "date": "2026-12-10",
+      "topics": [
+        "seo",
+        "marketing"
+      ],
+      "description_html": " <h2>Introduction</h2> <p>In <a href=\"https://drmike.xyz/posts/give-the-confounder-its-own-equation/\">Give the confounder its own equation</a> I built a small simulation of a marketing mix where I know the truth. TV makes people search for your brand, the…</p>",
+      "_words": "a the search branded equation for i is of paid that truth your 0 11 15 3 and as at brand budget built buys channel clicks confounder euro fair free from give got have in introduction its know listing makes marketing media mix mmm mode mostly nobody organic own people per planner rated reply runs sales serious sets simulation single small social spend through trends tv where with would you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://drmike.xyz/posts/do-operator-inside-a-bayesian-neural-network/",
+      "title": "What do(TV = 0) does inside a Bayesian neural network",
+      "description": "Introduction In a linear marketing mix model a counterfactual is a multiplication. TV has a coefficient, you multiply it by the adstocked and saturated TV spend, and…",
+      "date": "2026-12-09",
+      "topics": [
+        "television",
+        "bayesian-statistics",
+        "machine-learning"
+      ],
+      "description_html": " <h2>Introduction</h2> <p>In a linear marketing mix model a counterfactual is a multiplication. TV has a coefficient, you multiply it by the adstocked and saturated TV spend, and…</p>",
+      "_words": "the a and tv in sales by coefficient every is of on week you add adstocked all amount caused channels contributions counterfactual depends driven drop effect else exactly for get given going has introduction it linear marketing media mix model multiplication multiply network neural no read region regression remove saturated spend swap that thats theres to up whatever",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

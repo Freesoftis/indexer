@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.parallax.fyi/feed/",
+  "posts": [
+    {
+      "link": "https://blog.parallax.fyi/new-tool-a-super-basic-letterboxd-archive-css-formatter/",
+      "title": "New tool: a super basic Letterboxd archive CSS formatter",
+      "description": "I deleted my Letterboxd account because it's being bought by the New York Times ( AP , Aftermath ), which has been demonizing trans people and sanewashing the Trump…",
+      "date": "2026-12-10",
+      "topics": [
+        "letterboxd"
+      ],
+      "description_html": "<p>I deleted my Letterboxd account because it's being bought by the New York Times (<a href=\"https://apnews.com/article/letterboxd-ny-times-wordle-wirecutter-2e39573561269aaf9b0bc0f4a25d74a1\">AP</a>, <a href=\"https://aftermath.site/new-york-times-letterboxd/\">Aftermath</a>), which has been demonizing trans people and sanewashing the Trump admi…</p>",
+      "_words": "the i and a account administration aftermath any ap as at backloggd be because been being bought bruno by close com deleted demonizing dias dont e exist few figure for g good h has https icheckmovies if ill is its know last letterboxd media moment my new of other over people quote replacement replacements sanewashing similar since sites solid soon storygraph surprised theres times to trans trump vacuum where which wouldnt years york",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://blog.parallax.fyi/film-review-antonio-gaudi-1984/",
+      "title": "Film review: Antonio Gaudi (1984)",
+      "description": "Antonio Gaudí 1984 ★★★ Liked Watched Dec 5, 2026 that's Antonio Gaudi right there (I quite like how la Sagrada Familia is the Godzilla of this film; you're probably…",
+      "date": "2026-12-10",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <h2> Antonio Gaudí1984 ★★★ </h2> Watched Dec 5, 2026 <p>that's Antonio Gaudi right there</p> <br> <br> <p>(I quite like how la Sagrada Familia is the Godzilla of this film; you're probably there to…</p>",
+      "_words": "the in of gaudi it its then there a antonio backgrounds but shown to 1984 2026 5 and antoni appear completed covering dec doesnt draft familia film finally for full godzilla here how i im is la like liked longest more nave obviously probably quite remains right sagrada see seeing sense shots skeleton thats this time used watched with youre",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.parallax.fyi/film-review-house-1977/",
+      "title": "Film review: House (1977)",
+      "description": "House 1977 ★★★★ Liked Watched Nov 1, 2026 How the hell do you review a movie like House ? The backstory here is that in the '70s, the rise of TV -- and the…",
+      "date": "2026-12-10",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <h2> House1977 ★★★★ </h2> Watched Nov 1, 2026 <p>How the hell do you review a movie like <i>House</i>? The backstory here is that in the '70s, the rise of TV -- and the subsequent studio…</p>",
+      "_words": "the in house a and of producers us were 1 1977 2026 70s an back backstory by come comprehensible crisis do economic filming films followed for found greenlight had hell here hiring hollywood how incomprehensible is japan like liked losing lots money movie naturally new not nov off on one parking people ready review rise street studio subsequent that they tired to tohos tv was watched why you",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

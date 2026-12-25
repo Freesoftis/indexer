@@ -1,0 +1,54 @@
+{
+  "url": "https://chir.ag/rss.xml",
+  "posts": [
+    {
+      "link": "https://chir.ag/202606282315",
+      "title": "'Blog: Sunday, June 28, 2026 11:15 pm - Secret Numbering System",
+      "description": "I'm working in my office downstairs but am laughing because I just heard my Secret Numbering System working from afar. For a couple of years now, Naveen (11) and I…",
+      "date": "2026-06-29",
+      "topics": [
+        "numbers"
+      ],
+      "description_html": "I'm working in my office downstairs but am laughing because I just heard my Secret Numbering System working from afar.<br><br><br><br>For a couple of years now, Naveen (11) and I hav…",
+      "_words": "i him if she a because do he im my of so system that the this with working 11 6 afar am and be but by calling came can chores couple creative downstairs easily facts for from generating gets gives go have heard her his in it just knows laughing leela naveen need now number numbering numbers office only or other said secret should sister something t tells up verified we well which will years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://chir.ag/202601171155",
+      "title": "'Blog: Saturday, January 17, 2026 11:55 am - Racooning",
+      "description": "Hari turns adjusted one-year old today. This means, he should have been born a year ago on this day. But Hari being in a hurry, rushed out in October of 2024, over 3…",
+      "date": "2026-01-17",
+      "topics": [],
+      "description_html": "Hari turns <i>adjusted</i> one-year old today. This means, he should have been born a year ago on this day. But Hari being in a hurry, rushed out in October of 2024, over 3…",
+      "_words": "a and care doctors for hari have him his in of the this year 2024 3 adjusted ago ask attention been being better born but come could day daycare doing earlier expected from gaining gets he hes hurry i juliet lot means months multiple not numerous nurses october old older on one out over rushed see should siblings so steadily teachers team than therapists times today turns u us week weight who wonderful",
+      "_counts": {
+        "0": 5,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://chir.ag/202512190220",
+      "title": "'Blog: Friday, December 19, 2025 2:20 am - For Keval",
+      "description": "My cousin Keval, 43, passed away today in Mumbai, India, surrounded by his parents, sister, my dad, and lots of loved ones who came to wish him a final good bye.…",
+      "date": "2025-12-19",
+      "topics": [
+        "illness",
+        "grief"
+      ],
+      "description_html": "My cousin Keval, 43, passed away today in Mumbai, India, surrounded by his parents, sister, my dad, and lots of loved ones who came to wish him a final good bye. Almo…",
+      "_words": "and his of he in india lost my to two was 43 a accident ago almost an arms assessments away bouts by bye came control cousin dad decades fighting final goa good got h him humor into keval long lots loved managed medical mobility mumbai never ones over parents passed physical recover recovery repeated sense sister some spirit surgeries surrounded therapy today twenty voice what while who wish years",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

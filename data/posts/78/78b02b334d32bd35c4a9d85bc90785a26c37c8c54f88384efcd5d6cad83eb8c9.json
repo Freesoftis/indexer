@@ -1,0 +1,59 @@
+{
+  "url": "https://albertodebortoli.com/rss/",
+  "posts": [
+    {
+      "link": "https://albertodebortoli.com/2026/09/15/authentication-and-authorization-a-comprehensive-guide/",
+      "title": "Authentication and Authorization: A Comprehensive Guide",
+      "description": "If you have worked in software long enough, you have almost certainly used the words \"authentication\" and \"authorization\" interchangeably in conversation and got…",
+      "date": "2026-09-15",
+      "topics": [
+        "authentication",
+        "oauth",
+        "single-sign-on"
+      ],
+      "description_html": "<p>If you have worked in software long enough, you have almost certainly used the words \"authentication\" and \"authorization\" interchangeably in conversation and got away…</p>",
+      "_words": "the you and in a have of 0 2 afford almost ambiguity anymore are authentication authorization away because built but cannot certainly compose concepts connect conversation designing distinct ecosystem enough everyone got grown handles has identity if interchangeably it jwt knew long meant moment non oauth obvious on openid pkce saml software sso standards start system that them they to top used ways what with words worked",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://albertodebortoli.com/2026/09/08/inover-the-air-localizations-in-a-modular-ios-app/",
+      "title": "In-House Over-the-Air Localizations in a Modular iOS App",
+      "description": "Originally published on the Just Eat Takeaway Engineering Blog . Localizations are one of the few things in an iOS app that most teams quietly accept as immovable.…",
+      "date": "2026-09-08",
+      "topics": [
+        "ios",
+        "translation"
+      ],
+      "description_html": "<i><em>Originally published on the </em></i><a href=\"https://medium.com/justeattakeaway-tech/in-house-over-the-air-localizations-in-a-modular-ios-app-05ce2aa2ec17?ref=albertodebortoli.com\"><i><em>Just Eat Takeaway Engineering Blog</em></i></a><i><em>.</em></i><p>Localizations are one of the few things in an iOS app that most teams quietly accept as immovable. Stri…</p>",
+      "_words": "the app and in is a are bundle files into it someone strings translation accept an as blog compiled cycle eat engineering everybody few fix fixes immovable ios just live localizations management most of on one originally platform problem published pulled quietly release repository serves spots store stringsdict takeaway teams that then therefore things those w what wrong",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://albertodebortoli.com/2026/07/15/revisiting-the-jet-ios-modular-architecture-in-2026/",
+      "title": "Revisiting the JET iOS Modular Architecture in 2026",
+      "description": "Originally published on the Just Eat Takeaway Engineering Blog . When I published Modular iOS Architecture @ Just Eat in December 2019, modularisation was still a…",
+      "date": "2026-07-15",
+      "topics": [
+        "ios"
+      ],
+      "description_html": "<i><em>Originally published on the </em></i><a href=\"https://medium.com/justeattakeaway-tech/revisiting-the-just-eat-takeaway-ios-modular-architecture-in-2026-752142331755?ref=albertodebortoli.com\"><i><em>Just Eat Takeaway Engineering Blog</em></i></a><i><em>.</em></i><p>When I published <a href=\"https://albertodebortoli.com/2019/12/19/modular-ios-architecture-at-just-eat/\">Modular iOS Architecture @ Just Eat</a> in December 2019, modularisation was still a relat…</p>",
+      "_words": "the a architecture eat had in ios just on published we 2016 2019 after and apply apps article at been blog bringing build by common concept conways country december described development driven engineering i it law modular modularisation more motivation needs novel of onto organisational originally parallelisation platform rather relatively settled since single specific still takeaway than three time together was when years",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "11": 1
+      }
+    }
+  ]
+}

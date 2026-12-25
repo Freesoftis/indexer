@@ -1,0 +1,61 @@
+{
+  "url": "https://4s.bearblog.dev/feed/?type=rss",
+  "posts": [
+    {
+      "link": "https://4s.bearblog.dev/hell-yeah-i-miss-being-a-beginner/",
+      "title": "Hell Yeah, I Miss Being a Beginner",
+      "description": "Introduction A new friend recommended the book Hell Yeah or No by Derek Sivers 1 to me. The book is essentially a collection of very short chapters on the subject of…",
+      "date": "2026-12-06",
+      "topics": [
+        "learning",
+        "programming"
+      ],
+      "description_html": "<h3>Introduction</h3><p>A new friend recommended the book <em>Hell Yeah or No</em> by Derek Sivers<a href=\"https://4s.bearblog.dev/hell-yeah-i-miss-being-a-beginner/#fn-1\">1</a> to me. The book is essentially a collection of very short chapters on the subject of de…</p>",
+      "_words": "the of a i 1980s book early first it me on 1 6k acorn after an and atom began but by chapters collection computer currently derek determining doing entries essentially even few friend games got have hell im in introduction is ive just lost mere months my mysel new no or playing probably ram reading recommended reminded several short sivers something subject teaching that to very wasted weeks whats with worth yeah",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://4s.bearblog.dev/psa-coffee-might-be-causing-your-restless-legs/",
+      "title": "PSA: Coffee Might Be Causing Your Restless Legs",
+      "description": "I remember that during my teenage years I had this strange, tired feeling in one of my legs that just wouldn't go away, no matter how comfortably I positioned it. I…",
+      "date": "2026-10-28",
+      "topics": [
+        "emotions",
+        "coffee"
+      ],
+      "description_html": "<p>I remember that during my teenage years I had this strange, tired feeling in one of my legs that just wouldn't go away, no matter how comfortably I positioned it.</p> <p>I l…</p>",
+      "_words": "i of a that after away causes feeling few it later legs my one rls the this was years 45 abbreviated ago are as asked bunch caffeine called chatgpt clicked comfortably days discomfort during found gave go had how in intake just matter me no only out positioned possible remember restless return some star strange syndrome teenage tired to weeks went what which while wouldnt",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://4s.bearblog.dev/the-hedonic-treadmill-needs-a-steering-wheel/",
+      "title": "The Hedonic Treadmill Needs a Steering Wheel",
+      "description": "I'm currently reading the book Moral Ambition by Rutger Bregman. 1 Chapter 7 begins by discussing how much better life is for humanity today than it was a few…",
+      "date": "2026-10-25",
+      "topics": [
+        "humanity"
+      ],
+      "description_html": "<p>I'm currently reading the book <em>Moral Ambition</em> by Rutger Bregman.<a href=\"https://4s.bearblog.dev/the-hedonic-treadmill-needs-a-steering-wheel/#fn-1\">1</a> Chapter 7 begins by discussing how much better life is for humanity today than it was a few centurie…</p>",
+      "_words": "the a of and bregman by centuries few humanity in it than that 1 124 2 7 90 ago ambition as at back begins better book can chapter countries currently did discussing down emperors enjoy extreme for gone has higher how im is kings life lives living massive moral much nearly now page percent poor population poverty pr progress proof reading reads rutger sees share solve standard this today top was wealthy worlds",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

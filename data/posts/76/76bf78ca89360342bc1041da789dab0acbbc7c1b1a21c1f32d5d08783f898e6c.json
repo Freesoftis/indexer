@@ -1,0 +1,59 @@
+{
+  "url": "https://jack-vanlightly.com/?format=rss",
+  "posts": [
+    {
+      "link": "https://jack-vanlightly.com/blog/2026/12/19/what-i-found-running-specular-on-apache-iceberg-core",
+      "title": "What I found running Specular on Apache Iceberg core",
+      "description": "This is a follow on post from my “What I found running Specular on Apache Kafka consumer groups”. A couple of years ago I formally verified Apache Iceberg v2 and…",
+      "date": "2026-12-19",
+      "topics": [
+        "kafka"
+      ],
+      "description_html": "This is a follow on post from my “What I found running Specular on Apache Kafka consumer groups”. A couple of years ago I formally verified Apache Iceberg v2 and wrot…",
+      "_words": "on a i of the apache iceberg my and specular with about ago blog but campaign catalog collection consistency consumer core couple figured focus focusing follow for formally found from garbage good groups has help is its kafka lot make model module modules naturally neon next operations post rest running settled so table target terror this to v2 verified wanted we what would wrote years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jack-vanlightly.com/blog/2026/12/18/what-i-found-running-specular-on-apache-kafka-consumer-groups",
+      "title": "What I found running Specular on Apache Kafka consumer groups",
+      "description": "Specular is an automated bug hunter built for distributed and concurrent systems. Point it at a codebase and its coding agents derive TLA+ specifications directly…",
+      "date": "2026-12-18",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "Specular is an automated bug hunter built for distributed and concurrent systems. Point it at a codebase and its coding agents derive TLA+ specifications directly fro…",
+      "_words": "the and it an distributed for specular systems a abandoned across against agents ago already at automated bug bugs built by check code codebase coding concurrent confirm correctness counterexample deep define derive directly dozens each formulate from has hobby hunter i implementation invariants is its major model of on open point ran real reproducing source specifications specs syste that tla+ toy two uncovered violations weeks",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://jack-vanlightly.com/blog/2026/8/28/the-atomiclog-logdrive-strong-vs-weak-sealing",
+      "title": "The AtomicLog + LogDrive: Strong vs weak sealing",
+      "description": "This post continues to elaborate on Virtual Consensus and the new Loglet abstractions of the AtomicLog and LogDrive . My last post focused on composability, this…",
+      "date": "2026-08-28",
+      "topics": [
+        "logging",
+        "distributed-systems"
+      ],
+      "description_html": "<p>This post continues to elaborate on Virtual Consensus and the new Loglet abstractions of the <a href=\"https://www.usenix.org/system/files/osdi26-vickers.pdf\">AtomicLog and LogDrive</a>. My <a href=\"https://jack-vanlightly.com/blog/2026/8/25/the-logdrive-flexible-composition-through-abstraction-in-shared-logs\">last post</a> focused on composability, this post…</p>",
+      "_words": "the a and post to segment this abstractions atomiclog consensus log logdrive new of on sealing virtual active api appends as aspect at be common composability continues current discusses elaborate extending fixed focused further going here im in is last less loglet logs looks more my needs prevent sealed segmented that treat when with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

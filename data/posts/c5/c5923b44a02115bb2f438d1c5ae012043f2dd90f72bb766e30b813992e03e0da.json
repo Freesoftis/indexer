@@ -1,0 +1,56 @@
+{
+  "url": "http://feeds.feedburner.com/osxdaily",
+  "posts": [
+    {
+      "link": "https://osxdaily.com/2026/12/18/deals-airpods-pro-3-for-149-airpods-5-for-89-airpods-max-from-399/",
+      "title": "Deals: AirPods Pro 3 for $149, AirPods 5 for $89, AirPods Max from $399",
+      "description": "Looking to do some last minute gift shopping? AirPods Pro 3, AirPods Max, and AirPods 5 are all available with shipping before Christmas, and…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Looking to do some last minute gift shopping? AirPods Pro 3, AirPods Max, and AirPods 5 are all available with shipping before Christmas, and wit…</p>",
+      "_words": "airpods from for 3 5 and deals down max pro 149 399 89 with 129 249 549 all appeared apple are available before christmas daily discounts do first gift great last looking minute misc more on os post read shipping shopping some the to x",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "10": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://osxdaily.com/2026/12/18/quickly-create-a-linux-vm-on-mac-with-virtualbuddy/",
+      "title": "Quickly Create a Linux VM on Mac with VirtualBuddy",
+      "description": "Need to install Linux on your Mac? Maybe it’s for work, a project, pleasure, or perhaps you just want to play around with a new Linux…",
+      "date": "2026-12-18",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>Need to install Linux on your Mac? Maybe it’s for work, a project, pleasure, or perhaps you just want to play around with a new Linux vers…</p>",
+      "_words": "a linux on to for install mac new or with you allow an and appeared are around because contained create daily entirely explore first in its just machines maybe more need of operating os perfect perhaps play pleasure post project quickly read safe scenario self system the they this type version virtual virtualbuddy vm want way work x your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://osxdaily.com/2026/12/17/how-to-use-adaptive-dark-mode-in-safari-for-mac/",
+      "title": "How to Use Adaptive Dark Mode in Safari for Mac",
+      "description": "Adaptive Dark Mode is a great new feature that automatically changes a websites appearance into dark mode when the Mac is in Dark…",
+      "date": "2026-12-17",
+      "topics": [
+        "dark-mode"
+      ],
+      "description_html": "<p>Adaptive Dark Mode is a great new feature that automatically changes a websites appearance into dark mode when the Mac is in Dark M…</p>",
+      "_words": "dark mode a is the adaptive for in mac on that this 0 2 ago appearance appeared as automatically changes daily do embraced feature first great have how into ish like long more new not obviously one os own post read retro safari sites their to use useful vibe we web websites well when where x",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

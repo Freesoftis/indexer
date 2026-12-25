@@ -1,0 +1,57 @@
+{
+  "url": "https://cjauvin.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://cjauvin.github.io/posts/programming-will-become-more-like-music/",
+      "title": "Programming will become more like music",
+      "description": "This article has been posted to my Substack also. Many developers these days lament the fact that their craft has become essentially worthless, overnight, with the…",
+      "date": "2026-12-19",
+      "topics": [
+        "programming",
+        "ai-coding"
+      ],
+      "description_html": "<p><em>This article has been posted to my <a href=\"https://cjauvin.substack.com/p/programming-will-become-more-like\">Substack</a> also.</em></p> <p>Many developers these days lament the fact that their craft has become essentially worthless, overnight, with the ad…</p>",
+      "_words": "this to that a be can craft has i it my than the about advent ai also and answer article at become been beloved building claude coding days developers does entirely essentially fact for good have in its knows lament many me mean more much of offered overnight point possible posted pretty programming question rather recently renounce sense still stuff substack their these tool undeniable understand v with worthless",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://cjauvin.github.io/posts/attention-economy-and-work/",
+      "title": "The transition to the attention economy had already begun, but AI will complete it, as work itself becomes the voluntarily conscious part of automation",
+      "description": "This article has been posted to my Substack also. For a long time, work has been defined as the social protocol of having something that is needed done by…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-and-jobs"
+      ],
+      "description_html": "<p><em>This article has been posted to my <a href=\"https://cjauvin.substack.com/p/the-attention-economy-was-already\">Substack</a> also.</em></p> <p>For a long time, work has been defined as the social protocol of having something that is needed done by some…</p>",
+      "_words": "for to and has a also been had it solve some work are article as ask because by can code competent defined developer do done exchange having her in instance is lets long meant money my needed of or other ourselves possibly posted probably problem protocol reason recently she social software someone something substack take that the there they think this time until was what who write",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://cjauvin.github.io/posts/learning-to-program/",
+      "title": "Learning to program is less useful to build things, but it's still a very powerful way to understand how they work",
+      "description": "This article has been posted to my Substack also. The advent of modern AI brought the pervasive idea that programming, as a skill, is not really useful anymore.…",
+      "date": "2026-12-12",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<p><em>This article has been posted to my <a href=\"https://cjauvin.substack.com/p/learning-to-program-is-less-useful\">Substack</a> also.</em></p> <p>The advent of modern AI brought the pervasive idea that programming, as a skill, is not really useful anymore. Befor…</p>",
+      "_words": "that to is the a and been build but has it its of programming useful advent ai also another anymore app applications article as before better brought can chatgpt clear do for histor idea intricacies javascript llms many mastering modern months my need not now or overlooked pervasive posted rather react really reasonable skill spend substack than there this tools true us use would years you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

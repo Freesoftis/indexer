@@ -1,0 +1,59 @@
+{
+  "url": "https://www.polyinnovator.space/rss/",
+  "posts": [
+    {
+      "link": "https://www.polyinnovator.space/phasevos-dev-log-9-obsidian-vault/",
+      "title": "Phasevos Dev Log 9 - Obsidian Vault",
+      "description": "Three years ago I started using ChatGPT, and because of the chats I had with it I was motivated to try and make a game. Now for context this was December 2022, so…",
+      "date": "2026-12-14",
+      "topics": [
+        "using-ai",
+        "chatgpt",
+        "chatbots"
+      ],
+      "description_html": "<p>Three years ago I started using ChatGPT, and because of the chats I had with it I was motivated to try and make a game. Now for context this was December 2022, so the…</p>",
+      "_words": "i to and the ai had code for it just out so use was 2022 2023 a ago also an assets back because before building c chatbot chatgpt chats coding come context couldnt december did disclose do either game gdscript go in infrastructure intend january learn let luck make me month motivated no now of on option spent started then this three try trying using very wasnt well while with years yes",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.polyinnovator.space/polymath-integration-operating-system-2026-pios-page-archive/",
+      "title": "Polymath Integration Operating System - 2026 PIOS Page Archive",
+      "description": "Its that time again where I am sun-setting an old version of my PIOS Page , and while I don't do it for most of my pages on here. I try to keep each important…",
+      "date": "2026-12-09",
+      "topics": [],
+      "description_html": "<p>Its that time again where I am sun-setting an old version of my <a href=\"https://www.polyinnovator.space/pios-polymath-integration-operating-system/\">PIOS Page</a>, and while I don't do it for most of my pages on here. I try to keep each important mileston…</p>",
+      "_words": "pios i operating system the a as for https my of polyinnovation polyinnovator space version www again am an and before bit blog do dont each evolved has here important integration it its keep last milestone most old on or over page pages polyma polymath post previous quite reference setting several sun that time to today try versions where while years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.polyinnovator.space/i-dont-trust-grokbot-or-muse-ai-so-here-is-what-to-use-instead/",
+      "title": "I DON'T Trust Grokbot or Muse AI so HERE is what to use Instead!",
+      "description": "Might ruffle some feathers here because some people really love their Grokbots, but I'm telling you that you're making a mistake. Firstly, Grok itself is a weird Ai,…",
+      "date": "2026-12-07",
+      "topics": [
+        "meta-ai"
+      ],
+      "description_html": "<p>Might ruffle some feathers here because some people really love their Grokbots, but I'm telling you that you're making a mistake. Firstly, Grok itself is a weird Ai,…</p>",
+      "_words": "it some that a for had has in is making people the you accurate ai also and back be because but came can cases elon explain feathers feed firstly generating grok grokbots he here i im issues itself look love might misinformation mistake nefarious of one past pictures really rebelling results ruffle shouldnt something telling their then thing to tried up using ways weird with wont would youre yourself",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

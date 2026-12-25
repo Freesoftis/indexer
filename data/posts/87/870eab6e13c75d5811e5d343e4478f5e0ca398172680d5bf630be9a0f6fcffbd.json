@@ -1,0 +1,54 @@
+{
+  "url": "https://whatever.scalzi.com/feed/",
+  "posts": [
+    {
+      "link": "https://whatever.scalzi.com/2026/12/18/rest-easy-big-grey/",
+      "title": "Rest Easy, Big Grey",
+      "description": "Big Grey was the most sickly, sad, messed up looking cat I had ever seen in my life, and I was immediately obsessed with this extremely stinky old man. From the…",
+      "date": "2026-12-18",
+      "topics": [
+        "cats",
+        "pets"
+      ],
+      "description_html": "<p><strong>Big Grey was the most sickly, sad, messed up looking cat I had ever seen in my life,</strong> and I was immediately obsessed with this extremely stinky old man. From the start…</p>",
+      "_words": "and a cat i was he to honestly in life more of the all already any be before big difficult ever extremely far fleas from full going got grey had heart help him how id immediately is it just knew leukemia looking made man mats medicated mess messed money most murmur my obsessed old sad scared seen senior shaved sickly so start stinky stomatitis than this tried up us with wonder work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://whatever.scalzi.com/2026/12/17/hey-look-im-on-a-podcast-today/",
+      "title": "Hey Look, I’m on a Podcast Today",
+      "description": "It’s the Author2Author podcast, in…",
+      "date": "2026-12-17",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": "It’s the Author2Author podcast, in whic…",
+      "_words": "the about and author2author enjoy humor i in its js know krissy luck podcast talk usual which writing you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://whatever.scalzi.com/2026/12/17/a-little-idea-i-just-had/",
+      "title": "A Little Idea I Just Had",
+      "description": "Reposting the Bluesky post I made about it so I don’t have to type everything twice: After his passing a decade ago, we learned that George Michael was a quiet…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": " <p><strong>Reposting the Bluesky post I made about it so I don’t have to type everything twice:</strong></p> <blockquote><p>After his passing a decade ago, we learned that George Michael was a quiet suppor…</p></blockquote>",
+      "_words": "i a charitable george scalzi so the this to was whammed when 12 15 17t18 2026 28 857z about after ago also are bluesky by celebrate christmas com daughter day decade donation dont emendation endeavors everything have his honor if in it john last learned made making many may michael michaels my myself of offer other passing post quiet reposting small supporter that twice type we whamageddon willfully with year you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

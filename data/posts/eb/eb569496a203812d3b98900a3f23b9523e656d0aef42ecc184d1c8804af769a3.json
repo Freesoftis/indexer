@@ -1,0 +1,60 @@
+{
+  "url": "https://www.poppastring.com/blog/feed/rss",
+  "posts": [
+    {
+      "link": "https://www.poppastring.com/blog/we-have-the-wolf-by-the-ear",
+      "title": "We Have the Wolf by the Ear",
+      "description": "AI safety can’t wait: We need bold action now to protect the public by Brad Smith: AI must remain under human control. Yet in 2026, AI systems have defied…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-risks",
+        "ai-security"
+      ],
+      "description_html": "<p><a href=\"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\">AI safety can’t wait: We need bold action now to protect the public</a> by Brad Smith:</p> <blockquote> <p>AI must remain under human control. Yet in 2026, AI systems have defied instruction…</p></blockquote>",
+      "_words": "ai the and frontier have human i public to 2026 ability action believed bold brad by cant capabilities collective control cyberattacks defied down effective enabled experts faster in instructions is keep labs may model moving must need now our outpace oversight p penetrated people protect put remain safe safety saying services simply skeptical smith soon started systems taken technology than that this under wait warn was we when yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.poppastring.com/blog/thomas-nagel-on-ai-consciousness",
+      "title": "Thomas Nagel on AI consciousness",
+      "description": "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness by Steven Levy in WIRED : WIRED: It’s been 52 years since you wrote “What Is It Like to Be a Bat?,”…",
+      "date": "2026-11-19",
+      "topics": [
+        "consciousness",
+        "ai-and-the-mind",
+        "llms"
+      ],
+      "description_html": "<p><a href=\"https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/\">‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness</a> by Steven Levy in <em>WIRED</em>:</p> <blockquote> <p><strong>WIRED:</strong> It’s been 52 years since you wrote “What Is It Like to Be a Bat?,” wh…</p></blockquote>",
+      "_words": "of the to a ai by consciousness has in like wired 52 about altered an bat be become been but compared disposition earlier emergence everyone famed history humans iconic im impressed is it its just language large levy lifelikeness models nagel non on paper philosopher philosophers ridiculous seriou since some steven systems take takes these thinking thomas tremendously understanding what which wrote years you your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.poppastring.com/blog/recovering-from-an-accidental-push-to-main-in-visual-studio",
+      "title": "Recovering from an accidental push to main in Visual Studio",
+      "description": "I meant to create a feature branch for DasBlog Core . Instead, I committed a fix directly to main and pushed it. The code was ready, but I had skipped the pull…",
+      "date": "2026-11-16",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>I meant to create a feature branch for <a href=\"https://github.com/poppastring/dasblog-core\">DasBlog Core</a>. Instead, I committed a fix directly to main and pushed it.</p> <p>The code was ready, but I had skipped the pull request…</p>",
+      "_words": "a i the to it main and change pull request undo was back branch bring but changes checked code commit committed core create dasblog date directly do feature first fix for from git had history instead its kept let me meant merge no not on op out pending pushed ready recovery rewriting shared simple single skipped studios that then through tools ui up visual wanted which with without workflow",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

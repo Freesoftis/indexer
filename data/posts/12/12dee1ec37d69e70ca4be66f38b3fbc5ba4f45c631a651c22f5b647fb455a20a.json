@@ -1,0 +1,57 @@
+{
+  "url": "https://bandarra.me/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://bandarra.me/posts/structured-agent-workflow",
+      "title": "How I Structure My Coding Agent Workflow",
+      "description": "When you ask a coding agent to build a whole feature in one long session, it guesses product decisions instead of asking, bundles unrelated changes into one large…",
+      "date": "2026-12-01",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p></p> <p>When you ask a coding agent to build a whole feature in one long session, it guesses product decisions instead of asking, bundles unrelated changes into one large pul…</p>",
+      "_words": "a in it one session and decisions feature instead of pull request single the to across agent ask asking assumptions build bundles changes code coding comments context design diffs ends files from git guesses had holding i idea into its large long orch output own product raw review reviews running same source split test thin unrelated up when while whole window with work writing you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://bandarra.me/posts/webmcp-macros",
+      "title": "Is WebMCP Only for Agents?",
+      "description": "Every WebMCP demo I've built so far has the same shape: a page registers some tools, and an AI agent in the browser picks which ones to call. That's what the API was…",
+      "date": "2026-11-17",
+      "topics": [
+        "webmcp"
+      ],
+      "description_html": "<p></p> <p>Every WebMCP demo I've built so far has the same shape: a page registers some tools, and an AI agent in the browser picks which ones to call. That's what the API was…</p>",
+      "_words": "a the and for its to in is json page schema so webmcp what agent ai an api as browser buil built but call can changes conversation date demo description designed every far function has i input it ive keeps language list model more most named needs nothing of ones output picks recently registers same shape some something that thats tool tools try ui up wanted was where which with you",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bandarra.me/posts/webmcp-outputschema",
+      "title": "Does WebMCP `outputSchema` Help Agents Pick Better Tools?",
+      "description": "WebMCP recently added support for outputSchema ( webmachinelearning/webmcp#254 ), allowing developers to declare the JSON Schema of the value a tool returns…",
+      "date": "2026-11-03",
+      "topics": [
+        "webmcp"
+      ],
+      "description_html": "<p></p> <p>WebMCP recently added support for <code>outputSchema</code> (<a href=\"https://github.com/webmachinelearning/webmcp/pull/254\">webmachinelearning/webmcp#254</a>), allowing developers to declare the JSON Schema of the value a tool returns alongside i…</p>",
+      "_words": "the a when of outputschema to tool webmcp 254 500 actually added agent allowing alongside already an and best chains change character consolidation core d declare declaring design developers does follows for how hypothesis i if improve in inputschema its json landed limit meets opposite practices pull recently returns rules schema selects simple spec support test tools toolset two value wanted webmachinelearning webmcp# webmcps",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://opensourceintelligence.biz/feed/atom/",
+  "posts": [
+    {
+      "link": "https://opensourceintelligence.biz/osint-pathfinder-lv-training-programme/",
+      "title": "OSINT Pathfinder LV training programme",
+      "description": "The 55th OSINT Pathfinder training programme is scheduled for November 2026 Unfortunally, this training…",
+      "date": "2026-10-26",
+      "topics": [
+        "education"
+      ],
+      "_words": "training osint pathfinder programme the is lv on 2026 55th appeared applicants first for from go information list more new november out post read reusers scheduled services sold standby this unfortunally",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://opensourceintelligence.biz/an-osintians-prompt-tips/",
+      "title": "An OSINTians prompt tips",
+      "description": "The OSINT training programme has an extensive lesson on requirement analysis and problem deconstruction. That lesson is very applicable to formulating prompts for AI…",
+      "date": "2026-08-07",
+      "topics": [
+        "prompt-engineering",
+        "chatbots",
+        "ai-search"
+      ],
+      "_words": "the for to a ai and are lesson on search way 2022 all an analysis applicable assistents be bots browsing called chatgpt combine deconstruction develop extensive first formulating fractions general good growing has how i in internet introduction is november of osint osintians pretty problem programme prompt prompts public requirement resort since strategy successive techniques that think those training very with you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://opensourceintelligence.biz/the-osint-yellow-pages/",
+      "title": "The OSINT yellow pages",
+      "description": "The OSINT yellow pages : a directory of OSINT tools and open-source intelligence resources/ David J. Pinto. – Inteliate, March 2026. – 249 p. The OSINT Yellow Pages…",
+      "date": "2026-07-30",
+      "topics": [],
+      "_words": "and osint the a is of open pages source yellow 2026 249 analysts around book by david diligence directory due find first for instead inteliate intelligence investigative investigators it j journalists lists march material names need or organizing p pinto practical product professionals purpose quickly random reference researchers resource resources right sour structured task this to tool tools use who with working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

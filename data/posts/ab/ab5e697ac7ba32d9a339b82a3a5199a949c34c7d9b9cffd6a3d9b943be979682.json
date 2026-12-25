@@ -1,0 +1,58 @@
+{
+  "url": "https://mauricio.szabo.link/feed/",
+  "posts": [
+    {
+      "link": "https://mauricio.szabo.link/blog/2026/12/04/open-source-projects-im-working-in-2026/",
+      "title": "Open-source projects I’m working in, 2026",
+      "description": "Over the last months I’ve been doing a lot of open-source works and experiments. Most of them are not fully complete, and I have to admit that some of them are not…",
+      "date": "2026-12-04",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": "<p>Over the last months I’ve been doing a lot of open-source works and experiments. Most of them are not fully complete, and I have to admit that some of them are not st…</p>",
+      "_words": "to i of them are not that and as be been being day doing experiments in ive months my pulsar so they a admit all almost building but code complete did dive ended for found fully have just last lets llm llms lot most on open or over packages projects publish some source stable still supposed the these things up useful want were what with works",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "22": 1
+      }
+    },
+    {
+      "link": "https://mauricio.szabo.link/blog/2026/11/20/dehumanization-as-a-service/",
+      "title": "Dehumanization as a Service",
+      "description": "Some months ago I wrote about how everything is becoming relative to AI, and near the end of that post I talked a little about dehumanization – the process of…",
+      "date": "2026-11-20",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>Some months ago I wrote about how everything is becoming relative to AI, and near the end of that post I talked a little about dehumanization – the process of removin…</p>",
+      "_words": "a i of that the about are because dehumanization is not now things ago ai and back becoming before being but cities dont eating end ever everyday everything examples from front have how human ideas im in level life like little makes months my naive near new or post process relative removing seeing seen sidewalks some talked th then they think to tool wall was we were weve what without wrote",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mauricio.szabo.link/blog/2026/09/02/lazuli-beyond-ruby-python-javascript-and-elixir/",
+      "title": "Lazuli, beyond Ruby: Python, JavaScript, and Elixir",
+      "description": "It’s been a while since I’ve been working on Lazuli – the editor plug-in for Pulsar (and probably VSCode in the near future) where I try to bring the Clojure REPL…",
+      "date": "2026-09-02",
+      "topics": [
+        "ruby",
+        "clojure"
+      ],
+      "description_html": "<p>It’s been a while since I’ve been working on <a href=\"https://mauricio.szabo.link/blog/2024/11/09/goodbye-chlorine-and-welcome-lazuli/\">Lazuli</a> – the editor plug-in for Pulsar (and probably VSCode in the near future) where I try to bring the Clojure REPL exp…</p>",
+      "_words": "the editor for is to and been clojure in inside languages lazuli two your a basically between bring but chlorine code copy didnt different dr experience first future having i if its ive more near on other paste plug post previous printing probably pulsar read reas repl result ruby running since tabs target than that tl try vscode was where while without working you",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

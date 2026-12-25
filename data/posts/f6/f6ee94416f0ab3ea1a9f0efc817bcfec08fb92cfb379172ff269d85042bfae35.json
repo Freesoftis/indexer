@@ -1,0 +1,59 @@
+{
+  "url": "https://jms55.github.io/atom",
+  "posts": [
+    {
+      "link": "https://jms55.github.io/posts/2026-09-18-solari-bevy-0-20/",
+      "title": "Realtime Raytracing in Bevy 0.20 (Solari)",
+      "description": "Introduction Bevy 0.20 is going to release soon, so it's time to talk about all the improvements I've been working on for Solari, Bevy's realtime pathtracer. Whereas…",
+      "date": "2026-09-18",
+      "topics": [
+        "ray-tracing",
+        "rendering"
+      ],
+      "description_html": "<h2>Introduction<a href=\"https://jms55.github.io/posts/2026-09-18-solari-bevy-0-20/#introduction\"></a> </h2> <p>Bevy 0.20 is going to release soon, so it's time to talk about all the improvements I've been working on for Solari, Bevy's realtime pathtracer.</p> <p>Whereas…</p>",
+      "_words": "to 0 20 solari the a bevy complete cycle going improvements is of realtime so this was about all been bevys bit but cover day features for get good in incremental introduction its ive lag last less lets lots math mostly nothing off on opposite pathtracer reducing release rendered renderer rewrite section shadow soon start started talk than time via w whereas with working zero",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://jms55.github.io/posts/2026-08-29-bevy-sixth-birthday/",
+      "title": "Bevy's Sixth Birthday - Lighting and Libraries",
+      "description": "Written in response to Bevy's Sixth Birthday . Introduction It's the sixth birthday of Bevy, which now makes it 4 years in total that I've been contributing! It's…",
+      "date": "2026-08-29",
+      "topics": [
+        "birthdays"
+      ],
+      "description_html": "<blockquote> <p>Written in response to <a href=\"https://bevy.org/news/bevys-sixth-birthday\">Bevy's Sixth Birthday</a>.</p> </blockquote> <h3>Introduction<a href=\"https://jms55.github.io/posts/2026-08-29-bevy-sixth-birthday/#introduction\"></a> </h3> <p>It's the sixth birthday of Bevy, which now makes it 4 years in total that I've been contributing!</p> <p>It's been…</p>",
+      "_words": "been a in ive year years 4 bevy birthday im it its of on sixth that this to what 3d 90 and as bevys blog come contributing cover done focused following for going heavily if into introduction makes my now only packed past personally post pretty rendering response review shouldnt so solari still success surprise the thi total unlike which work working written youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://jms55.github.io/posts/2026-04-12-solari-bevy-0-19/",
+      "title": "Realtime Raytracing in Bevy 0.19 (Solari)",
+      "description": "Introduction Welcome back to the third installment of my series on the development of Solari, Bevy's realtime pathtraced renderer! Bevy 0.19 is fast approaching, so…",
+      "date": "2026-04-12",
+      "topics": [
+        "ray-tracing",
+        "rendering"
+      ],
+      "description_html": "<h2>Introduction<a href=\"https://jms55.github.io/posts/2026-04-12-solari-bevy-0-19/#introduction\"></a> </h2> <p>Welcome back to the third installment of <a href=\"https://jms55.github.io/tags/raytracing\">my series</a> on the development of Solari, Bevy's realtime pathtraced renderer! Bevy 0.19 is fast approaching, so l…</p>",
+      "_words": "of the on 0 i improving my renderer time to 18 19 a about again als and approaching aspects back been bevy bevys big brdf cache compared cycle development existing fast features fixing installment into introduction is ive lets lighter lot material most new pathtraced polishing quality rather realtime series so solari solaris specular spent talk techniques than third this was welcome went what working world writing yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

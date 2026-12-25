@@ -1,0 +1,61 @@
+{
+  "url": "https://arcade.ly/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://arcade.ly/blog/2026/07/23/not-many-people-mourn-Stackoverflow/",
+      "title": "Not many people are mourning for Stack Overflow, but perhaps we should",
+      "description": "Note I first published this post in July 2026, then substantially revised and expanded it in December 2026. The other day the topic of LLMs killing Stack Overflow…",
+      "date": "2026-12-03",
+      "topics": [
+        "llms",
+        "software-engineering"
+      ],
+      "description_html": " <p><strong>Note</strong></p> <p>I first published this post in July 2026, then substantially revised and expanded it in December 2026.</p> <p>The other day the topic of LLMs killing <a href=\"https://stackoverflow.com/questions\">Stack Overflow</a> cam…</p>",
+      "_words": "the and in 2026 about been first its not overflow stack a again ambivalence amongst be beloved came channels day december different discussed discussions engineers expanded for forums given hacker hostility how i is it july killing llms lot news notable note of on only other outright place post published revised software sometimes substantially talked then these this time to topic up used whats",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://arcade.ly/blog/2026/11/25/arcadely-in-gopherspace/",
+      "title": "arcade.ly is in Gopherspace",
+      "description": "When I announced the MCP server I mentioned my plan to create a gopherspace version of arcade.ly. And now, here it is: gopher://gopher.arcade.ly:70 . If you’ve never…",
+      "date": "2026-11-25",
+      "topics": [
+        "golang",
+        "arcade-games",
+        "mcp"
+      ],
+      "description_html": "<p>When I <a href=\"https://arcade.ly/blog/2026/10/27/announcing-the-arcadely-mcp-server/\">announced the MCP server</a> I mentioned my plan to create a gopherspace version of arcade.ly. And now, here it is: <a>gopher://gopher.arcade.ly:70</a>.</p> <p>If you’ve never c…</p>",
+      "_words": "gopher i of a is the arcade it ly version 1989 1991 70 across although an and announced are as at available because been before born browsing cern come create dates documents early from gopherspace have here if in internally internet just l made mcp mentioned menus might my never now plain plan publicised say sent server simply site text that these think to up usually was way web when wide wont world youve",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://arcade.ly/blog/2026/10/27/announcing-the-arcadely-mcp-server/",
+      "title": "arcade.ly now has an MCP server",
+      "description": "arcade.ly now has an MCP server. If you use an AI assistant or agent that supports MCP you can point it at https://arcade.ly/mcp and ask it about the site directly:…",
+      "date": "2026-10-27",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>arcade.ly now has an <a href=\"https://modelcontextprotocol.io/\">MCP</a> server. If you use an AI assistant or agent that supports MCP you can point it at <code>https://arcade.ly/mcp</code> and ask it about the site directly: w…</p>",
+      "_words": "the mcp and you about an arcade at it ly of on or page server to which agent ai also are ask assistant authentication been bother bottom can connect directly every everything find free games has here hiscore ho how https i if in is its ive links mean need no now only play point read required sign site supports tables that them there theres top up use what whos why writing youll",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

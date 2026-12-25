@@ -1,0 +1,48 @@
+{
+  "url": "https://dianeravitch.net/feed/",
+  "posts": [
+    {
+      "link": "https://dianeravitch.net/2026/12/19/use-the-correct-version-of-the-10-commandments-in-your-classroom/",
+      "title": "Use the Correct Version of the 10 Commandments in Your Classroom",
+      "description": null,
+      "date": "2026-12-19",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://dianeravitch.net/2026/12/18/peter-greene-a-guide-to-the-best-education-blogs/",
+      "title": "Peter Greene: A Guide to the Best Education Blogs",
+      "description": "Peter Greene is a retired teacher in Pennsylvania and one of the very best, if not the best, education blogger. His own blog, Curmudgacation ,is consistently…",
+      "date": "2026-12-18",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": " <p>Peter Greene is a retired teacher in Pennsylvania and one of the very best, if not the best, education blogger. His own blog, <strong>Curmudgacation</strong>,is consistently informati…</p>",
+      "_words": "the a and of best but education greene his in is one peter quite to an are blog blogger blogging blogosphere blogs change compiled consistently curmudgacation done entertaining excellent favorite folks follow havent he here i if informative isnt it its list might not once own pennsylvania powerhouse recently regularly retired some still teacher tends these very want was while whose work writes you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://dianeravitch.net/2026/12/18/high-school-senior-why-did-ice-lock-me-up/",
+      "title": "High School Senior: Why Did ICE Lock Me Up?",
+      "description": "ProPublica and The Texas Tribune collaborated in writing about high school seniors who were detained by ICE. The article was called The Lost Senior…",
+      "date": "2026-12-18",
+      "topics": [
+        "arrests"
+      ],
+      "description_html": " <p>ProPublica and The Texas Tribune collaborated in writing about high school seniors who were detained by ICE. The article was called <a href=\"https://share.google/Rl4g6vOp7qkZSgi00\">The Lost Senior Year</a>…</p>",
+      "_words": "and a by detained ice school the about antonio high in to was were who article as at band called collaborated events facility featured finish gamez he hoped is lost mariachi of one people performs plays professionally propublica secure senior seniors sent students texas they this those tribune video warning which without writing year young",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

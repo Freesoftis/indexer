@@ -1,0 +1,42 @@
+{
+  "url": "https://muetsch.io/rss2.xml",
+  "posts": [
+    {
+      "link": "https://muetsch.io/four-sovereignty-levels-of-ai.html",
+      "title": "Four sovereignty levels of AI",
+      "description": "Dig…",
+      "date": "2026-12-02",
+      "topics": [],
+      "_words": "digital sovere",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://muetsch.io/hetzner-s-webhosting-managed-postgres-instances-are-nuts.html",
+      "title": "Hetzner's webhosting managed Postgres instances are nuts",
+      "description": "Managed…",
+      "date": "2026-11-27",
+      "topics": [
+        "postgresql"
+      ],
+      "_words": "clo dbaas h2 id managed postgres",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://muetsch.io/how-to-backup-sharepoint-with-rclone-and-borg.html",
+      "title": "How to backup SharePoint with rclone and borg",
+      "description": "Intro This is a…",
+      "date": "2026-10-13",
+      "topics": [
+        "backups"
+      ],
+      "_words": "a backup corporate guide how intro is microsoft on short this to",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

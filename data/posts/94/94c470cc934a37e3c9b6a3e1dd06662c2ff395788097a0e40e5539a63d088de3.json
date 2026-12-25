@@ -1,0 +1,50 @@
+{
+  "url": "https://www.hoboes.com/feeds/latest/",
+  "posts": [
+    {
+      "link": "https://www.hoboes.com/Mimsy/hacks/scribus/",
+      "title": "Scripting recipe cards in Scribus",
+      "description": "I wrote a script for inserting three 6x4 images per page…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "I wrote a script for inserting three 6x4 images per page…",
+      "_words": "a for i images page 6x4 along did document double heres how in inserting it matching next on per printing scribus script sided the three with wrote",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.hoboes.com/history/texas/35/mabry/",
+      "title": "Texas Military Forces Museum",
+      "description": "The museum on the grounds of Camp…",
+      "date": "2026-12-09",
+      "topics": [
+        "texas",
+        "archaeology"
+      ],
+      "description_html": "The museum on the grounds of Camp Ma…",
+      "_words": "the a an appear be but camp does gem grounds hardly hidden is it mabry museum of on one to undiscovered",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.hoboes.com/history/texas/35/",
+      "title": "Museums and Markers of the I-35 Corridor",
+      "description": "One of the most-used highways in Texas is the I-35 corridor…",
+      "date": "2026-12-09",
+      "topics": [
+        "texas"
+      ],
+      "description_html": "One of the most-used highways in Texas is the I-35 corridor b…",
+      "_words": "texas the is of 35 also and antonio between corridor dallas filled from great highways history i in it libraries most museums one rangers san to used with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

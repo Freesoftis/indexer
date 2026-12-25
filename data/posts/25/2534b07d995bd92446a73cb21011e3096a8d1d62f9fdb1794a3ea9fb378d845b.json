@@ -1,0 +1,54 @@
+{
+  "url": "https://stephen-yong.com/feed/",
+  "posts": [
+    {
+      "link": "https://stephen-yong.com/2026/11/01/note-to-my-future-self/",
+      "title": "Note To My Future Self",
+      "description": "I have recently been reviving this blog (does anyone still call it that?) after a lull following big changes in my life. Looking back on the first post (cringe!), I…",
+      "date": "2026-11-01",
+      "topics": [],
+      "_words": "i been life my first have in it of that the this 15 a about after all anyone anything back best big blog call changes cringe cutting decisions designing do does during fashion following gained has having is its journey just lessons looking lull m making materiality more never on one or pattern perpetuity post realised recently recorded reviving since started still sustainability than to whether with writing years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://stephen-yong.com/2026/10/22/mobius-coat/",
+      "title": "MOBIUS COAT",
+      "description": "How far do you push an idea? When does it end? As an experimental pattern cutter, my practice deals a lot in playing around with, dissecting, a technical idea. For…",
+      "date": "2026-10-22",
+      "topics": [
+        "clothing"
+      ],
+      "_words": "a the idea an for with be garment how it might on or pattern what armhole armholes around as body can components could cutter deals different dissecting do does end example experimental far head i if imagine in increase is like look lot make mechanically more my openings playing point practice push starting styled such technical that then third three to two ways when work worn you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://stephen-yong.com/2026/02/28/what-is-a-sleeve/",
+      "title": "What Is A Sleeve?",
+      "description": "Recently I had to prepare a lesson to show my students the versatility of pattern cutting and using it as a start for the design process. For a very long time,…",
+      "date": "2026-02-28",
+      "topics": [
+        "clothing"
+      ],
+      "_words": "i to cutting pattern the a as for and at do had my of time what bit but central come design developed discovered easily eventually experimental it learnt lesson long loved make martins me mistakes new not or own prepare process quite recently saint same self show start students study taught techniques that told using versatility very was wasnt went when",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

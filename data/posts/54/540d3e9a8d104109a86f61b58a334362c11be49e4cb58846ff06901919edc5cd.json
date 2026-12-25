@@ -1,0 +1,52 @@
+{
+  "url": "https://adders.blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://adders.blog/2026/12/19/hmm-help-is-flickr-crossposting.html",
+      "title": null,
+      "description": "Hmm. @help is Flickr…",
+      "date": "2026-12-19",
+      "topics": [
+        "ui-instructions"
+      ],
+      "description_html": "<p>Hmm. <a href=\"https://micro.blog/help\">@help</a> is Flickr cr…</p>",
+      "_words": "cant cross flickr gone help hmm i in is it my posting see settings",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://adders.blog/2026/12/19/londons-transport-network-has-hit.html",
+      "title": null,
+      "description": "London’s…",
+      "date": "2026-12-19",
+      "topics": [
+        "london"
+      ],
+      "description_html": "<p>London’s transpo…</p>",
+      "_words": "christmas has hit londons mode network transport",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://adders.blog/2026/12/17/cory-doctorow-if-you-have.html",
+      "title": null,
+      "description": "Cory Doctorow : If you have any doubt as to which kind of automation AI is, consider this: 25 years ago, the business…",
+      "date": "2026-12-17",
+      "topics": [
+        "automation",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p><a href=\"https://pluralistic.net/2026/12/16/see-you-in-2027/\">Cory Doctorow</a>:</p> <blockquote> <p>If you have any doubt as to which kind of automation AI is, consider this: 25 years ago, the business press…</p></blockquote>",
+      "_words": "the of to about ai articles bosses cope full how use who with workers 25 ago all any are as automation business can consider cory could doctorow doubt expected flood have if incoming is job kind on press publications refuse same this those today was web which years you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

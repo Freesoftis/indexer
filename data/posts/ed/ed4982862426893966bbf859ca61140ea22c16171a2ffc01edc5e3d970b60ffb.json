@@ -1,0 +1,51 @@
+{
+  "url": "https://tmarman.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://tmarman.com/posts/bring-me-the-decision/",
+      "title": "Scaling human attention when agents compress timelines",
+      "description": "Using a side project to figure out how…",
+      "date": "2026-07-17",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "Using a side project to figure out how age…",
+      "_words": "a agents and can comes decision figure handle how interrupt me only out project real routine side the to up using when work",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://tmarman.com/posts/teaching-agents-to-learn/",
+      "title": "Teaching agents to learn",
+      "description": "Having agents review their own past…",
+      "date": "2026-07-01",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "Having agents review their own past s…",
+      "_words": "a after agents every fact fluke having into own past permanent review rule sessions the their turning without",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tmarman.com/posts/agent-deliberation/",
+      "title": "Agent deliberation and adversarial review",
+      "description": "Models are too agreeable when they're helping you build a…",
+      "date": "2026-04-21",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "Models are too agreeable when they're helping you build a pla…",
+      "_words": "a and agreeable are better build claude code codex critics critique design giving having helping job left less me models plan reconcile the theyre to too when with write you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

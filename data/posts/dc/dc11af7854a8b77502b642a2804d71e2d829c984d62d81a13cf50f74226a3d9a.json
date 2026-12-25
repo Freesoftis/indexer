@@ -1,0 +1,53 @@
+{
+  "url": "http://feeds.feedburner.com/TradingAsWdr",
+  "posts": [
+    {
+      "link": "http://tradingaswdr.blogspot.com/2026/12/pivotal.html",
+      "title": "Pivotal",
+      "description": "In the middle of all this, the BBC are advertising for a \"People Experience Partner\", proposed salary range £62,000 - £72,000 Join the BBC’s People Experience team…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>In the middle of all this, the BBC are advertising for a \"People Experience Partner\", proposed salary range £62,000 - £72,000 </p><p><i>Join the BBC’s People Experience team at…</i></p>",
+      "_words": "a and experience the hr of people 000 across bbc partner youll 62 72 advertising all are as at bbcs colleague colleagues content data deep digital experiences for help how identify improve in insight join leaders middle needs opportunities pivotal proposed range salary service services shape team tech this time to transformation understanding user using working",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://tradingaswdr.blogspot.com/2026/12/bravery.html",
+      "title": "Bravery",
+      "description": "The shape of the BBC's future lies partly now with some financial brains, still meeting today. People like Chief Financial Officer Berangere Michel, non-executives…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>The shape of the BBC's future lies partly now with some financial brains, still meeting today. People like Chief Financial Officer Berangere Michel, non-executives of…</p>",
+      "_words": "the and with financial michael of some anne approach are bbc bbcs berangere brains business by caroline chief common dame deciding demands executives experience faced for ford formed forward funding future gadhia half her jayne jody lies like lisa meeting michel nandy next non now officer official on organisation partly people plaut proposal put sense shambolic shape smyth still strategic te they thomson those to today",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "http://tradingaswdr.blogspot.com/2026/12/nml.html",
+      "title": "NML",
+      "description": "So, from 1st January, every household in the country will become liable for a National Media Licence, charged annually at £150. There's no mention of protection from…",
+      "date": "2026-12-16",
+      "topics": [
+        "licensing"
+      ],
+      "description_html": "<p>So, from 1st January, every household in the country will become liable for a National Media Licence, charged annually at £150. There's no mention of protection from…</p>",
+      "_words": "a for and in 50 be from licence or the those will 150 1st 7 75 additionally annually at bas become blind care charged concessions country credit currently discount every existing fee free home household housing impaired inflation january liable media mention national new nml no of on over p pension per protected protection rate room severely sheltered sight so supported thats therell theres told were",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

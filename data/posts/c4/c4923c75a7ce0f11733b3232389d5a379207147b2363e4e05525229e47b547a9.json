@@ -1,0 +1,60 @@
+{
+  "url": "https://thehourisblue.bearblog.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://thehourisblue.com/please-dont-write-to-me-salvador-dalis-letter-to-coco-chanel/",
+      "title": "Please Don't Write to Me — Salvador Dalí's Letter to Coco Chanel",
+      "description": "By FARHA GUERRERO As a volunteer docent at the Audain Art Museum in Whistler, I give tours of both the permanent collection and special exhibitions. I've had the…",
+      "date": "2026-12-18",
+      "topics": [
+        "artists",
+        "art"
+      ],
+      "description_html": "<p>By FARHA GUERRERO</p> <p>As a volunteer docent at the <a href=\"https://audainartmuseum.com/\">Audain Art Museum</a> in Whistler, I give tours of both the permanent collection and special exhibitions. I've had the priv…</p>",
+      "_words": "of a and as the i art artists from in to tours about also at audain be both british by canada collection columbia comes docent drawn eras exhibitions fan farha francisco give goya guerrero had henri im including ive looking matisse most museum my other pablo permanent picasso privilege ra seem slow some speaking special story tell that think this through volunteer well whistler wonderful works writer",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://thehourisblue.com/the-art-of-eating-in-italy/",
+      "title": "The Art of Eating in Italy",
+      "description": "By FARHA GUERRERO An audio essay recorded over dinner in Brera, Milano — December 16, 2026. Transcript (lightly edited) I am here in a restaurant in the historic…",
+      "date": "2026-12-18",
+      "topics": [
+        "restaurants",
+        "italy",
+        "dinner"
+      ],
+      "description_html": "<p>By FARHA GUERRERO</p> <p><em>An audio essay recorded over dinner in Brera, Milano — December 16, 2026.</em></p> <h3>Transcript (lightly edited)</h3><p>I am here in a restaurant in the historic Brera…</p>",
+      "_words": "a i the and in restaurant to at brera here meal was 16 2026 alone am an art audio beautiful by came canadian day december describe dinner district edited end essay farha first galleries go going guerrero historic it let lightly local locals me milan milano museums my night of or over patron probably rather receive recorded seven spent th that transcript typical wanted where with wonderful",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://thehourisblue.com/the-perpetual-orgy-an-afternoon-of-literary-indulgence/",
+      "title": "The Perpetual Orgy — An Afternoon of Literary Indulgence",
+      "description": "By FARHA GUERRERO I love the glass library. Inside, one feels like one is floating in a space and time with no boundaries. I have often felt that turning the pages…",
+      "date": "2026-12-04",
+      "topics": [],
+      "description_html": "<p>By FARHA GUERRERO</p> <p><em>I love the glass library. Inside, one feels like one is floating in a space and time with no boundaries. I have often felt that turning the pages of…</em></p>",
+      "_words": "a the i in of with and farha guerrero is library one pages 2023 afternoon alone antigonish as book books boundaries by collection december feels felt filled find floating for four glass grey have husbands inside kind like love loved me much myself no often on pencil pleasure radio rather review sanctuary seductive serves slow small space studio that their thus time turning underli vancouver",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

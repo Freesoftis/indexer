@@ -1,0 +1,61 @@
+{
+  "url": "http://feeds.scottmuc.com/scottmucblog",
+  "posts": [
+    {
+      "link": "https://scottmuc.com/blog/music-of-2025/",
+      "title": "Music of 2025",
+      "description": "Music of 2025 Let’s see if 3 years in a row can make this a routine. Here are the last two posts: Music of 2024 Music of 2023 2025 In Review Just like 2025, I had 27…",
+      "date": "2026-02-12",
+      "topics": [
+        "music",
+        "concerts"
+      ],
+      "description_html": "<h2>Music of 2025</h2><p>Let’s see if 3 years in a row can make this a routine. Here are the last two posts:</p> <ul> <li><a href=\"https://scottmuc.com/blog/music-of-2024\">Music of 2024</a></li> <li><a href=\"https://scottmuc.com/blog/music-of-2023\">Music of 2023</a></li> </ul> <a href=\"https://scottmuc.com/blog/music-of-2025/tickets.jpg\"> </a> <h2>2025 In Review</h2> <p>Just like 2025, I had 27 c…</p>",
+      "_words": "2025 of the a i music in but concerts had to were 02 14 2023 2024 27 3 already am and anything april are at bands barely being bock by can caribou discovery due few generally half having here how if just kein knew last lets like lined make many march missed much novel ones or posts review routine row second see sick so surprised there this tilted too two up velo wasnt year years",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "6": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://scottmuc.com/blog/music-of-2024/",
+      "title": "Music of 2024",
+      "description": "Music of 2024 Last year’s post was fun to write and I like the journalling component of this exercise. Let’s see if I can continue and make it a routine. A Bumper…",
+      "date": "2025-04-14",
+      "topics": [
+        "music",
+        "concerts"
+      ],
+      "description_html": "<h2>Music of 2024</h2><p><a href=\"https://scottmuc.com/blog/music-of-2023\">Last year’s post</a> was fun to write and I like the journalling component of this exercise. Let’s see if I can continue and make it a routine.</p> <h2>A Bumper Crop…</h2>",
+      "_words": "2024 of was a at for i to 04 27 and concerts mother music my this year 02 03 11 16 26 44 an appetite be bumper can club columbiahalle component continue crop dan efforts ensure exceptional exercise frannz fun great hackman had hole huge if it journalling last lets life like live made make mangan marika post precise routine see shows space that the them these where write years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://scottmuc.com/blog/how-does-one-introduce-rush/",
+      "title": "How Does One Introduce Rush?",
+      "description": "How Does One Introduce Rush? Earlier this year I was chatting with a friend about the band Rush. I said they played a fundamental part of who I am and still have an…",
+      "date": "2024-03-08",
+      "topics": [
+        "bands"
+      ],
+      "description_html": "<h2>How Does One Introduce Rush?</h2><p>Earlier this year I was chatting with a friend about the band Rush. I said they played a fundamental part of who I am and still have an im…</p>",
+      "_words": "i a how about rush the they this to and as me part still them was who am an any are ask band brothers by chatting child could describing does earlier fan few for friend fundamental giggle guitar have hear ill impact in introduce it joke later learn learnt more most my of older on one played prompted said start than thing through today trees with wonderful would year years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "9": 2,
+        "17": 1
+      }
+    }
+  ]
+}

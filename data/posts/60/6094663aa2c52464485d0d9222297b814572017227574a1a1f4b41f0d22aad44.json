@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.rodmena.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.rodmena.com/entry/nobody_is_home_on_the_internet",
+      "title": "Nobody is home on the internet",
+      "description": "I watched Arun Maini’s video Why the Internet is Dying on Mrwhosetheboss earlier this week, and it put hard numbers to something I have been uneasy about for a…",
+      "date": "2026-12-13",
+      "topics": [
+        "bots",
+        "internet",
+        "social-media"
+      ],
+      "description_html": "<p>I watched Arun Maini’s video <em>Why the Internet is Dying</em> on <a href=\"https://www.youtube.com/@Mrwhosetheboss\">Mrwhosetheboss</a> earlier this week, and it put hard numbers to something I have been uneasy about for a while.…</p>",
+      "_words": "the and for i on a been have internet is me 2021 about accounts agents are arun automated autonomous back bother bothers bots build checks crawlers dead decades do dying earlier fake hard in it li living mainis meant mrwhosetheboss not now numbers of part people principle put scrapers seats so software something sounded systems taking that theory this to uneasy uptime video watched web week what while why wire",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.rodmena.com/entry/post_quantum_cryptography_is_safe_and_rodmena_is_ready_continuous_cbom_verification",
+      "title": "Post-Quantum Cryptography Is Safe and RODMENA Is Ready: Continuous CBOM Verification",
+      "description": "Over the past several days, public commentary around encryption has tilted toward alarmism. The catalyst is a pair of papers from Anthropic and the subsequent…",
+      "date": "2026-12-02",
+      "topics": [
+        "post-quantum",
+        "cryptography",
+        "quantum"
+      ],
+      "description_html": "<p>Over the past several days, public commentary around encryption has tilted toward alarmism. The catalyst is <a href=\"https://x.com/AnthropicAI/status/2127538548119339339\">a pair of papers from Anthropic</a> and the <a href=\"https://www.nature.com/articles/d41586-026-03913-3\">subsequent coverag…</a></p>",
+      "_words": "the in is of a commentary for it quantum to alarmism algorithms and anthropic around as catalyst combined compromise coverage cryptography days easy encryption explore formal from has language lattice lean lens media mistake models nature new not over pair papers past post pr practical problems proof public read researchers several social standardized structured subsequent this through tilted toward verification which with work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.rodmena.com/entry/how_artex_works",
+      "title": "How ARTEX works?",
+      "description": "ARTEX is a self-hosted, LLM-driven penetration testing platform. We found its architecture particularly compelling. Although it suffers from several resilience and…",
+      "date": "2026-11-29",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>ARTEX is a self-hosted, LLM-driven penetration testing platform. We found its architecture particularly compelling. Although it suffers from several resilience and wo…</p>",
+      "_words": "is it a from although anchors and architecture artex asset assets at below brief by compelling controlling copying cove decision decisions design driven dual effective execution exploration flaws flow found global graph harness hosted how in its itself key lineage linked llm makes matters of operates overview particularly penetration platform presented primarily reasoning resilience self separates several slides suffers testing the truth we which why workflow worth",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

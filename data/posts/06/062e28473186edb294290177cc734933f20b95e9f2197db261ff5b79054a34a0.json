@@ -1,0 +1,62 @@
+{
+  "url": "https://rajivshah.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://rajivshah.com/blog/more-agents-better-keyboards.html",
+      "title": "Experimenting with Agent Swarms Building a Visual App",
+      "description": "I asked teams of up to 48 AI agents to build an interactive product configurator from a shared specification. The app needed 3D rendering, configurable options,…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-agents",
+        "swarms",
+        "ai-coding"
+      ],
+      "description_html": " <p>I asked teams of up to 48 AI agents to build an interactive product configurator from a shared specification. The app needed 3D rendering, configurable options, prici…</p>",
+      "_words": "to a the agents an and i app of product with 3d 48 adding ai answers asked better build can check code configurable configurator coordinated could earlier empty evaluate exact experiment from harder how in interactive is keyboard leave led lot mechanical my needed options pricing rendering results saved see shared solver specification state still swarm teams they up wanted was web whether work write you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rajivshah.com/blog/every-swarm-needs-a-leader-and-a-notebook.html",
+      "title": "Every Swarm Needs a Leader and a Notebook?",
+      "description": "I’ve been getting more interested in multi-agent swarms. If I give the same coding task to 24 agents instead of one, how much sooner do they finish? How much better…",
+      "date": "2026-12-06",
+      "topics": [
+        "ai-agents",
+        "swarms"
+      ],
+      "description_html": " <p>I’ve been getting more interested in multi-agent swarms. If I give the same coding task to 24 agents instead of one, how much sooner do they finish? How much better d…</p>",
+      "_words": "the and i one to agent agents coding does how in much same task they 24 a also at attempt been ben better burtenshaw code coordination cost could do face finish four get getting give hugging if inspiration instead interested it ive kashif kept mode model more multi numbers of on private question rasuls share small sooner sort swarm swarms that them tokens trained try using wanted was what work",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rajivshah.com/blog/building-a-better-ai-agent.html",
+      "title": "Building a Better AI Agent",
+      "description": "Start with the same model and the same bug. Give that model to three different coding agents and watch what happens. One batches its shell commands, one reads files…",
+      "date": "2026-11-28",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": " <p>Start with the same model and the same bug. Give that model to three different coding agents and watch what happens. One batches its shell commands, one reads files s…</p>",
+      "_words": "the and is one same that what can different evidence harness model with about actions adds agent agents arrive at batches before behavioral bug by checks coding commands context decides difference engineering executes exposes files finish give happens i it its loads mean patch reads required separately shell software start they three to tools very watch whether works",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

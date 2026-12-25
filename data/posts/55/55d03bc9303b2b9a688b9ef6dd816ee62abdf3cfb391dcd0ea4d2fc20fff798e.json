@@ -1,0 +1,61 @@
+{
+  "url": "https://www.vancouvertrails.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.vancouvertrails.com/blog/cable-pool-viewing-platform/",
+      "title": "Cable Pool Viewing Platform at Capilano River Regional Park",
+      "description": "One of the most visited parks on the North Shore just got an upgrade. Metro Vancouver Regional Parks has opened the brand-new Cable Pool viewing platform in Capilano…",
+      "date": "2026-11-22",
+      "topics": [
+        "parks"
+      ],
+      "description_html": "<p>One of the most visited parks on the North Shore just got an upgrade. Metro Vancouver Regional Parks has opened the brand-new <strong>Cable Pool viewing platform</strong> in Capilano…</p>",
+      "_words": "the cable capilano platform pool river a just parks regional viewing was 30 an as at brand bridge canyon down giving got great has hatchery in is it located location metro more most near new north of on one opened park passes past previously rocky rugged same shore spot stream than that there this through to upgrade vancouver view visited visitors wooden years",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.vancouvertrails.com/blog/2026-photo-contest-winners/",
+      "title": "2026 Photo Contest Winners",
+      "description": "From alpine views to quiet lakeshores, the trails delivered all summer long. We received hundreds of photo submissions to our 2026 photo contest, and together they…",
+      "date": "2026-10-13",
+      "topics": [
+        "photo-contests"
+      ],
+      "description_html": "<p>From alpine views to quiet lakeshores, the trails delivered all summer long. We received hundreds of photo submissions to our 2026 photo contest, and together they pa…</p>",
+      "_words": "photo by of 2026 are contest elfin lakes the to 2nd 5040 a albert all alpine and cheam coast cole david delivered from grand hailey here how hundreds jefferson just lakeshores long mount our paint panorama peak picture place places prize quiet received ridge runners special submissions summer these they this together toshiro trail trails ups views vivid we west winners years",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.vancouvertrails.com/blog/hiking-to-the-golden-larches-frosty-mountain/",
+      "title": "Hiking to the Golden Larches on Frosty Mountain",
+      "description": "High on the shoulder of Frosty Mountain in Manning Provincial Park, a small grove of alpine larches turns a brilliant golden colour for a couple of short weeks…",
+      "date": "2026-10-08",
+      "topics": [
+        "hiking",
+        "snow"
+      ],
+      "description_html": "<p>High on the shoulder of Frosty Mountain in Manning Provincial Park, a small grove of alpine larches turns a brilliant golden colour for a couple of short weeks before…</p>",
+      "_words": "the of and in a golden is needles one short alpine are at bc because become before brilliant busiest but challenging colour conditions couple drop early fall for frosty grove has high hike hikes its larches late limited manning memorable most mountain moves october on opportunity park provincial september shoulder small southwestern th time trail trails turns variable weather weeks winter",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

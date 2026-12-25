@@ -1,0 +1,59 @@
+{
+  "url": "https://www.jamesshore.com/v2/feed",
+  "posts": [
+    {
+      "link": "https://www.jamesshore.com/v2/presentations/2026/decoding-leadership-and-the-cto-squeeze",
+      "title": "“Decoding Leadership” and the CTO Squeeze",
+      "description": "Jade Rubick and I had a great conversation about the leadership implications of AI on his “Decoding Leadership” podcast. The focus was on what I’m calling The CTO…",
+      "date": "2026-11-23",
+      "topics": [
+        "cto",
+        "ai-business"
+      ],
+      "description_html": "<p>Jade Rubick and I had a great conversation about the leadership implications of AI on his “Decoding Leadership” podcast. The focus was on what I’m calling <em>The CTO Squ…</em></p>",
+      "_words": "the it on about and from ai can cto leadership podcast squeeze to what a affects also boards but calling cfos comes conversation decision decoding demands do embrace engineering find focus great had here his how i im implications investors jade justify leaders listen making of or organizational pressure rubick spending talked that their they was watch we where you youtube",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.jamesshore.com/v2/presentations/2026/ai-devops-podcast",
+      "title": "AI DevOps Podcast on the Impact of AI",
+      "description": "I joined Jeffrey Palermo’s AI DevOps Podcast to talk about the impact AI is having on software development. It’s a…",
+      "date": "2026-11-17",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>I joined Jeffrey Palermo’s AI DevOps Podcast to talk about the impact AI is having on software development. It’s a once…</p>",
+      "_words": "a on the to ai and development its podcast software youtube about approach can companies devops expose find generated generation going having here how i impact in is it jeffrey joined listen machine of once or palermos shift strengths talk transcript watch weaknesses you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.jamesshore.com/v2/blog/2026/assessing-ai-impact-notes-for-your-cfo",
+      "title": "Assessing AI Impact: Notes for Your CFO",
+      "description": "Hi there. This is the epilogue to my series on assessing the impact of AI-assisted software development. It brings all the concepts together into one whole. It’s…",
+      "date": "2026-09-29",
+      "topics": [
+        "ai-business",
+        "using-ai"
+      ],
+      "description_html": "<p>Hi there.</p> <p>This is the epilogue to my series on assessing the impact of AI-assisted software development. It brings all the concepts together into one whole. It’s also…</p>",
+      "_words": "the of ai your and are assisted development is series software you all also articles assessing beginning below brings can cfo comfy concepts epilogue expensive find for from get getting give good great here hi impact into it its leadership lets linked me members moneys my on one other possible rest sharing shortest started team there this to together version whi whole with worth",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

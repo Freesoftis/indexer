@@ -1,0 +1,57 @@
+{
+  "url": "https://randsinrepose.com/feed/",
+  "posts": [
+    {
+      "link": "https://randsinrepose.com/archives/managing-robots/",
+      "title": "Managing Robots",
+      "description": "Claude Code continues to be my primary surface for robot work. I have dozens of active projects that I tinker with, touch, or completely rebuild on a weekly basis.…",
+      "date": "2026-12-18",
+      "topics": [
+        "robotics"
+      ],
+      "description_html": "<p></p> <p>Claude Code continues to be my primary surface for robot work. I have dozens of active projects that I tinker with, touch, or completely rebuild on a weekly basis. <a href=\"https://randsinrepose.com/archives/the-robot-setup/\">As…</a></p>",
+      "_words": "i a and claude for ghostty instinct of on robot surface the to with active agents area as basis be because been built case casual cod code completely continues core disposable documented dozens few finding have interface is ive laborious messages mindset months moved my noisy now or primary proactive projects rebuild recently rex second specifically terminal that tinker touch unlike use using was weekly work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://randsinrepose.com/archives/the-computer-setup/",
+      "title": "The Computer Setup",
+      "description": "Three actively used computers. I’ve never used my 2022 Mac Studio more thanks to the robots. This is sporting an Apple M1 Ultra with 20 cores, 128 GB of memory, and…",
+      "date": "2026-12-15",
+      "topics": [
+        "mac",
+        "macbooks"
+      ],
+      "description_html": " <p>Three actively used computers. I’ve never used my 2022 <a href=\"https://support.apple.com/en-us/111900\">Mac Studio</a> more thanks to the robots. This is sporting an Apple M1 Ultra with 20 cores, 128 GB of memory, and 1…</p>",
+      "_words": "a is of this and machine on rands that to used which 1 128 20 2022 24 50 7 actively also an apple at back backblaze backup battery because computers cores cron efficiently fantasy football free gb has helps homepage i it ive jobs lose m1 mac me memory more my never operations projects real recent robot robots roughly run serves several sporting status storage studio tb thanks the three time ultra up use various with",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://randsinrepose.com/archives/the-robot-setup/",
+      "title": "The Robot Setup",
+      "description": "The majority of my model usage is Anthropic via Claude Code . My model breakdown: Opus 5.5: 51% — every day Fable 5.2: 42% — when the task or thought is large Haiku…",
+      "date": "2026-12-14",
+      "topics": [
+        "robotics"
+      ],
+      "description_html": " <p>The majority of my model usage is Anthropic via <a href=\"https://claude.com/product/claude-code\">Claude Code</a>. My model breakdown:</p> <ul> <li>Opus 5.5: 51% — every day</li> <li>Fable 5.2: 42% — when the task or thought is large</li> <li>Haiku 5.…</li></ul>",
+      "_words": "5 the for and claude code com fable i is model my of opus or projects randsinrepose when 2 3 4 42 51 a anthropic are ask based breakdown build commit count day directly every five haiku infrastructure invoke keeping large last maintain majority metrics month nefariou never on out rands say series so sonnet task theme thought to tooling top usage use via wizardry",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "18": 1
+      }
+    }
+  ]
+}

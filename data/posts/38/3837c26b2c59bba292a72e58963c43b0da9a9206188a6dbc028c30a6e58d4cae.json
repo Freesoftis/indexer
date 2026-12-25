@@ -1,0 +1,56 @@
+{
+  "url": "https://www.undermanager.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.undermanager.com/music-for-graphic-design/",
+      "title": "Music for graphic design",
+      "description": "I have a mini collection of records from Command Records. They're fascinating objects. The music is there, basically, to be a vehicle for how good the recording is.…",
+      "date": "2026-12-17",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>I have a mini collection of records from Command Records. They're fascinating objects.</p><p>The music is there, basically, to be a vehicle for how good the recording is. Yo…</p>",
+      "_words": "the and are records to a at is tunes actually albers arrangements basically bauhaus be black but by collection college command covers done extraordinary fascinating for from fun good great have he how i included ive josef listening many mini mountain music not objects of out recording round set sit some stereo swing taught that then there they theyre tight trained vehicle youre",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.undermanager.com/clear-concise-and-catchy/",
+      "title": "Clear, concise and catchy",
+      "description": "If you do any kind of strategy or creativty-adjacent role you'll often be asked to write things that are quite like headlines or taglines. Briefs. Product…",
+      "date": "2026-12-16",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>If you do any kind of strategy or creativty-adjacent role you'll often be asked to write things that are quite like headlines or taglines. Briefs. Product description…</p>",
+      "_words": "to that are be is like of or things this write you 90 a about adjacent and any arent asked briefs but clarity clear compels creativty descriptions do enough follow get happens hard headlines heres if important involved it kind life lines make memorable often organisational persuasive process product proper quite role something step strategy subject supposed taglines the theres three us value when writers youll",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.undermanager.com/morning/",
+      "title": "Morning",
+      "description": "Quite a big crowd…",
+      "date": "2026-12-14",
+      "topics": [
+        "mornings"
+      ],
+      "description_html": "<p>Quite a big crowd wat…</p>",
+      "_words": "the a big break crowd day east midlands over quite watching",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

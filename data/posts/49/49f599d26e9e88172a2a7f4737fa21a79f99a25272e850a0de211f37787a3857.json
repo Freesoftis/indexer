@@ -1,0 +1,57 @@
+{
+  "url": "https://nocomplexity.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://nocomplexity.com/sast-tools-in-2027/",
+      "title": "The State of Python SAST tools in 2027",
+      "description": "Introduction Python applications have become an increasingly attractive target for malicious actors. Anyone who runs, integrates, or develops Python software should…",
+      "date": "2026-11-18",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <h2>Introduction</h2> <p>Python applications have become an increasingly attractive target for malicious actors. Anyone who runs, integrates, or develops Python software should e…</p>",
+      "_words": "python sast a an code for in security source to tools actors anyone application applications are attractive automated become cost cybersecurity depth detect develops directly effective employ essential have identify increasingly integrates introduction keeping making malicious of or perform proactively reduce review risk runs secure should software static systems target testing the them they tool way weakn weaknesses who",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://nocomplexity.com/taint-analysis-vs-ast/",
+      "title": "Taint Analysis vs AST: Which SAST Approach Wins for Python Security?",
+      "description": "The security of modern Python software relies heavily on static code analysis tools. Python Code Audit uses at its core the Python AST to detect possible code…",
+      "date": "2026-09-29",
+      "topics": [
+        "python",
+        "static-analysis"
+      ],
+      "description_html": " <p>The security of modern Python software relies heavily on static code analysis tools. <a href=\"https://nocomplexity.com/codeaudit/\">Python Code Audit</a> uses at its core the Python AST to detect possible code weaknes…</p>",
+      "_words": "python code is the to weaknesses detect relies security static tools a all always analysis and application asking ast at audit available better but can commonly context core critical different factor for good heavily human in its knowing knowledge lead method methods modern needed not o of on possible question sast so software testing uses vulnerabilities what yourself",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://nocomplexity.com/python_security_cheatsheet/",
+      "title": "How to Run Untrusted Python Code Without Getting Hacked",
+      "description": "Running third-party or unknown Python code is one of the fastest ways to introduce serious risk onto your system. A single malicious package, a compromised…",
+      "date": "2026-09-15",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <p>Running third-party or unknown Python code is one of the fastest ways to introduce serious risk onto your system. A single malicious package, a compromised dependency…</p>",
+      "_words": "a or to do of python system the you your actions and any attacks before can chain cheat checklist code compromise compromised credential data dependency escala escalates execute exposure fastest follow full gives install introduce is lead loss malicious must one onto package party practical privilege privileges program quietly reduces risk running script serious sheet should single steps supply that theft these third this unknown ways",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

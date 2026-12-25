@@ -1,0 +1,55 @@
+{
+  "url": "https://galoisrepresentations.org/feed/",
+  "posts": [
+    {
+      "link": "https://galoisrepresentations.org/2026/12/12/the-future-of-math/",
+      "title": "The future of math",
+      "description": "A few days ago, I received an email from Ping Nie, informing me that the proof…",
+      "date": "2026-12-12",
+      "topics": [
+        "math",
+        "math-conjectures",
+        "math-proofs"
+      ],
+      "description_html": "A few days ago, I received an email from Ping Nie, informing me that the proof o…",
+      "_words": "the a in proof 100k ago an appears baby been conjecture continue days denominators email few follow formalized from had i informing lean lines me mere nie of our paper ping reading received that to unbounded under",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/",
+      "title": "Bounds on K-groups and reducible modularity lifting",
+      "description": "The most productive thing to do at this point is to start going through…",
+      "date": "2026-11-25",
+      "topics": [
+        "algebra"
+      ],
+      "description_html": "The most productive thing to do at this point is to start going through Levent…",
+      "_words": "the to a you and are at continue do going hard however if is lean levents little mathematics most native not of point productive proof reading rh so speaker start thank thats thing this through understand",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://galoisrepresentations.org/2026/11/23/initial-thoughts-on-rh/",
+      "title": "Initial Thoughts on RH",
+      "description": "Amazing! At the same time, I keep pushing the message to students that…",
+      "date": "2026-11-23",
+      "topics": [
+        "teaching"
+      ],
+      "description_html": "Amazing! At the same time, I keep pushing the message to students that unde…",
+      "_words": "the to a i amazing and at be button by compelled continue feel few first goal is its keep make message not pressing prove pushing race reading same so something students that time understanding",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

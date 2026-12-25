@@ -1,0 +1,55 @@
+{
+  "url": "https://www.theartofdoingstuff.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.theartofdoingstuff.com/falling-bricks/",
+      "title": "Falling Bricks, Flattened Nachos & an Unannounced Visitor",
+      "description": "This week I ate a remarkable amount of pizza, had an unremarkable effect on a plate of nachos and paid…",
+      "date": "2026-12-19",
+      "topics": [
+        "food-diary"
+      ],
+      "description_html": "This week I ate a remarkable amount of pizza, had an unremarkable effect on a plate of nachos and paid so…",
+      "_words": "a of christmas i my this to village week amount an and ate chimney dinner downtown effect for friends go had in life living meet more nachos on only own paid pizza plate read remarkable sized some someone things those through two unremarkable up walked well went",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.theartofdoingstuff.com/play-the-trees-an-interactive-christmas-music-game/",
+      "title": "Play the Trees: An Interactive Christmas Music Game",
+      "description": "In last year's Christmas house tour, I showed you the glass ornaments a reader sent me. She bought…",
+      "date": "2026-12-18",
+      "topics": [
+        "christmas",
+        "holiday-crafts"
+      ],
+      "description_html": "In last year's Christmas house tour, I showed you the glass ornaments a reader sent me. She bought t…",
+      "_words": "a christmas she you as i in the them 1954 about bought can didnt first glass good had her house idea kids last married me more much ornaments pretty read reader sent show showed thats tour tree usually want was when who would years",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.theartofdoingstuff.com/the-christmas-house-tour-2026/",
+      "title": "The Christmas House Tour 2026",
+      "description": "That Christmas feeling? I wasn't feeling it this year. I had no ambition to decorate for Christmas at all.…",
+      "date": "2026-12-14",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "That Christmas feeling? I wasn't feeling it this year. I had no ambition to decorate for Christmas at all.…",
+      "_words": "i the christmas feeling it of all ambition any are as at been could couldnt decorate each even everything excitement fat for full had have lack more muster no or out parks pledge pulled read robbing squirrels still that this to unusually warm wasnt weather year",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

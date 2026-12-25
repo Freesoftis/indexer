@@ -1,0 +1,60 @@
+{
+  "url": "https://getonwithit.blog/feed/",
+  "posts": [
+    {
+      "link": "https://getonwithit.blog/2026/12/17/attention-practice-and-other-takeaways-from-a-storytelling-and-writing-workshop/",
+      "title": "Attention, practice, and other takeaways from a storytelling and writing workshop",
+      "description": "The company I work with recently sent me to a writing workshop in Houston, TX, where the primary goal was to write a creative nonfiction story, and the primary tool…",
+      "date": "2026-12-18",
+      "topics": [
+        "writing"
+      ],
+      "description_html": " <p>The <a href=\"https://automattic.com/\">company I work with</a> recently sent me to a writing workshop in Houston, TX, where the primary goal was to write a <a href=\"https://getonwithit.blog/2020/04/18/make-your-work-creative-through-practice/\">creative nonfiction</a> story, and the primary tool t…</p>",
+      "_words": "the a to and company goal i of out primary that think was with workshop writing able accomplish actually after ai be becoming but churn creative cyborgs driven going houston if in into is it journal like me moment more nonfiction pages paper pen product pushing recently said se sent something sounds stories story tech through tool touch tx understand us where work would write you youd",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://getonwithit.blog/2026/12/15/no-running-for-three-months/",
+      "title": "No running for three months",
+      "description": "I’ve been barely running for several weeks due to an increasingly menacing pain (ache?) in my abdomen, but after several visits with doctors and a few scans, I think…",
+      "date": "2026-12-15",
+      "topics": [
+        "running",
+        "injuries",
+        "joint-pain"
+      ],
+      "description_html": " <p>I’ve been barely running for several weeks due to an increasingly menacing pain (ache?) in my abdomen, but after several visits with doctors and a few scans, I think…</p>",
+      "_words": "the a i in been couple for have ive my of past running several years abdomen ache after aka almost an and answer athletic barely but causes che check days doctors due ever exercise few finally hernia high imbalances increasingly injury intensity kind like menacing more movements multiple muscle often or pain protocol pubalgia read repetitive row scans sports than think this to visits weeks with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://getonwithit.blog/2026/12/04/my-top-10-albums-of-2026/",
+      "title": "My top 10 albums of 2026",
+      "description": "Picking ten out of the 80 albums I featured in my monthly posts this year was brutal. Lots of jazz, plenty of hip-hop, and one Pneumatic Tubes record that I still…",
+      "date": "2026-12-04",
+      "topics": [
+        "music",
+        "albums"
+      ],
+      "description_html": " <p>Picking ten out of the 80 albums I featured in my monthly posts this year was brutal. Lots of jazz, plenty of hip-hop, and one <a href=\"https://getonwithit.blog/2026/01/08/runners-high/\">Pneumatic Tubes</a> record that I still can…</p>",
+      "_words": "from of the albums i in pneumatic this 2026 80 and are august black brandon brutal cant ceremonial currency deface doomed eagle featured february here hip hop james jazz july lewis live lots machine may messthetics mike milk monthly music my no one open order out particular picking playing plenty posts record revival season september sml spontaneous still stop ten that they top tub tubes was year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

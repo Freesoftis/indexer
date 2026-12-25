@@ -1,0 +1,64 @@
+{
+  "url": "https://scottwillsey.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://scottwillsey.com/what-if-slop-isnt-always-slop",
+      "title": "What if slop isn't always slop?",
+      "description": "One of the things that really bothers me about Mastodon is that there are so many people who are just reflexively anti-AI, and I’m not 100% sure they always know…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-risks",
+        "ai-slop",
+        "ai"
+      ],
+      "description_html": "<p>One of the things that really bothers me about Mastodon is that there are so many people who are just reflexively anti-AI, and I’m not 100% sure they always know why.…</p>",
+      "_words": "the are ai and i me problems think has mastodon of people that there this who 100 about agree all always america anti around banned bothers can explain from frontier get have im in industry is it just know labs leading let many massive not on one our policy really reflexively roasted sentiment serious shadow so states sure they things united we why will with yes",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://scottwillsey.com/claude-brew-vetting-skill",
+      "title": "Claude brew-vetting-skill",
+      "description": "As I stated way back in October of this year in my post The Great npm Purge of 2026 , I believe the best default attitude towards package supply chains is extreme…",
+      "date": "2026-11-28",
+      "topics": [
+        "homebrew",
+        "supply-chains"
+      ],
+      "description_html": "<p>As I stated way back in October of this year in my post <a href=\"https://scottwillsey.com/the-great-npm-purge-of-2026/\">The Great npm Purge of 2026</a>, I believe the best default attitude towards package supply chains is extreme skep…</p>",
+      "_words": "of and i in my skill the a as bordering fear loathing npm on package skepticism vetting 2026 actively attitude back behold believe best brew chains claude code created default even extreme for further gone great home homebrew is ive level number october packages post purge reduce scottaw66 stated such supply that this to towards updates vets way with worked workflows year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://scottwillsey.com/mikanmessage-display-message-action",
+      "title": "MikanMessage — A Display Message action for Apple Shortcuts",
+      "description": "I really don’t use Shortcuts on Mac for a whole lot, but I do have a couple nice shortcuts I use regularly. One of them I use all the time is setting the default…",
+      "date": "2026-11-07",
+      "topics": [
+        "keyboard-shortcuts",
+        "browsers",
+        "modal-dialogs"
+      ],
+      "description_html": "<p>I really don’t use Shortcuts on Mac for a whole lot, but I do have a couple nice shortcuts I use regularly. One of them I use all the time is setting the default brow…</p>",
+      "_words": "i to shortcuts a for have use and browser chrome default do hit like of on the 1 all an appears but cmd couple dialog dismiss dont enter google indicator is it launchbar lot mac modal my nice not one or other really regularly related run sbc screen sessions set setting shortcut space stupid success that them this time trigger type want whole work",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

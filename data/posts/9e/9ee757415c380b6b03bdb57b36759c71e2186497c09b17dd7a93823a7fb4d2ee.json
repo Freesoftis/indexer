@@ -1,0 +1,64 @@
+{
+  "url": "https://iampavel.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://iampavel.dev/blog/nixos-vs-linux",
+      "title": "NixOS vs Linux? Ubuntu, Mint & Debian Compared",
+      "description": "NixOS is a Linux distribution, just like Ubuntu, Linux Mint, and Debian. All four use the Linux kernel, systemd, and Linux drivers, though versions, defaults, and…",
+      "date": "2026-12-17",
+      "topics": [
+        "nix",
+        "linux"
+      ],
+      "description_html": "<p>NixOS is a Linux distribution, just like Ubuntu, Linux Mint, and Debian. All four use the Linux kernel, systemd, and Linux drivers, though versions, defaults, and con…</p>",
+      "_words": "is linux and nixos the a how people actually against all an assembled build but choice comparison configuration debian defaults differ different distribution distributions drivers either for four gets installed it just kernel like lot makes manager mint nix not operating or other package run search software sy system systemd though ubuntu use useful versions vs what",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "4": 4,
+        "5": 3,
+        "6": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://iampavel.dev/blog/how-ai-can-actually-help-small-businesses",
+      "title": "How AI Agents Can Actually Help a Small Business",
+      "description": "A common first step is a chatbot: paste in a customer email, copy the reply back out by hand. A chatbot waits for a prompt and returns text. An agent takes a goal,…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-agents",
+        "ai-business"
+      ],
+      "description_html": "<p>A common first step is a chatbot: paste in a customer email, copy the reply back out by hand. A chatbot waits for a prompt and returns text. An agent takes a goal, pl…</p>",
+      "_words": "the a and for it agent an back chatbot checks in reply age agents ai already approval asks before business by calendar common copy crm customer drafts email first goal hand inquiry is its lead list logs message most one or out paste plans price prompt pulls quote reads reports returns run sending small start step steps takes text then tools uses waits what with work you your",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://iampavel.dev/blog/warptorio-0-4-4-technical-deep-dive",
+      "title": "Making a Factory Survive Its Own Warp",
+      "description": "Warptorio puts your whole factory on a platform that warps between planets. Every jump moves the physical factory to a new surface, but the factory is more than…",
+      "date": "2026-12-04",
+      "topics": [
+        "industry"
+      ],
+      "description_html": "<p>Warptorio puts your whole factory on a platform that warps between planets. Every jump moves the physical factory to a new surface, but the factory is more than tiles…</p>",
+      "_words": "the is factory 4 a and of on tiles warptorio 0 about also between branch built but changelog circuit connections easy edge entities every everything fluid hard has it jump keeping merged more moves moving networks new official part physical planets platform post progress puts release remotes rendering research schedules spidertron state surface than that them this to top train warps whole working your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://vyskocil.me/index.xml",
+  "posts": [
+    {
+      "link": "https://vyskocil.me/blog/configuring-immutable-os/",
+      "title": "Configuring an Immutable OS",
+      "description": "This blog home has moved several times: first GitHub Pages, then Kubernetes and then a VM running openSUSE Leap . Now it is served from an OVH data center in Canada.…",
+      "date": "2026-12-04",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>This blog home has moved several times: first GitHub Pages, then <a href=\"https://vyskocil.me/blog/vme-kubernetes/\">Kubernetes</a> and then a <a href=\"https://vyskocil.me/blog/back-to-vm/\">VM running openSUSE Leap</a>. Now it is served from an OVH data center in Canada.</p> <p>T…</p>",
+      "_words": "and i it an is not a am then to admin are at blog but can canada center changed configure configured data devops did disaster do easy experienced first from github good has home how however in install into kubernetes leap like linux lose moved now of opensuse or ovh packages pages point recovery running say served server services several some someone something ssh the this times track type use vim vm what where which",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://vyskocil.me/blog/fearless-dependency-injection-for-go/",
+      "title": "Fearless Dependency Injection for Go",
+      "description": "Dependency Injection is one of those terms that sounds much more dramatic than it really is. In modern frameworks, especially in the Java world, it often comes with…",
+      "date": "2026-06-23",
+      "topics": [
+        "golang",
+        "dependency-injection",
+        "dependency-management"
+      ],
+      "description_html": "<p>Dependency Injection is one of those terms that sounds much more dramatic than it really is. In modern frameworks, especially in the Java world, it often comes with c…</p>",
+      "_words": "is a dependency injection the and bdd for frameworks i in it of that 25 5 am annotations can cen ceremony comes containers convetion dollar dramatic especially fearless following go going heavy how idea idiomatic java lot magic modern more much my naming not often older one really replace runtime show shown simple simpler sounds term terms than those to way what where with world",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://vyskocil.me/blog/gonix-go-all-the-way-down/",
+      "title": "Gonix: Go All the Way Down",
+      "description": "In gonix: unix from userspace and gonix: the sixth element , I introduced the full user space Unix scripting system implemented in Go. However, shell scripting is…",
+      "date": "2026-06-17",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "<p>In <a href=\"https://vyskocil.me/blog/gonix-unix-from-userspace/\">gonix: unix from userspace</a> and <a href=\"https://vyskocil.me/blog/gonix-the-sixth-element/\">gonix: the sixth element</a>, I introduced the full user space Unix scripting system implemented in Go.</p> <p>However, shell scripting is not…</p>",
+      "_words": "in the be gonix is a about can from go however it scripting shell unix writing addresses all also and are as binaries builtins by called clunky code compiled element everything fact full functions i if implementable implemented introduced itself language nee never new not only or programming real running scripts sixth space supposed system that this to trivially user userspace was",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

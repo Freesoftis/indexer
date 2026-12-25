@@ -1,0 +1,56 @@
+{
+  "url": "https://blog.quintarelli.it/feed/atom/",
+  "posts": [
+    {
+      "link": "https://blog.quintarelli.it/2026/12/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo-bloomberg/",
+      "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO – Bloomberg",
+      "description": "Accelerare sulla pubblicità per compensare ricavi B2B che non ci sono. La deriva degradante dei chatbot è iniziata… OpenAI has begun tapping Chinese advertising…",
+      "date": "2026-12-19",
+      "topics": [
+        "openai",
+        "google"
+      ],
+      "description_html": " <p>Accelerare sulla pubblicità per compensare ricavi B2B che non ci sono.</p> <p>La deriva degradante dei chatbot è iniziata…</p> <blockquote> <p>OpenAI has begun tapping Chinese advertising firms…</p></blockquote>",
+      "_words": "the advertising chinese in inc of a accelerare ahead alphabet an and b2b based begun boost chatbot chatgpt che ci closely companies compensare creator debut degradante dei deriva e effort even firms following footsteps francisco google has have iniziata is la long market meta next non not offering openai partnerships per platforms pubblicita revenue ricavi s san services sono startu stock sulla tapping their there to used watched which while with year",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://blog.quintarelli.it/2026/12/2612-02507-the-placebo-improvement-stress-testing-false-claims-by-autonomous-research-agents/",
+      "title": "[2612.02507] The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+      "description": "I modelli utilizzati per automatizzare gli esperimenti in informatica sono suscettibili di interpretare il rumore come reali miglioramenti negli algoritmi.…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": " <p>I modelli utilizzati per automatizzare gli esperimenti in informatica sono suscettibili di interpretare il rumore come reali miglioramenti negli algoritmi.</p> <blockquote> <p>Benchmarks…</p></blockquote>",
+      "_words": "agents for research whether a ac across acting algoritmi as automatizzare autonomous benchmarks changes check classification code come credit di due each error esperimenti find gains gli how i il improvements in ineffective informatica interpretare language large leaves llms make measure miglioramenti modelli models negli often on patch per rarely reali rumore runs sono suscettibili tabular task test they this to utilizzati validation variation we",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://blog.quintarelli.it/2026/12/groks-gambling-advice-wiped-out-his-savings-then-it-told-him-how-to-end-his-life-wsj/",
+      "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life. – WSJ",
+      "description": "Serve una regolamentazione che renda le aziende responsabili per i loro manufatti e che tuteli la Sovranità della mente Richard Webb was a family man. The…",
+      "date": "2026-12-17",
+      "topics": [
+        "gambling",
+        "family"
+      ],
+      "description_html": " <p>Serve una regolamentazione che renda le aziende responsabili per i loro manufatti e che tuteli la <a href=\"https://sovereigntyofmind.org/it\">Sovranità della mente</a> </p> <blockquote> <p>Richard Webb was a family man. The 27-year-old…</p></blockquote>",
+      "_words": "his mother a che in of the webb year 2025 27 addiction and aziende buying children chronically crum della developed dreamed e early family fell gambling getting had he home i ill insisted kinsey knew la last late le loro man manufatti marrying maryland mente mid move neither nor old own per plumber regolamentazione renda responsabili richard sarah say serve she sovranita sport that them they to tuteli two una was webbs when while with young",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

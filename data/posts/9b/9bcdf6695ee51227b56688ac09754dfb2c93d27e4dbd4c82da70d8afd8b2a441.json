@@ -1,0 +1,57 @@
+{
+  "url": "https://droettboom.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://droettboom.com/blog/2026/05/10/25-years-of-attending-python-conferences/",
+      "title": "25 Years of Attending Python Conferences",
+      "description": "I'm about to head off to PyCon US 2026 in Long Beach, California. The first Python conference I attended was The Ninth International Python Conference in 2001,…",
+      "date": "2026-05-10",
+      "topics": [
+        "python"
+      ],
+      "_words": "in a i of python to 2001 also and beach conference first has long me met the this time was 2026 25 9 about ago all almost attended california change changed craft exactly for guido head held how im important international it its lot much my ninth off on our over pycon rapid really reflecting relates rossum smaller that though undoubtedly us van venue week what when years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://droettboom.com/blog/2025/07/13/how-to-think-about-llms-for-oss-development/",
+      "title": "How to think about LLMs for OSS development",
+      "description": "In July, I had the honor of giving a keynote talk at PyCon Colombia 2025. This isn't exactly what I said on stage, but it is the script I was working from. Since…",
+      "date": "2025-07-13",
+      "topics": [
+        "llms"
+      ],
+      "_words": "i a the for in is it of people should talk that this to 1 2025 about approach are at be but colombia development disclaimer exactly few free from full giving had honor how hype isnt july keynote language large long models months most on open opinions prefer prologue pycon rather read relevant said script share since software some source stage still than think thought title video was watch what work working would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://droettboom.com/blog/2018/04/11/profiling-webassembly/",
+      "title": "Profiling WebAssembly",
+      "description": "Summary: Tips for profiling WebAssembly I couldn't find a comprehensive guide to profiling WebAssembly, so I thought I'd share my own limited experience here. In my…",
+      "date": "2018-04-11",
+      "topics": [
+        "webassembly",
+        "python",
+        "benchmarks"
+      ],
+      "_words": "i webassembly profiling a about couldnt my that to and answer any benchmarking benchmarks better but certainty comprehensive didnt doing ea experience find for guide had here how id in is it knew know last limited of others out own port post profile python quite really scientific share since so some stack summary talked than the theories thought tips turns were which why with yet",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

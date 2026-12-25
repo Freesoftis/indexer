@@ -1,0 +1,62 @@
+{
+  "url": "https://peterwilson.cc/feed/",
+  "posts": [
+    {
+      "link": "https://peterwilson.cc/2026/all-i-wanted-was-simple-open-graph-images/",
+      "title": "All I Wanted Was Simple Open Graph Images",
+      "description": "The WordPress plugin repo has a few plugins available for generating Open Graph images, these plugins generate the meta tags required for social media sites so the…",
+      "date": "2026-12-12",
+      "topics": [
+        "images"
+      ],
+      "description_html": " <p>The WordPress plugin repo has a few plugins available for generating Open Graph images, these plugins generate the meta tags required for social media sites so the po…</p>",
+      "_words": "the for a of plugins post in is media social these to wordpress available back but caves common example few fine generate generating graph has i imagery images includes its lacking meta most my needs nick not on one open performance plugin problem repo requ required screen shared sharing shot site sites so some somewhat stream tags terms they two typically used ways when work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://peterwilson.cc/2026/improving-the-performance-of-the-wordpress-query-classes/",
+      "title": "Talk: Improving the performance of the WordPress Query classes.",
+      "description": "WordPress is made up of many components: the Editor, the REST API, the Dashboard, and many more. One of these is what we call the Query component. The Query…",
+      "date": "2026-12-08",
+      "topics": [
+        "queries",
+        "database-performance"
+      ],
+      "description_html": " <p>WordPress is made up of many components: the Editor, the REST API, the Dashboard, and many more. One of these is what we call the Query component.</p> <p>The Query component…</p>",
+      "_words": "the of component query wordpress and fundamental is many objects over performance posts these a api are arguably been call classes collection comments components dashboard database editor few for has improve in last made more most one p provides rest retrieving stored team terms to up users we what working years",
+      "_counts": {
+        "0": 13,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://peterwilson.cc/2025/unit-testing-wordpress-plugin-headers/",
+      "title": "Unit testing WordPress plugin headers",
+      "description": "WordPress plugins require a number of headers to be included in the plugin file for them to render correctly in the dashboard. If releasing a plugin on WordPress.org…",
+      "date": "2025-07-02",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <p>WordPress plugins require a number of headers to be included in the plugin file for them to render correctly in the dashboard. If releasing a plugin on WordPress.org…</p>",
+      "_words": "the i a in plugin to be file have headers is number of time wordpress additional and are at can comment correct correctly dandy dashboard docs each everything for goes header if included location making never nine on org plugins problem publishing reading readme releasing remember render require required spend sure tests that them then unit when where which worked would write",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

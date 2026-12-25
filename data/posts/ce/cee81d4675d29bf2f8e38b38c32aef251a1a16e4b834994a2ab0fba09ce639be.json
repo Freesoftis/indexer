@@ -1,0 +1,48 @@
+{
+  "url": "https://falkster.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://falkster.com/blog/cpo-the-cfo-and-cost-per-finished-job",
+      "title": "77% of CFOs Got Surprise AI Agent Bills. The CFO Owns the Total. The CPO Owns the Cost per Finished Job.",
+      "description": "Bain found 77% of CFOs hit surprise AI agent…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Bain found 77% of CFOs hit surprise AI agent costs…",
+      "_words": "and cost per 6 77 agent ai bain cfo cfos costs cpo finished found hit job number of one share should surprise the track why workflow",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://falkster.com/blog/five-words-for-dry-run",
+      "title": "LangChain Rebuilt Its Tool Because AI Agents Guess at Names. Nine of My Tools Have a Look-First Switch. They Spell It Five Ways.",
+      "description": "LangChain found AI agents guess at command names…",
+      "date": "2026-12-18",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "LangChain found AI agents guess at command names an…",
+      "_words": "guess a agents ai and at command every five for found go guesses have langchain live my names nine of pay preview spelled switch tools two ways",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://falkster.com/blog/kill-most-teams",
+      "title": "Jakob Nielsen Says Ask People About Themselves, Not About Others. My December Posts Make 59 Claims About What Most Teams Do.",
+      "description": "Jakob Nielsen says what people report about others…",
+      "date": "2026-12-18",
+      "topics": [
+        "sports-analytics"
+      ],
+      "description_html": "Jakob Nielsen says what people report about others is…",
+      "_words": "about most what 59 behind claims december do found guesswork had i in is jakob my nielsen nothing others people posts report says teams them",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

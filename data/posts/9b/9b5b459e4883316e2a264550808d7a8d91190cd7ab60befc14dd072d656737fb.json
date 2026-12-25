@@ -1,0 +1,57 @@
+{
+  "url": "https://www.kleemans.ch/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.kleemans.ch/riven-easter-eggs",
+      "title": "Riven Easter Eggs",
+      "description": "In the process of creating achievements for Riven 1997 (the PS1 version) for RetroAchievements , I dug deep into the game and tried to find as many interesting…",
+      "date": "2026-11-16",
+      "topics": [
+        "indie-games"
+      ],
+      "description_html": "<p>In the process of creating achievements for <a href=\"https://retroachievements.org/game/5304\">Riven 1997 (the PS1 version) for RetroAchievements</a>, I dug deep into the game and tried to find as many interesting things…</p>",
+      "_words": "the as of a and are easter for i in many one riven series things this to 1997 achievements also but clicks could creating deep dug egg eggs find first game good has hi hidden interesting into journey mode myst obscure on others pages part poems process ps1 published retroachievements show special spyder text that there theres they tried unlocks up version was where while write",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.kleemans.ch/creating-level-maps-for-turok",
+      "title": "Creating level maps for Turok",
+      "description": "This post is part of the Game Boy series (#10). In my last post , I wrote about how retroachievements.org works, and I am currently creating achievement for the…",
+      "date": "2026-05-04",
+      "topics": [
+        "indie-games"
+      ],
+      "description_html": " <p>This post is part of the Game Boy series (#10).</p> <p><a href=\"https://www.kleemans.ch/retroachievements\">In my last post</a>, I wrote about how <a href=\"https://retroachievements.org/\">retroachievements.org</a> works, and I am currently creating achievement for the GameBo…</p>",
+      "_words": "the game i of a for is achievement gameboy maps post to 10 about all am and any areas available battle because bionosaurs boy but com content couldnt cover creating currently etc extent find go good had how in including last my normally not org out part pity place retroachievements secret series set should some started they this turok unfortunately vgmaps when which works wrote",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.kleemans.ch/retroachievements",
+      "title": "RetroAchievements",
+      "description": "This post is part of the Game Boy series (#9). Last year, I discovered RetroAchievements and had a lot of fun since then. You can play old games, for example for the…",
+      "date": "2026-04-06",
+      "topics": [],
+      "description_html": " <p>This post is part of the Game Boy series (#9).</p> <p>Last year, I discovered <a href=\"https://retroachievements.org/\">RetroAchievements</a> and had a lot of fun since then.</p> <p>You can play old games, for example for the…</p>",
+      "_words": "a game and or the you boy certain finishing for is level like of this unlock 9 able achievement achievements achieving all an are badge beat boss can challenge challenges damageless discovered emulator every example from fun games get had how i if in it last limit looking looks lot mastery old part play post retroachievements series since then time to whole with year",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

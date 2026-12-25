@@ -1,0 +1,59 @@
+{
+  "url": "https://reedandpickup.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://reedandpickup.com/2026/12/05/albums-of.html",
+      "title": "Albums of 2026",
+      "description": "This seems to get harder with each passing year. Not because there’s no music, but because there are stunning albums releasing constantly. I’m not going to agonise…",
+      "date": "2026-12-05",
+      "topics": [
+        "music",
+        "albums"
+      ],
+      "description_html": " <p>This seems to get harder with each passing year. Not because there’s no music, but because there are stunning albums releasing constantly.</p> <p>I’m not going to agonise ov…</p>",
+      "_words": "to with not and because but dreamcrush get going im it me no this a agonise albums approachable are blackgaze claws constantly deafheavens didnt dig each further gave go harder has i in into is its just let lonely managed more much music møl one order over particular passing people power quite releasing seems share so something stunning that there theres tone too waffling what without year",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://reedandpickup.com/2026/11/29/blade-runner.html",
+      "title": "Blade Runner 2099",
+      "description": "I have a problem. I really want to talk about Blade Runner 2099, but I don’t want to spoil any of it for you. So, here’s some spoiler-free thoughts on re-entering…",
+      "date": "2026-11-29",
+      "topics": [
+        "movies",
+        "gaming"
+      ],
+      "description_html": "<p>I have a problem. I really want to talk about Blade Runner 2099, but I don’t want to spoil any of it for you.</p> <p>So, here’s some spoiler-free thoughts on re-entering the…</p>",
+      "_words": "a of the you i in to will blade blanks but for on runner want world 2099 about any are arou at becoming biggest book describe dont entering entertainment fill filling free game games have heres it least leaving let mediums mind movie one place planet problem re really reason revenue show snippets so some spoil spoiler talk terms theres thoughts video walk why your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://reedandpickup.com/2026/11/21/the-illusion-of-connection.html",
+      "title": "The Illusion of Connection",
+      "description": "I won’t be the first to have said this, nor will I be the last. But, the text-based communication we have come to expect in the online world is probably why the…",
+      "date": "2026-11-21",
+      "topics": [],
+      "description_html": " <p>I won’t be the first to have said this, nor will I be the last. But, the text-based communication we have come to expect in the online world is probably why the world…</p>",
+      "_words": "the in is a text to are as be can conversation have i that we world you an and based bring but chara come communication divided especially expect first genuinely get it joke know last look lose lost making nor nuance of on online person platform probably quickly said seems smile someone someones struggling subtlety these this tortured when who why will with wont wry",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

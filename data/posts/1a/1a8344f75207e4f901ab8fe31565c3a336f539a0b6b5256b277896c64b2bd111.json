@@ -1,0 +1,53 @@
+{
+  "url": "https://www.therivertao.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.therivertao.com/59e745f5bacd5349df717da32d8c5e42",
+      "title": "Jiffypost 21 - Lake Effect",
+      "description": "https://youtu.be/lgZXihWiMHI…",
+      "date": "2026-12-19",
+      "topics": [
+        "lakes",
+        "snow"
+      ],
+      "description_html": " <p><a href=\"https://youtu.be/lgZXihWiMHI\">https://youtu.be/lgZXihWiMHI</a></p><p>Here's…</p>",
+      "_words": "360 a be from heres https incoming lgzxihwimhi morning my of quick snow some squalls video walk youtu",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.therivertao.com/jiggypost-20-the-dead-internet",
+      "title": "Jiffypost 20 - The Dead Internet",
+      "description": "https://www.youtube.com/watch?v=QGIY1frbVik I wouldn't want to alarm…",
+      "date": "2026-12-18",
+      "topics": [
+        "bots"
+      ],
+      "description_html": " <p><a href=\"https://www.youtube.com/watch?v=QGIY1frbVik\">https://www.youtube.com/watch?v=QGIY1frbVik</a></p><p>I wouldn't want to alarm you,…</p>",
+      "_words": "to bots but the a alarm argument be com compelling here https i internet nothing point presented qgiy1frbvik small soon statistics stay talking v want watch why will wouldnt www you youtube",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.therivertao.com/jiffypost-18-first-snow",
+      "title": "Jiffypost 19 - First Snow",
+      "description": "Up at the Cabin This is the first snowfall up at the cabin,…",
+      "date": "2026-12-18",
+      "topics": [
+        "snow"
+      ],
+      "description_html": " Up at the Cabin <p>This is the first snowfall up at the cabin, captur…</p>",
+      "_words": "the is at by cabin this up 800 accumulation add and but camera captured elevation feet first i live my no of result shoreline snowfall there trail where",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

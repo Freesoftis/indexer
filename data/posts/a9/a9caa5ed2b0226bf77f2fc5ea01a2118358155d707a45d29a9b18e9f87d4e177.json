@@ -1,0 +1,50 @@
+{
+  "url": "https://californiafallcolor.com/feed/",
+  "posts": [
+    {
+      "link": "https://californiafallcolor.com/2026/12/19/late-fall/",
+      "title": "Late Fall",
+      "description": "As we start to wrap up the last week of fall,…",
+      "date": "2026-12-19",
+      "topics": [
+        "seasons"
+      ],
+      "description_html": "As we start to wrap up the last week of fall, wi…",
+      "_words": "on up we 21 are arriving as catch dec fall last monday more of officially playing read source start the to week winter with wrap",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://californiafallcolor.com/2026/12/17/last-vestiges-of-color/",
+      "title": "Last Vestiges of Color",
+      "description": "As we start to wrap up the last week of fall,…",
+      "date": "2026-12-18",
+      "topics": [
+        "colors"
+      ],
+      "description_html": "As we start to wrap up the last week of fall, wi…",
+      "_words": "on up we 21 are arriving as catch dec fall last monday more of officially playing read source start the to week winter with wrap",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://californiafallcolor.com/2026/12/16/sonoma-wine-country-one-last-sip/",
+      "title": "Sonoma Wine Country—One Last Sip",
+      "description": "As we start to wrap up the last week of fall,…",
+      "date": "2026-12-16",
+      "topics": [
+        "wine"
+      ],
+      "description_html": "As we start to wrap up the last week of fall, wi…",
+      "_words": "on up we 21 are arriving as catch dec fall last monday more of officially playing read source start the to week winter with wrap",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

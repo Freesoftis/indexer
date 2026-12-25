@@ -1,0 +1,58 @@
+{
+  "url": "https://www.opera.com/blogs/desktop/feed/",
+  "posts": [
+    {
+      "link": "https://blogs.opera.com/desktop/2026/12/opera-142-0-6098-45-stable-update/",
+      "title": "Opera 142.0.6098.45 stable update",
+      "description": "Hi! Today’s Opera Stable update, version: 142.0.6098.45 , brings auto-hide to vertical tabs, along with a set of fixes. For the full story behind these changes,…",
+      "date": "2026-12-16",
+      "topics": [
+        "browser-tabs"
+      ],
+      "description_html": " <p>Hi!</p> <p>Today’s Opera Stable update, version:<strong> 142.0.6098.45</strong>, brings auto-hide to vertical tabs, along with a set of fixes. For the full story behind these changes, inspir…</p>",
+      "_words": "tabs hide vertical the your auto automatically can for in when you 0 142 45 6098 8 a along and back behind brings by changes feedback fixes from full gifts gives hi inspired is more need now of on opera our pages post read room set setting sidebar slide stable story them these this to todays turn turned unwrapping update version which wishlist with works",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blogs.opera.com/desktop/2026/12/opera-143-0-6113-0-developer-update/",
+      "title": "Opera 143.0.6113.0 developer update",
+      "description": "Hello! Opera Developer is now based on Chromium 160.0.8186.1 . This build also adds new settings, polishes the vertical tabs layout, and fixes a batch of crashes.…",
+      "date": "2026-12-14",
+      "topics": [
+        "browser-tabs",
+        "bugs"
+      ],
+      "description_html": " <p>Hello!</p> <p>Opera Developer is now based on <strong>Chromium 160.0.8186.1</strong>. This build also adds new settings, polishes the vertical tabs layout, and fixes a batch of crashes.</p> <h2>What…</h2>",
+      "_words": "the now on vertical and crashes fixed in layout new settings tab tabs top 0 1 160 8186 a active adds also an any autohide based batch build by chromium clicking con console developer devtools fixes from hello history is items look macos manager menu not of opera password polishes restoring right scroll showing sidebar stability themes this to translucent whats windows with works",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blogs.opera.com/desktop/2026/12/opera-142-0-6098-32-stable-update/",
+      "title": "Opera 142.0.6098.32 stable update",
+      "description": "Hi! We’ve released a stable update for Opera 142. It has stability and polish fixes. What’s new Updated Chromium to version 159.0.8154.59. Fixed two crashes on…",
+      "date": "2026-12-10",
+      "topics": [
+        "chrome"
+      ],
+      "description_html": " <p>Hi!</p> <p>We’ve released a stable update for Opera 142. It has stability and polish fixes.</p> <p><strong>What’s new</strong></p> <ul> <li>Updated Chromium to version 159.0.8154.59.</li> <li>Fixed two crashes on Window…</li></ul>",
+      "_words": "the opera when a happened now update version you 0 142 159 59 8154 about active and box browsing bubble by can changed chromium clear com crashes data default dialog download f find fits fixed fixes focus for from handling has hi in is it latest longer memory new on one open or other page polish popup released search settings shared stability stable through to translations two updated weve whats windows",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

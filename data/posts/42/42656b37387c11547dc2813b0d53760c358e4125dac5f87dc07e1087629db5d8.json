@@ -1,0 +1,59 @@
+{
+  "url": "https://ivikrant.net/feed/",
+  "posts": [
+    {
+      "link": "https://ivikrant.net/update-on-custom-domain-email-with-apple-mail/",
+      "title": "Update on Custom Domain Email with Apple Mail",
+      "description": "In 2024, I wrote about using Apple Mail on a paid iCloud plan with a Custom Domain. You can read the initial piece Here . It's been close to 4 years and I have been…",
+      "date": "2026-12-15",
+      "topics": [
+        "email",
+        "icloud"
+      ],
+      "description_html": "<p>In 2024, I wrote about using Apple Mail on a paid iCloud plan with a Custom Domain. You can read the initial piece <a href=\"https://ivikrant.net/custom-domain-email-with-apple-mail/\">Here</a>.</p> <p>It's been close to 4 years and I have been us…</p>",
+      "_words": "a apple mail the you as is to 2024 and been for i icloud in prefer using 3 4 9 about aliases allows boring can changed client close consistent custom decide domain email folders from give has have here if initial interface its limit my now of on one paid piece plan primary question read service shot since sort that things up well whether with wrote years yet your",
+      "_counts": {
+        "0": 4,
+        "5": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://ivikrant.net/default-apps-late-2024/",
+      "title": "Default Apps Late 2024",
+      "description": "Inspired by Hemisphere Views 126 -You Got a Bonus Popcorn! this is my default apps from late 2024. Mail Client = Apple Mail Mail Server = iCloud with 3 custom…",
+      "date": "2026-12-13",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<p>Inspired by <a href=\"https://listen.hemisphericviews.com/097\">Hemisphere Views 126 -You Got a Bonus Popcorn!</a> this is my default apps from late 2024.</p> <ol> <li><p>Mail Client = Apple Mail</p> </li> <li><p>Mail Server = iCloud with 3 custom domain.</p>…</li></ol>",
+      "_words": "apple mail bookmarks calendar contacts icloud notes photo safari 126 2024 3 a and app apps bonus browser by camera chat client cloud custom default do domain fb file from goodlink got hemisphere imessage inspired ios iphone is it late later management messenger my photos popcorn read readkit reminders rss server shooting signal storage this to views whatsapp with you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://ivikrant.net/apple-tv-movie-collection-2026/",
+      "title": "Apple TV Movie Collection 2026",
+      "description": "Two years ago I wrote that I have started my iTunes aka Apple TV movie collection, Since then my collection has grown and my reliance on streaming services for…",
+      "date": "2026-12-13",
+      "topics": [
+        "movies",
+        "streaming-services"
+      ],
+      "description_html": "<p><a href=\"https://ivikrant.net/building-an-apple-tv-library-at-expense-of-streaming-services/\">Two years ago</a> I wrote that I have started my iTunes aka Apple TV movie collection, Since then my collection has grown and my reliance on streaming services for entert…</p>",
+      "_words": "i and have that collection has my tv around early for gone in movie movies on services shows streaming wrote 178 18 2 20 2024 2026 65 900 a about ago aka apple as collecting digital down during entertainment grown had hav itunes learned more not number paid piece reliance since spent started the then time to two when years",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "20": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "url": "https://dreamiurg.net/feed",
+  "posts": [
+    {
+      "link": "https://dreamiurg.net/2026/11/13/your-standing-desk-is-less-secure-than-you-think.html",
+      "title": "Your Standing Desk Is Less Secure Than You Think",
+      "description": "I recently bought a standing desk from DeskHaus . Electric legs, a motor, and a keypad with a small display. It’s a good desk. The keypad also has Bluetooth, and I…",
+      "date": "2026-11-13",
+      "topics": [
+        "desks",
+        "keyboards"
+      ],
+      "description_html": "<p>I recently bought a <a href=\"https://www.deskhaus.com/products/peak-pro?variant=45794094809309\">standing desk from DeskHaus</a>. Electric legs, a motor, and a keypad with a small display. It’s a good desk. The keypad also has Bluetooth, and I wan…</p>",
+      "_words": "a the desk i and it no to can in keypad that with also any anyone app as bar betwe bluetooth bought button connect could deskbar deskhaus display do electric for from good has height holds iot its joke know laptop legs mac menu motor move my old on or out pairing phone pin press range read recently s security small so standing stands started switches turns wanted what wrote",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://dreamiurg.net/2026/11/09/geolocating-backyard-bird-cams-by-listening-for-small-planes.html",
+      "title": "Geolocating Bird Cams by Listening for Planes",
+      "description": "A few days ago I came across a fascinating video by @colsto , I discovered a sound that leaks your exact location . It works out where a recording was made from the…",
+      "date": "2026-11-10",
+      "topics": [
+        "microphones",
+        "sound",
+        "audio"
+      ],
+      "description_html": "<p>A few days ago I came across a fascinating video by <a href=\"https://www.youtube.com/@colsto\">@colsto</a>, <a href=\"https://youtu.be/UytYrhYLOKI\">I discovered a sound that leaks your exact location</a>. It works out where a recording was made from the sou…</p>",
+      "_words": "it the a i covers first of sound this works across ago amazing an and as better built by came colsto curious days discovered exact experiments fascinating few flying found from go got havent how idea if is its leaks like location made make me microphone one open out past planes post project ran recording second seen small so something source that to tool two video was watch what where you your",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://dreamiurg.net/2026/11/06/my-commits-across-81-repos-as-floating-islands.html",
+      "title": "See Your Commits Across Repos as Floating Islands",
+      "description": "code-islands is a Claude Code plugin that turns your commits across every repo into a video. Each repo is a separate floating island. It appears when you start the…",
+      "date": "2026-11-06",
+      "topics": [
+        "git",
+        "commit-stats"
+      ],
+      "description_html": "<p><a href=\"https://github.com/dreamiurg/code-islands\">code-islands</a> is a Claude Code plugin that turns your commits across every repo into a video. Each repo is a separate floating island. It appears when you start the pr…</p>",
+      "_words": "a the that video across as claude code commits in is repo repos this to you 2025 713 8 81 and appears attributed blurred commit each every first floating four from full get grows have heres i ill into island islands it july mine my names on one picture plugin pointed private project quest separate side start started took tree tries turns was watch week when why work wrong your youtube",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

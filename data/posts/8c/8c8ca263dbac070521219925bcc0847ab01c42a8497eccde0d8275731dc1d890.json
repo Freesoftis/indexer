@@ -1,0 +1,59 @@
+{
+  "url": "https://www.mackenziemorehead.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.mackenziemorehead.com/how-to-hill-climb-the-physical-world/",
+      "title": "How To Hill Climb The Physical World",
+      "description": "The frontier models have nearly solved coding. And surpassed all of humanity combined in math, pushing forward roughly 100 years of math advances into 1 month. Yet…",
+      "date": "2026-12-18",
+      "topics": [
+        "llms",
+        "technology"
+      ],
+      "description_html": "<p>The frontier models have nearly solved coding. And surpassed all of humanity combined in math, pushing forward roughly 100 years of math advances into 1 month. Yet th…</p>",
+      "_words": "to and of has in into math the 1 100 about advances all are be been bifurcated big biology black blob camps care categorically co coding combined different domains elsewhere engineering fields forward from frontier fundamentally going have humanity impact less longer loops materials models month most nearly or people pushing robotics roughly science solved surpassed their this those trivial two verifiable verification we white will with years yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.mackenziemorehead.com/where-are-all-the-tempus/",
+      "title": "Where are All the Tempus'?",
+      "description": "It’s all about being paid twice. Get paid to generate the data. And then get paid to monetize that same data. It's curious that the business model hasn’t received…",
+      "date": "2026-12-10",
+      "topics": [
+        "data-privacy",
+        "data-science"
+      ],
+      "description_html": "<h3>It’s all about being paid twice. </h3><p>Get paid to generate the data. And then get paid to monetize that same data. </p><p>It's curious that the business model hasn’t received mor…</p>",
+      "_words": "to data the is paid business get in its that a about across all and are attention being bio cameras coalitions companies creation curious everyone figure forming frontier fun fund generate hasnt have heads how labs maybe moat model moment monetize more most mounted on only out over pay popular received robotics same self selling shop stumbling sweat themselves then twice when workers world",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.mackenziemorehead.com/what-is-quantum-advantage-actually-worth/",
+      "title": "What Is Quantum Advantage Actually Worth?",
+      "description": "We’re nearing useful utility-scale quantum computers. And yet almost no one knows what they’ll be useful for. Both the hardware and algorithms are on their own…",
+      "date": "2026-11-02",
+      "topics": [
+        "quantum"
+      ],
+      "description_html": "<p>We’re nearing useful utility-scale quantum computers. And yet almost no one knows what they’ll be useful for. </p><p>Both the hardware and algorithms are on their own expone…</p>",
+      "_words": "the and algorithms be by hardware on per useful with year 2x 50 accelerate agis al algorithm almost anthropic are arrival both can computers digitally entirely especially exponentials for given imminent in increasing it knows lowering nearing no of one own physical progress quantum qubits rate required resources run scale selected should side simulated substantially that their theyll to utility were what yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

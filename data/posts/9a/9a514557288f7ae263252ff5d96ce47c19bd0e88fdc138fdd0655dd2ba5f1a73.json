@@ -1,0 +1,60 @@
+{
+  "url": "https://www.saltwaterc.eu/feed",
+  "posts": [
+    {
+      "link": "https://www.saltwaterc.eu/building-an-ads-b-mlat-multi-feeder-using-raspberry-pi-and-rtl-sdr.html",
+      "title": "Building an ADS-B/MLAT multi-feeder using Raspberry Pi and RTL-SDR",
+      "description": "I had this article in my pipeline for ages, but in a time of shifting priorities and, well, life, it took a bit to finally sit down and put words on paper. Well,…",
+      "date": "2026-05-20",
+      "topics": [
+        "software-defined-radio",
+        "advertising"
+      ],
+      "description_html": " <p>I had this article in my pipeline for ages, but in a time of shifting priorities and, well, life, it took a bit to finally sit down and put words on paper. Well, blog…</p>",
+      "_words": "a i in this to 2 and for it mhz of performance put raspberry v1 well 2b 3b 600 900 about add ads ages ago an approp article at b bill bit blog but colleague decided done down expressed feeding finally fit had have interest into ive life materials max min most my needs on paper pi pipeline pis priorities research running shifting sit so solution these time together took until words write years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.saltwaterc.eu/microsoft-account-in-windows-is-a-silly-default.html",
+      "title": "Microsoft account in Windows is a silly default",
+      "description": "Not to jump on any bandwagons, but this situation is getting now to ridiculous levels. Microsoft made a Microsoft account to be implicit when installing Windows 11.…",
+      "date": "2025-04-15",
+      "topics": [
+        "microsoft-accounts",
+        "windows"
+      ],
+      "description_html": " <p>Not to jump on any bandwagons, but this situation is getting now to ridiculous levels. Microsoft made a Microsoft account to be implicit when installing Windows 11. I…</p>",
+      "_words": "to a account is microsoft of 11 having now oobe situation the this windows access an any b bandwagons be but by bypassnro course crash create during enable f10 followed function get getting i implicit in installation installing internet into jump levels local made not on planning possibility ran required rid ridiculous running setup shift take time user when which without",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.saltwaterc.eu/passwordless-sudo-is-security-theatre.html",
+      "title": "Passwordless sudo is security theatre",
+      "description": "The tragedy of passwordless sudo I believe the definition of security theatre says it all: “the practice of taking security measures that are intended to provide the…",
+      "date": "2021-07-05",
+      "topics": [
+        "sudo"
+      ],
+      "description_html": " <h2>The tragedy of passwordless sudo</h2> <p>I believe the definition of security theatre says it all: “the practice of taking security measures that are intended to provide the…</p>",
+      "_words": "of it security the are to a believe i measures passwordless so sudo about achieve actually all anything as bad better definition doing employing fails false feeling for from gives good improved intended its jobs left little not nothing or practice prevent professionals provide reasons says sense some such taking than that theatre there tragedy well whats while why worse",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://debugagent.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://debugagent.com/mail-chat-an-ai-assistant-and-a-whole-social-network-for-your-app",
+      "title": "Mail, Chat, an AI Assistant and a Whole Social Network for Your App",
+      "description": "Originally published on codenameone.com on December 12, 2026. Sooner or later your app needs to talk to people. It might be a support inbox in a field service app, a…",
+      "date": "2026-12-19",
+      "topics": [
+        "using-ai",
+        "apps",
+        "messaging-apps"
+      ],
+      "description_html": "<p><em>Originally published on</em> <a href=\"https://www.codenameone.com/blog/mail-chat-and-ai-in-one-api/\"><em>codenameone.com</em></a> <em>on December 12, 2026.</em></p> <p>Sooner or later your app needs to talk to people. It might be a support inbox in a field service app, a…</p>",
+      "_words": "a in or an app codename codenameone com is on one the to your 12 2026 ai and android answers apps as assistant at be building chat codebase december desktop emails field for framework from humans inbox ios it java kotlin later learn leaving might more native needs open order originally people project published read same service single sooner source support talk team that thread tracker users web what without",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://debugagent.com/i-see-dead-apps",
+      "title": "I See Dead Apps",
+      "description": "Originally published on codenameone.com on December 11, 2026. I see dead apps. They're everywhere, and they don't know they're dead. What is Codename One? Codename…",
+      "date": "2026-12-18",
+      "topics": [
+        "apps",
+        "app-stores"
+      ],
+      "description_html": "<p><em>Originally published on</em> <a href=\"https://www.codenameone.com/blog/i-see-dead-apps/\"><em>codenameone.com</em></a> <em>on December 11, 2026.</em></p> <p>I see dead apps. They're everywhere, and they don't know they're dead.</p> <strong>What is Codename One?</strong> Codename On…",
+      "_words": "and apps a codename codenameone com dead is on one theyre 11 2026 an android animations any app at beautiful building careful category codebase december desktop dont everywhere first for framework from graveyard i ios java know kotlin learn more native onboarding open or originally page past published scroll see seen single source store the them they thoughtful through too walking web what with youre youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://debugagent.com/twenty-new-components-you-won-t-have-to-write-yourself",
+      "title": "Twenty New Components You Won't Have to Write Yourself",
+      "description": "Originally published on codenameone.com on December 10, 2026. Every app has a few screens that look like every other app. A checkout with a card field and a country…",
+      "date": "2026-12-17",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<p><em>Originally published on</em> <a href=\"https://www.codenameone.com/blog/twenty-new-components-for-your-app/\"><em>codenameone.com</em></a> <em>on December 10, 2026.</em></p> <p>Every app has a few screens that look like every other app. A checkout with a card field and a country p…</p>",
+      "_words": "a of is the an and app on codename every it one that 10 2026 actually afternoon all at building card chat checkout codenameone com country december else end faces few field for four framework hard has in ios like look native none open order originally other over part picker published rather rating row runs screens showing sign source spend steps takes thats up what who with youd yours",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "13": 1
+      }
+    }
+  ]
+}

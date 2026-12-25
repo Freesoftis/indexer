@@ -1,0 +1,59 @@
+{
+  "url": "https://g43ld.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://g43ld.bearblog.dev/applied-residuality-theory-part-1/",
+      "title": "Applied residuality theory (part 1)",
+      "description": "I wrote about Residuality Theory in software architecture a few weeks ago. This is was a small introduction but now let's be a little more pragmatic. This might…",
+      "date": "2026-12-14",
+      "topics": [
+        "software-architecture",
+        "software"
+      ],
+      "description_html": "<p>I wrote about <a href=\"https://g43ld.bearblog.dev/residuality-theory-to-design-more-resilient-software/\">Residuality Theory in software architecture</a> a few weeks ago. This is was a small introduction but now let's be a little more pragmatic. This might becom…</p>",
+      "_words": "of a rt software the about in is more now residuality stressors theory this to act ago and architecture are attractors be become but consequence correctness criticality design few from i idk ill instead introduction leading left lets little might must o pieces posts pragmatic reasoning residues resilient series shorten small survive terms them was weeks whats wrote your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://g43ld.bearblog.dev/bad-mood-of-the-day/",
+      "title": "Bad mood of the day",
+      "description": "My generation likes to bash our parents generation (generally the boomers) because they helped wreck planet Earth, greedily drank capitalism and fossil fuel and…",
+      "date": "2026-12-10",
+      "topics": [
+        "aging"
+      ],
+      "description_html": "<p></p> <p>My generation likes to bash our parents generation (generally the boomers) because they helped wreck planet Earth, greedily drank capitalism and fossil fuel and plast…</p>",
+      "_words": "and a the they all are bit for generation my about age at bash because boomers capitalism casually closedai destructive dont drank earth fossil fuel future generally giants going greedily helped i in it just likes llms look maxxing misanthropic models not now of older on or our out parents people planet plastic processes real really sec see shit sometimes their thought to token us use work worked wreck younger",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://g43ld.bearblog.dev/asking-why-is-important-and-helpful/",
+      "title": "Asking 'why' is important and helpful",
+      "description": "Why do we do what we do? Why do we build what we build? The Why is maybe the most important thing we have to answer. And it's not easy. If we can find an answer…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p></p> <p>Why do we do what we do? Why do we build what we build? The Why is maybe the most important thing we have to answer. And it's not easy. If we can find an answer under…</p>",
+      "_words": "we the to why and do answer find it its sometimes what build can have is not ourselves a aligned an be days easy even expected few for groundbreaking has hours if important maybe mean minutes months most otherwise p probably shallow something take thats thing under unsatisfying us whats with",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 5,
+        "4": 4,
+        "6": 3,
+        "12": 2,
+        "18": 1
+      }
+    }
+  ]
+}

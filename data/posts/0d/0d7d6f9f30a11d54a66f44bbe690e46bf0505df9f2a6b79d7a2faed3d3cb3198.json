@@ -1,0 +1,63 @@
+{
+  "url": "https://schristoph.online/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://schristoph.online/blog/webmcp-what-agents-may-take/?utm=rss-feed",
+      "title": "WebMCP Took an Hour. What You Offer Agents Is a Business Decision",
+      "description": "TL;DR: WebMCP lets a web page hand an AI agent in the visitor’s browser a set of tools that run in that tab, with no MCP server, and other tabs can’t see them. As of…",
+      "date": "2026-12-19",
+      "topics": [
+        "webmcp",
+        "ai-agents"
+      ],
+      "description_html": "<strong>TL;DR:</strong> WebMCP lets a web page hand an AI agent in the visitor’s browser a set of tools that run in that tab, with no MCP server, and other tabs can’t see them. As of…",
+      "_words": "a and in the it that agent an as of tools 17 2026 about added ai blog browser cant chrome community december dr draft edge enhancement fills form full group hand hour i is lets mcp never newsletter no opposes origin other page post progressive reader returns run safari search see server set so submits summary tab tabs text them this three tl to treat trials visitors w3c web webmcp which with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://schristoph.online/blog/ai-made-old-crypto-urgent/?utm=rss-feed",
+      "title": "The New Crypto Held. Fix the Old Crypto First",
+      "description": "TL;DR: On 30 November Anthropic published a quantum attack on the lattice problems under ML-KEM and ML-DSA, the new post-quantum standards. The paper itself calls…",
+      "date": "2026-12-18",
+      "topics": [
+        "post-quantum",
+        "cryptography"
+      ],
+      "description_html": "<strong>TL;DR:</strong> On 30 November Anthropic published a quantum attack on the lattice problems under ML-KEM and ML-DSA, the new post-quantum standards. The paper itself calls the…",
+      "_words": "the and in quantum standards labs ml on post said 15 30 a affected after agencies ai algorithms anthropic are attack calls came continuing cryptographers cryptography days dr dsa for found from galactic had impractical it itself kem lattice migration new news not november paper parameters problems published recommend reviewed some tl today under urgent us use weaknesses who",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://schristoph.online/blog/data-is-capital-learning-is-interest/?utm=rss-feed",
+      "title": "Data Is the Capital. Learning Is the Interest Rate.",
+      "description": "A compounding model for data leads and learning cycles. TL;DR: Read the compound-interest formula (value A equals capital P multiplied by the quantity one plus r,…",
+      "date": "2026-12-16",
+      "topics": [
+        "interest-rates",
+        "machine-learning",
+        "learning"
+      ],
+      "description_html": "<p><em>A compounding model for data leads and learning cycles.</em></p> <strong>TL;DR:</strong> Read the compound-interest formula (value A equals capital P multiplied by the quantity one plus r, wit…",
+      "_words": "the a data with and cycle cycles at each learning p per quantity r t that 100 13 5 50 about added after ai an as behind by capital company compound compounding deposits dr equals falls for formula from furt gains illustrative incumbent interest it leads learns model multiplied new numbers one plus power raised rate read startup times tl to value which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

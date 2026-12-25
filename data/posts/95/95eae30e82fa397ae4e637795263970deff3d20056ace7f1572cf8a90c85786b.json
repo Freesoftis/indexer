@@ -1,0 +1,38 @@
+{
+  "url": "https://richardpope.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://richardpope.org/2026/12/09/blogged-are-there-hard-limits/",
+      "title": null,
+      "description": "Blogged: Are there hard limits to AI in relational services? www.platformland.xyz/ways-of-d…",
+      "date": "2026-12-09",
+      "topics": [],
+      "_words": "ai are blogged d hard in limits of platformland relational services there to ways www xyz",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://richardpope.org/2026/10/18/102553/",
+      "title": null,
+      "description": null,
+      "date": "2026-10-18",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://richardpope.org/2026/09/29/the-nuffield-family-observatory-email/",
+      "title": null,
+      "description": "The Nuffield Family Observatory email a ‘Chart of The Month’, which I think is a nice, slow, passive way to consume data…",
+      "date": "2026-09-29",
+      "_words": "the are a care chart entering is kids of system that to also and any be boys consume data email family for growing i increasingly it likely month months nice not nuffield numbers observatory older optimised out overall passive point really shows slow things think this those visualisations way which",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

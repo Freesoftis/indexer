@@ -1,0 +1,53 @@
+{
+  "url": "https://phpunit.expert/articles/feed.rss",
+  "posts": [
+    {
+      "link": "https://phpunit.expert/articles/what-actually-makes-code-testable.html",
+      "title": "What actually makes code testable?",
+      "description": "What makes code testable, and why…",
+      "date": "2026-12-16",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "What makes code testable, and why d…",
+      "_words": "and code do does framework have less makes might test testable than think this to what why with you your",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://phpunit.expert/articles/stories-about-people-that-resist-systems.html",
+      "title": "Stories about people who resist systems",
+      "description": "“Tron”, “WarGames”, “Sneakers”, “Hackers”, and “The Matrix” shaped my picture of programming. They were…",
+      "date": "2026-12-09",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "“Tron”, “WarGames”, “Sneakers”, “Hackers”, and “The Matrix” shaped my picture of programming. They were rig…",
+      "_words": "of the and does it one that to 25 a after believe brilliant claimed films find five hackers has i individual is longer matrix my never no out phpunit picture probe probing programming right shaped sneakers somebody something system they tron wargames were what years",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://phpunit.expert/articles/what-fast-code-coverage-costs.html",
+      "title": "What fast code coverage costs",
+      "description": "Xdebug, PCOV, and turbocov read the same line numbers from the same bytecode. Code coverage only…",
+      "date": "2026-12-05",
+      "topics": [
+        "ai-coding",
+        "testing"
+      ],
+      "description_html": "Xdebug, PCOV, and turbocov read the same line numbers from the same bytecode. Code coverage only…",
+      "_words": "the and i in same show xdebug am an any benchmark bytecode code coverage does each executor extension faster from gets it less line longer looks no not numbers of often only pcov read sees sits staying three turbocov up what when where why with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

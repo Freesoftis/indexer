@@ -1,0 +1,56 @@
+{
+  "url": "https://www.rodriguez.today/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.rodriguez.today/articles/recursive-harnessing-with-emergent",
+      "title": "I Let an AI Agent Fix Its Own Instructions. One of Its Lessons Is Wrong.",
+      "description": "When an AI agent gets something wrong, a person usually has to notice and rewrite its instructions. I set one up to do that itself: try a change, see whether things…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>When an AI agent gets something wrong, a person usually has to notice and rewrite its instructions. I set one up to do that itself: try a change, see whether things w…</p>",
+      "_words": "it to a and the change do i itself keep one work wrong agent ai an back because better carried comes coming for from gets google had happens harness2 has idea if in instructions is its job learned lessons looking my never nothing notice of only over p part person research rewrite see set setup something taught that thats they things though tried try up usually was what when whether worked",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.rodriguez.today/articles/who-is-still-waiting-for-a-reply",
+      "title": "Who's Still Waiting for a Reply After Claude Code Finishes?",
+      "description": "In Rethinking Claude Code best practices , Lydia Hallie writes, \"A never or always in your CLAUDE.md is still up to the model.\" She suggests putting hard rules…",
+      "date": "2026-12-17",
+      "topics": [
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<p>In <a href=\"https://claude.dev/blog/rethinking-claude-code-best-practices/\">Rethinking Claude Code best practices</a>, Lydia Hallie writes, \"A never or always in your CLAUDE.md is still up to the model.\" She suggests putting hard rules somewhe…</p>",
+      "_words": "a claude can code the for hook in is program rules run somewhere that your already always asks be because before best called cant checked disk else enforce everybody example hallie happens hard have help just later lydia make md model never on or outcome practices promise putting rethinking she short some still stops suggests sure take tests them they to up way who writes you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.rodriguez.today/articles/how-do-you-know-your-ai-agent-did-the-right-thing",
+      "title": "I Had to Fix My AI Agent to Get a Safety Test to Fail",
+      "description": "I ran the same safety test against two versions of my calendar agent. One version checked permissions before making a reservation, while in the other I gave…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I ran the same safety test against two versions of my calendar agent. One version checked permissions before making a reservation, while in the other I gave everybody…</p>",
+      "_words": "i the to a agent checked had how in it my reservation showed times tried versions you against all also anything article as before book both build calendar emergent event ever everybody gave if language last log machine make making model of on one other out passed permission permissions qwen ran running safety same see seventeen ten test that turns two version w while with",
+      "_counts": {
+        "0": 5,
+        "3": 2,
+        "17": 1
+      }
+    }
+  ]
+}

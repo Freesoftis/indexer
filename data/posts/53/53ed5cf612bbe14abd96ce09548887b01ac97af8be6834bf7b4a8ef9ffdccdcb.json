@@ -1,0 +1,48 @@
+{
+  "url": "https://graficos.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://graficos.net/blog/2026-09-11-remove-secret-files-from-git-history",
+      "title": "How to Remove a Committed Secret File from Git History",
+      "description": "A secret got committed and pushed. Rewrite the…",
+      "date": "2026-09-11",
+      "topics": [
+        "git"
+      ],
+      "_words": "and secret the a an committed filter first force git got history interactive or push pushed rebase repo rewrite rotate then with",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://graficos.net/blog/2026-06-24-two-kinds-of-variables-in-cloudflare-workers",
+      "title": "Two Kinds of Variables in Cloudflare Workers",
+      "description": "Why an environment variable can 'exist' in your Cloudflare…",
+      "date": "2026-06-24",
+      "topics": [
+        "cloudflare"
+      ],
+      "_words": "and runtime the vs an at be build can cloudflare config env environment exist footgun in missing nuxt process split still useruntimeconfig variable why your",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://graficos.net/blog/2026-04-29-what-minecraft-and-a-word-cloud-have-in-common",
+      "title": "The Algorithm Behind Procedural Games Like Minecraft — Applied to UI Development",
+      "description": "How a grid, a seeded PRNG, and a 50-year-old…",
+      "date": "2026-04-29",
+      "topics": [
+        "game-development"
+      ],
+      "_words": "a and 50 bin both cloud coincidence grid heuristic how infinite minecrafts not old packing power prng seeded simple svg thats why word worlds year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 1
+      }
+    }
+  ]
+}

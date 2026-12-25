@@ -1,0 +1,63 @@
+{
+  "url": "https://tty4.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://tty4.dev/development/2026-12-14-quality-gates-ai-java-code/",
+      "title": "Quality gates for AI-generated Java Code",
+      "description": "Generating code with AI is cheap, but still needs verification and quality gates to build up trust. There are different reasons for it: Keep code consistent. Verify…",
+      "date": "2026-12-14",
+      "topics": [
+        "java",
+        "ai-coding"
+      ],
+      "description_html": "<p>Generating code with AI is cheap, but still needs verification and quality gates to build up trust. There are different reasons for it:</p> <ul> <li>Keep code consistent.</li> <li>Verify t…</li></ul>",
+      "_words": "code are and gates is quality that to add ai but ensure for it not the trust verify a as at build cheap concepts consistent different exclusively expected generated generating introduced invariants issues java keep language look met needs one only post reasons right some still takes testing tests there thing this tools up verification way with working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://tty4.dev/development/2026-11-15-claude-md-setup/",
+      "title": "Setting up a CLAUDE.md",
+      "description": "The CLAUDE.md should contain only what Claude can’t figure out by reading the code: the decisions, commands, and context that never made it into the repo and…",
+      "date": "2026-11-15",
+      "topics": [
+        "claude-code",
+        "claude",
+        "ai-coding"
+      ],
+      "description_html": "<p>The <code>CLAUDE.md</code> should contain only what Claude can’t figure out by reading the code: the decisions, commands, and context that never made it into the repo and codebase…</p>",
+      "_words": "the and claude md code in this agents as detail documentation is it out should a anymore architecture but by cant codebase commands contain context decisions describing figure file first fit harnesses heavily into layout made most needed never not of only or orientation point post reading repo that there through uses walks well what",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://tty4.dev/development/2026-11-12-about-reading-tech-books/",
+      "title": "About reading tech books",
+      "description": "One of my bigger hobbies I spend time on is reading: books, blogs, newspapers: I like all of them. Reading as a habit After my university degree I established a…",
+      "date": "2026-11-12",
+      "topics": [
+        "books"
+      ],
+      "description_html": "<p>One of my bigger hobbies I spend time on is reading: books, blogs, newspapers: I like all of them.</p> <h2>Reading as a habit</h2> <p>After my university degree I established a habit…</p>",
+      "_words": "i my a is of on one reading work book habit like or related to about after all as at be bigger blogs books can computer degree desk engineering established fo for habits have having hobbies idea improving keep know language least list matters mind newspapers open other programming read science skills social software spend that the them things this time university want what which",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "9": 2,
+        "15": 1
+      }
+    }
+  ]
+}

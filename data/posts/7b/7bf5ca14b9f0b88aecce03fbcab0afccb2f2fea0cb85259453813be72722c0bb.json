@@ -1,0 +1,54 @@
+{
+  "url": "https://blog.sparsh.dev/rss/",
+  "posts": [
+    {
+      "link": "https://blog.sparsh.dev/sarima-seasonal-autoregressive-integrated-moving-average/",
+      "title": "SARIMA : Seasonal Autoregressive Integrated Moving Average",
+      "description": "(p, d, q) (P, D, Q, S) Time series forecasting model predict future values extension of non-seasonal ARIMA model captures both short term and long term dependencies…",
+      "date": "2026-10-17",
+      "topics": [],
+      "description_html": "<p>(p, d, q) (P, D, Q, S)</p><p>Time series forecasting model</p><ul><li>predict future values</li><li>extension of non-seasonal ARIMA model</li><li>captures both short term and long term dependencies with…</li></ul>",
+      "_words": "data d model p q and between current non of s stationary term time values with ar arima autocorrelation both captures correlated daily dependencies dependency differencing extension forecasting future how i in interval itself key long ma monthly over past patterns predict regular relationship repeating sarima seasonal seasonality series short strengths to yearly",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.sparsh.dev/arma-auto-regressive-moving-average/",
+      "title": "ARMA: Auto Regressive Moving Average",
+      "description": "ARMA(1,1) time series model X t = 0.5 X t-1 + Z t + 0.7 Z t-1 ARMA(1,1) Time Series Equation AR order: p = 1 MA order: q=1 Stationarity: |0.5|<1 Invertibility:…",
+      "date": "2026-10-17",
+      "topics": [],
+      "description_html": "<p>ARMA(1,1) time series model</p><p><strong>Xt = 0.5 Xt-1 + Zt + 0.7 Zt-1</strong></p>ARMA(1,1) Time Series Equation<ul><li>AR order: p = 1</li><li>MA order: q=1</li><li>Stationarity: |0.5|&lt;1</li><li>Invertibility: |0.7|&lt;1</li></ul><p>Assuming <strong>…</strong></p>",
+      "_words": "1 t 0 arma model z 5 7 detection is long order sales series time x algorithm anamoly and anomaly ar arima assuming auto autoencoder decoder depend eg encoder equation f for forest g gaussian integrated invertibility invertible isolation latent limitations lstm ma memory mixture noise on p past q regressive removing short space stationarity stationary term the white",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.sparsh.dev/research-topics-in-ml-ai-and-deep-learning/",
+      "title": "Research topics in ML, AI and Deep Learning",
+      "description": "Geometric Deep Learning Euclidean Geometry Group Invariance Theorem Universal Approximation Player Perceptron, Rosenblatt perceptron Curse of Dimensionality >…",
+      "date": "2026-08-01",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<h3>Geometric Deep Learning</h3><p>Euclidean Geometry</p><p>Group Invariance Theorem</p><p>Universal Approximation</p><p>Player Perceptron, Rosenblatt perceptron</p><p>Curse of Dimensionality &gt; neocognitron</p><p>…</p>",
+      "_words": "permutation 0 are equivariant gnn graph of perceptron symmetry translation 1 13478 2 2104 5 5g abs and approximation arxiv chemical cnn cnns curse deep deepsets dimensionality euclidean gdl geometric geometry group ht https invariance invariant layers learning lehman lenet neocognitron network neural org player precursors readouts rosenblatt software test theorem universal weisfeiler with wl",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    }
+  ]
+}

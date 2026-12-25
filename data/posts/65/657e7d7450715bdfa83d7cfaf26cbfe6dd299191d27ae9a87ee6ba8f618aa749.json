@@ -1,0 +1,62 @@
+{
+  "url": "https://belderbos.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://belderbos.dev/blog/your-first-tech-opportunity-might-be-in-your-current-job/",
+      "title": "Your next tech opportunity might be in your current job",
+      "description": "I didn't have a CS degree. I studied finance, then moved from the Netherlands to Spain. In 2004, Sun Microsystems needed Dutch-speaking support engineers in Madrid,…",
+      "date": "2026-12-11",
+      "topics": [
+        "engineering-careers",
+        "cs-education"
+      ],
+      "description_html": "<p>I didn't have a CS degree. I studied finance, then moved from the Netherlands to Spain. In 2004, Sun Microsystems needed Dutch-speaking support engineers in Madrid, a…</p>",
+      "_words": "i the was in a and at didnt self things to 2004 about also are being but click cpu cs customers degree demanding diagnosing dutch engineers especially even finance five for frazer from gratifying have here his know later madrid microsystems moved my needed netherlands of on over phone really servers spain speaking start started studied sun support talked taught that then three tim time training way weeks what when",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://belderbos.dev/blog/seven-python-features-worth-trying/",
+      "title": "Seven new Python features worth trying",
+      "description": "I haven't kept up with the last couple of Python releases. Today I sat down with Codex and played with seven new features I could see myself using. 1. Flatten a list…",
+      "date": "2026-12-10",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I haven't kept up with the last couple of Python releases. Today I sat down with Codex and played with seven new features I could see myself using.</p> <h2>1. Flatten a list…</h2>",
+      "_words": "batch 3 python the 1 15 batches flat for i in with and contributes of x 2 798 a an before codex comprehension could couple down each empty expression features flatten havent inside items its kept last list lists myself new nothing on pep played print put releases sat see seven star today up using",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "12": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://belderbos.dev/blog/terminal-mastery/",
+      "title": "Practice Bash, Vim, and Git before things break",
+      "description": "A hard reset just ate a commit you hadn't pushed yet. Can you get it back? I built Terminal Mastery to practice fixes like this with real Bash, Vim and Git in your…",
+      "date": "2026-12-08",
+      "topics": [
+        "git",
+        "python",
+        "command-line"
+      ],
+      "description_html": "<p>A hard reset just ate a commit you hadn't pushed yet. Can you get it back? I built <a href=\"https://terminal.belderbos.dev/\">Terminal Mastery</a> to practice fixes like this with real Bash, Vim and Git in your br…</p>",
+      "_words": "a i to you and git in it just practice python the wanted when with your app around ate back bash bit browser built can commit did editing fair figuring files first fixed fixes get hadnt hard like mastery of out problem pushed put real realistic reset shell ship skills small somewhere spend teach tell terminal thinks this those ti time together too vim way what work writing yet youd",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

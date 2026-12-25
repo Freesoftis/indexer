@@ -1,0 +1,61 @@
+{
+  "url": "https://imagico.de/blog/en/feed/",
+  "posts": [
+    {
+      "link": "https://imagico.de/blog/en/assume-good-intentions-explained/",
+      "title": "Assume good intentions explained",
+      "description": "In this post i would like to explain a bit about the fundamental principle to assume good faith/intentions in OpenStreetMap. Why do i think i am qualified to write…",
+      "date": "2026-12-16",
+      "topics": [
+        "openstreetmap"
+      ],
+      "description_html": "<p>In this post i would like to explain a bit about the fundamental principle to <em>assume good faith/intentions</em> in OpenStreetMap.</p> <p>Why do i think i am qualified to write th…</p>",
+      "_words": "the i a and in of this to about bit have principle also am application assume because communication community course cross cultural decade discussed do during explain faith for fundamental good intentions is like matters more my observed on openstreetmap osm others perso post practical previous principles qualified quite related see still texts than that think thought time why with would write written",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://imagico.de/blog/en/the-musaicum-east-africa/",
+      "title": "The Musaicum East Africa",
+      "description": "Today i introduce another important milestone in my Musaicum satellite image mosaic series – the Musaicum East Africa . The Musaicum images are a series of regional…",
+      "date": "2026-10-17",
+      "topics": [
+        "africa"
+      ],
+      "description_html": "<p>Today i introduce another important milestone in my <a href=\"https://imagico.de/services/musaicum.php\">Musaicum satellite image mosaic series</a> – the <a href=\"https://imagico.de/services/musaicum-eaf.php\">Musaicum East Africa</a>.</p> <p>The Musaicum images are a series of regional sa…</p>",
+      "_words": "of a in musaicum are color high image mosaics quality satellite series the 10m 2 2023 africa after an and another at based clouds consistency data degree depiction earth east europe exceptionally i images important incidence introduce low milestone mosaic my offer on previous produced range regional resolution sentinel standard started that they this to today unsurpassed visual west with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://imagico.de/blog/en/the-osmf-board-elections-2026/",
+      "title": "The OSMF board elections 2026",
+      "description": "As i indicated before i want to write a bit about the situation of the OpenStreetMap Foundation before this year’s board election, which is going to happen from…",
+      "date": "2026-09-25",
+      "topics": [
+        "elections",
+        "openstreetmap",
+        "committees"
+      ],
+      "description_html": "<p>As i indicated before i want to write a bit about the situation of the <a href=\"https://osmfoundation.org/wiki/Main_Page\">OpenStreetMap Foundation</a> before this year’s board election, which is going to happen <a href=\"https://osmfoundation.org/wiki/Annual_General_Meetings/2026/Voting_Information_and_Instructions\">from Octob…</a></p>",
+      "_words": "the of to a about and is 10 as before going i long october situation term this years 17 approximately back background be bit board but course decisions election foundation from happen have indicated inter not openstreetmap operational organization osmf over overall past policy public roll seen substantially transparency trend trends want we what which write",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "18": 1
+      }
+    }
+  ]
+}

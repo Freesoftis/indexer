@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.mgechev.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.mgechev.com/2026/12/18/sota-realtime-guitar-tablature/",
+      "title": "SOTA Real-Time Guitar Tablature with a 2D Harmonic-Axial Conformer",
+      "description": "Right after I published my first post on mapping live guitar audio to the fretboard, Stoyan Stefanov tried the browser demo on a nylon-string classical guitar…",
+      "date": "2026-12-18",
+      "topics": [
+        "guitars"
+      ],
+      "description_html": "Right after I published my first post on mapping live guitar audio to the fretboard, Stoyan Stefanov tried the browser demo on a nylon-string classical guitar through…",
+      "_words": "the a on and for guitar i of string to 5th acoustic after an at audio b browser but by classical clean coul deeper demo di e electric example experiments feedback first fret fretboard guessing high if instead into it kept live mapping mic model mostly much my notes nylon off one open picked playing post published right room see seeing series small steel stefanov stopping stoyan strings that through tried tuned turned up wanted we",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.mgechev.com/2026/12/16/guitar-ml-fretboard/",
+      "title": "Mapping Live Guitar Playing to the Fretboard with Machine Learning",
+      "description": "While building Guitarist Tools, I wanted to add a live fretboard view that shows what I’m playing in real time. Turns out, this…",
+      "date": "2026-12-16",
+      "topics": [
+        "guitars",
+        "frequency"
+      ],
+      "description_html": "While building Guitarist Tools, I wanted to add a live fretboard view that shows what I’m playing in real time. Turns out, this isn…",
+      "_words": "the a in on same as exact pitch you 5th add alone and are b building can detector e frequency fret fretboard guitar guitarist hand high i im is isnt live multiple neck note octave open out places play playing real running shows simple so string tell that this time to tools turns view wanted what where while wont your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.mgechev.com/2026/12/09/gpui-vs-egui/",
+      "title": "Comparing egui and GPUI for a Desktop Music App",
+      "description": "Over the past week I’ve been building Guitarist Tools to improve my guitar practice routine — exercises, a 64-bar tab editor, stem playback, and Neural Amp Modeler…",
+      "date": "2026-12-09",
+      "topics": [
+        "music-software"
+      ],
+      "description_html": "Over the past week I’ve been building Guitarist Tools to improve my guitar practice routine — exercises, a 64-bar tab editor, stem playback, and Neural Amp Modeler (N…",
+      "_words": "and i the a in rust to while 64 across after amp audio bar been building buy codebase could dense desktop dropped dsp editor egui exercises frames from guitar guitarist heavy improve inconsistent ive keeping latency me modeler my nam native neural noticed on one over past playback practice processing prototyped react renderer routine same screen screens see ship so started stem tab tauri though tools ui web week what with would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

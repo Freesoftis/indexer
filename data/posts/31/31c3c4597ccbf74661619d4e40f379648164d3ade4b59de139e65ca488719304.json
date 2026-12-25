@@ -1,0 +1,56 @@
+{
+  "url": "https://blog.davep.org/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.davep.org/2026/12/16/uptimes-el-v3-9.html",
+      "title": "uptimes.el v3.9",
+      "description": "I've just released uptimes.el v3.9. This release includes a small number of third-party contributions that have been made in the past couple or so years, with one of…",
+      "date": "2026-12-16",
+      "topics": [
+        "outages"
+      ],
+      "description_html": "<p>I've just released <a href=\"https://github.com/davep/uptimes.el\"><code>uptimes.el</code></a> v3.9. This <a href=\"https://github.com/davep/uptimes.el/releases/tag/v3.9\">release</a> includes a small number of third-party contributions that have been made in the past couple or so years, with one of…</p>",
+      "_words": "the a of get i in it some that them time 9 ago all and as be been being but came can change clear contributions could couple el ema emacs explanation fairly from good have how important includes information is issue itself ive just likely made major me meanwhile never next now number on one or party past person release released reporting small so super there third this to understand up uptimes v3 version wasnt will with years you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.davep.org/2026/12/07/pleccative-a-python-implementation-of-pleccative-numbers.html",
+      "title": "Pleccative - A Python implementation of pleccative numbers",
+      "description": "So, there I am, late Saturday evening, doomscrolling before bedtime. I'm looking at the usual array of things that amuse me (at the moment mostly all things…",
+      "date": "2026-12-07",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>So, there I am, late Saturday evening, doomscrolling before bedtime. I'm looking at the usual array of things that amuse me (at the moment mostly all things GTAVI-rel…</p>",
+      "_words": "the and i im a at ill things video watch about all am amuse array bedtime before bemused but by code confu doomscrolling evening far from fun go gtavi guy happily informative introduction it late learn looking mathematics maths me moment mostly not now numbers of off often on play pleccative pops related saturday so some sometimes subject suddenly that there theyre this up usual videos was what when with writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.davep.org/2026/12/03/textual-fspicker-v1-1-0.html",
+      "title": "textual-fspicker v1.1.0",
+      "description": "I've just released v1.1.0 of textual-fspicker . This release includes a contribution that implements a long-standing TODO item . The…",
+      "date": "2026-12-03",
+      "topics": [
+        "folders"
+      ],
+      "description_html": "<p>I've just released v1.1.0 of <a href=\"https://textual-fspicker.davep.dev/\"><code>textual-fspicker</code></a>. This release includes a contribution that implements a <a href=\"https://github.com/davep/textual-fspicker/issues/41\">long-standing TODO item</a>. The requirement…</p>",
+      "_words": "the that to a directory 0 1 ability allow alongside and been contribution dialog dialogs directories enough existing file for fspicker has implement implements in includes item ive just kind like long main much names navigate of oriented picker picking pre release released requirement select should standing textual this todo type us v1 was widget with working xmohnad you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "5": 1
+      }
+    }
+  ]
+}

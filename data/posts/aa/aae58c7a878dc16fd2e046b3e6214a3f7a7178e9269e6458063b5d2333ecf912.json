@@ -1,0 +1,62 @@
+{
+  "url": "https://blubberquark.tumblr.com/rss",
+  "posts": [
+    {
+      "link": "https://blubberquark.tumblr.com/post/836142746502840320",
+      "title": "The Halcyon Days",
+      "description": "Previously: Worse Than Trolls , Some Things Are Easy StackOverflow recently reached a negative milestone: Fewer than a thousand questions per month. The site is…",
+      "date": "2026-12-16",
+      "topics": [
+        "the-web"
+      ],
+      "description_html": "<p>Previously: <a href=\"https://blubberquark.tumblr.com/post/761947696002220032/worse-than-trolls-engagement-optimisers\">Worse Than Trolls</a>, <a href=\"https://blubberquark.tumblr.com/post/756259086985822208/community-moderation-some-things-are-easy\">Some Things Are Easy</a></p><p>StackOverflow recently reached a negative milestone: Fewer than a thousand questions per month. The site is basical…</p>",
+      "_words": "a stackoverflow you if or about for look than the this agentic are ask at attribute basically chatbot coding comments easy even fewer find ghost ha has interactive is llms long mainly many milestone month negative on opinions people per post previously programmers questions reached recently site some sucked things thousand time to town trolls under usage who wont worse",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blubberquark.tumblr.com/post/835968910539046912",
+      "title": "Two Types of Guardrails",
+      "description": "In my previous post Language Models and AI Safety: Still Worrying , I argued that it might seem a bit silly that a LLM won’t say an ethnic slur at first, but will…",
+      "date": "2026-12-14",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>In my previous post <a href=\"https://blubberquark.tumblr.com/post/741833575431864320/language-models-and-ai-safety-still-worrying\">Language Models and AI Safety: Still Worrying</a>, I argued that it might seem a bit silly that a LLM won’t say an ethnic slur at first, but will say…</p>",
+      "_words": "it a if or actually in language models offending say that to 1970s ai an and argued ask at be bit but decisions detective ethnic first for get homicide i important independent instead llm made merely might my nicely no nonetheless nonsense of post previous prompt racist right safety screenplay seem serious set silly slur still the they third used users were will with wont work worrying would write you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blubberquark.tumblr.com/post/834157198620966912",
+      "title": "Gaming on the Shoulders of Giants",
+      "description": "In every competitive game I know, every competitive game I play or vaguely follow, in every competitive game I have heard or read about, you can’t just get to the…",
+      "date": "2026-11-24",
+      "topics": [
+        "multiplayer-games",
+        "gaming",
+        "players"
+      ],
+      "description_html": "<p>In every competitive game I know, every competitive game I play or vaguely follow, in every competitive game I have heard or read about, you can’t just get to the “co…</p>",
+      "_words": "the competitive game i every in just by or player playing single there to you a about against any basic better buttons campaign cant content controls couldnt do follow get have heard how improve is kind know level mechanics moment more move of pieces play playe played read tell that thing vaguely was what when",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "4": 4,
+        "5": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://pickles.dev/rss/",
+  "posts": [
+    {
+      "link": "https://pickles.dev/your-agent-didnt-read-that-page-a-smaller-one-did/",
+      "title": "Your agent didn't read that page. A smaller one did.",
+      "description": "A friend and coworker, Martin Emde , dropped an offhand observation that's been rattling around my head ever since: when Claude Code fetches an llms.txt file, the…",
+      "date": "2026-07-07",
+      "topics": [
+        "html",
+        "the-web"
+      ],
+      "description_html": "<p>A friend and coworker, <a href=\"https://martinemde.com/?ref=pickles.dev\">Martin Emde</a>, dropped an offhand observation that's been rattling around my head ever since: when Claude Code fetches an <code>llms.txt</code> file, the stru…</p>",
+      "_words": "a file the to an is llms nothing plain text txt actually and around back be been better built careful claude code collapsed comes coworker designed dropped emde ever exactly fetches figured for friend gone he head html indentation input into make martin might mush my nesting observation offhand page parse rattling render since squashed structure than that thats theres thing this true was webfetch weird well when which",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://pickles.dev/claude-codes-permission-layers-a-map-of-the-territory/",
+      "title": "Claude Code's Permission Layers: A Map of the Territory",
+      "description": "Anthropic says Claude Code users approve 93% of permission prompts . That number cuts two ways. It's the whole motivation for auto mode (if you're going to…",
+      "date": "2026-04-24",
+      "topics": [
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<p>Anthropic says <a href=\"https://www.anthropic.com/engineering/claude-code-auto-mode?ref=pickles.dev\">Claude Code users approve 93% of permission prompts</a>. That number cuts two ways. It's the whole motivation for auto mode (if you're going to rubber-stam…</p>",
+      "_words": "the of is a claude it its one permission prompt rubber stamp that thing to 93 actually admission ai also an and anthropic approve as at auto bad behalf code cuts doing enough for found from going i if keeping let long lot mode motivation not number on only prompts quiet reader readers says see several something staring things think this two users w ways what whole you your youre",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://pickles.dev/the-sandbox-config-that-actually-works/",
+      "title": "The Sandbox Config That Actually Works",
+      "description": "I turned on Claude Code's sandbox two weeks ago expecting to turn it off within the hour. Two weeks in, I'm keeping it on. If you read ~/.claude/ Is Production , you…",
+      "date": "2026-04-14",
+      "topics": [
+        "sandboxing"
+      ],
+      "description_html": "<p>I turned on Claude Code's <a href=\"https://code.claude.com/docs/en/sandboxing?ref=pickles.dev\">sandbox</a> two weeks ago expecting to turn it off within the hour. Two weeks in, I'm keeping it on.</p> <p>If you read <a href=\"https://pickles.dev/testing-claude-code-plugins-without-trashing-your-config/\">~/.claude/ Is Production</a>, you k…</p>",
+      "_words": "on it sandbox the you claude i if in is to two weeks a about access ago ai allow and apples at bash call care codes default deny dont every exec expecting explicitly feature filesystem help host hour im keeping know letting level loose machine macos my network not off or os path production read restricting run sandboxing seatbelt supposed that thats tool tools turn turned with within wraps writes",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

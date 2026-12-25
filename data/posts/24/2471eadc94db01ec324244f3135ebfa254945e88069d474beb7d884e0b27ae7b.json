@@ -1,0 +1,58 @@
+{
+  "url": "https://andrewspittle.com/feed/",
+  "posts": [
+    {
+      "link": "https://andrewspittle.com/2026/12/07/smaller-world/",
+      "title": "Smaller world",
+      "description": "Cork is, by a fairly large margin, the largest county in Ireland by land area. And yet the more we live here, the more it feels like a small town spread across a few…",
+      "date": "2026-12-07",
+      "topics": [
+        "ireland"
+      ],
+      "description_html": " <p>Cork is, by a fairly large margin, the largest county in Ireland by land area. And yet the more we live here, the more it feels like a small town spread across a few…</p>",
+      "_words": "the a of and banks by had in it more river small to tree was we about across along an area at charlotte christmas city cork county cresting drove end fairly farm feels few flowing found here hour ireland is its land large largest last leading lee like live margin miles not outskirts quite rain search spread square that there though thousand torrential town trees up wed week were yet",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://andrewspittle.com/2026/11/26/amsterdam/",
+      "title": "Amsterdam",
+      "description": "We just got back from a long weekend in Amsterdam. It was Charlotte’s first trip to the city and while I’m sure late November in the Netherlands isn’t known for its…",
+      "date": "2026-11-26",
+      "topics": [
+        "netherlands",
+        "conferences"
+      ],
+      "description_html": " <p>We just got back from a long weekend in Amsterdam. It was Charlotte’s first trip to the city and while I’m sure late November in the Netherlands isn’t known for its n…</p>",
+      "_words": "a the for in and nexus of that to trip was we weather 4 5 adores amsterdam attend baby back by charlottes city clear combined conference crisp day days deft dry excuse first founder from got had her i im institute is isnt it its just known late long lots made moderator month netherlands nice november old on one our put riemen rob roundtabl sleeping stroller sun sure turned walking wanted weekend while who with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://andrewspittle.com/2026/11/18/farm-log-14/",
+      "title": "Farm Log #14",
+      "description": "Two weeks of travel at the cusp of fall meant that I had plenty to do in the garden when we returned. When chores stack up there are inevitably some I look forward…",
+      "date": "2026-11-18",
+      "topics": [
+        "outdoors"
+      ],
+      "description_html": " <p><a href=\"https://andrewspittle.com/2026/11/15/weeknotes-12/\">Two weeks of travel</a> at the cusp of fall meant that I had plenty to do in the garden when we returned. When chores stack up there are inevitably some I look forward to…</p>",
+      "_words": "i of to the a and dread had my some those we when amidst are at back build chicken chores crisply cusp days do downpour dreary enjoy enough face fall forward full garden got in inevitably irish is ive leaves look meant momentum plenty pockets rain raking returned scope shit shoveling since stack start such sunny that there time torrential travel trick tuesday two up was weather weeks weve windstorm with",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://frank-f-trafton.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://frank-f-trafton.bearblog.dev/book-lord-dunsany-the-king-of-elflands-daughter/",
+      "title": "Book: Lord Dunsany: The King of Elfland's Daughter",
+      "description": "Published: 1924 “For seven hundred years the chiefs of your race have ruled us well; and their deeds are remembered by the minor minstrels, living on yet in their…",
+      "date": "2026-12-13",
+      "topics": [
+        "jrr-tolkien"
+      ],
+      "description_html": "<p></p> <ul> <li>Published: 1924</li> </ul> <blockquote> <p>“For seven hundred years the chiefs of your race have ruled us well; and their deeds are remembered by the minor minstrels, living on yet in their lit…</p></blockquote>",
+      "_words": "the and by lord of a have ruled said their would yet 1924 are away be behind book carter chiefs deeds did first for from generations good hundred i in interesting is it learned lin little living look magic minor minstrels new no not on published race recommendatio remembered rings seven some songs stream there they thing this though tinkling tolkien us very was we well what which years you your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://frank-f-trafton.bearblog.dev/book-elmore-leonard-tishomingo-blues/",
+      "title": "Book: Elmore Leonard: Tishomingo Blues",
+      "description": "Published: 2002 My copy of Elmore Leonard's Pagan Babies contained the first chapter of this book as a sneak preview. I was interested in reading the full story, and…",
+      "date": "2026-12-07",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": "<p></p> <ul> <li>Published: 2002</li> </ul> <p>My copy of Elmore Leonard's <em>Pagan Babies</em> contained the first chapter of this book as a sneak preview. I was interested in reading the full story, and…</p>",
+      "_words": "a the and he in as at dive i my of to 2002 after an attraction babies before book business carnivals casino chapter completes contained contract copy daredevil dead dennis dives elmore ends first for full happened high hotels interested is it leonards library local lodge many mississippi mur november pagan performs preview published reading secures single sneak spot story this though tishomingo tunica was who with witnesses",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://frank-f-trafton.bearblog.dev/book-h-g-wells-the-invisible-man/",
+      "title": "Book: H. G. Wells: The Invisible Man",
+      "description": "Published: 1897 This post consists almost entirely of spoilers. I believe this is my first H. G. Wells book. Better late than never. A mysterious and short-tempered…",
+      "date": "2026-11-29",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": "<p></p> <ul> <li>Published: 1897</li> </ul> <p><em>This post consists almost entirely of spoilers.</em></p> <p>I believe this is my first H. G. Wells book. Better late than never.</p> <p>A mysterious and short-tempered s…</p>",
+      "_words": "the a and of his i is this 1897 39 about almost at bandages been before believe better bewilderment body book but cant centr completely consists discovering endure entirely first g goggles gossip guests h hands help in iping its late locals lodging my mysterious never pages post published read secret short since spoilers story stranger suffering takes tempered terrible than they transparent up village wells whats where while with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

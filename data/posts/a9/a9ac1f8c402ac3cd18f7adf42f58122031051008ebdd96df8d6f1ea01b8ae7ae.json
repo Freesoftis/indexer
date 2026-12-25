@@ -1,0 +1,57 @@
+{
+  "url": "https://shellypalmer.com/feed/",
+  "posts": [
+    {
+      "link": "https://shellypalmer.com/2026/12/a-new-vendor-lock-in-challenge/",
+      "title": "A New Vendor Lock-In Challenge",
+      "description": "Google and Anthropic are spending billions of dollars competing to build the world’s best AI models. Yesterday, Perplexity demonstrated what happens when you put…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>Google and Anthropic are spending billions of dollars competing to build the world’s best AI models. Yesterday, Perplexity demonstrated what happens when you put thei…</p>",
+      "_words": "the a and models of to for in model perplexity task work you 4 ai allows another anthropic anthropics are best billions build by carbon choose code competing configuration demonstrated development dollars each engineering environment gemini google googles happens have highest introducing its middle one put review scoring software spending switch that their together what when worlds writes yesterday",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://shellypalmer.com/2026/12/who-is-allowed-to-buy-the-worlds-best-intelligence/",
+      "title": "Who is Allowed to Buy the World’s Best Intelligence?",
+      "description": "Google DeepMind on Wednesday introduced Gemini Titanium , an AI model designed specifically for advanced cybersecurity work. Google says the model found 140…",
+      "date": "2026-12-17",
+      "topics": [
+        "gemini",
+        "google",
+        "ai-security"
+      ],
+      "description_html": "<p>Google DeepMind on Wednesday <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">introduced Gemini Titanium</a>, an AI model designed specifically for advanced cybersecurity work. Google says the model found 140 previously…</p>",
+      "_words": "google titanium access and gemini in model previously that the to unknown vulnerabilities 100 140 48 a advanced ai an buy can chrome chromium company created cybersecurity deepmind depends designed early five for found groups has hours introduced just more on open program reported research researchers says security software source specifically than underpins wednesday with work your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://shellypalmer.com/2026/12/what-does-a-ten-cent-song-really-cost/",
+      "title": "What Does a Ten-Cent Song Really Cost?",
+      "description": "In February, Google launched Lyria 3 , which made 30-second tracks from a text prompt or a photo. I called it a very good parlor trick and wrote that the near-term…",
+      "date": "2026-12-16",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>In February, Google launched <a href=\"https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/\">Lyria 3</a>, which made 30-second tracks from a text prompt or a photo. I called it a very good parlor trick and wrote that the near-term imp…</p>",
+      "_words": "a the or to and google it lyria music on tracks you 3 30 4 an around banana be builds but called designed february five for from good heard hummed i impact in instrument introduced land launched lets line listened long lyrics made melody minutes nano near not one parlor photo production prompt recording rewrite second songs swap term text that translate trick tuesday up upload very which whil would writes wrote",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

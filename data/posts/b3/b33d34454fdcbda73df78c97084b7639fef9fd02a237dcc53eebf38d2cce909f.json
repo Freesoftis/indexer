@@ -1,0 +1,60 @@
+{
+  "url": "https://nunc.ch/en/feed/",
+  "posts": [
+    {
+      "link": "https://nunc.ch/en/at-pompeii-the-dice-are-hidden-in-a-fresco/",
+      "title": "At Pompeii, the dice are hidden in a fresco",
+      "description": "Translated from French Banquet scene, fresco in the Fourth Pompeian Style from the Casa del Triclinio (V, 2, 4), first century CE. National Archaeological Museum of…",
+      "date": "2026-12-18",
+      "topics": [
+        "cultural-heritage",
+        "art"
+      ],
+      "description_html": "<p><em>Translated from French</em> </p> <em>Banquet scene, fresco in the Fourth Pompeian Style from the Casa del Triclinio (V, 2, 4), first century CE. National Archaeological Museum of N…</em>",
+      "_words": "the a in from of 4 banquet fresco scene 0 120031 2 above archaeological archaioptix arrangement beard british by casa cc ce century commons del depicting detect dice diners few first fourth french heads historian includes inscriptions inv latin led letters mary museum naples national now on one painted photo phrases pompeian pompeii possible pun sa style these to translated triclinio unusual v wikimedia",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://nunc.ch/en/genoese-farinata-in-search-of-its-ancient-ancestors/",
+      "title": "Genoese farinata in search of its ancient ancestors",
+      "description": "Translated from French Farinata in Liguria (Italy). (Photo: Salvatore Mazza, via Wikimedia Commons, licence CC BY-SA 2.0) Hungry Roman legionaries, a little chickpea…",
+      "date": "2026-12-18",
+      "topics": [
+        "baking",
+        "recipes",
+        "italy"
+      ],
+      "description_html": "<p><em>Translated from French</em> </p> <em>Farinata in Liguria (Italy). (Photo: Salvatore Mazza, via Wikimedia Commons, licence CC BY-SA 2.0)</em> <p><strong>Hungry Roman legionaries, a little chickpea…</strong></p>",
+      "_words": "a flour with and are chickpea farinata in is pancakes roman the to 0 2 ancient batter be been both but by cc cheese commons cooked familiar fire french from genoese have how hungry invented italy lead legionaries licence liguria little made mazza mixed most namesake oil over photo points sa said salvatore serious set shield still tart texts that those translated via was water wheat while whose wikimedia",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://nunc.ch/en/does-hanukkah-owe-saturn-a-candle/",
+      "title": "Does Hanukkah owe Saturn a candle?",
+      "description": "Translated from French Fragments of a Roman gold-glass bowl (300–350 CE), decorated with two seven-branched menorahs, a Torah ark, a shofar and a citron. These…",
+      "date": "2026-12-07",
+      "topics": [
+        "hanukkah",
+        "candles"
+      ],
+      "description_html": "<p><em>Translated from French</em> </p> <em>Fragments of a Roman gold-glass bowl (300–350 CE), decorated with two seven-branched menorahs, a Torah ark, a shofar and a citron. These ritual…</em>",
+      "_words": "the a of for in jewish one roman 1918 300 350 added and are ark art at attest bowl branched by candles cc0 ce citron continuity decorated each eight even evenings fragments french from fund gave glass gold lights menorahs metropolitan museum new objects other photo religious ritual rogers romans same saturnalia seven shofar talmud these time to torah traces traditions translated two wax windows with world year york",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

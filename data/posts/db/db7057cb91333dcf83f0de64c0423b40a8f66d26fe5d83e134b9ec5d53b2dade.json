@@ -1,0 +1,61 @@
+{
+  "url": "https://insessionfilm.com/feed/",
+  "posts": [
+    {
+      "link": "https://insessionfilm.com/classic-film-review-little-shop-of-horrors-1986-feeds-more-than-the-average-musical-fan/",
+      "title": "Classic Film Review: ‘Little Shop of Horrors (1986)’ Feeds More Than the Average Musical Fan",
+      "description": "Director: Frank Oz Writer: Howard Ashman, Roger Corman, Charles B. Griffith Stars: Rick Moranis. Ellen Greene, Levi Stubbs Synopsis: A nerdy florist finds his chance…",
+      "date": "2026-12-19",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <p><strong>Director:</strong> Frank Oz<br><strong>Writer:</strong> Howard Ashman, Roger Corman, Charles B. Griffith<br><strong>Stars: Rick Moranis. Ellen Greene, Levi Stubbs </strong></p> <p><strong>Synopsis:</strong> A nerdy florist finds his chance fo…</p>",
+      "_words": "a to and the adapted ashman by film frank howard of oz with 1986 as b back be but chance charles corman demands directed director eating ellen fed finds florist for generally giant greatness greene griffith help his horrors is levi little man manages moranis movie music musical nerdy not path plant rick roger romance screenplay shop somehow stage stars stubbs success synopsis then who writer",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://insessionfilm.com/classic-film-review-the-lord-of-the-rings-the-fellowship-of-the-ring/",
+      "title": "Classic Film Review: ‘The Lord of the Rings: The Fellowship of the Ring’: One Film to Rule Them All, and a Bit of Cinematic Perfection",
+      "description": "Director: Peter Jackson Writer: Fran Walsh, Philippa Bowens, J.R.R. Tolkien Stars: Elijah Wood, Ian McKellen, Orlando Bloom Synopsis: A reluctant hobbit inherits a…",
+      "date": "2026-12-19",
+      "topics": [
+        "jrr-tolkien",
+        "movies"
+      ],
+      "description_html": " <p><strong>Director:</strong> Peter Jackson <br><strong>Writer:</strong> Fran Walsh, Philippa Bowens, J.R.R. Tolkien <br><strong>Stars: </strong>Elijah Wood, Ian McKellen, Orlando Bloom </p> <p><strong>Synopsis:</strong> A reluctant hobbit inherits a cu…</p>",
+      "_words": "the a and there are films r then alone bloom bored bowens can companions corrupting cursed destroy director eight elijah faces favorite fe fellowship fractures fran getting hobbit hundred ian influence inherits internal is it j jackson joins lord mckellen objects of on orlando perilous peter philippa pursuit quest reluctant ring rings stars synopsis temptation times to tolkien under walsh watch when without wood writer you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://insessionfilm.com/classic-film-review-platoon/",
+      "title": "Classic Film Review: ‘Platoon’ at 40 Still Injects Chaotic Reality into the Vietnam War",
+      "description": "Director: Oliver Stone Writer: Oliver Stone Stars: Charlie Sheen, Tom Berenger, Willem Dafoe Synopsis: A naive American volunteers for Vietnam combat. His two…",
+      "date": "2026-12-19",
+      "topics": [
+        "vietnam",
+        "military",
+        "actors"
+      ],
+      "description_html": " <p><strong>Director:</strong> Oliver Stone<br><strong>Writer:</strong> Oliver Stone<br><strong>Stars: Charlie Sheen, Tom Berenger, Willem Dafoe</strong></p> <p><strong>Synopsis:</strong> A naive American volunteers for Vietnam combat. His two sergeants…</p>",
+      "_words": "the of on stone oliver war a at back home impact that vietnam american an berenger born charlie clash combat dafoe director during either focus focused for fourth himself his horrors illegal july killing later movies naive or over platoon prior raid release sergeants sheen soldiers stars stones synopsis three to tom turns two ver volunteers willem with would writer years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

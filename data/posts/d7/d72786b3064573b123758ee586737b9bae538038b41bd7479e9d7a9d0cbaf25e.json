@@ -1,0 +1,56 @@
+{
+  "url": "https://thingswemake.com/feed/",
+  "posts": [
+    {
+      "link": "https://thingswemake.com/rootstock/",
+      "title": "Rootstock",
+      "description": "I’ve surveyed over 12,000 trees in parks across the five boroughs of NYC, mostly over the past month. Skipping the “why?” for a moment, I’ll jump straight to the…",
+      "date": "2026-08-03",
+      "topics": [
+        "trees"
+      ],
+      "description_html": " <p>I’ve surveyed over 12,000 trees in parks across the five boroughs of NYC, mostly over the past month. Skipping the “why?” for a moment, I’ll jump straight to the how:…</p>",
+      "_words": "the a in of every it nyc over to 000 12 across along and app as boroughs building bunch by called citizen collection completely comprehensive data diameter easier featured features field five for fully how ill its ive jump lidar make map measuring ml moment month mostly park parks past perform pow powered rootstock science skipping straight such surprisingly surveyed that tools tree trees trunk unofficial whole why with yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://thingswemake.com/pothole-in-one/",
+      "title": "Pothole-in-one",
+      "description": "I made a one-tap solution for reporting roadway potholes to the NYC DOT using an ESP32 microprocessor, a GPS module, some long-range radio and just a pinch of…",
+      "date": "2026-04-02",
+      "topics": [],
+      "description_html": " <p>I made a one-tap solution for reporting roadway potholes to the NYC DOT using an ESP32 microprocessor, a GPS module, some long-range radio and just a pinch of agentic…</p>",
+      "_words": "a of to its has i just pothole 2005 after agentic ai an and as at be blitz but car contributing cyc dot drive each esp32 for freeze goes gps indestructible is little live long lost made mamdanis microprocessor module most mostly my nyc on one ongoing out pinch potholes prius radio range really reporting roadway rough season so solution some spring suspension tap thaw the time toyota turned using way when which will winter worst",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://thingswemake.com/photo-finish/",
+      "title": "Photo Finish!",
+      "description": "I made a homebrew photo booth for my oldest friend’s wedding in a marathon 48-hour one-man hackathon. Phew! Now that the dust has settled, I figured I’d write it up…",
+      "date": "2025-09-24",
+      "topics": [
+        "weddings"
+      ],
+      "description_html": " <p>I made a homebrew photo booth for my oldest friend’s wedding in a marathon 48-hour one-man hackathon. Phew! Now that the dust has settled, I figured I’d write it up h…</p>",
+      "_words": "and each i it other we a adam for our the up went were with 48 af around because before booth born but chuffed corner dust figured first friendly friends from grade grew hackathon has here homebrew hour how id im in knew l made man marathon me my now older oldest one out parents phew photo preschool pretty r separate settled sisters so that then time to together turned was ways wedding when write",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

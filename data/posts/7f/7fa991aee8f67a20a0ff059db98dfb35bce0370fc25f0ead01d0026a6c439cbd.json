@@ -1,0 +1,59 @@
+{
+  "url": "https://singularityhub.com/feed/",
+  "posts": [
+    {
+      "link": "https://singularityhub.com/2026/12/19/this-weeks-awesome-tech-stories-from-around-the-web-through-december-19-2/",
+      "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 19)",
+      "description": "Artificial Intelligence These 10 Charts Show What Changed in AI in 2026 Michelle Kim | MIT Technology Review ($) “The technology is being used to launch massive…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai",
+        "ai-business",
+        "ai-risks"
+      ],
+      "description_html": " <h4><a href=\"https://singularityhub.com/category/artificial-intelligence/\">Artificial Intelligence</a></h4> <p><a href=\"https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/\">These 10 Charts Show What Changed in AI in 2026</a><em>Michelle Kim | MIT Technology Review ($)</em></p> <p>“The technology is being used to launch massive cybera…</p>",
+      "_words": "the ai and in to is of technology up us 10 2026 a among around artificial at being boom catching changed changing charts china companies concentrate continues countries cyberattacks economy even handful hardest improve intelligence itself kim launch lives massive mathematics michelle mit peoples power problems profoundly propping publ quickly review same show solve some these time used what with world yet",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://singularityhub.com/2026/12/18/new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work/",
+      "title": "New Machine-Resistant Font Confounds AI Crawlers to Help Protect Creative Work",
+      "description": "To readers, the words look normal. But underneath, the code is scrambled. When an AI scraper attempts to copy or interpret the text, what they extract is effectively…",
+      "date": "2026-12-18",
+      "topics": [
+        "fonts",
+        "ai-writing"
+      ],
+      "description_html": "<p>To readers, the words look normal. But underneath, the code is scrambled. When an AI scraper attempts to copy or interpret the text, what they extract is effectively…</p>",
+      "_words": "the to and ai for is of they work an are artificial ask attempts but calling code companies copy crawlers creatives creators effectively every extract governments harvest however intelligence interpret introduce journalists lobbying look month nonsense normal on or pages permission protections readers redeploy researchers scrambled scrape scraper text their throughout underneath untold using what when words world writers writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/",
+      "title": "The Brain May Be Running Algorithms Mathematicians Invented Decades Ago",
+      "description": "Learning how the brain tracks competing choices could help us understand what happens when decision-making breaks down. It’s been a tough year on people’s wallets.…",
+      "date": "2026-12-17",
+      "topics": [
+        "decision-making"
+      ],
+      "description_html": "<p>Learning how the brain tracks competing choices could help us understand what happens when decision-making breaks down. </p> <p>It’s been a tough year on people’s wallets. Ma…</p>",
+      "_words": "the to a how us 70 ago be because been behind best boiled brain breaks budget buy can choices competing constraints could decision decisions difficult dilemmas down economic faced factors financial find gas grocery happens have help in items its learning leave like limited making many mathematicians much multiple of often on or outcome peoples put require roughly tank they this tight tough tracks tricky under understand wallets weighing what when which year years",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

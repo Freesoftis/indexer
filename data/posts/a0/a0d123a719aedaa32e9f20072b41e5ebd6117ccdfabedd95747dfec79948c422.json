@@ -1,0 +1,62 @@
+{
+  "url": "https://hamatti.org/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://hamatti.org/posts/decidember-read-tims-blog/",
+      "title": "Decidember: read Tim’s blog",
+      "description": "Robert is encouraging us to share the good word of great bloggers out there. I’ve done a few posts like these but it’s been a while. In August 2023, I wrote five…",
+      "date": "2026-12-19",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": " <p> Robert is <a href=\"https://robertbirming.com/dedicember/\">encouraging us to share the good word of great bloggers</a> out there. </p> <p> I’ve done a few posts like these but it’s been a while. In August 2023, I wrote five post…</p>",
+      "_words": "i a to the few five in ive of out posts that update 2023 add all also august been bloggers blogroll blogs but checking days desperately discovered done encouraging favourite for friday good great have highlight holiday is its last like my need new ones recommend recommendations robert s saturday season share sharing since them there these this thursday tim today tuesday us want wednesday while word wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://hamatti.org/posts/advent-of-code-2026-retrospective/",
+      "title": "Advent of Code 2026 retrospective",
+      "description": "12th year of Advent of Code has come and gone. Elves had gotten into a bit of trouble again with the preparations and we just had to help like always. I ended up…",
+      "date": "2026-12-16",
+      "topics": [
+        "advent-of-code"
+      ],
+      "description_html": " <p> 12th year of Advent of Code has come and gone. Elves had gotten into a bit of trouble again with the preparations and we just had to help like always. </p> <p> I ended up with…</p>",
+      "_words": "of the and year a advent code had help i parts puzzles python this to was with 12th 20 24 again always between bit calendars come daily elves ended explanations favourite first gap gone gotten has in into just learn least like my new one out people preparations programming puzzle quite second significant solved solving stars there trouble unfortunately up we wrote",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://hamatti.org/posts/crafting-dynamic-querysets-with-q-in-django/",
+      "title": "Crafting dynamic querysets with Q in Django",
+      "description": "In August, during my Python A to Z series , I wrote a short blog post about Django’s Q objects as I was working on building a search engine for my Pokémon TCG tools.…",
+      "date": "2026-12-14",
+      "topics": [
+        "django",
+        "queries",
+        "search"
+      ],
+      "description_html": " <p> In August, during my <a href=\"https://hamatti.org/blog/python-a-to-z/\">Python A to Z series</a>, I wrote a short blog post about <a href=\"https://hamatti.org/posts/q-is-for-q-python-a-to-z/\">Django’s Q objects</a> as I was working on building a search engine for my Pokémon TCG tools. I…</p>",
+      "_words": "i on a my q the to about and as early engine in more objects post search short still was working along august based been blog build building came code coming complex day de decided djangos during dynamic examples filters for how input into is its ive nicely of pokemon process python queryset series shallow so tcg that tools up use user very were when write wrote z",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "21": 1
+      }
+    }
+  ]
+}

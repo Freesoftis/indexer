@@ -1,0 +1,51 @@
+{
+  "url": "https://alexop.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://alexop.dev/posts/how-would-you-design-a-programming-language-for-ai-agents/",
+      "title": "10 Interesting Ideas from Rattle, Anthropic's New Programming Language",
+      "description": "TypeScript accepts a max function that always returns…",
+      "date": "2026-12-19",
+      "topics": [
+        "typescript",
+        "bugs"
+      ],
+      "description_html": "TypeScript accepts a max function that always returns it…",
+      "_words": "typescript a accepts always and argument bugs catches demos examples explain first function how i interactive its like max rattle returns that this to used",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://alexop.dev/posts/how-i-improved-related-posts-astro-embeddings/",
+      "title": "How I Made Related Posts in Astro 55× Faster with Local Embeddings",
+      "description": "I compared three local embedding models, cached the…",
+      "date": "2026-12-19",
+      "topics": [
+        "astrojs",
+        "performance"
+      ],
+      "description_html": "I compared three local embedding models, cached the e…",
+      "_words": "the 55 and api astro build cached compared embedding embeddings faster i into it keys local models moved my now posts related runs script three without",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://alexop.dev/posts/effect-ui-for-vue-developers-first-component/",
+      "title": "Effect UI for Vue Developers: Your First Component",
+      "description": "Build your first Effect UI component as a Vue…",
+      "date": "2026-11-28",
+      "topics": [],
+      "description_html": "Build your first Effect UI component as a Vue developer…",
+      "_words": "a with architecture as build component counter developer effect elm first in it learn message model story test the then ui update view vitest vue your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://sebastianraschka.com/rss_feed.xml",
+  "posts": [
+    {
+      "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "description": "How much time does each extra pass through the…",
+      "date": "2026-12-19",
+      "topics": [
+        "llm-tokens",
+        "llms"
+      ],
+      "description_html": "How much time does each extra pass through the s…",
+      "_words": "how much 12 add and by can disk does each extra gram keeping layers n on pass per qwen4s ram same save table the through time token we",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Mistral 5 Architecture Notes",
+      "description": "What a week (again)! Just 3 days after DeepSeek-V4.1-Flash-1214 came out, Mistral released two models in their new Mistral 5 series, Mistral 5 Flash (422B-A24B) and…",
+      "date": "2026-12-18",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p>What a week (again)! Just 3 days after <a href=\"https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html\">DeepSeek-V4.1-Flash-1214</a> came out, Mistral <a href=\"https://mistral.ai/news/mistral-5/\">released two models</a> in their new Mistral 5 series, <a href=\"https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview\">Mistral 5 Flash (422B-A24B)</a> and a…</p>",
+      "_words": "mistral the 5 a flash 1 422b and both i in models token 1214 24b 3 95b a24b a7b about active added after again architecture are at by came days deepseek does drawings each encoder figure first for gallery head just larger lets llm look multi my nano new of omitted one out parameters prediction preview released series smaller t take their to two v4 vision way week what why",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+      "title": "Kimi Wins on Intelligence, DeepSeek on Efficiency",
+      "description": "The independent numbers are in. Kimi K3.1 Pro still leads the open-weight models on the Artificial Analysis (AA) Intelligence Index, and DeepSeek V4.1 Flash 1214 is…",
+      "date": "2026-12-16",
+      "topics": [
+        "open-source-ai",
+        "ai",
+        "benchmarks"
+      ],
+      "description_html": "<p>The independent numbers are in. Kimi K3.1 Pro still leads the open-weight models on the Artificial Analysis (AA) Intelligence Index, and DeepSeek V4.1 Flash 1214 is q…</p>",
+      "_words": "the 1 index 106 days i in intelligence models open was weight 1214 16 5 a aa aas analysis and are arrive artificial as at availabl behind benchmarks best between bit change cheaper claude compare december deepseek did fable first flash frontier how independent is k3 kimi leads model numbers of on over per pro progress proprietary publicly quite since still task time to used v1 v4 versions",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

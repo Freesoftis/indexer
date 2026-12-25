@@ -1,0 +1,53 @@
+{
+  "url": "https://feeds.kottke.org/main",
+  "posts": [
+    {
+      "link": "https://kottke.org/26/12/this-is-a-hell-of-a-magazine-cover",
+      "title": "This Is a Hell of a Magazine Cover",
+      "description": "Chef’s kiss, no notes, 10/10, whatever you want to say.…",
+      "date": "2026-12-19",
+      "topics": [
+        "cover-art",
+        "cooking",
+        "illustration"
+      ],
+      "description_html": " <p></p> <p>Chef’s kiss, no notes, 10/10, whatever you want to say. <a href=\"https://www.instagram.com/p/DhFkqizA6xQ\">Grea…</a></p>",
+      "_words": "10 caino design artist by chefs donald epstein great italian jeffrey kiss magazines no notes remix say tags to trump visual want whatever work you",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://kottke.org/26/12/0050196-his-the-best-of-2026-post",
+      "title": "I like how David Bauer did his The Best of 2026 post,...",
+      "description": "I like how David Bauer did his The Best of 2026 post ,…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " <p>I like how David Bauer did <a href=\"https://newsletter.weeklyfilet.com/the-best-of-2026\">his The Best of 2026 post</a>, with…</p>",
+      "_words": "of the year like 2026 and bauer best categories david did fascism great his how i joy links mental models nudge post resisting too with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://kottke.org/26/12/0050199-this-profile-of-the-four-",
+      "title": "I loved reading this profile of the four actors who...",
+      "description": "I loved reading this profile of the four actors who played the middle schoolers in…",
+      "date": "2026-12-18",
+      "topics": [
+        "casting"
+      ],
+      "description_html": " <p>I <em>loved</em> reading <a href=\"https://variety.com/2026/tv/features/the-wire-reunion-corner-boys-interview-1236974060\">this profile of the four actors who played the middle schoolers in seaso…</a></p>",
+      "_words": "the four in of actors america and because can characters delicate endure gave grievous happen i infuriating lives loved made middle other performances played profile reading schoolers season their they this to us what who wire young",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

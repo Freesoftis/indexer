@@ -1,0 +1,58 @@
+{
+  "url": "https://rmoff.net/index.xml",
+  "posts": [
+    {
+      "link": "https://rmoff.net/2026/11/26/interesting-links-november-2026/",
+      "title": "Interesting links - November 2026",
+      "description": "Welcome to the November edition of Interesting Links in the Data & AI World ! That title’s a bit of a mouthful - perhaps the handy acronym ILitDAW would be better :)…",
+      "date": "2026-11-26",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": " <p>Welcome to the November edition of <em>Interesting Links in the Data &amp; AI World</em>! That title’s a bit of a mouthful - perhaps the handy acronym <code>ILitDAW</code> would be better :)</p> <p>L…</p>",
+      "_words": "the of a as to and good month my on this 19 acronym ai be better bit clarify clients close code community data edition enough for from g handy have heart i ilitdaw impact importance in including interesting it kafka latter links llms lots mouthful new november one over perhaps post postgres presentations skill stuff subjects suitably that thoughts titles try welcome well world would writing wrote you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rmoff.net/2026/11/14/itches-i-have-scratched-november-2026/",
+      "title": "Itches I Have Scratched (November 2026)",
+      "description": "My background is databases, SQL, ETL, all that kind of thing. Not coding. Well, maybe a hack (and a dirty one) at best - BBC Basic in the old days, VBA in Excel a…",
+      "date": "2026-11-14",
+      "topics": [
+        "programming"
+      ],
+      "description_html": " <p>My background is databases, SQL, ETL, all that kind of thing. Not coding. Well, maybe a hack (and a dirty one) at best - BBC Basic in the old days, VBA in Excel a lon…</p>",
+      "_words": "to a and my all at hack in is of the time about actually ago anyone as background basic bbc best bu by coding content continuing databases days decades dirty enough etl even excel finding for fun get go i id job just kind learn long maybe more next none not occasionally old one ones previous quite recently seriously software something spent sql that their thing thinking this trivial trouble trying vba was well whom with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://rmoff.net/2026/11/13/is-it-ok-to-write-blog-posts-with-ai-yet/",
+      "title": "Is it OK to write blog posts with AI yet?",
+      "description": "Is it ever OK to write blog posts with AI? NO! was my strident cry until just a week or two ago (it was, actually, a much less polite version of that). Now, I’m…",
+      "date": "2026-11-13",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<blockquote> <p><em>Is it ever OK to write blog posts with AI?</em></p> </blockquote> <p><strong>NO!</strong> was my strident cry until just a week or two ago (it was, actually, a much less polite version of that). Now, I’m wonde…</p>",
+      "_words": "a i the with ai im it me that this to was actually ago and articles author blog by consider cry cynthia dont dunlop ever explain feeling feels finding for from generated give have ick if is just less let llm lose much my need no not now of ok one only or particularly polite posts presented refine respect see strident survey text them trust two until version view vitriolic way week when who wondering write written you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

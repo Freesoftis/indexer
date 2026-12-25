@@ -1,0 +1,60 @@
+{
+  "url": "https://www.cozynet.org/feed/",
+  "posts": [
+    {
+      "link": "https://www.cozynet.blog/blogs/20261217_blog.html",
+      "title": "Poking around with chatbots again with a Python & Qt5 re-write of Touche",
+      "description": "Is it as good as sliced bread? A few years ago, I was trying out the various freely available chatbots to see what interesting blogs and websites I could get them to…",
+      "date": "2026-12-17",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <a href=\"https://www.cozynet.blog/blogs/images/20261217_01_sliced_bread.jpg\"></a> <p><i>Is it as good as sliced bread?</i></p> <p>A few years ago, I was trying out the various freely available chatbots to see what interesting blogs and websites I could get them to…</p>",
+      "_words": "to i was and the a as for it my out say sites them what ago anachronistic at available avoid blogs bread chatbots could disappointed dredge except experiment few find flop freely get good had have instructing intentionally interesting is j least like looking made mostly needless no not own performance reason review see self seo sliced slop trying up use various websites work writing years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.cozynet.blog/blogs/20261214_blog.html",
+      "title": "Journal (2026-12-14) - 'Tis the season for Chili",
+      "description": "I bought an Instant Pot Duo a few weeks ago and so far have made Spanish rice and Chili with it. On both occasions, everything came out excellent. I got the Instant…",
+      "date": "2026-12-14",
+      "topics": [
+        "mexican-food",
+        "beans",
+        "recipes"
+      ],
+      "description_html": " <a href=\"https://www.cozynet.blog/blogs/images/20261214_chili_poster.png\"></a> <p>I bought an Instant Pot Duo a few weeks ago and so far have made Spanish rice and Chili with it. On both occasions, everything came out excellent.</p> <p>I got the Instant P…</p>",
+      "_words": "and beans i to with a in instant meals on out pot so the able ago also an back be both bought bread buy buying came can canned chili cook crank cut duo everything excellent far few for getting good got have here im it kitchen less made mixer much my occasions of other package paired pretty primarily quickly rice s should significantly since some spanish spending this time too trying weeks while whole without you",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.cozynet.blog/blogs/20261210_blog.html",
+      "title": "Journal (2026-12-10) - LDAP continued",
+      "description": "Picking up from the General Update blog post a couple days back, I've been diligently working to resolve a number of issues that have been cropping up. What we have…",
+      "date": "2026-12-10",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": " <a href=\"https://www.cozynet.blog/blogs/images/20261210_titanic.png\"></a> <p>Picking up from the General Update blog post a couple days back, I've been diligently working to resolve a number of issues that have been cropping up. What we have h…</p>",
+      "_words": "a the have of server that as been blog from here in is up we working and back backup bit biting canonicals cant combination couple cropping days diligently dust esm general great i issues ive kdc ldap let live misapplied more not number oh on ourselves patch patches pg picking post rated reggie resolve say secondary service this to update watts well what wise words",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

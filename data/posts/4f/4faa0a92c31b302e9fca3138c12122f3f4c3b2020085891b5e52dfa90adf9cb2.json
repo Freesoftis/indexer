@@ -1,0 +1,61 @@
+{
+  "url": "https://keenen.xyz/rss/",
+  "posts": [
+    {
+      "link": "https://keenen.xyz/whos-liable-for-ai/",
+      "title": "Who's Liable for AI?",
+      "description": "Almost every week now I find myself in a conversation with someone about the risks of our jobs to AI automation. A lot of people are worried. A lot are joking about…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-risks",
+        "ai-regulation"
+      ],
+      "description_html": "<p>Almost every week now I find myself in a conversation with someone about the risks of our jobs to AI automation. A lot of people are worried. A lot are joking about i…</p>",
+      "_words": "a i ai and are but it of work about all be companies in keep lot the to will with worried ahead almost an as asking automation believe blame cant charging company conversation every find fintech for going happen im inevitability is jobs joking knowledge liable likely most myself not now our part people risks saying see someone tech that them this very week who",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "9": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://keenen.xyz/are-we-being-gaslit-by-ai/",
+      "title": "Am I Being Gaslit by AI?",
+      "description": "I feel like I'm being gaslit by AI. Not by any particular model, but by the conversations surrounding AI in general. AI has become one of the top topics of…",
+      "date": "2026-09-10",
+      "topics": [
+        "using-ai",
+        "ai-risks"
+      ],
+      "description_html": "<p>I feel like I'm being gaslit by AI.</p><p>Not by any particular model, but by the conversations surrounding AI in general.</p><p>AI has become one of the top topics of discussion i…</p>",
+      "_words": "the about ai by it of were all and has how in like talking to with aid any areas at be become been being but can change content conversations discussion do feel feels friends gaslit general going i im into inundated its job kool lets life model more not now one online our particular pipes poured productive surrounding take things top topics us use water we work world your youre",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://keenen.xyz/slump/",
+      "title": "Slump",
+      "description": "About a month ago, I went through what I can only describe as a slump. I wasn't depressed. Not sad about any specific event. But I struggled to find motivation for…",
+      "date": "2026-07-14",
+      "topics": [
+        "mental-health",
+        "depression"
+      ],
+      "description_html": "<p>About a month ago, I went through what I can only describe as a slump. I wasn't depressed. Not sad about any specific event. But I struggled to find motivation for an…</p>",
+      "_words": "i to as a about and anything do energy felt find ive just my of the was ago am any but can couldnt depressed describe event familiar fear fight fin for in inboxreads into is it job keeping life like maintenance maybe mode month most motivation much not now only productive routines sad settling slump specific struggled taking that this through tried typical up wanted wasnt went what",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "17": 1
+      }
+    }
+  ]
+}

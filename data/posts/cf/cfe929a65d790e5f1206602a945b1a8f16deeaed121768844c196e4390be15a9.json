@@ -1,0 +1,56 @@
+{
+  "url": "https://www.korte.co/feed/",
+  "posts": [
+    {
+      "link": "https://www.korte.co/2026/12/17/ai-and-cybersecurity-change-board-briefings/",
+      "title": "AI and Cybersecurity Change Board Briefings",
+      "description": "In A Nutshell Boards don’t need to become technical experts, but AI changes what can go wrong and who is responsible. Directors need briefings they can question…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": " <h4>In A Nutshell</h4> <ul> <li>Boards don’t need to become technical experts, but AI changes what can go wrong and who is responsible. Directors need briefings they can question preci…</li></ul>",
+      "_words": "can a and boards briefings need the they to act action actors ai already approves approving apps are as assets become behaves budgets but changes decides directo directors dont drafts employee experts from go governance have in instead instincts is like new nutshell of person precisely question responsible secure sends servers shift should so software such systems technical that use vendors we what which who without wrong",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.korte.co/2026/12/10/cybersecurity-season-the-season-of-giving-and-taking/",
+      "title": "Cybersecurity Season: The Season of Giving And Taking",
+      "description": "In A Nutshell November 2026 set a record for retail ransomware, with 92 attacks, beating the previous high of 88 in February 2025. All industries together logged a…",
+      "date": "2026-12-10",
+      "topics": [
+        "security"
+      ],
+      "description_html": " <h4>In A Nutshell</h4> <ul> <li>November 2026 set a record for retail ransomware, with 92 attacks, beating the previous high of 88 in February 2025. All industries together logged a re…</li></ul>",
+      "_words": "a and are in of small attacks for holiday it november record 1 122 2025 2026 28 44 88 92 ai all attackers beating break business businesses by data disruption encrypt especially exposed february fraud generated had high holidays industries issues logged lulls mid nutshell often or owners previous ransomware reported retail retailers set teams the to together understaffed wait weakest weekends when with",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.korte.co/2026/12/03/ai-gods-the-failed-leadership-in-big-tech/",
+      "title": "AI Gods: The Failed Leadership In Big Tech",
+      "description": "In A Nutshell Big tech’s AI leaders, including Jensen Huang, Sam Altman, Elon Musk, and Satya Nadella, are treated like gods. The stock market decides who gets that…",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-business",
+        "ai-hype"
+      ],
+      "description_html": " <h4>In A Nutshell</h4> <ul> <li>Big tech’s AI leaders, including Jensen Huang, Sam Altman, Elon Musk, and Satya Nadella, are treated like gods. The stock market decides who gets that s…</li></ul>",
+      "_words": "and the a ai big leaders stock accountable altman are article author blames boards boom charismatic compares decides elon engineering enron failures focus for gains gets gods have holds huang in including jensen lawsuits leaving let like little madoff market musk nadella number nutshell of on oversight people promis record sam satya shareholder short slip status techs term that their them this to treated who workforce young",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

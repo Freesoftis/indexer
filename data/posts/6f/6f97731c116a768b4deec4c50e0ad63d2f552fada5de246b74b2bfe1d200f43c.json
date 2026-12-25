@@ -1,0 +1,50 @@
+{
+  "url": "https://brittanyellich.com/index.xml",
+  "posts": [
+    {
+      "link": "https://brittany-ellich.offprint.app/a/3n4vg6pm7gl23-agent-apps-interoperable-apps-your-personal-agent-can-use",
+      "title": "Agent Apps: interoperable apps your personal agent can use",
+      "description": "The best app I’ve used lately is one I don't have to open to update if I don't want to. My agent uses it for me. I can tell my agent what I want, and it handles the rest. The data ends up in my account, where any app that uses that type…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "apps"
+      ],
+      "description_html": "The best app I’ve used lately is one I don't have to open to update if I don't want to. My agent uses it for me. I can tell my agent what I want, and it handles the rest. The data ends up in my account, where any app that uses that type…",
+      "_words": "i my the to agent app dont it that uses want account and any best can data ends for handles have if in is ive lately me one open rest tell type up update used what where",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://tropopause.pckt.blog/stop-trying-to-make-lock-in-happen-9ndxs7z",
+      "title": "Stop trying to make lock-in happen",
+      "description": "Why you…",
+      "date": "2026-11-25",
+      "topics": [
+        "atproto"
+      ],
+      "description_html": "Why you sh…",
+      "_words": "atproto build on should why you",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tropopause.pckt.blog/get-in-friends-the-atmosphere-is-happening-q8sf9a9",
+      "title": "Get in, friends, the Atmosphere is happening",
+      "description": "Paul Frazee coined Atmosyear back in early 2026 at Atmosphereconf. Looking back, though, I'd say 2026 was really the year of Atmosphere building blocks. Between permissioned data, groups, and many apps gaining momentum, there has been a…",
+      "date": "2026-11-24",
+      "topics": [],
+      "description_html": "Paul Frazee coined Atmosyear back in early 2026 at Atmosphereconf. Looking back, though, I'd say 2026 was really the year of Atmosphere building blocks. Between permissioned data, groups, and many apps gaining momentum, there has been a…",
+      "_words": "2026 back a and apps at atmosphere atmosphereconf atmosyear been between blocks building coined data early frazee gaining groups has id in looking many momentum of paul permissioned really say the there though was year",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

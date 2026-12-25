@@ -1,0 +1,56 @@
+{
+  "url": "https://nz6a.mihobu.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://nz6a.mihobu.net/micro-20261119112557",
+      "title": "Interactive Amateur Radio Map",
+      "description": "What started as a vibe-coding experiment turned out to be kind of a fun and useful tool. There are still some issues, but as a first…",
+      "date": "2026-11-19",
+      "topics": [
+        "radio",
+        "vibe-coding"
+      ],
+      "description_html": "<p>What started as a vibe-coding experiment turned out to be kind of a fun and useful tool. There are still some issues, but as a first m…</p>",
+      "_words": "are a and some there to as be bugs but callsign coding come correctly design displaying experiment first fun grid hamatlas happy https i im including issues it kind known labels make mihobu milestone more net not of out prefixes pretty release several so square started still that tool turned tweaks updates useful vibe want what with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://nz6a.mihobu.net/shacknotes-week-46-2026",
+      "title": "Shacknote No. 26-46",
+      "description": "I haven’t written one of these in a while, so some of the updates are several weeks old. But here goes. Refurbished Microphone Last year I picked up an Astatic D-104…",
+      "date": "2026-11-16",
+      "topics": [
+        "microphones"
+      ],
+      "description_html": "<p>I haven’t written one of these in a while, so some of the updates are several weeks old. But here goes.</p> <a href=\"https://cdn.mihobu.net/img/nz6a/shacknotes-week-46-2026/aa1746cbe8aea88c.jpeg\"></a> <h2>Refurbished Microphone</h2> <ul> <li>Last year I picked up an <strong><a href=\"https://nz6a.mihobu.net/ai5mx-20251213181327\">Astatic D-104…</a></strong></li></ul>",
+      "_words": "a it i of at but microphone my the with 104 after agreed an and are astatic bajillion buddy christopher co d discussing electronics element ever expertise goes hamvention hardware has have havent he heil here ill in installed intention last later look making mic more not old one out picked primary refurbished several so some take than that these through times to turns up updates weeks well while who worked written wx3a year",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://nz6a.mihobu.net/micro-20261105134818",
+      "title": "40 Meter Beam",
+      "description": "Just listened to a surprised POTA operator in New…",
+      "date": "2026-11-05",
+      "topics": [
+        "radio"
+      ],
+      "description_html": "<p>Just listened to a surprised POTA operator in New Hampshir…</p>",
+      "_words": "a in 40 5 asked be beam element hampshire hes italy just listened meters monoband must new nice on op operator pota running said station surprised the to when work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://karlkoch.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://karlkoch.me/writing/10-years-and-counting",
+      "title": "10 years and counting",
+      "description": "I went back to Code as Design recently, an article I published in December 2020 about learning to build more of the things I wanted to design. I thought it might be…",
+      "date": "2026-12-18",
+      "topics": [
+        "design"
+      ],
+      "description_html": "<p>I went back to <a href=\"https://karlkoch.me/writing/code-as-design/\">Code as Design</a> recently, an article I published in December 2020 about learning to build more of the things I wanted to design. I thought it might be a…</p>",
+      "_words": "i to the as design about and back in it my now of work 2016 2020 a an article be been build code december describing develop do doing early ended experience explaining followed for found frontend getting how id learning like links longer might more older place pr published recently remembered september start talking than then things this thought through up useful wanted was went writing yes",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://karlkoch.me/writing/weekly-links-16th-december-2026",
+      "title": "Weekly Links — 16th December 2026",
+      "description": "🕰️ Ten Minute Focus 33 CSS and UI features Chrome shipped in 2026 — Chrome shipped over 30 CSS features in 2026 including scroll-triggered animations,…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>🕰️ <strong>Ten Minute Focus</strong></p> <ul> <li><a href=\"https://frontendfoc.us/issues/770\">33 CSS and UI features Chrome shipped in 2026</a> — Chrome shipped over 30 CSS features in 2026 including scroll-triggered animations, transform-aware…</li></ul>",
+      "_words": "2026 ai and chrome css features in shipped you 30 33 a acknowledge anchor animations assumptions at aware branding by cannot challenge defend designs fictional focus for function hear idea including invented layout least making minute nature need or over personas positioning random refill scroll sucks synthetic tell ten than that their them themselves to traditional transform triggered ui users variation what wont worse your zenpack",
+      "_counts": {
+        "0": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://karlkoch.me/writing/designer-plus-ai",
+      "title": "Designer plus AI, a design engineer it maketh not",
+      "description": "Benji Taylor wrote on X that the distinction between a designer and a design engineer makes less sense if every designer should now be doing a considerable amount of…",
+      "date": "2026-12-11",
+      "topics": [
+        "designers",
+        "ai-coding"
+      ],
+      "description_html": "<p>Benji Taylor <a href=\"https://x.com/benjitaylor/status/2127145411274310103\">wrote on X</a> that the distinction between a designer and a design engineer makes less sense if every designer should now be doing a considerable amount of…</p>",
+      "_words": "and a designer i distinction the think to 900 across amount away be because benji between capital code considerable converge decide design designers disciplines doing engineer eventually every foundation frontend fund half happens has if in it less makes matters more most next now of on once production replied roles said sense should someone still surveyed taylor than that theres theyd those were what will work wrote x years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

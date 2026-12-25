@@ -1,0 +1,54 @@
+{
+  "url": "https://borretti.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+      "title": "Superintelligence Is Not a Useful Concept",
+      "description": "I argue that the concept of “superintelligence” doesn’t help us think usefully and rigorously about the future. For three reasons: it’s too broad, it’s too strong,…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai"
+      ],
+      "_words": "the end it its of too a about and at broad doesnt future help means superintelligence that think us 2027 advanced ai always anthropic argue build clear concept dyson far first for has i in is might near not openai optimizing or reasons rigorously self something spe spent sphere strong thousands three to transition usefully which with years",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://borretti.me/article/thought-terminating-copes",
+      "title": "Thought-Terminating Copes",
+      "description": "Towards the end of the war the Germans had all this propaganda about the miracles that would soon turn it all around: the wunderwaffen , the Alpine redoubt . I…",
+      "date": "2026-12-09",
+      "topics": [],
+      "_words": "the of thing this a all and in it just propaganda that to was about ai alpine alps apart around at bay believed common consciously defeat did discourse end expect falls few for fortress germans had half i is keep might miracles no recognize redoubt retreat soldier soon such talisman there think those thoughts towards turn type very war well when who whole would wunderwaffen",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://borretti.me/article/born-against",
+      "title": "Born Against",
+      "description": "In Greek, anti- means both “opposed to” and “comparable with”. Thus Antigone means both “born against” (which is very evocative: against the world, against the odds)…",
+      "date": "2026-12-07",
+      "topics": [
+        "etymology",
+        "monarchy"
+      ],
+      "_words": "the in against and is to an both means oedipus of thebes which a ancestors anti antigone are army as attempt born brother comparable conspiracy creon dead evocative fates greek has his i intended king law led meaning odds ones opposed play polynices rules seize seized son sophocles theban think thron throne thus tyrant very with world worthy",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

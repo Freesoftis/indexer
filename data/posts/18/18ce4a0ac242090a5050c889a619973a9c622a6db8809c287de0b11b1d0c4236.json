@@ -1,0 +1,60 @@
+{
+  "url": "https://mattbrictson.com/blog.atom",
+  "posts": [
+    {
+      "link": "https://mattbrictson.com/blog/postgres-17-homebrew",
+      "title": "Upgrading to PostgreSQL 17 with Homebrew",
+      "description": "Postgres 17 has arrived! For those using Homebrew on macOS, this article offers a quick walkthrough of how to upgrade from 16 to 17, migrating over all existing…",
+      "date": "2026-12-18",
+      "topics": [
+        "postgresql",
+        "homebrew"
+      ],
+      "description_html": "<p>Postgres 17 has arrived! For those using Homebrew on macOS, this article offers a quick walkthrough of how to upgrade from 16 to 17, migrating over all existing data.</p><h2>…</h2>",
+      "_words": "17 version data for install migrating to 16 a homebrew postgres postgresql the this all allows arrived article as at brew distributes dont existing explicitly first from has have how installed is it key macos more need new numbered of offers old on one over packages quick than those time uninstall upgrade using walkthrough which yet you youll",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://mattbrictson.com/blog/better-bin-dev-script",
+      "title": "Building a better bin/dev script",
+      "description": "Rails 7.2 uses the foreman gem for process management, which has serious limitations when it comes to interactive debugging. The run-pty Node package is an excellent…",
+      "date": "2026-12-18",
+      "topics": [
+        "ruby-on-rails",
+        "ruby"
+      ],
+      "description_html": "<p>Rails 7.2 uses the foreman gem for process management, which has serious limitations when it comes to interactive debugging. The <code>run-pty</code> Node package is an excellent…</p>",
+      "_words": "rails for processes dev multiple run the to vite watch 2 7 alternative an apps as bin build by comes compilation debugging development excellent foreman frontend gem has hot in include interactive is it jsbundling just limitations local management modern need needs node npx often package prescribed process pty reloading rubys serious such tailwind tailwindcss these time uses watchers when which yarn",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mattbrictson.com/blog/turbo-modal",
+      "title": "Build a modal form with Rails, Turbo, and the dialog element",
+      "description": "I’ll explain the differences and benefits of Turbo Streams vs Turbo Frames in this HTML-first, test-driven tutorial. Only one line of JavaScript needed! Let’s…",
+      "date": "2026-12-18",
+      "topics": [
+        "modal-dialogs",
+        "testing"
+      ],
+      "description_html": "<p>I’ll explain the differences and benefits of Turbo Streams vs Turbo Frames in this HTML-first, test-driven tutorial. Only one line of JavaScript needed!</p><h2>Let’s test-dri…</h2>",
+      "_words": "test a the to and lets of system turbo user application applicationsystemtestcase behavior benefits case class create describe differences do document drive driven experience explain find first for frames front html i ill implementation in is javascript line list needed one only quick require see simple streams that think this through tutorial up useful userstest valid via vs want way we write writing",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

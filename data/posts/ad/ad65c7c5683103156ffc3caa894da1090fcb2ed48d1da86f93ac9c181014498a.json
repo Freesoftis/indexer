@@ -1,0 +1,61 @@
+{
+  "url": "https://thorsten-hans.com/index.xml",
+  "posts": [
+    {
+      "link": "https://thorsten-hans.com/my-human-crafted-ai-assisted-writing-workflow/",
+      "title": "My Human-Crafted, AI-Assisted Writing Workflow",
+      "description": "You may have noticed that the number of posts I publish here has increased significantly. In this post, I want to share how I’ve reshaped my writing workflow over…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-writing",
+        "writing"
+      ],
+      "description_html": "<p>You may have noticed that the number of posts I publish here has increased significantly. In this post, I want to share how I’ve reshaped my writing workflow over the…</p>",
+      "_words": "i the of a and articles few its love makes my post that what writing an at before blank crafted empty first for genuinely has have here hit how human ideas in increased is ive key letting mapping may me mine minutes months noticed number or out outcome over paper past posts proud publish reshaped shape share sheet significantly someth staring structure take this to want window workflow you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://thorsten-hans.com/agent-observability-with-opentelemetry-in-rust/",
+      "title": "6 Steps to Agent Observability With OpenTelemetry in Rust",
+      "description": "I recently had to debug a sample AI agent I wrote, and it was painful. Bugs in systems that use LLMs are much harder to reproduce than bugs in predictable systems:…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "observability"
+      ],
+      "description_html": "<p>I recently had to debug a sample AI agent I wrote, and it was painful. Bugs in systems that use LLMs are much harder to reproduce than bugs in predictable systems: yo…</p>",
+      "_words": "to the agent agents ai because bugs for i in it on same systems than that you a again and applications are autonomous building cant count d debug decides default do even going had harder input its just kinds llms made matters me model more much observability obvious of once other own painful predictable recently reproduce sample send should thing through use visibility was we what when wrote",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://thorsten-hans.com/go-bans-ai-co-authors/",
+      "title": "Go Bans AI Co-Authors. Should Your Open Source Project?",
+      "description": "On December 14, the Go team published Go Contributions in the LLM Era . I agree with it, strongly. As a maintainer, I know where the…",
+      "date": "2026-12-17",
+      "topics": [
+        "golang",
+        "open-source"
+      ],
+      "description_html": "<p>On December 14, the Go team published <a href=\"https://go.dev/blog/llm-era\">Go Contributions in the LLM Era</a> . I agree with it, strongly. As a maintainer, I know where the c…</p>",
+      "_words": "the go contributions of has i team to 14 30 a agree ai and announced as careless casual changes compared cost december doubled era generated halved have in it know landing lands last llm maintainer months more number on over past published rate reports strongly than that their three tripled what where with year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

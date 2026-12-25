@@ -1,0 +1,55 @@
+{
+  "url": "https://mrmave.work/feed.xml",
+  "posts": [
+    {
+      "link": "https://mrmave.work/blog/my-blog",
+      "title": "Why I Build the Way I Build",
+      "description": "I write anywhere. Like right now, sitting outside at night with a campfire going. I wish I could share a picture of it… but my whole thing about not posting anything…",
+      "date": "2026-05-26",
+      "topics": [],
+      "description_html": "<p>I write anywhere. Like right now, sitting outside at night with a campfire going. I wish I could share a picture of it… but my whole thing about not posting anything…</p>",
+      "_words": "a i my about anything at could identity it just not of that 20 actually ago allow anywhere around as because blog bunch but campfire criminal darkweb day deleted doesnt expose forums going habit hang high in intact is keep level like make me night now old opsec or outside picture posting posts pseudonymous right running share sitting some started super thing this threat to want whole wish with wont write",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mrmave.work/blog/opencloud",
+      "title": "Goodbye Nextcloud, it's not you, it's my RAM.",
+      "description": "I just finished migrating from Nextcloud to OpenCloud. And after a few weeks of using OpenCloud, I just kept thinking… why didn’t I do this sooner? Nextcloud is…",
+      "date": "2026-05-25",
+      "topics": [
+        "nextcloud"
+      ],
+      "description_html": "<p>I just finished migrating from Nextcloud to OpenCloud. And after a few weeks of using OpenCloud, I just kept thinking… why didn’t I do this sooner?</p> <p>Nextcloud is great…</p>",
+      "_words": "is nextcloud i just a and app of opencloud why 10 absolutely after an basically behind board calendar client complete contacts development di didnt do ecosystem email everything few file finished from good great has hosted if insane isnt it its kanban kept manager migrating notes password reader rss self sooner stacked storage store that the there thinking this to using weeks with workspace years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mrmave.work/blog/termux-homelab",
+      "title": "How I Turned My Old Phone Into a Mini Homelab",
+      "description": "I have an old Android that barely gets any use. I charge it, it drains on its own, dies, then I charge it again, repeat. So since I had already rooted it before, I…",
+      "date": "2026-05-19",
+      "topics": [
+        "homelab",
+        "android",
+        "cpu-architectures"
+      ],
+      "description_html": "<p>I have an old Android that barely gets any use. I charge it, it drains on its own, dies, then I charge it again, repeat. So since I had already rooted it before, I fi…</p>",
+      "_words": "i it an and binary charge had of old single so the to 4gb 64gb 8 a aarch64 again already android any arm64 back barely before but core cpu criteria dies drains figured from gets has have homelab id interestingly into is its lol meet mini needed obviously on only own package phone r ram release repeat rooted roughly save since software speaking storage supports that then these this turn use way why with",
+      "_counts": {
+        "0": 6,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

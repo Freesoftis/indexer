@@ -1,0 +1,57 @@
+{
+  "url": "https://scientiac.space/atom.xml",
+  "posts": [
+    {
+      "link": "https://scientiac.space/blog/losing-identity/",
+      "title": "Losing Identity",
+      "description": "I have been a Linux user ever since I got my own computer. It was also how I managed to differentiate myself from others. It became my identity after a while. Now…",
+      "date": "2026-11-25",
+      "topics": [
+        "linux"
+      ],
+      "description_html": " <p>I have been a Linux user ever since I got my own computer. It was also how I managed to differentiate myself from others. It became my identity after a while. Now tha…</p>",
+      "_words": "i it a linux my that are community identity many of people there things while after also an and apa as became been but cliche computer different differentiate ever for fragment from got granted have how is isnt just majority making managed may myself now operating opinions others own since skills some sounds system take the this to together too unite user various was well whole with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://scientiac.space/blog/textrusive/",
+      "title": "Textrusive",
+      "description": "What do you feel? When your heart suddenly stops. And your breaths aren't enough. The time has now, slowed down. Tried ignoring you, I can't somehow. What would you…",
+      "date": "2026-11-19",
+      "topics": [
+        "poetry"
+      ],
+      "description_html": " <p><em>What do you feel?<br> When your heart suddenly stops.<br> And your breaths aren't enough.<br> The time has now, slowed down.<br> Tried ignoring you, I can't somehow.</em></p> <p><em>What would you s…</em></p>",
+      "_words": "the you a she when and of romance what worst your afraid arent as breaths but can cant creepy do down dreams enough eyes far feel for glass gone happen has heart hearted her hide hope i ignoring is just long might my nights now once one only poets reads respond say scars shed shes slowed somehow stops suddenly text that things this time tonight tried understands where would writes youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://scientiac.space/syndications/posse-2026-09-15/",
+      "title": "Silence",
+      "description": "Ever since I have disabled all the endless scrolling feed from my laptop. I have been visiting lobste.rs , Hacker News , bubbles.town and my RSSReader more often. I…",
+      "date": "2026-09-15",
+      "topics": [
+        "silence"
+      ],
+      "description_html": " <a href=\"https://fed.brid.gy/\"></a> <p>Ever since I have disabled all the endless scrolling feed from my laptop. <em>I have been visiting <a href=\"https://lobste.rs\">lobste.rs</a>, <a href=\"https://news.ycombinator.com\">Hacker News</a>, <a href=\"https://bubbles.town\">bubbles.town</a> and my RSSReader more often.</em> I do…</p>",
+      "_words": "i and have is my the a all can it laptop that there to afte almost be been begins bubbles but calmer close consume disabled discourse do endless ever feed feel from hacker hapenning if in installed its know like lobste look machine media more much new news none not nothing of often one reload rs rssreader scroll scrolling silence since sitting skim some still then tool town tuba visiting while will",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

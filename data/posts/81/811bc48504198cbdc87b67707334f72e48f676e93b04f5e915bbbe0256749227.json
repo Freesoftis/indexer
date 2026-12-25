@@ -1,0 +1,59 @@
+{
+  "url": "https://www.agilejava.eu/feed/",
+  "posts": [
+    {
+      "link": "https://www.agilejava.eu/2026/12/15/eclipse-java-ide-open-community-meetup-2026/",
+      "title": "Eclipse Java & IDE Open Community Meetup 2026",
+      "description": "The second event on the Jakarta EE India Tour of 2026 was the Eclipse Java & IDE Open Community Meetup (the first was JavAIFest 2026 ). This event was organised by…",
+      "date": "2026-12-15",
+      "topics": [
+        "events",
+        "java",
+        "solar-eclipses"
+      ],
+      "description_html": " <p>The second event on the Jakarta EE India Tour of 2026 was the <a href=\"https://eclipse.idloom.events/eclipse-idejava-meetup-india-2026\">Eclipse Java &amp; IDE Open Community Meetup</a> (the first was <a href=\"https://www.agilejava.eu/wp-content/uploads/2026/12/JavaAIFest2026.png\">JavAIFest 2026</a>). This event was organised by <a href=\"https://www.ancitconsulting.com\">ANC…</a></p>",
+      "_words": "the was a community eclipse event in 2026 25 ide india it meetup open there to with an ancit anniversary as attendees by celebrate cooperation discuss eager ee enthusiastic first foundation great has its jakarta java javaifest located more natural of on organised presentations restaurant second several so strong technology th than this tour were year",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.agilejava.eu/2026/12/14/javaifest-2026/",
+      "title": "JavAIFest 2026",
+      "description": "When I got the chance to speak at JavaAIFest 2026 in Bangalore, I immediately accepted. I was supposed to speak at GAINS byt the organisers of GIDS that week, but…",
+      "date": "2026-12-14",
+      "topics": [
+        "workshops",
+        "conferences"
+      ],
+      "description_html": " <p>When I got the chance to speak at <a href=\"https://javafest.org\">JavaAIFest 2026</a> in Bangalore, I immediately accepted. I was supposed to speak at GAINS byt the organisers of <a href=\"https://developersummit.com\">GIDS</a> that week, but tha…</p>",
+      "_words": "at i the panel that to was 2026 a and got in of speak about accepted bangalore beyond build but byt cancelled chance choudhary coding colleague conference consisting eclipse foundation froment gains gids held immediately it javaaifest javaifest kamer matters my organisers participated samir sridhar supposed takes technology thomas titled unfortunately vaibhav vivek week what when with workshop",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.agilejava.eu/2026/12/13/hashtag-jakarta-ee-363/",
+      "title": "Hashtag Jakarta EE #363",
+      "description": "Welcome to issue number three hundred and sixty-three of Hashtag Jakarta EE ! We are getting closer and closer to then end of 2026. What a year it has been for…",
+      "date": "2026-12-13",
+      "topics": [
+        "indonesia"
+      ],
+      "description_html": " <p>Welcome to issue number three hundred and sixty-three of <a href=\"https://www.agilejava.eu/category/hashtag-jakartaee/\"><em>Hashtag Jakarta EE</em></a>!</p> <p>We are getting closer and closer to then end of 2026. What a year it has been for <a href=\"https://jakarta.ee\">Jakarta…</a></p>",
+      "_words": "of a and ee i jakarta the are as closer in it three to trip was will 12 2026 about attended aware bangalore be been by coming concluded core days december discussions end events for from getting great has hashtag hundred issue last lot my networking not now number on post probably profile releas released returned sixty then there this thursday two updated we week welcome what with year you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

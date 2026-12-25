@@ -1,0 +1,52 @@
+{
+  "url": "https://williamlam.com/feed",
+  "posts": [
+    {
+      "link": "https://williamlam.com/2026/12/vmware-salt-security-automation-appliance-for-poc-and-lab-environments.html",
+      "title": "VMware Salt Security Automation Appliance for PoC and Lab Environments",
+      "description": "We all know AI-assisted vulnerability discovery is driving the nonstop security updates in infrastructure software, and…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "We all know AI-assisted vulnerability discovery is driving the nonstop security updates in infrastructure software, and…",
+      "_words": "a ai assisted day in security the actually all and are attackers attacks been clear discovery driving enterprise entirely every exploiting fast from group has how infrastructure is it know machine new nonstop not our paper popping recent seemingly software speed them up updates vulnerability we white wild with zero",
+      "_counts": {
+        "0": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://williamlam.com/2026/12/quick-tip-software-bill-of-materials-sbom-for-vcf-components.html",
+      "title": "Quick Tip - Software Bill of Materials (SBOM) for VCF Components",
+      "description": "Historically, we have always published Open Source License (OSL) disclosures alongside the VCF component downloads, which…",
+      "date": "2026-12-16",
+      "topics": [
+        "vmware"
+      ],
+      "description_html": "Historically, we have always published Open Source License (OSL) disclosures alongside the VCF component downloads, which c…",
+      "_words": "vcf components open software source the we 0 9 a all alongside always and be bill broadcom can component detailed directly disclosures downloads for have historically license look materials now of osl oss publish published respective sbom specific starting support their to up used versions which with within",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://williamlam.com/2026/12/vcf-9-1-2-workaround-for-vcf-automation-vcfa-with-insufficient-esxi-host-cpu-capacity-for-a-small-consumption-cluster.html",
+      "title": "VCF 9.1.2 - Workaround for VCF Automation (VCFA) with Insufficient ESXi host CPU capacity for a small consumption cluster",
+      "description": "VCF Automation (VCFA) can be deployed in either Simple (Singleton) or HA (High Availability) mode, with the smallest…",
+      "date": "2026-12-10",
+      "topics": [
+        "vmware",
+        "cpu-cores"
+      ],
+      "description_html": "VCF Automation (VCFA) can be deployed in either Simple (Singleton) or HA (High Availability) mode, with the smallest dep…",
+      "_words": "24 a cpu or physical with 12 96gb amd and assuming automation availability be can cores deployed deployment either enabled for from ha high hyper in intel logical memory mode no of overcommitment processors requiring simple singleton smallest smt standpoint the this those threading to translates using vcf vcfa vcpus",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    }
+  ]
+}

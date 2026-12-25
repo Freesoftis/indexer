@@ -1,0 +1,65 @@
+{
+  "url": "https://phpfashion.com/en/feed/rss",
+  "posts": [
+    {
+      "link": "https://blog.nette.org/en/nette-tester-2-7-github-actions",
+      "title": "Nette Tester 2.7: See a Failed Test Right in the Pull Request",
+      "description": "When tests fail in a pull request on GitHub, you used to click through to the GitHub Actions log, scroll to its end and look for what actually failed. Nette Tester…",
+      "date": "2026-12-12",
+      "topics": [
+        "testing",
+        "github-actions"
+      ],
+      "description_html": "When tests fail in a pull request on GitHub, you used to click through to the GitHub Actions log, scroll to its end and look for what actually failed. Nette Tester 2.…",
+      "_words": "the in to and github failed pull tests a actions its on request right run shows tester that when you 2 7 actually adds annotations blocks by click diff end error fail for hangs it itself line log longer look nette next no now of output recognizes runs scroll summary test them through used usual what whole",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://blog.nette.org/en/nette-http-3-4-1-reverse-proxy",
+      "title": "Nette Http 3.4.1: An IP Address the Client Cannot Write Itself",
+      "description": "Does your application run behind a reverse proxy? Then it learns the visitor's IP address from a header the proxy sends it. And as long as Nette Http did not know…",
+      "date": "2026-12-11",
+      "topics": [
+        "proxies",
+        "network-ports",
+        "ip-addresses"
+      ],
+      "description_html": "Does your application run behind a reverse proxy? Then it learns the visitor's IP address from a header the proxy sends it. And as long as Nette Http did not know whi…",
+      "_words": "the a proxy address behind and application as header in it not reverse visitors 1 3 4 addr an balancer cdn client clients could dictate did does easily fixes from headers host http ip its know learns load long most nette or own passes php protocol proxies proxys quite real remote run sees sends that then to trust use version which your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.nette.org/en/nette-caching-4-0-redis",
+      "title": "Nette Caching 4.0: Redis and a Cache That Stopped Keeping Quiet",
+      "description": "Nette Caching 4.0 brings the Redis storage you have been asking for. And with it a change you will not see at first glance, but one that will save you hours of…",
+      "date": "2026-12-10",
+      "topics": [
+        "caching",
+        "redis",
+        "data-storage"
+      ],
+      "description_html": "Nette Caching 4.0 brings the Redis storage you have been asking for. And with it a change you will not see at first glance, but one that will save you hours of search…",
+      "_words": "storage the you and it nette redis a for in now of one right that will 0 4 add an as asking at away been brings but cache caching cannot change changes dependencies first glance had handle have hours its keeping let no not ons option or own party people quiet reached redisstorage save searching see silently slip stopped such tells third to typo until used what with",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

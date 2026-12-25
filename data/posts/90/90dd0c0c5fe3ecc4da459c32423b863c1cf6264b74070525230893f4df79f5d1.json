@@ -1,0 +1,58 @@
+{
+  "url": "https://openforecast.org/feed/",
+  "posts": [
+    {
+      "link": "https://openforecast.org/2026/12/14/same-shots-different-winner-why-error-measures-matter/",
+      "title": "Same shots, different winner: why error measures matter",
+      "description": "Why have I spent so many posts discussing error measures and what they reward? Who cares that RMSE rewards the mean and sMAPE a weighted median? Can we not just use…",
+      "date": "2026-12-14",
+      "topics": [
+        "averages"
+      ],
+      "description_html": "<p>Why have I spent <a href=\"https://openforecast.org/2026/11/23/what-does-it-mean-that-mse-prefers-the-mean/\">so</a> <a href=\"https://openforecast.org/2026/11/30/what-does-mape-reward/\">many</a> <a href=\"https://openforecast.org/2026/12/07/smape-the-thermometer-that-cannot-tell-39-from-42/\">posts</a> <a href=\"https://openforecast.org/2024/04/17/avoid-using-mape/\">discussing</a> <a href=\"https://openforecast.org/category/forecasting-theory/forecast-evaluation/\">error measures</a> and what they reward? Who cares that RMSE rewards the mean and sMAPE a weighted median? Can we not just use w…</p>",
+      "_words": "the a and centre shooter we why with all analogy at b be bullets can cares close competition contestants discussing done error explain has have hits i image imagine important in is it just land let like many me mean measure measures median more no not often outer post posts reward rewards ring rmse see shoot shooting simple smape so spent targets than that they this to two use weighted well what whatever where while who",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://openforecast.org/2026/12/07/smape-the-thermometer-that-cannot-tell-39-from-42/",
+      "title": "sMAPE: the thermometer that cannot tell 39 from 42",
+      "description": "sMAPE is a weird error measure. It was proposed as a remedy for MAPE, which punishes overforecasts more than underforecasts . But it was then shown not to be…",
+      "date": "2026-12-07",
+      "topics": [],
+      "description_html": "<p>sMAPE is a weird error measure. It was proposed as a remedy for MAPE, <a href=\"https://openforecast.org/2026/11/30/what-does-mape-reward/\">which punishes overforecasts more than underforecasts</a>. But it was then shown not to be symmetric…</p>",
+      "_words": "it is smape what a and issues the was with academics are article as available based be been but by done either error explain for have here ive let mape me measure more not occasionally on over overforecasts practitioners proposed published punishes recent remedy rewards several showing shown so some still studies study symm symmetric than then this to underforecasts used weird which years yet",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://openforecast.org/2026/11/30/what-does-mape-reward/",
+      "title": "What does MAPE reward?",
+      "description": "In my previous post, I showed what it means that RMSE rewards the mean and MAE rewards the median . But what about MAPE, which is still one of the most popular error…",
+      "date": "2026-11-30",
+      "topics": [
+        "forecasting",
+        "averages"
+      ],
+      "description_html": "<p>In my previous post, <a href=\"https://openforecast.org/2026/11/23/what-does-it-mean-that-mse-prefers-the-mean/\">I showed what it means that RMSE rewards the mean and MAE rewards the median</a>. But what about MAPE, which is still one of the most popular error m…</p>",
+      "_words": "the 50 error in is it of 100 and as but forecasted if mape measures post rewards what which you 150 a about actual also an be can discussed does fair forecasting forecasts i mae mean means median mine most my never old one percentage popular practice previous reward rmse showed sold sounds still than that underforecast units value worse zero",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "7": 2,
+        "20": 1
+      }
+    }
+  ]
+}

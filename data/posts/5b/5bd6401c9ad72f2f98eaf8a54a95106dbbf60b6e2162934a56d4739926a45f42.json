@@ -1,0 +1,49 @@
+{
+  "url": "https://webtechie.be/index.xml",
+  "posts": [
+    {
+      "link": "https://webtechie.be/post/javafx-links-of-december-2026/",
+      "title": "JavaFX Links of December 2026",
+      "description": "Here are the JavaFX LinksOfTheMonth of December 2026. You can find the weekly…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Here are the JavaFX LinksOfTheMonth of December 2026. You can find the weekly li…</p>",
+      "_words": "the anything central com jfx of you 2026 are can december did find have here in included is javafx know let links linksofthemonth lists miss next on one overviews there to us via want we weekly",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://webtechie.be/post/learning-to-play-music-with-melodymatrix-never-lose-your-place-in-the-score/",
+      "title": "Learning to Play Music With MelodyMatrix: Never Lose Your Place in the Score",
+      "description": "After going public with MelodyMatrix , I…",
+      "date": "2026-12-17",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>After <a href=\"https://webtechie.be/posts/2026/2026-12-14-melodymatrix-going-public/\">going public with MelodyMatrix</a>, I wa…</p>",
+      "_words": "to after building going i in it learning melodymatrix music of on one play public reasons started the want we with zoom",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://webtechie.be/post/melodymatrix-is-ready-time-to-go-public/",
+      "title": "MelodyMatrix Is Ready: Time to Go Public",
+      "description": "I’ve been working on MelodyMatrix for a long time, and the source of the viewer components has been public for a…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p>I’ve been working on <a href=\"https://melodymatrix.rocks/\">MelodyMatrix</a> for a long time, and the source of the viewer components has been <a href=\"https://melodymatrix.rocks/sources\">public</a> for a while.…</p>",
+      "_words": "a the and been for has i it ive of that about application because but buy by changes components consider get hopefully into license long many melodymatrix now on people public quiet rather reached really some source stable state them time to used viewer want while will working world",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

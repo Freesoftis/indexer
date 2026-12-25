@@ -1,0 +1,58 @@
+{
+  "url": "https://richorama.github.io/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Data Helps Agents Know. APIs Let Them Act.",
+      "description": "Most conversations about enterprise AI start with data. Your proprietary data is the differentiator. Get it clean, governed and accessible. Ground the model in the…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "ai-business"
+      ],
+      "description_html": "<p></p> <p>Most conversations about enterprise AI start with data.</p> <p>Your proprietary data is the differentiator. Get it clean, governed and accessible. Ground the model in the ri…</p>",
+      "_words": "a an data is the to about and it need start they things accessible agency agent agents ai alo also answers approve booking business but change clean context conversations create differentiator do enterprise follow get governed ground have helping if in increasingly know model most mostly or order overloaded process proprietary real refund right schedule that true useful want we will with word work your",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "From 8086 to AI: Teaching a Model to Play Xenon 2",
+      "description": "Xenon 2: Megablast is a vertically scrolling shoot ‘em up from 1989, designed by the Bitmap Brothers and developed with the Assembly Line. You fly a small ship…",
+      "date": "2026-11-27",
+      "topics": [
+        "emulators"
+      ],
+      "description_html": "<p><a href=\"https://en.wikipedia.org/wiki/Xenon_2:_Megablast\">Xenon 2: Megablast</a> is a vertically scrolling shoot ‘em up from 1989, designed by the Bitmap Brothers and developed with the Assembly Line. You fly a small ship throug…</p>",
+      "_words": "a the is and game shoot you 1989 2 alien an assembly beautifully better bitmap brothers browser buying by called can colin collect copilot could decision designed developed dos drawn em financial fly from github gun help i in into it line megablast nativ occasionally organic original play scenery scrolling see sensible ship shopkeeper small things through to turn up upgrades version vertically visit wanted whether which with xenon yourself",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "A Magic 8 Ball That Makes Decisions",
+      "description": "Sometimes you want an AI model to write an essay. Sometimes you just want it to pick an option. I wanted to try Microsoft-Decision-1.1 , a model available in…",
+      "date": "2026-11-20",
+      "topics": [
+        "decision-models"
+      ],
+      "description_html": "<p>Sometimes you want an AI model to write an essay. Sometimes you just want it to pick an option.</p> <p></p> <p>I wanted to try <a href=\"https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision\">Microsoft-Decision-1.1</a>, a model available in Microsoft…</p>",
+      "_words": "a no to an i model 1 and ball for it just microsoft sometimes the want you 8 agent ai available back business case chose context critical decision does engineered essay f fortune foundry framework get in into magic naturally option or over pick plastic python question replacement second send shaking slightly terminal that thing tools try type use wanted web work write yes",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.soniajoseph.ai/rss/",
+  "posts": [
+    {
+      "link": "https://www.soniajoseph.ai/world-models-and-interpretability-are-two-sides-of-the-same-coin-2/",
+      "title": "World models and interpretability are two sides of the same coin",
+      "description": "There has been a lot of confusion around world models. Depending on who you ask, a world model is a generative model, a 3D reconstruction model, or a latent-space…",
+      "date": "2026-06-19",
+      "topics": [
+        "llms",
+        "definitions"
+      ],
+      "description_html": "<p>There has been a lot of confusion around world models. Depending on who you ask, a world model is a generative model, a 3D reconstruction model, or a latent-space pre…</p>",
+      "_words": "a model the world is models of to 3d alongside and are around ask back been claim coin confusion definition depending foundation fourth framing gene generative goes has i internal interpretability it latent like lot module nor not on one or original prediction propose reconstruction same separate sides simple sitting space that there this two under who would you",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 6,
+        "3": 5,
+        "4": 4,
+        "5": 3,
+        "6": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.soniajoseph.ai/interpreting-ph/",
+      "title": "Interpreting physics in video world models",
+      "description": "Authors: Sonia Joseph, Quentin Garrido, Randall Balestriero, Matthew Kowal, Thomas Fel, Shahab Bakhtiari, Blake Richards, and Mike Rabbat. Work done at Meta…",
+      "date": "2026-02-23",
+      "topics": [
+        "physics",
+        "computer-vision"
+      ],
+      "description_html": "<p><strong>Authors:</strong> Sonia Joseph, Quentin Garrido, Randall Balestriero, Matthew Kowal, Thomas Fel, Shahab Bakhtiari, Blake Richards, and Mike Rabbat.</p><p>Work done at Meta Superintel…</p>",
+      "_words": "and our physics video 07050 2602 a abs an arxiv at authors bakhtiari balestriero behind blake done emergence encoders evaluated exhibit fel findings full garrido https impossible in interpretability intuition jepa joseph kowal labs left like main matthew meta mike models of on org physical possible post preprint quentin rabbat randall reasoning representations richards shahab sonia study superintelligence task this thomas through v walks when work world zon",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.soniajoseph.ai/the-logit-lens-can-be-deceptive-if-not-used-properly/",
+      "title": "The logit lens can be deceptive if not used properly",
+      "description": "The content of this short post will be already obvious to many researchers, but it's still worth writing out explicitly, especially when I see some assumptions that…",
+      "date": "2025-03-19",
+      "topics": [
+        "perception"
+      ],
+      "description_html": "<p><em>The content of this short post will be already obvious to many researchers, but it's still worth writing out explicitly, especially when I see some assumptions that n…</em></p>",
+      "_words": "the be but can it layers lens logit representations researchers that to a alignment already are as assumptions basis content convenient decent depends earlier especially explicitly i in internal investigate is its linear making many misleading much newer obvious of often on out output portr post present probes see short show some space still than this tldr vector way what when will with worth writing",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

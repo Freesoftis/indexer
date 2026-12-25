@@ -1,0 +1,63 @@
+{
+  "url": "https://jeffmcneill.com/feed/",
+  "posts": [
+    {
+      "link": "https://jeffmcneill.com/orality-of-llms/",
+      "title": "Orality of LLMs",
+      "description": "This is a superficial, though still somewhat interesting take on orality and LLMs, though about an inch deep and a mile wide. Still somewhere to start: It is…",
+      "date": "2026-12-19",
+      "topics": [
+        "llms",
+        "ai-writing"
+      ],
+      "description_html": "<p></p> <p>This is a superficial, though still somewhat interesting take on orality and LLMs, though about an inch deep and a mile wide. Still somewhere to start:</p> <p>It is actually…</p>",
+      "_words": "a and orality is it literacy llms on still the though about actually ai an are at between blurring bookish called deep does echoes effect famously fascinating flattening have in inch instead interesting isnt language line literal media mile more mutates ong paradox pushing rigid same secondary simply somewhat somewhere start superficial take that theorist this time to toward tr us walter way what wide",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jeffmcneill.com/eggs/",
+      "title": "Egg hygiene and safety",
+      "description": "Egg safety by country The requirements for safety by country vary and how safe eggs are, particularly uncooked or undercooked, is a matter of different kinds of…",
+      "date": "2026-12-09",
+      "topics": [
+        "eggs",
+        "poisoning",
+        "chickens"
+      ],
+      "description_html": "<p></p> <h2>Egg safety by country</h2> <p>The requirements for safety by country vary and how safe eggs are, particularly uncooked or undercooked, is a matter of different kinds of hygie…</p>",
+      "_words": "and of eggs the are bacteria by country egg for is safety salmonella there uncooked a account can cases cause chicken danger death deaths different essentially from how hundreds hygiene illness in inside it kinds main many matter meat more note on or other particularly present requirements safe salm severe shells that though thousands undercooked us vary vegetables with worldwide",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://jeffmcneill.com/llms-in-publishing/",
+      "title": "LLMs in Publishing",
+      "description": "Updated 16-Dec-2026 See also: AMD Integrated Graphics (iGPU/APU) 2026 LLMs in Publishing 2026 Artificial Intelligence and Education 2026 Home assistant, personal…",
+      "date": "2026-12-01",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": "<p>Updated 16-Dec-2026</p> <p></p> <p>See also:</p> <ul> <li><a href=\"https://jeffmcneill.com/igpu/\">AMD Integrated Graphics (iGPU/APU)</a> 2026</li> <li><a href=\"https://jeffmcneill.com/llms-in-publishing/\">LLMs in Publishing</a> 2026</li> <li><a href=\"https://jeffmcneill.com/ai-education/\">Artificial Intelligence and Education</a> 2026</li> <li><a href=\"https://jeffmcneill.com/home-assistant/\">Home assistant, personal assi…</a></li></ul>",
+      "_words": "2026 from ai bots of publishing the 2010s 2016 artificial assistant chat in intelligence late llms updated 16 also amd and apu coding coming content creation dec deep education for generative graphics home igpu integrated learning local machine music personal rise see speech starts tesseract vario with workflow",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

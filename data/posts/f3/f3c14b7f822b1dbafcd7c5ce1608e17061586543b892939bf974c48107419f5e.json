@@ -1,0 +1,58 @@
+{
+  "url": "https://ciuculescu.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://ciuculescu.com/posts/2026-12-15-claude-code-983-commits-0-paying-users/",
+      "title": "983 Commits With Claude Code and 0 Paying Users",
+      "description": "In eight weeks of evenings, Claude Code and I shipped 983 commits and 307 merged pull requests to Job Radar, a Next.js and Claude app that ranks remote developer…",
+      "date": "2026-12-14",
+      "topics": [
+        "commit-stats",
+        "claude-code"
+      ],
+      "description_html": "<p>In eight weeks of evenings, Claude Code and I shipped <strong>983 commits and 307 merged pull requests</strong> to Job Radar, a Next.js and Claude app that ranks remote developer jobs…</p>",
+      "_words": "and the what a claude commits i to was with 0 13 265 307 9 983 app asked because code december developer developers di did each eight evenings expensive five for from froze id in invitations invite is it job jobs js keep lesson merged more most never next no nobody not november of on paying people person plan pull radar ranks remote requests said series shipped started starting that this users weeks went workday wrong",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://ciuculescu.com/posts/2026-12-06-graceful-degradation-tiers-nextjs/",
+      "title": "Graceful Degradation in Tiers for a Next.js App",
+      "description": "Graceful degradation means deciding, layer by layer, what the app does when the layer below it is slow, missing or out of budget, so a visitor gets a smaller app…",
+      "date": "2026-12-05",
+      "topics": [
+        "nextjs"
+      ],
+      "description_html": "<p>Graceful degradation means deciding, layer by layer, what the app does when the layer below it is slow, missing or out of budget, so a visitor gets a smaller app inst…</p>",
+      "_words": "a and it layer runs the app is job of out that tier what actions alone an as background before below budget by cache cdn dashboard data database deciding degradation degrades demo does each error fail five free gets github graceful guard here hobby i in instead means missing mode my neons on or page parts quota radar shared slow slows smaller so tiers today vercel visitor when without work",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ciuculescu.com/posts/2026-11-28-ai-crawlers-vercel-hobby-cpu/",
+      "title": "AI Crawlers Were Eating My Vercel Hobby CPU",
+      "description": "A crawler walking every job page of a server-rendered Next.js site costs real function CPU on Vercel Hobby, and Hobby gives you 4 hours a month. I stopped the one…",
+      "date": "2026-11-27",
+      "topics": [
+        "web-crawlers"
+      ],
+      "description_html": "<p>A crawler walking every job page of a server-rendered Next.js site costs real function CPU on Vercel Hobby, and Hobby gives you 4 hours a month. I stopped the one tha…</p>",
+      "_words": "a the and of function hobby i in its job on one vercel with 4 6 900 ai any before bing bots costs cpu crawler day disallow every fingerprint firewall found gives google got group here hobbys hour hours how ignored is ja4 js logs month next own page pages polite ran real refused rendered requests robots rule rules scraper see server site so still stopped that their them tls txt walking which you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

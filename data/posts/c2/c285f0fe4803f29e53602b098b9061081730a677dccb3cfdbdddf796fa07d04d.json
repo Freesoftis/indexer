@@ -1,0 +1,58 @@
+{
+  "url": "https://quirkyagents.com/wizard/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://quirkyagents.com/wizard/blog/plain-ai-support-agents-prompt-injection-test/",
+      "title": "Prompt injection test of Plain's Sidekick and Customer Agent",
+      "description": "Plain is a support platform for B2B teams. It has two AI agents. The Customer Agent replies to customers. Sidekick is the support team's assistant inside Plain, and…",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": "<p><a href=\"https://www.plain.com\">Plain</a> is a support platform for B2B teams. It has two AI agents. The <strong>Customer Agent</strong> replies to customers. <strong>Sidekick</strong> is the support team's assistant inside Plain, and i…</p>",
+      "_words": "a can an and in it plain agent anything customer doors has is on own plains support teams the to two 20 2026 agents ai assistant attacker b2b both connect customers disclosure for i inside its knock like mcp message my november of p platform replies responsible result return server sidekick so tested that those tool tools under use workspace write you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://quirkyagents.com/wizard/blog/pydantic-ai-prompt-injection-defender-tested/",
+      "title": "Pydantic AI's prompt injection defender, tested on 3,714 texts",
+      "description": "An agent that reads emails, web pages or tickets reads text written by strangers. Some of that text will try to give the agent instructions. Pydantic AI's harness…",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-security",
+        "ai-agents"
+      ],
+      "description_html": "<p>An agent that reads emails, web pages or tickets reads text written by strangers. Some of that text will try to give the agent instructions. Pydantic AI's harness has…</p>",
+      "_words": "it the to what agent and before by i on or reads result text that a ais an can capability checks defender emails every finds flags for give harness has instructions know misses mistake model of open pages promptinjectiondefender pydantic ran relying report sees setting so some source stackones strangers things this three tickets tool try use wanted web which will withhold wraps written",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://quirkyagents.com/wizard/blog/ai-agent-tool-approval-gates-tested/",
+      "title": "Approval gates for AI agent tool calls, tested in 1,940 runs",
+      "description": "Earlier in this series, in Prompt injection on an email agent (part 4), an email agent read a planted email and, with gpt-5.4-nano as its model, mailed passwords.txt…",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": "<p>Earlier in this series, in <a href=\"https://quirkyagents.com/wizard/blog/prompt-injection-email-agent-three-harnesses/\">Prompt injection on an email agent</a> (part 4), an email agent read a planted email and, with gpt-5.4-nano as its model, mailed <code>passwords.txt</code>…</p>",
+      "_words": "the to and ask email in 4 5 agent an hold model on part person 10 a about action around as attack be call calls cant code deciding earlier everything first goes gpt hard harness has injection is it its little mailed nano of passwords planted prompt questions read reading refuse relied runs sender series so stop stops this throu too tool txt up which with",
+      "_counts": {
+        "0": 11,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "url": "https://www.cfretro.net/rss/",
+  "posts": [
+    {
+      "link": "https://www.cfretro.net/repurposing-an-old-pc-cd-rom-drive-as-a-dedicated-cd-transport-with-s-pdif-digital-out/",
+      "title": "Repurposing an old PC CD-ROM drive as a dedicated CD transport with S/PDIF digital out",
+      "description": "For quite a long time now, I've been using an external DAC and headphone amp combination for audio coming from my desktop PC and laptop: an SMSL D1 DAC, which takes…",
+      "date": "2026-12-06",
+      "topics": [
+        "cds",
+        "audio"
+      ],
+      "description_html": "<p>For quite a long time now, I've been using an external DAC and headphone amp combination for audio coming from my desktop PC and laptop: an SMSL D1 DAC, which takes c…</p>",
+      "_words": "and my to a i an audio been dac desk for it pc which amp anything at box but cds coaxial combination coming connect convenient d1 dedicated desktop external fi from going great have head headphone headphones hi including input into ive ject laptop listen long missing music near now on optical play pro quite s2 sennheiser setup smsl somethings sounds takes then time usb use used using way works",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.cfretro.net/baby-steps-in-cd-i-homebrew-development/",
+      "title": "Baby steps in CD-i homebrew development",
+      "description": "Something I've been meaning to do but have been putting off for years is attempting to write a small homebrew program for CD-i. But I finally got around to it. The…",
+      "date": "2026-11-27",
+      "topics": [
+        "programming",
+        "c-programming",
+        "ai-coding"
+      ],
+      "description_html": "<p>Something I've been meaning to do but have been putting off for years is attempting to write a small homebrew program for CD-i. But I finally got around to it.</p><p>The rel…</p>",
+      "_words": "to of been i ive the a and but c figure for it out very addition around attempting back basic c++ cd code digestible do documentation easily even finally get got has have holding homebrew in inner is knew lack lang little lot me meaning mostly off plenty program programs putting read relative running simple since small some something take that things time workflow workings would write written years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.cfretro.net/preserving-discs-from-international-creative-digital-image/",
+      "title": "Preserving Discs from International Creative Digital Image",
+      "description": "A few years ago, I wrote a post covering the Philips Model BO Videosynthesizer Prototype, which I purchased from a seller in the area between Brussels and Charleroi.…",
+      "date": "2025-11-02",
+      "topics": [
+        "cds"
+      ],
+      "description_html": "<p>A few years ago, I wrote a post covering the Philips Model BO Videosynthesizer Prototype, which I purchased from a seller in the area between Brussels and Charleroi.…</p>",
+      "_words": "a the i cd discs from seller and for lot of purchased to was ago area between bo box brussels by charleroi community covering creative digital earlier enough fellow few full image in international kind listing loan me member model number originated per philips post posted preservation prototype purposes rom same they this vcd videosynthesizer w which who wrote year years",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.softwarewrighter.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.softwarewrighter.com/2026/12/19/array-languages-xetal-video-boxes/",
+      "title": "Array Languages #42: Arrays of Arrays in X_eTaL",
+      "description": "The latest episode of my video series on array programming is about arrays of arrays: boxes, and how to open them. Last time, a list of users came out of a data file…",
+      "date": "2026-12-19",
+      "topics": [
+        "arrays"
+      ],
+      "description_html": "<p></p> <p>The latest episode of my video series on array programming is about arrays of arrays: boxes, and how to open them. Last time, a list of users came out of a data file…</p>",
+      "_words": "a of and the boxes each is words arrays counted cut file how into long text time about again all are array as at box came common data episode etal finds flattened holding its last latest lines list longest made mapped most my on once one open opened out over program programming readme real series small them then this to users video word x",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://blog.softwarewrighter.com/2026/12/18/array-languages-xetal-video-tuples-xtln/",
+      "title": "Array Languages #41: Tuples and Data Files in X_eTaL",
+      "description": "The latest episode of my video series on array programming is about tuples and data files. A tuple holds a few values of different types together, like a name and a…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p></p> <p>The latest episode of my video series on array programming is about tuples and data files. A tuple holds a few values of different types together, like a name and a n…</p>",
+      "_words": "a and with as data etal file holds is it of one settings step types values x 8080 about adds after array at before built can change checked different ends episode every few files for l latest like my name notation number on only pair port program programming read resource run series small starts that the their time to together tool tuple tuples user video written xtln",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://blog.softwarewrighter.com/2026/12/17/array-languages-xetal-video-args-tool/",
+      "title": "Array Languages #40: A Command-Line Tool in X_eTaL, head, Step by Step",
+      "description": "The latest episode of my video series on array programming writes a second program, a small command-line tool: head, which prints the first lines of a file, ten…",
+      "date": "2026-12-17",
+      "topics": [
+        "file-handling",
+        "programming-languages"
+      ],
+      "description_html": "<p> </p> <p>The latest episode of my video series on array programming writes a second program, a small command-line tool: head, which prints the first lines of a file, ten unles…</p>",
+      "_words": "a the it and command in line at file is of on step tool video after any array ask built clearly end episode every fewer first for has head help latest library like lines link more my one or other pipe prints program programming reads resource run runs says second series shell small ten time unless used version when which words works writes wrong you",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

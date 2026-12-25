@@ -1,0 +1,58 @@
+{
+  "url": "https://continuousarchitecture.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://continuousarchitecture.com/2026/05/12/closing-the-loop/",
+      "title": "Closing the Loop: Why Feedback is crucial for Continuous Architecture",
+      "description": "Feedback may be discussed regularly, as an important aspect of much of our work in Agile, DevOps, digital product development, Continuous Architecture and in…",
+      "date": "2026-07-03",
+      "topics": [
+        "feedback",
+        "architecture",
+        "software-architecture"
+      ],
+      "_words": "feedback in an architecture as but continuous is it of to a about acts actually agile and architectural aspect at be check confront conversations core critic development devops digital discussed effective explored far forces how implement important its learning less loops matters may much obtain often optimising our product reality regularly simple specifically starting that us we why with work worth",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://continuousarchitecture.com/2026/03/30/dealing-with-technical-debt/",
+      "title": "Dealing with Technical Debt",
+      "description": "Photo by Maximilian Summakate on Pexels In the first part of this article, we outlined what technical debt is, how we can improve our understanding of it, its…",
+      "date": "2026-05-02",
+      "topics": [
+        "technical-debt",
+        "debt"
+      ],
+      "_words": "the it of we can how part this and debt different first is our technical to about approaches article be by catalogue conscious created deb decisions forces here improve in its make managed managing maximilian nature on once outlined pexels photo purpose read repayment reveal second should sources strategies summakate that then understand understanding what you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://continuousarchitecture.com/2025/11/04/a-decade-of-ca/",
+      "title": "Continuous Architecture: A decade of designing for change",
+      "description": "Since Continuous Architecture was first introduced some ten years ago, it has been encouraging to see so many people starting to recognise that the point is the…",
+      "date": "2026-05-02",
+      "topics": [
+        "architecture"
+      ],
+      "_words": "to architecture the and a also architects as has is many technical ten years ago be been best continual continuous decision do encouraging every evolved first good govern guides have introduced it its just leaders make not on people performed point process rather recognise remin see since so some starting than that themselves time transitioned trying was way we work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

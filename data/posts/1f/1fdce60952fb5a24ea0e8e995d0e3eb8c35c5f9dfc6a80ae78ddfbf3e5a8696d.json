@@ -1,0 +1,58 @@
+{
+  "url": "https://ramzybaroud.net/feed/",
+  "posts": [
+    {
+      "link": "https://www.arabnews.com/opinion/europes-rush-to-turn-the-page-on-israels-genocide-3016386#new_tab",
+      "title": "‘Reset Relations’: Europe’s Rush to Turn the Page on Genocide",
+      "description": "Israel must not be granted a desperately needed respite to rehabilitate its image, with Eisenkot once…",
+      "date": "2026-12-16",
+      "topics": [
+        "geopolitics",
+        "israel"
+      ],
+      "description_html": "<p>Israel must not be granted a desperately needed respite to rehabilitate its image, with Eisenkot once again…</p>",
+      "_words": "the genocide on to a again an appeared as baroud be claimed desperately during eisenkot europes first granted he image instrument international israel its legitimacy must needed not of once page post proudly ramzy rehabilitate relations reset respite role rush serving so turn very with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.arabnews.com/opinion/palestine-and-the-battle-for-justice-in-europe-3015516",
+      "title": "Palestine and the Battle for Justice in Europe: What is at Stake?",
+      "description": "The electoral defeat of Spain’s government under Prime Minister Pedro Sánchez and the prospect of the far right entering government are undeniably a setback for…",
+      "date": "2026-12-10",
+      "topics": [
+        "israel-palestine",
+        "spain"
+      ],
+      "description_html": "<p>The electoral <a href=\"https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/\">defeat</a> of Spain’s government under Prime Minister Pedro Sánchez and the prospect of the far right entering government are undeniably a setback for Pales…</p>",
+      "_words": "the of a and far government in right 29 alter are as be can combined conservative could defeat elections electoral entering for fundamentally gains gave hardly important interpreted is it jeopardize made majority minister november outcome palestine parliamentary party pedro peoples political popular prime prospect recent sanchez sentiment setback some spain spains this though to undeniably under unlikely vox which years",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.arabnews.com/opinion/what-does-israel-want-from-syria-3014550#new_tab",
+      "title": "The Searing of Consciousness: What Does Israel Really Want from Syria?",
+      "description": "Let us hope that the Syrian people will once again demonstrate their ability to…",
+      "date": "2026-12-03",
+      "topics": [
+        "israel",
+        "middle-east"
+      ],
+      "description_html": "<p>Let us hope that the Syrian people will once again demonstrate their ability to c…</p>",
+      "_words": "the their ability again appeared baroud change consciousness demonstrate does first from hope however israel let odds of on once overwhelming people post ramzy reality really searing syria syrian that to us want what will",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

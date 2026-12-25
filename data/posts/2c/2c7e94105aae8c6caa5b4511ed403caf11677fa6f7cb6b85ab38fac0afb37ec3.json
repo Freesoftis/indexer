@@ -1,0 +1,22 @@
+{
+  "url": "https://coward.mataroa.blog/rss/",
+  "posts": [
+    {
+      "link": "https://coward.mataroa.blog/blog/unbounded-data/",
+      "title": "Unbounded Data - How to Stop Hitting Yourself with Infinite Punches",
+      "description": "Intro I recently had to write a coding standards document for my (now ex) company. The document was obviously copy and pasted to a SKILL.md file (sigh) and not…",
+      "date": "2026-08-21",
+      "topics": [
+        "data"
+      ],
+      "description_html": "<h2>Intro</h2> <p>I recently had to write a coding standards document for my (now ex) company. The document was obviously copy and pasted to a SKILL.md file (sigh) and not actual…</p>",
+      "_words": "a to and data i be bounded document engineers the time actually after amount any but can coding company contains copy disastrous distributed effects ex exact file for framework had handling human ignored intro is it items ive maximum md meaning might most my not now obvious obviously of on pasted recently section seen sigh simple size skill standards that think this times useful was what when with write wrote",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

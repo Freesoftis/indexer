@@ -1,0 +1,56 @@
+{
+  "url": "https://jeffreymbinder.net/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://jeffreymbinder.net/?p=551",
+      "title": "New Book Chapter: Edgar Allan Poe, the Mechanical Turk, and Technological Purism",
+      "description": "I contributed a chapter to the new book Dis/Trusting the Digital World in Imaginative Literature , just published by Edinburgh University Press. My chapter examines…",
+      "date": "2026-06-12",
+      "topics": [
+        "tech-and-society"
+      ],
+      "description_html": " <p>I contributed a chapter to the new book <a href=\"https://edinburghuniversitypress.com/book-dis-trusting-the-digital-world-in-imaginative-literature.html\">Dis/Trusting the Digital World in Imaginative Literature</a>, just published by Edinburgh University Press. My chapter examines Ed…</p>",
+      "_words": "the a i poes to by chapter hoax that account allan along and are argue attempt autonomous babbage belief book call charles chess contemporaneous contributed digital dis discredit edgar edinburgh essays examines exemplifies famous imaginative in judgment just literature machines my new of persistent playing press published purism raven stronger technological testaments th trusting turk university value with works world",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jeffreymbinder.net/?p=480",
+      "title": "PromptArray, meet GPT-OSS!",
+      "description": "Back in October 2021, during the last large spike of COVID-19 cases, I created PromptArray , a system for messing around with the process by which language models…",
+      "date": "2025-11-23",
+      "topics": [
+        "prompt-engineering"
+      ],
+      "description_html": " <p>Back in October 2021, during the last large spike of COVID-19 cases, I created <a href=\"https://github.com/jeffbinder/promptarray/\">PromptArray</a>, a system for messing around with the process by which language models gene…</p>",
+      "_words": "a of the around language models promptarray that which 19 2021 about added agi at back before bizarre borderline by cases chatgpt covid created curiosity dimension during for generate generative human i imitations in incoherent inspired large largely last laughter messing more new october often out point process programs release riotous speculation spike spit still system text than this uncanny was were with writing year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jeffreymbinder.net/?p=392",
+      "title": "New Essay in LA Review of Books: The Artifice of AI",
+      "description": "I just published a feature essay in Los Angeles Review of Books : “ The Artifice of AI: Why Machine-Generated…",
+      "date": "2023-05-05",
+      "topics": [
+        "ai-and-books",
+        "ai-writing"
+      ],
+      "description_html": "<p>I just published a feature essay in <em>Los Angeles Review of Books</em>: “<a href=\"https://lareviewofbooks.org/article/the-artifice-of-ai-why-machine-generated-text-seems-so-fake/\">The Artifice of AI: Why Machine-Generated Tex…</a></p>",
+      "_words": "of a fake generated machine the to 1670s about ai algorithm also angeles artifice artificial as back books came essay feature from generating going how i in its just los method my online poetry published regard review see seems simulation so text this versifying we why writing",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

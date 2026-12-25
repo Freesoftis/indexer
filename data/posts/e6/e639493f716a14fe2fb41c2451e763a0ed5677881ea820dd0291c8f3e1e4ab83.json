@@ -1,0 +1,50 @@
+{
+  "url": "https://www.zdnet.com/topic/security/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
+      "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+      "description": "Select Samsung Wallet users can…",
+      "date": "2026-12-18",
+      "topics": [
+        "gifts",
+        "credit-cards"
+      ],
+      "description_html": "Select Samsung Wallet users can ge…",
+      "_words": "samsung a can card cash for free get holiday pay season select tap this to users using wallet",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "description": "Now due in spring 2027, the…",
+      "date": "2026-12-18",
+      "topics": [
+        "speakers"
+      ],
+      "description_html": "Now due in spring 2027, the smar…",
+      "_words": "2027 application at boast business due expected in is least now one smart speaker spring the to",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
+      "title": "I gave my iPhone a classic iPod makeover – try it for free",
+      "description": "A new app lets you turn your…",
+      "date": "2026-12-18",
+      "topics": [
+        "ipod"
+      ],
+      "description_html": "A new app lets you turn your…",
+      "_words": "your a app choice interface into iphone ipod lets library music new of the turn you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

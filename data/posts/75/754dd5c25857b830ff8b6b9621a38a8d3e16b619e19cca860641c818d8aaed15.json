@@ -1,0 +1,60 @@
+{
+  "url": "https://yashgarg.dev/feed.atom",
+  "posts": [
+    {
+      "link": "https://yashgarg.dev/posts/40-questions-2026/",
+      "title": "40 Questions",
+      "description": "Reflecting back at 2026. Photo by Emily Morter on Unsplash I borrowed these questions from Steph Ango’s 40 Questions because they looked interesting! It’s also nice…",
+      "date": "2026-12-14",
+      "topics": [
+        "year-in-review",
+        "new-year-resolutions"
+      ],
+      "description_html": "<p><em>Reflecting back at 2026.</em></p>Photo by <a href=\"https://unsplash.com/@emilymorter\">Emily Morter</a> on <a href=\"https://unsplash.com/\">Unsplash</a><p>I borrowed these questions from <a href=\"https://stephango.com/40-questions\">Steph Ango’s 40 Questions</a> because they looked interesting! It’s also nice tha…</p>",
+      "_words": "i years at back because did dont new questions resolutions that this you 1 2 2026 40 a also and angos before better borrowed by can changed do done edition emily follows for from gave indiewebclub interesting its keep last look looked make meetup morter my never nice on or photo post really reflecting see so somewhat special steph talk the these they unsplash what whats worse year youd your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://yashgarg.dev/travel/madeira-2026/",
+      "title": "Madeira, Portugal",
+      "description": "Wandering the rocky cliffs and clouds of Madeira. Madeira, officially the Autonomous Region of Madeira, is an autonomous region of Portugal, in the…",
+      "date": "2026-12-05",
+      "topics": [
+        "brazil"
+      ],
+      "description_html": "<p><em>Wandering the rocky cliffs and clouds of Madeira.</em></p><p>Madeira, officially the Autonomous Region of Madeira, is an autonomous region of Portugal, in the A…</p>",
+      "_words": "of the portugal and autonomous is madeira region a it 500 805 about an at atlantic azores cliffs clouds comment dev european have in km leave mainland miles ocean officially one point regions rocky southernmost southwest special territory thoughts together two union wandering with yashgarg",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://yashgarg.dev/notes/opentype-cff-widths/",
+      "title": "TIL: OpenType CFF Widths",
+      "description": "Why a patched font can look fine on macOS and break on Windows. Recently, I added a toggleable GTA display font to this site (check out the small lever at the…",
+      "date": "2026-11-22",
+      "topics": [
+        "fonts"
+      ],
+      "description_html": "<p><em>Why a patched font can look fine on macOS and break on Windows.</em></p><p>Recently, I added a toggleable GTA display font to this site (check out the small lever at the bottom).</p>…",
+      "_words": "the a and font i on was by it macos patched to windows μ added at back betwe bottom break can check checked cloning didnt directly display down everything extending fell fine first for glyph great gta have into issue its just left letter lever look looked matching monospace noticed only out pleased recently site small so space stem that then there this toggleable u why μblog",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "6": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://www.openseizuredetector.org.uk/feed/",
+  "posts": [
+    {
+      "link": "https://www.openseizuredetector.org.uk/apologies-to-beta-testers/",
+      "title": "Apologies to Beta Testers!",
+      "description": "Apologies to those of you who are beta testers for the OSD Android app ( https://play.google.com/store/apps/details?id=uk.org.openseizuredetector ). Last night I…",
+      "date": "2026-12-19",
+      "topics": [
+        "apps"
+      ],
+      "description_html": " <p>Apologies to those of you who are beta testers for the OSD Android app (<a href=\"https://play.google.com/store/apps/details?id=uk.org.openseizuredetector\">https://play.google.com/store/apps/details?id=uk.org.openseizuredetector</a>). Last night I publis…</p>",
+      "_words": "2 v5 the this 1 app as code datasource for google i it of published will you 3 a accidentally and android apologies approved apps are available be beta but by com details extra fix future garmin have https id if included intended is just last meant network night not openseizuredetector org osd play possibly removes security some soon store testers that those to uk which who with work",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.openseizuredetector.org.uk/version-5-2-0-available-for-beta-testers/",
+      "title": "Version 5.2.0 Available for Beta Testers",
+      "description": "Version 5.2.0 will be available on Play Store for Beta testers shortly (if you would like to test this version, please use this link to sign up). The changes in this…",
+      "date": "2026-12-10",
+      "topics": [
+        "beta-releases"
+      ],
+      "description_html": " <p>Version 5.2.0 will be available on Play Store for Beta testers shortly (if you would like to test this version, please use this <a href=\"https://play.google.com/store/apps/details?id=uk.org.openseizuredetector\">link</a> to sign up).</p> <p>The changes in this…</p>",
+      "_words": "the to version network this a available for if is up you 0 2 5 address and app are be been beta by changes datasource devices do enter firmware has in like link local manually need new not of on openseizuredetector pinetime play please process prompts running searching set shortly sign simplification simplified so store test testers their there update upgrade use user will would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.openseizuredetector.org.uk/testers-needed-for-pinetime-updater/",
+      "title": "Testers Needed for PineTime Updater",
+      "description": "A new version of the PineTime updater app will be available on Play Store for beta testers shortly. The main change is to make the update process from the main…",
+      "date": "2026-12-09",
+      "topics": [
+        "mobile-apps",
+        "software-releases",
+        "android"
+      ],
+      "description_html": " <p>A new version of the PineTime updater app will be available on <a href=\"https://play.google.com/store/apps/details?id=uk.org.openseizuredetector.pinetime\">Play Store</a> for beta testers shortly.</p> <p>The main change is to make the update process from the main OpenSe…</p>",
+      "_words": "the to it android have i play 17 a app comply for is main of on store that version with an available b be beta but change check couple dont emulator from google had increase issue make new openseizuredetector phone pinetime policies process properly requirements runs set shortly should simpler so target testers update updater will works years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "20": 1
+      }
+    }
+  ]
+}

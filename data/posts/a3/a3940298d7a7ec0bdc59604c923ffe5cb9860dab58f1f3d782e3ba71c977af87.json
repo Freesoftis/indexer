@@ -1,0 +1,23 @@
+{
+  "url": "https://cfc87.github.io/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://cfc87.github.io/blog/end-to-end-nvfp4-inkling-2-mini/",
+      "title": "Serving Inkling 2 Mini Below Its Training Precision",
+      "description": "TL;DR Quantizing Inkling 2 Mini’s last 1/6 of expert layers (4 of 24) from MXFP8 to NVFP4 achieves end-to-end NVFP4 and frees 1.8 GiB of GPU memory. Across the 11…",
+      "date": "2026-11-26",
+      "topics": [
+        "benchmarks",
+        "machine-learning"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong></p> <ul> <li>Quantizing Inkling 2 Mini’s last 1/6 of expert layers (4 of 24) from MXFP8 to NVFP4 achieves <strong>end-to-end NVFP4</strong> and frees <strong>1.8 GiB</strong> of GPU memory.</li> <li>Across the 11 ben…</li></ul></blockquote>",
+      "_words": "to of 1 and by end memory nvfp4 on the 0 048b 11 2 24 39 4 44 5090 6 70 8 a accuracy achieves across as automationbench benchmarks boosts cache concurrent degrades direct dr evaluate expands expert first frees from gib gpu halves inkling kv last layers livecodebench lossless minis mxfp8 near only our performance pro ptq qad quantizing recipe reclaimed recovers rtx single such tasks throughput time tl tokens training up we while with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://dhester.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://dhester.me/learn-binary",
+      "title": "Darren Hester - December 19, 2026 06:11",
+      "description": "I'm sure most of the nerds who follow my blog already know how the binary number system works. 🤓 If you don't, here's a…",
+      "date": "2026-12-19",
+      "topics": [
+        "numbers"
+      ],
+      "description_html": " <p>I'm sure most of the nerds who follow my blog already know how the binary number system works. 🤓 If you don't, here's a simple…</p>",
+      "_words": "binary a to and can how in learn numbers of the you actually already blog but by complex cool count couple dont follow guide hard have heres if im is just know minutes most my neatnik nerds not number pretty read seem simple skill sure system that theyre understand weird which who works",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://phot.dev",
+      "title": "PhotDev",
+      "description": "PhotDev is a free, browser-based photo editor that gives your digital photos the look and feel of analog film. Choose from a variety of film-inspired presets, then…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <a href=\"https://phot.dev\"></a> <p>PhotDev is a free, browser-based photo editor that gives your digital photos the look and feel of analog film. Choose from a variety of film-inspired presets, then fi…</p>",
+      "_words": "and your a of to browser editor film look photos with account all analog are around based believe best bloom choose colors create darkroom desired digital effects feel fine free from gives grain halation hard heic i images impressed in inspired is it jpeg locally never no other photdev photo played png presets processed raw required server supports that the then this tune uploaded variety very was",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://dhester.me/security-breach-fatigue",
+      "title": "Darren Hester - December 19, 2026 05:10",
+      "description": "Security breach fatigue is a real thing. It's more than a little concerning that major hacks are becoming an almost…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-security",
+        "security"
+      ],
+      "description_html": " <p>Security breach fatigue is a real thing.</p><p>It's more than a little concerning that major hacks are becoming an almost dail…</p>",
+      "_words": "ai its a is powered the to agents almost an are attacks becoming breach combat concerning cybersecurity daily fatigue for get getting going hacks i im internet little major more not occurrence of only real ridiculous scanning security solution sure suspect than that thing thousands vulnerabilities what with worse",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://thisismylast.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://thisismylast.bearblog.dev/in-betweens-are-inevitable/",
+      "title": "\"In-Betweens Are Inevitable\"",
+      "description": "I am reminded that transitions between temporaries are always with us, and I always need to embrace them. Andrea Pippins : When you are grounded, you can traverse…",
+      "date": "2026-12-19",
+      "topics": [
+        "art"
+      ],
+      "description_html": "<p>I am reminded that transitions between temporaries are always with us, and I always need to embrace them.</p> <p><a href=\"https://lithub.com/how-and-why-to-stay-grounded-when-making-art/\">Andrea Pippins</a>:</p> <blockquote> <p>When you are grounded, you can traverse the…</p></blockquote>",
+      "_words": "you are the with be can in always and between grounded i that a about acknowledging along also am andrea at being belief but determination embrace exactly flexibility grief heart holding job joy meant more need of one peace pippins pockets prospect reminded same settled still t temporaries than them thing time to transitions traverse true turmoil us when where while worried your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://thisismylast.bearblog.dev/time-sure-flies-when-you-are-older/",
+      "title": "Time Sure Flies When You Are Older",
+      "description": "We are getting close to Christmas… but not yet. One more week to go… But, the Lunar New Year decorations are out on sale at…",
+      "date": "2026-12-18",
+      "topics": [
+        "christmas",
+        "sales-deals"
+      ],
+      "description_html": "<p>We are getting close to Christmas… but not yet. One more week to go…</p> <p>But, the Lunar New Year decorations are out on sale at…</p>",
+      "_words": "at the a are but i lunar more new of on to year 2027 6 about already away christmas close cloud decorations falls feb few getting glimpse go here how image inserting instead man not old one out quite recently sale selling shop shops show still this upcoming was we week weeks were what which yells yet you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://thisismylast.bearblog.dev/saying-no-to-gen-ai-in-the-tools-we-use/",
+      "title": "Saying No to Gen AI in the Tools We Use",
+      "description": "Adobe is the process of adding an option in its Creative Cloud tools -- Photoshop, Lightroom, Illustrator, InDesign -- to turn off all generative AI features. So…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>Adobe is the process of adding an option in its Creative Cloud tools -- Photoshop, Lightroom, Illustrator, InDesign -- to turn off all generative AI features.</p> <p>So that…</p>",
+      "_words": "ai the adobe not that will as be in is so tools work a adding all an and because by clients cloud coming copyright creative customers denied feature features generative human illustrator inadvertently indesign into it its ivan labeled lightroom make mehta months new of off option or photoshop process produce protection rejected said some sprinkle such techcrunch they times to turn using york",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.runtux.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.runtux.com/posts/2026/12/06-2/",
+      "title": "Apache ITK MPM and PAM Authentication",
+      "description": "The ITK MPM module for the Apache webserver is used to give different virtual hosts different user IDs. But it can also be used to give users a private webspace…",
+      "date": "2026-12-06",
+      "topics": [
+        "authentication"
+      ],
+      "description_html": "<p>The <a href=\"http://mpm-itk.sesse.net/\">ITK MPM module</a> for the <a href=\"https://httpd.apache.org/\">Apache</a> webserver is used to give different virtual hosts different user IDs. But it can also be used to give users a private webspace (with…</p>",
+      "_words": "to the give it user a can different each i on so that used users webdav webspace account already also an apache authenticate authentication be but directly enabled figured files for from has home hosts how ids im is itk machine mobile module modules mpm my never out pam phone pluggable private server set sh space sync they this up using via virtual webserver when with write",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://blog.runtux.com/posts/2026/12/06/",
+      "title": "Unified Push with Conversations",
+      "description": "When you are running applications on your mobile phone that are waiting for events from a server on the internet, these apps usually use some sort of push service .…",
+      "date": "2026-12-06",
+      "topics": [
+        "apps",
+        "mobile",
+        "software"
+      ],
+      "description_html": "<p>When you are running applications on your mobile phone that are waiting for events from a server on the internet, these apps usually use some sort of <a href=\"https://en.wikipedia.org/wiki/Push_technology\">push service</a>. Th…</p>",
+      "_words": "a on internet that the app apps are battery events for is phone push service single when you an and application applications because centralized connection desirable each from happens have idea interesting it less listening listens lot mobile need of other programs running server some something sort such than these to up use uses using usually waiting wakes would your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://blog.runtux.com/posts/2026/03/31/",
+      "title": "Mininec Resonant Frequency",
+      "description": "For my antenna modeling code pymininec (which is a Python re-implementation of the original Mininec Basic-code) I was researching why the resonant frequency computed…",
+      "date": "2026-03-31",
+      "topics": [
+        "frequency"
+      ],
+      "description_html": "<p>For my antenna modeling code <a href=\"https://github.com/schlatterbeck/pymininec\">pymininec</a> (which is a Python re-implementation of the original <a href=\"https://github.com/schlatterbeck/MiniNec\">Mininec</a> Basic-code) I was researching why the resonant frequency computed…</p>",
+      "_words": "a the frequency mininec is resonant by code compute for little simulated slightly than to always and antenna basic be computed correct cut get given high higher i implementation length longe lower means modeling my need of original pymininec python re real researching resonance shorter so that this too was we when which why will wires",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

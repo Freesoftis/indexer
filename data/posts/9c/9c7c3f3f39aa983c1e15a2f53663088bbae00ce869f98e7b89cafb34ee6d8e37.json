@@ -1,0 +1,56 @@
+{
+  "url": "https://timothyjordan.com/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://timothyjordan.com/blog/2026/12/18/joining-google-deepmind-antigravity",
+      "title": "Joining Google DeepMind to work on Antigravity",
+      "description": "I wrapped up my sabbatical last week and joined Google DeepMind to work on Antigravity. I’m super thankful for this time away. Stepping back gave me the space to…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p></p> <p>I wrapped up my sabbatical last week and joined Google DeepMind to work on Antigravity.</p> <p>I’m super thankful for this time away. Stepping back gave me the space to rech…</p>",
+      "_words": "to and i im in this a at day my on software time work antigravity are away back build builders but changing compelled curious deepmind down end engineering engineers especially felt for gave google how interested is it joined knowledge last lot me now own pace product really recharge right rush sabbatical slow space stepping super thankful the these things tools up using wasnt week workers wrapped",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://timothyjordan.com/blog/2026/12/13/q4-2026-agent-readability-trends",
+      "title": "The web spent 2026 arguing about llms.txt. Meanwhile, 65 top sites shipped live Markdown (and 127 discovery files turned out to be fake).",
+      "description": "Cross-posted from a14y.dev If you followed AI-search commentary this year, you probably heard two loud, opposite takes: either llms.txt is table stakes for every…",
+      "date": "2026-12-13",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p><em><a href=\"https://a14y.dev/research/q4-2026-trends/\">Cross-posted from a14y.dev</a></em></p> <p>If you followed AI-search commentary this year, you probably heard two loud, opposite takes: either <code>llms.txt</code> is table stakes for every webs…</p>",
+      "_words": "the a14y and from is it this to you 2026 320+ a across actually ai also answer argument assumptions at bug caught commentary cross december dev either every five followed for frozen heard if in june keywords llms loud major matters meta months new none of on opposite or our out own played posted probably same scanning scans scorec search see shipped six spent stakes surprised table tag takes teams that two txt us we website websites what while year",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://timothyjordan.com/blog/2026/07/01/llms-txt-linking",
+      "title": "llms.txt saves an agent real tokens, but it won’t read it unless you ask",
+      "description": "Cross-posted from a14y.dev Summary Ship the discovery layer, then tell the agent to use it. Publishing an llms.txt is increasingly common, though far from universal:…",
+      "date": "2026-07-01",
+      "topics": [
+        "ai-agents",
+        "llms"
+      ],
+      "description_html": "<p><em><a href=\"https://a14y.dev/research/llms-txt-linking/\">Cross-posted from a14y.dev</a></em></p> <h2>Summary</h2> <p><strong>Ship the discovery layer, then tell the agent to use it.</strong></p> <p>Publishing an <code>llms.txt</code> is increasingly common, though far from universal:…</p>",
+      "_words": "the an in a14y agent discovery from is layer llms of ship to txt use 074 1 100k 27 4 50 a about actually agents ai answer at benchmark clean common cross crux cut dev earlier far file getting half harder i increasingly index it markdown mirrors one only our part plus posted publishing quality reached read roughly same sites summary survey tell then though token top universal we",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

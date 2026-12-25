@@ -1,0 +1,58 @@
+{
+  "url": "https://davidburgos.blog/rss/",
+  "posts": [
+    {
+      "link": "https://davidburgos.blog/2025-year-review/",
+      "title": "2025 Year Review",
+      "description": "In February, I started a YouTube channel in English , which is not my first language. This was something I had planned for 2024, but I delayed it . In April, I…",
+      "date": "2025-12-31",
+      "topics": [
+        "youtube",
+        "ghosts"
+      ],
+      "description_html": " <p>In February, I started <a href=\"https://www.youtube.com/@IAmDavidBurgos\">a YouTube channel in English</a>, which is not my first language. This was <a href=\"https://davidburgos.blog/2024-year-review/\">something I had planned for 2024, but I delayed it</a>.</p> <p>In April, I turned 3…</p>",
+      "_words": "i in on this a ghostboard is it post started the to youtube 2024 37 added analytics and april attended august aws burgos but by channel daburix david decided decrease delayed english february first focus for fully ghost had instagram its june language launched lowest madrid mrr my native not old planned point reached shared something stopped summit then turned view was which working years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://davidburgos.blog/5-tips-to-save-money-on-aws-rds/",
+      "title": "💰 5 PRO Tips to SAVE MONEY on AWS RDS (and a Bonus!)",
+      "description": "Yes, you’re probably overspending — here’s how to fix it FAST. 📺 Prefer video? Watch the full tutorial on YouTube → https://youtu.be/2Hbt5tgC1WA Amazon RDS…",
+      "date": "2025-07-22",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>Yes, you’re probably overspending — here’s how to fix it FAST.</p> <p>📺 Prefer video? Watch the full tutorial on YouTube → <a href=\"https://youtu.be/2Hbt5tgC1WA\">https://youtu.be/2Hbt5tgC1WA</a></p> <p>Amazon RDS (Relationa…</p>",
+      "_words": "your a be of on the to youre 2hbt5tgc1wa 5 also amazon and aws bonuses brands budget building burn but client couple database databases easiest fast fix full help heres honest how https is it its juicy lets managing one optimize or overspending personal plus powerful prefer pro probably project rds relational running save service setup side silently stack tech these tips tutorial video watch ways whether will yes you youtu youtube",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://davidburgos.blog/5-pro-tips-to-save-money-on-aws-cloudfront/",
+      "title": "💰 5 PRO TIPS to SAVE MONEY on AWS CLOUDFRONT",
+      "description": "AWS CloudFront is fast, reliable… and can get surprisingly expensive if you’re not careful. Whether you're running a small project, a SaaS, or a blog with global…",
+      "date": "2025-07-15",
+      "topics": [
+        "aws",
+        "hosting-costs"
+      ],
+      "description_html": "<p>AWS CloudFront is fast, reliable… and can get surprisingly expensive if you’re not careful. Whether you're running a small project, a SaaS, or a blog with global traf…</p>",
+      "_words": "cloudfront a can the you and aws right without your youre 1 5 apply bill blog careful ch class configuration expensive fast get global if ill in is it lets not on optimize or performance post practical price pricing project quickly reduce reliable running saas sacrificing setup show small spiral surprisingly this tips to today traffic use version video want watch whether with youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

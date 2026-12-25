@@ -1,0 +1,50 @@
+{
+  "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+  "posts": [
+    {
+      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "description": "Fans are using AI to get GTA VI running on PCs in…",
+      "date": "2026-12-19",
+      "topics": [
+        "gta"
+      ],
+      "description_html": "Fans are using AI to get GTA VI running on PCs in…",
+      "_words": "on the absence ai an analysts are but expect fans future get gta impact in little of official pcs platform release running sales to using vi",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "description": "A recent CNBC survey shows policy gaps…",
+      "date": "2026-12-19",
+      "topics": [
+        "us-politics"
+      ],
+      "description_html": "A recent CNBC survey shows policy gaps betw…",
+      "_words": "a america and between cnbc democratic democrats gaps identify of other policy recent shows socialists survey the voters who with",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "description": "Wall Street analysts say the Disney flywheel and…",
+      "date": "2026-12-19",
+      "topics": [
+        "superheroes"
+      ],
+      "description_html": "Wall Street analysts say the Disney flywheel and inc…",
+      "_words": "the analysts and but content disney engagement engine flywheel franchises fuel increased popular remains revenue say street tied to ultimately wall will",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

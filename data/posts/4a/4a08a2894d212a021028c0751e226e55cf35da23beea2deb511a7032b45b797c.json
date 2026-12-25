@@ -1,0 +1,60 @@
+{
+  "url": "https://www.embracepossibility.com/feed/",
+  "posts": [
+    {
+      "link": "https://embracepossibility.com/blog/pleasures-of-work/",
+      "title": "What Do You Actually Enjoy About Work? The 16 Pleasures of Work",
+      "description": "We all have a few jobs we daydream about. Maybe it's running a bakery, writing a novel, becoming an influencer, producing a show, or opening a little bookstore in a…",
+      "date": "2026-11-16",
+      "topics": [
+        "free-time"
+      ],
+      "description_html": "<p>We all have a few jobs we daydream about. Maybe it's running a bakery, writing a novel, becoming an influencer, producing a show, or opening a little bookstore in a s…</p>",
+      "_words": "a about its the not of something to we all an as at attention away bakery be becoming being bookstore but can center daydream drawn fantasies feel few file fun have heres in influencer job jobs like little making maybe most novel opening or producing pulls puzzle realistic really running show small solving they think those title town tricky us useful usually very what when why with work would writing you youre",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://embracepossibility.com/blog/lessons-learned-going-from-one-mile-to-an-ironman/",
+      "title": "Lessons Learned Going From One Mile to an Ironman",
+      "description": "A colleague once told me she'd completed an Ironman. I had to ask what that actually meant. A 2.4-mile swim, 112 miles on the bike, and then a marathon — all in one…",
+      "date": "2026-08-15",
+      "topics": [
+        "running",
+        "marathons",
+        "endurance-sports"
+      ],
+      "description_html": "<p>A colleague once told me she'd completed an Ironman. I had to ask what that actually meant. A 2.4-mile swim, 112 miles on the bike, and then a marathon — all in one d…</p>",
+      "_words": "i a and it me the about all completed for in mile one run swim then 112 2 4 actually ago an ask at barely basketball before bike busy colleague could cycle day definitely didnt eight entirely exercise finished forgot friend going good had impossible into ironman lap marathon meant midnight miles my needed not of on once or shed sne sounded talked that time to told was what years",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://embracepossibility.com/blog/feedback-over-validation/",
+      "title": "Why We Seek Validation We Don’t Need — And What To Do Instead",
+      "description": "As I look back on this past year — especially the early days of building and launching Vana Lab — one lesson stands out more than I expected. It didn’t come from a…",
+      "date": "2025-12-18",
+      "topics": [
+        "feedback"
+      ],
+      "description_html": "<p>As I look back on this past year — especially the early days of building and launching <strong><a href=\"https://www.vanalab.com/\">Vana Lab</a></strong> — one lesson stands out more than I expected. It didn’t come from a bo…</p>",
+      "_words": "the i a and from id it lab of them vana as back book building came come constantly copy days descriptions didnt drafting early emails especially expected experience feedback first for g gave human into launching lesson look love materials mentor more new on one or out outreach past people program putting shared something stands started tell than they this trusted very website when with workshop world year your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

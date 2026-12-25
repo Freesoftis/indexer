@@ -1,0 +1,45 @@
+{
+  "url": "https://adiyatmubarak.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://adiyatmubarak.wordpress.com/2026/12/04/open-tls-connection-openssl/",
+      "title": "Open TLS Connection OpenSSL",
+      "description": "$ openssl s_client…",
+      "date": "2026-12-04",
+      "topics": [],
+      "_words": "xxx 433 client com connect dev domain name null openssl s sername",
+      "_counts": {
+        "0": 4,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://adiyatmubarak.wordpress.com/2026/06/19/eq-setup-bass-cover/",
+      "title": "EQ Setup Bass Cover",
+      "description": "3 tahun terakhir banyak mulai belajar hal musikal, terutama untuk instrumen gitar dan bass elektrik. Tapi khusus bass sendiri, untuk melakukan recording sedikit…",
+      "date": "2026-06-19",
+      "topics": [],
+      "_words": "bass recording dan di elektrik eq gitar instrumen ketika melakukan sedikit suara untuk 3 agar backing banyak belajar berikut bisa catatan cover daw dengan dibanding dilakukan frekuensi hal ini karena khusus kompleks konfigurasi lebih low maka membuat mulai muncul musikal pada perlu permukaan proses saya sendiri tahun tapi tenggelam terakhir terutama tidak track tweaking video",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://adiyatmubarak.wordpress.com/2025/05/19/wsl-port-forwarding-windows-host/",
+      "title": "WSL Port Forwarding Windows Host",
+      "description": "Ketika menjalankan container dengan exposed port dengan harapan bisa diakses melalui host, namun ternyata cara ini tidak bisa dilakukan ketika container kita…",
+      "date": "2025-05-19",
+      "topics": [],
+      "_words": "0 5432 bisa container di 16 dengan diakses host ketika melalui namun port postgres windows wsl 15 2 ago alpine b6263d5bef4a belum berjalan cara command contohnya created diatas dijalankan dilakukan docker expose exposed harapan hours id image ini io kita library menjalankan minutes names podman ports postgre postgresql saya seperti status sudah tcp ternyata tidak up yang",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

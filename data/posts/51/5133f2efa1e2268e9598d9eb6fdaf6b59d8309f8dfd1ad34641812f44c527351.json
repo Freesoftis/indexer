@@ -1,0 +1,51 @@
+{
+  "url": "https://ljpuk.net/posts_feed",
+  "posts": [
+    {
+      "link": "https://ljpuk.net/posts/its-time-to-take-a-mental-health-break-from-youtube",
+      "title": "It's time to take a mental health break from YouTube",
+      "description": "I like a lot of people use YouTube throughout the day for background streams or general viewing but it’s got to the point for me it’s become so toxic I need to take…",
+      "date": "2026-12-19",
+      "topics": [
+        "youtube",
+        "videos"
+      ],
+      "description_html": " <p>I like a lot of people use YouTube throughout the day for background streams or general viewing but it’s got to the point for me it’s become so toxic I need to take a…</p>",
+      "_words": "the of a for i people and but im its my or right to about accidents am background become break camera data day disaster etc full general got happens hate history horrible in iphone is ive like lot me need not off one only point portion predictions reset same screen seein several so streams stuff support take talking thing throughout times toxic turned use video videos viewing watching wing youtube",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ljpuk.net/posts/foggy",
+      "title": "Foggy",
+      "description": "More…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "More f…",
+      "_words": "fog in more rolling",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://ljpuk.net/posts/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "title": "🔗 EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "description": "EFF calls on Google to let everyone…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-search"
+      ],
+      "description_html": "EFF calls on Google to let everyone t…",
+      "_words": "ai an calls eff everyone extension google i idea in launches let off on removing search support this to turn",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

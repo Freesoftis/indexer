@@ -1,0 +1,59 @@
+{
+  "url": "https://www.laviniamarin.eu/feed/",
+  "posts": [
+    {
+      "link": "https://www.laviniamarin.eu/the-paper-that-was-never-written/",
+      "title": "The paper that was never written",
+      "description": "Every published text (academic paper, story, novel, poem) is built on another text that is buried underneath, an abandoned text. And this is useless in a way, but…",
+      "date": "2026-09-22",
+      "topics": [
+        "writing"
+      ],
+      "description_html": " <p>Every published text (academic paper, story, novel, poem) is built on another text that is buried underneath, an abandoned text. And this is useless in a way, but it’…</p>",
+      "_words": "is the paper text that a and be in of this writing abandoned abandoning academic actual an another as because built buried but cannot created creativity darlings destroying emerges equivalent every for has i ideas it its kill light like make must never novel on papers paths poem possible process publication published sacrifice sees story such thinking to underneath useless way we without your",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.laviniamarin.eu/recognizing-llm-generated-ideas/",
+      "title": "Recognizing LLM-generated ideas",
+      "description": "[Image by Circe Denyer from source ] Not text, ideas. As peer reviewer, I have been flooded in the last two years with requests to review papers in philosophy which…",
+      "date": "2026-09-10",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": " <p>[Image by Circe Denyer from <a href=\"https://www.publicdomainpictures.net/se/view-image.php?image=658910&amp;picture=whimsical-robot-character\">source</a>]</p> <p>Not text, ideas. As peer reviewer, I have been flooded in the last two years with requests to review papers in philosophy which I…</p>",
+      "_words": "in to and but have i llm papers review the a an as be bear been by can circe clarify denyer design editors effectively explicit faith flooded for from generated good heavy how ideas image improve influence interpretation introducing journal journals last llms many no not of out peer philosophy policy polish requests reviewer send show source structure such suspect text texts their these this two used which who with years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.laviniamarin.eu/writing-and-reading-practices-revisited/",
+      "title": "Writing and reading practices revisited",
+      "description": "In my KU Leuven PhD thesis (revised and shortened, available as a book here, On the Possibility of a Digital University: Thinking and mediatic displacement at the…",
+      "date": "2026-08-14",
+      "topics": [
+        "writing",
+        "reading"
+      ],
+      "description_html": " <p>In my KU Leuven PhD thesis (revised and shortened, available as a book here, <em><a href=\"https://www.springer.com/gp/book/9783030659752\">On the Possibility of a Digital University: Thinking and mediatic displacement at the uni…</a></em></p>",
+      "_words": "the and a of i in on as book reading revolution that thinking university 12th about ages at available back brilliant century changed digital discovery displacement for here his how illich ivan ku leuven lot mediatic middle my now people phd possibility realise relied revised shortened silent t techniques text thesis think tools use vineyard work writing wrote",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://x28newblog.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://x28newblog.wordpress.com/2026/11/30/thinking-about-overview/",
+      "title": "Thinking about overview",
+      "description": "I extended my tool with some navigation functions, and playing with them can help to explain the problems that we have with zooming on a screen, as opposed to human…",
+      "date": "2026-11-30",
+      "topics": [],
+      "_words": "we the to with have on a context human is it much our page screen that vision when zoom zooming although and around as autocomplete aware because blurred but by can cannot contrast de direct explain extended from functions gaze help i lost memory my navigation new of one opposed playing point problems sharp so some stay target them tool you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://x28newblog.wordpress.com/2026/11/11/knowember/",
+      "title": "Knowember",
+      "description": "Responding to https://robertbirming.com/knowember/ A photo Our house in November Name or nickname x28. I chose my blog name “x28” without much imagination, and it…",
+      "date": "2026-11-11",
+      "topics": [
+        "personal-life"
+      ],
+      "_words": "i it in a and as blog from history is its my name the x28 you 35 are at been but castle chose com derived for germany have heidelberg house https id if imagination interested just knowember little may means much nearly nevertheless nickname not nothing november of or our photo read responding robertbirming south story studied that thrilling to university user using western where whic without worked world years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://x28newblog.wordpress.com/2026/09/25/collective-experience/",
+      "title": "Collective experience",
+      "description": "There is a thread on Mastodon about the difficult concept of ‘collective human experience’ or even ‘collective consciousness’ and ‘extended cognition’, and I am…",
+      "date": "2026-09-25",
+      "topics": [
+        "consciousness"
+      ],
+      "_words": "i the a and collective or am events for how is it of on about can certainly cognition collaboration concept consciousness difference difficult enthused even experience extended glorifying human imagine in instance just keeps makes mastodon match me most myself never not one oneself only person see since sports stadium synchronous there thread to trying tv understand vivid watches whether who",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

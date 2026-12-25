@@ -1,0 +1,52 @@
+{
+  "url": "https://idlemachines.co.uk/feed.xml",
+  "posts": [
+    {
+      "link": "https://idlemachines.co.uk/essays/weight-space-programming",
+      "title": "Sparks of Weight-Space Programming",
+      "description": "GPT-6 Astra stopped a small Qwen model looping by editing 0.016% of its…",
+      "date": "2026-12-15",
+      "topics": [
+        "open-source-ai",
+        "openai"
+      ],
+      "description_html": "GPT-6 Astra stopped a small Qwen model looping by editing 0.016% of its w…",
+      "_words": "of a the we 0 016 6 and astra astras by choices copied couple edit editing got gpt interpretability its looping model most once qwen rebuilding small standard stopped there tools tried way weights with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://idlemachines.co.uk/essays/ergo",
+      "title": "Why Would You Decode From SRAM?",
+      "description": "In March Amazon hired Cerebras to decode its…",
+      "date": "2026-12-08",
+      "topics": [
+        "encoding-decoding"
+      ],
+      "description_html": "In March Amazon hired Cerebras to decode its mode…",
+      "_words": "decode it its to a amazon and cerebras chip has hired in later march model models months nine on own parameter run sram trillion",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://idlemachines.co.uk/essays/perplexity-limit",
+      "title": "Stop Me If You Think You've Heard This One Before",
+      "description": "OpenAI's loss curve tracks what its models…",
+      "date": "2026-12-01",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "OpenAI's loss curve tracks what its models h…",
+      "_words": "the a before but curve gains have huge it its last loss misses models of openais over part reasoning seen tracks two what years",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

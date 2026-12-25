@@ -1,0 +1,60 @@
+{
+  "url": "https://poeticsonline.net/rss/",
+  "posts": [
+    {
+      "link": "https://poeticsonline.net/a-deed-of-charity-d-d-concept/",
+      "title": "A Deed of Charity (D&D Concept)",
+      "description": "When the Cult of the Dragon, bolstered by the Red Wizards of Thay, began to sow discord across the Sword Coast in an effort to reawaken the evil dragon queen Tiamat,…",
+      "date": "2026-12-17",
+      "topics": [
+        "cults",
+        "dragons"
+      ],
+      "description_html": "<p>When the Cult of the Dragon, bolstered by the Red Wizards of Thay, began to sow discord across the Sword Coast in an effort to reawaken the evil dragon queen Tiamat,…</p>",
+      "_words": "the of people to cult dragon most not specific when a across affiliation agendas agents an ancestry and any as at began bolstered but by coast collection conspiracy direct discord effort everywhere evil grand had homeland in individuals it least limited news one or political queen reawaken red result saw some sow still sword that thay those tiamat troubles understood was with wizards",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://poeticsonline.net/the-aftermaths/",
+      "title": "The Aftermaths",
+      "description": "As expansive as the galaxy is, there's still only so much space available, and the corporations fight over every scrap they can lay claim to. Sometimes these are…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>As expansive as the galaxy is, there's still only so much <em>space</em> available, and the corporations fight over every scrap they can lay claim to. Sometimes these are smal…</p>",
+      "_words": "the of and are as can corporations even only these a affairs affecting aflame all alliance arm available capsuleers claim die dozens every expansive fight fights for galactic galaxy get handful horizon hundreds involving is jockeying lay light might much or over pilots position press prestige re regional scrap small so some sometimes space star still systems that theres they thousands to wars while whole with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://poeticsonline.net/what-counts-as-a-goal/",
+      "title": "What Counts as a Goal?",
+      "description": "Like with many other sports, the idea of what constitutes a good hockey goal is pretty simple—did the puck enter the net?—but the reality gets more complicated, and…",
+      "date": "2026-12-10",
+      "topics": [
+        "hockey",
+        "goals",
+        "football"
+      ],
+      "description_html": "<p>Like with many other sports, the <em>idea</em> of what constitutes a good hockey goal is pretty simple—did the puck enter the net?—but the reality gets more complicated, and g…</p>",
+      "_words": "the a to what and be goal is of actually any are but can card cause complicated constitutes crowd did discounted easy enter exploring father for from gets goals good gu hand hockey idea it laminated like long many might miss more my net number off on or other out polo pretty puck reality reasons referee score simple situations sports stands takes that time titled today tv waived watching water were when which why with would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

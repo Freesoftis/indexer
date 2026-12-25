@@ -1,0 +1,56 @@
+{
+  "url": "https://marcthiele.com/feed-all",
+  "posts": [
+    {
+      "link": "https://marcthiele.com/notes/head-in-the-coud-interview-between-talks",
+      "title": "A third Interview from “Head in the Cloud 2026”",
+      "description": "Here is a third interview from mittwald’s “Head in the Cloud” . The video is in German, but here are both transcripts. German and an English translation. German…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " <p>Here is a third interview from <strong>mittwald’s “Head in the Cloud”</strong>. </p> <p>The video is in German, but here are both transcripts. <strong>German</strong> and an <strong>English</strong> translation.</p> <h2>German Transc…</h2>",
+      "_words": "und ich so das german dem here immer in is mir the vorhang zu a an and are auf aus außen bei beschreibe betrachten both but cloud da damit dann dass denn der einen english es from ganz gerne gucke habe head hilft hinter interview mal mittwalds passiert raus schau schritt sehen stehe third transcript transcripts translation uberhaupt veranstaltung versuche video von was wenn zurucktrete",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://marcthiele.com/notes/the-drifter",
+      "title": "How Did I Miss This Game",
+      "description": "I am a big fan of the old Maniac Mansion (and the successor DOTT ), Zak McKracken ,…",
+      "date": "2026-11-30",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>I am a big fan of the old <a href=\"https://www.mobygames.com/game/714/maniac-mansion/screenshots/\">Maniac Mansion</a> (and the successor <a href=\"https://www.mobygames.com/game/719/maniac-mansion-day-of-the-tentacle/screenshots/\">DOTT</a>), <a href=\"https://www.mobygames.com/game/305/zak-mckracken-and-the-alien-mindbenders/screenshots/\">Zak McKracken</a>, <a href=\"https://www.mobygames.com/game/534/indiana-jones-and-the-last-crusade-the-graphic-adventure/screenshots/\">Indi…</a></p>",
+      "_words": "of the a and i all am big course did dott drifter email fan favourites few games how indiana island jones just maniac mansion mckracken mentioned miss monkey my name old plus reply sequels successor those to via zak",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://marcthiele.com/notes/how-to-build-your-own-ia-writer-templates",
+      "title": "How to Build Your Own iA Writer Templates",
+      "description": "In my last post , I wrote about how iA Writer became my notes app. But iA Writer has always been the place where I write everything else as well: the newsletter,…",
+      "date": "2026-11-26",
+      "topics": [
+        "writing"
+      ],
+      "description_html": " <p>In my <a href=\"https://marcthiele.com/notes/my-hunt-for-a-notes-app\">last post</a>, I wrote about how iA Writer became my notes app. But iA Writer has always been the place where I write everything else as well: the newsletter, talks…</p>",
+      "_words": "i my and for ia one same the as but preview websites writer about all always app became been beyond blog built clean colours com default down else every everything fonts gierig has headlines hit how in last marcthiele neu newsletter nice not notes now on own place post posts real sat saw sites so talks tellerrand template templates time well where write writers wrote",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "13": 1
+      }
+    }
+  ]
+}

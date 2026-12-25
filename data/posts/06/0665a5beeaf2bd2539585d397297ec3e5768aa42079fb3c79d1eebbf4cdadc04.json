@@ -1,0 +1,59 @@
+{
+  "url": "https://www.roamingthoughts.net/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.roamingthoughts.net/brute-force/",
+      "title": "Brute Force",
+      "description": "I have just finished a Nick Stone book titled Brute Force. I do not think this is the best book of the series. Also, it is not the best book to start with if you…",
+      "date": "2026-12-12",
+      "topics": [
+        "book-reviews"
+      ],
+      "description_html": " <p>I have just finished a Nick Stone book titled Brute Force. I do not think this is the best book of the series. Also, it is not the best book to start with if you want…</p>",
+      "_words": "i to book the this a is it best nick not of read reading series start stone think all also although any anyway because better bomb books brute details did do dont fa felt find finished force happened have if in just like lock making manual military more one order picking plan purchase rather so story technical than them tiring titled want was with you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.roamingthoughts.net/goodbye-to-top-grades-new-education-reform-proposal-calls-for-phasing-out-traditional-grading/",
+      "title": "Goodbye to Top Grades? New Education Reform Proposal Calls for Phasing Out Traditional Grading",
+      "description": "István Nahalka’s proposal, developed within the Civil Public Education Platform (CKP), to gradually abolish traditional numerical grading (1–5) in Hungarian schools…",
+      "date": "2026-12-12",
+      "topics": [
+        "grading",
+        "education"
+      ],
+      "description_html": " <p>István Nahalka’s proposal, developed within the Civil Public Education Platform (CKP), to gradually abolish traditional numerical grading (1–5) in Hungarian schools a…</p>",
+      "_words": "and the to proposal traditional 1 5 a abolish according actual anxiety assessment can civil ckp competition create descriptive developed development education focus grades grading gradually hungarian idea in individual is istvan it knowledge mark nahalkas numerical on performance personalised platform pressure progress public rather reducing replace schools should single skills students teachers than that their unnecessary wh with within",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.roamingthoughts.net/maybe-i-am-missing-something-but-what-is-the-plan-for-when-ai-takes-over-the-majority-of-jobs-like-they-predict-it-to/",
+      "title": "Maybe I am missing something… but what is the plan for when AI takes over the majority of jobs like they predict it to?",
+      "description": "Here is what will happen in my opinion: Large companies (meaning the wealthy) will have absolutely no interest in keeping this many people alive, because it’s…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-business",
+        "ai",
+        "ai-and-jobs"
+      ],
+      "description_html": " <p>Here is what will happen in my opinion:</p> <p>Large companies (meaning the wealthy) will have absolutely no interest in keeping this many people alive, because it’s cheaper…</p>",
+      "_words": "ai and in people their who will as interest jobs many this to about absolutely alive anywhere be because beings but can cannot cheaper companies complain develop dissatisfaction do employ happen hassle have having here how human intere is its keeping know large less meaning my near no only opinion perform rebel require so tech than that the these those wealthy well what with wont work workers",
+      "_counts": {
+        "0": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

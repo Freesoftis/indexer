@@ -1,0 +1,53 @@
+{
+  "url": "https://dailyphotogame.com/feed/",
+  "posts": [
+    {
+      "link": "https://dailyphotogame.com/2026/12/portrait-of-a-hat/",
+      "title": "Portrait of a Hat",
+      "description": "David B. Moore “Portrait of a Hat” 12/18/26 Today I borrowed a couple of hats to…",
+      "date": "2026-12-19",
+      "topics": [
+        "hats"
+      ],
+      "description_html": "<a href=\"https://dailyphotogame.com/wp-content/uploads/2026/12/2026-12-18-DPG-DBM-Portrait-of-a-Hat-1080.jpg\"></a><p>David B. Moore “Portrait of a Hat” 12/18/26</p> Today I borrowed a couple of hats to photograph…",
+      "_words": "a i hat of the to with 12 18 26 an as away b behind borrowed character complement couple david ended from hats if it its moore old one patina person photograph portrait processing shot so this tired today up used walking wanted was were",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://dailyphotogame.com/2026/12/yippee-ki-yay/",
+      "title": "Yippee Ki Yay",
+      "description": "Robert Nease “Yippee Ki Yay” 12/17/26 When we were kids some of us wanted to be firemen, cowboys, policemen….not too many lawyers. I ventured in a couple of…",
+      "date": "2026-12-18",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<a href=\"https://dailyphotogame.com/wp-content/uploads/2026/12/Unknown-1.jpeg\"></a><p>Robert Nease “Yippee Ki Yay” 12/17/26 </p> When we were kids some of us wanted to be firemen, cowboys, policemen….not too many lawyers. I ventured in a couple of different…",
+      "_words": "a 2 i in of plus and is its on photography some the to 12 17 22 26 4 9 accounting always am answer artists be before blast but couple cowboys different directions fifty firemen group h have internet ki kids later lawyers lit many nease never not other picture policemen portrait posting rembrandt robert said same so sometimes stumbling that times too us ventured wanted we were when with yay years yippee",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://dailyphotogame.com/2026/12/extinct/",
+      "title": "Extinct",
+      "description": "Sara Rubinstein “Extinct” 12/16/26…",
+      "date": "2026-12-17",
+      "topics": [
+        "wildlife"
+      ],
+      "description_html": "<a href=\"https://dailyphotogame.com/wp-content/uploads/2026/12/Extinct.jpg\"></a><p>Sara Rubinstein “Extinct” 12/16/26</p> Extinc…",
+      "_words": "12 16 26 beauty comes creeping dark extinct extinction feel kao mind others rano rubinstein sara see some the to while",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

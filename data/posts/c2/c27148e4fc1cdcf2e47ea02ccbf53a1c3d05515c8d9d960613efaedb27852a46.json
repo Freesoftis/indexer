@@ -1,0 +1,49 @@
+{
+  "url": "https://serinemolecule.tumblr.com/rss",
+  "posts": [
+    {
+      "link": "https://serinemolecule.tumblr.com/post/832339297428537344",
+      "title": "I like your posting. I’m happy to be on the internet at the same time as you. I wish good things for you!",
+      "description": null,
+      "date": "2026-11-04",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://serinemolecule.tumblr.com/post/832339279764242432",
+      "title": "If I may ask a question about housing, a problem that I notice (as a person who lives in a not-as-dense-as-it-could-be metropolitan area and several friends who work in the planning office and love to",
+      "description": "(context) Are you saying you want regulation to ban townhouses, in the hopes that it leads developers to build more apartments? I love the spirit, but I don't think…",
+      "date": "2026-11-04",
+      "topics": [
+        "housing"
+      ],
+      "description_html": "<p><a href=\"https://serinemolecule.tumblr.com/post/832057912224514048/the-serine-guide-to-the-us-housing-crisis\">(context)</a></p><p>Are you saying you want regulation to ban townhouses, in the hopes that it leads developers to build more apartments?</p><p>I love the spirit, but I don't think it'…</p>",
+      "_words": "i it regulation the to but density for in more that theres you a against and apartments are bad ban build by context corridors developers dont dunno even fix going hopes id im its leads love low makes me need never not of on piling preventing rather really regulating removing right say saying solution some spirit sure suspect than thats thin think top townhouses transit want",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://serinemolecule.tumblr.com/post/832184296260435968",
+      "title": "I just read your housing post and I’m curious what you think about areas where lots of housing is being built but infrastructure isn’t being updated to accommodate the increase in local population. I",
+      "description": "(context) Well, in a functioning economy with a functioning government, infrastructure will naturally be updated to accommodate the increase. No chance of that…",
+      "date": "2026-11-02",
+      "topics": [
+        "housing",
+        "infrastructure",
+        "public-transit"
+      ],
+      "description_html": "<p><a href=\"https://serinemolecule.tumblr.com/post/832057912224514048/the-serine-guide-to-the-us-housing-crisis\">(context)</a></p><p>Well, in a functioning economy with a functioning government, infrastructure will naturally be updated to accommodate the increase.</p><p>No chance of <i>that</i> happenin…</p>",
+      "_words": "a in the functioning infrastructure mean of stores that will you accommodate amirite and are bandwidth be but can chance context different economy firefighters government guess h happening hospitals i increase internet is like lot maybe mentioned my naturally no people power public roads seriously services short so stuff talking term things though to transit understanding updated us water we well with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://wsvincent.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/",
+      "title": "Why Is 1M Tokens the New Ceiling?",
+      "description": "Flagship AI models continue to grow in capability and size, yet one feature that’s central to agentic workflows has hovered around the same ceiling for nearly three…",
+      "date": "2026-12-09",
+      "topics": [
+        "llm-tokens",
+        "llms"
+      ],
+      "description_html": "<p>Flagship AI models continue to grow in capability and size, yet one feature that’s central to agentic workflows has hovered around the same ceiling for nearly three y…</p>",
+      "_words": "2 the 1 and gpt in read to tokens 2024 context window 000x 024 048 1m 200k 2018 2023 3 5 512 about agentic ai around between capability ceiling central claude continue feature february flagship for four gemini grew grow has hit hovered im later memory model models nearly november of offered one pages pro reached referring roughly same size thats three workflows working years yet",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://wsvincent.com/kv-cache-and-agents/",
+      "title": "KV Cache: Why It Matters for AI Agents",
+      "description": "We all know what an Large Language Model (LLM) is, right? It’s more or less “AI” now for many people and is exemplified by models such as ChatGPT or Claude or…",
+      "date": "2026-12-08",
+      "topics": [
+        "llms",
+        "kv-cache",
+        "ai"
+      ],
+      "description_html": "<p>We all know what an <em>Large Language Model (LLM)</em> is, right? It’s more or less “AI” now for many people and is exemplified by models such as ChatGPT or Claude or DeepSee…</p>",
+      "_words": "a or of the and as word an is llm model next predict such to token ai all amount base by can chatgpt claude data deepseek exemplified for go have improve intelligence internet it its know language large less level many massive meaning models more now part people process repeat results right roughly speaking take this times train trillions tweaking we what with you youll",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://wsvincent.com/how-to-cold-email-with-ai/",
+      "title": "How to Cold Email with AI",
+      "description": "The short answer is: don’t. Don’t waste my time reading a very clearly AI-generated message via email or LinkedIn, which is overly verbose, specific, and inhuman. I…",
+      "date": "2026-12-07",
+      "topics": [
+        "email",
+        "chatbots"
+      ],
+      "description_html": "<p>The short answer is: don’t.</p> <p>Don’t waste my time reading a very clearly AI-generated message via email or LinkedIn, which is overly verbose, specific, and inhuman. I k…</p>",
+      "_words": "i dont ai the a and email in is or people time to you all an answer anyone are block bot but chat clearly cold did does doing find for generated have if inhuman instance it just know liked linkedin manually maybe message my overly pre profiles proud read reading running sa scan script short something spam specific straight that their them they this times verbose very via want waste which who youre",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

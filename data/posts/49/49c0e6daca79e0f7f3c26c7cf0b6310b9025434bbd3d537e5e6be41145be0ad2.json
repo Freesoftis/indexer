@@ -1,0 +1,61 @@
+{
+  "url": "https://askagamedev.tumblr.com/rss",
+  "posts": [
+    {
+      "link": "https://askagamedev.tumblr.com/post/836358918391398400",
+      "title": "How much do developers try to signal where Easter Eggs/hidden collectibles are and how much do developers force the player to truly go out of their way from where the game “should” take place.",
+      "description": "It always depends on the kind of Easter Egg and how long we want it to take before it's found. There are Easter Eggs hidden in games that have never been found,…",
+      "date": "2026-12-18",
+      "topics": [
+        "eggs"
+      ],
+      "description_html": "<p>It always depends on the kind of Easter Egg and how long we want it to take before it's found. There are Easter Eggs hidden in games that have never been found, eithe…</p>",
+      "_words": "to a game in that the because before easter enough found it its never there accidentally ai always and answer anyway are been by depends do egg eggs either element every exists extraordinary find for games generative good had have hidden how kind lengths long nothing of on or person players put questi reason remember require said scour see take them they want was we world your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://askagamedev.tumblr.com/post/836177011241304064",
+      "title": "So games have things you actually shouldn’t do, like jump off this balcony, or kill this npc; and they have things you “really shouldn’t” do, like rob this cool mansion or start a fight with that guy",
+      "description": "We generally have different levels of \"don't\" that we support. Level 1: Within Acceptable System Consequences If you do something you probably shouldn't and it's…",
+      "date": "2026-12-16",
+      "topics": [
+        "gaming",
+        "behavior",
+        "gameplay"
+      ],
+      "description_html": "<p>We generally have different levels of \"don't\" that we support.</p><p>Level 1: Within Acceptable System Consequences</p><p>If you do something you probably shouldn't and it's alread…</p>",
+      "_words": "the you and in of quest consequences for if just this we 1 acceptable after all already can come content covered different do dont face forever gam game generally guards happens have is it its kill kind level levels locks log mansion natural npc our out parts player police probably rob see shouldnt something stuck support system systems that thats thing time what within your",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://askagamedev.tumblr.com/post/835995935253381120",
+      "title": "Related to the dlc pricing question, I was wondering about dlc timing. For a real world example, ghost of yotei launched Oct 2025 and dlc was announced Feb 2026, with actual launch March 2026. That ga",
+      "description": "Ghost of Yotei's DLC release schedule is actually fairly slow. If you look at a franchise that releases DLC with a strong regular schedule like Call of Duty, you can…",
+      "date": "2026-12-14",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>Ghost of Yotei's DLC release schedule is actually fairly slow. If you look at a franchise that releases DLC with a strong regular schedule like Call of Duty, you can…</p>",
+      "_words": "season 2026 2 2025 4 1 3 5 a at dlc february launch look october of schedule you 10 14 17 23 28 6 7 actually an april as battlefield black call can december duty example fairly franchise ghost how if is july june lets like looks norm november now ops regular release releases see slow strong that the with yoteis",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

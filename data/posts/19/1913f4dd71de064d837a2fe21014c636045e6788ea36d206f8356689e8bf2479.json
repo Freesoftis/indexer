@@ -1,0 +1,60 @@
+{
+  "url": "https://seylox.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.rubbad.uk/2026/12/04/blog-git-clone-your-team-talk.html",
+      "title": "git clone your team: the agents meta repo pattern",
+      "description": "On 3 December I gave a talk at the AI Coding Graz meetup called “git clone your team: the agents meta repo pattern”. The claim, in one breath: a coding agent forgets…",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>On 3 December I gave a talk at the AI Coding Graz meetup called “git clone your team: the agents meta repo pattern”. The claim, in one breath: a coding agent forgets…</p>",
+      "_words": "the a in one agent coding git is it on team this 3 agents ai arrow at blog breath called claim clone contained december deck demo down every everything f file forgets from full gave goes graz html i keys knows meetup meta mi move o once only overnight overview pattern pieces post repo repository screen self shortest should shows slide slides so starts talk that ties together what write your",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.rubbad.uk/2026/11/02/blog-so-you-want-to-write-a-blog-with-claude.html",
+      "title": "So You Want to Write a Blog With Claude?",
+      "description": "A stranger on Reddit read my post about measuring my team before and after agents and opened their reply with this: Did you write the article? Because it reads like…",
+      "date": "2026-11-02",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "<p>A stranger on Reddit read <a href=\"https://blog.rubbad.uk/2026/10/01/blog-measuring-software-engineering-before-and-after-agents.html\">my post about measuring my team before and after agents</a> and opened their reply with this:</p> <blockquote> <p>Did you write the article? Because it reads like L…</p></blockquote>",
+      "_words": "a on the and it like my this about as i in people their after agents allows article at because before blog bring business claude clown corner diary did discover feel first found here holding is llm loudly me measuring news occasionally opened output own page paragraph point post read reads reddit reply sign standing still stranger street suit team tell theyve twice typed with write you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.rubbad.uk/2026/10/15/blog-agents-meta-repo-pattern-october-2026-update.html",
+      "title": "In Which the Agents Meta-Repo Pattern Gets Its October 2026 Update",
+      "description": "This post is about context engineering for a team of software engineers who all use AI coding agents and work closely together. In March I described the agents…",
+      "date": "2026-10-15",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>This post is about context engineering for a team of software engineers who all use AI coding agents and work closely together. In March I described <a href=\"https://blog.rubbad.uk/2026/03/05/blog-agents-meta-repo-pattern.html\">the agents meta-r…</a></p>",
+      "_words": "the a agent agents and code coding context for is it of repository work about ai all among anything base before closely colleague contains described describes else engineering engineers expected from get git here how humans i in internal knowledge map march meta no only organisation otherwise our post reads repositories rules software tea team that this to together use who with would you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 2,
+        "14": 1
+      }
+    }
+  ]
+}

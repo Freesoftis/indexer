@@ -1,0 +1,55 @@
+{
+  "url": "https://derflounder.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://derflounder.wordpress.com/2026/12/16/enrolling-macos-golden-gate-virtual-machines-with-mdm-servers-now-works-as-of-27-3-0/",
+      "title": "Enrolling macOS Golden Gate virtual machines with MDM servers now works as of 27.3.0",
+      "description": "To follow up on an earlier post about problems enrolling macOS Golden Gate virtual machines with MDM servers , MDM enrollment of virtual machines now works correctly…",
+      "date": "2026-12-16",
+      "topics": [
+        "macos-releases"
+      ],
+      "description_html": "<p>To follow up on <a href=\"https://derflounder.wordpress.com/2026/09/15/enrolling-macos-golden-gate-27-0-0-virtual-machines-with-mdm-servers-does-not-work-correctly/\">an earlier post about problems enrolling macOS Golden Gate virtual machines with MDM servers</a>, MDM enrollment of virtual machines now works correctly a…</p>",
+      "_words": "0 private 0800 0x0 11 12 14 2026 36 45 72 aps apsd bag default gate golden machines macos mdm of server the virtual 0x291 0x3ae 27 3 547793 550817 about an as check correctly earlier enrolling enrollment environ environment follow following for i im loading logging logs now on post problems production request seeing servers started to up url when with works",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "24": 1
+      }
+    },
+    {
+      "link": "https://derflounder.wordpress.com/2026/12/11/deploying-jamf-app-catalog-apps-on-macos-golden-gate-using-blueprints-in-jamf-pro/",
+      "title": "Deploying Jamf App Catalog apps on macOS Golden Gate using Blueprints in Jamf Pro",
+      "description": "One of the management options Jamf Pro now provides with Blueprints is using DDM declarations to deploy both apps from Jamf’s Jamf App Catalog or from Apple’s App…",
+      "date": "2026-12-11",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>One of the management options Jamf Pro <a href=\"https://learn.jamf.com/r/en-US/jamf-pro-blueprints-configuration-guide/2026-12-08\">now provides with Blueprints</a> is using DDM declarations to <a href=\"https://learn.jamf.com/r/en-US/jamf-pro-blueprints-configuration-guide/App_Distribution_in_Blueprints\">deploy both apps from Jamf’s Jamf App Catalog or from Apple’s App Sto…</a></p>",
+      "_words": "and app for macos browser deploy from is jamf jamfs later of one the this to using 14 a apples apps as available being below blueprints both catalog choosing chrome ddm declarations deployments details documentation example free googles im in jump lists macs management method more now options or please pro provides running see should so sonoma store supported web which with work x",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://derflounder.wordpress.com/2026/12/08/enabling-post-quantum-key-exchange-for-ssh-on-macos-golden-gate/",
+      "title": "Enabling post-quantum key exchange for SSH on macOS Golden Gate",
+      "description": "Over the past week, warnings about the need to move to post-quantum encryption have been posted by the US National Security Agency as well as concerned parties like…",
+      "date": "2026-12-08",
+      "topics": [
+        "post-quantum",
+        "ssh"
+      ],
+      "description_html": "<p>Over the past week, warnings about the need to move to post-quantum encryption have been posted by the <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">US National Security Agency</a> as well as concerned parties like <a href=\"https://openai.com/index/joint-statement-post-quantum-cryptography/\">A…</a></p>",
+      "_words": "to apple quantum the algorithms approach as cryptographic post with a about adopted agency allows amazon and anthropic been by c classical combining compatibility concerned cryptography devices encryption established existing has have hybrid including like macs maintain move national need new on openai others over parties past posted rely secure security services that this us warnings week well",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

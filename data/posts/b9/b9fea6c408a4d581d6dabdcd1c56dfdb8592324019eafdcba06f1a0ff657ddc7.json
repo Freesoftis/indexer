@@ -1,0 +1,57 @@
+{
+  "url": "https://nrdblog.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://nrdblog.bearblog.dev/2023-goty/",
+      "title": "Ranking Retrospective: 2023 GOTY",
+      "description": "I wasn't tracking my GOTY in 2023 here. So, now I can rank it with some hindsight! The Legend of Zelda: Tears of the Kingdom 20 Minutes Till Dawn Pikmin 4 Super…",
+      "date": "2026-12-13",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>I wasn't tracking my GOTY in 2023 here. So, now I can rank it with some hindsight!</p> <ol> <li>The Legend of Zelda: Tears of the Kingdom</li> <li>20 Minutes Till Dawn</li> <li>Pikmin 4</li> <li>Super Mario…</li></ol>",
+      "_words": "the of i 20 2023 bros dawn kingdom legend mario minutes outer some super tears till wonder worlds zelda 4 april below brotato can champions company crab dave diver february forgetting games goty have here hindsight hogwarts in it june legacy lethal listed march may moonring my novembe now october pikmin played probably rank september so tracking voidigo wasnt with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://nrdblog.bearblog.dev/2024-goty/",
+      "title": "Ranking Retrospective: 2024 GOTY",
+      "description": "I wasn't tracking my GOTY in 2024 here. So, now I can rank it with some hindsight! Honestly in retrospect, it was kind of a weak year for me. Peglin The Legend of…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "<p>I wasn't tracking my GOTY in 2024 here. So, now I can rank it with some hindsight!</p> <p>Honestly in retrospect, it was kind of a weak year for me.</p> <ol> <li>Peglin</li> <li>The Legend of Zel…</li></ol>",
+      "_words": "the of i 2024 and balatro coffin dice guardsmen in it knock legend lid lil on peglin some zelda a august below can drift e echoes february fold for forgetting games goty have here hindsight honestly january june kind listed march me my nova now peach played princess probably rank recesses retrospect september showtime slice so tracking was wasnt weak wisdom with year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://nrdblog.bearblog.dev/2026-goty/",
+      "title": "My 2026 GOTY",
+      "description": "I play a lot of video games each year, and lots of new releases from smaller developers. This year I played 33 new releases. Here are some notable ones. Honorable…",
+      "date": "2026-12-07",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>I play a lot of video games each year, and lots of new releases from smaller developers. This year I played 33 new releases. Here are some notable ones.</p> <ul> <li>Honorable Men…</li></ul>",
+      "_words": "of a and i this game mix my new releases the to year 33 5 about am are block brain cesto crawling demon developers domain dungeon each extraction from games go gunplay has here honorable humor just list looting lord lot lots made mentions modern more most notable off old on one ones only play played probably queens recent school shooters smaller sol some stolen sulfur th third top turn video want when",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

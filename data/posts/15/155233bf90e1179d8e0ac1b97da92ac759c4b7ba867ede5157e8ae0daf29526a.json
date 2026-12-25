@@ -1,0 +1,65 @@
+{
+  "url": "https://briansunter.com/index.xml",
+  "posts": [
+    {
+      "link": "https://briansunter.com/projects/opencode-recent-folders",
+      "title": "OpenCode Recent Folders",
+      "description": "Run /folders to jump back into a directory without remembering its full path. The picker groups folders by their last activity, marks the current directory, and lets…",
+      "date": "2026-11-27",
+      "topics": [
+        "folders",
+        "ai-coding"
+      ],
+      "description_html": "<p></p><p>Run <code>/folders</code> to jump back into a directory without remembering its full path. The picker groups folders by their last activity, marks the current directory, and lets…</p>",
+      "_words": "the to a directory and by folders last path press session about above activity already back connected ctrl current draws enter f favorites folder from full groups into its jump knows lets list marks name new not of opencode or picker pin plugin project projects ready recency remembering restarts run search selected server sessions start survive switch their there title without you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://briansunter.com/projects/opencode-session-tabs",
+      "title": "OpenCode Session Tabs",
+      "description": "Session Tabs is for picking up conversations you’ve already started. Run /tabs to search top-level sessions across projects on the connected OpenCode server. Preview…",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-coding",
+        "browser-tabs",
+        "ai-agents"
+      ],
+      "description_html": "<p></p><p>Session Tabs is for picking up conversations you’ve already started. Run <code>/tabs</code> to search top-level sessions across projects on the connected OpenCode server. Preview…</p>",
+      "_words": "a tabs sessions the to for of open run save set tab you across agent already an and as background can choose connected conversations current each exchange focused group in instead is later latest level named never on opencode opening or picking preview projects prompt reopen resumes search searching select sends server sess session several started stays switch them top unless up workspaces your youve",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://briansunter.com/projects/opencode-context-doctor",
+      "title": "OpenCode Context Doctor",
+      "description": "When an OpenCode session gets long, the token count alone doesn’t tell you what to trim. Is it the conversation, a tool that returned a huge result, or the schemas…",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-coding",
+        "llm-tokens",
+        "context-windows"
+      ],
+      "description_html": "<p></p><p>When an OpenCode session gets long, the token count alone doesn’t tell you what to trim. Is it the conversation, a tool that returned a huge result, or the schemas se…</p>",
+      "_words": "the a tool that and context conversation doctor is opencode schemas session size to alone an breaks count dashboard doesnt estimated every from gets history huge in inputs inspect into it long of or outputs parts prompt ranks request resul result returned run schema see sent separately so system tab tell terminal token tools total trim v2 verbose what when with you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

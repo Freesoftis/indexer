@@ -1,0 +1,54 @@
+{
+  "url": "https://isabelroses.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://isabelroses.com/blog/nixos-and-secrets",
+      "title": "NixOS and secrets",
+      "description": "Introduction To start this off I will say that I’ve been using NixOS for 3 years now and I have used the main 6 (or 7 if we include ragenix) secrets management tools…",
+      "date": "2026-05-08",
+      "topics": [
+        "nix",
+        "secrets-management"
+      ],
+      "_words": "i secrets the to your git into main nix nixos on or ragenix repo say this using we 3 6 7 agenix and another any been before but configuration consists crypt directly do filesystem for full further go have if in include introduction its ive loosing machine management n now of off potential private putting reproducibility sops start storing that them tools used want will with writing years",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://isabelroses.com/blog/custom-lib-nixossystem",
+      "title": "My custom lib.nixosSystem",
+      "description": "Introduction I’ve been using NixOS for a while now, and my biggest issue was that I have a lot of machines. Which leads to having a lot of different systems on my…",
+      "date": "2026-04-20",
+      "topics": [
+        "nix"
+      ],
+      "_words": "a my that issue of the to because i lot module new nixos normal over system use we abstraction add and are arises be been biggest but can darwin different dont eval exist fail flake for hardware have having in introduction is issues ive leads lib longer machines modules nix nixossys no now on small so solution some start suddenly systems using was when which while would",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://isabelroses.com/blog/nix-pds-guide",
+      "title": "A NixOS PDS hosting guide",
+      "description": "Introduction Over the last number of days leading up to writing this guide I have been sharing my dotfiles left and right as a way to help people setting up their…",
+      "date": "2025-12-09",
+      "topics": [
+        "nix"
+      ],
+      "_words": "to i as the you a assumptions going guide have my of server this up writing already am and any are assume been before best data days dotfiles for forwards further go help host if introduction its last leading leap left logical made make nixos number over own pds people personal refer right setting shall sharing some start their think understand understanding using way we when which your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

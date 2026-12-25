@@ -1,0 +1,60 @@
+{
+  "url": "https://www.cloudacm.com/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://www.cloudacm.com/?p=5432",
+      "title": "Multi-Tenant Node-RED",
+      "description": "These are steps to have multiple instances of Node-RED on a single host. This post was inspired from this post “Node-Red multiple instances, RPi”,…",
+      "date": "2026-11-28",
+      "topics": [
+        "redis"
+      ],
+      "description_html": "These are steps to have multiple instances of Node-RED on a single host. This post was inspired from this post “Node-Red multiple instances, RPi”, https://pysselilive…",
+      "_words": "a node red instance instances multiple this com https of post primary rpi to 04 2 2019 and another are blogspot buy buymeacoffee can cd coffee copy cp create evaluation flows for from have having headaches host html inspired inst j metzallo9 mkdir new on person pysselilivet save secondary seriously settings single steps testing the these was with your",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.cloudacm.com/?p=5456",
+      "title": "Python Desktop Capture",
+      "description": "This post uses yet another process similar to an earlier post, https://www.cloudacm.com/?p=5414 where the desktop was piped to a MQTT broker. This post will not be…",
+      "date": "2026-10-28",
+      "topics": [
+        "recording",
+        "python",
+        "screenshots"
+      ],
+      "description_html": "This post uses yet another process similar to an earlier post, https://www.cloudacm.com/?p=5414 where the desktop was piped to a MQTT broker. This post will not be re…",
+      "_words": "the to post a an be broker desktop https library mqtt mss python this uses will 5414 about and another as can capture cloudacm com cross data described earlier fast following found here information instead it its libraries more multiple not org p piped platform powershell process project pypi restricted s screen script send similar systems that ultra use was where with www yet",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.cloudacm.com/?p=5424",
+      "title": "Optimizing Node-RED",
+      "description": "I’ve used Node-RED for several years for various odds and ends. Node-RED’s history started with the IBM Emerging Technology Services team and now is a part of the…",
+      "date": "2026-09-28",
+      "topics": [
+        "javascript",
+        "redis"
+      ],
+      "description_html": "I’ve used Node-RED for several years for various odds and ends. Node-RED’s history started with the IBM Emerging Technology Services team and now is a part of the…",
+      "_words": "and the node is to for more of read red with a an are by can comes complexity dashboard developer directly editor emerging ends expose flow foundation frontier history hosting ibm ideal in issues it itself ive limit limits makes now odds on openjs part post proportional push pushing reds services setup several simple started team technology that this those used various where which work years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

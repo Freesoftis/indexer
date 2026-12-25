@@ -1,0 +1,64 @@
+{
+  "url": "https://astrohacker.com/blog/feed.atom.xml",
+  "posts": [
+    {
+      "link": "https://astrohacker.com/blog/2026-12-18-humans-werent-meant-to-be-functions",
+      "title": "Humans Weren't Meant to Be Functions",
+      "description": "I think the most interesting thing about AI is that you can finally automate the guy who writes the functions. That's me. If you wanted to add a field to a form, you…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "ai"
+      ],
+      "description_html": " I think the most interesting thing about AI is that you can finally automate the guy who writes the functions. That's me. If you wanted to add a field to a form, you…",
+      "_words": "the a you and could field me to about add ai as can form give i that who addfield agent an another api automate called change column concerned database do edit far few finally function functions guy id if interesting is it most name now of rules some tests thats then theres thing think tremendous type update wanted was were write writes",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://astrohacker.com/blog/2026-12-18-the-astrohacker-master-plan",
+      "title": "The Astrohacker Master Plan",
+      "description": "I want Astrohacker to be **The Marketplace for Agent Swarms**. I'm writing this down now so you and I can come back and see how much of it I got right. At the…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "swarms",
+        "ai-coding"
+      ],
+      "description_html": " I want Astrohacker to be **The Marketplace for Agent Swarms**. I'm writing this down now so you and I can come back and see how much of it I got right. At the moment,…",
+      "_words": "to you i it the a agent and how want do for if im me of on your agents ai an astrohacker at back be build bunch business buy can coding come consulting down easiest fe figure from get got have help hire ill in instance is make marketplace moment money much now out product project right running see so suppose swarm swarms this use way working writing",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "10": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://astrohacker.com/blog/2026-12-18-goodbye-git-astrohacker-is-on-lore-now",
+      "title": "Goodbye, Git. Astrohacker Is on Lore Now.",
+      "description": "We quit using Git to build Astrohacker. Four days ago I wrote [Why Lore is Better Than Git for Agentic Game…",
+      "date": "2026-12-18",
+      "topics": [
+        "astrojs",
+        "git"
+      ],
+      "description_html": " We quit using Git to build Astrohacker. Four days ago I wrote [Why Lore is Better Than Git for Agentic Game Development](/blog/2026-12-14-why-lore-is-better-than-git-…",
+      "_words": "lore astrohacker game git i we a agentic better code development for is our than to were why 12 14 2026 active agents ago all are blog build check com days do epic everything explaining four from games host id if including itself more moved of on ourselves out pilot projects quit r setting six starting the today up using was well what write wrote",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

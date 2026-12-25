@@ -1,0 +1,53 @@
+{
+  "url": "https://mathematicalcrap.com/feed",
+  "posts": [
+    {
+      "link": "https://mathematicalcrap.com/2026/12/19/the-nike-method/",
+      "title": "The Nike Method",
+      "description": "As regular readers will know, I like to use gimmicks in my teaching. I don’t think gimmicks are by any means necessary, and two of my teaching heroes were very…",
+      "date": "2026-12-18",
+      "topics": [
+        "teaching"
+      ],
+      "description_html": "<p></p> <p>As regular readers will know, I like to use <a href=\"https://mathematicalcrap.com/2023/05/09/do-you-gotta-get-a-gimmick/\">gimmicks</a> in my teaching. I don’t think gimmicks are by any means necessary, and two of my <a href=\"https://mathematicalcrap.com/2020/08/31/building-a-bridge-to-the-twentieth-century/\">teaching heroes</a> were very tradit…</p>",
+      "_words": "i and gimmicks my the judiciously of specific teaching think to very a about any are arguing as back be biss bothered but by can case chosen clarifying clear dont entirely examples favourites free general gimmick have heroes ill im in is know like means necessary not one readers regular stick sure that there traditional two use used value was well were when which while will wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mathematicalcrap.com/2026/12/14/twenty-mathematical-questions/",
+      "title": "Twenty Mathematical Questions",
+      "description": "I’m working on a post (or ten), and this is a pre-post in preparation. Below are twenty mathematical questions, at least a few of which are likely to be familiar,…",
+      "date": "2026-12-13",
+      "topics": [
+        "math"
+      ],
+      "description_html": "<p></p> <p>I’m working on a post (or ten), and this is a pre-post in preparation. Below are twenty mathematical questions, at least a few of which are likely to be familiar, for…</p>",
+      "_words": "a are questions the to i of readers am and in is post also answer at be because below but course deliberately effectively employing encouraged familiar few for from how im interested invited know least like likely mathematical more neutral on one or point ponder pre preparation regard regarded solve teaching ten term thing this twenty view whether which working would you",
+      "_counts": {
+        "0": 4,
+        "5": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mathematicalcrap.com/2026/12/13/posww-63-vcaas-error-barbarism/",
+      "title": "PoSWW 63: VCAA’s Error Barbarism",
+      "description": "From the Assessment Guide (W,I) for the (non-calculator)…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<p></p> <p>From the <a href=\"https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2023-NHT-SM1-assessment-guide.docx\">Assessment Guide</a> (W,I) for the (non-calculator) <a href=\"https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023SM1-nht-w.pdf\">…</a></p>",
+      "_words": "1 for the why 2026 and assessment calculator exam from god guide i idiocy knows mathematics non only persists seemingly sm specialist this vcaa w with",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

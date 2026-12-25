@@ -1,0 +1,48 @@
+{
+  "url": "https://www.nagelphotography.com/recent.rss",
+  "posts": [
+    {
+      "link": "https://www.nagelphotography.com/p751218181",
+      "title": "Murals and Signs",
+      "description": "This is a collection of murals…",
+      "date": "2026-12-14",
+      "topics": [
+        "signage",
+        "art"
+      ],
+      "description_html": "<p><a href=\"https://www.nagelphotography.com/p751218181\"></a></p><p>This is a collection of murals…</p>",
+      "_words": "a and collection during found i interesting is murals my nashville of signs that this to visit",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.nagelphotography.com/p907653129",
+      "title": "Parthenon",
+      "description": "The Parthenon building in Nashville that is a full-scale replica of the…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p><a href=\"https://www.nagelphotography.com/p907653129\"></a></p><p>The Parthenon building in Nashville that is a full-scale replica of the o…</p>",
+      "_words": "the and in of parthenon a athens building full greece how i interacted is light most my nashville original photographing pillars replica scale shadows spent stairs that there time with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.nagelphotography.com/p944701942",
+      "title": "Nashville Architectural Abstracts",
+      "description": "Nashville offered many…",
+      "date": "2026-12-14",
+      "topics": [
+        "architecture"
+      ],
+      "description_html": "<p><a href=\"https://www.nagelphotography.com/p944701942\"></a></p><p>Nashville offered many inte…</p>",
+      "_words": "abstracts architectural buildings creating for interesting many nashville offered",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

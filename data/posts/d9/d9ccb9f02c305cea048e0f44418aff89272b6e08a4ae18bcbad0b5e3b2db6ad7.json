@@ -1,0 +1,61 @@
+{
+  "url": "https://lowpolybrainblasts.pika.page/posts_feed",
+  "posts": [
+    {
+      "link": "https://lowpolybrainblasts.pika.page/posts/how-do-i-get-to-scale",
+      "title": "How do i get to “Scale”?",
+      "description": "Perpetually stuck in motion As a software professional working in a business-heavy environment, the term “at scale” is used often. How does our business model…",
+      "date": "2026-12-17",
+      "topics": [
+        "scalability",
+        "business-strategy"
+      ],
+      "description_html": " <p><em>Perpetually stuck in motion</em></p> <p>As a software professional working in a business-heavy environment, the term “at scale” is used often. </p> <blockquote><p>How does our business model perform…</p></blockquote>",
+      "_words": "scale at a how we and as business does id in of our perform that to ab all ambitions architecture challenges developer environment experience face goals got have heavy hold ideas is ive like lots love might model motion often or perpetually personal professional project reach risks see software some stuck talk technology term the they this type up used what when with working",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://lowpolybrainblasts.pika.page/posts/quick-hit-thoughts",
+      "title": "Quick Hit Thoughts",
+      "description": "… Thoughts from a midday walk (a reflection from future self: take these thoughts raw, with a strong glass of –) Capitalism is incongruent with culture You’ve got to…",
+      "date": "2026-12-17",
+      "topics": [
+        "culture",
+        "wealth"
+      ],
+      "description_html": " <p>…</p> <p>Thoughts from a midday walk <br>(a reflection from future self: take these thoughts raw, with a strong glass of –)</p> <ul> <li><p>Capitalism is incongruent with culture</p></li> <li><p>You’ve got to…</p></li></ul>",
+      "_words": "a culture the is to with capitalism from have in incongruent its of people that thoughts wealth white accumula aphorism are be but class community distills dont endless experienced facet freedom future glass got high i little lived midday not once peace raw refers reflection self strong take terms these this upper walk week youve",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://lowpolybrainblasts.pika.page/posts/the-future-of-the-web-is-user-manipulation",
+      "title": "The Future of the Web is User Manipulation",
+      "description": "It might not be what you think… click click point I have noticed a little trend in many of the big tech bois new chatbot apps: They really want you to move things…",
+      "date": "2026-12-15",
+      "topics": [
+        "the-web",
+        "chatbots"
+      ],
+      "description_html": " <p><em>It might not be what you think…</em></p> click click point <p>I have noticed a little trend in many of the big tech bois new chatbot apps:</p> <p>They really want you to <em>move things aro…</em></p>",
+      "_words": "and the many of a apps click have i in they what you any around artificially be been best big bois caring chatbot come control couldnt customizable docks find for generations heck if illusion intere it knows labs little mascot might more move new not noticed now operating point really respecting science self sidebars superuser systems tech that things think to toolbars trend tried up want whatever with workbars",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

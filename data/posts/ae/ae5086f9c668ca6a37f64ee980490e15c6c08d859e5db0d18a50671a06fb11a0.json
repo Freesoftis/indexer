@@ -1,0 +1,57 @@
+{
+  "url": "https://bbpress.org/feed/",
+  "posts": [
+    {
+      "link": "https://bbpress.org/blog/2026/12/bbpress-2-6-25-is-out/",
+      "title": "bbPress 2.6.25 is out!",
+      "description": "bbPress 2.6.25 is available now. This maintenance release gives you a choice about how your forums send subscription emails. One reply to a topic with 800…",
+      "date": "2026-12-19",
+      "topics": [
+        "subscriptions"
+      ],
+      "description_html": "<p>bbPress 2.6.25 is available now. This maintenance release gives you a choice about how your forums send subscription emails.</p> <p>One reply to a topic with 800 subscribers…</p>",
+      "_words": "a in 2 6 800 emails subscribers to 25 bbpress for groups of one send the topic with you 20 24 40 about and available back bcc bee by choice could default forums get gives goes group how is link little lot mail mailb maintenance news no now password public release reply sending separate subscription thats this those unsubscribe upgrade when without would your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://bbpress.org/blog/2026/12/bbpress-2-6-24-is-out/",
+      "title": "bbPress 2.6.24 is out!",
+      "description": "bbPress 2.6.24 is available now. This security and maintenance release restores subscription emails on affected sites and strengthens permission checks. Please…",
+      "date": "2026-12-15",
+      "topics": [
+        "email",
+        "subscriptions"
+      ],
+      "description_html": " <p>bbPress 2.6.24 is available now. This security and maintenance release restores subscription emails on affected sites and strengthens permission checks. Please update…</p>",
+      "_words": "and 2 6 to 24 a bbpress if now you your 23 addresses affected available because by checked checks default each email emails empty field for forums h have in is log mail mailers maintenance may n needs new nobody notifications on other permission please private rejected release replies restores resubscribe security seen sends separate sites some stay strengthens subscriber subscribers subscription the there this topics update was",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://bbpress.org/blog/2026/12/bbpress-2-6-23-is-out/",
+      "title": "bbPress 2.6.23 is out!",
+      "description": "bbPress 2.6.23 was released on December 1, 2026. It is a security and maintenance release. Everyone running bbPress should update. This release strengthens forum…",
+      "date": "2026-12-01",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": " <p>bbPress 2.6.23 was released on December 1, 2026. It is a security and maintenance release. Everyone running bbPress should update. </p> <p>This release strengthens forum visi…</p>",
+      "_words": "and bbpress forum it maintenance release visibility 1 2 2026 23 6 a across also block buddypress checks code collections converted december destination emails everyone feeds fixes formatting forums improve inherited is keeps link listings media moderator moved on password profile public redirects released replies rest rules running security should strengthens subscription their this topics update updates was widgets within",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

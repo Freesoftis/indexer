@@ -1,0 +1,59 @@
+{
+  "url": "https://leadership.garden/rss/",
+  "posts": [
+    {
+      "link": "https://leadership.garden/ai-stonks/",
+      "title": "Lies, Damned Lies and Statistics",
+      "description": "This week my LinkedIn feed turned into one chart (I know, I know, why am I reading LinkedIn... fair.). Jean-Michel Lemieux, freshly back at Shopify, posted a graph…",
+      "date": "2026-12-18",
+      "topics": [
+        "linkedin",
+        "pull-requests"
+      ],
+      "description_html": "<p>This week my LinkedIn feed turned into one chart (I know, I know, why am I reading LinkedIn... fair.).</p><p>Jean-Michel Lemieux, freshly back at Shopify, posted a graph of…</p>",
+      "_words": "i 000 a of graph had know linkedin over the to week 10 13 35 70 almost am around at back by caption chart climbing depressing dreaming eighteen engineering fair feed fell follow freshly from half he his in incidents into it jean leaders lemieux merged michel months my nothing number one per posted prs pull reading requests reshared said same serious shopify software spent th that this thursday turned while why years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://leadership.garden/org-flattening/",
+      "title": "Org Flattening Is a Decision Problem",
+      "description": "Count the Decisions, Not the Managers In March, Meta set up a new engineering organization called Applied AI and built it with up to fifty people per manager. The…",
+      "date": "2026-12-05",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p><strong><em>Count the Decisions, Not the Managers</em></strong></p><p>In March, Meta set up a new engineering organization called Applied AI and built it with up to fifty people per manager. The inte…</p>",
+      "_words": "the a meta to and managers not of reported them up 000 7 again ai applied as asking bug built business by called comment count decisions declined dont engineering engineers feature fifty former had i in insider internal it journal k later like manage manager march memo months new organization people per presented ratio roughly set several six some started street that they transferred wall whether with would",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://leadership.garden/ai-speed/",
+      "title": "On AI Speed Claims",
+      "description": "Most weeks someone tells me AI made them faster. They built a thing in a weekend that would have taken a month in the before times, and they could never have done it…",
+      "date": "2026-11-29",
+      "topics": [
+        "ai",
+        "speed"
+      ],
+      "description_html": "<p>Most weeks someone tells me AI made them faster. They built a thing in a weekend that would have taken a month in the before times, and they could never have done it…</p>",
+      "_words": "a the they i is ai an and have in it that think weekend you about against answer ask based before belief built claim compare contract could did done engineering faster for has how if its know made me month most mostly never obvious of on org pause post recent renew run sentence some someone taken tells them then thing this times to tool tooling usually version weeks what without would youre",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

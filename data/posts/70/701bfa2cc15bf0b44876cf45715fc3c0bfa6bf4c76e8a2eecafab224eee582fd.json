@@ -1,0 +1,59 @@
+{
+  "url": "https://hellostu.xyz/rss-feed.xml",
+  "posts": [
+    {
+      "link": "https://hellostu.xyz/posts/can-we-draw-lines-between-the-work-and-the-maker/",
+      "title": "Can We Draw Lines Between the Work and the Maker?",
+      "description": "Posted in: Rest Tagged: indieweb , public-service , ethics , reflection Given I’m on a break from university studies over Christmas, I was casting around for things…",
+      "date": "2026-12-18",
+      "topics": [
+        "indieweb"
+      ],
+      "description_html": "<p><strong>Posted in:</strong> <a href=\"https://hellostu.xyz/rest/?utm_source=rss&amp;utm_medium=feed\">Rest</a></p><p><strong>Tagged:</strong> <a href=\"https://hellostu.xyz/tags/indieweb/?utm_source=rss&amp;utm_medium=feed\">indieweb</a>, <a href=\"https://hellostu.xyz/tags/public-service/?utm_source=rss&amp;utm_medium=feed\">public-service</a>, <a href=\"https://hellostu.xyz/tags/ethics/?utm_source=rss&amp;utm_medium=feed\">ethics</a>, <a href=\"https://hellostu.xyz/tags/reflection/?utm_source=rss&amp;utm_medium=feed\">reflection</a></p><p>Given I’m on a break from university studies over Christmas, I was casting around for things to wri…</p>",
+      "_words": "a and i the to host indieweb on things write about across anyone around back blogging brain break came can carnival casting christmas consumption engaging ethics everything for from given im in into it keep linking mince monthly my need other over personal picks pie posted practice prompt public pulls reflection response rest service site studies tagged than theme together university want was where with work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://hellostu.xyz/posts/10-years-on-the-job/",
+      "title": "10 Years on the Job",
+      "description": "Posted in: Work Tagged: consulting , work , public-service , reflection So in the last couple of weeks I hit my 10-year work anniversary at TPXimpact . That feels…",
+      "date": "2026-12-16",
+      "topics": [
+        "careers"
+      ],
+      "description_html": "<p><strong>Posted in:</strong> <a href=\"https://hellostu.xyz/work/?utm_source=rss&amp;utm_medium=feed\">Work</a></p><p><strong>Tagged:</strong> <a href=\"https://hellostu.xyz/tags/consulting/?utm_source=rss&amp;utm_medium=feed\">consulting</a>, <a href=\"https://hellostu.xyz/tags/work/?utm_source=rss&amp;utm_medium=feed\">work</a>, <a href=\"https://hellostu.xyz/tags/public-service/?utm_source=rss&amp;utm_medium=feed\">public-service</a>, <a href=\"https://hellostu.xyz/tags/reflection/?utm_source=rss&amp;utm_medium=feed\">reflection</a></p><p>So in the last couple of weeks I hit my 10-year work anniversary at <a href=\"https://www.tpximpact.com/\">TPXimpact</a>. That feels like quit…</p>",
+      "_words": "a in the work as at company consulting i like of 10 25 about actually and anniversary before client couple decade deliv feels felt for futuregov good hit id it ive joining last long my people posted practice product public quite rarely reason reflect reflection same service sitting so started stayed still stint strong tagged technically that them though to tpximpact was weeks when with worked world year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://hellostu.xyz/posts/artificial-voices-fun-useful-terrifying/",
+      "title": "Artificial Voices: Fun, Useful, and Slightly Terrifying",
+      "description": "Posted in: Play Tagged: ai , voice , learning-design , experiment , security I was messing around in Google AI Studio recently for a PGDip prototype - building a…",
+      "date": "2026-12-10",
+      "topics": [
+        "voice-interfaces",
+        "chatbots",
+        "speech-to-text"
+      ],
+      "description_html": "<p><strong>Posted in:</strong> <a href=\"https://hellostu.xyz/play/?utm_source=rss&amp;utm_medium=feed\">Play</a></p><p><strong>Tagged:</strong> <a href=\"https://hellostu.xyz/tags/ai/?utm_source=rss&amp;utm_medium=feed\">ai</a>, <a href=\"https://hellostu.xyz/tags/voice/?utm_source=rss&amp;utm_medium=feed\">voice</a>, <a href=\"https://hellostu.xyz/tags/learning-design/?utm_source=rss&amp;utm_medium=feed\">learning-design</a>, <a href=\"https://hellostu.xyz/tags/experiment/?utm_source=rss&amp;utm_medium=feed\">experiment</a>, <a href=\"https://hellostu.xyz/tags/security/?utm_source=rss&amp;utm_medium=feed\">security</a></p><p>I was messing around in <a href=\"https://aistudio.google.com/\">Google AI Studio</a> recently for a <a href=\"https://fenbrook-safety-chat.web.app/\">PGDip prototype</a> - building a little wor…</p>",
+      "_words": "a ai and google i in like now through voice all apps around artificial as brand building by chat clicking clips could design devices experiment for gemini generation have heard home human interface isnt it just learners learning little messing more new of online part pgdip play playing posted prototype provided rather recently scenario security siri slides soun started studio tagged talk than voices was weve where with working",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://carette.xyz/index.xml",
+  "posts": [
+    {
+      "link": "https://carette.xyz/posts/money_vs_justice/",
+      "title": "The irony behind Anna's Archive shutdown",
+      "description": "Updated : Included TIME reference for Dario Amodei. Anna’s Archive shut down a few days ago. Locked out of its servers by what looks like an enforcement action, with…",
+      "date": "2026-12-18",
+      "topics": [
+        "web-archiving"
+      ],
+      "description_html": "<p><strong>Updated</strong>: Included TIME reference for Dario Amodei.</p> <p><a href=\"https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/\">Anna’s Archive shut down</a> a few days ago. Locked out of its servers by what looks like an enforcement action, with n…</p>",
+      "_words": "a and for of the 2011 24 4 8 aaron about academic action activist ago amodei an anna annas archive articles by claiming dario days down downloaded else enforcement everyone farewell few free from gone had he in included indicted is it its jstor like locked looks made make me million mits network nobody old out programmer reference research responsibility servers short shut signed site someone swartz team think through time to updated was what with year",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://carette.xyz/posts/damage_control/",
+      "title": "Damage control",
+      "description": "Every week another package I could have installed turns out to be malicious. A few months ago I wrote about the open garbage : people shipping code nobody wrote and…",
+      "date": "2026-12-18",
+      "topics": [
+        "software",
+        "security"
+      ],
+      "description_html": "<p>Every week another package I could have installed turns out to be malicious.</p> <p>A few months ago I wrote about <a href=\"https://carette.xyz/posts/the_open_garbage\">the open garbage</a>: people shipping code nobody wrote and no…</p>",
+      "_words": "a an i to and be can library llm nobody the wrote able about agent ago ai another answer as backdoor code could detect dirty even every few five for foundational garbage give have hide however inside installed is it its less malicious might minutes months more not on open opinion out own package people person read reading shipping since software talented tempting then things trust turns under very vouching week with you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "description": "I wanted to compare two laptops on different GPU operations, related to deep learning. The two laptops I compared are: the MacBook Air M2 (8 CPU cores: 4 performance…",
+      "date": "2026-12-05",
+      "topics": [
+        "macbooks",
+        "gpu",
+        "benchmarks"
+      ],
+      "description_html": "<p>I wanted to compare two laptops on different GPU operations, related to deep learning.<br> The two laptops I compared are:</p> <ul> <li>the <a href=\"https://www.notebookcheck.net/Apple-MacBook-Air-M2-Entry-Review-A-very-good-but-too-expensive-daily-MacBook.636637.0.html\">MacBook Air M2</a> (8 CPU cores: 4 performance…</li></ul>",
+      "_words": "the to 4 8 cores gpu i 7 air an be intel laptops macbook two ultra with 1 14iph11 16gb 27 355 45 4p a advantage and are both compare compared core cpu deep different e efficiency equal expected fedora for honest integrated learning lenovo linux low m2 machines macos memory of on operations performance power related roughly silverblue slight slim unified wanted xe3 yoga",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

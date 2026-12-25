@@ -1,0 +1,60 @@
+{
+  "url": "http://www.antipope.org/charlie/blog-static/atom.xml",
+  "posts": [
+    {
+      "link": "http://www.antipope.org/charlie/blog-static/2026/11/welcome-to-the-idiocracy.html",
+      "title": "Welcome to the Madhouse",
+      "description": "Via Ars Technica, it is reported that the FCC has authorized SpaceX to deploy 1 million satellites . It's to be \"a constellation of up to 1 million Starmind…",
+      "date": "2026-12-19",
+      "topics": [
+        "satellites",
+        "space-data-centers"
+      ],
+      "description_html": " <p>Via Ars Technica, it is reported that <a href=\"https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/\">the FCC has authorized SpaceX to deploy 1 million satellites</a>. It's to be \"a constellation of up to 1 million Starmind satellites…</p>",
+      "_words": "the to 1 of satellites up 000 50 constellation million within years 11 6 a according ars as assum authorized bbc be by centers data deploy deployed designed do fcc first fold fully get has if in increase is it its job lets license number numbers on orbit orbital reported requires roughly satellite serve some spacex starmind technica that them this via with would",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://www.antipope.org/charlie/blog-static/2026/08/crib-sheet-the-regicide-report.html",
+      "title": "Crib sheet: The Regicide Report",
+      "description": "The Regicide Report came out in January 2026. Traditionally I wait for the paperback before writing one of these spoiler-laden crib sheets, but there won't be a US…",
+      "date": "2026-12-17",
+      "topics": [
+        "books"
+      ],
+      "description_html": " <p><em>The Regicide Report</em> came out in January 2026. Traditionally I wait for the paperback before writing one of these spoiler-laden crib sheets, but there won't be a US pa…</p>",
+      "_words": "the of a and one to be dont it paperback wait you 2026 acb arc before boy but came conventional crib edition end files for have here i if in including intended is isnt january laden laundry ma main new nine not novellas novels number originally out over ran regicide report runs sheets short so spoiler stories story there these through traditionally uk until us want was which wont writing year",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://www.antipope.org/charlie/blog-static/2026/11/the-circus-is-leaving-town.html",
+      "title": "The Circus is Leaving Town",
+      "description": "I am in Madrid, listening to an unexpected deluge of rain and waiting to go to my next panel at Sui Generis, the literary festival I'm here for, and I gather that on…",
+      "date": "2026-12-15",
+      "topics": [
+        "spain-travel"
+      ],
+      "description_html": " <p>I am in Madrid, listening to an unexpected deluge of rain and waiting to go to my next panel at Sui Generis, the literary festival I'm here for, and I gather that on…</p>",
+      "_words": "the to and i im for is my of on that while also am an at atlantic away back been blogged c deluge do dont falling festival forcibly from gather generis go havent hence here huang in itch ive jensen listening literary madrid making music nearly next novel now office other panel rain refusing side sky so stopped sui teeth this three travelling unexpected urge waiting was weeks work write",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

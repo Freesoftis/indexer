@@ -1,0 +1,58 @@
+{
+  "url": "https://mltechniques.com/feed/",
+  "posts": [
+    {
+      "link": "https://mltechniques.com/2026/12/14/the-zero-backprop-hybrid-dnn-high-dimensional-optimization-without-gradients-or-gpus/",
+      "title": "The Zero-Backprop Hybrid DNN: High-Dimensional Optimization Without Gradients or GPUs",
+      "description": "1 million dimensions in milliseconds: navigating noisy, non-differentiable loss landscapes without a GPU. About this paper Traditional optimizers stall on flat…",
+      "date": "2026-12-14",
+      "topics": [
+        "optimization",
+        "machine-learning"
+      ],
+      "description_html": "<em>1 million dimensions in milliseconds: navigating noisy, non-differentiable loss landscapes without a GPU.</em><strong><br> </strong> <p></p> <h2>About this paper</h2> <p>Traditional optimizers stall on flat platea…</p>",
+      "_words": "and a differentiable dimensions gradient in landscapes loss million minitwins noisy non paper this 1 about against at benchmarks bondingai caio canyons co complex deep deterministic differential flat founder free from gpu granville he introduces maps milliseconds navigating on one optimizer optimizers plateaus powell scipys stall surfaces that to traditional two up vincent without",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://mltechniques.com/2026/12/13/video-new-high-performance-dnn-architecture/",
+      "title": "Video: New High-Performance DNN Architecture",
+      "description": "Here is a short demo of my new MiniTwins DNN architecture: Low memory & fast Deterministic (no gradients, no…",
+      "date": "2026-12-13",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "Here is a short demo of my new MiniTwins DNN architecture: Low memory &amp; fast Deterministic (no gradients, no backpropagation…",
+      "_words": "here no my paper the 1m a adamw against all alternatives architecture backpropagation benchmarks coming comparisons corresponding demo deterministic dimensional dimensions dnn download fast gpu gradients high in includes is low memory minitwins new of on optimizer required scipy short soon upcoming video watch with youtube",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://mltechniques.com/2026/05/25/96-correct-next-token-prediction-with-no-dnn-no-training-auto-distilled-model/",
+      "title": "96% Correct Next Token Prediction, with No DNN, no Training, auto-distilled model",
+      "description": "Over the last 12 months, I’ve built a model to predict the next token and to suggest synonyms or related queries to a user prompt, with 100% correct predictions on…",
+      "date": "2026-05-25",
+      "topics": [
+        "llms",
+        "machine-learning"
+      ],
+      "description_html": "<p>Over the last 12 months, I’ve built a model to predict the next token and to suggest synonyms or related queries to a user prompt, with 100% correct predictions on th…</p>",
+      "_words": "the to training dnns in or a deep is model my neural of with 100 12 albeit alternative and architectures article built correct costly does integrated ive last llm months most need network networks next not now on one over predict predictions prompt provide purpose queries recent related same set shot some suggest synonyms this token user validation version via without",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

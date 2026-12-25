@@ -1,0 +1,56 @@
+{
+  "url": "https://kateto.net/feed/",
+  "posts": [
+    {
+      "link": "https://kateto.net/computational-social-science-r-code/",
+      "title": "Computational social science R code",
+      "description": "This page collects R code and materials from my Computational Social Science course at Rutgers University. The course combines theoretical discussion with hands-on…",
+      "date": "2026-11-10",
+      "topics": [
+        "r-language",
+        "programming"
+      ],
+      "description_html": " <p>This page collects R code and materials from my <em>Computational Social Science</em> course at Rutgers University. The course combines theoretical discussion with hands-on tr…</p>",
+      "_words": "analysis r to a and computational course data for introduction with an apis at both code coding collects combines discussion doctoral experience from gentle hands in include is it just language large learn materials methods models my network offers on page people rutgers science scraping seminar social some starting survey text that the theoretical this those topics training university visualization web",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://kateto.net/network-visualization/",
+      "title": "Static and dynamic network visualization with R",
+      "description": "This is a comprehensive tutorial on network visualization with R. It covers data input and formats, visualization basics, parameters and layouts for one-mode and…",
+      "date": "2025-08-12",
+      "topics": [
+        "visualization"
+      ],
+      "description_html": " <p>This is a comprehensive tutorial on network visualization with R. It covers data input and formats, visualization basics, parameters and layouts for one-mode and bipa…</p>",
+      "_words": "and data the tutorial visualization code for networks on please r a along animated basics below bipartite c cite comprehensive covers download find follow formats full geographic github graphs if input interactive is it layouts links longitudinal maps mode multiplex network one open page parameters pdf rstudio this to use useful version visualizing with you zip",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://kateto.net/network-datasets/",
+      "title": "Network datasets",
+      "description": "Since I started posting network tutorials on this site, people occasionally write to ask about the included example datasets. I also get emails asking where to find…",
+      "date": "2016-05-24",
+      "topics": [
+        "data-wrangling"
+      ],
+      "description_html": " <p>Since I started posting network tutorials on this site, people occasionally write to ask about the included example datasets. I also get emails asking where to find n…</p>",
+      "_words": "to a in or the are datasets for i is network tutorials about also and answer appreciated artificially ask asking but citing data emails example feel find free g get heavily here illustrate included keep linking manageable manipulated mind mostly my occasionally on people posting project quick since site so source started synthetic teaching techniques that them they this trimmed use visualization way where write",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

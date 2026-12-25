@@ -1,0 +1,58 @@
+{
+  "url": "http://danieldelaney.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://danieldelaney.net/ownership/",
+      "title": "It’s harder to own things but you can still do it",
+      "description": "I want a TV. They don’t make TVs anymore. They make Roku and Fire TV machines. 70-inch advertising billboards for our living rooms that spy on us. I want movies.…",
+      "date": "2026-12-15",
+      "topics": [
+        "television",
+        "streaming-services",
+        "media"
+      ],
+      "description_html": "<p>I want a TV. They don’t make TVs anymore. They make Roku and Fire TV machines. 70-inch advertising billboards for our living rooms that spy on us.</p> <p>I want movies. They…</p>",
+      "_words": "a the movies they tv and anymore are dont fire i in make on sell that want 2006 70 advertisements advertising billboards businesses companies desires film for future humans idea idiocracy im inch interested license living machines my not of operating our predicated predicted roku rooms rotating selection spy streaming subordinate system temporary their to tolerate tvs us which would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://danieldelaney.net/normal/",
+      "title": "Free software scares normal people",
+      "description": "I’m the person my friends and family come to for computer-related help. (Maybe you, gentle reader, can relate.) This experience has taught me which computing tasks…",
+      "date": "2025-10-30",
+      "topics": [
+        "videos",
+        "software"
+      ],
+      "description_html": "<p>I’m the person my friends and family come to for computer-related help. (Maybe you, gentle reader, can relate.) This experience has taught me which computing tasks ar…</p>",
+      "_words": "to the but for in normal or people upload video weird will with a and anything are be broadly can come computer computing converting defined do experience facebook family format friends frustrating gentle handbrake has help i im is love maybe me my need often otherwise person play quicktime reader recommend relate related struggle stuff tasks taught that them they this user watch which wont would you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://danieldelaney.net/chat/",
+      "title": "Chat is a bad UI pattern for development tools",
+      "description": "Code forces humans to be precise. That’s good. Computers need precision. But it also forces humans to think like machines. For decades we tried to fix this by making…",
+      "date": "2025-02-03",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Code forces humans to be precise. That’s good. Computers need precision. But it also forces humans to think like machines.</p> <p>For decades we tried to fix this by making…</p>",
+      "_words": "to ai be but forces human humans no programming we a also by change code coding computer computers could decades each english everything finally first fix for friendly good helped higher instructions interfaces into it just language languages level like machines making more need of plain precise precision rules say step still supposed syntax thats the think this thoughts translating tried visual want was wave were what you",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "10": 1
+      }
+    }
+  ]
+}

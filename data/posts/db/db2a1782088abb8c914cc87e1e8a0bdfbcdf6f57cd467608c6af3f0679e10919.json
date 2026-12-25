@@ -1,0 +1,61 @@
+{
+  "url": "https://phabricator.wikimedia.org/phame/blog/feed/9/",
+  "posts": [
+    {
+      "link": null,
+      "title": "How and why we moved our skins to Mustache",
+      "description": "As part of the desktop improvements project we spent time investing in the core code that powers skins. With support from volunteers (the majority of this support…",
+      "date": "2026-01-18",
+      "topics": [
+        "customization"
+      ],
+      "description_html": "<p>As part of the <a href=\"https://www.mediawiki.org/wiki/Reading/Web/Desktop_Improvements\">desktop improvements project</a> we spent time investing in the core code that powers skins. With support from volunteers (the majority of this support com…</p>",
+      "_words": "the to in we a and code core from mediawiki of skin skins support this with ammarpad api architecture as bring changes cologneblue coming data define desktop for generating how identified improvements investing layer legacy line m made majority modern monobook mustache once part patterns place powers project prolific retroactively spent that them time updated use vector volunteers was",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "All code is built",
+      "description": "HEADER CAPTION: The head of the Statue of Liberty on exhibit at the Paris World's Fair, 1878. The statue was built in France ahead of time, shipped overseas in…",
+      "date": "2025-10-28",
+      "topics": [
+        "code",
+        "programming",
+        "programming-history"
+      ],
+      "description_html": "<p><em>HEADER CAPTION: The head of the Statue of Liberty on exhibit at the Paris World's Fair, 1878. The statue was built in France ahead of time, shipped overseas in crates…</em></p>",
+      "_words": "the of in code machine readable statue to 1878 a ahead albert and assembled at been building built by called caption compiling computers crates development domain even evolved exhibit fair fernique france generally head header human image inputs is its liberty m mapping more necessary new on optimized or outputs overseas paris part past process public serve shipped since software source then time was worlds york",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Beacons",
+      "description": "The Reading Web team recently discovered a bug in Firefox wherein a load event is fired when Firefox loads certain pages from its Back-Forward Cache (BFCache). To…",
+      "date": "2023-10-05",
+      "topics": [
+        "firefox",
+        "the-web"
+      ],
+      "description_html": "<p>The Reading Web team recently discovered <a href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=1379762\">a bug in Firefox</a> wherein a load event is fired when Firefox loads certain pages from <a href=\"https://developer.mozilla.org/en-US/Firefox/Releases/1.5/Using_Firefox_1.5_caching\">its Back-Forward Cache (BFCache)</a>. To Jav…</p>",
+      "_words": "the a event page fired firefox for from is load of pages this to and approximately away back background be been before bfcache bug cache certain cornerstone delayed deployment discovered eventlogging extension first forward having in instrumentation its javascript loads months navigated on our pre previews problematic proved reading recently second team those three user web when wherein",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

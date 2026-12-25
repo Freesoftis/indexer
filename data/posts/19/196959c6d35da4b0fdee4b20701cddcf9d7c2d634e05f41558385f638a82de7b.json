@@ -1,0 +1,59 @@
+{
+  "url": "https://jonmagic.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jonmagic.com/posts/ambition-is-the-new-frontier/",
+      "title": "Ambition Is the New Frontier",
+      "description": "A couple of weekends ago, I was out in the yard installing a slide on my daughter’s play structure when I decided to finally deal with my Documents folder. Over 25…",
+      "date": "2026-12-11",
+      "topics": [
+        "folders",
+        "data-storage",
+        "archiving"
+      ],
+      "description_html": "<p>A couple of weekends ago, I was out in the yard installing a slide on my daughter’s play structure when I decided to finally deal with my <code>Documents</code> folder.</p> <p>Over 25 ye…</p>",
+      "_words": "a i my of and couple documents folder id in on the to up was weekends years 25 ago app archive because by collected dated daughters deal decided dump every everything files finally folders fresh give giving hand icloud installing into it mix nearly never old out over pdfs play random scans sl slide sorting spreadsheets start structure synced thirteen thousand when while with worked worth yard",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://jonmagic.com/posts/i-spend-half-my-time-exploring-now/",
+      "title": "I Spend Half My Time Exploring Now",
+      "description": "Last week in Fifteen Years at GitHub , I mentioned that I’ve been spending less time directly implementing software and more time learning, experimenting, and…",
+      "date": "2026-12-07",
+      "topics": [],
+      "description_html": "<p>Last week in <a href=\"https://jonmagic.com/posts/fifteen-years-at-github/\">Fifteen Years at GitHub</a>, I mentioned that I’ve been spending less time directly implementing software and more time learning, experimenting, and working…</p>",
+      "_words": "a and i means sometimes time at it my out that with working actually agents been building calendar coding days directly experimenting exploring fifteen figured for github going half havent how hunch implementing in ive last learning less looking mentioned more people problem prototype reading rough roughly shakes software spend spending talking test these through to walk week what years yet",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jonmagic.com/posts/fifteen-years-at-github/",
+      "title": "Fifteen Years at GitHub",
+      "description": "There are a lot of people I’ve considered mentors over the past fifteen years, whether they knew it or not. Some of them taught me how to write better software.…",
+      "date": "2026-12-03",
+      "topics": [
+        "github",
+        "mentorship",
+        "software-engineering"
+      ],
+      "description_html": "<p>There are a lot of people I’ve considered mentors over the past fifteen years, whether they knew it or not.</p> <p>Some of them taught me how to write better software. Other…</p>",
+      "_words": "a to how ive of people think about and fifteen i lot me software taught the years are as at because been better bit considered dont effective engineer ever experiencing felt github im into it knew lately lead mentors more my not or others over past problems quite r solve some team them there they thinking those time trying we were what whether with work write",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

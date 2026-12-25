@@ -1,0 +1,60 @@
+{
+  "url": "https://rapttor.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://rapttor.wordpress.com/2026/12/19/dream-diary-written-by-the-game/",
+      "title": "A Tuesday, as Written by the Game: Your Dream Diary",
+      "description": "Tuesday You started the day with a cheeseburger you did not eat. You flew to Petra for about a minute. You came back with a stamp, and the stamp is the only thing on…",
+      "date": "2026-12-19",
+      "topics": [
+        "journaling"
+      ],
+      "description_html": "<p><strong>Tuesday</strong></p> <p>You started the day with a cheeseburger you did not eat.</p> <p>You flew to Petra for about a minute. You came back with a stamp, and the stamp is the only thing on…</p>",
+      "_words": "you a the is and on bought for one page stamp that this with about are back but came cheeseburger collected could courier daily day daydreaming diary did dream eat example feud flew ge gift hold how impulse in it looking made minute my not nothing of only own petra pieces purpose real rentals shape slept small started still thing things three through to tuesday two up",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://rapttor.wordpress.com/2026/12/19/invented-tuesday-rehearsal/",
+      "title": "An Invented Tuesday: Rehearsing a Message Before You Send It",
+      "description": "This scene is invented. Dana is not a user, just a person we made up to keep the idea concrete. Tuesday, 6:40 p.m. Dana has a draft open and has deleted the first…",
+      "date": "2026-12-19",
+      "topics": [
+        "drafts"
+      ],
+      "description_html": "<p><em>This scene is invented. Dana is not a user, just a person we made up to keep the idea concrete.</em></p> <p>Tuesday, 6:40 p.m. Dana has a draft open and has deleted the first lin…</p>",
+      "_words": "a is the dana her she to draft first has i if knows one this 40 6 also and at busy but cant colleague concrete could deleted disguise four handing hi idea in invented it its just keep keeps line look m made maybe message not open p person quick really says scene second sends sorry stomach super take tasks that times tuesday up urgent user version wants we what who write yes",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rapttor.wordpress.com/2026/12/19/online-but-broken/",
+      "title": "Online but broken: three myths about a site that loads",
+      "description": "“The site is up.” Three small words, and often wrong. Myth 1: if it returns 200, it works A status code only says the server answered. It does not say what the…",
+      "date": "2026-12-19",
+      "topics": [
+        "the-web"
+      ],
+      "description_html": " <p>“The site is up.” Three small words, and often wrong.</p> <h2>Myth 1: if it returns 200, it works</h2> <p>A status code only says the server answered. It does not say what the server…</p>",
+      "_words": "a is and it that the 200 code not server status up with wrong 0 1 all answered catches check cms crash database does down elses examples fine found framework friendly hacked happy if its myth now of often ok only own page plain prints products proudly real renders returns said say says shop shows site small someone something text three was went what which whose words works",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://quantum-noise.ghost.io/rss/",
+  "posts": [
+    {
+      "link": "https://quantum-noise.ghost.io/should-we-leapfrog-the-terrestrial-data-center-build-out/",
+      "title": "Should we Leapfrog the Terrestrial Data Center Build-out?",
+      "description": "I've been using agents pretty heavily for coding and building, I tried to estimate my usage, I think on average I'm using about 100 W of AI (a typical chat user…",
+      "date": "2026-08-24",
+      "topics": [
+        "space-data-centers"
+      ],
+      "description_html": "<p>I've been using agents pretty heavily for coding and building, I tried to estimate my usage, I think on average I'm using about 100 W of AI (a typical chat user would…</p>",
+      "_words": "i for have of to a agents and on pretty the this using w 0 1 100 about access accounts ai always anthropic average be been building calculated chat coding constant course days doing draw estimate fairly few from fully good hard heavily im int is its ive less like max me month more my number numbers openai per spend stuff than theres these think tokens tried typical unless usage user utilize which would you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://quantum-noise.ghost.io/ai-will-eat-simulation-software-and-this-may-be-bad/",
+      "title": "AI Will Eat Simulation Software (and this may be bad.)",
+      "description": "My lab runs on simulation software. COMSOL for finite element modeling. Lumerical and Tidy3D for photonic FDTD. Sonnet and sometimes Palace for microwave circuits.…",
+      "date": "2026-03-23",
+      "topics": [
+        "simulations",
+        "ai"
+      ],
+      "description_html": "<p>My lab runs on simulation software. COMSOL for finite element modeling. Lumerical and Tidy3D for photonic FDTD. Sonnet and sometimes Palace for microwave circuits. We…</p>",
+      "_words": "and an comsol for of are circuits gets lab photonic we a anything at before can design devices element essential fab fabricated fact fdtd finite hour in it joke lumerical measurement mechanical microwave modeling month my on palace part quantum resonators runs save simulated simulation software some sometimes sonnet stanford students superconducting that the these tidy3d tools verification waveguides",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://quantum-noise.ghost.io/hackweek-2026-what-happens-when-a-physics-lab-stops-research-for-two-weeks/",
+      "title": "Hackweek 2026: What happens when a physics lab stops research for ~two weeks",
+      "description": "Research labs are exciting environments where we learn, discover and invent new things. But they can be weird as well. You can have someone who fabricates…",
+      "date": "2026-02-16",
+      "topics": [],
+      "description_html": "<p></p><p>Research labs are exciting environments where we learn, discover and invent new things. But they can be weird as well. You can have someone who fabricates superconduc…</p>",
+      "_words": "of but the a and can is learn or we who allowed are as at battles be builds by circuits code depth discover enough environments even everything exciting fabricates fine has have invent it just labs laws limits line mathematica matlab mostly never new not operate our outside phd photonic physics pick point qubits research someone superconducting systems that theres they things this time to weird well where whole worse written you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

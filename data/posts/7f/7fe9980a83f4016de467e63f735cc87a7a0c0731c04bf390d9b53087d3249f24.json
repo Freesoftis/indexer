@@ -1,0 +1,61 @@
+{
+  "url": "https://coffee-for-two.com/feed/",
+  "posts": [
+    {
+      "link": "https://coffee-for-two.com/2026/12/18/this-weeks-model-kelsey-lu-who-knows-where-the-times-goes/",
+      "title": "This Week’s Model — Kelsey Lu, “Who Knows Where the Times Goes”",
+      "description": "As is custom, I’m going to hang a “Gone Holidayin'” sign on the front door of this digital establishment for the next couple weeks. I’ll be back to usher in the new…",
+      "date": "2026-12-18",
+      "topics": [
+        "songs"
+      ],
+      "description_html": " <p></p> <p>As is custom, I’m going to hang a “Gone Holidayin'” sign on the front door of this digital establishment for the next couple weeks. I’ll be back to usher in the new y…</p>",
+      "_words": "the of a to couple first in song with actually after and as back band be collins comme custom denny digital door establishment exaltation flurry for front goes going gone hang holidayin ill im including is it judy knows middle new next nineteen on one person recorded release rendition retrospective rock sandy sign sixties soon strawbs this time usher usual versions was weeks where who wrote year",
+      "_counts": {
+        "0": 11,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://coffee-for-two.com/2026/12/17/medium-rotation-show-me-laughing-at-noise/",
+      "title": "Medium Rotation — Show Me; Laughing at Noise",
+      "description": "THAO Show Me (Kill Rock Stars) — Joined by the backing band the Get Down Stay Down, Thao Nguyen released five albums over a dozen years before announcing that the…",
+      "date": "2026-12-18",
+      "topics": [
+        "albums"
+      ],
+      "description_html": " <p></p> <p><strong>THAO Show Me (Kill Rock Stars) — </strong>Joined by the backing band the Get Down Stay Down, Thao Nguyen released five albums over a dozen years before announcing that the gro…</p>",
+      "_words": "the was a that down get in it me of show solo thao to accurate album albums and announcing assumption backing band bears before broad by career creating dozen evidence expected five gar gets group joined just kill life little longer merrill more new nguyen no offing over plenty released rock speculation spent stars stay than thaos thinking time took tune tunesmiths way with working yards years",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://coffee-for-two.com/2026/12/16/then-playing-resident-evil-the-invite-a-talent-for-murder/",
+      "title": "Then Playing — Resident Evil; The Invite; A Talent for Murder",
+      "description": "Resident Evil (Zach Cregger, 2026). I have zero associations with the Resident Evil video games and my brain has let memories of any of the previous film adaptions…",
+      "date": "2026-12-17",
+      "topics": [
+        "zombies",
+        "movies",
+        "horror"
+      ],
+      "description_html": " <p></p> <p><strong><em>Resident Evil </em>(Zach Cregger, 2026).</strong> I have zero associations with the <em>Resident Evil</em> video games and my brain has let memories of any of the previous film adaptions I’…</p>",
+      "_words": "of and the it an evil i is resident to what with zach 2026 a adaptions any associations brain city come comedy cregger creggers drift dubbed entertaining examine film fits fluffily for fully games grand has have horror how if inconsequential infected into ive let mash memories municipality my mythos out previous pumping raccoon rather ready shotguns sight spin tapestry than up video watched zero zombies",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

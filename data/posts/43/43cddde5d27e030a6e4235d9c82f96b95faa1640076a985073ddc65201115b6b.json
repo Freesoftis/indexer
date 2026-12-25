@@ -1,0 +1,61 @@
+{
+  "url": "https://kaka.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://kaka.bearblog.dev/gpu-debugging-in-mojo/",
+      "title": "Silent Failures: Debugging GPU Kernels (NVIDIA) in Mojo 🔥",
+      "description": "Long-form study notes, written December 2026 for Mojo 1.2.0. Every program, sanitizer and debugger output below comes from a real run on NVIDIA GPUs in Google Colab:…",
+      "date": "2026-12-15",
+      "topics": [
+        "nvidia",
+        "cuda",
+        "gpu"
+      ],
+      "description_html": "<p><em>Long-form study notes, written December 2026 for Mojo 1.2.0. Every program, sanitizer and debugger output below comes from a real run on NVIDIA GPUs in Google Colab:…</em></p>",
+      "_words": "and the a for sanitizer 0 1 cuda debugger long programs 07 13 2 2025 2026 3 580 82 an answer are below can colab comes compute december doesnt driver every form from gdb google gpu gpus in it kernel l4 marked memory mojo notes nvidia on output own print program rarely read real reports right run sanitizers setup still study t4 tell tesla theyre trimmed was when where with written wrong you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://kaka.bearblog.dev/most-of-us-are-gpu-poor-but-we-try-not-to-lose-hope/",
+      "title": "Most of Us Are \"GPU-Poor\", but We Try Not to Lose Hope",
+      "description": "Written December 2026 for Mojo 1.2.0, MAX 26.7, pixi, Google Colab CLI 0.8 and the Kaggle API 2.2.5. Every command and output below comes from real runs on December…",
+      "date": "2026-12-15",
+      "topics": [
+        "gpu",
+        "nvidia"
+      ],
+      "description_html": "<p><em>Written December 2026 for Mojo 1.2.0, MAX 26.7, pixi, Google Colab CLI 0.8 and the Kaggle API 2.2.5. Every command and output below comes from real runs on December 1…</em></p>",
+      "_words": "and 2 0 2026 an apple december from gpu kaggle mojo nvidia with 1 14 26 5 7 8 a amd api are assume behavior below but can cli colab comes command debuggers errors every for google gpus ids if later learning m3 macbook max memory most need on one or output pixi placeholders pro profilers program programming real replaced runs session size some sooner the tutorials usernames w warp written you youre",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://kaka.bearblog.dev/parallel-axis-summation-in-mojo/",
+      "title": "A Complete Guide to Parallel Axis Summation in Mojo 🔥",
+      "description": "Updated November 2026 for Mojo 1.2.0. The original post (01 Sep 2025) used GPU APIs that have since moved or been renamed. Both programs below have been compiled and…",
+      "date": "2026-12-14",
+      "topics": [
+        "gpu",
+        "parallel-computing"
+      ],
+      "description_html": "<p><em>Updated November 2026 for Mojo 1.2.0. The original post (01 Sep 2025) used GPU APIs that have since moved or been renamed. Both programs below have been compiled and…</em></p>",
+      "_words": "the a of 0 1 2 been gpu have is mojo on that with 01 2025 2026 along an and apis apple arrays at axis below both changed common compiled dimension encounter end explore for gpus implementations m3 memory most moved multidimensional november one operations or original para post power pro programs reducing renamed run sep shared show since specific summary summation tensor today two updated used well what when working youll",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

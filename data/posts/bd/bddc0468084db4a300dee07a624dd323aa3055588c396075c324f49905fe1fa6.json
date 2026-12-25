@@ -1,0 +1,47 @@
+{
+  "url": "https://yasint.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://yasint.dev/agents-in-secure-processing-environments/",
+      "title": "Can an Agent Work Inside a Secure Processing Environment?",
+      "description": "BioHackathon Europe 2026, Project 24: an AI agent in an SPE…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-agents"
+      ],
+      "_words": "an and the 2026 24 agent ai biohackathon built canaries controls elixir europe evaluation from full harness in leak norway numbers of planted project say spe testbed we what",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://yasint.dev/know-when-to-step-in/",
+      "title": "Know When to Step In",
+      "description": "A meat proxy pastes AI…",
+      "date": "2026-11-23",
+      "topics": [
+        "ai-writing"
+      ],
+      "_words": "a ai answers be dont heres in meat one pastes proxy reading step them to when without",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://yasint.dev/write-an-eval-for-your-agent/",
+      "title": "How to write an eval for your agent",
+      "description": "Learn how to test an AI agent when it…",
+      "date": "2026-08-15",
+      "topics": [
+        "ai-evals",
+        "ai-coding"
+      ],
+      "_words": "an a agent ai answer as desk example gives how it learn never refund same small test the to twice using when you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

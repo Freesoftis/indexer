@@ -1,0 +1,63 @@
+{
+  "url": "https://matteolandi.net/plan.xml",
+  "posts": [
+    {
+      "link": "https://matteolandi.net/plan.html#day-2026-05-13",
+      "title": "2026-05-13",
+      "description": "TIL: you can use `tail` to `cat` multiple files together with a filename header for each. The enchantation: tail -n +1 file1.txt…",
+      "date": "2026-05-14",
+      "topics": [
+        "file-paths",
+        "file-handling"
+      ],
+      "description_html": " <pre>TIL: you can use `tail` to `cat` multiple files together with a filename header for each.\n\nThe enchantation:\n\n    tail -n +1 file1.txt file2.…</pre>",
+      "_words": "txt contents file1 file2 file3 of a filename files multiple tail the 1 7816490 as but can cat com concatenate each enchantation for header headers https include n output section so source stackoverflow til to together use with you",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://matteolandi.net/plan.html#day-2025-06-12",
+      "title": "2025-06-12",
+      "description": "TIL: you can implement Vim-like `v:count` mappings in Tmux using `switch-client` From…",
+      "date": "2025-06-13",
+      "topics": [
+        "tmux"
+      ],
+      "description_html": " <pre>TIL: you can implement Vim-like `v:count` mappings in Tmux using `switch-client`\n\nFrom [GitHub](https://github.com/tmux-plugins/tmux-sessionist/pull/21#issuecomment-34…</pre>",
+      "_words": "tmux bind switch client key ttable1 a e from github t ta to vim 1 100 21 344241576 and binding c can com conf confirmed count create example height heres https i implement in issuecomment its join la like mappings my numeric p pane plugins popup prefixes pull sessionist sessions tested the til use using v working you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://matteolandi.net/plan.html#day-2025-03-12",
+      "title": "2025-03-12",
+      "description": "[Groups Never Admit Failure](https://nav.al/failure) > Groups never admit failure. A group would rather keep living in the mythology of “we were repressed” than ever…",
+      "date": "2025-03-13",
+      "topics": [
+        "failure",
+        "society",
+        "mistakes"
+      ],
+      "description_html": " <pre>[Groups Never Admit Failure](https://nav.al/failure)\n\n&gt; Groups never admit failure. A group would rather keep living in the mythology of “we were repressed” than ever…</pre>",
+      "_words": "admit failure a group never to groups individuals the they we were will al apart are be because but can change dont even eventually ever examples falls find forced hard https im in its keep like living made mind mistake mythology nav of ones only pressed rather repressed than that tries who would wrong",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

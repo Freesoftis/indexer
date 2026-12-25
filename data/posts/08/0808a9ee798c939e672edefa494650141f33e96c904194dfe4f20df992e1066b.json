@@ -1,0 +1,62 @@
+{
+  "url": "https://taloranderson.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://taloranderson.com/blog/how-i-use-jj",
+      "title": "How I use jujutsu vcs",
+      "description": "This is a post documenting my day-to-day workflows with jj ( Jujutsu vcs ). Think of this as an onboarding guide to get up-to-speed fast with jj . This won't be a…",
+      "date": "2026-06-09",
+      "topics": [
+        "jj-vcs",
+        "git"
+      ],
+      "description_html": "<p>This is a post documenting my day-to-day workflows with <code>jj</code> (<a href=\"https://www.jj-vcs.dev/latest/\">Jujutsu vcs</a>).</p> <p>Think of this as an onboarding guide to get up-to-speed fast with <code>jj</code>. This won't be a compre…</p>",
+      "_words": "jj to a is of this with an and be day fast lot undo workflows anything as better commands commits compatible comprehensive control documenting features get git guide has help i it its jujutsu known lesser like make might my onboarding overview post rather rebases seamless shortcuts speed split squash system that thats the think tutorial up use useful vcs version what wont you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://taloranderson.com/blog/one-month-away-from-social-media",
+      "title": "Building a healthy relationship with social media",
+      "description": "I've just finished a month away from social media. It was a refreshing break, and due to a few intentional habits I've been building up over the year, it was much…",
+      "date": "2025-12-08",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>I've just finished a month away from social media. It was a refreshing break, and due to a few intentional habits I've been building up over the year, it was much eas…</p>",
+      "_words": "a it and i at the up didnt feel id ive like much my to was with again all attention away been break building call challenge colleagues do due easier end expected few finished friends from gave grand habits im intentional intentionally just keeping large media month now of often over reclaim refreshing scattered social some still success tech than that too wanted while world year",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://taloranderson.com/blog/ai-valuation",
+      "title": "OpenAI's inflated valuation, as I understand it",
+      "description": "Special thanks to Liz, Kent, and Ian at honeycomb for the discussion that inspired this article. There's a strange thing happening in AI right now. You might've…",
+      "date": "2025-10-10",
+      "topics": [
+        "llms",
+        "openai",
+        "ai-business"
+      ],
+      "description_html": "<p><em>Special thanks to Liz, Kent, and Ian at honeycomb for the discussion that inspired this article.</em></p> <p>There's a strange thing happening in AI right now.</p> <p>You might've heard…</p>",
+      "_words": "the to ai in that a and be is llms right were will about agi an around article at believe bubble claims come continue corner discussion doomed economy for from genera happening heard hitting honeycomb ian improve inspired ive kent liz make might mightve not now of or other revolutionize sense side situation some soon special strange thanks theres these thing things this trying wall world you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

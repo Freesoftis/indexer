@@ -1,0 +1,56 @@
+{
+  "url": "https://www.cyotek.com/feed",
+  "posts": [
+    {
+      "link": "https://www.cyotek.com/blog/tools-we-use-2021-edition?source=rss",
+      "title": "Tools we use - 2021 edition",
+      "description": "Happy New Year! There is no denying it, last year was pretty dour. Although I worked on this, that, and the other, my motivation was at an all time low and I wrote…",
+      "date": "2026-10-24",
+      "topics": [],
+      "description_html": "<p>Happy New Year! There is no denying it, last year was pretty dour. Although I worked on this, that, and the other, my motivation was at an all time low and I wrote vi…</p>",
+      "_words": "and i is on windows year 10 for my of testing that the this virtualized vm was 2021 2022 32bit 64bit 7 all although an any at better blog denying description development didnt dour environment even goals happy here hoping it last low make manage motivation new no nothing operating or other pretty professional progress systems than there time tool top virtually worked wrote",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.cyotek.com/blog/canoscan-lide-100-windows-10-compatibility?source=rss",
+      "title": "CanoScan LiDE 100 Windows 10 and Windows 11 Compatibility",
+      "description": "$(Screenshot:\"https://images.cyotek.com/image/thumbnail/devblog/canoscan-lide-100-windows-11-1g.png\",\"https://images.cyotek.com/image/devblog/canoscan-lide-100-windo…",
+      "date": "2026-09-30",
+      "topics": [
+        "windows"
+      ],
+      "description_html": "<p>$(Screenshot:\"https://images.cyotek.com/image/thumbnail/devblog/canoscan-lide-100-windows-11-1g.png\",\"https://images.cyotek.com/image/devblog/canoscan-lide-100-window…</p>",
+      "_words": "windows 100 11 canoscan lide on the with 1g com cyotek devblog have https i image images is png scanner 10 along although any article canon describes found fully functional it my not observations of officially or quick scanning screenshot su supported tested that this thumbnail trusty versions",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://www.cyotek.com/blog/reading-photoshop-color-swatch-aco-files-using-csharp?source=rss",
+      "title": "Reading Photoshop Color Swatch (aco) files using C#",
+      "description": "Editor's Note: The original version of this article had a bug where RGB channels were divided by 256 instead of 257. Both this article and the downloadable sample…",
+      "date": "2026-03-15",
+      "topics": [
+        "digital-color",
+        "colors"
+      ],
+      "description_html": "<blockquote> <p>Editor's Note: The original version of this article had a bug where RGB channels were divided by 256 instead of 257. Both this article and the downloadable sample hav…</p></blockquote>",
+      "_words": "the a article of to with and by colour have how i in this 256 257 aco articles as bbm been both bug caveat channels deluxepaint describe described divided downloadable editors emptor extension file files fix from going had ill im instead lbm li load map next note original pair photoshop previous read rgb sample save start swatch those updated used usual version very warning were where",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

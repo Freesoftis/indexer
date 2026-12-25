@@ -1,0 +1,59 @@
+{
+  "url": "https://richardgolian.com/feed.php",
+  "posts": [
+    {
+      "link": "https://richardgolian.com/article/wordpress-attack-bots?utm_source=rss&utm_medium=feed&utm_campaign=rss_feed",
+      "title": "An attack on WordPress. Someone is using bots to attack my website, but my website does not use WordPress.",
+      "description": "On 16 December 2026 I saw an unusually high number of visits whose source was unknown in my traffic statistics. Most of them were machines: bots that tried three…",
+      "date": "2026-12-19",
+      "topics": [
+        "bots"
+      ],
+      "description_html": "<p>On 16 December 2026 I saw an unusually high number of visits whose source was unknown in my traffic statistics. Most of them were machines: bots that tried three addr…</p>",
+      "_words": "my of wordpress a addresses is on 2026 in part that three to website 16 all an at belonging bots built by december did exactly flaw had high i it july large lead machines made most not nothing number public same saw share site so source statistics system the them there they this those thro traffic tried try unknown unusually used visits was websites were what whose with",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://richardgolian.com/article/2026-world-internet-where-i-stand?utm_source=rss&utm_medium=feed&utm_campaign=rss_feed",
+      "title": "The end of 2026: the world, the internet, me and what comes next",
+      "description": "A little over ten years ago, on 26 October 2016, I took an oath in the Karolinum in Prague. When I started at the university, I promised that my activity would…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<p>A little over ten years ago, on 26 October 2016, I took an oath in the Karolinum in Prague. When I started at the university, I promised that my activity would benefi…</p>",
+      "_words": "the i in my that a and at benefit oath on ten this world year years 2016 2026 26 activity ago almost an automatically blog done first for formative had high is karolinum life little many more new october of only opportunities over past point post prague private promised recently saw sense several started than things to took truly understood university very was when work would",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://richardgolian.com/article/newsletter-bot-sign-ups?utm_source=rss&utm_medium=feed&utm_campaign=rss_feed",
+      "title": "Is My Newsletter Subscription Data Accurate?",
+      "description": "How I measure whether a newsletter subscription came from a bot, an AI agent or a person In June and July 2026, the number of new daily newsletter subscribers on my…",
+      "date": "2026-12-12",
+      "topics": [
+        "newsletters",
+        "subscriptions"
+      ],
+      "description_html": "<h2>How I measure whether a newsletter subscription came from a bot, an AI agent or a person</h2> <p>In June and July 2026, the number of new daily newsletter subscribers on my b…</p>",
+      "_words": "i my a newsletter own the and from how in of on 2026 93 about according agent ai an analytics before blog bot but by came can collect daily data did find have it july june machines made measure measurement multiplied myself new number or out person privacy respects runs sign store subscribers subscription subscriptions that these through to tool ups way website were whether which work written",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

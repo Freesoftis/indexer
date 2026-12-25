@@ -1,0 +1,59 @@
+{
+  "url": "https://popculturephilosopher.com/feed/",
+  "posts": [
+    {
+      "link": "https://popculturephilosopher.com/swarthmore-college/",
+      "title": "Swarthmore College",
+      "description": "This year will be my thirtieth college reunion at Swarthmore College, outside…",
+      "date": "2026-12-17",
+      "topics": [
+        "universities",
+        "conferences"
+      ],
+      "description_html": "<p>This year will be my thirtieth college reunion at Swarthmore College, outside P…</p>",
+      "_words": "college my this at be book bulletin by chosen for free honored hot im in inclusion mind new outside philadelphia releases reunion seasons swarthmore swarthmoreans that thirtieth type was will year your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://popculturephilosopher.com/pale-fire/",
+      "title": "Pale Fire",
+      "description": "Nabokov is most notorious for his novel Lolita , about an unrepentant child molester’s twisted relationship with his victim, but he wrote a number of other books,…",
+      "date": "2026-12-10",
+      "topics": [
+        "crime-fiction"
+      ],
+      "description_html": "<p>Nabokov is most notorious for his novel <em>Lolita</em>, about an unrepentant child molester’s twisted relationship with his victim, but he wrote a number of other books, with…</p>",
+      "_words": "his and most a book books i in of with about although an approach because both but call child comparing creat critics different do experimental fictional fire for free he hidden interested is lolita masterwork messages meta mind molesters my nabokov notorious novel number one other own pale read recent recently relationship some styles that the themes to true twisted unrepentant variety very victim was ways wide wrote your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://popculturephilosopher.com/papercore/",
+      "title": "Papercore",
+      "description": "Does the world need another niche subgenre? Perhaps not, but consider the utility of genres–they connect a piece of art with the audience most likely to appreciate…",
+      "date": "2026-12-03",
+      "topics": [
+        "genres",
+        "fiction"
+      ],
+      "description_html": "<p><strong>Does the world need another niche subgenre?</strong> Perhaps not, but consider the utility of genres–they connect a piece of art with the audience most likely to appreciate it…</p>",
+      "_words": "the of and a they to are consider have likely not subgenre work also another appreciate art audience books both but can connect consisting danger does existed fans fantasy genre genres going impact inspire is it litera literary most mystery need new niche on otherwise papercore perhaps piece power quite shaping tastes that today utility we where with world would",
+      "_counts": {
+        "0": 10,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

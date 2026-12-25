@@ -1,0 +1,59 @@
+{
+  "url": "https://www.markhw.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.markhw.com/blog/oscars2026",
+      "title": "Predicting Best Picture at the 2026 Academy Awards",
+      "description": "March 9th, 2026 This is definitely the most interesting year that I’ve done this forecast. The SAG, ACE, and WGA awards tightened the race in the final weeks to now…",
+      "date": "2026-01-13",
+      "topics": [
+        "movies",
+        "photo-contests"
+      ],
+      "description_html": " <p><strong>March 9th, 2026</strong></p><p>This is definitely the most interesting year that I’ve done this forecast. The SAG, ACE, and WGA awards tightened the race in the final weeks to now th…</p>",
+      "_words": "a the about chance that wins you another if is or roll theres this 1 17 2 2026 3 33 4 5 50 9th ace after and any awards battle best definitely die done eight final forecast have in interesting it ive leaves march most movies now obaa of one other picture prediction pretty putting race sag side sided simple sinners then tightened to way weeks wga which win year",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.markhw.com/blog/r-py-ppx",
+      "title": "R and Python Together: Refactoring and Prompt Engineering A Previous Case Study, Using the Perplexity API",
+      "description": "I wrote a post last year looking at how to employ tools in LangChain to have GPT-3.5 Turbo access information on the web, outside of its training data. The purpose…",
+      "date": "2024-12-30",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I wrote <a href=\"https://www.markhw.com/blog/r-py-langchain\">a post</a> last year looking at how to employ tools in LangChain to have GPT-3.5 Turbo access information on the web, outside of its training data.</p> <p>The purpose of…</p>",
+      "_words": "the to of post a how i is 3 5 access again and at background best calculate data did dir director employ engineering example features films for gpt have help improving in information its langchain language large last llms looking many me model models motivating my nominee on oscar outside performance picture poor present prompt purpose refactoring revisit saw specifically there this through tools training turbo using web wrote year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.markhw.com/blog/topicmodeling2",
+      "title": "Rethinking How I Do Supervised Topic Modeling, Using ModernBERT and GPT-4o mini",
+      "description": "I wrote a post in July 2023 describing my process for building a supervised text classification pipeline. In short, the process first involves reading the text,…",
+      "date": "2024-12-21",
+      "topics": [
+        "natural-language-processing"
+      ],
+      "description_html": "I wrote a post in July 2023 describing my process for building a supervised text classification pipeline. In short, the process first involves reading the text, writi…",
+      "_words": "a in text the i process vs word and not of pre then to 2023 appear bigram building classification coding content corpus define describing different e filtering first for g guide had having humans involves july label my number on pipeline post processors reading run short stemming stop supervised thematic these thr times tokenizing variety ways words workflowset writing wrote",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

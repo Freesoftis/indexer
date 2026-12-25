@@ -1,0 +1,62 @@
+{
+  "url": "https://davideellis.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://davideellis.wordpress.com/2026/12/16/who-watches-the-watchers/",
+      "title": "Who Watches the Watchers…",
+      "description": "The title of this post comes from a 1989 episode of Star Trek but in this case the thing being watched is the code being created by AI systems and the watchers are,…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-coding",
+        "code-review"
+      ],
+      "description_html": " <p>The title of this post comes from a 1989 episode of Star Trek but in this case the thing being watched is the code being created by AI systems and the watchers are, w…</p>",
+      "_words": "the ai code is that of a and being for i it this to 1989 are as becoming bottleneck but by can capable case claude comes created does episode exactly example far forward from however humans if in isnt massive mean not only post produces question realistic review reviewing same see sho so some star systems thing title trek use vetting watched watchers way well who without write",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "5": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://davideellis.wordpress.com/2026/12/15/i-just-need-a-tool/",
+      "title": "I Just Need a Tool…",
+      "description": "I was doing some testing the other day and needed to get some VTOC information for a dataset. In the old days I’d run IEHLIST and probably eyeball the output or if I…",
+      "date": "2026-12-15",
+      "topics": [
+        "software",
+        "software-tools"
+      ],
+      "description_html": " <p>I was doing some testing the other day and needed to get some VTOC information for a dataset. In the old days I’d run IEHLIST and probably eyeball the output or if I…</p>",
+      "_words": "the i a and it to was what dataset id in input some wanted you aprse basically card cards claude code coming day days doing dont exec eyeball find for frmo get give iehlist if information is keen know little me names needed next old on open or other out output overrode probably quickly read really rexx run s stream tell testing them then unless volser vtoc well which window write",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://davideellis.wordpress.com/2026/12/15/move-over-spielberg/",
+      "title": "Move Over Spielberg…",
+      "description": "Having gotten my little video screen capture app up and running, I used it to record the original software that Claude Code (CC) had written. It did a really good…",
+      "date": "2026-12-15",
+      "topics": [
+        "videos",
+        "recording"
+      ],
+      "description_html": " <p>Having gotten my little video screen capture app up and running, I used it to record the original software that Claude Code (CC) had written. It did a really good job…</p>",
+      "_words": "i it the and to a software very video job my of screen that up used was add app as bad better but can capture cc claude code course decided did do done error exciting good gotten had having how including installed laden little me not occurred original probably put really record right running slow some thought typing wanted wasnt we with written",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "5": 3,
+        "9": 2,
+        "17": 1
+      }
+    }
+  ]
+}

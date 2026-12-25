@@ -1,0 +1,55 @@
+{
+  "url": "https://mm7382.github.io/pec-ai-agent-training/journal-feed-en.xml",
+  "posts": [
+    {
+      "link": "https://github.com/mm7382/pec-ai-agent-training/tree/main/teaching/wifi-detective",
+      "title": "Can one Wi-Fi reading locate the router? Six bilingual Anki cards",
+      "description": "The laptop reads −46.5 dBm. Two router positions predict −46.1 and −46.6.…",
+      "date": "2026-12-18",
+      "topics": [
+        "wifi",
+        "routers"
+      ],
+      "description_html": "The laptop reads −46.5 dBm. Two router positions predict −46.1 and −46.6. W…",
+      "_words": "46 the 1 5 6 a allowance and anki answers can cards check db dbm either for github import into laptop on one or out positions predict reads reveal router rule seats simulated six tomorrow two with you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://mm7382.github.io/pec-ai-agent-training/journal-wifi-band-swap-en.html",
+      "title": "Swap the Wi-Fi bands. Would you move the router?",
+      "description": "One desk, one window chair, two devices on different bands. Swap…",
+      "date": "2026-12-18",
+      "topics": [
+        "routers",
+        "wifi"
+      ],
+      "description_html": "<p><a href=\"https://mm7382.github.io/pec-ai-agent-training/journal-wifi-band-swap-en.html\"></a></p><p>One desk, one window chair, two devices on different bands. Swap 2…</p>",
+      "_words": "two and bands one swap the 2 4 5 a chair desk device devices different exercise explore five ghz limits locations on person print result router see to which window",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://mm7382.github.io/pec-ai-agent-training/journal-wifi-averages-en.html",
+      "title": "Can you average Wi-Fi readings in dBm?",
+      "description": "Five seats, one Wi-Fi router and three different winners. Switch…",
+      "date": "2026-12-17",
+      "topics": [
+        "wifi"
+      ],
+      "description_html": "<p><a href=\"https://mm7382.github.io/pec-ai-agent-training/journal-wifi-averages-en.html\"></a></p><p>Five seats, one Wi-Fi router and three different winners. Switch be…</p>",
+      "_words": "the and three answer average away between changes compare dbm desk different fi five mean methods one power router scoring seat seats see switch take to weakest why wi winners",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

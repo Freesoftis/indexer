@@ -1,0 +1,62 @@
+{
+  "url": "https://vincentdelft.be/rss",
+  "posts": [
+    {
+      "link": "https://vincentdelft.be/post/post_20261219",
+      "title": "MiniMPD 1.0: a small MPD remote control for Android",
+      "description": "{: style=\"max-width: 60%\"; } My music lives on an MPD server, and my phone is the remote control. Yet most remote control apps want far more than a remote control…",
+      "date": "2026-12-19",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<p>{: style=\"max-width: 60%\"; } My music lives on an MPD server, and my phone is the remote control. Yet most remote control apps want far more than a remote control nee…</p>",
+      "_words": "the a control is my remote and background for from music no nothing server 60 access an analytics android answer apps art asks client comes cover daemon else far in internet it lives max minimpd more most mpd needs never notifications on own permission phone phones player running services single small state storage style than that to tracking want width yet your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://vincentdelft.be/post/post_20261205",
+      "title": "Goodbye id_rsa, Hello id_ed25519: Rotating Your SSH Keys Without Locking Yourself Out",
+      "description": "{: style=\"max-width: 60%\"; } Somewhere in your home directory there is a file you created years ago, probably on a laptop you no longer own, by typing ssh-keygen and…",
+      "date": "2026-12-05",
+      "topics": [
+        "ssh",
+        "public-key-crypto"
+      ],
+      "description_html": "<p>{: style=\"max-width: 60%\"; } Somewhere in your home directory there is a file you created years ago, probably on a laptop you no longer own, by typing <a href=\"https://man.openbsd.org/ssh-keygen.1\"><code>ssh-keygen</code></a> and…</p>",
+      "_words": "you the it has is that a and for in never on 60 ago backup bo box by called complained created cupboard directory doors dozens enter exactly failed file forgot home id key keygen laptop longer max nas no of opened own paying pi pressing probably problem production quietly raspberry rsa servers since somewhere ssh still style then there three times typing vps was were width years your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://vincentdelft.be/post/post_20261129",
+      "title": "My TV is in quarantine, how I can find my NAS files again ?",
+      "description": "{: style=\"max-width: 60%\"; } Modern TVs are small computers that run software you don't control, talk to servers you never chose, and update themselves whenever they…",
+      "date": "2026-11-29",
+      "topics": [
+        "television",
+        "nas",
+        "smart-tvs"
+      ],
+      "description_html": "<p>{: style=\"max-width: 60%\"; }</p> <p>Modern TVs are small computers that run software you don't control, talk to servers you never chose, and update themselves whenever they…</p>",
+      "_words": "the and to i of that tv you 60 a access an apps are backups chose computers control could decided dont else enough evening fe full had home house internet it its laptops lg like longer max mine modern moved my nas network never no nothing one own perfectly played printers rest run see servers small software still streaming style talk themselves they tvs update view vlan was whenever width with worked",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

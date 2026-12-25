@@ -1,0 +1,62 @@
+{
+  "url": "https://intothebook.net/feed/atom/",
+  "posts": [
+    {
+      "link": "https://intothebook.net/part-2-ai-explained-for-the-local-church/",
+      "title": "Part 2: AI 101, explained for the non-techy",
+      "description": "This is the second in a series of articles designed to provide a framework for how churches should respond to AI. If you missed our first post, “How Should Churches…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai",
+        "ai-and-books"
+      ],
+      "description_html": " <p>This is the second in a series of articles designed to provide a framework for how churches should respond to AI. If you missed our first post, “How Should Churches A…</p>",
+      "_words": "to ai a of the this churches for how is should tools anyways approach articles at automatic banner broader category check converters designed encompass first framework get google here if in includes into it learning like live lot lumped machine mere missed our out post prefer provide respond second series speech text think tra translate translators use useful utilities video we what word you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://intothebook.net/part-3-how-should-churches-engage-with-ai-if-at-all/",
+      "title": "Part 3: Should the local church engage with AI?",
+      "description": "Last time we examined what ‘AI’ is, what a large language model is, and some of the claims that people have been making about the use (or lack of use) of AI. This…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": " <p><a href=\"https://intothebook.net/part-2-ai-explained-for-the-local-church/\">Last time</a> we examined what ‘AI’ is, what a large language model is, and some of the claims that people have been making about the use (or lack of use) of AI. This rai…</p>",
+      "_words": "the ai use church is of or to with a about at does have local question this what all an and been churchs claims concerned engage examined for how incidental individual its lack language large larger last look making mission model non overlap people purely raises relevant say should some something that time useful we",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "6": 3,
+        "9": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://intothebook.net/part-1-an-ai-primer-for-churches/",
+      "title": "Part 1: An AI Primer for Churches",
+      "description": "Technology is overwhelming. It feels like we are being confronted with more and more ways to ‘stay connected,’ whether it’s augmented reality goggles, computers on…",
+      "date": "2026-12-19",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <p>Technology is overwhelming. It feels like we are being confronted with more and more ways to ‘stay connected,’ whether it’s augmented reality goggles, computers on ou…</p>",
+      "_words": "a ai to all and assistants if is it more or our you ad an any are at augmented being blog brings chat computers confirm confronted connected every everywhere feels for goggles have its like listened magazine on opinion out overwhelming personal podcast post powered read reality rolled seen services stay support technology that theyve us use video watched ways we web whether which whim will with wrists youtube youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

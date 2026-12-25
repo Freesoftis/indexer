@@ -1,0 +1,53 @@
+{
+  "url": "https://flowchainsensei.wordpress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://flowchainsensei.wordpress.com/2026/09/15/emotioneering-revisited/",
+      "title": "Emotioneering Revisited",
+      "description": "Emotioneering Revisited In April 2012 I stood up at the BCS with Chris Matts and made the case for Emotioneering to a room full of software people. The argument was…",
+      "date": "2026-09-15",
+      "topics": [
+        "emotions",
+        "software-engineering"
+      ],
+      "_words": "the a and emotioneering for people software was 2012 acceptance afterwards almost april argument around at bcs beyond building buy case chris criteria decision development dispute emotional enough entirely established features full grounds had i in made making matts meanwhile neuroscience of on optimised organised rational rationalise requirements revisited room serious simple specifications stood that things to up we were with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://flowchainsensei.wordpress.com/2026/08/23/the-flakes-you-never-notice/",
+      "title": "The Flakes You Never Notice",
+      "description": "The Flakes You Never Notice At a party a few years ago, someone told me they were going to introduce me to a friend of theirs who ran a studio. Not vaguely –…",
+      "date": "2026-08-23",
+      "topics": [],
+      "_words": "a they i me no the for is not notice of on ran said to was years again ago and at didnt dwelling email few flakes follow friend front gesture going happened her heres in into introduce introduction love name never nothing now out part party phone pleased shed someone specifically studio their theirs them this told took underway universal up vaguely were what which who working worth you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://flowchainsensei.wordpress.com/2026/08/21/the-rung-you-think-youre-standing-on/",
+      "title": "The Rung You Think You’re Standing On",
+      "description": "The Rung You Think You’re Standing On Back in November 2014, after a week of deliberate practise at Agile Testing Days in Berlin, I set out a hierarchy of listening…",
+      "date": "2026-08-21",
+      "topics": [
+        "conference-talks",
+        "communication"
+      ],
+      "_words": "listening of the about i in a and at hierarchy on to what 2014 abstract active after agile back berlin called conversations days deliberate diagram didnt different do eleven fake it ive noticed november nvc out practise qualities quality relationships reply rung set skill something spot standing states t testing that think was wasnt week which years you youre",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

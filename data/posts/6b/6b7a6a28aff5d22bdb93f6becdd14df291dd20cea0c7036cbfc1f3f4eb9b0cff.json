@@ -1,0 +1,51 @@
+{
+  "url": "https://www.shiveesh.com/thoughts-and-ideas?format=rss",
+  "posts": [
+    {
+      "link": "https://www.shiveesh.com/thoughts-and-ideas/what-if-heavy-files-actually-felt-heavy",
+      "title": "What If Heavy Files Actually Felt Heavy?",
+      "description": "An exploration of pressure-based interfaces and physical metaphors for digital weight Demo: https://pressureinteraction.netlify.app I've been experimenting with Force Touch (Apple's pressure-sensitive trackpad) and built a small interactive sketch…",
+      "date": "2025-12-26",
+      "topics": [
+        "touchscreens"
+      ],
+      "description_html": "<p><em>An exploration of pressure-based interfaces and physical metaphors for digital weight</em></p> <p>Demo:<a href=\"https://pressureinteraction.netlify.app\"> https://pressureinteraction.netlify.app</a></p> <p>I've been experimenting with Force Touch (Apple's pressure-sensitive trackpad) and built a small interactive sketch to…</p>",
+      "_words": "and pressure a an app apples based been built demo digital experimenting exploration for force https interactive interfaces ive metaphors netlify of physical pressureinteraction sensitive sketch small touch trackpad weight with",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.shiveesh.com/thoughts-and-ideas/the-big-o-complexity-of-vibe-coders",
+      "title": "The Big-O Complexity of Vibe Coders",
+      "description": "Vibe coding is increasingly part of how software engineers work with LLMs. Right now, “good” vibe coding is mostly judged by speed. Who gets to a working result fastest? As LLM usage scales inside companies, a familiar evaluation pattern will likely…",
+      "date": "2025-12-19",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<p>Vibe coding is increasingly part of how software engineers work with LLMs. Right now, “good” vibe coding is mostly judged by speed. Who gets to a working result fastest?</p><p>As LLM usage scales inside companies, a familiar evaluation pattern will likely e…</p>",
+      "_words": "a coding is vibe as by companies engineers evaluation familiar fastest gets good how increasingly inside judged likely llm llms mostly now of part pattern result right scales software speed to usage who will with work working",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.shiveesh.com/thoughts-and-ideas/the-creative-potential-in-the-fan-franchise-relationship",
+      "title": "The Creative Potential in the Fan - Franchise Relationship",
+      "description": "When more people have the opportunity to freely express their thoughts, whether completely original or influenced by something special to them, it brings about an environment where creativity can blossom. With the coming of the Internet, the…",
+      "date": "2019-04-11",
+      "topics": [
+        "content-creation"
+      ],
+      "description_html": "<p>When more people have the opportunity to freely express their thoughts, whether completely original or influenced by something special to them, it brings about an environment where creativity can blossom. With the coming of the Internet, the entertai…</p>",
+      "_words": "the to about an blossom brings by can coming completely creativity environment express freely have influenced internet it more of opportunity or original people something special their them thoughts when where whether with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

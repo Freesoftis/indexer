@@ -1,0 +1,60 @@
+{
+  "url": "https://k1024.org/index.atom",
+  "posts": [
+    {
+      "link": "https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/",
+      "title": "Debian: my AI-assisted packaging workflow",
+      "description": "I mentioned in a previous post that I’m going to describe the model I settled on for my Debian packaging, so here it is. Of course, at the speeds today, this might…",
+      "date": "2026-12-19",
+      "topics": [
+        "package-managers",
+        "debian"
+      ],
+      "description_html": "<p>I mentioned in a <a href=\"https://k1024.org/posts/2026/2026-12-13-a-productive-week/\">previous post</a> that I’m going to describe the model I settled on for my Debian packaging, so here it is.</p> <p>Of course, at the speeds today, this might ge…</p>",
+      "_words": "i the for is debian in it on use 2026 2027 a actual and at autopkgtest base based build but by chroots classically course describe did e entirely environments get going happy heavily here im into iterate lintian machine march mentioned might mode model my new now obsolete of or packaging partially pedantic post pre previous qemu roughly run schroot settled so speeds stable switch that them this to today until versions was what works",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://k1024.org/posts/2026/2026-12-15-introducing-wan6-loopguard/",
+      "title": "Introducing wan6-loopguard",
+      "description": "If you want to skip the thrilling story, go directly to https://github.com/iustin/wan6-loopguard ! Or if you don’t use PPPoE or other point-to-point (NOARP)…",
+      "date": "2026-12-15",
+      "topics": [
+        "firewalls",
+        "network-troubleshooting"
+      ],
+      "description_html": "<p>If you want to skip the thrilling story, go directly to <a href=\"https://github.com/iustin/wan6-loopguard\">https://github.com/iustin/wan6-loopguard</a>! Or if you don’t use PPPoE or other point-to-point (NOARP) interfaces…</p>",
+      "_words": "firewall to a i and if logs or point skip something story the why you 13 14 23 26 attention been but clearly com different directly do dont few for github go had have https in interfaces is iustin kernel loopguard misconfiguration months my noarp noise nov now on other otherwise ou pay post ppp0 pppoe read router seeing showing shows that them thrilling unexpected use wan6 want",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://k1024.org/posts/2026/2026-12-13-a-productive-week/",
+      "title": "A productive week",
+      "description": "This week has been a productive one, and finally on more than just Corydalis. Upstream work My workflow continues to be mainly Claude working in their cloud, with…",
+      "date": "2026-12-13",
+      "topics": [
+        "workflows",
+        "reviewing"
+      ],
+      "description_html": "<p>This week has been a productive one, and finally on more than just Corydalis.</p> <h2>Upstream work</h2> <p>My workflow continues to be mainly Claude working in their cloud, with Gem…</p>",
+      "_words": "is a the and corydalis expensive for it not their 1 50 again an antigravity are as average balanced be been beyond but by calculations claude cloud continues copilot even extremely finally flags gemini github good has i if in its just link mainly month more my of on one over own price productive prs review reviewing stable sure than that things third this to tried turned upstream usd week with work workflow working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

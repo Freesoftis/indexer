@@ -1,0 +1,56 @@
+{
+  "url": "https://ezzeddinabdullah.com/index.xml",
+  "posts": [
+    {
+      "link": "https://ezzeddinabdullah.com/post/technical-content-services-ai-infrastructure-companies/",
+      "title": "Technical content services for AI infrastructure companies",
+      "description": "Short answer: The best technical content service for an AI infrastructure company is the one that can prove it ran your actual workflow before writing about it. For…",
+      "date": "2026-12-19",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "Short answer: The best technical content service for an AI infrastructure company is the one that can prove it ran your actual workflow before writing about it. For o…",
+      "_words": "a the agency an and content developer for it one or when about actual ai answer be before best can choose company distribution documentation ed engineer example fractional guide independent infrastructure integration is langgraph launch marketing must need portal prove publishing quickstart rag ran redesigned repository scoped service short sprint start technical tested that weekly whole with workflow writer writing you your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ezzeddinabdullah.com/post/technical-writing-services-api-developer-tools/",
+      "title": "Best technical writing services for API and developer tool companies",
+      "description": "Short answer: There is no single best technical writing service for API and developer tool companies. Four categories do four different jobs: freelance technical…",
+      "date": "2026-12-11",
+      "topics": [
+        "writing",
+        "freelancing"
+      ],
+      "description_html": "Short answer: There is no single best technical writing service for API and developer tool companies. Four categories do four different jobs: freelance technical writ…",
+      "_words": "and a agencies developer four on run technical that writers 175 30 answer api best build categories code companies content deliver depending design different do docs documentation engineer execute for freelance hour independent is jobs marketing monthly no one or per portal product program publishing quickstart retainer service short single tested the there they to tool tutorial whether who whole working writing your",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://ezzeddinabdullah.com/post/developers-sign-up-never-integrate/",
+      "title": "Developers sign up for your API but never finish integrating: how to find where they drop off",
+      "description": "Short answer: A signup that never becomes an integration is a funnel problem with a specific stall point, not a generic “onboarding issue.” Find the stall by…",
+      "date": "2026-12-10",
+      "topics": [
+        "apis"
+      ],
+      "description_html": "Short answer: A signup that never becomes an integration is a funnel problem with a specific stall point, not a generic “onboarding issue.” Find the stall by i…",
+      "_words": "a the stall to call first from is onboarding signup with an and answer api becomes by clean data diagnose environment every eyes find for fresh funnel generic guesses in instrumenting integration issue manually mine never not or path pauses place point points problem production read record repeated replay short specific successful support tester that then thin tickets too use when",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://philthevibes.com/atom/",
+  "posts": [
+    {
+      "link": "https://philthevibes.com/the-freedom-paradox/",
+      "title": "The Freedom Paradox",
+      "description": "A woman I spoke to recently said something I’ve heard in different forms for years, but she said it without sugarcoating it: “I want clients. I just don’t want to…",
+      "date": "2025-12-25",
+      "topics": [
+        "freedom",
+        "client-work"
+      ],
+      "_words": "she not i it said a about but clients in just of the to want was and because booking by clarity different dont dropped fear feel feeling finished for forms getting good heard her imagined ive lack landing mindset moment money page really recently same sh shed something spoke stomach sugarcoating them thought three trapped visibility wanted week what without woman worried years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://philthevibes.com/monteiro-lobato-pedro-do-om/",
+      "title": "Sightings Around Monteiro Lobato: On the Road to Pedro do Om",
+      "description": "A day in the mountains can feel like stepping outside of time. We traveled from the valleys of São Paulo state into the green folds around Monteiro Lobato, where the…",
+      "date": "2025-12-25",
+      "topics": [],
+      "_words": "the and of where a around as at do from in we air alive beira both campo can day escola feel folds found gathers glimpses green holds into it land later led like lobato meal meet montanhismo monteiro mountains om organic our ourselves outside path paulo pedra place quiet recognition restaurante restored riacho sao silence sky song state stepping stone story summit th this time to traveled upward us valleys was",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://philthevibes.com/journey-through-time/",
+      "title": "A Journey Through Time: Guararema by Train",
+      "description": "Just over an hour from São Paulo lies Guararema, a town where the past still runs on rails. The Trem de Guararema, part of a line that once carried coffee and…",
+      "date": "2025-12-25",
+      "topics": [
+        "journeys",
+        "brazil"
+      ],
+      "_words": "and the a for guararema in its of where across age an another been both but carlos carriages carried carry cobbled coffee commerce de doors feels find from has hour just lies like line luis memory not off on once open over paraiba part past paulo place rails restored route runs sao shopfronts short speed square stepping still streets t that their time to town train travelers traveling trem valley vila wander whisper you yourself",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

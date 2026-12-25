@@ -1,0 +1,52 @@
+{
+  "url": "https://peteseats.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://peteseats.bearblog.dev/bolognese-sauce/",
+      "title": "Bolognese Sauce",
+      "description": "This recipe takes inspiration from Marcela Hazan's Bolognese Sauce, and the sauce used in Matty Matheson's \"Guaranteed to get You…",
+      "date": null,
+      "topics": [
+        "recipes"
+      ],
+      "_words": "1 of 2 4 cup onion sauce the 3 an and beef bolognese can carrots cel celery chop combo cups from garlic get good ground guaranteed hazans head in ingredients inspiration instructions laid lasagna lbs marcela marzano mathesons matty milk nutmeg oil olive recipe san stalks takes teaspoon this to tomatoes unlikely used what white wine you",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://peteseats.bearblog.dev/mojo-chicken-and-yuca/",
+      "title": "Mojo Chicken and Yuca",
+      "description": "Chicken : Ingredients: 2 lbs Chicken Thighs 1 Orange 2 Lime 1.5 Tbps Complete Seasoning (eyeball this) 4 Garlic Cloves, minced 1 tsp…",
+      "date": null,
+      "topics": [
+        "recipes"
+      ],
+      "_words": "1 2 chicken yuca 3 4 5 cloves complete eyeball for garlic instructions minced of orange seasoning tbps this to 20 30 as boil cook cup frozen hours ingredients lbs like lime limes marinate mi more onion or red salt sliced thighs thinly tsp water you",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://peteseats.bearblog.dev/spicy-vodka-sauce/",
+      "title": "Spicy Vodka Sauce",
+      "description": "Ingredients: One can San Marzano Tomatoes (Only need the whole tomatoes) 4 cloves Garlic, finely minced 2 Tbsp Calabrian Chiles 2…",
+      "date": null,
+      "topics": [
+        "recipes"
+      ],
+      "_words": "2 saute tomato 1 4 add and calabrian chiles cup for garlic paste tbsp tomatoes until 30 basil can cloves cream dissipates finely fragrant garnish heat heavy ingredients instructions leaves marzano medium minced need oil olive one only optional over parsley raw san second smell the vodka whole",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "16": 1
+      }
+    }
+  ]
+}

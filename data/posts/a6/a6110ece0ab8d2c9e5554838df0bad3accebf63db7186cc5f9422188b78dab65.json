@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.yaelwrites.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.yaelwrites.com/2026-in-review/",
+      "title": "2026 In Review",
+      "description": "I think I speak for a lot of us when I say it’s been a turbulent year, full of upheaval and turmoil, chaos and instability. Sometimes it almost seems indulgent to…",
+      "date": "2026-12-16",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>I think I speak for a lot of us when I say it’s been a turbulent year, full of upheaval and turmoil, chaos and instability. Sometimes it almost seems indulgent to kee…</p>",
+      "_words": "and i a ive it of in is so that you 2022 2023 2024 2025 accomplishments again almost also at back been can challenges chaos collective do for full hope indulgent inspire instability its keep look lot much my obstacles on once overcome played posting projects role say see seems sometimes speak take the these think through to turbulent turmoil upheaval us very what when will work worked written year yet",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.yaelwrites.com/anti-social-2026-early-winter-edition/",
+      "title": "Anti-Social 2026: Early Winter Edition",
+      "description": "Welcome to the third installment of this quasi-newsletter, which summarizes some of my social media posts for people who want to read at their own pace. (I learned…",
+      "date": "2026-12-15",
+      "topics": [
+        "cryptography",
+        "post-quantum"
+      ],
+      "description_html": "<p>Welcome to the third installment of this quasi-newsletter, which summarizes some of my social media posts for people who want to read at their own pace. (I learned th…</p>",
+      "_words": "of to this ai i my posting the a about all already annual apocalypse as at be by coming cryptography early encryption fears few for has ill im installment instead is january jason keep later learned li media newfound newsletter or own pace people post posts quantu quasi read reflection rumors social some summarizes switching that their there third until upend upended urgency waiting want watching week weeks welcome which who will wrote",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.yaelwrites.com/17-years-of-freelancing-a-reflection/",
+      "title": "17 Years of Freelancing: A Reflection",
+      "description": "Warning: This post contains strong opinions and profanity. Every year on December 1st I publish a blog post reflecting on my freelancing career. This time I'll be…",
+      "date": "2026-12-01",
+      "topics": [
+        "freelancing",
+        "leaving-jobs"
+      ],
+      "description_html": "<p><em>Warning: This post contains strong opinions and profanity.</em><br><br>Every year on December 1st I publish a blog post reflecting on my freelancing career. This time I'll be offe…</p>",
+      "_words": "the i a and year freelance in on post this time was 1st account an as at be blog career case consumer contains contractor december during employee every everyone fire five foot freelancing full going how ill important it keep kept like listing looked my of offering one opinions past profanity publish rather reflecting reports spent strong telling than there things tips to tricks warning what while world years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

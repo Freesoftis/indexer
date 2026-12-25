@@ -1,0 +1,57 @@
+{
+  "url": "https://www.wnd.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.wnd.com/2026/12/israel-locks-down-west-bank-after-mysterious-security/",
+      "title": "Israel locks down West Bank after mysterious security threat",
+      "description": "Jerusalem, Israel RAWABI, West Bank — Israel shut down dozens of checkpoints across the West Bank on Saturday following reports of an imminent terrorist threat. The…",
+      "date": "2026-12-19",
+      "topics": [
+        "israel"
+      ],
+      "description_html": "<p></p> Jerusalem, Israel <p><b><strong>RAWABI, West Bank</strong></b> — Israel shut down dozens of checkpoints across the West Bank on Saturday following reports of an imminent terrorist threat.</p> <p>The I…</p>",
+      "_words": "of bank israel the west a israeli its terrorist according across after alert also an attack authorities central checkpoints command confined defense deployed down dozens following forces idf imminent intelligence jerusalem level measures military on overnight potential prompting raised rawabi received reinforcements reports residents saturday security settle shut some statement that threat throughout to warning",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.wnd.com/2026/12/how-funding-munitions-can-help-deter-war/",
+      "title": "How funding for munitions can help deter war",
+      "description": "An airman performs final inspections on munitions on an F-16 Fighting Falcon at Al Dhafra Air Base, United Arab Emirates, Dec. 16, 2020. (U.S. Air Force photo by…",
+      "date": "2026-12-19",
+      "topics": [
+        "military",
+        "military-aviation"
+      ],
+      "description_html": "An airman performs final inspections on munitions on an F-16 Fighting Falcon at Al Dhafra Air Base, United Arab Emirates, Dec. 16, 2020. (U.S. Air Force photo by Seni…",
+      "_words": "the 16 air airman an and at can for munitions on 2020 2026 acquisition al arab ask base bryan by congress contracts critical dec december defense deliver delivering departments described dhafra duffey emirates f falcon fighting final finalize force forum guthrie how industry inspections it keep long michael more multiyear national pentagons performs photo reagan s secretary senior should sustainment to u under united when work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.wnd.com/2026/12/mamdanis-tax-rich-rally-offers-no-solutions/",
+      "title": "Mamdani’s ‘tax the rich’ rally offers no solutions",
+      "description": "Zohran Mamdani On a Tuesday night in Flatbush, a long line stretched outside Kings Theatre for a rally Mayor Zohran Mamdani called “Tax the Rich to Cut Our Costs.”…",
+      "date": "2026-12-19",
+      "topics": [
+        "wealth-inequality"
+      ],
+      "description_html": "Zohran Mamdani <p>On a Tuesday night in Flatbush, a long line stretched outside Kings Theatre for a rally Mayor Zohran Mamdani called “Tax the Rich to Cut Our Costs.” In…</p>",
+      "_words": "a to and mamdani the for in on union zohran 24 5 9 achilles after attendees before called city costs cut dolly dsa flatbush had his inside kings knee leader leaders line lineup long may mayor met moved new night of old onstage organizer our out outside over partons pastor pay played rally reporters revenue rich rolled scooter speakers spoke stretched su tax theatre they tuesday wanted what who wrote year",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

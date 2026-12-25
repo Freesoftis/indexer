@@ -1,0 +1,51 @@
+{
+  "url": "https://lmika.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://lmika.org/2026/12/20/winter-in-focus-day-belonging.html",
+      "title": null,
+      "description": "Winter* in Focus Day 12: Belonging Taken near my…",
+      "date": "2026-12-19",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<p>Winter* in Focus Day 12: Belonging</p> <p>Taken near my h…</p>",
+      "_words": "a 12 above ago belonging day few flying focus foxes get home i in my near of passing photo taken to trying unsuccessfully was weeks while winter",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://lmika.org/2026/12/19/meeting-some-people-in-the.html",
+      "title": null,
+      "description": "Meeting some people in the city so I popped into the Australian Centre…",
+      "date": "2026-12-19",
+      "topics": [
+        "australia"
+      ],
+      "description_html": "<p>Meeting some people in the city so I popped into the Australian Centre of…</p>",
+      "_words": "was a it of the also australian bit brief but centre city crowded expecting here i imagery in into meeting moving nice nostalgia not people popped seeing so some that there visit what",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://lmika.org/2026/12/19/worked-with-claude-to-add.html",
+      "title": null,
+      "description": "Worked with Claude to add bulk request sending to my client…",
+      "date": "2026-12-19",
+      "topics": [
+        "apis"
+      ],
+      "description_html": "<p>Worked with Claude to add bulk request sending to my client…</p>",
+      "_words": "for to a add and anything brief bulk claude client demo else endpoints grpc how i it just more my myself of recorded request rest sending testing than use with worked works",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

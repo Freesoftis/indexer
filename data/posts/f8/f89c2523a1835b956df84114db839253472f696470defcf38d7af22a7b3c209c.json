@@ -1,0 +1,53 @@
+{
+  "url": "https://scifist.net/feed/",
+  "posts": [
+    {
+      "link": "https://scifist.net/2026/12/08/the-tingler/",
+      "title": "The Tingler",
+      "description": "Rating: 6 out of 10. Researcher Vincent Price discovers that fear manifests as a caterpillar-like creature on your spine, and kills you if you don’t scream it into…",
+      "date": "2026-12-08",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <p></p> Rating: 6 out of 10. <p><strong>Researcher Vincent Price discovers that fear manifests as a caterpillar-like creature on your spine, and kills you if you don’t scream it into ob…</strong></p>",
+      "_words": "the 10 6 by castle price vincent william you 1959 a and as audience bums but caterpillar coolidge creature cutts darryl directed discovers dont entertaining evelyn fear feel flawed gimmick hickman his hugely if in into it judith kills like lincoln made manifests master oblivion of on out pamela patricia philip produced rating researcher robb schlocker scream spine starring that their tingler tingling usa white with written your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://scifist.net/2026/11/23/return-of-the-fly/",
+      "title": "Return of the Fly",
+      "description": "Rating: 4 out of 10. The son of the Fly teleports himself down the footsteps of his father, with the same results, in this 1959 sequel. Vincent Price is back, but…",
+      "date": "2026-11-23",
+      "topics": [],
+      "description_html": " <p></p> Rating: 4 out of 10. <p><strong>The son of the Fly teleports himself down the footsteps of his father, with the same results, in this 1959 sequel. Vincent Price is back, but thi…</strong></p>",
+      "_words": "the of 10 1959 4 bernds directed down edward fly in price this to vincent as back bland bogged brett budget but by characters dan danielle david de e effort fails father footsteps frankham get halsey himself his is john live low metz on original out quality rating results return same sequel seymour son spy starring subplot sutton tacked teleports up usa with written",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://scifist.net/2026/11/17/the-alligator-people/",
+      "title": "The Alligator People",
+      "description": "Rating: 5 out of 10. In an old dark mansion, Joyce Webster unravels the mystery of her husband being turned into an alligator through an experimental radiation…",
+      "date": "2026-11-16",
+      "topics": [
+        "movies",
+        "actors"
+      ],
+      "description_html": " <p></p> Rating: 5 out of 10. <p><strong>In an old dark mansion, Joyce Webster unravels the mystery of her husband being turned into an alligator through an experimental radiation treatm…</strong></p>",
+      "_words": "an 10 5 alligator beverly by chaney garland in lon of robert the 1959 and baked being but charles chews crane dark del directed experimental fi fox fresco frieda goes gothic half hampton her husband into joyce jr lipperts mansion mystery old oneal orville out people production radiation rating richard roy ruth scenery sci shines southern starring stylish through treatment turned unravels usa webster written",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "url": "https://codewithrails.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://codewithrails.com/blog/rails-herb-catch-broken-html/",
+      "title": "Catch Broken HTML Before Deploy with Rails' New Herb Template Engine",
+      "description": "Rails 8.2 compiles HTML+ERB templates through Herb, an…",
+      "date": "2026-10-22",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "_words": "erb herb html rails 2 8 add an and at aware bin broken check ci compile compiles engine markup never production reaches rejects tags templates that through time to unclosed",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://codewithrails.com/blog/rails-case-insensitive-attributes-query-predicates/",
+      "title": "Build Case-Insensitive Lookups with Rails' New QueryPredicates Types",
+      "description": "Rails 8.2 lets an Active Record type define the SQL expression every…",
+      "date": "2026-10-21",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "_words": "and type 2 8 a accent active an by case compares define every expression find for free get in insensitive lets lower once order query rails record sql the through uniqueness validation where write",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://codewithrails.com/blog/rails-http-query-method-search-api/",
+      "title": "Build a Structured Search API with Rails' New HTTP QUERY Method",
+      "description": "Rails 8.2 adds routing, request, and test support for HTTP QUERY, the new…",
+      "date": "2026-10-14",
+      "_words": "a and body query request 2 8 adds build endpoint faceted filter for giant http idempotent instead json new of product rails routing safe search string support takes test that the verb with",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

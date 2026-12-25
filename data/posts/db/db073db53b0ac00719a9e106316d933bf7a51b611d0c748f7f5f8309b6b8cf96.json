@@ -1,0 +1,60 @@
+{
+  "url": "https://brianorndorf.com/feed/",
+  "posts": [
+    {
+      "link": "https://brianorndorf.com/2026/12/19/4k-uhd-review-beginners/",
+      "title": "4K UHD Review – Beginners",
+      "description": "In 2005, writer/director Mike Mills tried to make his mark on the indie film scene with “Thumbsucker,” offering a sterile examination of adolescent experiences,…",
+      "date": "2026-12-19",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <p>In 2005, writer/director Mike Mills tried to make his mark on the indie film scene with “Thumbsucker,” offering a sterile examination of adolescent experiences, thoug…</p>",
+      "_words": "with a to the examination experiences his make mills of on 2005 2011s adolescent an and attention autobiographical beginners captured death detached detail director father feature film fuel going in indie intimacy life made mark mike millss mission more mostly movie offering often own picture putting route scene semi sensitive sterile theres though thumbsucker tried uses was which wonde writer",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://brianorndorf.com/2026/12/16/film-review-avengers-doomsday/",
+      "title": "Film Review – Avengers: Doomsday",
+      "description": "The Avengers made a big box office splash with the one-two punch release of 2018’s “Infinity War” and 2019’s “Endgame.” And there was a good reason for that, as the…",
+      "date": "2026-12-16",
+      "topics": [
+        "superheroes",
+        "movies"
+      ],
+      "description_html": " <p>The Avengers made a big box office splash with the one-two punch release of 2018’s “Infinity War” and 2019’s “Endgame.” And there was a good reason for that, as the p…</p>",
+      "_words": "the a and that avengers for of to 2018s 2019s advantage all arrivin as big book box bringing carefully characters cinematic comic confrontation craft different doesnt doomsday endgame engaging entertainment event good have help infinity made major marvel milked motivations moviegoing office often one operatic opportunities punch puppetmasters reason release secure splash there thrilling together two universe war was with worked",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://brianorndorf.com/2026/12/16/film-review-iron-boy/",
+      "title": "Film Review – Iron Boy",
+      "description": "Co-writer/director Louis Clichy began his animation career at Pixar, contributing to hits such as “WALL-E” and “Up,” and also the short “Day & Night.” On his own,…",
+      "date": "2026-12-16",
+      "topics": [
+        "cartoons",
+        "movies",
+        "actors"
+      ],
+      "description_html": " <p>Co-writer/director Louis Clichy began his animation career at Pixar, contributing to hits such as “WALL-E” and “Up,” and also the short “Day &amp; Night.” On his own, Cli…</p>",
+      "_words": "with a and for his the to clichy co also animation antics as asterix at audiences been began bent boy brace career cartoon contributing day deal detailing director e endeavor european experiences forced franck has he helmer hits iron life like louis night obelix on overseeing own personal pictures pixar plays pre returns salome scripts short spine steel story such teen two up very wall wear which who writer",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "9": 1
+      }
+    }
+  ]
+}

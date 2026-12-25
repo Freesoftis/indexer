@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bjornjeffery.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.bjornjeffery.com/2026/12/18/total-confusion-over-ai-at-rosenbad/",
+      "title": "Total confusion over AI at Rosenbad",
+      "description": "This analysis was first published in SvD Näringsliv , in Swedish, on December 18th, 2026. This piece was translated from Swedish by Claude. Some phrasing may differ…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "ai-regulation"
+      ],
+      "description_html": "<p><em>This analysis was first published in <a href=\"https://www.svd.se/a/bkzL6v/ingen-verkar-veta-vad-sverige-vill-med-ai\">SvD Näringsliv</a>, in Swedish, on December 18th, 2026. This piece was translated from Swedish by Claude. Some phrasing may differ fr…</em></p>",
+      "_words": "in from the this a ai is on swedish was 18th 2026 analysis appears are at began being both business by claude community confusion december demanding differ directions examples features first forced google heading human it may meanwhile naringsliv now of opposite phrasing piece policy proactive published remove rosenbad schools seen sides some svd sweden to total translated translation two us views week weve while with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.bjornjeffery.com/2026/12/11/apples-new-move-reeks-of-desperation/",
+      "title": "Apple’s new move reeks of desperation",
+      "description": "This analysis was first published in SvD Näringsliv , in Swedish, on December 11th, 2026. This piece was translated from Swedish by Claude. Some phrasing may differ…",
+      "date": "2026-12-14",
+      "topics": [
+        "apple",
+        "apps"
+      ],
+      "description_html": "<p><em>This analysis was first published in <a href=\"https://www.svd.se/a/3B9nMX/apple-var-kungar-i-app-eran-nu-tar-den-slut\">SvD Näringsliv</a>, in Swedish, on December 11th, 2026. This piece was translated from Swedish by Claude. Some phrasing may differ fr…</em></p>",
+      "_words": "a was company from in on swedish the this when 11th 2026 an analysis and app apple apps are articles billions but by claude comes death december differ dilemma do exciting faces felt first giants has human it its launching like longer looks made may more naringsliv needed no now of phrasing piece position power published remember solution some strategy svd than that they threat throe translated translation under were wri you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.bjornjeffery.com/2026/12/07/the-new-trading-hours-give-the-pros-an-edge/",
+      "title": "The new trading hours give the pros an edge",
+      "description": "This column was first published in SvD Näringsliv , in Swedish, on December 7th, 2026. This piece was translated from Swedish by Claude. Some phrasing may differ…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p><em>This column was first published in <a href=\"https://www.svd.se/a/lMEk0G/de-drabbas-av-usa-borsernas-nya-oppettider\">SvD Näringsliv</a>, in Swedish, on December 7th, 2026. This piece was translated from Swedish by Claude. Some phrasing may differ from…</em></p>",
+      "_words": "the a in this american are at from stock swedish was 00 1980s 2026 23 30 4 7th 9 and any becoming benefit but by claude closed column commentary day december differ exchanges expressed financial first for giants group has hours human i is looks market may morning move naringsliv now on one open opened opinions own phrasing piece published risks set since some svd to translated translation trap writers",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://nishtha.blog/feed/",
+  "posts": [
+    {
+      "link": "https://nishtha.blog/2026/12/18/a-man-and-a-woman-make-a-commitment/",
+      "title": "A man and a woman make a commitment",
+      "description": "Two friends, a male and a female, decide to meet at a point tomorrow morning. They both, along with a few more friends, will leave for a trek together. Except, the…",
+      "date": "2026-12-18",
+      "topics": [
+        "relationships"
+      ],
+      "description_html": " <p>Two friends, a male and a female, decide to meet at a point tomorrow morning. They both, along with a few more friends, will leave for a trek together.</p> <p>Except, the ne…</p>",
+      "_words": "a not the to does male and chooses for friend friends he his morning respond with advance along apologetic as at behaviour both busy call calls chores course decide done except familiar feel female few girl gotten had has if imagine in it leave meet more nev next now of out point she show sounds that they together tomorrow trek turns two up well will would",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://nishtha.blog/2026/12/17/the-magic-words/",
+      "title": "The magic words",
+      "description": "Are “thank you”. I have never seen anyone who is eternally grateful all of the time having a miserable life. The book “The…",
+      "date": "2026-12-17",
+      "topics": [
+        "gratitude",
+        "life-reflections"
+      ],
+      "description_html": " <p>Are “thank you”.</p> <p>I have never seen anyone who is eternally grateful all of the time having a miserable life. </p> <p>The book “The Magic…</p>",
+      "_words": "a the i is of so you achievement all altogether and anyone are be becomes being bigger book but by byrne complaining could do essence eternally eventually every grateful gratitude great have having internal it life lifestyle magic miserable much never not permeates place rhonda seen start stop than thank that there think this time to who your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://nishtha.blog/2026/12/16/dont-try-too-hard/",
+      "title": "Don’t try too hard",
+      "description": "The world is going too brutal on Alia Bhatt these days, mostly for the reason that KJo pushes her way too much. It makes me pity her. I know she is a millionaire and…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": " <p>The world is going too brutal on Alia Bhatt these days, mostly for the reason that KJo pushes her way too much. </p> <p>It makes me pity her. I know she is a millionaire and…</p>",
+      "_words": "is that her the a i too alia and but for from his in kjo makes not pity she actor all am away bhatt brutal corner course daughter days does encouragement fact giving going good hard has he head indeed it justified know learning lesson like me millionaire mostly much my need of on platform pushes reason remember run so soft these this to try us watching way world",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "19": 1
+      }
+    }
+  ]
+}

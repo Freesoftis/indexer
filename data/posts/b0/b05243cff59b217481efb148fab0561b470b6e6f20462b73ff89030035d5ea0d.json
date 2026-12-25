@@ -1,0 +1,59 @@
+{
+  "url": "https://syslinuxos.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://syslinuxos.com/syslinuxos-13-4/",
+      "title": "SysLinuxOS 13.4",
+      "description": "SysLinuxOS 13.4 is here, in MATE and GNOME editions, and it marks a turning point: 24 programs built specifically for SysLinuxOS are now part of the distribution. No…",
+      "date": "2026-12-14",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p><a href=\"https://syslinuxos.com\">SysLinuxOS</a> 13.4 is here, in <strong>MATE</strong> and <strong>GNOME</strong> editions, and it marks a turning point: <strong>24 programs built specifically for SysLinuxOS</strong> are now part of the distribution. No…</p>",
+      "_words": "of a the and its syslinuxos it now own software system with 13 24 4 an answers are assembled built but carefully collection daily debian delivers distribution editions for foundation gnome here identity in integrators is long longer marks mate netw networking no on one only part point professionals programs proven solid specifically stable stays to toolbox tools top trust turning work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://syslinuxos.com/diskshield-secure-disk-erasure-live-usb-guide/",
+      "title": "DiskShield: Securely Erase HDDs, SSDs and NVMe Drives from USB",
+      "description": "DiskShield boots from a USB stick and can erase HDDs, SSDs, NVMe drives and USB storage without installing the application on the operating system stored on the…",
+      "date": "2026-12-02",
+      "topics": [
+        "disk-drives"
+      ],
+      "description_html": "<p><strong>DiskShield</strong> boots from a USB stick and can erase HDDs, SSDs, NVMe drives and USB storage without installing the application on the operating system stored on the targe…</p>",
+      "_words": "the and a application available diskshield drive drives licence on usb without adds an boot boots can capacity choose complete connected customisation erase erasure follows from full guide hdds identify installing is its job list media method model nvme of operating prepare preserve report reports s screenshot signing ssds stick storage stored system target this with workflow",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://syslinuxos.com/landiscovery-1-0-6-wifi-channels-ipv4-ipv6-range-preview/",
+      "title": "LAN Discovery 1.0.6: Wi-Fi Channels and IPv4/IPv6 Range Preview",
+      "description": "LAN Discovery added a visual IPv4 and IPv6 range preview in version 1.0.5; version 1.0.6 adds a dedicated page for nearby Wi-Fi channels alongside scanning, history…",
+      "date": "2026-11-29",
+      "topics": [
+        "wifi",
+        "network-security",
+        "ipv6"
+      ],
+      "description_html": "<p><strong>LAN Discovery</strong> added a visual IPv4 and IPv6 range preview in version 1.0.5; version 1.0.6 adds a dedicated page for nearby Wi-Fi channels alongside scanning, history a…</p>",
+      "_words": "a and 0 1 discovery fi for network preview the version wi 5 6 added adds alongside an analysis automatically by canonical change channel channels compare complement dedicated do entered estimates expand features form helps history in inferred ipv4 ipv6 lan local map nearby networkmanager networks not of or overlap overview page range reported router scan scanning settings summarizes target their these they values visual with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

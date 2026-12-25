@@ -1,0 +1,59 @@
+{
+  "url": "https://museumofscreens.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://museumofscreens.wordpress.com/2026/12/13/web-game-of-the-day-adumbratum/",
+      "title": "Web Game of the Day: Adumbratum",
+      "description": "How are you doing, y’all? It’s getting colder, we’re getting in the holiday spirit. I caugh a cold so I’m drinking tea all day… I don’t have any…",
+      "date": "2026-12-13",
+      "topics": [
+        "gaming",
+        "police"
+      ],
+      "description_html": " <p></p> <p>How are you doing, y’all? It’s getting colder, we’re getting in the holiday spirit. I caugh a cold so I’m drinking tea all day… I don’t have any festive…</p>",
+      "_words": "the are you game i a all and catch getting have in pretty to witnesses accurate adumbratum any artist but can caugh cold colder cool day deposition descriptions detective doing dont drinking festive for help here holiday how im its less of one play police right share sketch so spirit suspect take tea than their weird were yall",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://museumofscreens.wordpress.com/2026/12/06/web-game-of-the-day-stabs/",
+      "title": "Web Game of the Day: Stabs",
+      "description": "Here is a puzzle for you: find the right word. There is only one five letters word valid,…",
+      "date": "2026-12-06",
+      "topics": [
+        "gaming",
+        "words"
+      ],
+      "description_html": "Here is a puzzle for you: find the right word. There is only one five letters word valid, a…",
+      "_words": "you is figure find have here it one out the to word a and because by can couldnt did explained five for game guess i letters more nothing only play puzzle right sure there things valid which yourself",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://museumofscreens.wordpress.com/2026/11/29/web-game-of-the-day-johnny-99/",
+      "title": "Web Game of the Day: Johnny 99",
+      "description": "As the end of the year draw near, it is time for the Museum to make the retrospective of 2026. The best games of the year list is coming in december, but in the…",
+      "date": "2026-11-29",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>As the end of the year draw near, it is time for the Museum to make the retrospective of 2026. The best games of the year list is coming in december, but in the meant…</p>",
+      "_words": "the games in is of to a and are by i most weird year you 2026 99 am anniversary as best bringing bug but celebrating coming december do down draw drawn eating end experiences feature find for fries how it its johnny list looking make me meantime moon more museum myself near new not ones outlandish play retrospective seeking stick still th that time wedding will with your",
+      "_counts": {
+        "0": 12,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

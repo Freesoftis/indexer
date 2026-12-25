@@ -1,0 +1,53 @@
+{
+  "url": "http://jabootu.net/feed/",
+  "posts": [
+    {
+      "link": "http://jabootu.net/2026/12/monster-of-the-day-4050-2/",
+      "title": "Monster of the Day #4050",
+      "description": "Martian…",
+      "date": "2026-12-17",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "Martian San…",
+      "_words": "you claus dawg martian santa",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "http://jabootu.net/2026/12/monster-of-the-day-4049-2/",
+      "title": "Monster of the Day #4049",
+      "description": "Apparently every December Galaxy featured cover starring their obviously…",
+      "date": "2026-12-16",
+      "topics": [
+        "monsters",
+        "christmas"
+      ],
+      "description_html": "Apparently every December Galaxy featured cover starring their obviously p…",
+      "_words": "claus santa of 18 about apparently armed charming cover december every featured four galaxy i id is kind less mexican obviously prepared say starring than thats their think this version weird",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "http://jabootu.net/2026/12/monster-of-the-day-4048-2/",
+      "title": "Monster of the Day #4048",
+      "description": "I like the historical…",
+      "date": "2026-12-15",
+      "topics": [
+        "monsters",
+        "cover-art"
+      ],
+      "description_html": "I like the historical setti…",
+      "_words": "the all being covers historical i in instead like of or setting space whatnot",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

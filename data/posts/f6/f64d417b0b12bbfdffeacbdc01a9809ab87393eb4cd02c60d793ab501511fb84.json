@@ -1,0 +1,63 @@
+{
+  "url": "https://www.valentinog.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.valentinog.com/blog/mutation-testing-python/",
+      "title": "Getting started with mutation testing in Python",
+      "description": "Mutation testing is a useful technique for evaluating the quality of your automated test suite by intentionally introducing small bugs in the code. Once a niche…",
+      "date": "2026-12-04",
+      "topics": [
+        "testing",
+        "python"
+      ],
+      "description_html": "<p><strong>Mutation testing</strong> is a useful technique for evaluating the quality of your automated test suite by intentionally introducing small bugs in the code.</p> <p>Once a niche techn…</p>",
+      "_words": "code testing the of mutation a automated by coverage for in is technique you adopt bugs but covered doesnt evaluating from how increased intentionally introducing latest llm moved much niche once pairs production quality radar rise small suite tecnology tell tells test tests this thoughtworks to trial type useful value very well whether with your",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.valentinog.com/blog/django-on-the-med-pescara-2026/",
+      "title": "Django, arrosticini, and the Adriatic ... Django on The Med Pescara 2026",
+      "description": "My report from Django on The Med Pescara 2026 , three days of Django sprints and community gathering in beautiful Pescara, Italy. What is Django on the Med? Django…",
+      "date": "2026-09-28",
+      "topics": [
+        "django",
+        "italy"
+      ],
+      "description_html": "<p>My report from <strong>Django on The Med Pescara 2026</strong>, three days of Django sprints and community gathering in beautiful Pescara, Italy.</p> <h2><a href=\"https://www.valentinog.com/blog/django-on-the-med-pescara-2026/#what-is-django-on-the-med%3F\">What is Django on the Med?</a></h2> <p><a href=\"https://djangomed.eu/\">Django on…</a></p>",
+      "_words": "django the on med and in community event gathering i is pescara 2025 2026 a aimed an appassionati at attend beautiful but by caltron chance contributors could created days definitively didnt fellows first from general gibson have instillment italy melchiorre miss my not of palafrugell paolo report semplici sprints th three to was what",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.valentinog.com/blog/django-accessible-web-forms/",
+      "title": "Building accessible web forms in Django",
+      "description": "A step by step reference to building accessible web forms in Django. The complete source code can be found on GitHub . Introduction Accessibility in Django is taken…",
+      "date": "2025-03-15",
+      "topics": [
+        "django",
+        "accessibility"
+      ],
+      "description_html": "<p>A step by step reference to building accessible web forms in Django.</p> <p>The complete source code can be found on <a href=\"https://github.com/valentinogagliardi/django-accessible-forms\">GitHub</a>.</p> <h2><a href=\"https://www.valentinog.com/blog/django-accessible-web-forms/#introduction\">Introduction</a></h2> <p>Accessibility in Django is taken ve…</p>",
+      "_words": "django is the accessibility by can in step there 0 5 a accessible all almost already and are aria as attri be building code compartment complete default describedby everything example fields fits for form forms found from github however improving introduction much no of offer on only opinionated receive recent reference resulting seriously size so source starting taken that to too version very web with without",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

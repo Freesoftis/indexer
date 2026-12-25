@@ -1,0 +1,56 @@
+{
+  "url": "http://feeds.feedburner.com/fastcompany/headlines",
+  "posts": [
+    {
+      "link": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg",
+      "title": "Private equity’s next target is your 401(k). How to keep risky ‘alternative assets’ out of your retirement nest egg",
+      "description": "A new Department of Labor rule paves the way for alternative assets in your 401(k). Despite the hype, this isn’t democratization of investment opportunities. Over…",
+      "date": "2026-12-19",
+      "topics": [
+        "investing",
+        "innovation"
+      ],
+      "description_html": "<p>A new Department of Labor rule paves the way for alternative assets in your 401(k). Despite the hype, this isn’t democratization of investment opportunities.</p> <p>Over the…</p>",
+      "_words": "the democratize of a new that would 15 401 ability advocates ai alternative an any app assets become claim claimed declared democratization department despite early elizabeth for healthcare holmes hype in industry innovation investing investment isnt its ive k labor opportunities over past paves process robinhood rule street suspicious technologys theranos this to trumpeted wall way will writing years your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
+      "title": "This free grammar checker is like Grammarly without AI",
+      "description": "Meet Harper, a simple and effective proofreader that catches…",
+      "date": "2026-12-19",
+      "topics": [
+        "grammar"
+      ],
+      "description_html": "<p>Meet Harper, a simple and effective proofreader that catches e…</p>",
+      "_words": "grammar your a alone and anything besides but catches check checkers didnt do effective errors grammarly harper leaves like meet proofreader remember simple that tone when",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.fastcompany.com/91654381/ai-chatbots-could-be-sending-you-to-scam-shopping-sites-how-to-protect-yourself",
+      "title": "AI chatbots could be sending you to scam shopping sites",
+      "description": "Protect yourself this season from a stolen identity, lost funds, or goods that never arrive. We’re in the final…",
+      "date": "2026-12-19",
+      "topics": [
+        "chatbots",
+        "sales-deals"
+      ],
+      "description_html": "<p>Protect yourself this season from a stolen identity, lost funds, or goods that never arrive.</p> <p>We’re in the final tw…</p>",
+      "_words": "the to are deals of 31st a ai and arrive as before bottom chatbots companies final find from funds goods help holiday identity in increasingly legitimate lines lost never offering online or pad plenty protect sales season shoppers stolen that their them these they this try turning two weeks were year yourself",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

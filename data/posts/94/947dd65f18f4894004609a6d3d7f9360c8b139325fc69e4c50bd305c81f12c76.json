@@ -1,0 +1,56 @@
+{
+  "url": "https://rhollick.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://rhollick.wordpress.com/2026/12/18/neo-typesetters/",
+      "title": "Neo Typesetters",
+      "description": "The Daily Heller brings us an interview from PRINT Magazine with Kieran Blunnie, the…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "The Daily Heller brings us an interview from PRINT Magazine with Kieran Blunnie, the maker…",
+      "_words": "the a film of print 12 about activities an at blunnie brings button camp daily enable from heller in interview is kieran kieve link magazine maine maker minute neo one shop that theres to typesetters us watch where which will with you",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://rhollick.wordpress.com/2026/12/17/moral-dilemma/",
+      "title": "Moral dilemma?",
+      "description": "Here we find, below the fold and next to a picture of Christmas cookies it’s true, on the front page of The New York Times of December 6th, an article (no doubt…",
+      "date": "2026-12-17",
+      "topics": [
+        "book-sales",
+        "books"
+      ],
+      "description_html": " <p>Here we find, below the fold and next to a picture of Christmas cookies it’s true, on the front page of <em>The New York Times</em> of December 6th, <a href=\"https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html\">an article</a> (no doubt paywa…</p>",
+      "_words": "the of to an apparent are being by faced that 6th a about agony ai and article b be been below booksellers bookstores christmas coming companies conundrum cookies coverage december doubt find fold from front getting going here is its large many moral must new next no on online orders page paywall picture protected reason serious situation some such these they theyve think times true use warrant we who with york",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://rhollick.wordpress.com/2026/12/16/papers-origins/",
+      "title": "Paper’s origins",
+      "description": "We used to believe that paper was invented in the early second century — the job was traditionally held to have been done by Cai Lun in 105CE. Cai Lun, chief eunuch…",
+      "date": "2026-12-16",
+      "topics": [
+        "china"
+      ],
+      "description_html": " <a href=\"https://rhollick.wordpress.com/wp-content/uploads/2026/04/cai-lun.jpg.webp\"></a> <p>We used to believe that paper was invented in the early second century — the job was traditionally held to have been done by Cai Lun in 105CE.</p> <p>Cai Lun, chief eunuch o…</p>",
+      "_words": "the in he of was cai done have lun on paper to 105ce 114 2026 a about anniversary as awarded been believe britannicas brought but by century chief corrective depicted early emperor eunuch evidence first fortieth han held here history indeed information invented is it its job making marquisate must november now papermaking patron second seems some that today traditionally unearthing us used wasnt we work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

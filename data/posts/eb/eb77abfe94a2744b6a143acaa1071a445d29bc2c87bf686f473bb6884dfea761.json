@@ -1,0 +1,60 @@
+{
+  "url": "https://news.opensuse.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://news.opensuse.org/2026/12/17/opensuse-governance-concerns/",
+      "title": "openSUSE governance: who decides, and who delivers?",
+      "description": "openSUSE governance: who decides, and who delivers? TL;DR A clearer path to decisions is worth having. Decisions also need people to deliver them, safeguards for…",
+      "date": "2026-12-17",
+      "topics": [
+        "governance",
+        "committees",
+        "policy-proposals"
+      ],
+      "description_html": "<h1>openSUSE governance: who decides, and who delivers?</h1> <p><strong>TL;DR</strong></p> <ul> <li>A clearer path to decisions is worth having. Decisions also need people to deliver them, safeguards for thos…</li></ul>",
+      "_words": "to a and the for decisions does how people who 21 40 affect affiliation also apply ask authorized before board change clearer closes committees connects counterpart december decides deliver delivers describes dr governance having helped i is learn limit monday named need new nothing on opensuse path percent plans project questions roadmap safeguards suses t them they those tl two voting way whether worth",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://news.opensuse.org/2026/12/15/evolving-opensuse-governance/",
+      "title": "Evolving openSUSE Governance: Empowering Contributors and Enabling Progress",
+      "description": "Evolving openSUSE Governance: Empowering Contributors and Enabling Progress The openSUSE Project has changed considerably over the past two decades. What began as a…",
+      "date": "2026-12-15",
+      "topics": [
+        "open-source",
+        "governance"
+      ],
+      "description_html": "<h1>Evolving openSUSE Governance: Empowering Contributors and Enabling Progress</h1> <p>The openSUSE Project has changed considerably over the past two decades. What began as a c…</p>",
+      "_words": "the has a governance and changed community opensuse project ad an around as before began considerably contributor contributors decades development distribution distributions diverse downstream ecosystem empowering enabling evolving global grown infrastructure into largely linux membership model now of our over past progress projects proposal remained same seeks shared to tools two what while",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://news.opensuse.org/2026/12/15/kudos-november/",
+      "title": "Kudos November 2026",
+      "description": "Welcome to our monthly report from the openSUSE Kudos recognition platform , where we take a moment to put a spotlight on the people who stepped up, helped others,…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>Welcome to our monthly report from the <a href=\"https://kudos.opensuse.org\">openSUSE Kudos recognition platform</a>, where we take a moment to put a spotlight on the people who stepped up, helped others, and…</p>",
+      "_words": "a and badges month the this to 669 for is kudos 2026 31 38 522 are awarded behind brighter can community contributors during even from good helped in it little loaded lot made moment monthly months november of on opensuse others our people platform previous put reasons received recognition report see single spotlight stats stepped take there three up us users we welcome were where who why with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "11": 1
+      }
+    }
+  ]
+}

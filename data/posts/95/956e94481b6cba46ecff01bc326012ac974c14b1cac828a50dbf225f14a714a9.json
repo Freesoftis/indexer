@@ -1,0 +1,58 @@
+{
+  "url": "https://divested.dev/misc/rss.xml",
+  "posts": [
+    {
+      "link": "https://divested.dev/pages/blog-2026-12-06-new_keys",
+      "title": "Blog: New signing keys",
+      "description": "-----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512 Due to recent advancements, I've generated new keys for release & git signing. RPM and WRT are now their own separate…",
+      "date": "2026-12-06",
+      "topics": [
+        "public-key-crypto",
+        "credentials",
+        "pgp"
+      ],
+      "description_html": "<pre>-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nDue to recent advancements, I've generated new keys for release &amp; git signing.\n\nRPM and WRT are now their own separate…</pre>",
+      "_words": "are git keys signed signing against and existing from is now release the these 2020 4096 521 8192 advancements again all also attached be begin better changes divested document due ed25519 for generated get hash ive key like message mldsa87 new of once options own p p384 pgp public recent replaced rpm rsa separate sha512 their this those three to we whole will wrt",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://divested.dev/pages/blog-2026-08-27-stripped_machines",
+      "title": "Blog: Stripping libvirt machines for security",
+      "description": "Preface Virtual machines can be great boundaries for security, but libvirt's default QEMU/KVM machines include the entire kitchen sink which is often unnecessary.…",
+      "date": "2026-08-27",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": " <h3><a href=\"https://divested.dev/pages/blog-2026-08-27-stripped_machines#preface\">Preface</a></h3> <p>Virtual machines can be great boundaries for security, but libvirt's default QEMU/KVM machines include the entire kitchen sink which is often unnecessary. Bel…</p>",
+      "_words": "to be host is machines the are as attack below bits boundaries but can covering date default diff domain eg enabli encouraged ensuring entire firmware for general great guest hardening how ill include kitchen kvm libvirts microcode modifications necessary of often other out perform preface provide qemu reduce remove scope security showing sink snippets solely steps strongly style such surface this uefi unnecessary up various virtual which will you",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://divested.dev/pages/blog-2026-08-08-sb",
+      "title": "Blog: Availability of Safe Browsing",
+      "description": "Preface Google Safe Browsing is a (controversial) mechanism used by web browsers to block known bad content in near real-time. However availability can be limited…",
+      "date": "2026-08-08",
+      "topics": [
+        "browsers",
+        "the-web",
+        "chrome"
+      ],
+      "description_html": " <h3><a href=\"https://divested.dev/pages/blog-2026-08-08-sb#preface\">Preface</a></h3> <p>Google Safe Browsing is a (controversial) mechanism used by web browsers to block known bad content in near real-time. However availability can be limited due…</p>",
+      "_words": "be browsing can in safe to bad here is of status the via 2026 a about and api are as august availability below block browsers by checked chrome chromium classifier content control controversial documented due fe firefox fresh google however it keys known limited located mechanism missing near official or packages pages preface real start test tested testing then time under url used using verified web",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://artmeetscode.com/feed/",
+  "posts": [
+    {
+      "link": "https://artmeetscode.com/2026/09/26/neighbors/",
+      "title": "Collision Course",
+      "description": "Imagine two families living side-by-side on the ground floor of a multi-story apartment building. They do not live in Oregon, but in some quaint and more…",
+      "date": "2026-09-26",
+      "topics": [],
+      "description_html": "<p>Imagine two families living side-by-side on the ground floor of a multi-story apartment building. They do not live in Oregon, but in some quaint and more geographical…</p>",
+      "_words": "the and in two a gas is o of out side they to apart apartment are area away be building but by calls couples days demands different directions do enthusiasm explored families floor geographically great ground gusto heading heat imagine it just live living minutes more mountains multi ne norm not on one opposite oregon outdoors quaint saturday set settled some speed story stoves sunny suvs those when where with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://artmeetscode.com/2026/08/31/top-five-signs-youre-quitting-smoking/",
+      "title": "Top Five Signs You’re Quitting Smoking",
+      "description": "Your front teeth are no longer a mysterious shade between puce and ochre. People are not actively complaining about your breath. You are actually gaining weight (not…",
+      "date": "2026-08-31",
+      "topics": [
+        "smoking",
+        "dental-care",
+        "breathing"
+      ],
+      "description_html": "<ol> <li>Your front teeth are no longer a mysterious shade between puce and ochre.</li> <li>People are not actively complaining about your breath.</li> <li>You are actually gaining weight (not…</li></ol>",
+      "_words": "you your are in it a actually had not of right 10 20 7 about actively ago all and approximately ash at bad been between breath but car case checkbook compared complaining congratulations container course extra front gaining has have left lit locating longer money morning my mysterious no now ochre one or people puce sealed shade spending teeth the there thing this to trouble up was week weight when where",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://artmeetscode.com/2026/04/28/about-christian-nationalism/",
+      "title": "About Christian Nationalism",
+      "description": "I saw the symbol on a navy blue pickup truck, parked on the street where I live. I’m in the process of moving out. That’s why I was out and about on that particular…",
+      "date": "2026-04-28",
+      "topics": [
+        "religion",
+        "churches"
+      ],
+      "description_html": "<p>I saw the symbol on a navy blue pickup truck, parked on the street where I live. I’m in the process of moving out. That’s why I was out and about on that particular S…</p>",
+      "_words": "i a to in on that the and be church out very about actually although are at bad blue different dont especially experience fair faith fine foot had im important ive live me mean morning moving navy nearby never no of others parked particular perfectly pickup process religion right sarcastic saw seemed set several street sunday symbol thats theres this totally town truck unironically was went where why",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

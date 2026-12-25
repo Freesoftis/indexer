@@ -1,0 +1,57 @@
+{
+  "url": "https://samwize.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/",
+      "title": "Trying OpenPencil Instead of Paying $20/Month for Design MCP Tools",
+      "description": "As a developer, I don’t live in a design tool every day. I reach for one in bursts, when I want to prototype and swarm agents across dozens or hundreds of screen…",
+      "date": "2026-12-19",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>As a developer, I don’t live in a design tool every day. I reach for one in bursts, when I want to prototype and swarm agents across dozens or hundreds of screen idea…</p>",
+      "_words": "for 20 a i month to and figma in mcp of or the 6 across agents all app as bumped bursts catch charge day design dev developer dont dozens every feels formerly from hard hundreds ideas idle iphone it its justify leave limits live most one paid paper paying pen pencil prototype reach recently screen sits software starter swarm that thats then three tool unused up want website weeks went when with workflows",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/",
+      "title": "GitHub Pull Request Artifacts Make Agent PRs Readable Again",
+      "description": "Whenever an agent opens an iOS UI PR for me, I want before-and-after simulator screenshots for every changed screen and state (light mode, dark mode, maybe a short…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-coding",
+        "pull-requests"
+      ],
+      "description_html": "<p>Whenever an agent opens an iOS UI PR for me, I want before-and-after simulator screenshots for every changed screen and state (light mode, dark mode, maybe a short sc…</p>",
+      "_words": "a and into an artifacts for mode pr screen that the 15 2026 3 6 after agent agents all before bullet changed dark december description diff every evidence github giving huge i images ios its launched light markdown maybe me means next of on opens own pasting preview public pull recording request rev right screenshots scrolling short simulator state summary tab table to turning ui usually wall want when whenever with write",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/",
+      "title": "T3 Code and OpenCode Sit at Different Layers",
+      "description": "I installed OpenCode because I wanted the extra Gemini quota Google opened up for third-party coding agents. Only after setting it up did I realize why T3 Code…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-coding",
+        "gemini"
+      ],
+      "description_html": "<p>I installed OpenCode because I wanted the extra Gemini quota Google opened up for third-party coding agents. Only after setting it up did I realize why <a href=\"https://samwize.com/2026/12/06/t3-code-with-chatgpt-and-claude-subscriptions/\">T3 Code</a> treats…</p>",
+      "_words": "a google i opencode party third 9 agents coding eligible gemini is pilot that the up 2026 2027 30 4 after ai apps as because code day december did extra for from inside installed instead it january lets list models monthly of on one only opened other personal pool provider quota r realize rival running setting sharing subscribers t3 through treats ultra use wanted why with",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

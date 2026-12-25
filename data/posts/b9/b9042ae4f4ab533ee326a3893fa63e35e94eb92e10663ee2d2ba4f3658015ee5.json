@@ -1,0 +1,63 @@
+{
+  "url": "https://suddendebt.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://suddendebt.blogspot.com/2026/12/the-g20-and-ai.html",
+      "title": "The G20 And AI",
+      "description": "The G20 meeting just concluded in Miami and the one clear message is that while Mr. Trump is \"all-in\" on AI the rest of the world is most definitely not. A whole lot…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai",
+        "ai-regulation",
+        "ai-risks"
+      ],
+      "description_html": "The G20 meeting just concluded in Miami and the one clear message is that while Mr. Trump is \"all-in\" on AI the rest of the world is most definitely not. A whole lot…",
+      "_words": "the is ai in on even of one that a alarms all an and another brakes brazil britain britains burnham canada catastrophe cl clear concluded countries definitely finland finlands form france g20 get government great hard i impose it just leaders lot meeting message miami months most mr next not or predict push regulations rest russia singapore six sounded stubb to trump want we while whole will within world",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://suddendebt.blogspot.com/2026/12/artificial-intelligence-meets.html",
+      "title": "Artificial Intelligence Meets Artificial Finance",
+      "description": "All bubbles since the dawn of time were borne out of a novel technology or opportunity which then became a near dogmatic popular belief which cast its spell wide,…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-business",
+        "stock-market"
+      ],
+      "description_html": "<p>All bubbles since the dawn of time were borne out of a novel technology or opportunity which then became a near dogmatic popular belief which cast its spell wide, ult…</p>",
+      "_words": "of the all bubbles which a debt leverage not or aka and appearance appreciations are as asset assumption became belief borne cast commitments credulous dawn dogmatic enthralling equivalents etc forward greedy ie ingredient is its large leases masses massive means near necessarily necessary novel one opportunity out popular rapid since spell such technology that then time ultimately until were wh wide",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://suddendebt.blogspot.com/2026/12/the-ai-nexus.html",
+      "title": "The AI Nexus",
+      "description": "There is a very fragile nexus between AI and the opaque financial system of private equity, private debt and hedge funds. It is now, apparently, falling apart. The…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-business",
+        "finance"
+      ],
+      "description_html": "<p> There is a very fragile nexus between AI and the opaque financial system of private equity, private debt and hedge funds. It is now, apparently, falling apart.</p><p>The bes…</p>",
+      "_words": "and private the a is ai at debt equity funds has it of pyramid apart apparently best between buyers center circle circular corporates falling family final finance financial financing fragile governments hedge ie including indiv individuals involves its like nexus now nvidia office opaque picture plus some sovereign system there to tokens top uhnw users vendor very way wealth within",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

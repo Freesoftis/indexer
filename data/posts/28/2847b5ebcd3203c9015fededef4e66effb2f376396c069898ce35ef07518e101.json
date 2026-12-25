@@ -1,0 +1,41 @@
+{
+  "url": "https://katsudon.tech/blog/rss/",
+  "posts": [
+    {
+      "link": "https://katsudon.tech/blog/your-brand-is-the-moat/",
+      "title": "Your Brand is the Moat",
+      "description": "Some of you might know that I’m a photographer, and a huge fan of Fujifilm equipment in particular. There's a reason for this. Fujifilm has built one of the…",
+      "date": "2026-07-13",
+      "topics": [
+        "cameras",
+        "branding"
+      ],
+      "description_html": "<p>Some of you might know that I’m a photographer, and a huge fan of Fujifilm equipment in particular. There's a reason for this. Fujifilm has built one of the strongest…</p>",
+      "_words": "the a and in of that equipment fujifilm has 27 another asked at bay brands built call camera cameras canon compact competitors created division done earnings entry fan for fujifilms growth huge if im imaging is keeps know larger level might moat obvious on one p particular photographer posted quarter question reason some someone sony starting stops strong strongest their theres theyve this way what you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://katsudon.tech/blog/twitter-is-over/",
+      "title": "Twitter is Over",
+      "description": "In the recent past, I've balked at the suggestion that developer brands should engage on, or even buy ad space on Twitter. You simply shouldn't, it's a toxic…",
+      "date": "2026-07-06",
+      "topics": [
+        "twitter"
+      ],
+      "description_html": "<p>In the recent past, I've balked at the suggestion that developer brands should engage on, or even buy ad space on Twitter. You simply shouldn't, it's a toxic hellhole…</p>",
+      "_words": "developer is a the you audience brands on where 4chan 8kun ad and any at balked be brand but buy connecting could develo dont else engage engagement even gab gettr hellhole i in inevitable its ive know logic maybe of or our parler past racing real recent response risk see should shouldnt simply social space suggestion tarnishing terrible that thats there this to toxic truth twitter with your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

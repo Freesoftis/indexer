@@ -1,0 +1,56 @@
+{
+  "url": "https://smartpeopleiknow.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://smartpeopleiknow.com/2026/12/16/the-minimalism-of-roman-opalka-the-brilliance-of-david-hockney-and-much-more-the-arts-on-wednesday-december-2026-edition/",
+      "title": "The minimalism of Roman Opałka, the brilliance of David Hockney and much more (the arts on Wednesday, December 2026 edition)",
+      "description": "Favorite Artists: One of my favorite artists of all time, the great David Hockney, passed away this year. He seemed like he never would, like he…",
+      "date": "2026-12-16",
+      "topics": [
+        "art"
+      ],
+      "description_html": "Favorite Artists: One of my favorite artists of all time, the great David Hockney, passed away this year. He seemed like he never would, like he would…",
+      "_words": "the he of david hockney artists favorite i like on would 2026 after all and are arts away be brilliance cancelled cannot continue december died edition forever going great had heard here in keep links minimalism more much my never normandy one opałka over painting passed reading roman seemed some spring this time was wednesday world year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://smartpeopleiknow.com/2026/12/14/more-vibe-coding-simple-one-page-web-sites-this-time-with-a-christmas-winter-theme/",
+      "title": "More vibe coding simple one page web sites, this time with a Christmas/Winter theme",
+      "description": "I love this youtube video for Christmas: But I wanted something I could just play indefinitely. (The video only goes for one hour). So I started up…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "I love this youtube video for Christmas: But I wanted something I could just play indefinitely. (The video only goes for one hour). So I started up open…",
+      "_words": "i one this a christmas for page the video with youtube 1 and animated but coding com continue could deepseek entered fireplace flash free goes here hour https indefinitely just like love mfkmcetuvxq model more only opencode play prompt reading replicates seen simple sites so something started that theme time up v v4 vibe wanted watch web website winter working would www",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://smartpeopleiknow.com/2026/12/10/some-notes-on-vibe-coding-a-simple-one-page-web-site-using-opencode-and-ollama/",
+      "title": "Some notes on vibe coding a simple one page web site using opencode and ollama",
+      "description": "I’ve recently been using opencode (sometimes in combination with Ollama’s cloud models) to do some personal vibecoding. While I like Ollama’s…",
+      "date": "2026-12-10",
+      "topics": [
+        "vibe-coding",
+        "ai-coding"
+      ],
+      "description_html": "I’ve recently been using opencode (sometimes in combination with Ollama’s cloud models) to do some personal vibecoding. While I like Ollama’s gpt-oss…",
+      "_words": "opencode using a also and for i models ollama ollamas some work 1 120b 20 been certain cloud coding combination continue deepseek do flash found from good gpt has have in ive like makes model notes of on one oss page personal programming reading recently running simple site sometimes success that the to v4 version vibe vibecoding web while with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "http://jnack.com/blog/feed/",
+  "posts": [
+    {
+      "link": "http://jnack.com/blog/2026/12/17/adobe-brings-mockup-to-photoshop/",
+      "title": "Adobe brings Mockup to Photoshop",
+      "description": "This is just the kind of thing we were trying to make easy when we added 3D to Photoshop nearly 20 years…",
+      "date": "2026-12-18",
+      "topics": [
+        "adobe",
+        "3d-graphics"
+      ],
+      "description_html": " <p>This is just the kind of thing we were trying to make easy when we added 3D to Photoshop nearly 20 years ago…</p>",
+      "_words": "to the added photoshop pinsky we 17 20 2026 3d ago beta bring bugged co december downloading easy ever fun howard https i illustrator in is it its just kind looks make mockup nearly now of omg shortly since t team thing this trying was were when xftmuwuf6w years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "http://jnack.com/blog/2026/12/17/when-melvin-met-lenny/",
+      "title": "When Melvin Met Lenny",
+      "description": "I really enjoyed this conversation, especially Melvin’s humility & curiosity. I think you’ll dig the insights into model-making alchemy. Just months ago, much of…",
+      "date": "2026-12-18",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <p>I really enjoyed this conversation, especially Melvin’s humility &amp; curiosity. I think you’ll dig the insights into model-making alchemy.</p> <blockquote> <p>Just months ago, much of tech…</p></blockquote>",
+      "_words": "the google of an gemini i model on year 0 1 11 ago ai alchemy and are as at been beloved builders calling conversation curiosity deepmind dig enjoyed entry especially for frontier geminis had has humility in insights into is it johnson just lev making many market melvin melvins models months most much neon off one oversees post race really since started team tech think this today training veteran who written youll",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "http://jnack.com/blog/2026/12/15/the-slice-must-flow/",
+      "title": "“The Slice Must Flow…”",
+      "description": "Downside: I live in San Jose. Upside: I have Nano Banana + Omni Flash to amuse me. My wife, overhearing something: “What are…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": " <p>Downside: I live in San Jose.<br>Upside: I have Nano Banana + Omni Flash to amuse me. </p> <blockquote> <p>My wife, overhearing something: “What are you…</p></blockquote>",
+      "_words": "me are i in m you 15 2026 amuse bagels banana but co course december divine doing downside dune flash fpw0cxxxjk from giant have https hulud im into jnack john jose live my nack nano of okay omni ostensibly our overhearing product really san sandworm semi shai something t testing the there to turning um upside what wife",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    }
+  ]
+}

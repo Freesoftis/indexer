@@ -1,0 +1,62 @@
+{
+  "url": "https://garybake.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://garybake.com/how-much-can-i-hand-to-claude.html",
+      "title": "How much can I hand to Claude and still own the feature?",
+      "description": "Beyond the Code series Part 1. Who Checked It Was the Right Code? Part 2. The New Senior Developer Part 3. The Junior Developer Paradox Part 4. How much can I hand…",
+      "date": "2026-11-21",
+      "topics": [
+        "markdown",
+        "claude"
+      ],
+      "description_html": " <p></p> <h3>Beyond the Code series</h3> <ul> <li><a href=\"https://garybake.com/who-checked-the-code.html\">Part 1. Who Checked It Was the Right Code?</a></li> <li><a href=\"https://garybake.com/the-new-senior-developer.html\">Part 2. The New Senior Developer</a></li> <li><a href=\"https://garybake.com/the-junior-developer-paradox.html\">Part 3. The Junior Developer Paradox</a></li> <li><a href=\"https://garybake.com/how-much-can-i-hand-to-claude.html\">Part 4. How much can I hand to…</a></li></ul>",
+      "_words": "the part an and as chart code developer from is markdown to 1 2 3 4 a below beyond can checked claude comes converting converts documents does empty feature files gone hand how i imagine into it itself junior library list markitdown microsoft much new open own paradox pdf pdfs perfectly promise python report right senior sentence series shows source still such that through was what who word",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://garybake.com/the-junior-developer-paradox.html",
+      "title": "The Junior Developer Paradox",
+      "description": "Beyond the Code series Part 1. Who Checked It Was the Right Code? Part 2. The New Senior Developer Part 3. The Junior Developer Paradox Part 4. How much can I hand…",
+      "date": "2026-11-20",
+      "topics": [
+        "software-developers",
+        "programming"
+      ],
+      "description_html": " <p></p> <h3>Beyond the Code series</h3> <ul> <li><a href=\"https://garybake.com/who-checked-the-code.html\">Part 1. Who Checked It Was the Right Code?</a></li> <li><a href=\"https://garybake.com/the-new-senior-developer.html\">Part 2. The New Senior Developer</a></li> <li><a href=\"https://garybake.com/the-junior-developer-paradox.html\">Part 3. The Junior Developer Paradox</a></li> <li><a href=\"https://garybake.com/how-much-can-i-hand-to-claude.html\">Part 4. How much can I hand to…</a></li></ul>",
+      "_words": "the developer part a feature junior who code i it to you 1 2 3 4 added again and beyond built can checked claude click csv end export finance for generating hand has how imagine in last minutes month much new own paradox report reporting right said screenshot sends senior series shipped should someone still their tool twenty was week with youre",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://garybake.com/the-new-senior-developer.html",
+      "title": "The New Senior Developer Doesn't Just Write Code. They Design the System That Writes It.",
+      "description": "Beyond the Code series Part 1. Who Checked It Was the Right Code? Part 2. The New Senior Developer Part 3. The Junior Developer Paradox Part 4. How much can I hand…",
+      "date": "2026-10-19",
+      "topics": [
+        "programming",
+        "audits",
+        "software-developers"
+      ],
+      "description_html": " <p></p> <h3>Beyond the Code series</h3> <ul> <li><a href=\"https://garybake.com/who-checked-the-code.html\">Part 1. Who Checked It Was the Right Code?</a></li> <li><a href=\"https://garybake.com/the-new-senior-developer.html\">Part 2. The New Senior Developer</a></li> <li><a href=\"https://garybake.com/the-junior-developer-paradox.html\">Part 3. The Junior Developer Paradox</a></li> <li><a href=\"https://garybake.com/how-much-can-i-hand-to-claude.html\">Part 4. How much can I hand to…</a></li></ul>",
+      "_words": "the part you a developer it to account an and code on senior 1 2 3 4 access add agent ask audit beyond can change checked claude coding constraints details didnt else feature few get give h hand has how i imagine junior logging management much new own paradox pull repository request right series service something still their users was when who with working write youre",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

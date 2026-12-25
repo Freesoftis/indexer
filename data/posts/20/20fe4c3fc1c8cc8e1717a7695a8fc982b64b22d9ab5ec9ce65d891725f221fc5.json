@@ -1,0 +1,60 @@
+{
+  "url": "https://jasonblair.net/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://jasonblair.net/?p=5580",
+      "title": "AI in the Briefing Room: How CFIs Are Actually Using It",
+      "description": "When the FAA Safety Team puts artificial intelligence on the agenda at an instructor conference, it’s no longer a fringe topic. At ASCEND 2026, the flight training…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "ai-in-education",
+        "chatbots"
+      ],
+      "description_html": "<p>When the FAA Safety Team puts artificial intelligence on the agenda at an instructor conference, it’s no longer a fringe topic. At ASCEND 2026, the flight training su…</p>",
+      "_words": "on ai the and at flight in training work your 10 2026 9 a administrative agenda an another are artificial as ascend assistant conference covered dallas development faa faasteam feedback focused fringe held hiring how instructor instructors intelligence its learning lesson longer no one personalized planning puts putting roundtable safety scenario september sessions student summit team th to took topic using virtual when",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://jasonblair.net/?p=5564",
+      "title": "Where the DPEs Are? (A Heat Map of Listed Testing Locations)",
+      "description": "The question of where can I find a DPE, and is there one near my crops up for many students and their flight instructors. The good news is that the FAA provides a…",
+      "date": "2026-12-07",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>The question of where can I find a DPE, and is there one near my crops up for many students and their flight instructors.</p> <p>The good news is that the FAA provides a sou…</p>",
+      "_words": "a the find of this list you and at can dpe dpes faa for is provides system that their there where actually address are but cant challenges crops designee flight good gov https i in instructors isnt it kind lives locations many my near news no on one particula personal provide question so source students tests to up well which with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://jasonblair.net/?p=5554",
+      "title": "A Free First Solo Certificate Tool for CFIs",
+      "description": "Very few days in a pilot’s training matter as much as the first solo. It’s the moment a student stops being a passenger with a lot of help and becomes the pilot in…",
+      "date": "2026-12-06",
+      "topics": [
+        "certifications"
+      ],
+      "description_html": "<p>Very few days in a pilot’s training matter as much as the first solo. It’s the moment a student stops being a passenger with a lot of help and becomes the pilot in co…</p>",
+      "_words": "the a as and can first if in its solo that use you add already any around becomes being but certificate cfi command commemorative day days deserves dont else even few for free gets have help instructors it items lot make matter moment much of only or passenger pattern pilot pilots places recognition rituals should simple some something special stops student sure this three to tool training trips very want we with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

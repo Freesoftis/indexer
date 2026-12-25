@@ -1,0 +1,59 @@
+{
+  "url": "https://1379.tech/rss/",
+  "posts": [
+    {
+      "link": "https://1379.tech/gcnllr-gamecube-playtest/",
+      "title": "Announcing gcnllr: A universal Gamecube recompiler",
+      "description": "I have been spending some time now working on my recompiler ecosystem. The primary focus has been back to front of consoles that have meaning to me. The Gamecube was…",
+      "date": "2026-12-19",
+      "topics": [
+        "game-consoles",
+        "retro-gaming"
+      ],
+      "description_html": "<p>I have been spending some time now working on my recompiler ecosystem. The primary focus has been back to front of consoles that have meaning to me. The Gamecube was…</p>",
+      "_words": "the to that my back been consoles first for front have i more was a actually ai always and approachabl are as become being both but capable chose console continuing continuity ecosystem few focus gamecube generation go has improve later making me meaning models namely now of older on other own primary reasons recompiler rest said siblings some spending systems time well were with working",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://1379.tech/2026-year-in-review/",
+      "title": "2026: Year in Review",
+      "description": "Year in Review showcasing various projects across recompilers Year in Review Native recompiler tools How to read this ? Hover a system to see its cores and games.…",
+      "date": "2026-12-16",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>Year in Review showcasing various projects across recompilers</p> <h3>Year in Review</h3> <p>Native recompiler tools</p>How to read this ? <ul> <li><b>Hover a system</b> to see its cores and games. Clic…</li></ul>",
+      "_words": "a to hover in click engine how it pin review see system systems the this year across and are base below come core cores dependency development dotted engines eureka every far february first from games is italic its line marked moment my native of on ones open past projects reaches read real recomp recompiler recompilers run showcasing source stacked still them through tools various",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://1379.tech/mega-man-2-coop-maverick-hunter-x-pspllr/",
+      "title": "Triple the Mega Man: Mega Man 2 and X5 Co-op, and Maverick Hunter X",
+      "description": "This year, the Megaman series, X series especially, had made quite a splash in my recomp ecosystem showcase work. It seems the most notable is my X and X4 –…",
+      "date": "2026-12-14",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>This year, the Megaman series, X series especially, had made quite a splash in my recomp ecosystem showcase work. It seems the most notable is my X and X4 – particula…</p>",
+      "_words": "the and games are for megaman my series their they x a action allowing arent campaigns can co ecosystem especially exercise fast get great had having helps i in into is it knowing long made majority make me mechanics mods most notable of on op particularly play played player quickly quite recomp recompilation seems showcase splash targets that them this to too two typically vast when work x4 year you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

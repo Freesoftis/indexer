@@ -1,0 +1,56 @@
+{
+  "url": "https://silviamaggi.co.uk/feed.xml",
+  "posts": [
+    {
+      "link": "https://silviamaggi.co.uk/blog/twelfth-floor/",
+      "title": "The twelfth floor",
+      "description": "The city of millions of people. Watching them from a dimly lit hotel room. Surely, someone is looking at us, just as we are looking at them. Their homes, their hotel…",
+      "date": "2026-11-22",
+      "topics": [],
+      "description_html": " <p></p> <p>The city of millions of people. Watching them from a dimly lit hotel room. Surely, someone is looking at us, just as we are looking at them. Their homes, their hotel…</p>",
+      "_words": "of the our people their them we a as at city dimly from hotel knowing lit looking millions on to about and are be buses carry cars day do ferries for four going have homes i in indifferent is just keep like lived lives many presence room rooms running so someone story strangers surely t they trains us used watch watching while window with years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://silviamaggi.co.uk/blog/arrogance/",
+      "title": "Calico arrogance",
+      "description": "The latest garden encounter. The robin sounds the alarm call. As I lean out the upstairs window, I spot a cat at the end of the garden, close to the birds’ feeders.…",
+      "date": "2026-09-06",
+      "topics": [
+        "cats"
+      ],
+      "description_html": " <p>The latest garden encounter.</p> <p>The robin sounds the alarm call. As I lean out the upstairs window, I spot a cat at the end of the garden, close to the birds’ feeders. I…</p>",
+      "_words": "the i and her to garden a as cat cats of she again alarm all at attention away barely beautiful birds bolt call catch close do doesnt encounter end expect feeders fur game gone graze growls hisses human latest lean like match met mor myself neighbourhood other out quite reach robin shoo so sounds spot starts sure think try upstairs where window wrong your youve",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://silviamaggi.co.uk/blog/losing-a-generation/",
+      "title": "Losing a generation",
+      "description": "Born between the 1930s and 1940s, they lived through the Second World War to see society change completely. Our living memory, our no-nonsense guides. Four family…",
+      "date": "2026-08-31",
+      "topics": [],
+      "description_html": " <p>Born between the 1930s and 1940s, they lived through the Second World War to see society change completely. Our living memory, our no-nonsense guides.</p> <p>Four family mem…</p>",
+      "_words": "the our about hear they to four not of will 1930s 1940s and anecdotes between bologna born brighton cant change completely contract death details extension family for garden gr guides in is laugh life little lived living local made members memory minds my no nonsense nor or people plans play quick second see society stories team that them those through too trip uk war watch who wont work world",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

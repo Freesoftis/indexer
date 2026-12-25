@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.anirudha.dev/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.anirudha.dev/soru/",
+      "title": "Push a Folder into a Git Repo Without Cloning It",
+      "description": "Here’s a job that sounds like it should take a second. You have a folder, and you want it to end up at data/reports in some git repository. Not the whole repo. Just…",
+      "date": "2026-12-19",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Here’s a job that sounds like it should take a second. You have a folder, and you want it to end up at <code>data/reports</code> in some git repository. Not the whole repo. Just t…</p>",
+      "_words": "the a folder that and one repository to at clone commit for git in is it repo you 1 301 all as big change connection copy data depth downloads end fine have heres if its job just kernel like linux mb minutes my not of on over path push reports s second should silly small some sounds take takes thats two up usual want way whole",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://blog.anirudha.dev/experience-in-agents/",
+      "title": "Experience in Agents",
+      "description": "In Stored Time , we learned that instinct is the stored time. The fire lieutenant who hears a silence and gets his crew out. The chess master who reads a board in a…",
+      "date": "2026-11-30",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>In <a href=\"https://blog.anirudha.dev/stored-time/\">Stored Time</a>, we learned that instinct is the stored time. The fire lieutenant who hears a silence and gets his crew out. The chess master who reads a board in a gl…</p>",
+      "_words": "the a in is who and gets his reads stored that time you ball batsman before board bowlers brain came can cant chess crew downloa download each fire first from fu glance guessing hand hanging hears how instinct into know kung learned leaves left lieutenant loses master match matrix moment neo none of out piece silence sparring spending still them threads two uploaded we wrist years",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.anirudha.dev/stored-time/",
+      "title": "Stored Time",
+      "description": "Almost everything I know starts and stops. A song ends. A phone battery dies. A startup launches, grows, and one day shuts down. Even the sun has a start date, and…",
+      "date": "2026-11-11",
+      "topics": [
+        "belongings",
+        "nostalgia"
+      ],
+      "description_html": "<p>Almost everything I know starts and stops. A song ends. A phone battery dies. A startup launches, grows, and one day shuts down. Even the sun has a start date, and so…</p>",
+      "_words": "for a and it the almost date everything has some an aside at battery bugged cant day dies doesnt down else end ends even everyone files food future going grows i just keeps know last later launches lean me money months nostalgia of one or ourselve pace part pause phone photos put retirement same shuts someday song speed start starts startup stops store sun that time up version we while you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

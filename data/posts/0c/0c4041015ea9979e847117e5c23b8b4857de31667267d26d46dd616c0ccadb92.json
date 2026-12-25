@@ -1,0 +1,56 @@
+{
+  "url": "https://blog.franklinveaux.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.franklinveaux.com/2026/12/some-thoughts-on-romance-scams-and-cults/",
+      "title": "Some Thoughts on Romance Scams and Cults",
+      "description": "I’ve been struggling with insomnia lately. I went to see my doctor about it last month, who couldn’t find anything wrong, so he gave me a prescription for low-dose…",
+      "date": "2026-12-15",
+      "topics": [
+        "sleep",
+        "medications"
+      ],
+      "description_html": " <p>I’ve been struggling with insomnia lately. I went to see my doctor about it last month, who couldn’t find anything wrong, so he gave me a prescription for low-dose Tr…</p>",
+      "_words": "insomnia a about doctor for he i it my that to trazodone and antidepressant anything asked at been clinical couldnt dependence dose effective evidence find frightening gave getting hang has if im isnt its ive last lately low me moderately modestly month on only post potential prescription sari see so sometimes struggling suggested suggests the there this treat treating used went when who with wrong",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.franklinveaux.com/2026/11/massive-server-attack/",
+      "title": "Massive server attack",
+      "description": "Image: BeeBright on Depositphotos A lot of you might not know this, but I run a Macintosh troubleshooting forum called FineTunedMac . I started it nearly 20 years…",
+      "date": "2026-11-28",
+      "topics": [],
+      "description_html": " <p><em>Image:</em> <a href=\"https://depositphotos.com/portfolio-5943742.html?content=photo\"><em>BeeBright on Depositphotos</em></a></p> <p>A lot of you might not know this, but I run a Macintosh troubleshooting forum called <a href=\"https://finetunedmac.com/\">FineTunedMac</a>. I started it nearly 20 years ago,…</p>",
+      "_words": "i the a of finetunedmac had on this 20 2009 after ago along already an and at beebright been blowing but called chugging depositphotos done down email error ever for forum forums from got her id image in it its just know loading log lot macfixit macintosh major me might moderators nearly not one point quietly run seen server shortly shut since site started stopped t tell to troubleshooting up update volunteer years yesterday you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.franklinveaux.com/2026/11/the-dangers-of-vibe-coding/",
+      "title": "The Dangers of Vibe-Coding",
+      "description": "I am, as many of you know, active on Quora , a social media site that was once valued at nearly two billion dollars, but dropped to $500 million after the…",
+      "date": "2026-11-24",
+      "topics": [
+        "vibe-coding",
+        "social-media"
+      ],
+      "description_html": " <p>I am, as many of you know, active on <a href=\"https://www.quora.com/profile/Franklin-Veaux\">Quora</a>, a social media site that was once valued at nearly two billion dollars, but dropped to $500 million after the introduction…</p>",
+      "_words": "to a its of after bot media moderation quora social that 500 active ai am and as at bad billion but chatgpt co coded combination companies complaints decide dollars drop dropped entire fired for founder generated human i introduction is it know lookups many million moderate nearly on once other replacing search sell site table team the them this trying two user uses valued vibe was what with word words you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

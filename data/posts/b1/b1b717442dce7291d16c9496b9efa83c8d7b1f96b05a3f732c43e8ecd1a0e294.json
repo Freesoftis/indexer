@@ -1,0 +1,62 @@
+{
+  "url": "https://vicradon.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://vicradon.hashnode.dev/linear-search",
+      "title": "Linear Search",
+      "description": "Introduction Linear search is the simplest search algorithm. The goal of Linear Search is to find an element in an array by looking comparing it with every element…",
+      "date": "2026-01-21",
+      "topics": [
+        "algorithms",
+        "arrays"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>Linear search is the simplest search algorithm. The goal of Linear Search is to find an element in an array by looking comparing it with every element in…</p>",
+      "_words": "the element search to linear we 4 an array find in is of with a algorithm position so 0 1 2 7 aim at brute by check comparing doesnt each elements every force given goal have introduction it looking match move next number one problem simplest start this visualization what",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "4": 4,
+        "6": 3,
+        "14": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://vicradon.hashnode.dev/solving-the-n-queens-problem-in-python",
+      "title": "Solving the N-Queens Problem in Python",
+      "description": "The N-Queens problem is the problem of placing N chess queens on an N×N chessboard so that no two queens threaten each other. This means that no two queens should…",
+      "date": "2026-01-21",
+      "topics": [
+        "algorithm-problems"
+      ],
+      "description_html": "<p>The N-Queens problem is the problem of placing <strong>N</strong> chess queens on an N×N chessboard so that no two queens threaten each other. This means that no two queens should sha…</p>",
+      "_words": "the n queens is no on problem to we a an chessboard if placement queen solution that this two 8x8 appropriate backtracking basically below board chess column common commons credits diagonal each image means most of or other place placing previous right row same share shift should so successful threaten tr try uses was wikimedia",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "9": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://vicradon.hashnode.dev/microservices-architecture-ultimate-guide-tutorial",
+      "title": "Microservices Architecture | Ultimate Guide & Tutorial",
+      "description": "Over the last decade, web applications have grown to host millions of users and produce terabytes of data. Users of these applications expect fast responses and 24/7…",
+      "date": "2024-05-16",
+      "topics": [
+        "microservices",
+        "software"
+      ],
+      "description_html": "<p>Over the last decade, web applications have grown to host millions of users and produce terabytes of data. Users of these applications expect fast responses and 24/7…</p>",
+      "_words": "to and applications architecture of a fast have in it microservices the this users 24 7 achieve article availability available be compares data decade entails expect for grown host how increase is last learn load make millions one other over patterns produce quickly respond responses software technologies terabytes that these they use way web what youll",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

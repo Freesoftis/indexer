@@ -1,0 +1,59 @@
+{
+  "url": "https://guytal.blog/feed/",
+  "posts": [
+    {
+      "link": "https://guytal.blog/2026/12/16/subjects-objects-and-meaning/",
+      "title": "Subjects, Objects, and Meaning",
+      "description": "I’m not a person prone to traditions or resolutions. Seasons, light, moods, caprice, and chance play greater roles in my life than clocks and calendars. Still, as…",
+      "date": "2026-12-16",
+      "topics": [
+        "year-in-review",
+        "writing"
+      ],
+      "description_html": "<p><em>I’m not a person prone to traditions or resolutions. Seasons, light, moods, caprice, and chance play greater roles in my life than clocks and calendars. Still, as ano…</em></p>",
+      "_words": "and in to a as i life my new not this year about always an another approaching broadened calendar calendars callings caprice chance clocks comes end fast for greater have ill im insights is light likely long months moods noticed of one opportunity or past person play predictable prone range readers readership recent resolutions roles seasons still support take than thank the time topics traditions unfolds ways write you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://guytal.blog/2026/11/22/kinds-of-authenticity-part-iii/",
+      "title": "Kinds of Authenticity — Parts III and IV",
+      "description": "Note: This series has taken me on a prolonged tangent, which became clear to me only after re-reading the first three parts and feeling like the topic demanded a…",
+      "date": "2026-11-22",
+      "topics": [
+        "authenticity"
+      ],
+      "description_html": "<p><strong>Note: </strong>This series has taken me on a prolonged tangent, which became clear to me only after re-reading the first three parts and feeling like the topic demanded a leve…</p>",
+      "_words": "the to me a after like of on our part that this too topic also and are attach be became blog calling clear course decided demanded detail doings esoteric estate feature feeling finishing first for fourth has i id iii it level life may more most much neither nor note only other page parts post prolonged prominently rather re readers reading real risk series taken taking tangent than three topics up which",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://guytal.blog/2026/11/10/kinds-of-authenticity-part-ii/",
+      "title": "Kinds of Authenticity – Part II",
+      "description": "Practically every serious description of the “authentic person” extant implies that such a person, by virtue of what he has become, assumes a new relation to his…",
+      "date": "2026-11-10",
+      "topics": [
+        "authenticity",
+        "tributes"
+      ],
+      "description_html": "<blockquote> <p><em>Practically every serious description of the “authentic person” extant implies that such a person, by virtue of what he has become, assumes a new relation to his soci…</em></p></blockquote>",
+      "_words": "a he his of and society becomes culture from in little member more person that to transcends also assumes authentic become by description detached enculturation every extant feeling general group has himself implies indeed is less local most my new not only practically relation resists serious socio species such the various virtue ways what",
+      "_counts": {
+        "0": 6,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

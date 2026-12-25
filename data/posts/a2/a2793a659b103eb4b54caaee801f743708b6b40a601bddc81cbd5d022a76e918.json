@@ -1,0 +1,59 @@
+{
+  "url": "https://gerben.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://gerben.dev/posts/hundred-questions-for-webmasters",
+      "title": "100 Questions for Webmasters",
+      "description": "I read ten questions into James' 100 questions post before I was like \"Hey, I should do that too\". So I took the same template from Mouseling and started on it.…",
+      "date": "2026-12-19",
+      "topics": [
+        "personal-websites",
+        "web-development",
+        "websites"
+      ],
+      "description_html": "<p> I read ten questions into <a href=\"https://jamesg.blog/2026/12/19/100-questions\">James' 100 questions post</a> before I was like \"Hey, I should do that too\". So I took the <a href=\"https://mouseling.net/100webmaster\">same template</a> from Mouseling and started on it. </p> <p>✎____…</p>",
+      "_words": "i and been into lover making my questions read websites you 1 100 14 16 2 2002 2004 3 a age before but definitely do engineer father from gerben got have heavy hey how husband im introduce is it ive james latest like long motorcycle mouseling music name nature now on page please post rider roughly same should since so software started template ten that the too took vegan was what yourself",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://gerben.dev/posts/science-and-spirituality",
+      "title": "Science and Spirituality",
+      "description": "I've been binge watching Miyam Bialik's \"Breakdown\" podcast videos . She's the actor who played Amy Fowler on the Big Bang Theory and she's got a PHD in…",
+      "date": "2026-12-15",
+      "topics": [
+        "podcasts",
+        "personal-life"
+      ],
+      "description_html": "<p>I've been binge watching Miyam Bialik's <a href=\"https://www.youtube.com/@MayimBialik\">\"Breakdown\" podcast videos</a>. She's the actor who played Amy Fowler on the Big Bang Theory and she's got a PHD in Neuroscience,…</p>",
+      "_words": "and in the a as her i of on science shes topics acceptance actor aliens also amy bang been beginning bialiks big binge breakdown but consciousness death debunking etc experiences fowler from general got if im involves it ive knew like lot minded miyam much near neuroscience not open phd played podcast podcasts remote research she spirituality sure tackles thats theory this videos viewing was watching who",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://gerben.dev/posts/launch-of-heavysiren",
+      "title": "Two weeks after the launch of HeavySiren",
+      "description": "Screenshot of HeavySiren.com frontpage If you're not familiar with it yet.. HeavySiren.com is a website, currently set up as just a blog, that amplifies womxn across…",
+      "date": "2026-12-13",
+      "topics": [
+        "music"
+      ],
+      "description_html": " Screenshot of HeavySiren.com frontpage <blockquote> <p><em>If you're not familiar with it yet..</em><br> <strong>HeavySiren.com</strong> is a website, currently set up as just a blog, that amplifies womxn across…</p></blockquote>",
+      "_words": "a it on and i not working com heavysiren in just started that the was 10th across alternative amplifies as being between blog community currently cut decided decision familiar for frontpage hardcore heavy however if is knot later limbo metal month music my of only project questioning quite scenes screenshot september set site stuck to up website while with women womxn yet youre",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

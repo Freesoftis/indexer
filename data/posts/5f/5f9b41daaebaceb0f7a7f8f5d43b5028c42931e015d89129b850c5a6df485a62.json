@@ -1,0 +1,60 @@
+{
+  "url": "https://mattgoodrich.com/index.xml",
+  "posts": [
+    {
+      "link": "https://mattgoodrich.com/posts/the-message-came-through-loud-and-clear/",
+      "title": "The Message Came Through Loud and Clear",
+      "description": "My dad, Keven, passed on September 28, 2026. I gave this eulogy at his funeral at Pikes Peak National Cemetery on October 26. This is the text as I delivered it. You…",
+      "date": "2026-10-26",
+      "topics": [
+        "memorials",
+        "obituaries"
+      ],
+      "description_html": "<p><em>My dad, Keven, passed on September 28, 2026. I gave this eulogy at his funeral at Pikes Peak National Cemetery on October 26. This is the text as I delivered it. You…</em></p>",
+      "_words": "i a at his also and dad dont in on so the this was 2026 26 28 afternoon aliens as before born can cemetery coincidence d delivered dent denver did eulogy family flying for funeral gave good he im is it keven kevens know little lived matt me mom my national obituary october our park passed peak pikes read saucer secret september share skulls son start text that think those to trailer want were who with you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://mattgoodrich.com/posts/local-ai-on-paperless-document-pipeline/",
+      "title": "Layering Local AI on Paperless-ngx: Let It Store, Not Think",
+      "description": "I started this project to replace Paperless-ngx . I ended up keeping it and building on top. The container kept crashing every few days. Auto-tagging missed anything…",
+      "date": "2026-07-23",
+      "topics": [
+        "files",
+        "nginx"
+      ],
+      "description_html": "<p>I started this project to replace <a href=\"https://github.com/paperless-ngx/paperless-ngx\">Paperless-ngx</a>. I ended up keeping it and building on top.</p> <p>The container kept crashing every few days. Auto-tagging missed anything i…</p>",
+      "_words": "and to was i it the mine never paperless plan up a anything auto before building container crashing days documents down ended every everything familys few for g going hadnt have her im in keeping kept locked migrate missed my new ngx no on only open out pdfs project replace scanned seen shut something stand started support tagging that there this top ui vision wanted web were wife wrong",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://mattgoodrich.com/posts/make-mistakes-cheap/",
+      "title": "Make Mistakes Cheap Before You Let the Agent Run",
+      "description": "The first safety change I made for my agents was the one that does the least. I aliased rm to trash-put , from trash-cli , so a deleted file lands in a recoverable…",
+      "date": "2026-07-22",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><strong>The first safety change I made for my agents was the one that does the least.</strong> I aliased <code>rm</code> to <code>trash-put</code>, from <a href=\"https://github.com/andreafrancia/trash-cli\">trash-cli</a>, so a deleted file lands in a recoverable tras…</p>",
+      "_words": "a the an i interactive runs trash alias and command in it non shell about actually agent agents aliased aliases change claude cli code codex deleted do does exists expand felt file first for from guardrail how instead lands least like looking made my not of one only or put recoverable responsible rm safety shells so stopped t that then thought through to vanishing was when",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

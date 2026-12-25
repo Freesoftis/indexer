@@ -1,0 +1,52 @@
+{
+  "url": "https://ecolabsblog.com/feed/",
+  "posts": [
+    {
+      "link": "https://ecolabsblog.com/2026/10/08/transition-templates-ai-digital-at-rsd15/",
+      "title": "Transition Templates AI & Digital at #RSD15",
+      "description": "New carbon emissions associated with the AI and Digital sector are complex, but even with renewable energy powered data centres the accelerated construction of new…",
+      "date": "2026-10-08",
+      "topics": [
+        "ai",
+        "ai-infrastructure"
+      ],
+      "_words": "the and ai to act carbon centres data emissions new with abide accelerated are associated at attempts beyond but by change climate complex conference construction design difficult digital energy environment even futures i if impossible in it make meet necessary net not of online paper powered presented reduce reductions relating renewable rsd15 sector systems t thinking today uk undermine will zero",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ecolabsblog.com/2024/09/09/design-ecology-politics-towards-the-ecocene-three-reviews/",
+      "title": "Design, Ecology, Politics: Towards the Ecocene – Three Reviews",
+      "description": "Design, Ecology, Politics: Toward the Ecocene has been reviewed three…",
+      "date": "2024-09-09",
+      "topics": [],
+      "_words": "by design the aul been cheek communication designers ecocene ecology eye hartnett has john journal magazine micklethwaite p patrick politics quarterly reviewed ryan three times toward various with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://ecolabsblog.com/2024/05/19/the-ecological-in-ai-fictions-and-futures/",
+      "title": "The Ecological in AI Fictions and Futures",
+      "description": "Written with Alistair Alexander for presentation at After AI Symposium (17 May 2024) AI can be seen as the ultimate and most extreme manifestation of extractive…",
+      "date": "2024-05-19",
+      "topics": [
+        "ai-infrastructure"
+      ],
+      "_words": "ai the 2024 of energy in power to 17 a accelerationism according after alexander alistair alper already and as astronomical at be breakthrough can causing claim demands development exponential extractive extreme figures for future grid h infrastructure is its key language large manifestation may meet models most presentation rapid require reuters sc scaling seen shortages symposium technological that ultimate us will with written",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

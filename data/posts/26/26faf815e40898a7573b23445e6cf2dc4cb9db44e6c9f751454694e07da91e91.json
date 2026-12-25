@@ -1,0 +1,64 @@
+{
+  "url": "https://demaree.me/feed/",
+  "posts": [
+    {
+      "link": "https://demaree.me/p/using-ai-for-blog-post-artwork-while-continuing-to-respect-myself/",
+      "title": "Using AI for Blog Post Artwork While Continuing to Respect Myself",
+      "description": "As I posted recently, AI is complicated and AI users contain multitudes . Using AI tools can be a massive time-saver, even make it possible to do stuff we’d never…",
+      "date": "2026-12-17",
+      "topics": [
+        "using-ai",
+        "ai-writing",
+        "ai-art"
+      ],
+      "description_html": "<p>As I posted recently, <a href=\"https://demaree.me/p/ai-is-great-and-terrible-at-the-same-time/\">AI is complicated and AI users contain multitudes</a>. Using AI tools can be a massive time-saver, even make it possible to do stuff we’d never get…</p>",
+      "_words": "to ai and a do i never the things tools try wed agentic another around as ask be before blog but can claude complicated computer confidence contain copyedit deep even generative get good had have how is it its like llms make massive multitudes of one or perfectly possible post posted precision quite recently saver say slop stuff surgical then theres thing time understanding use users using way with work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://demaree.me/p/ai-is-great-and-terrible-at-the-same-time/",
+      "title": "AI is Great and Terrible at the Same Time",
+      "description": "On Twitter, Ethan Mollick shared a chart from a recent study about overall consumer sentiment about AI , adding, “I hate the ‘narrative violation’ framing for posts,…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai",
+        "ai-writing",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p>On Twitter, <a href=\"https://x.com/emollick/status/2132902049868116214?a=NjTdyWmFyX0NCLaoLcU&amp;s=20\">Ethan Mollick shared a chart</a> from <a href=\"https://aibenefits.github.io/\">a recent study about overall consumer sentiment about AI</a>, adding, “I hate the ‘narrative violation’ framing for posts, b…</p>",
+      "_words": "a ai about of the at be can chart from i one study 97 adding an and as benefit but chatbot complicated consumer ef ethan feelings few for framing gain hate having how important in is itself least lot mollick mollicks narrative on outside overall people peoples points positive post posts quoting recent reported said same sentiment shared surveyed things this time to true tweet twitter users violation work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://demaree.me/p/persistence-or-not-of-memory/",
+      "title": "Persistence (or Not) of Memory",
+      "description": "I bounce around between all the different AI agent and chatbot platforms, trying new ones out or assigning different tasks to each based on their strengths. One of…",
+      "date": "2026-11-18",
+      "topics": [
+        "ai-agents",
+        "memories",
+        "chatbots"
+      ],
+      "description_html": "<p>I bounce around between all the different AI agent and chatbot platforms, trying new ones out or assigning different tasks to each based on their strengths. One of th…</p>",
+      "_words": "the ai all to a agent and different for i notion of or platforms when access ais an around assigning assumption bad based batty been between bounce by chatbot could drive each easiest excited facts feature have having inference instructions is it makes me memo memories my new on one ones out plugins released same set setup shared so solved strengths tasks that their trying various very was ways with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

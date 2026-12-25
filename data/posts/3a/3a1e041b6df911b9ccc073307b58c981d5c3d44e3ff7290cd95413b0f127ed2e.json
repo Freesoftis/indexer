@@ -1,0 +1,60 @@
+{
+  "url": "https://dragotin.codeberg.page/index.xml",
+  "posts": [
+    {
+      "link": "https://dragotin.codeberg.page/posts/kraft-2.1/",
+      "title": "Kraft 2.1.0 Release",
+      "description": "and Happy Birthday KDE 💙 It is a pleasure to announce the new Kraft version 2.1.0 today. Kraft is an free software app for effective invoicing and business document…",
+      "date": "2026-10-22",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<h2>and Happy Birthday KDE 💙</h2> <p>It is a pleasure to announce the new Kraft version 2.1.0 today.</p> <p><a href=\"https://volle-kraft-voraus.de\">Kraft</a> is an free software app for effective invoicing and business document m…</p>",
+      "_words": "the is kraft to 2 and it business new of on version 0 1 a an announce app at beginning better birthday continues correct data deliver desktops document documents effective ensures for formally free generation goals happy invoicing kde legal linux management match more moreover needs pleasure privacy release requirements second set small software specifically t targetted today we with year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://dragotin.codeberg.page/posts/kraft-2.0/",
+      "title": "Kraft 2.0 Announcement",
+      "description": "With the start of the new year, I am very happy to announce the release of version Kraft 2.0.0 . Kraft provides effective invoicing and document management for small…",
+      "date": "2026-01-06",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p>With the start of the new year, I am very happy to announce the release of version <a href=\"https://volle-kraft-voraus.de/en/kraft20/\">Kraft 2.0.0</a>.</p> <p><a href=\"https://volle-kraft-voraus.de/en/\">Kraft</a> provides effective invoicing and document management for small b…</p>",
+      "_words": "the and for of 0 does it kraft new to version 2 6 a ahead also am announce architecture big businesses but changes check cleanups deliver document drops effective feature first frameworks happy i in invoicing is kde linux list management modernizations not on only outdated outstanding ports project provides qt6 release significant small some start step techno this time tons underlying very with year",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://dragotin.codeberg.page/posts/kraft_122/kraft_122/",
+      "title": "Kraft Version 1.2.2",
+      "description": "Kraft ( Github ) is the desktop app making it easy to create offers and invoices quickly and beautifully in small companies. It is targetted to the free desktop and…",
+      "date": "2024-10-01",
+      "topics": [
+        "software",
+        "files"
+      ],
+      "description_html": "<p><a href=\"https://volle-kraft-voraus.de\">Kraft</a> (<a href=\"https://github.com/dragotin/kraft\">Github</a>) is the desktop app making it easy to create offers and invoices quickly and beautifully in small companies. It is targetted to the free desktop and run…</p>",
+      "_words": "the and is kraft 2 release this to a changes desktop for it small will 0 1 across after announcement app be beautifully branch bugs ci cloud companies create documents easy few file fixes free github in invoices issues linux make making master merged new of offers on private quickly ready right runs service sharing significant targetted that these version with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

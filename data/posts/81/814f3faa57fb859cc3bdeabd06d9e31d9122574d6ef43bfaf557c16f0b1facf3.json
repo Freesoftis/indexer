@@ -1,0 +1,59 @@
+{
+  "url": "https://teofranchi.com/feed",
+  "posts": [
+    {
+      "link": "https://teofranchi.com/unpublished-43",
+      "title": "Unpublished #43",
+      "description": "Happy Tuesday my friends! Can you hear the bells ringing? Can you feel the joy and see the colors in the streets? We’re just ten days from Christmas and, for all…",
+      "date": "2026-12-15",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " <p>Happy Tuesday my friends! Can you hear the bells ringing? Can you feel the joy and see the colors in the streets? We’re just ten days from Christmas and, for all thos…</p>",
+      "_words": "the and my of this to a can christmas dont i you abused all any archive because bells brought celebrate celebrations classic cliche colors day days dressing fall feel festivities find for friends from happy have hear honestly in into it joy just kind little love many me means model mood more other photoshoot ringing see sets streets ten than that themed those tuesday un want were who with year",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://teofranchi.com/photography-community-chat",
+      "title": "The Light Flow: A Photography Community Chat for Friends",
+      "description": "Dear friends, good morning and happy Tuesday. As always, my first thought goes out to you, everyone who follows me and supports what I do. Thank you from the bottom…",
+      "date": "2026-12-08",
+      "topics": [
+        "photography",
+        "online-communities"
+      ],
+      "description_html": " <p>Dear friends, good morning and happy Tuesday.</p> <p>As always, my first thought goes out to you, everyone who follows me and supports what I do. Thank you from the bottom o…</p>",
+      "_words": "a i and my to as good it you about always an back bottom bring build can chat day dear do everyone first follows friends from future goes happy have heart hope idea ideas inclusive into just lightness little me mentioned morning of opinions or out photographers place simple slowly something started supports swap talk thank the these thought today together took tuesday uncertain want welcoming what where while who wish with words your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://teofranchi.com/inside-the-photo-43",
+      "title": "Inside the Photo #43",
+      "description": "Talking with Trevor S Happy Tuesday my friends! Glad to be here again writing for you. If you’ve been following me for a while, you already know what day is today.…",
+      "date": "2026-12-01",
+      "topics": [
+        "photography"
+      ],
+      "description_html": " <h4>Talking with Trevor S</h4> <p>Happy Tuesday my friends! Glad to be here again writing for you. If you’ve been following me for a while, you already know what day is today. Fo…</p>",
+      "_words": "a for i the to be day is me new on trevor you about admire again all allows already and artists because been believe brought following friends glad guest happy here heres him if im info inside introduce it its know love met much my need newcomers photo photographer portrait radar really s series so some talking this today todays tremendous truly tuesday vero well what while who wisconsin with writing your youve",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

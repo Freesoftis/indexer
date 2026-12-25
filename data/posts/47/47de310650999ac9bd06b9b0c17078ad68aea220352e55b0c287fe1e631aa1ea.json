@@ -1,0 +1,62 @@
+{
+  "url": "https://projects.webvoss.de/feed/",
+  "posts": [
+    {
+      "link": "https://projects.webvoss.de/2026/10/15/android-bluetooth-volume-subtleties/",
+      "title": "Android Bluetooth Volume Subtleties",
+      "description": "Most Android phones’ volume control allows you to change volume in 15 steps. Especially with Bluetooth devices, this experience is often not perfect, with badly…",
+      "date": "2026-10-15",
+      "topics": [
+        "audio-problems",
+        "bluetooth",
+        "sound"
+      ],
+      "description_html": "<p>Most Android phones’ volume control allows you to change volume in 15 steps. Especially with <a href=\"https://en.wikipedia.org/wiki/Bluetooth\">Bluetooth</a> devices, this experience is often not perfect, with badly space…</p>",
+      "_words": "volume to the with you absolute bluetooth devices is may often 15 allows and android audio avoid badly be change control developer disable disabled especially exact experience face go if in issue jumps level longer low many maximum missing most no not of only options pages part perfect phones right some spaced steps story suggest that their this too via vol want which",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://projects.webvoss.de/2025/09/27/fair-use-download-of-large-vector-maps/",
+      "title": "“Fair Use” Download of Large Vector Maps",
+      "description": "With my switch to vector maps , the dramatically reduced storage requirements now allow to have maps for whole countries on my Smartphone. Getting such maps still…",
+      "date": "2025-09-27",
+      "topics": [
+        "maps"
+      ],
+      "description_html": "<p>With my <a href=\"https://projects.webvoss.de/2024/08/03/next-generation-perfect-offline-hiking-maps-superatlas-goes-vector-part-i-introduction/\">switch to vector maps</a>, the dramatically reduced storage requirements now allow to have maps for whole countries on my Smartphone. Getting such maps still requ…</p>",
+      "_words": "to and maps the avoid downloaded downloads my of web a allow at blocking countries created data databases dramatically excessive for getting gigabytes have i into load map mbtiles millions now on provider puts python rates reduced requests requirements requires scrip script services slow smartphone still storage such sum switch that thresholds tile tiles triggering unfair up vector which whole with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://projects.webvoss.de/2024/08/03/next-generation-perfect-offline-hiking-maps-superatlas-goes-vector-part-i-introduction/",
+      "title": "Next Generation Perfect Offline Hiking Maps – Superatlas Goes Vector! Part I: Introduction",
+      "description": "The survey offices of many countries now offer vector maps, so I adopted my previously raster map based hiking maps to use these vector maps. This results in much…",
+      "date": "2024-08-03",
+      "topics": [
+        "openstreetmap",
+        "hiking",
+        "maps"
+      ],
+      "description_html": "<p>The survey offices of many countries now offer vector maps, so I adopted my previously <a href=\"https://projects.webvoss.de/2017/06/03/creating-the-perfect-hiking-map-for-germany-and-other-countries/\">raster map based hiking maps</a> to use these vector maps. This results in much sma…</p>",
+      "_words": "the maps to data my of and hiking i in map now osm this vector 650 a about add adopted allows also based countries deeper display files for general germany improving just layer many mb more much need offer offices openstreetmap opportunity possibilities previously raster reduction rendering results revisit selection sharper smaller so store survey th these use used whole without zoom",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

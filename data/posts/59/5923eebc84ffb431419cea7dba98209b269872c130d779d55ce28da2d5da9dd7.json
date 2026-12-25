@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.jarv.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.jarv.dev//reverse-engineering-a-legacy-nooie-camera",
+      "title": "Reverse-Engineering a Legacy Nooie Camera",
+      "description": "I bought a Nooie Cam 360 ( IPC100B ) five years ago when my son was a baby. For five years, it has been stuck behind the vendor’s Android app: useful for checking in…",
+      "date": "2026-11-21",
+      "topics": [
+        "cameras"
+      ],
+      "description_html": "<p>I bought a Nooie Cam 360 (<code>IPC100B</code>) five years ago when my son was a baby. For five years, it has been stuck behind the vendor’s Android app: useful for checking in fr…</p>",
+      "_words": "a it and for five from home i into nooie session the years 1104 360 ago android app assistant baby been behind bought cam checking code connect create creation decided else engineering everything fairly finally get gets google has hit if in ipc100b is my now on onto or past phone proprietary protocol proxy pull reverse si son spin stuck that there to trivial tv up useful useless vendors was when you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.jarv.dev//every-joplin-mcp-server-had-the-same-problem-so-i-wrote-one-in-rust",
+      "title": "Every Joplin MCP Server Had the Same Problem, So I Wrote One in Rust",
+      "description": "You open three terminal panes to run three concurrent agent sessions. Each session boots its configured MCP servers over stdio . Two seconds later, two of them are…",
+      "date": "2026-11-16",
+      "topics": [
+        "ai-agents",
+        "mcp"
+      ],
+      "description_html": "<p>You open three terminal panes to run three concurrent agent sessions. Each session boots its configured MCP servers over <code>stdio</code>. Two seconds later, two of them are wed…</p>",
+      "_words": "a run the you agent and its session sessions three to two uvx across agy antigravity are at boots cache claude co code codex concurrent configured each every from half if interpreter is just later localhost lock lovely mcp moment new note of on open over own panes parallel python read second seconds servers single spawns spends stdio terminal them third time up uv waiting warming wedged while wrapper",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.jarv.dev//the-edge-and-node-trap",
+      "title": "The Edge-and-Node Trap: Why Makefiles Were Never Meant for Tasks",
+      "description": "There is a particular flavour of quiet resignation that settles over an engineering team when someone types this into CI: make -j $( nproc ) all || make -j $( nproc…",
+      "date": "2026-11-01",
+      "topics": [
+        "build-systems"
+      ],
+      "description_html": "<p>There is a particular flavour of quiet resignation that settles over an engineering team when someone types this into CI:</p> <pre><code>make -j$(nproc) all || make -j$(nproc) all |…</code></pre>",
+      "_words": "make all because j nproc we a is it keep of the 1976 absurd against an and b build built c case ci code crisp deceptively engineering flavour for his in inertia institutional into its laugh makefiles modern over particular passes post published quiet recently resignation settles sheer simple someone surgical team that there thesis thibaud this titled types typing using was when",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

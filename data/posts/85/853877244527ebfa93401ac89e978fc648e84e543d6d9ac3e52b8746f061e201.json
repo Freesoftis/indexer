@@ -1,0 +1,60 @@
+{
+  "url": "https://katecarruthers.com/rss/",
+  "posts": [
+    {
+      "link": "https://katecarruthers.com/do-you-know-where-your-data-lives/",
+      "title": "Do you know where your data lives?",
+      "description": "It has been a horrible few weeks for data breaches in Australia. The Guardian's running list now has more than 30 businesses and organisations on it, plus a number…",
+      "date": "2026-12-17",
+      "topics": [
+        "australia",
+        "data-breaches",
+        "data"
+      ],
+      "description_html": "<p>It has been a horrible few weeks for data breaches in Australia.</p><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update?ref=katecarruthers.com\">The Guardian's running list</a> now has more than 30 businesses and organisations on it, plus a number of…</p>",
+      "_words": "and australia of the a are data has it million more nsw on records than 14 30 5 abc also australians been breaches bunnings businesses corrective customer david departments exposed few for government guardians had have horrible in involved ivf jones l list millions monash now number organisations personal plus police post reports running services tens that their to up virgin weeks woolworths",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://katecarruthers.com/nobody-watched-past-20-seconds/",
+      "title": "Nobody watched past 20 seconds",
+      "description": "About a decade ago I was advising a client in my digital marketing practice. They'd recorded a full hour with a celebrity and they wanted to use every second of it.…",
+      "date": "2026-12-15",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>About a decade ago I was advising a client in my digital marketing practice. They'd recorded a full hour with a celebrity and they wanted to use every second of it. I…</p>",
+      "_words": "a of and 30 it so they 15 i people second see them to versions was we 1 60 about advising ago all any at believe celebrity client cost could cut deal decade didnt digital every fo for full had hour in logic lot made marketing me minute money most my nobody practice recorded seconds that the themselves then theyd told too use video want wanted watch watched will with would",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://katecarruthers.com/the-last-frontier-model-well-get-to-use/",
+      "title": "The last frontier model we'll get to use?",
+      "description": "Larry Dignan 's Constellation Insights newsletter (one of my favourite ways to stay up to date) this week made a call I think is right. The best frontier models are…",
+      "date": "2026-12-13",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p><a href=\"https://www.constellationr.com/user/larry-dignan?ref=katecarruthers.com\">Larry Dignan</a>'s Constellation Insights newsletter (one of my favourite ways to stay up to date) this week made a call I think is right. The best frontier models are ev…</p>",
+      "_words": "a the to and frontier is it larry models of stay 65 8 are as away best bet blog boomis brad build call calling case constellation date december dignan evaluation events eventually favourite filed for going good government i in inside insights labs like look lucas made make microsoft much my newsletter october on one page paper post published real right s safety said since smith steve that them then think this up ways week white",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

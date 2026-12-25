@@ -1,0 +1,60 @@
+{
+  "url": "https://charles.io/rss/",
+  "posts": [
+    {
+      "link": "https://charles.io/119-rounds-with-google-pillowfort/",
+      "title": "119 rounds with Google Pillowfort",
+      "description": "Since Google's Pillowfort (not affiliated) is free until 12/14, over the last couple of days I've run 119 rounds of prompts across 6 games to see how far AI game…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-games",
+        "gaming"
+      ],
+      "description_html": "<p>Since <a href=\"https://labs.google.com/pillowfort/about?ref=charles.io\">Google's Pillowfort</a> (not affiliated) is free until 12/14, over the last couple of days I've run 119 rounds of prompts across 6 games to see how far AI game gene…</p>",
+      "_words": "the of could game get how in its ive since 119 12 14 25 6 about above across affiliated ai alone and been build building came claude code control corne couple curious current day days each far first for free games generation googles have i is it last much not on out over own particularly pillowfort prompting prompts rounds run see shows small so software state through to unfinished until used video was window with years you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://charles.io/books-about-them/",
+      "title": "Books about them",
+      "description": "We have two young kids — Lanye is three, Anyi is one — and we try to keep them off screens. They spend a lot of time with books, and we spend a lot of time taking…",
+      "date": "2026-05-01",
+      "topics": [
+        "books",
+        "children"
+      ],
+      "description_html": "<p>We have two young kids — Lanye is three, Anyi is one — and we try to keep them off screens. They spend a lot of time with books, and we spend a lot of time taking pho…</p>",
+      "_words": "we a of they and books the are is kids lot photos spend them time agent ago ai anyi around at bedtime before doing eight f favorites forty get have heroes illustrated into keep lanye little love narrated new now off on one or our printable reread screens shelf started storybooks taking ten their there these things those three through to try turning two where while with young",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://charles.io/all-the-agents-ive-ever-loved-part-1/",
+      "title": "All the agents I've ever loved, part 1",
+      "description": "A few weeks ago Elmo pinged me after noticing I was sitting on an unbroken Last.fm music history going back to 2005 — 32,236 unique tracks — and pitched me on doing…",
+      "date": "2026-05-01",
+      "topics": [
+        "ai-agents",
+        "genres"
+      ],
+      "description_html": "<p>A few weeks ago <a href=\"https://elmo.cool/?ref=charles.io\">Elmo</a> pinged me after noticing I was sitting on an unbroken Last.fm music history going back to 2005 — 32,236 unique tracks — and pitched me on doing s…</p>",
+      "_words": "a on and elmo fm genre it its last me own 2005 21 236 250 32 3d after against ago all an are at back because bit chaotic classified commentary cool crowdsourced custom doing each ended few for garbage gets going history i in leaf llm month music narrated noticing of output pinged pitched rivers sitting something spotify streamgraph tags talked taxonomy the through to tracks transition unbroken unique up was we weeks with words years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

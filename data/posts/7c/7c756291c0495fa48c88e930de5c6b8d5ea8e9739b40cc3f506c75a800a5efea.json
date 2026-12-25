@@ -1,0 +1,42 @@
+{
+  "url": "https://romuloalves.dev/feed/",
+  "posts": [
+    {
+      "link": "https://romuloalves.dev/posts/ai-was-built-too-early-in-our-society",
+      "title": "AI was built too early in our society",
+      "description": "AI is here and there's no way around. It gets into your life one way or another But AI was built too early in our society IMO The more I read about psychology and…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business",
+        "ai",
+        "ai-and-the-mind"
+      ],
+      "description_html": "<p>AI is here and there's no way around. It gets into your life one way or another</p><p>But AI was built too early in our society IMO</p><p>The more I read about psychology and what…</p>",
+      "_words": "and or a need the to ai i in its like more our was way we what about accomplished another around brain built but carpentry coding commodity cooked craft doesnt dont e early effort feel figure gets happy here hobby humans if imo into is it itll just know knowledge life make metalwork no now one out physique pottery power psychology read researching society theres time too us use wall were your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://romuloalves-personal.exe.xyz/layoff-anxiety-settled/",
+      "title": "My anxiety about layoffs has settled",
+      "description": "After seeing 2 layoffs per year at the company I work for since 2021, it was my turn. June 30th is my last day. Worse still, last year I spent most of my savings…",
+      "date": "2026-06-28",
+      "topics": [
+        "hacker-culture"
+      ],
+      "description_html": "<p>After seeing 2 layoffs per year at the company I work for since 2021, it was my turn.</p> <p>June 30th is my last day.</p> <p>Worse still, last year I spent most of my savings buyi…</p>",
+      "_words": "i to is my the an indie last most not year 2 2021 30th a after all and applying are at becaus becoming build but buying company day decided easy entrepreneur everyone follow for going hacker hackers have house if ill im in income it its jobs june keep know land layoffs never no now of outliers per right runway savings say seeing short shot since so spent still take though try turn want was we where work worse you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

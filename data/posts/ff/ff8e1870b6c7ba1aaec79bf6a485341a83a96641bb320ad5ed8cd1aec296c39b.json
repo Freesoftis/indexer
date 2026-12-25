@@ -1,0 +1,62 @@
+{
+  "url": "https://interaction-design.org/rss/site_news.xml",
+  "posts": [
+    {
+      "link": "https://ixdf.org/literature/article/get-started-ai-agents-ux-design",
+      "title": "How to Get Started with AI Agents",
+      "description": "You're probably hearing about AI agents everywhere. And yes, the word \"agent\" makes it easy to imagine something dramatic, like Agent Smith from The Matrix. But in…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "chatbots"
+      ],
+      "description_html": "You're probably hearing about AI agents everywhere. And yes, the word \"agent\" makes it easy to imagine something dramatic, like Agent Smith from The Matrix. But in re…",
+      "_words": "agent ai a an in it the to with from like task video 2441 about agents and at automate below but chatting design designer differs does dramatic easy everywhere explains fi handing hearing hernandez how imagine is lead less look makes matrix much price probably product rafael reality routine rowe sci smith so something sounds t template than this use what word work working yes your youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "9": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ixdf.org/literature/article/ui-design-make-visual-choices-guide-users",
+      "title": "UI Design: Make Visual Choices That Guide Users",
+      "description": "Have you ever tried to find a specific charge in your bank account and felt like it was impossible? The text is tiny, every transaction looks the same, and you keep…",
+      "date": "2026-12-17",
+      "topics": [
+        "ui",
+        "typography"
+      ],
+      "description_html": "Have you ever tried to find a specific charge in your bank account and felt like it was impossible? The text is tiny, every transaction looks the same, and you keep s…",
+      "_words": "the to you and a design find how in is it typography account bank because big can charge choices clear contrast difference easily ever every expert felt have hierarchy impossible inte interface keep like list looks make missed need not of oliver people problem same scanning schondorfer shows small spacing specific sure text they this tiny transaction tried use video visual was what your youre youve",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ixdf.org/literature/article/in-ux-design-you-put-people-first",
+      "title": "In UX Design You Put People First",
+      "description": "You can use AI to quickly generate a working product. But how do you know whether people will understand it, trust it, or find it useful?UX design is fundamentally…",
+      "date": "2026-12-17",
+      "topics": [
+        "design-systems",
+        "ai-business"
+      ],
+      "description_html": "You can use AI to quickly generate a working product. But how do you know whether people will understand it, trust it, or find it useful?UX design is fundamentally hu…",
+      "_words": "you design of the and it or ux whether a advanced ai apps at author build but can center centered do don everyday father find former fundamentally generate how human in is keep know love might needs nobody norman other otherwise people peoples process product products put quickly services something that things this to trust understand use useful uses video vp websites will working",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "9": 1
+      }
+    }
+  ]
+}

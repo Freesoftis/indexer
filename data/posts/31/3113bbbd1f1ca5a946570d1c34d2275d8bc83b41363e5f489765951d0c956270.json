@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.cohix.network/rss/",
+  "posts": [
+    {
+      "link": "https://blog.cohix.network/put-walls-around-your-walls-aw-v0-2/",
+      "title": "Put walls around your walls: aw v0.2",
+      "description": "This was a rough couple of weeks for agent security. On December 8, Xint chained four gVisor bugs to get from a malicious container image to root on the host, in…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><a href=\"https://github.com/prettysmartdev/aw?ref=blog.cohix.network#aw-02-put-walls-around-your-walls\"></a></p><p>This was a rough couple of weeks for agent security. On December 8, <a href=\"https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape?ref=blog.cohix.network\">Xint</a> chained four gVisor bugs to get from a malicious container image to root on the host, in gVis…</p>",
+      "_words": "a agent on that and as december of security the to 15 8 ai air at bloom bugs chained claude cli code commits config configuration container couple credential cursor days default described files folder for four from gemini get github gvisor gvisors host hulud image in into lab later malicious n opens package point repos research root rough run showed skills so someone soon stealer this thousands two was weeks worm xint",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.cohix.network/aw-0-1-an-agent-you-can-take-apart/",
+      "title": "Agent trust is a real problem, so I built a harness you can take apart",
+      "description": "We are now over a year into building agent harnesses, and yet agents taking \"misaligned\" actions and accessing data they shouldn't is still not a solved problem,…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><a href=\"https://github.com/prettysmartdev/aw?ref=blog.cohix.network#agent-trust-is-a-real-problem-so-i-built-a-harness-you-can-take-apart\"></a></p><p>We are now over a year into building agent harnesses, and yet agents taking \"misaligned\" actions and accessing data they shouldn't is still not a solved problem, some…</p>",
+      "_words": "and a to agent is agents i lot more of we accessing actions an are attempting aw bring building but can comprised containers control data do done entirely even friend harness harnesses id im into issue ive microvms misaligned mitigate my not now old over problem releasing security should shouldnt solved somehow still taking there they think this thought today turn wasm webassembly which with work year yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.cohix.network/awman-0-15-projects-that-span-repositories-and-a-unified-daemon/",
+      "title": "awman 0.15: projects that span repositories, and a unified daemon",
+      "description": "I keep running into tasks that don't fit inside one repository: an API change needs a client update, or a shared library needs changes in two services. I want an…",
+      "date": "2026-12-10",
+      "topics": [
+        "repositories",
+        "ai-agents",
+        "aws"
+      ],
+      "description_html": "<p><a href=\"https://github.com/prettysmartdev/awman?ref=blog.cohix.network#awman-015-projects-that-span-repositories-work-that-keeps-running\"></a></p><p>I keep running into tasks that don't fit inside one repository: an API change needs a client update, or a shared library needs changes in two services. I want an agen…</p>",
+      "_words": "i a awman to an and each install needs or repository sh want about agent api as back change changes client come configuration curl dev dont fit group had https in inside into keep later library manually multiple on one pieces prettysmart previously projects reconstructing repos running s sandbox separate services shared simultaneously tasks that the think time two update upgrade with without work workspace",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

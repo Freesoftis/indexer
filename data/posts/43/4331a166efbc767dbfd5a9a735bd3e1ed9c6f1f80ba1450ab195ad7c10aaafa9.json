@@ -1,0 +1,50 @@
+{
+  "url": "http://feeds.feedburner.com/entrepreneur/latest",
+  "posts": [
+    {
+      "link": "https://www.entrepreneur.com/business-news/tech/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included",
+      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+      "description": "The gap between entrepreneurs using AI in 2027…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "The gap between entrepreneurs using AI in 2027 wil…",
+      "_words": "ai to delegate those who 2027 and between come distinction down entrepreneurs gap in it one teach the using will work",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.entrepreneur.com/leadership/the-day-i-stopped-auditioning-for-my-own-job-i-stopped-being-a-weak-leader",
+      "title": "The Day I Stopped Auditioning for My Own Job, I Stopped Being a Weak Leader",
+      "description": "Constantly managing how you come…",
+      "date": "2026-12-18",
+      "topics": [
+        "leadership"
+      ],
+      "description_html": "Constantly managing how you come acros…",
+      "_words": "how across as can come constantly drain heres instead lead leadership managing quietly to you your yourself",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.entrepreneur.com/business-news/learn-the-simple-mental-hack-successful-people-use-to-boost-their-decision-making-and-leadership-skills",
+      "title": "Learn This Simple Mental Hack That Successful People Use to Boost Their Decision-Making and Leadership Skills",
+      "description": "Understand the strategy that…",
+      "date": "2026-12-18",
+      "topics": [
+        "leadership"
+      ],
+      "description_html": "Understand the strategy that successf…",
+      "_words": "and decision enhance entrepreneurs leadership making skills strategy successful that the their to understand use",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

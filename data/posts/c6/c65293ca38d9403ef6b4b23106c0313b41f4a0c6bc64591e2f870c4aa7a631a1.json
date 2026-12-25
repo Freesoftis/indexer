@@ -1,0 +1,51 @@
+{
+  "url": "https://mohibulsblog.netlify.app/index.xml",
+  "posts": [
+    {
+      "link": "https://mohibul.me/posts/posts/java/100daysofjava/day100-capstone.md/",
+      "title": "What 100DaysOfJava changed in how I investigate systems",
+      "description": "An honest retrospective on a challenge that did…",
+      "date": "2026-03-30",
+      "topics": [
+        "java"
+      ],
+      "description_html": "An honest retrospective on a challenge that did no…",
+      "_words": "a how learning on an and behave challenge clean did happen honest in into java not retrospective slowly streak systems that turned",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://mohibul.me/posts/posts/java/100daysofjava/day99/",
+      "title": "Virtual threads and event loops solve different problems",
+      "description": "A reproducible comparison of virtual-thread and…",
+      "date": "2026-02-13",
+      "topics": [
+        "multi-threading",
+        "http"
+      ],
+      "description_html": "A reproducible comparison of virtual-thread and ev…",
+      "_words": "and of a benchmark commands comparison event http including limits loop machine one reproducible results run servers test the thread virtual",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://mohibul.me/posts/posts/java/100daysofjava/day100-spliterator/",
+      "title": "Why parallel file processing left CPU cores idle",
+      "description": "A recorded parallel file-processing experiment…",
+      "date": "2025-12-24",
+      "topics": [
+        "cpus"
+      ],
+      "description_html": "A recorded parallel file-processing experiment that…",
+      "_words": "and a batch compares context establish experiment file fixed growing limits on parallel processing recorded results sizes that the version what with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

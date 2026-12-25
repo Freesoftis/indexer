@@ -1,0 +1,63 @@
+{
+  "url": "https://nstlopez.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://nstlopez.com/blog/nextjs-react-layers-module-federation/",
+      "title": "How Next.js resolves 'react' and why layers matter for Module Federation",
+      "description": "I wanted to explain why Rspack’s new layer support for Module Federation is so cool. Take a product page in Next.js. The page is a Server Component. The little +…",
+      "date": "2026-12-14",
+      "topics": [
+        "nextjs",
+        "react",
+        "ui-components"
+      ],
+      "description_html": "<p>I wanted to explain why Rspack’s new layer support for Module Federation is so cool.</p> <p>Take a product page in Next.js. The page is a Server Component. The little + butt…</p>",
+      "_words": "the component react a is next page server to button client import js on way also and answers as both by ca can cool do explain federation files first for from get html i in layer leaves little load module new product quantity renders rspacks runs same so still support take that two us wanted were which why with you",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "9": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://nstlopez.com/blog/my-planetary-datacenter-ii/",
+      "title": "My Planetary Datacenter II: Regions",
+      "description": "Almost two years ago, in part one , I wrote this about my homelab. And in a worst case scenario, migrating can be done with a click of a button . I love how I…",
+      "date": "2026-12-12",
+      "topics": [
+        "space-data-centers",
+        "wifi"
+      ],
+      "description_html": "<p>Almost two years ago, in <a href=\"https://nstlopez.com/blog/my-planetary-datacenter/\">part one</a>, I wrote this about my homelab.</p> <blockquote> <p>And in a worst case scenario, migrating can be done with a <em>click of a button</em>.</p> </blockquote> <p>I love how I casually…</p>",
+      "_words": "i a in my and on to with years about access ago almost another app automatically be been bought button can case casually click country datacenter days done even explain fi for four goes homelab host house how if ips ive keep little love migrating now of offline one part peo planetary point proxmox restart scenario second send services take that the their then there these they this threw tinkering two use went which wi worst wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://nstlopez.com/blog/botwarden/",
+      "title": "How I Use Bitwarden with Coding Agents",
+      "description": "I can have five worktrees of the same repo on my Mac and the integration tests will only pass in one of them. The one with the .env file. I could copy the file over…",
+      "date": "2026-12-11",
+      "topics": [
+        "testing",
+        "ai-coding"
+      ],
+      "description_html": "<p>I can have five worktrees of the same repo on my Mac and the integration tests will only pass in one of them.</p> <p>The one with the <code>.env</code> file.</p> <p>I could copy the file over t…</p>",
+      "_words": "the to i have in of tests a and do file key one with 1password 2password able agent already an api ask be bitwar bitwarden built can change coding copy could env files five four fresh from how id if ill integration it kit langton like mac many my now on only other over pass pick remember repo run same them there think this those up update use will worktree worktrees you",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

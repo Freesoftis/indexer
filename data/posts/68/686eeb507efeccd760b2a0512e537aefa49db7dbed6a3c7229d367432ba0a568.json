@@ -1,0 +1,63 @@
+{
+  "url": "https://therpggazette.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://therpggazette.wpcomstaging.com/2026/11/10/your-dungeon-needs-neighbours-dungeon-economics-dungeon-meshi-and-my-spin-on-it/",
+      "title": "Your Dungeon Needs Neighbours: Dungeon Economics, Dungeon Meshi and My Spin on It",
+      "description": "All dungeons I’ve come across begin with a door. Someone came across a door in a mountain, or a staircase in a basement, and thus the scenario starts on the other…",
+      "date": "2026-11-10",
+      "topics": [
+        "dungeons",
+        "goblins"
+      ],
+      "description_html": " <p>All dungeons I’ve come across begin with a door. Someone came across a door in a mountain, or a staircase in a basement, and thus the scenario starts on the other sid…</p>",
+      "_words": "the a of and door in that across from vacuum where all always an array artifact basement begin came characters come cult did dislike does dungeons factions get goblins impressive it its ive kobolds little lives mountain on one or other outside purchase reminded rich rope scenario seeks side society someone staircase starts step their theres this thus to very who with youre",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://therpggazette.wpcomstaging.com/2026/11/06/the-world-of-darkness-and-the-fear-of-becoming-your-parents/",
+      "title": "The World of Darkness and the Fear of Becoming Your Parents",
+      "description": "Think about the moment the Embrace happens. Either a stranger or some random hook-up drains you close to death before filling your mouth with their blood. You awaken…",
+      "date": "2026-11-06",
+      "topics": [
+        "vampires",
+        "darkness"
+      ],
+      "description_html": " <p>Think about the moment the Embrace happens. Either a stranger or some random hook-up drains you close to death before filling your mouth with their blood. You awaken…</p>",
+      "_words": "the you a of some their vampire your about and another are as awaken back been before blood c close customs death done drains either embrace every farther filling first for game go grandparents had happens hook how hungry individuals is kind made making masquerade member moment monster mouth narrative no now or partway people provided random request scene speak stranger telling than these things think through to up when with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://therpggazette.wpcomstaging.com/2026/11/03/the-forgotten-art-of-the-dd-kit/",
+      "title": "The Forgotten Art of the D&D Kit",
+      "description": "Let’s take a look at a 2nd Edition fighter. Thing is, they are not you generic fighter. They are a Gladiator or a Cavalier, and the label comes with a page of text…",
+      "date": "2026-11-03",
+      "topics": [
+        "game-combat"
+      ],
+      "description_html": " <p>Let’s take a look at a <em>2nd Edition</em> fighter. Thing is, they are not you generic fighter. They are a Gladiator or a Cavalier, and the label comes with a page of text th…</p>",
+      "_words": "a the and at of they what are edition fighter hes in page that with you 2nd arrived called cavalier comes complete eighties end generic gladiator going good grand handbooks have he is kit kits label lets look multiplied nineties not or owns phenomenon r scheme short somewhat strange take tells text then thing things third through to trouble vanished was were when",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

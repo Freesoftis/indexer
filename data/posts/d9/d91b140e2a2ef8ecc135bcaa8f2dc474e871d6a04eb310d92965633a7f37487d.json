@@ -1,0 +1,61 @@
+{
+  "url": "https://matisyahu.blog/feed/",
+  "posts": [
+    {
+      "link": "https://matisyahu.blog/2026/12/20/a-busy-day-today-3/",
+      "title": "A busy day today.",
+      "description": "One more day to go so I’m looking forward to the weekend – so many customers have the ‘main character syndrome’ where they believe that everyone else should be…",
+      "date": "2026-12-19",
+      "topics": [
+        "customers"
+      ],
+      "description_html": " <p>One more day to go so I’m looking forward to the weekend – so many customers have the ‘main character syndrome’ where they believe that everyone else should be hnoure…</p>",
+      "_words": "to the be in of that and is one so their them able about bask because believe cannot character counse created customer customers day dont else everyone everything for forward go grapple have help here hnoured i idea im issue it looking main many more not number people presence seem service should solve some sort specifically stand syndrome they thing unpaid weekend were where who with working world",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://matisyahu.blog/2026/12/19/a-busy-day-and-a-rainy-night/",
+      "title": "A busy day and a rainy night.",
+      "description": "I woke up this morning to mum phoning me regarding the issue she is having with her email being classified as spam. The interesting pat is that GMail is marking it…",
+      "date": "2026-12-18",
+      "topics": [
+        "email",
+        "spam"
+      ],
+      "description_html": " <p>I woke up this morning to mum phoning me regarding the issue she is having with her email being classified as spam. The interesting pat is that GMail is marking it as…</p>",
+      "_words": "email is that the as has i it microsoft regarding servers setup spam a also an appears are being believes but by classified does doesnt gmail google having her how icloud ignoring indication interesting issue its mail marking me morning mum non nor of pat phoning provided providers se sender service she some something spark tested their there this to trusted up while with woke xtra",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://matisyahu.blog/2026/12/18/a-wonderful-end-to-the-day/",
+      "title": "A wonderful end to the day.",
+      "description": "I finished off tonight at 10:00 pm then went out for my nightly walk however I decided to hit the middle ground between the short work (11 km) and the long walk (16…",
+      "date": "2026-12-17",
+      "topics": [
+        "walking",
+        "summer"
+      ],
+      "description_html": " <p>I finished off tonight at 10:00 pm then went out for my nightly walk however I decided to hit the middle ground between the short work (11 km) and the long walk (16 k…</p>",
+      "_words": "the i and for km that walk a can enough ground middle tonight warm weather 00 10 11 13 16 5 at be because becomes between but cold decided enjoying finished getting hit however im instead is know long my nightly not of off out over pleasant pm shirt short soon summer sweat t temperature then to too uncomfortable up wear well went while will with without work working you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

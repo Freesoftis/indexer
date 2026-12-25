@@ -1,0 +1,55 @@
+{
+  "url": "https://coding.social/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://coding.social/blog/prosocial-web/",
+      "title": "Paradigm shift to the Prosocial web",
+      "description": "As mentioned in Grassroots fediverse evolution the ActivityPub API is one of the most promising areas of innovation for the fediverse. This standardization effort…",
+      "date": "2026-08-31",
+      "topics": [
+        "social-media",
+        "software"
+      ],
+      "description_html": "<p><em>As mentioned in <a href=\"https://coding.social/blog/grassroots-evolution/\">Grassroots fediverse evolution</a> the ActivityPub API is one of the most promising areas of innovation for the fediverse. This standardization effort aro…</em></p>",
+      "_words": "the of a activitypub and client fediverse server to allows api apps areas around as break clients comes decoupling dominant effort evolution for further grassroots in independent innovation interact interoperable is many mentioned most offering on one opportunity platforms profile promising reach recommendation role services social software specification standardization that this versatile w3c web with within",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://coding.social/blog/fediverse-of-dreams/",
+      "title": "Fediverse of dreams",
+      "description": "“Invest in your dreams to make them real” . It is but a simple credo, but one that more people might take to heart in their daily work, hobby, and life. Dreams about…",
+      "date": "2026-05-21",
+      "topics": [
+        "dreams"
+      ],
+      "description_html": "<p><em><strong>“Invest in your dreams to make them real”</strong>. It is but a simple credo, but one that more people might take to heart in their daily work, hobby, and life. Dreams about p…</em></p>",
+      "_words": "to of our and better but dreams in leads more that a about act arise basic be benefits can common credo daily exist fruits game generally get heart helps higher hobby invest is it knowledge labor life make might modern now on one opportunities outcomes own people perceive platitudes play possibilities preparedness ready real really rewards richer simple so take the their them think top we when work yet yields your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://coding.social/blog/grassroots-evolution/",
+      "title": "Grassroots fediverse evolution",
+      "description": "The ActivityPub fediverse is doing great, right? But do you know the extent to which the fediverse installed base has strayed from the promise and power contained in…",
+      "date": "2026-04-10",
+      "topics": [],
+      "description_html": "<p><em>The ActivityPub fediverse is doing great, right?</em></p> <p><em>But do you know the extent to which the fediverse installed base has strayed from the promise and power contained in…</em></p>",
+      "_words": "the that to and fediverse is it know standards you a activitypub allow also application are areas base but constrains contained continue did divergence do documents doing entire essentially ever extent from further grassroots great has if in inflicted installed into itself limited narrow only open p people pillars power promise right self standardization straitjacket strayed this try two uphold we which who",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://feeds.twit.tv/aaa.xml",
+  "posts": [
+    {
+      "link": "https://twit.tv/clubtwit",
+      "title": "Give the Gift of Club TWiT",
+      "description": "Before you buy another gadget that needs batteries, three updates, and its own account, give the tech-lover in your life something better: a year of Club TWiT !…",
+      "date": "2026-11-27",
+      "topics": [
+        "gadgets"
+      ],
+      "description_html": " <p>Before you buy another gadget that needs batteries, three updates, and its own account, give the tech-lover in your life something better: a year of <a href=\"https://twit.tv/clubtwit\">Club TWiT</a>!</p><p>Through…</p>",
+      "_words": "and in tech the three with you 10 2026 31 a about account actually ad annual another anything app are ask batteries before behind better buy chapter club code community content coupon december discord encouraged episodes exclusive for free gadget get give holiday26 hours is its life live lover markers me needs new of off our own plus scenes sessions shows something subscriptions talking that through transcripts twit unlike updates where year your",
+      "_counts": {
+        "0": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://twit.tv/shows/all-about-android/episodes/635b",
+      "title": "AAA: Android Faithful is Your New Android Home! - With Jason Howell, Ron Richards, Huyen Tue Dao, and Mishaal Rahman",
+      "description": "All About Android fans, listen up! If you were disappointed when the show went away, then you'll be happy to know that Jason Howell, Ron Richards, Huyen Tue Dao, and…",
+      "date": "2024-01-02",
+      "topics": [
+        "android"
+      ],
+      "description_html": " <p><em>All About Android</em> fans, listen up! If you were disappointed when the show went away, then you'll be happy to know that Jason Howell, Ron Richards, Huyen Tue Dao, and…</p>",
+      "_words": "the to and android crew from a aaa about af all apps away be big biggest brought called dao detail disappointed discusses each evolut execs faithful fans for fun google guests happy hardware home howell huyen if industry inside jason join journalists know latest listen mishaal mobile mothership new news ongoing operating rahman richards ron show special system that then tue up week went were when wigs worlds you youll",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://twit.tv/shows/all-about-android/episodes/635",
+      "title": "AAA 635: Hall of Fame - A long awaited look at the very best Android hardware and apps since the beginning",
+      "description": "Sharing news regarding the future of All About Android . Huyen just got her Pixel Tablet! She shares her thoughts. Android Hardware Hall of Fame. Android App…",
+      "date": "2023-06-21",
+      "topics": [
+        "android"
+      ],
+      "description_html": " <ul> <li>Sharing news regarding the future of <em>All About Android</em>.</li> <li>Huyen just got her Pixel Tablet! She shares her thoughts.</li> <li>Android Hardware Hall of Fame.</li> <li>Android App Hall…</li></ul>",
+      "_words": "android about all twit https of at fame hall her huyen tv 42v2ymq ad and app bit club clubtwit com dao decisions episodes florence free future get got hardware here hosts howell ion jason just ly news notes our pixel read regarding richards ron shares sharing she show shows sponsor subscribe tablet the thoughts to tue with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

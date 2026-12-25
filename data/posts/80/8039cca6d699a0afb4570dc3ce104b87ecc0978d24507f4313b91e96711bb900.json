@@ -1,0 +1,56 @@
+{
+  "url": "https://www.gingerbill.org/article/index.xml",
+  "posts": [
+    {
+      "link": "https://www.gingerbill.org/article/2026/12/12/internal-is-not-private/",
+      "title": "Internal Is Not Private",
+      "description": "What a…",
+      "date": "2026-12-12",
+      "topics": [
+        "privacy",
+        "programming-languages"
+      ],
+      "description_html": "What a language…",
+      "_words": "a cannot language proper replace tooling what",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+      "title": "Virtual Memory in Practice",
+      "description": "In the previous article, we looked at how virtual memory works, including how the hardware translates addresses, and how the operating system exposes reserving and…",
+      "date": "2026-12-11",
+      "topics": [
+        "computer-memory",
+        "memory-management"
+      ],
+      "description_html": "In the previous article, we looked at how virtual memory works, including how the hardware translates addresses, and how the operating system exposes reserving and co…",
+      "_words": "how memory the virtual that we a and byte every in is it now operating program system works address addresses article at be built by can comes committing constructs do even everything exposes fact from gets hardware if includi including know looked means obvious of on previous reserving should these this through top translates use",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-007/",
+      "title": "Virtual Memory",
+      "description": "In the previous article, we looked at the buddy allocator, and at the end of it I did say that…",
+      "date": "2026-12-11",
+      "topics": [
+        "computer-memory"
+      ],
+      "description_html": "In the previous article, we looked at the buddy allocator, and at the end of it I did say that the…",
+      "_words": "the i it and at how late of allocator am article articles benefits better buddy can covering did discuss end five general guess in is its looked memory never next only previous say set than that utilize virtual we well which works would years you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

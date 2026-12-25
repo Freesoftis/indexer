@@ -1,0 +1,62 @@
+{
+  "url": "https://melih.com/feed/",
+  "posts": [
+    {
+      "link": "https://melih.com/we-have-engineered-a-race-condition-into-cybersecurity/",
+      "title": "We Have Engineered a Race Condition Into Cybersecurity!",
+      "description": "A call to my fellow software engineers And instead of fixing it, we have spent decades trying to make one of the threads run faster. Thread A · attacker Thread B ·…",
+      "date": "2026-12-12",
+      "topics": [
+        "security"
+      ],
+      "description_html": " A call to my fellow software engineers <p>And instead of fixing it, we have spent decades trying to make one of the threads run faster.</p> Thread A · attacker Thread B · de…",
+      "_words": "the a to forget and engineer engineers fellow have of software thread about acronyms artificial attacker b brochures call claims conversation cybersecurity damage dear decades defender departments faster fixing for gartner glossy i instead intelligen irreversible it latest magic make marketing moment my one presentations quadrants run sales spent threads trying want we with you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://melih.com/ai-has-exposed-the-biggest-illusion-in-cybersecurity/",
+      "title": "AI Has Exposed the Biggest Illusion in Cybersecurity",
+      "description": "Dec 12, 2026 The State of the Union Cybersecurity For decades, we thought our cybersecurity was protecting us. What if much of what was actually protecting us was…",
+      "date": "2026-12-12",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": " <p>Dec 12, 2026 </p> <p><em><strong>The State of the Union Cybersecurity </strong></em></p> <p><strong>For decades, we thought our cybersecurity was protecting us. What if much of what was actually protecting us was the…</strong></p>",
+      "_words": "of the was us what 2026 a cybersecurity in maryland our protecting state to 11 12 actually administration ai as assist attackers brought co cyberattacks dec decades december declared department described driven emergency for governor guard his if insurance labor marylands much national offline on response slowness system taken thought unemployment union wave we",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://melih.com/everything-is-getting-hacked-november-2026/",
+      "title": "Everything Is Getting Hacked (November 2026!)",
+      "description": "43 days. That was the median time organizations took to fully fix a known exploited vulnerability after finding it in their systems, according to Verizon’s 2026 Data…",
+      "date": "2026-11-21",
+      "topics": [
+        "hacker-culture",
+        "data-breaches",
+        "security-vulnerabilities"
+      ],
+      "description_html": " <p><strong>43 days.</strong> That was the median time organizations took to fully fix a known exploited vulnerability after finding it in their systems, according to Verizon’s 2026 Data…</p>",
+      "_words": "a are fix the to ai and is it patch that time 2026 43 according after been between both breach business call can computers criminals data days dwell exploited faster find finding flaws fully gap havent i in installing investigations known median organizations public releasing report sides so software sooner speeding still systems their them they took up updated us using vendor vendors verizons vulnerability vulnerable was",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

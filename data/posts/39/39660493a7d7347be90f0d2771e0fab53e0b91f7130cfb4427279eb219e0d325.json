@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.jenningsga.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.jenningsga.com/mk7-helix-sub-upgrade/",
+      "title": "Mk7 Golf R Helix Subwoofer Upgrade: More Punch Without Wrecking Your Wallet",
+      "description": "If you own a Mk7 Golf with the Volkswagen Helix Subwoofer , you already know it's a surprisingly capable system for an optional dealer accessory. The Helix DSP…",
+      "date": "2026-04-18",
+      "topics": [
+        "speakers",
+        "bass"
+      ],
+      "description_html": "<p>If you own a Mk7 Golf with the <a href=\"https://parts.vwofmurrieta.com/p/Volkswagen__/Spare-Tire-Mount-Subwoofer--Soundbox/70346182/000051419B.html?ref=blog.jenningsga.com\">Volkswagen Helix Subwoofer</a>, you already know it's a surprisingly capable system for an optional dealer accessory. The Helix DSP amplifi…</p>",
+      "_words": "the a subwoofer you and for helix of with 25 5 about accessory already amplifier an bass been but capable clarity dealer decent did do drivers dsp dual enclosure factory felt from golf have how i if improve is its ive job know little mk7 mounted optional or out own probably punch raising runs same spare speakers steam surprisingly system there thing thinking this tire to up very volkswagen volume waking when",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.jenningsga.com/upper-timing-cover-replacement/",
+      "title": "Upper Timing Cover Replacement",
+      "description": "The plastic timing cover on my 2016 Volkswagen Golf R was leaking. Well, not exactly leaking but a slow annoying weeping of motor oil around the cover that hides the…",
+      "date": "2025-08-10",
+      "topics": [
+        "vehicle-maintenance"
+      ],
+      "description_html": "<p>The plastic timing cover on my 2016 Volkswagen Golf R was leaking. Well, not exactly leaking but a slow annoying weeping of motor oil around the cover that hides the…</p>",
+      "_words": "the cover of and golf leaking my oil timing volkswagen was 2 2016 a alas annoying area around bolts but common components crankcase cylinder engine exactly four functioning hides i intricate liter making mechanical mk7 motor not on pcv plastic platform positive prior problem properly r remedy slow steps still sure system that this tightening to tried turbocharged usual ventilation weeping well would",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.jenningsga.com/internet-protocol-v6-digital-messiah/",
+      "title": "The Internet Protocol v6 - The Digital Messiah",
+      "description": "The Internet has a problem, with an ever-increasing amount of devices persistently connected, we are running out of addresses to provide through the originally…",
+      "date": "2024-06-22",
+      "topics": [
+        "ip-addresses",
+        "protocols",
+        "ipv6"
+      ],
+      "description_html": "<p>The Internet has a problem, with an ever-increasing amount of devices persistently connected, we are running out of addresses to provide through the originally develo…</p>",
+      "_words": "the of internet addresses an and as been has protocol 1980s 2011 a address all allocated amount anticipated are available connected developed devices do ever expand fret have horizon increasing increasingly ipv4 ipv6 is late level not number on originally out persistently popular problem provide running since spaces standard there this through to top used v4 v6 vastly we which widely will with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

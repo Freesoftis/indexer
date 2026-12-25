@@ -1,0 +1,54 @@
+{
+  "url": "https://bradydale.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://bradydale.com/blyg/f/66b8zwd29ya4qppmce13wcb6yy/",
+      "title": "I've been recording a narration for my Substack posts. I don't know if anyone is listening to them.",
+      "description": "I've been recording a narration for my Substack posts. I don't know if anyone is listening to them. I actually really like…",
+      "date": "2026-12-17",
+      "topics": [
+        "substack",
+        "listening"
+      ],
+      "description_html": "<p>I've been recording a narration for my Substack posts. I don't know if anyone is listening to them. I actually really like liste…</p>",
+      "_words": "to i listening my a about and dont know narration read substack them actually anyone been between big bots but difference essays even for has if is isnt it its ive like listen me midwest nice on or own people personal post posts reading really recording the their there waymos you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://bradydale.com/blyg/f/4b6zfqnbmay6bswd137p69d7eb/",
+      "title": "Just occurred to me that I don't know anything well enought this year to write any sort of Greatest",
+      "description": "Just occurred to me that I don't know…",
+      "date": "2026-12-14",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>Just occurred to me that I don't know anythi…</p>",
+      "_words": "of to year any anything dont enought greatest i just know list me occurred sort stories that the this well whatever write",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://bradydale.com/blyg/t/3v3ewwkq4e7temze0yvyg0d6bn/",
+      "title": "Stubbing: Despite struggling with routines for a long time I have yet to fully accept that I seem to",
+      "description": "Stubbing: Despite struggling with routines for a long time I have yet to fully accept that I seem to exist more as a series of special editions, each Both habitOS…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p><strong>Stubbing:</strong> <a href=\"https://blyg.florianlohse.com/t/1ykjr855j5y7bzd6fqvxxz7004/\">Despite struggling with routines for a long time I have yet to fully accept that I seem to exist more as a series of special editions, each</a></p><blockquote><br><p>Both habitOS and…</p></blockquote>",
+      "_words": "i a life editorial is more to and driven habitos time was what with work about accept agree always are as based being both but clock contingent despite distinction each editions event exist for fully have if in it key liked long much non of open practices profits reporter routines said saying seem series special struggling stubbing that this understand used yet youre",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

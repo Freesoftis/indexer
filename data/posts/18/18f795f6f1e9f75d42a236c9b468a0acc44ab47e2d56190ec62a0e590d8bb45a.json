@@ -1,0 +1,53 @@
+{
+  "url": "https://andrewbridges.org/rss/",
+  "posts": [
+    {
+      "link": "https://andrewbridges.org/daily-photo-practice-22/",
+      "title": "Daily Photo Practice #22",
+      "description": "Reset the counter. It’s been 000 days since I posted a photo of bison. #35mm…",
+      "date": "2026-12-19",
+      "topics": [
+        "photography",
+        "livestock"
+      ],
+      "description_html": "<p>Reset the counter. It’s been 000 days since I posted a photo of bison.</p><p><a href=\"https://mastodon.social/tags/35mm?ref=andrewbridges.org\">#35mm</a> <a href=\"https://mastodon.social/tags/BelieveInFilm?ref=andrewbridges.org\">#B…</a></p>",
+      "_words": "bison posted 000 35mm a analog app been believeinfilm check compare counter days film https i if in interested its mastodon my of on originally out perframe photo prices reset since site the to wildlife youre",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://andrewbridges.org/daily-photo-practice-21/",
+      "title": "Daily Photo Practice #21",
+      "description": "Here’s the dahlia in our backyard. It’s gone to sleep for winter, but I’m looking forward to seeing it…",
+      "date": "2026-12-18",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<p>Here’s the dahlia in our backyard. It’s gone to sleep for winter, but I’m looking forward to seeing it a…</p>",
+      "_words": "to in again app backyard believeinfilm blackandwhite but check compare dahlia film filmphotography flowerphotography for forward garden gone heres https if im interested it its looking mastodon my next on originally our out perframe posted prices seeing site sleep the winter year youre",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://andrewbridges.org/daily-photo-practice-20/",
+      "title": "Daily Photo Practice #20",
+      "description": "These statues (and a third one not pictured) are part of an installation called The Big Drive at Rock…",
+      "date": "2026-12-17",
+      "topics": [
+        "photography",
+        "monuments"
+      ],
+      "description_html": "<p>These statues (and a third one not pictured) are part of an installation called The Big Drive at Rock Park…</p>",
+      "_words": "in rock a an and app are at believeinfilm big called castle check colorado compare drive film filmphotography https if installation interested mastodon mediumformat my not of on one originally out park part perframe pictured posted prices publicart sculpture site statues the these third to youre",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

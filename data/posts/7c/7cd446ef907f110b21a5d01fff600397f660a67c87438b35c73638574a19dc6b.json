@@ -1,0 +1,59 @@
+{
+  "url": "https://omar.yt/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "The value of \"AI\" is mostly finite",
+      "description": "The amount of hype around \"AI\" and software tooling is pretty exhausting at this point. For each new model, there is a wave of excitement announcing that it's either…",
+      "date": "2026-05-10",
+      "topics": [
+        "ai",
+        "ai-coding"
+      ],
+      "description_html": "<p>The amount of hype around \"AI\" and software tooling is pretty exhausting at this point. For each new model, there is a wave of excitement announcing that it's either…</p>",
+      "_words": "of is a and software that the these amount for its low there this tools value ai announcing around at be can created each either everyone excitement exhausting finite fold going hack however human hype kill labor make model models most new obsolete once or output planet point pretty problem slow specifically theres three to tooling usage using wave will",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Wayland set the Linux Desktop back by 10 years",
+      "description": "Wayland has been a broad misdirection and misallocation of time and developer resources at the expense of users. With more migration from other operating systems,…",
+      "date": "2026-03-18",
+      "topics": [
+        "wayland"
+      ],
+      "description_html": "<p>Wayland has been a broad misdirection and misallocation of time and developer resources at the expense of users. With more migration from other operating systems, the…</p>",
+      "_words": "of the a and as been development has more time to wayland 17 after an around at be become broad developer display en expense fix for from fundamental good have hopefully if in interesting is it larger made migration misallocation misdirection not now on operating other pressure problems prominent promises protocol reflect replacement resources some space still systems that this users will with x11 years youre",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "nanotrace: A nanosecond-scale profiler using Intel PT",
+      "description": "Since this post is a bit longer, feel free to skip around or go straight to the benchmarks and gallery . Introduction Overview of Intel PT Benchmarks magic-trace…",
+      "date": "2026-02-14",
+      "topics": [
+        "profiling",
+        "benchmarks",
+        "syscall-tracing"
+      ],
+      "description_html": " <p>Since this post is a bit longer, feel free to skip around or go straight to the <a>benchmarks</a> and <a>gallery</a>.</p> <ul> <li><a>Introduction</a></li> <li><a>Overview of Intel PT</a></li> <li><a>Benchmarks</a> <ul> <li><a><code>magic-trace</code></a></li> <li><a><code>libxd…</code></a></li></ul></li></ul>",
+      "_words": "hello a benchmarks c fast gallery introduction linked to 1+ 2 and applications are around bit block caching cc1 clang computers custom debugging disassembler dynamically e feel final free fuzzing go have if intel is it keep libxdc longer lua magic nanotrace of optimizing or overview post print profiling pt really references simple since skip statically straight stupid the this thoughts trace transitions x86 you",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "9": 1
+      }
+    }
+  ]
+}

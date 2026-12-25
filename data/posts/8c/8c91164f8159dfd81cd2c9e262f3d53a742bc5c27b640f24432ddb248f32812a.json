@@ -1,0 +1,54 @@
+{
+  "url": "https://andycroll.com/index.xml",
+  "posts": [
+    {
+      "link": "https://andycroll.com/uses/hardware/#insta360-link-2-pro",
+      "title": "New in Hardware: Insta360 Link 2 Pro",
+      "description": "The answer to which webcam works really well with a Mac. No…",
+      "date": "2026-11-19",
+      "topics": [
+        "cameras",
+        "mac"
+      ],
+      "description_html": "<p><em>The</em> answer to which webcam works really well with a Mac. No terribl…</p>",
+      "_words": "the to a answer by doesnt install it jamie lawrence mac macos no of on predictability really recommended required ruin so software sources terrible video webcam well which with works your",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://andycroll.com/other/homebridge-and-pi-hole-on-a-raspberry-pi-4/",
+      "title": "Homebridge and Pi-hole on a Raspberry Pi 4",
+      "description": "I had a Raspberry Pi 4B I thought might be dead. It wasn’t. I’m having a bunch of building work done and of course, the thermostats do not work with Apple HomeKit.…",
+      "date": "2026-10-31",
+      "topics": [],
+      "description_html": "<p>I had a Raspberry Pi 4B I thought might be dead. It wasn’t. I’m having a bunch of building work done and of course, the thermostats do not work with Apple HomeKit.</p> <p>So…</p>",
+      "_words": "a pi and raspberry the 4b also apple for i in it now of runs thermostats which work ads an be blocks building bunch c card course dead device do done every gear good had having hdmi heating hole home homebridge homekit house im imager mac measure micro microsd might my new not on our power puts required samsung so thought trackers tvs underfloor usb wasnt with",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://andycroll.com/ruby/escape-like-wildcards-with-sanitize-sql-like/",
+      "title": "Escape LIKE Wildcards with sanitize_sql_like",
+      "description": "When you add a search box backed by a LIKE or ILIKE query, user input can change the pattern. A search for 100% returns every row containing 100 . A bare % returns…",
+      "date": "2026-10-12",
+      "topics": [
+        "ruby-on-rails",
+        "search"
+      ],
+      "description_html": "<p>When you add a search box backed by a <code>LIKE</code> or <code>ILIKE</code> query, user input can change the pattern. A search for <code>100%</code> returns every row containing <code>100</code>. A bare <code>%</code> returns the…</p>",
+      "_words": "100 a the containing query article ilike like of pattern q returns search text active add also applicationrecord articles backed bare box by can change class days dropping end every fixes for input instead into matches or rails records row sanitize scope sql straight table term this title user users when where whole you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

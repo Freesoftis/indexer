@@ -1,0 +1,59 @@
+{
+  "url": "https://andrewpwheeler.com/feed/",
+  "posts": [
+    {
+      "link": "https://andrewpwheeler.com/2026/12/08/helping-the-ai-bots-build-you-an-app/",
+      "title": "Helping the AI bots build you an app",
+      "description": "Anymore when writing you should consider that half (or more) of your audience is AI bots. They still tend to give bad advice for architecture in my experience, so…",
+      "date": "2026-12-08",
+      "topics": [
+        "using-ai",
+        "ai"
+      ],
+      "description_html": "<p>Anymore when writing you should consider that half (or more) of your audience is AI bots. They still tend to give bad advice for architecture in my experience, so her…</p>",
+      "_words": "for my to you ai an app are in of a academic advice agent and anymore appl architecture audience bad based bots can cheap check consider data deployed deployment desktop experience give half hallucinated have here how i if is it make more notes on or papers person preferred random reading reasonably references run see sensitive should so some stack still tend that the they things this veil veruscite vulcan when windows writing your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://andrewpwheeler.com/2026/12/05/december-updates-naca-python-course-vulcan-veil-long-run-tasks-veruscite-demo/",
+      "title": "December updates: NACA Python course, Vulcan Veil long run tasks, VerusCite demo",
+      "description": "Three updates for the month: First, I contributed a course to the National Association of Crime Analysts : Basics of Python Programming for Crime Analysts . It is an…",
+      "date": "2026-12-05",
+      "topics": [
+        "python",
+        "courses"
+      ],
+      "description_html": " <p>Three updates for the month:</p> <p>First, I contributed a course to the <a href=\"https://www.naca-usa.org/\">National Association of Crime Analysts</a>: <em>Basics of Python Programming for Crime Analysts</em>. It is an as…</p>",
+      "_words": "crime the and for i of python with a analysis analysts course data go labs to also an association async asynchronous basics been bite book contributed convenience courses departments first graphs have installing is it month my national pitching programming report science sized sql standard start tabular that three through understand universities updates while",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://andrewpwheeler.com/2026/11/27/why-i-built-vulcan-veil/",
+      "title": "Why I built Vulcan Veil",
+      "description": "There is probably a meme at this point: if you are AI-pilled enough, you will build your own agent harness. And I have done that with Vulcan Veil . Video A few…",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": " <p>There is probably a meme at this point: if you are AI-pilled enough, you will build your own agent harness. And I have done that with <a href=\"https://vulcanveil.com/\">Vulcan Veil</a>.</p> <p><a href=\"https://media.vulcanveil.com/docs/desktop/chat/python/python.mp4\">Video</a>A few things k…</p>",
+      "_words": "a and are do me that the this with you copilot if is addresses agent ai applications ask at attach bad build calamity codex csv desktop doc doing done enough errors every favor feel few happening harness have here i in it keep like meme motivate new not of one ones own pilled point probably really repeat robberies screensh show there things time to veil video vulcan will windows your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "10": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://rohanrd.mataroa.blog/rss/",
+  "posts": [
+    {
+      "link": "https://rohanrd.mataroa.blog/blog/freedom-to-handcraft-software/",
+      "title": "Freedom to Handcraft Software",
+      "description": "Why is it that great artists still want to make their art by hand? Why do musicians still want to compose their tunes? Why do writers still prefer to write their own…",
+      "date": "2026-08-25",
+      "topics": [
+        "ai-art",
+        "ai-coding"
+      ],
+      "description_html": "<p>Why is it that great artists still want to make their art by hand? Why do musicians still want to compose their tunes? Why do writers still prefer to write their own…</p>",
+      "_words": "art do is to ai not still their these why artists development forms it prefer software that want all and by can commercial complex compose consumers content done endeavour generated great hand handcrafted highly its just like make musicians of often over own problems seconds solve stories the this tunes use we when within write writers",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "10": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://rohanrd.mataroa.blog/blog/for-the-love-of-internet/",
+      "title": "For The Love of Internet",
+      "description": "Two decades ago, when Indian ISPs had adequate IPv4 addresses, they were allocating free public IPs. I remember how exciting it was to host my own website from home…",
+      "date": "2026-02-26",
+      "topics": [
+        "ip-addresses",
+        "self-hosting"
+      ],
+      "description_html": "<p>Two decades ago, when Indian ISPs had adequate IPv4 addresses, they were allocating free public IPs. I remember how exciting it was to host my own website from home a…</p>",
+      "_words": "to and it public decades free from ips ipv4 isps more no peer two was a able access address addresses adequate ago al allocating anywhere apps as at be been below but countries decided deploy exciting for gaming grew had home host hosting how i indian internet ip its just like look my nat now own population remember seamless shows table take that their they users website were when with worked",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rohanrd.mataroa.blog/blog/age-of-distractions/",
+      "title": "Age of Distractions",
+      "description": "Our age is age of distractions. Instant messages, notifications, breaking news, endless stories, cute pet videos, random comments on social media are all…",
+      "date": "2025-08-12",
+      "topics": [
+        "distraction"
+      ],
+      "description_html": "<p>Our age is age of distractions. Instant messages, notifications, breaking news, endless stories, cute pet videos, random comments on social media are all distractions…</p>",
+      "_words": "our and distractions we age are ideas is of on own remain thoughts to all already anything attention back be breaking burner can comments cute disconn dividing dont due endless forever form have healthy how if in instant issues like media messages news notifications one or other pet problems random real relationships short sit social stories supply these this time videos which with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

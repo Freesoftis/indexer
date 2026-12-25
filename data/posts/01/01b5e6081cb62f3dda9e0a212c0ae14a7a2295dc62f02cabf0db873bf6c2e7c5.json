@@ -1,0 +1,56 @@
+{
+  "url": "https://elijahpotter.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://elijahpotter.dev/articles/an_experiment_in_video",
+      "title": "An Experiment in Video",
+      "description": "An Experiment in Video This night and last, in some of my spare time, I’ve been tin ker ing around with some of GPT-6.3-Astra’s up graded vi sual ca pa bil i ties.…",
+      "date": "2026-12-19",
+      "topics": [
+        "openai",
+        "videos"
+      ],
+      "description_html": "<h1>An Experiment in Video</h1> <p>This night and last, in some of my spare time, I’ve been tin­ker­ing around with some of GPT-6.3-Astra’s up­graded vi­sual ca­pa­bil­i­ties. To…</p>",
+      "_words": "i ing it to cre in of some video with a and ate been ive ple sim the up 3 6 an around ask asked astras at bil by ca cally catch comfyui did do ex experiment gpt graded graph h3 ics its ker last minimax my night nt out pa paces peo plainer ply put short so spare specif started stead style sual tasked this through ties tiktok time tin turn us vi well work",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "10": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://elijahpotter.dev/articles/welcoming_jason",
+      "title": "Welcoming Jason",
+      "description": "Welcoming Jason Jason Adams has…",
+      "date": "2026-12-17",
+      "topics": [
+        "founders"
+      ],
+      "description_html": "<h1>Welcoming Jason</h1> <p><a href=\"https://writewithharper.com/blog/welcoming-jason\">Jason Adams has joine…</a></p>",
+      "_words": "jason to a adams as co day else founder harper has have i ing it joined noth share thats welcoming",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://elijahpotter.dev/articles/there_is_always_a_tradeoff",
+      "title": "There Is Always a Tradeoff",
+      "description": "There Is Always a Tradeoff Jason Adams is an in dus try vet eran. He has seen the soft ware en gi neer ing pro fes sion from more sides than most. If you ask him…",
+      "date": "2026-12-11",
+      "topics": [
+        "sports-drafts"
+      ],
+      "description_html": "<h1>There Is Always a Tradeoff</h1> <p><a href=\"https://jason.blog/\">Jason Adams</a> is an in­dus­try vet­eran. He has seen the soft­ware en­gi­neer­ing pro­fes­sion from more sides than most. If you ask him nice…</p>",
+      "_words": "a he is the has of that about al have i most rule seems there to adams always an ap as ask be ble broadly cir cor cum dom dus en eran ers fes from gi happy him if in ing its jason learned many mark mat more neer nicely no nuggets o one oth pincus plic pro rate ready rob seen share sides sion soft some stance talks ten ter than things tradeoff true try vet ware ways which wis writ you",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

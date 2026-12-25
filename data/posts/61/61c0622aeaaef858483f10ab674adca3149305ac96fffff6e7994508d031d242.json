@@ -1,0 +1,53 @@
+{
+  "url": "https://www.concretelunch.info/feed/",
+  "posts": [
+    {
+      "link": "https://www.concretelunch.info/it-starts-with-anger-an-afternoon-with-james-spooner-and-henry-rollins/",
+      "title": "It Starts with Anger: An Afternoon with James Spooner and Henry Rollins",
+      "description": "This interview…",
+      "date": "2026-12-07",
+      "topics": [],
+      "description_html": "This interview w…",
+      "_words": "good interview is james really spooner this with",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.concretelunch.info/pandemic-nostalgia-revisited/",
+      "title": "Pandemic Nostalgia Revisited",
+      "description": "Well, I just did a post that could be considered anti-technology. It isn’t. It is simply about appropriate and thoughtful use of technology. But still… Here is a…",
+      "date": "2026-12-04",
+      "topics": [
+        "technology-critique",
+        "nostalgia",
+        "tech-industry"
+      ],
+      "description_html": "<p>Well, I just did a post that could be considered anti-technology. It isn’t. It is simply about appropriate and thoughtful use of technology. But still…</p> <p>Here is a very…</p>",
+      "_words": "a and of i it very is pandemic post tech technology the things us 2022 about again anti appropriate are back be became but comments considered could couple did during few first for friends from happened here honestly in isnt just kind lifeline like made many much my nostalgia others out pro read really saved second simply social still stood that thoughtful to today twitch use well yeah",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.concretelunch.info/thoughts-on-2084/",
+      "title": "Thoughts on 2084",
+      "description": "I’m a little behind on reading the blogs I enjoy from around the world. Permit me a little self-indulgent pontificating… Back in September Simone posted 2084 on his…",
+      "date": "2026-12-04",
+      "topics": [],
+      "description_html": "<p>I’m a little behind on reading the blogs I enjoy from around the world.</p> <p>Permit me a little self-indulgent pontificating…</p> <p>Back in September Simone<a href=\"https://minutestomidnight.co.uk/2084/\"> posted 2084 on his M…</a></p>",
+      "_words": "to i the a is access and his it little my on 2084 able all anyone around back bank been before behind blog blogs brain by capitalism convenience convenient did done enjoy from half has have honest how im immediately in indulgent instant live me midnight minutes nice of offering permit pontificating post posted reading see self september simone stuff surveillance think transition truth very was who will with world",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

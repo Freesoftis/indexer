@@ -1,0 +1,49 @@
+{
+  "url": "https://inquisitivebiologist.com/feed/",
+  "posts": [
+    {
+      "link": "https://inquisitivebiologist.com/2026/11/27/book-review-darwin-and-the-making-of-sexual-selection/",
+      "title": "Book review – Darwin and the Making of Sexual Selection",
+      "description": "A magnificent study, this intellectually…",
+      "date": "2026-11-27",
+      "topics": [
+        "evolution"
+      ],
+      "description_html": "A magnificent study, this intellectually chal…",
+      "_words": "a and book came challenging darwin descent engineers how intellectually magnificent man of reverse stimulating study the this to write",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://inquisitivebiologist.com/2026/09/28/book-review-the-descent-of-man-an-annotated-edition-of-darwins-classic-work/",
+      "title": "Book review – The Descent of Man: An Annotated Edition of Darwin’s Classic Work",
+      "description": "Princeton's new edition of The Descent of Man contains a book's…",
+      "date": "2026-09-28",
+      "topics": [
+        "evolution"
+      ],
+      "description_html": "Princeton's new edition of The Descent of Man contains a book's wor…",
+      "_words": "of a absolute an and annotations are biology books contains contextualise descent edition evolutionary foundational help in lifeline man navigate new princetons that the this to work worth you",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://inquisitivebiologist.com/2026/09/10/book-review-speed-thief-volume-i-volume-ii/",
+      "title": "Book review – Speed Thief Volume I & Volume II",
+      "description": "A potent mixture of cartoons and palaeontology,…",
+      "date": "2026-09-10",
+      "topics": [
+        "jokes"
+      ],
+      "description_html": "A potent mixture of cartoons and palaeontology,…",
+      "_words": "of a an and be can cartoons communication component giftable hardbacks humour important mixture palaeontology potent science show that these",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

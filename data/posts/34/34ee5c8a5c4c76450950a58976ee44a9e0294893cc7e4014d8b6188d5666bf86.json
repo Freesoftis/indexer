@@ -1,0 +1,58 @@
+{
+  "url": "https://www.w3.org/blog/CSS/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.w3.org/blog/CSS/2026/12/18/css-spatial-fpwd/",
+      "title": "First Working Draft of CSS Spatial (3D) Layout Level 1",
+      "description": "The CSS WG has published a First Public Working Draft of the CSS Spatial Layout Module Level 1 . This module introduces a third dimension to the CSS rendering model…",
+      "date": "2026-12-18",
+      "topics": [
+        "css",
+        "3d-graphics"
+      ],
+      "description_html": "<p>The CSS WG has published a First Public Working Draft of the <a href=\"https://www.w3.org/TR/css-spatial-1/\">CSS Spatial Layout Module Level 1</a>. This module introduces a third dimension to the CSS rendering model by…</p>",
+      "_words": "the css of and spatial to 3d a axis back module rendering z 1 absolute anchor by comfort configuration content context contexts coordinate dimension draft enabling environment expanding first for front has in introduces introducing layout level lighting model note position positioning protect providing public published relative system third this transforms true user wg working",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.w3.org/blog/CSS/2026/03/06/css-gap-decorations-level-1-updated-working-draft/",
+      "title": "CSS Gap Decorations Level 1 Updated Working Draft",
+      "description": "The CSS Working Group has published an updated Working Draft of CSS Gap Decorations Level 1 . This module builds upon existing support for column rules in…",
+      "date": "2026-03-06",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p>The CSS Working Group has published an updated Working Draft of <a href=\"https://www.w3.org/TR/2026/WD-css-gaps-1-20260227/\">CSS Gap Decorations Level 1</a>.</p> <p>This module builds upon existing support for column rules in multicolumn…</p>",
+      "_words": "as and decorations support css draft for gap in it layout major new such the this to updated working 1 additional also an builds change column container controls direction existing extends features flex grid group has includes introduces level module multicolumn of one other placement properties published row rules several styling two types upon variations well",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://www.w3.org/blog/CSS/2025/10/09/minutes-2025-10-08/",
+      "title": "Minutes Telecon 2025-10-08",
+      "description": "Resolved: Accept the keywords from this comment ( Issue #12611 : Set of actions for animation triggers) Resolved: Make offsetParent spec match reality ( Issue #12392…",
+      "date": "2025-10-09",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<ul> <li><b>Resolved: </b>Accept the keywords from <a href=\"https://github.com/w3c/csswg-drafts/issues/12611#issuecomment-3377529486\">this comment</a> (<a href=\"https://github.com/w3c/csswg-drafts/issues/12611\">Issue #12611</a>: Set of actions for animation triggers)</li> <li><b>Resolved: </b>Make offsetParent spec match reality (<a href=\"https://github.com/w3c/csswg-drafts/issues/12392\">Issue #12392</a>: of…</li></ul>",
+      "_words": "issue the a from spec to of offsetparent resolved 12392 12436 12611 accept actions also animation around be browser combinator comment discussion does elements for general get however idref interestfor invok invoker is it its keywords make match need needing no not one open pointed reality return says set shadow solution some specific target that there this toward trees triggers we would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "9": 1
+      }
+    }
+  ]
+}

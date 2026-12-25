@@ -1,0 +1,58 @@
+{
+  "url": "https://canion.me/posts_feed",
+  "posts": [
+    {
+      "link": "https://canion.me/posts/ai-is-coming-for-all-of-us-and-maybe-our-economy",
+      "title": "AI is coming for all of us, and maybe our economy",
+      "description": "Francesco Schwarz writing from the heart about the personal toll that the use of AI has had on him, and his career, at AI made me quit my developer career . I am not…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai",
+        "ai-and-jobs"
+      ],
+      "description_html": " <p>Francesco Schwarz writing from the heart about the personal toll that the use of AI has had on him, and his career, at <a href=\"https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/\">AI made me quit my developer career</a>.</p> <p>I am not g…</p>",
+      "_words": "his ai that the to a career going in me on personal you about am and are at black certain comment developer direction discuss doesnt essay francesco from gravity had has he heading heart him hole how however i is journey know left made makes matter my not nothing of past point points quit resonate right schwarz some story tell thats there theres toll use were what which wins with works writing youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://canion.me/posts/commenting-via-email",
+      "title": "Commenting via email",
+      "description": "There was a golden age of blog comments, when interesting feedback would be provided at the bottom of entries. This was before we needed captchas, before an…",
+      "date": "2026-11-30",
+      "topics": [
+        "blog-comments"
+      ],
+      "description_html": " <p>There was a golden age of blog comments, when interesting feedback would be provided at the bottom of entries. This was before we needed captchas, before an AI-driven…</p>",
+      "_words": "of a site the was before i people real were when age ai an and another at b be blog bottom but captchas comments conversation could cross did does driven enjoy entries ever farm feedback form get golden hard interesting it know links my needed notoriously on other overwhelm person personal ping provided read reading referenced spam still that their there they this through time too unreliable we webmentions words would",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://canion.me/posts/jetty-pro",
+      "title": "Jetty Pro",
+      "description": "John Siracusa has released his latest app, Jetty Pro . Elements of it were vibe-coded, which may put some people off, and I understand that. I am also put off of…",
+      "date": "2026-11-27",
+      "topics": [
+        "mac"
+      ],
+      "description_html": " <p><a href=\"https://hypercritical.co\">John Siracusa</a> has released his latest app, <a href=\"https://hypercritical.co/jetty-pro/\">Jetty Pro</a>. Elements of it were vibe-coded, which may put some people off, and I understand that. I am also put off of many…</p>",
+      "_words": "i it of a that and coded has he is john know macos off put vibe with also am annoyed app apps are because but continue curmudgeon did dock earlier elements even generations good great have heavy held his hope however jetty latest learned lifting live long lot many may me more not pass people perfectionist pro released siracusa some still than the to understand were which wins would",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

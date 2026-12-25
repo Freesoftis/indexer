@@ -1,0 +1,61 @@
+{
+  "url": "https://gautamparab.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://gautamparab.com/writing/three-bugs-in-a-proved-parser-none-in-the-proof/",
+      "title": "Three Bugs in a Proved Parser, None in the Proof",
+      "description": "On 18 December Anthropic published Rattle, a research-preview language that looks like Rust and is built for proofs [1]. Functions carry requires and ensures…",
+      "date": "2026-12-19",
+      "topics": [
+        "parsing",
+        "formal-verification",
+        "provenance"
+      ],
+      "description_html": "<p>On 18 December Anthropic published Rattle, a research-preview language that looks like Rust and is built for proofs [1]. Functions carry <code>requires</code> and <code>ensures</code> contract…</p>",
+      "_words": "the and is a about proofs to 1 18 alongside anthropic antt assistant backend built carry compilers contracts covered december down end ensures for form frank front functions in intermediate into isnt it language like linux looks meaning model new of on preserve preview programs proof proved published rattle readme released repositorys requires research rust source talk text that turns unusually what which written x86",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://gautamparab.com/writing/about-forty-seven-of-540/",
+      "title": "About Forty-Seven of 540",
+      "description": "On 18 December OpenAI published “Staying in the loop,” a short study of how its researchers oversee the coding agents that now do much of their experimental work…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>On 18 December OpenAI published “Staying in the loop,” a short study of how its researchers oversee the coding agents that now do much of their experimental work [1].…</p>",
+      "_words": "the in of its a agent as design made on research times 1 16 18 8 about agents an april are at automated bulk codex coding contained conversations december decision decisions do examples excluding experimental gives grew how least loop many much november now numbers one openai oversee own percent post published researchers short some staff staying study that their traffic twenty two while work workflows",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://gautamparab.com/writing/fifty-times-more-significant-if-true/",
+      "title": "Fifty Times More Significant, If True",
+      "description": "On 17 December Anthropic launched Claude Conjectures , a public catalog of biology claims that its agents pulled out of public genome and protein data, along with up…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>On 17 December Anthropic launched <a href=\"https://www.anthropic.com/conjectures\">Claude Conjectures</a>, a public catalog of biology claims that its agents pulled out of public genome and protein data, along with up t…</p>",
+      "_words": "its a agentic and anthropic discovery of on public scaling to with 1 100 17 20 abstract agents all along anomalous authors behind biological biology can catalog claim claims claude conjectures data december employees ends for genome grants has human in input it launched million out paper phenomena proceed protein pulled rate reveals scales scientists size team technical test that the them up want who without",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    }
+  ]
+}

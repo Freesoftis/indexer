@@ -1,0 +1,59 @@
+{
+  "url": "https://www.keithwatanabe.net/feed/",
+  "posts": [
+    {
+      "link": "https://www.keithwatanabe.net/2026/12/17/ragged-crown-class-selection-interface-thoughts/",
+      "title": "Ragged Crown: Class Selection Interface Thoughts",
+      "description": "I haven’t done much on my game design recently because I hit a rut creatively and because #Claude has been given me the run around on this system idea I have. In…",
+      "date": "2026-12-17",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>I haven’t done much on my game design recently because I hit a rut creatively and because #Claude has been given me the run around on this system idea I have. In turn…</p>",
+      "_words": "i a and on the to because game was me 4 actual again an around away been beyond burnt claude close creatively days design diablo doing done ended few for fresh fun get given got has have havent hit however idea im in into m made much my needed off out perspective pissed play problem recently run rut scenario simply spending step system that think this too turn up wanted what which while",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "6": 3,
+        "9": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.keithwatanabe.net/2026/12/16/the-martian-2015-review/",
+      "title": "The Martian (2015) Review",
+      "description": "#TheMartian (2015) is possibly one of my favorite science fiction movies of all time, if not in the last 10 or so years. Directed by Ridley Scott and Andy Weir’s…",
+      "date": "2026-12-16",
+      "topics": [
+        "mars",
+        "science-fiction"
+      ],
+      "description_html": "<p><a href=\"https://tubitv.com/movies/100069046/the-martian\"><em><strong>#TheMartian</strong></em></a> (2015) is possibly one of my favorite science fiction movies of all time, if not in the last 10 or so years. Directed by Ridley Scott and Andy Weir’s nove…</p>",
+      "_words": "of the a and at by favorite in is my not one so with 10 2015 2035 all amount andy attempt bare becoming character colonizing crusoe damon directed distant ends environment equipment fairly fiction future his hostile if last like main mark mars martian matt movies novel novels only or played possibly realistic ridley robinson science scott surviving takes that themartian time up very watney weirs which wit years",
+      "_counts": {
+        "0": 5,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.keithwatanabe.net/2026/12/14/diablo-4-season-16-companion-druid-fun/",
+      "title": "Diablo 4: Season 16 Companion Druid Fun",
+      "description": "Despite the general apathy towards #Diablo4 Season 16, I personally have found some of it to be fun. I ended up gearing my sorcerer enough to get some gear going and…",
+      "date": "2026-12-14",
+      "topics": [
+        "gaming",
+        "fantasy-magic"
+      ],
+      "description_html": "<p>Despite the general apathy towards #Diablo4 Season 16, I personally have found some of it to be fun. I ended up gearing my sorcerer enough to get some gear going and…</p>",
+      "_words": "i to the a get and but ended it of some up which 16 able admittedly apathy be build companion content despite diablo4 druid enjoyable enough find finding found fun fury gear gearing general gives going had hated have higher him hoped in insatiable into little longer my mythic online personally practically push quite season sorcerer squishiness swapped t12 than took towards trample turn unlimited usage was your",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

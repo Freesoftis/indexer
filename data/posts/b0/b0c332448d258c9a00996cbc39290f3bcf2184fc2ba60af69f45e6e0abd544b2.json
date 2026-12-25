@@ -1,0 +1,52 @@
+{
+  "url": "https://lukew.com/rss",
+  "posts": [
+    {
+      "link": "https://www.lukew.com/ff/2177/ais-increasing-blast-radius",
+      "title": "AI's Increasing Blast Radius",
+      "description": "Given how quickly coding agents have changed the way software gets built, it's understandable that most conversations about AI's impact focus there. When you open up…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>Given how quickly coding agents have <a href=\"https://www.lukew.com/ff/2096/the-evolution-of-ai-products\">changed</a> the way software gets built, it's understandable that most conversations about AI's impact focus there. When you open up…</p>",
+      "_words": "the a cabin its of that up walkthrough you 3d about agents ai ais along and aperture before behind blast builder built captured changed clear closed coding company conversations electrical every focus gets given have how hvac impact is lets link matterport me most much only open plumbing pretty quickly radius recently runs sent showing software stud there though to understandable vi walls way were when wider with",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system",
+      "title": "Concepts in an Agentic Operating System",
+      "description": "Today's AI products are an ever increasing set of features wrapped around chat threads. Every few weeks a new noun shows up (projects, spaces, artifacts, skills,…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Today's AI products are an ever increasing set of features wrapped around chat threads. Every few weeks a new noun shows up (projects, spaces, artifacts, skills, plug…</p>",
+      "_words": "a an and are can few of that agentic ai all around artifacts be chat computing concepts connectors constant define despite different each ever every expressed features for get have how increasing interface iteration just lots mental model modern new noun operating paradigm plugins pretty products projects runs set shows simplified simply skills spaces system technology the they things this threads to todays truly up weeks where with work wrapped you",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+      "title": "Real Time First Person User Interfaces",
+      "description": "More than 17 years ago, I started writing about first person user interfaces : software designed from people's actual position in the world. Now Tesla's upcoming…",
+      "date": "2026-12-01",
+      "topics": [
+        "real-time"
+      ],
+      "description_html": "<p>More than 17 years ago, I started writing about <a href=\"https://www.lukew.com/ff/899/first-person-user-interfaces\">first person user interfaces</a>: software designed from people's actual position in the world. Now Tesla's upcoming Full…</p>",
+      "_words": "the to do in interfaces physical real software we world 17 about actual actually ago allows amounts and being bound but cant designed driving essentially excitedly experience first from full has have how huge i idea information life limits little manage me more most moving not now of people peoples person position release revisiting self space started teslas than things through u upcoming user were when with writing years",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

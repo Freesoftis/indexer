@@ -1,0 +1,60 @@
+{
+  "url": "https://grison.me/index.xml",
+  "posts": [
+    {
+      "link": "https://grison.me/2026/12/04/kotlin-to-rust-paraige/",
+      "title": "Paraige - App rewrite from Kotlin to Rust",
+      "description": "I wrote an app to track my finances (accounts, assets, etc.) several years ago. I originally called it bonum , built with Java & Spring Boot and SQLite. I later…",
+      "date": "2026-12-04",
+      "topics": [
+        "kotlin",
+        "rust"
+      ],
+      "description_html": "<p>I wrote an app to track my finances (accounts, assets, etc.) several years ago. I originally called it <em>bonum</em>, built with Java &amp; Spring Boot and SQLite. I later migrat…</p>",
+      "_words": "i and it my to a boot spring the accounts added agents ago an app assets bonum built called coding db decided etc features few finances first following for go good happenned here improved in is java kotlin language later machines migrated of on originally ow performance post postgres project revised rise rust schemas several some sqlite test there time track try using wanted was when why with wrote years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://grison.me/2026/09/15/did-you-mean-noulith/",
+      "title": "Did you mean Noulith ?",
+      "description": "I was talking about advent of code with a colleague, we had a small internal leaderboard at work last year. And so I told him “you should look at betaveros , he’s…",
+      "date": "2026-09-15",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>I was talking about advent of code with a colleague, we had a small internal leaderboard at work last year. And so I told him <em>“you should look at <a href=\"https://beta.vero.site/\">betaveros</a>, he’s one…</em></p>",
+      "_words": "of i it the a about at advent betaveros blog code did his is last read to year also and best bits colleague designed even full gold had has he hes him implementation impressiv impressive in internal language leaderboard look more named noulith on one own past post pure rust should small so solve some super talking that told twice understand was we whole with work you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://grison.me/2026/09/11/swift-vibing-my-weight-chart/",
+      "title": "Swift vibing my weight chart",
+      "description": "I do have a Withings’ Body+ scale that I use to track my weight, and I have written in the past a simple Python webapp, that talks OAuth2 + API calls with…",
+      "date": "2026-09-11",
+      "topics": [
+        "swift",
+        "python"
+      ],
+      "description_html": "<p>I do have a Withings’ Body+ scale that I use to track my weight, and I have written in the past a simple Python webapp, that talks OAuth2 + API calls with With…</p>",
+      "_words": "a and data i in to withings csv have is it my no simple that the trends api average bmi body+ calculate calls colored display do draw file from gather global grab insights locally matplotlib moving new nothing oauth2 pandas past prepended python scale scaled servers some sqlite stored stuff talks these track use uses using webapp weight with written yearly",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

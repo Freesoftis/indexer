@@ -1,0 +1,61 @@
+{
+  "url": "https://rob-ferguson.me/rss/",
+  "posts": [
+    {
+      "link": "https://rob-ferguson.me/running-local-llms-over-thunderbolt/",
+      "title": "Running Local LLMs Over Thunderbolt",
+      "description": "Developing agentic workflows locally puts sustained pressure on memory, thermals, and iteration speed. Once your editor, local repositories, containers, and test…",
+      "date": "2026-12-12",
+      "topics": [
+        "mac",
+        "llms",
+        "macbooks"
+      ],
+      "description_html": "<p>Developing agentic workflows locally puts sustained pressure on memory, thermals, and iteration speed. Once your editor, local repositories, containers, and test runn…</p>",
+      "_words": "a and on machine memory the your 1 168 192 2 32g 64gb across active agentic are becomes bottleneck clear containers developing development each editor exact gives headless host in inference iteration keeping laptop large local locally mac macs mini model models ollama once pressure puts quantised quickly repositories role runners running same serving speed splitting sustained test thermals two via weights workflows workload workstation",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://rob-ferguson.me/create-a-pragmatic-generative-ai-adoption-strategy/",
+      "title": "Create a pragmatic Generative AI adoption strategy",
+      "description": "Leadership advocacy, structured training, and local champions within teams are the fundamental components of a pragmatic Generative AI adoption strategy. Leadership…",
+      "date": "2025-11-02",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": "<p>Leadership advocacy, structured training, and local champions within teams are the fundamental components of a pragmatic Generative AI adoption strategy.</p> <p>Leadership a…</p>",
+      "_words": "ai generative the what and is of a adoption advocacy champions leadership local structured training are ask aws blog can champion components do docs for from front fundamental generativ google in it lead me members pragmatic promoting resources role sdlc strategy supporting team teams techspert tools who within",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rob-ferguson.me/hapi-fhir-mcp-server/",
+      "title": "HAPI FHIR MCP Server",
+      "description": "Introduction HAPI FHIR is an open source implementation of the HL7 FHIR standard for healthcare interoperability. Model Context Protocol The HAPI FHIR JPA Server…",
+      "date": "2025-10-14",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<h3>Introduction</h3> <p><a href=\"https://hapifhir.io/?ref=rob-ferguson.me\">HAPI FHIR</a> is an open source implementation of the HL7 FHIR standard for healthcare interoperability.</p> <h4>Model Context Protocol</h4> <p>The <a href=\"https://github.com/Robinyo/hapi-fhir-jpaserver-starter?ref=rob-ferguson.me\">HAPI FHIR JPA Server Star…</a></p>",
+      "_words": "for hapi mcp claude desktop fhir server a context is model protocol the 808 an args by can client command configuration configure example fhirs file healthcare hl7 http implementation includes interoperability introduction its jpa latest localhost mcpservers npx of open popular project remote source standard starter to updating use we",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

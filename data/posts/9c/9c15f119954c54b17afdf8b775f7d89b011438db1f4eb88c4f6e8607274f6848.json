@@ -1,0 +1,61 @@
+{
+  "url": "https://ralph.blog.imixs.com/feed/",
+  "posts": [
+    {
+      "link": "https://ralph.blog.imixs.com/2026/09/17/my-theia-cheat-sheet/",
+      "title": "My Theia – Cheat Sheet",
+      "description": "Just a short collection of tricks working with Theia IDE . Auto Format Files Check that the ‘formatOnSave’ is set to ‘true’ \"editor.formatOnSave\": true Flighty…",
+      "date": "2026-09-17",
+      "topics": [],
+      "description_html": " <p>Just a short collection of tricks working with <a href=\"https://theia-ide.org/\">Theia IDE</a>.</p> <p>Auto Format Files</p> <p>Check that the ‘formatOnSave’ is set to ‘true’</p> <pre><code>\"editor.formatOnSave\": true</code></pre> <h2>Flighty explore…</h2>",
+      "_words": "the file files if is of explorer formatonsave ide just list that theia true you a after always and any auto automatically be below can change changing check collection do editor exclusion extend fi flighty format from like missing my not observe permanently position problem refreshing scroll set short starting than this to tricks types unimportant watcher with working your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ralph.blog.imixs.com/2026/08/22/how-to-deploy-forgejo-in-kubernetes/",
+      "title": "How to Deploy Forgejo in Kubernetes",
+      "description": "In this short tutorial I will explain how to deploy Forgejo into a Kubernetes Cluster. Forgejo is a self-hosted lightweight source code management solution based on…",
+      "date": "2026-08-22",
+      "topics": [
+        "forgejo",
+        "kubernetes",
+        "git"
+      ],
+      "description_html": " <p>In this short tutorial I will explain how to deploy <a href=\"https://forgejo.org/\">Forgejo</a> into a Kubernetes Cluster. Forgejo is a self-hosted lightweight source code management solution based on G…</p>",
+      "_words": "a forgejo the to in is alternative an git github if open project source you 2022 and as based becomes by cluster code codeberg community deploy driven e explain fork founded gitea good have host hosted how i into it kubernetes lightweight maintained management meantime noteable of on own relevant repository self server short solution sourc this tutorial v want was will your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ralph.blog.imixs.com/2026/06/10/why-not-fixing-the-internet-now/",
+      "title": "Why Not Fixing the Internet Now?",
+      "description": "The Internet is broken. Or to be more precisely: the World Wide Web is broken. It is not representing the idea we have had in the year 1990. And I think we should…",
+      "date": "2026-06-10",
+      "topics": [
+        "internet",
+        "the-web",
+        "social-media"
+      ],
+      "description_html": " <p>The <a href=\"https://en.wikipedia.org/wiki/Internet\">Internet</a> is broken. Or to be more precisely: the World Wide Web is broken. It is not representing the idea we have had in the year 1990. And I think we should fix…</p>",
+      "_words": "the is it and broken internet we be idea of or very 1990 a all are as bad becom called closed cold commercialization content corporations dividing fix full had has have i in into know large media more not now outrageous platforms precisely reasons representing result should simple social solution that think to today unhelpful unnecessary web why wide world year",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

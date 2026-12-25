@@ -1,0 +1,54 @@
+{
+  "url": "https://freshbrewed.science/index.xml",
+  "posts": [
+    {
+      "link": "https://freshbrewed.science/2026/12/18/agyvid3.html",
+      "title": "Making Videos with Agy: Part 3",
+      "description": "I want to wrap up the Antigravity with Video series by looking at what we can do with action cam footage, creating videos from photos and pulling together…",
+      "date": "2026-12-18",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>I want to wrap up the Antigravity with Video series by looking at what we can do with action cam footage, creating videos from photos and pulling together so…</p>",
+      "_words": "with a of some video action and antigravity content footage from the to up we at backgrounds basics build by cam cameras can channel cleaning concert continue covered create creating different do full i idea in into last lets looking mix our out photos post pulling recordings series single start this today together types using videos want well what wrap youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://freshbrewed.science/2026/12/15/agyvid2.html",
+      "title": "Making Videos with Agy",
+      "description": "In our last post we covered the basics of using Antigravity to create some Video content. Today we’ll continue this idea and build out a full YouTube channel with…",
+      "date": "2026-12-15",
+      "topics": [
+        "audio",
+        "videos"
+      ],
+      "description_html": "<p>In our <a href=\"https://freshbrewed.science/2026/12/10/agyvid.html\">last post</a> we covered the basics of using Antigravity to create some Video content. Today we’ll continue this idea and build out <a href=\"https://www.youtube.com/@FreshBrewedScience\">a full YouTube channel</a> with som…</p>",
+      "_words": "the and audio content ill mb ollama pulling some to with 188 189 56 5d800fd20402 82m 99 a an antigravity basics build channel codec continue cover covered create down first full i idea in into kokoro last manifest mannix move of on only our out post pull pulled results setting setup then this today tweaks up usage using video we well youtube",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://freshbrewed.science/2026/12/10/agyvid.html",
+      "title": "Antigravity for Videos?",
+      "description": "My YouTube feed suggested this video, “How I Edit Videos for Free with Google Antigravity” and it rather intrigued me. The author seems to use a more GUI…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>My YouTube feed suggested this video, <a href=\"https://www.youtube.com/watch?v=dfGifpSSCfM\">“How I Edit Videos for Free with Google Antigravity”</a> and it rather intrigued me. The author seems to use a more GUI ap…</p>",
+      "_words": "with a and cli i me the approach grill install linux more skill to tools was agy antigravity as author client command could curious driven edit fat feed ffmpeg first for free getting google gui guy his how if im into intrigued it just like likely line mostly my rather seems set step suggested that this turn up use video videos windows youtube",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

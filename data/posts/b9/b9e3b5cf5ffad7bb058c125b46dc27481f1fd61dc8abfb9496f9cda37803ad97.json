@@ -1,0 +1,57 @@
+{
+  "url": "https://www.naavi.org/wp/feed/",
+  "posts": [
+    {
+      "link": "https://www.naavi.org/wp/understanding-ai-governance-standard-of-india-aigsi-v2-0/",
+      "title": "Understanding AI Governance Standard of India (AIGSI v2.0)",
+      "description": "FDPPI had developed and published in September 2025, “DGPSI-AI” as a framework for DPDPA Compliance by Deployers which had later been updated to AIGSI Version 1.0.…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-regulation"
+      ],
+      "description_html": "<p> </p> <p><a href=\"https://www.naavi.org/wp/wp-content/uploads/2026/12/8caad025-95e5-436b-823d-773289d5bfc6.webp\"></a>FDPPI had developed and published in September 2025, “DGPSI-AI” as a framework for DPDPA Compliance by Deployers which had later been updated to AIGSI Version 1.0. (A…</p>",
+      "_words": "ai had and version 0 a aigsi as been discussion fdppi for framework in of 1 2 2025 accelerated after announced by came cert compliance d deployers developed dgpsi documents dpdpa draft first further governance guidelines india later liability management model more on paper published rbi refinement released risk september since standard the then to two up updated vulnerability was which",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.naavi.org/wp/meity-clarifies-some-of-its-views-on-dpdpa/",
+      "title": "MeitY clarifies some of its views on DPDPA",
+      "description": "Yesterday, Mr Deepak Goel who leads the Cyber Law Division at MeitY addressed a group of industry professionals and answered several questions on DPDPA…",
+      "date": "2026-12-18",
+      "topics": [
+        "consent"
+      ],
+      "description_html": "<p><a href=\"https://www.naavi.org/wp/wp-content/uploads/2026/12/DeepakGoel.jpeg\"></a>Yesterday, Mr Deepak Goel who leads the Cyber Law Division at MeitY addressed a group of industry professionals and answered several questions on DPDPA implementation…</p>",
+      "_words": "the and of a by consent dsci key manager mr addressed answered are around as at been business can centered ceo cyber data deepak discussions division dpdpa expressed fiduciaries fiduciary for godse goel group had have implementation individual industry interaction law lead leads linkage meity no on only organized professionals questions session several significant some th views vinayak was were who with works yesterday",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.naavi.org/wp/mission-impossible/",
+      "title": "Mission Impossible",
+      "description": "According to one statistics, India has 120 scheduled Commercial Banks, many cooperative Banks, Local Area Banks, Primary Urban cooperative Banks, around 1400 non…",
+      "date": "2026-12-13",
+      "topics": [
+        "rupees"
+      ],
+      "description_html": "<p>According to one statistics, India has 120 scheduled Commercial Banks, many cooperative Banks, Local Area Banks, Primary Urban cooperative Banks, around 1400 non sche…</p>",
+      "_words": "banks and areas in urban cooperative are around branches lakh rural scheduled ther 120 1400 19 31000 32000 36 47000 57000 a according area banking business commercial contract correspondents employees has if include india local many metropolitan more nearly non of one other persons primary semi statistics than to total we workers working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

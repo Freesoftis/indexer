@@ -1,0 +1,50 @@
+{
+  "url": "https://www.mrphilgames.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.mrphilgames.com/blog/open-letter-to-rep-obernolte",
+      "title": "An Open Letter to Rep. Obernolte: Independent Evaluators for Frontier AI",
+      "description": "I wrote to the sponsor of the FRONTIER Act (H.R. 9925) proposing…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "I wrote to the sponsor of the FRONTIER Act (H.R. 9925) proposing competing…",
+      "_words": "the a who 9925 accredited act ai and are assigned by check choose competing developers evaluators fee from frontier h i neither nor of paid pay people pooled proposing r regulator so sponsor them to wrote",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.mrphilgames.com/blog/the-hugging-face-incident-was-a-warning",
+      "title": "The Hugging Face Incident Was a Warning. Little Has Changed Since.",
+      "description": "In July about 700 AI agents broke out of…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "In July about 700 AI agents broke out of…",
+      "_words": "700 about agents ai an and another broke changed company five has in into july later little months of openai out test very",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.mrphilgames.com/blog/i-wrote-up-my-whole-claude-code-workflow",
+      "title": "I Wrote Up My Whole Claude Code Workflow",
+      "description": "The full field guide to how I drive Claude Code — design docs,…",
+      "date": "2026-07-21",
+      "topics": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "description_html": "The full field guide to how I drive Claude Code — design docs, phased…",
+      "_words": "the and to claude code continuous delivery design docs drive field full gates guide heres how i lives my now on personal phased read rest review short site verification version where",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://medium.com/feed/paypal-tech",
+  "posts": [
+    {
+      "link": "https://medium.com/paypal-tech/we-have-moved-to-https-developer-paypal-com-community-blog-2acf7cb138a6?source=rss----6423323524ba---4",
+      "title": "We have moved to https://developer.paypal.com/community/blog",
+      "description": "The PayPal Developer Blog has a new home. You’ll continue to find the latest developer news, tutorials, product updates, and engineering insights here:…",
+      "date": "2026-08-28",
+      "topics": [],
+      "description_html": "<p>The PayPal Developer Blog has a new home.</p><p>You’ll continue to find the latest developer news, tutorials, product updates, and engineering insights here:</p><p><a href=\"https://developer.paypal.com/community/blog\"><strong>https:…</strong></a></p>",
+      "_words": "developer paypal the blog community to and com https a are being by continue continuing conversation engineering find for has have here highlighting home in insights latest medium moved new news of on originally part people product published responding story technology thanks this tutorials updates was we where youll",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://medium.com/paypal-tech/paypal-begins-rollout-of-mcp-servers-to-accelerate-agentic-commerce-ad560a1315ec?source=rss----6423323524ba---4",
+      "title": "PayPal Begins Rollout of MCP Servers to Accelerate Agentic Commerce",
+      "description": "The following is a repost from the PayPal Developer Blog by Prakhar Mehrotra, SVP of Artificial Intelligence, PayPal At PayPal, we strive to make it easier for…",
+      "date": "2025-04-15",
+      "topics": [
+        "mcp",
+        "payments"
+      ],
+      "description_html": "<p><em>The following is a repost from the </em><a href=\"https://developer.paypal.com/community/blog/paypal-model-context-protocol\"><em>PayPal Developer Blog</em></a><em> by Prakhar Mehrotra, SVP of Artificial Intelligence, PayPal</em></p><p>At PayPal, we strive to make it easier for develop…</p>",
+      "_words": "the to by mcp of our paypal a at developers is services we access adopting agentic ai allow an and anthropic are artificial blog commerce context developer easier embrace fingertips first following for forward from generative intelligence it make mehrotra merchants model new on paradigm placing power prakhar protocol put puts repost server standard step strive svp taking tha this today",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://medium.com/paypal-tech/the-following-is-a-repost-from-the-paypal-developer-blog-a6d90e2b0f39?source=rss----6423323524ba---4",
+      "title": "PayPal Releases Agentic Toolkit to Accelerate Commerce",
+      "description": "The following is a repost from the PayPal Developer Blog . Building on the release of PayPal’s MCP servers , PayPal is excited to introduce the PayPal Agentic…",
+      "date": "2025-04-15",
+      "topics": [
+        "payments",
+        "ai-coding"
+      ],
+      "description_html": "<p><em>The following is a repost from the </em><a href=\"https://developer.paypal.com/community/blog/paypal-agentic-ai-toolkit\"><em>PayPal Developer Blog</em></a><em>.</em></p><p>Building on the release of PayPal’s <a href=\"https://developer.paypal.com/community/blog/paypal-model-context-protocol/\">MCP servers</a>, PayPal is excited to introduce the <a href=\"https://github.com/paypal/agent-toolkit/\">PayPal Agentic Toolkit</a>*.…</p>",
+      "_words": "paypal the agentic toolkit developers is of paypals to a ai and apis blog build building can comprehensive developer disputes empowers excited following for frameworks from including integrate into introduce invoices managing mcp now on orders release repost seamlessly search servers shipment sophisticated subscriptions suite that this those tracking transaction various with workflows",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

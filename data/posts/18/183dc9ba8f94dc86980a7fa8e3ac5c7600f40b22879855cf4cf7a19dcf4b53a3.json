@@ -1,0 +1,58 @@
+{
+  "url": "https://louisgray.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.louisgray.com/2026/12/xkcd-internet-friends-portability.html",
+      "title": "Our Real Internet Friends Will Follow Us Anywhere",
+      "description": "Good communities last when your connections can move. [Image via Gemini] The last three decades on the Internet have been a real trip. Chalk it up to aging Gen X or…",
+      "date": "2026-12-19",
+      "topics": [
+        "digital-life"
+      ],
+      "description_html": "<p></p><a href=\"https://blog.louisgray.com/images/uploads/1797718910398_xkcd-internet-friends-portability.jpg\"></a><br>Good communities last when your connections can move. [Image via Gemini]<p></p> <p>The last three decades on the Internet have been a real trip. Chalk it up to aging Gen X or M…</p>",
+      "_words": "the on of a all and communities internet just last or 2026 about aging ai an around awareness back been big can chalk comic connections conversations debate decades end even for friends gemini gen good has have hold if image impact increased it largest latest look millennial move munroes nerve nostalgia our randall real sees struck techs that their three to trip underlying up us via we when world x year your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.louisgray.com/2026/12/subscribe-via-atproto.html",
+      "title": "How to Add One-Click Subscribe via ATProto for Any Blog",
+      "description": "Webnerd.ai's embed engine verifies Standard.site blogs to offer a Subscribe via ATProto button. The open web thrives when the complementary motions of creation,…",
+      "date": "2026-12-16",
+      "topics": [
+        "rss",
+        "blogging"
+      ],
+      "description_html": "<p></p><a href=\"https://blog.louisgray.com/images/uploads/1797395812043_webnerd-subscribe-embed-generator.png\"></a><br>Webnerd.ai's embed engine verifies Standard.site blogs to offer a Subscribe via ATProto button.<p></p> <p>The open web thrives when the complementary motions of creation, disco…</p>",
+      "_words": "the of a to and web webnerd 2026 accelerate ago ai ais amplification are atproto been better blog blogs button by can complementary consumption creation debut decade discovery doing else embed engine everyone followed following for foundation i im in it ive missing months motion motions my new offer open part rapid rapidly reboot reignite rss sharing simple site standard subscribe this thrives two verifies via whatever when world",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://blog.louisgray.com/2026/12/signal-from-stream-v7.html",
+      "title": "Human Curation from the Webnerd.ai Stream: v7",
+      "description": "A weekly sweep through the stream, minus the noise. [Image via Gemini] If you spent the week scrolling through Webnerd.ai or watching the stream over on Tickerati ,…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-risks"
+      ],
+      "description_html": "<p></p><a href=\"https://blog.louisgray.com/images/uploads/1797197344374_signal-from-stream-v7.jpg\"></a><br>A weekly sweep through the stream, minus the noise. [Image via Gemini]<p></p> <p>If you spent the week scrolling through <a href=\"https://webnerd.ai\">Webnerd.ai</a> or watching the stream over on <a href=\"https://tickerati.com\">Tickerati</a>, yo…</p>",
+      "_words": "the ai and side stream that through to you a ability agent alarm are brad by capabilities competing continue frontier gemini highlighted humanity if image industry labs leaders meanwhile microsoft minus new noise of on or others our out outrun over president roll running saw scrolling security smith sounding spent stop sweep teams tech them tickerati two verge versions via warning watching webnerd week weekly will world",
+      "_counts": {
+        "0": 8,
+        "1": 2,
+        "9": 1
+      }
+    }
+  ]
+}

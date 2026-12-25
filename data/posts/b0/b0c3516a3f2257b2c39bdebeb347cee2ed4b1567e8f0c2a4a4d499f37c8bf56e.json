@@ -1,0 +1,58 @@
+{
+  "url": "https://ghrelin.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://ghrelin.bearblog.dev/hair/",
+      "title": "Hair",
+      "description": "During my psychosis, I would see hair everywhere. Hair would suddenly appear in my food, on the floor, on my desk, on the toilet. Short black hair. At the time, I…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>During my psychosis, I would see hair everywhere. Hair would suddenly appear in my food, on the floor, on my desk, on the toilet. Short black hair. At the time, I had…</p>",
+      "_words": "hair i was my that on the appear everywhere food it me normal to would a an at because before black but dangerous desk discarded does dont during enjoy entity floor going had haunting in invading itself just long many now of or out point psychosis see short signs something sounds space strand suddenly they think this time times toilet were youd",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ghrelin.bearblog.dev/my-people-will-get-in-touch-with-your-people/",
+      "title": "My people will get in touch with your people",
+      "description": "Here's the idea that there's no need to be explicit about your business. For instance, you could describe what you're working on, because you're excited about it.…",
+      "date": "2026-12-14",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>Here's the idea that there's no need to be explicit about your business. For instance, you could describe what you're working on, because you're excited about it. But…</p>",
+      "_words": "the to it about your youre but in link people what will you a all and avoid be because being business compelled conversation could describe direct drop dropping excited explicit find for get good heres idea if instance interest is know means might mind more my need no not on or person registers see seeks shill stuff talking thanks that theres think this touch with wont working",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ghrelin.bearblog.dev/no-ai-success-stories-yet/",
+      "title": "No AI success stories yet",
+      "description": "It seems to me that people are very academic. They naturally appeal to authority. In the case of this new, exciting AI era, who is the authority? In general: There…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-business",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p>It seems to me that people are very academic. They naturally appeal to authority. In the case of this new, exciting AI era, who is the authority?</p> <p>In general: There ar…</p>",
+      "_words": "a ai the and are authority in it its new of or studied to who you about academic ancient appeal around books but careers case centuries completely didnt dont enabled era exciting experts for furthermore general graduating grow have huge is just living lots made making me naturally no parent people seem seems since sourc subject talking that there they thing this uncle understood universities up very",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://chronosaur.us/feed/",
+  "posts": [
+    {
+      "link": "https://chronosaur.us/blips-bots/",
+      "title": "blips - bots.",
+      "description": "I have received TWO emails today…",
+      "date": "2026-12-16",
+      "topics": [
+        "bots",
+        "ai-writing"
+      ],
+      "description_html": "<p>I have received TWO emails today respon…</p>",
+      "_words": "to agents ai blog emails file from have i my posts received responding robots specific time today two txt update",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://chronosaur.us/early-days-and-email-pen-pals/",
+      "title": "early days and email pen pals.",
+      "description": "So much of the indieweb/smallweb centers around the feeling of \"the early days of the internet\". By that, a lot of people mean between 1998-2005 - during the dot com…",
+      "date": "2026-12-14",
+      "topics": [
+        "internet",
+        "email"
+      ],
+      "description_html": "<p>So much of the indieweb/smallweb centers around the feeling of \"the early days of the internet\". By that, a lot of people mean between 1998-2005 - during the dot com…</p>",
+      "_words": "the of a and days early for internet lot my real that to 1994 1998 2005 account after all an around assign at between boom bust by centers class com didnt dot during email emails experience feeling few first in indieweb journalism louisiana me mean much others people required school sign smallweb so southeastern stude then they though through time university up us was wasnt with years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://chronosaur.us/blips-lumbar-support/",
+      "title": "blips - lumbar support",
+      "description": "I got a comment in my guestbook that made me laugh: hope all of us here for the diaryland / webrings /…",
+      "date": "2026-12-11",
+      "topics": [
+        "back-pain",
+        "supplements"
+      ],
+      "description_html": "<p>I got a comment in my <a href=\"https://chronosaur.us/guestbook\">guestbook</a> that made me laugh:</p> <blockquote> <p>hope all of us here for the diaryland / webrings / guestbo…</p></blockquote>",
+      "_words": "and i the for guestbook me a all also are at blogger bloggers comment diaryland get got here hope in include laugh livejournal lumbar made more movable multivitamins my need of reminding revival store support taking thanks that this to type us using vitamins webrings weekend would x",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

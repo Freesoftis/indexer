@@ -1,0 +1,55 @@
+{
+  "url": "https://jepedersen.dk/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Brain-inspired computing with spiking neural networks (30 min)",
+      "description": "A repeat of the guest lecture for 27020 Bioengineering (Polytechnical…",
+      "date": "2026-10-26",
+      "topics": [
+        "neuroscience"
+      ],
+      "description_html": "A repeat of the guest lecture for 27020 Bioengineering (Polytechnical Foun…",
+      "_words": "here the 27020 30 a are at available bioengineering brain companion computing cut dtu exercise for foundation guest inspired is lecture minutes networks neural of on polytechnical repeat slides spiking to with",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Interactive exercise: build a spiking neuron",
+      "description": "This is a companion exercise for the guest lecture on Brain-Inspired Computing with Spiking Neural Networks in 27020 Bioengineering. Leaky integrate-and-fire neuron…",
+      "date": "2026-10-26",
+      "topics": [
+        "physiology",
+        "neuroscience",
+        "differential-equations"
+      ],
+      "description_html": "This is a companion exercise for the guest lecture on Brain-Inspired Computing with Spiking Neural Networks in 27020 Bioengineering. Leaky integrate-and-fire neuron A…",
+      "_words": "a neuron frac the and dt dv for is lif v voltage with 27020 back between bioengineering biological brain companion computing continuous crosses current discretization equation euler exercise fire fires guest i in incoming inspired integrate integrates its just leaks leaky lecture like membrane networks neural on replaces rest spike spikes spiking tau this threshold time towards when",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Structure-preserving receptive fields unlock microsecond-latency event-based sensory processing",
+      "description": "A talk at a DTU Space workshop on neuromorphic imaging in space, held at DTU on 7-8 October 2026, for a room of space scientists, mission engineers and event-vision…",
+      "date": "2026-10-08",
+      "topics": [],
+      "description_html": "A talk at a DTU Space workshop on neuromorphic imaging in space, held at DTU on 7-8 October 2026, for a room of space scientists, mission engineers and event-vision g…",
+      "_words": "a space and for the at by dtu event in on talk that 2026 7 8 accumulating are argues awareness back built but campaigns consume domain end engineers esa events fly frames gpu groups guarantees hand held imaging industry into iss it lightning make mission neuromorphic now october of payloads pipelines room safe scientists sensors situational spike staying still them to two typically vision with workshop",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

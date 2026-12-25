@@ -1,0 +1,56 @@
+{
+  "url": "https://www.isaacgreene.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.isaacgreene.com/2026/12/15/honorable-service.html",
+      "title": "Honorable Service",
+      "description": "On my campus there is an incredible woman. She knows more students’ names than anyone else. She is loved by all and sees nearly everyone each day. It’s always a…",
+      "date": "2026-12-15",
+      "topics": [
+        "campus-life",
+        "career-profiles"
+      ],
+      "description_html": "<p>On my campus there is an incredible woman. She knows more students’ names than anyone else. She is loved by all and sees nearly everyone each day. It’s always a brigh…</p>",
+      "_words": "the she by in is a all and at doesnt on students to administration always an anyone bright but campus cards cathy class company contracted counter day dont each eat elderly else employed everyone fact food handle i id incredible its knows lady life loved more ms my names nearly or othe our sees services shes spot stands student swipe teach than their there think university way where who woman work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.isaacgreene.com/2026/12/14/finished-listening-john-adams-collected.html",
+      "title": null,
+      "description": "🎧Finished Listening: John Adams Collected Works (40 disc set). Good to listen in order. I knew…",
+      "date": "2026-12-14",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>🎧Finished Listening: John Adams Collected Works (40 disc set).</p> <p>Good to listen in order. I knew…</p>",
+      "_words": "in but few last of the to works 40 a adams and be caught collected disc filled finished gaps good got ground had he i john knew listen listening long major making middle most new on order period recordings seems set some these up very years",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.isaacgreene.com/2026/12/13/this-is-the-kind-of.html",
+      "title": null,
+      "description": "This is the kind of sentence that lets me know I can (and probably should) abandon an article without missing…",
+      "date": "2026-12-13",
+      "topics": [
+        "history"
+      ],
+      "description_html": "<p>This is the kind of sentence that lets me know I can (and probably should) abandon an <a href=\"https://www.derekthompson.org/p/the-regret-economy\">article</a> without missing…</p>",
+      "_words": "and to 2026 in is that the a abandon activities ad an anything article as available bc can equally historiography i important kind know least lets listening living me mean missing music of person playing probably reading regretted sentence should sports such supposed this were what without",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

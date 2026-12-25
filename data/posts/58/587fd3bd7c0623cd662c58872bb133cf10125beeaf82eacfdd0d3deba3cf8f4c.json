@@ -1,0 +1,60 @@
+{
+  "url": "https://timg.ws/feed/",
+  "posts": [
+    {
+      "link": "https://timg.ws/2026/12/15/whats-drawing-that-identifying-hidden-windows-drawn-by-contexts-on-macos/",
+      "title": "What’s drawing that? Identifying hidden windows drawn by Contexts on macOS",
+      "description": "Some of the content inside this blog post was edited using AI. The experience is real, and the content was written by me! Both the SVG used in this post, and the…",
+      "date": "2026-12-15",
+      "topics": [
+        "mac"
+      ],
+      "description_html": " Some of the content inside this blog post was edited using AI. The experience is real, and the content was written by me! Both the SVG used in this post, and the post…",
+      "_words": "the a and is it of to was ai be by content on post there this visible window with 2 26 6 annoying any appears associated been blog both doesnt edited experience generated hand having in inside interact isnt issue ive macos me move my odd or particularly posts rather real right screen seem shadow side some svg t title used using very way what whats where written",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://timg.ws/2026/04/23/launching-laravel-expo-updates/",
+      "title": "Launching Laravel Expo Updates",
+      "description": "Laravel Expo Updates is a Laravel package that implements the Expo Updates protocol , so a React Native app using expo-updates can talk directly to your Laravel app…",
+      "date": "2026-04-23",
+      "topics": [
+        "react",
+        "laravel"
+      ],
+      "description_html": " <p><a href=\"https://github.com/timgws/laravel-expo-updates\">Laravel Expo Updates</a> is a Laravel package that implements the <a href=\"https://docs.expo.dev/technical-specs/expo-updates-1/\">Expo Updates protocol</a>, so a React Native app using <code>expo-updates</code> can talk directly to your Laravel app fo…</p>",
+      "_words": "updates expo a and laravel the to app can for is native react update with application apps assets available basically client code communicates configured deliver directly discover fixes framework immediately implements it manages manifests package protocol remote service side small so system talk that towa using while working written you your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://timg.ws/2026/04/22/upgrading-php-from-8-2-to-8-4-with-domain-manager/",
+      "title": "Upgrading PHP from 8.2 to 8.4 with domain-manager",
+      "description": "A PHP 8.2 to 8.4 upgrade in a domain-manager stack has a silly footgun! The fix is a simple container lifecycle problem. As mentioned before, domain-manager uses a…",
+      "date": "2026-04-22",
+      "topics": [
+        "php"
+      ],
+      "description_html": " <p>A PHP 8.2 to 8.4 upgrade in a <code>domain-manager</code> stack has a silly footgun! The fix is a simple container lifecycle problem.</p> <p>As mentioned before, <a href=\"https://timg.ws/2026/04/13/building-domain-manager/\"><code>domain-manager</code> uses a de…</a></p>",
+      "_words": "the a php container in 8 and domain host manager on runs simple that version 2 4 as be before boundary changing check configured deliberately docker each enough fix footgun fpm gets has image is its layout lifecycle mentioned mysql nginx or own podman problem rebuilding restarting services should silly sit site squarely stack theory through to upgrade upgrades uses",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

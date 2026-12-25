@@ -1,0 +1,62 @@
+{
+  "url": "https://uproxx.com/feed/",
+  "posts": [
+    {
+      "link": "https://uproxx.com/life/adventure-gift-guide/",
+      "title": "The Tractor Supply + UPROXX Gift Guide To Adventure",
+      "description": "Unsplash Give us a weekend with zero cell service, a self-made campfire, and a night under the stars, and you’ve described the perfect vacation. If we sound like one…",
+      "date": "2026-12-18",
+      "topics": [
+        "vehicles"
+      ],
+      "description_html": " Unsplash <p>Give us a weekend with zero cell service, a self-made campfire, and a night under the stars, and you’ve described the perfect vacation. If we sound like one…</p>",
+      "_words": "a the and at you is know to with 6 aimed all am arms bag campfire cant cell chill circle coffee described every french friends give guide if in keeps knows lake like m made maybe never night of on one perfect person press probably pronounce reach self service shopping sleeping sound squarely stars that them then this times trailhead type under unsplash up us vacation wake we weekend who within your youve zero",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://uproxx.com/music/oklou-converse-partnership/",
+      "title": "Oklou And Converse Are Opening Doors For The Next Generation Of Artists",
+      "description": "converse Converse has long been a part of the indie music scene. There’s a good chance one of your favorite bands has rocked Chuck Taylors at some point. So it’s a…",
+      "date": "2026-12-18",
+      "topics": [
+        "musicians",
+        "music"
+      ],
+      "description_html": " converse <p>Converse has long been a part of the indie music scene. There’s a good chance one of your favorite bands has rocked Chuck Taylors at some point. So it’s a na…</p>",
+      "_words": "of the a one converse for has music oklou album and artists at bands been captivating chance choke chuck chucks converses elements enough evolved exciting favorite fit french global good having indie indies into its join key live long most natural naturally now onstage over part point producer released rocked roster said scene singer so some taylors theres theyve to two visual who world worn years young your",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://uproxx.com/indie/clockenflap-festival-review-hong-kong/",
+      "title": "Hong Kong’s Clockenflap Festival Succeeds For Both Locals And Travelers",
+      "description": "Clockenflap I’ve long advocated that the best way to see the world is through a music festival. It doesn’t just give you a reason to visit a new place and cross it…",
+      "date": "2026-12-15",
+      "topics": [
+        "festivals",
+        "travel"
+      ],
+      "description_html": " Clockenflap <p>I’ve long advocated that the best way to see the world is through a music festival. It doesn’t just give you a reason to visit a new place and cross it of…</p>",
+      "_words": "a to the it you and festival how of place through world advocated also around art be best bit but clockenflap cross culture destinations different doesnt dream even explore food footprint get give holds hopefully in is ive just learn list long might music new off offers or outside people prism public reason respond see setting similar that them there value view visit way wh what which your",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

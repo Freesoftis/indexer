@@ -1,0 +1,59 @@
+{
+  "url": "https://acassis.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://acassis.wordpress.com/2026/12/17/using-the-siemens-logo-soft-comfort-on-linux/",
+      "title": "Using the Siemens LOGO! Soft Comfort on Linux",
+      "description": "I’m developing a project where I need to use a Siemens LOGO! PLC. Fortunately Siemens has support to Linux, but they don’t make your life easier anyway. First there…",
+      "date": "2026-12-17",
+      "topics": [
+        "logos",
+        "linux"
+      ],
+      "description_html": " <p>I’m developing a project where I need to use a Siemens LOGO! PLC. Fortunately Siemens has support to Linux, but they don’t make your life easier anyway. First there i…</p>",
+      "_words": "a google i it the drive first fortunately full installation is logo plc plctop siemens they to 4 although and anyway assume available but buying com comfort developing dont download easier easily everybody file for found from get has https im installed just life linux make need not on project soft support there use using v8 vignette when where will windows wine with your",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://acassis.wordpress.com/2026/11/15/my-computer-crashed-and-intel-gpu-was-the-guilt/",
+      "title": "My computer crashed and Intel GPU was the guilt",
+      "description": "After restart I asked Claude to analyze the root cause of the crash, here we go: Root cause: the Intel graphics chip froze, not gitk or the repository What the log…",
+      "date": "2026-11-15",
+      "topics": [
+        "gpu",
+        "hardware-troubleshooting"
+      ],
+      "description_html": " <p>After restart I asked Claude to analyze the root cause of the crash, here we go:</p> <pre><code>Root cause: the Intel graphics chip froze, not gitk or the repository  What the log sh…</code></pre>",
+      "_words": "09 the i915 54 53 58 out rcs0 19 cause chip for resetting root time xorg 1 10 12 1828 87d7fef6 after analyze asked at boot claude crash ecode ended error expiration fence froze gitk go gpu graphics gt0 hang heartbeat here i in intel log not of on or preemption repository request reset restart shows stopped that timed to today we what",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://acassis.wordpress.com/2026/11/04/entendendo-um-pouco-mais-sobre-solda-eletrodo/",
+      "title": "Entendendo um pouco mais sobre solda eletrodo",
+      "description": "Como o eletrodo funciona O eletrodo tem uma alma metálica (o arame que vira metal de adição) e um revestimento (fluxo). Ao queimar, o revestimento estabiliza o arco,…",
+      "date": "2026-11-04",
+      "topics": [],
+      "description_html": " <h3>Como o eletrodo funciona</h3> <p>O eletrodo tem uma <strong>alma metálica</strong> (o arame que vira metal de adição) e um <strong>revestimento</strong> (fluxo). Ao queimar, o revestimento estabiliza o arco,…</p>",
+      "_words": "o e que a de do eletrodo revestimento adicao adicionar alma ao ar arame arco aws classificacao cobre comercial como comportamento cordao define designacao e6013 ele elementos enquanto escoria esfria estabiliza ex fabricante ferro fluxo forma funciona gases gera importa lendo liga mais metal metalica nk68 ou po poca pode protege protegem queimar tecnica tem tipo um uma vira",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://www.maximepeabody.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.maximepeabody.com/blog/why-i-built-my-own-language-app",
+      "title": "Why I Built my own Language App",
+      "description": "Ok, so I recently got married to a Mexican-American, who speaks both English and Spanish.…",
+      "date": "2026-09-17",
+      "topics": [
+        "spanish",
+        "localization"
+      ],
+      "description_html": "Ok, so I recently got married to a Mexican-American, who speaks both English and Spanish. Na…",
+      "_words": "i and both ive spanish to trying wanting a am american because been busy dating days else english everybody got just learn like married mexican naturally ok over recently say since so speaks started the these we who years",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.maximepeabody.com/blog/anger-at-the-trillionaire-is-it-justified",
+      "title": "Anger at the Trillionaire - is it Justified?",
+      "description": "Private Property - No Trespassing On June 12, 2026, SpaceX went public on the Nasdaq. The…",
+      "date": "2026-06-16",
+      "topics": [
+        "financial-markets"
+      ],
+      "description_html": "Private Property - No Trespassing On June 12, 2026, SpaceX went public on the Nasdaq. The st…",
+      "_words": "the on 12 150 2 2026 75 above and at billion company double eleven history in ipo it its june largest made more nasdaq no offering opened past percent price private property public put raised spacex stock than trespassing trillion went which",
+      "_counts": {
+        "0": 6,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.maximepeabody.com/blog/the-three-types-of-software-engineers",
+      "title": "The Three Types of Software Engineers in the Face of AI Agents",
+      "description": "There’s a conversation happening right now, and depending on which room you’re in, it…",
+      "date": "2026-05-12",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "There’s a conversation happening right now, and depending on which room you’re in, it sound…",
+      "_words": "in and are engineers room running a about agents another complaining completely conversation depending different happening insisting it laptop memory now of on one out parallel right sounds that their theres twelve which youre",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "6": 1
+      }
+    }
+  ]
+}

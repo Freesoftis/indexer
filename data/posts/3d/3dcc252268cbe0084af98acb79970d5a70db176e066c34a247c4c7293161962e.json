@@ -1,0 +1,59 @@
+{
+  "url": "https://www.illugination.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.illugination.com/waiting-for-bookwyrm/",
+      "title": "Waiting for BookWyrm",
+      "description": "Since my Now page is becoming a bit too crowded, and while I explore Bookwyrm , I'd rather gather here a detailed list of the latest books I've read. It's both…",
+      "date": "2025-12-28",
+      "topics": [
+        "reading",
+        "books"
+      ],
+      "description_html": "<p>Since my <a href=\"https://www.illugination.com/now/\">Now</a> page is becoming a bit too crowded, and while I explore <a href=\"https://joinbookwyrm.com/fr/?ref=illugination.com\">Bookwyrm</a>, I'd rather gather here a detailed list of the latest books I've read. It's both helpful…</p>",
+      "_words": "and a can how latest of to aka aventures be becoming bit bitter books bookwyrm both by crowded cruel detailed devient dun explore fabuleuses gather have helpful here i id indien into is its ive keep les life list luck malchanceux milliardaire millionaire my next novel now page people perspective put qui rather read reads satisfying since slumdog societies swarup taste the them too track unfair up useful vikas wa while witness",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.illugination.com/the-funky-indie-web-is-beautiful/",
+      "title": "The Funky, Indie Web Is Beautiful!",
+      "description": "Despite the many awful things going on in the world, I feel a sense of urgency to discuss topics such as the publications I'm reading or the digital tools I've…",
+      "date": "2025-08-27",
+      "topics": [
+        "indieweb",
+        "the-web"
+      ],
+      "description_html": "<p>Despite the many awful things going on in the world, I feel a sense of urgency to discuss topics such as the publications I'm reading or the digital tools I've discov…</p>",
+      "_words": "the a of and i to beautiful is way web about above against agree aim all article as awful be become believe but by can despite digital discovered discuss dont eventually feel fight for form going how im in indie its ive lately made many me might my on or own p people place publications reading resistance sense share started still such things this tools topics urgency using what which with world writing",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.illugination.com/forever-calendar/",
+      "title": "Forever Calendar",
+      "description": "Line art is one of the most intuitive creative gestures I am into. Many themes intervene as inspiration and guide my pen, as elements unfold and worlds unveil. For…",
+      "date": "2025-04-26",
+      "topics": [
+        "calendars",
+        "inspiration"
+      ],
+      "description_html": "<p>Line art is one of the most intuitive creative gestures I am into. Many themes intervene as inspiration and guide my pen, as elements unfold and worlds unveil. For th…</p>",
+      "_words": "and of the as a admired am art balance beautiful birth calendar catchers condensed convey created creative diversity dream each element elements empathy energy eternity for forever friendship gestures guide i in inspiration intentionally intervene into intuitive is ive line linked many meaning most my nature one ours pen perhaps planet rebirth rich sense small thats themes this thoughtfully to traits unfold universe unveil was worlds",
+      "_counts": {
+        "0": 5,
+        "3": 2,
+        "4": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://www.simonswords.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.simonswords.com/when-everyone-zigs-you-neezag/",
+      "title": "Stop Using LinkedIn's \"Easy Apply\" for Job Hunting",
+      "description": "Everyone is doing the same thing to find a job or work placement. That's exactly why it isn't working. This is what I tell the students I mentor to do instead. A…",
+      "date": "2026-06-06",
+      "topics": [
+        "linkedin"
+      ],
+      "description_html": "<h3>Everyone is doing the same thing to find a job or work placement. That's exactly why it isn't working. </h3><h3>This is what I tell the students I mentor to do instead.</h3><p>A final…</p>",
+      "_words": "to a hes his this careers final i is job the work year 200 about advi advisor after also and applications artificial because called do doing everyone exactly experience find for generic get graduation him how in instead intelligence isnt it linkedin looking maths me mentor morning or out panicked placement same so spam starting student students summer tell thats thing think told university what why working",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.simonswords.com/stolen-advice/",
+      "title": "Stolen advice",
+      "description": "The best advice I ever took was never given to me; I stole it. I recommend you steal it, too. I was on a call this morning with an old friend who runs a fintech…",
+      "date": "2026-05-24",
+      "topics": [],
+      "description_html": "<p><strong>The best advice I ever took was never given to me; I stole it. I recommend you steal it, too.</strong></p><p>I was on a call this morning with an old friend who runs a fintech busine…</p>",
+      "_words": "i a hows it to was you day full he life now of advice an and any based because been best business call compared currently does ever fintech friend friends fundipedia given has have his is journey like look lost made me morning navigating nearly never new old on ones out own oz questions recommend runs scale since sold steal stole the this time too took up were what when who wife with working year your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.simonswords.com/a-short-guide-to-survival-after-a-big-exit-especially-for-those-with-anxiety/",
+      "title": "A short guide to survival after a big exit (especially for those with anxiety)",
+      "description": "Whilst running the software business that I founded in 2007 my entire life was ordered and executed through to-do lists. My to-do list was the first app I opened…",
+      "date": "2026-04-28",
+      "topics": [
+        "small-business"
+      ],
+      "description_html": "<p>Whilst running the software business that I founded in 2007 my entire life was ordered and executed through to-do lists. My to-do list was the first app I opened ever…</p>",
+      "_words": "i the to my do list was a and app business each every of through 2007 at because closed compounding consistent create discipline enforced entire executed first founded from horrible how in item kep last led life lists matter moment morning negotiable night no non opened ordered ploughed progress running sale software successful that they this top very were which whilst woke",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

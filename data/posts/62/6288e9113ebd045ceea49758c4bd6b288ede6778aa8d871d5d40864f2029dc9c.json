@@ -1,0 +1,53 @@
+{
+  "url": "https://revise.io/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://revise.io/blog/embed-docx-editor-in-web-application",
+      "title": "How to embed a Word (.docx) editor in your web app",
+      "description": "Compare four ways to embed a Word (.docx) editor in…",
+      "date": "2026-12-17",
+      "topics": [
+        "react"
+      ],
+      "description_html": "Compare four ways to embed a Word (.docx) editor in…",
+      "_words": "a and docx step app by compare editor edits embed exports files four in opens pdf react revise sdk that to walkthrough ways with word",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://revise.io/blog/best-docx-editor-sdks",
+      "title": "The best DOCX editor SDKs for web apps",
+      "description": "The best DOCX editor SDK depends on your stack and your documents. We compare…",
+      "date": "2026-12-15",
+      "topics": [
+        "content-tools"
+      ],
+      "description_html": "The best DOCX editor SDK depends on your stack and your documents. We compare Aprys…",
+      "_words": "and on your ai apryse authoring best collaboration compare control depends document documents docx editor licensing nutrient onlyoffice price requirements revise sdk server stack superdoc syncfusion text the tiptap tx we",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://revise.io/blog/how-to-use-chatgpt-in-google-docs",
+      "title": "How to use ChatGPT in Google Docs",
+      "description": "Ways to use ChatGPT with Google Docs: ChatGPT's Google Drive app,…",
+      "date": "2026-12-13",
+      "topics": [
+        "chatgpt"
+      ],
+      "description_html": "Ways to use ChatGPT with Google Docs: ChatGPT's Google Drive app, wh…",
+      "_words": "docs a google add and app can chatgpt chatgpts drive editor free gpt in on ons or pasting plan run separate sidebar supported that the to update uploading use ways where which with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

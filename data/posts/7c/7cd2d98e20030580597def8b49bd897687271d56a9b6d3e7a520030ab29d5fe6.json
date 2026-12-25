@@ -1,0 +1,55 @@
+{
+  "url": "https://mrdee.in/index.xml",
+  "posts": [
+    {
+      "link": "https://mrdee.in/vibecoding/vibecoding-038-social-post/",
+      "title": "Vibecoding 038 — One image, three posts",
+      "description": "I can’t draw, but my imagination makes up for it (kinda). So each day there’s a picture to share, and sharing it by hand on three sites was…",
+      "date": "2026-12-17",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<p>I can’t draw, but my imagination makes up for it (kinda). So each day there’s a picture to share, and sharing it by hand on three sites was ge…</p>",
+      "_words": "and a i the it on picture type was analogous are bluesky bodhi built but by calvin cant caption captioned day door draw duplicator each enter first for getting hand have hit imagination in kal kinda lands line log makes mastodon music my now one religion repeat script share sharing silly sites so theres three through to tumblr up upload would wrote",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://mrdee.in/vibecoding/vibecoding-037-sudoku-coach/",
+      "title": "Vibecoding 037 — Naked singles, hidden doubts",
+      "description": "Most Sudoku apps have a hint button. You press it, a number appears, and you are none the wiser. I wanted one that behaves like a patient uncle at the…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>Most Sudoku apps have a hint button. You press it, a number appears, and you are none the wiser. I wanted one that behaves like a patient uncle at the d…</p>",
+      "_words": "a the it and hint press you at for i in look that why 7 again ai answer anywhere appears apps are ask asked behaves box button cant dining doesnt else fills first go hand have like more most move none number once one over patient plain shows so square steps sudoku table tells this three to uncle wanted where wiser words works",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://mrdee.in/notes/fake-key-real-alarm/",
+      "title": "A Fake Key That Texts Me When Someone Steals It",
+      "description": "Most break-ins are not noticed for weeks. The thief does not knock, and nothing on your screen changes. You find out later, if at all. There is a cheap way to find…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>Most break-ins are not noticed for weeks. The thief does not knock, and nothing on your screen changes. You find out later, if at all.</p> <p>There is a cheap way to find ou…</p>",
+      "_words": "a it the you and fake find for is look not out real they thief to alarm all amazon an are asked at break but by called canarytokens changes cheap cloud company decoys does free have i idea if ins key keys knock later leave makes most never no nothing noticed of on org people power rings run screen set site so something sooner there these thinkst touch way weeks when where wire would wrong your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

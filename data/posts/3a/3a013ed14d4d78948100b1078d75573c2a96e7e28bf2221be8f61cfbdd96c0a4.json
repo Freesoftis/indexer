@@ -1,0 +1,49 @@
+{
+  "url": "https://staatsinstitut.pubpub.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://staatsinstitut.pubpub.org/pub/the-singularity-sucks",
+      "title": "The Singularity Sucks: Why Cognitive Abundance Still Collides with Human Labor, Conflict, and Legal Standing",
+      "description": "Why an explosion of machine-generated plans, code, and synthetic intelligence will not…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-risks"
+      ],
+      "description_html": "Why an explosion of machine-generated plans, code, and synthetic intelligence will not d…",
+      "_words": "and of the why ai an automated bargaining bearing boundary code constitutional create dissolve explosion form generated history intelligence labor machine machines non not or pacify personhood physical plans rights state synthetic toil will",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://staatsinstitut.pubpub.org/pub/global-habitation-architectural-constraint",
+      "title": "Global Habitation as an Architectural Constraint: AI, Ecological Carrying Capacity, and Co-Habitation Governance",
+      "description": "Why collapsing AI governance, climate accounting, and geopolitical…",
+      "date": "2026-12-15",
+      "topics": [
+        "governance"
+      ],
+      "description_html": "Why collapsing AI governance, climate accounting, and geopolitical ri…",
+      "_words": "into a abstract accounting ai an and climate collapsing design dwelling enforceable engineering generational geopolitical governance institutional multi of physical risk single standard test turns why",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://staatsinstitut.pubpub.org/pub/digitalno-upravljanje-odozdo",
+      "title": "Digitalno upravljanje odozdo: Povrat suverene javne infrastrukture iz vlasničkih sustava",
+      "description": "Osvrt na publikaciju UNDP-a o lokalnom upravljanju digitalnim…",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": "Osvrt na publikaciju UNDP-a o lokalnom upravljanju digitalnim…",
+      "_words": "i a birokracije boravisnog cenzusa digitalnim iz komputacijske kritika lokalnom model na o opcinskog osvrt perspektive prihodovnog publikaciju referentni tehnologijama undp upravljanju",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://violetpixel.com/feed/",
+  "posts": [
+    {
+      "link": "https://violetpixel.com/blog/2026-12-17-december-2026-redesign/",
+      "title": "🎨 December 2026 Redesign",
+      "description": "This site has a brand new design! (If you're reading this in a feed reader or elsewhere, come on over and take a look! ) It all started because I couldn't figure out…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>This site has a brand new design!</p> <p>(If you're reading this in a feed reader or elsewhere, <a href=\"https://violetpixel.com/\">come on over and take a look!</a>)</p> <p>It all started because I couldn't figure out t…</p>",
+      "_words": "i and a go let aspects design footer header on or that the then things this to against all because brand certain come couldnt elsewhere eventually feed felt figure good hanging has if implementations in it look looked matter more needed new no nothing of old other out over reader reading realized right site so some started suddenl take those tried was were what working youre",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://violetpixel.com/blog/2026-12-08-nancy-grace-roman-space-telescopes-first-images/",
+      "title": "🌌 Nancy Grace Roman Space Telescope's First Images",
+      "description": "That's a cropped and downsampled section of a much larger image the Nancy Grace Roman Space Telescope took of the Orion Nebula. NASA provides this description: This…",
+      "date": "2026-12-08",
+      "topics": [
+        "astronomy"
+      ],
+      "description_html": " <p>That's a cropped and downsampled section of a much larger image the Nancy Grace Roman Space Telescope took of the Orion Nebula. NASA provides this description:</p> <blockquote> <p>This i…</p></blockquote>",
+      "_words": "of a and image it roman the this grace in nancy nebula orion space telescope to up area busy cropped depth description did downsampled eight few fields formation from have hub infrared is ju larger made much nasa nasas optical planet previous provides resolution section showcases similar star stitched taken telescopes thats together took view weeks while would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://violetpixel.com/blog/2026-12-06-why-data-centers-in-space-wont-work/",
+      "title": "🛰️ Why Data Centers in Space Won't Work",
+      "description": "Marin Ivezic goes into incredible detail to explain why data centers in space are a foolhardy undertaking : Classical orbital data centers, using the most generous…",
+      "date": "2026-12-07",
+      "topics": [
+        "space-data-centers"
+      ],
+      "description_html": "<p><a href=\"https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/\">Marin Ivezic goes into incredible detail to explain why data centers in space are a foolhardy undertaking</a>:</p> <blockquote> <p>Classical orbital data centers, using the most generous pub…</p></blockquote>",
+      "_words": "the to are centers data magnitude models of order 10x 3x 47x a above an and as attitude avoidance before c classical control coolant cost costs debris deorbiting detail equivalents explain foolhardy generous gives goes hardware have i in incredible into inventory ivezic marin model more most my omit orbital placeholders plumbing published refresh rough shown space terrestrial than thermal these those two undertaking using why",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

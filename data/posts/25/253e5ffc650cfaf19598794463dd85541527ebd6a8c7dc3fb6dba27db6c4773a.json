@@ -1,0 +1,60 @@
+{
+  "url": "https://techinsights.manisuec.com/index.xml",
+  "posts": [
+    {
+      "link": "https://techinsights.manisuec.com/general/indirect-prompt-injection/",
+      "title": "Indirect Prompt Injection: A Backend Defense Guide",
+      "description": "Ask most security teams about prompt injection and you get a version of the same answer: they have a guardrail, they red-team the model, they trained it to refuse.…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-security",
+        "security"
+      ],
+      "description_html": "<p>Ask most security teams about prompt injection and you get a version of the same answer: they have a guardrail, they red-team the model, they trained it to refuse. Ev…</p>",
+      "_words": "the prompt they to a have model of where 2024 about and answer ask at attackers attacks backend be behind browses calls changed code could data defenses documents every executes get guardrail happens has in ingests injection is it language layer models most moved one plane points red refuse relocated same security since team teams those too tools trained tricked tricking version web what you",
+      "_counts": {
+        "0": 11,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://techinsights.manisuec.com/mongodb/mongoose-cursor-lean-streaming/",
+      "title": "Mongoose cursor() with lean(): Stream Large Collections",
+      "description": "The classic way this goes wrong is a nightly export or backfill. It runs fine for months, then one night it dies with JavaScript heap out of memory . Nobody changed…",
+      "date": "2026-12-14",
+      "topics": [
+        "mongodb"
+      ],
+      "description_html": "<p>The classic way this goes wrong is a nightly export or backfill. It runs fine for months, then one night it dies with <code>JavaScript heap out of memory</code>. Nobody changed th…</p>",
+      "_words": "the a and it of await collection for in is on one with 13 4 9 array backfill below calls can chain changed classic code cursor dies everything export few find fine fix gigabyte goes grew heap hold hundred instead iterate javascript job just lean loop megabytes memory method mongoose months night nightly nobody or order out past query reads run runs same then this two was way what wrong",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://techinsights.manisuec.com/mongodb/mongoose-subdocument-id-false/",
+      "title": "Mongoose Subdocument _id: false: Defaults and Gotchas",
+      "description": "Save a Place with a geo: { lat, lng } field and a list of tags, then look at the stored document. The coordinates have their own _id . So does every tag. Nobody…",
+      "date": "2026-12-09",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>Save a <code>Place</code> with a <code>geo: { lat, lng }</code> field and a list of tags, then look at the stored document. The coordinates have their own <code>_id</code>. So does every tag. Nobody asked…</p>",
+      "_words": "the a and id is document false lat lng number of place schema argument as asked at can child const coordinates copy data does easy every few field fix for geo geoschema have in it javascript just line list look name new nobody objectids on one options outweigh own pass points put really save so stored tag tags that their then they those to with wrong",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

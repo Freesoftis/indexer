@@ -1,0 +1,55 @@
+{
+  "url": "https://sbranigan.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://sbranigan.wordpress.com/2026/11/16/ai-hallucinations-why-you-should-verify-ai-generated-answers/",
+      "title": "AI Hallucinations: Why You Should Verify AI-Generated Answers",
+      "description": "Don’t get me wrong, I am a big fan of generative Artificial Intelligence, aka AI. I recall first learning about neural networks, a foundational component of AI, back…",
+      "date": "2026-11-17",
+      "topics": [
+        "ai"
+      ],
+      "_words": "of i ai the to a it 1900s about advancement aka allows am artificial as ask back big component data dont example fan first for foundational general generative get had having how in incredible intelligence is language late learn learning listed love me natural networks neural old overall pitfalls potential power previously processing queries questions really recall sounds sql technological that this thus users while without wow write wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://sbranigan.wordpress.com/2025/06/04/ai-the-risks-and-opportunities/",
+      "title": "AI, the risks and opportunities",
+      "description": "Artifical Intelligence (AI), especially with the onset of Large Language Models (LLM)s, offers great potential. It can: read and summarize a document. It can write a…",
+      "date": "2025-06-04",
+      "topics": [],
+      "_words": "the a answer can circumference it 24 40 for is km of pole 007 075 8 901 ai and approximate are artifical as biography check circumferences complicated different document earth equatorial especially from great here intelligence language large latitudes llm meridional miles models offers onset out person potential questions read s some spoiler such summarize to what with write",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://sbranigan.wordpress.com/2024/05/29/rising-threat-understanding-the-advanced-office-365-email-attack/",
+      "title": "Rising Threat: Understanding the Advanced Office 365 Email Attack",
+      "description": "Oh, the attackers are getting better! The attack Recently, I have seen an increase in phishing emails coming from legitimate email accounts. For example, a recent…",
+      "date": "2024-05-29",
+      "topics": [
+        "email",
+        "phishing"
+      ],
+      "_words": "email the a from that came this to an for i is legitimate me account accounts and are attack attackers banner better click colleague coming compromised emails encouraged example getting have here in increase internally like link listen looked meant message no note of oh on outside phishing recent recently saw seen showing there voicemail warning was what",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

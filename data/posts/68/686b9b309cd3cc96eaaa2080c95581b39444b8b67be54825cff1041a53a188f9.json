@@ -1,0 +1,62 @@
+{
+  "url": "https://sublimecoding.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://sublimecoding.com/blog/anthropic-rattle-who-proves-the-spec",
+      "title": "Anthropic's Rattle Proves the Code. Who Proves the Spec?",
+      "description": "Anthropic put Rattle on GitHub this week. The initial commit is dated December 17. It is a Rust-like language where functions carry requires and ensures contracts,…",
+      "date": "2026-12-19",
+      "topics": [
+        "spec-driven-development",
+        "formal-verification"
+      ],
+      "description_html": "<p>Anthropic put <a href=\"https://github.com/anthropics/rattle\">Rattle</a> on GitHub this week. The initial commit is dated December 17. It is a Rust-like language where functions carry <code>requires</code> and <code>ensures</code> contracts, an…</p>",
+      "_words": "the and is a i build contracts rattle 17 anthropic carry code commit correct critical dated december development did docs e enabling ensures executable for formal functions generated github in initial it its language like llms meets most no not of on or pitch proves put read readmes repo requires run rust secure so software technology that them this verification verified week when where words write wrote x86",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://sublimecoding.com/blog/selling-websites-with-claude-math",
+      "title": "Does Selling Websites With Claude Actually Pay?",
+      "description": "One pitch keeps showing up on X: find businesses on Google Maps with no website, have Claude build each one a site, contact the owners, and collect retainers. One…",
+      "date": "2026-12-18",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "<p>One pitch keeps showing up on X: find businesses on Google Maps with no website, have Claude build each one a site, contact the owners, and collect retainers. One cop…</p>",
+      "_words": "to it and i on one a businesses claude copy email google is maps owners selling that the 000 12 anyway because build can channel code collect contact dm each facebook federal find first free has have hit instagram keeps know modeled month no not number of or pitch price retainers rule says showing site takes titled up wanted website websites what with written x",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://sublimecoding.com/blog/run-claude-code-overnight",
+      "title": "How We Run Claude Code Overnight",
+      "description": "On November 21 I left a Claude Code session running overnight on the EnergyConnect repo. It worked for 3 hours 39 minutes. Then it stopped on a design question and…",
+      "date": "2026-12-17",
+      "topics": [
+        "claude-code",
+        "outages"
+      ],
+      "description_html": "<p>On November 21 I left a Claude Code session running overnight on the EnergyConnect repo. It worked for 3 hours 39 minutes. Then it stopped on a design question and sa…</p>",
+      "_words": "hours the and it on a for 2 8 about have i left minutes question sat session then worked 21 3 39 5 again agent asked before claude code could december design differently earlier ended energyconnect going idle kept more morning november one overnight reasonable repo run running same stopped than that there this three ti until was way went would",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "19": 1
+      }
+    }
+  ]
+}

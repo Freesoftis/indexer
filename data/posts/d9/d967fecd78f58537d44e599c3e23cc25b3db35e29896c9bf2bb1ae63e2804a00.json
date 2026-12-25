@@ -1,0 +1,60 @@
+{
+  "url": "https://www.uptheclarets.com/feed",
+  "posts": [
+    {
+      "link": "https://www.uptheclarets.com/vote-for-your-man-of-the-match-against-stoke-9",
+      "title": "Vote for your man of the match against Stoke",
+      "description": "Burnley have drawn 3-3 at home against Stoke and now you can choose your man of the match. The winner in the last game, the 3-0 defeat against Sheffield United at…",
+      "date": "2026-12-19",
+      "topics": [
+        "football"
+      ],
+      "description_html": "<p></p> <p>Burnley have drawn 3-3 at home against Stoke and now you can choose your man of the match.</p> <p>The winner in the last game, the 3-0 defeat against Sheffield United at Bra…</p>",
+      "_words": "the in 3 at will against and as four game is now of player this top vote who your 0 board bramall burnley but can captain choice choose clarets close cullen defeat drawn en finish from have home josh lane last man match message on places players points previous ratings seasons sheffield stoke towards underway united up was win winner year you",
+      "_counts": {
+        "0": 14,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://www.uptheclarets.com/a-draw-against-stoke",
+      "title": "A draw against Stoke",
+      "description": "Burnley came from 2-0 and 3-2 behind to draw 3-3 against Stoke at home…",
+      "date": "2026-12-19",
+      "topics": [
+        "football",
+        "sports"
+      ],
+      "description_html": "<p>Burnley came from 2-0 and 3-2 behind to draw 3-3 against Stoke at home…</p>",
+      "_words": "3 and 2 a follow from 0 afternoon against at behind burnley came draw full goal goals home johansson largie lucas own pires ramazani report stoke this to uptheclarets viktor will with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.uptheclarets.com/back-home-but-will-it-bring-a-win",
+      "title": "Back home but will it bring a win?",
+      "description": "After a week on the road at Southampton and Sheffield United, the Clarets return home to Turf Moor tomorrow looking for points from our game against Stoke to move us…",
+      "date": "2026-12-18",
+      "topics": [
+        "football",
+        "sports"
+      ],
+      "description_html": "<p>After a week on the road at Southampton and Sheffield United, the Clarets return home to Turf Moor tomorrow looking for points from our game against Stoke to move us…</p>",
+      "_words": "a the to from 1 and for in it of our time us we with after against ago an armando at away back bottom bournemouth brighter broja brought by came championship clarets coming defeats draw end final game goal home hoped looking minute moor move normal on point points return road run scored seven sheffield signal southampton stoke successive that this three tomorrow travelled turf united week weekend would year",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://www.euroweeklynews.com/feed/",
+  "posts": [
+    {
+      "link": "https://euroweeklynews.com/regional-news/axarquia-costa-tropical/axarquia-village-raises-7-425-for-thiago.html",
+      "title": "Axarquia Village Raises €7,425 for Thiago",
+      "description": "A small Axarquia village has raised €7,425 to support a seven-year-old boy living with an exceptionally rare genetic condition, thanks to a charity mountain-running…",
+      "date": "2026-12-19",
+      "topics": [
+        "fundraising"
+      ],
+      "description_html": "<p><b>A small Axarquia village has raised €7,425 to support a seven-year-old boy living with an exceptionally rare genetic condition, thanks to a charity mountain-running e…</b></p>",
+      "_words": "a the to condition genetic is rare with 425 500 7 98 albaida an around as attracted axarquia boy canillas cases charity de effort event exceptionally extremely f for from fundraising gene has his identified in including linked living malaga mountain nalcn nearby old only organised participants particular raised recorded reportedly running seven small spain support thanks that thiago two variant velez village whose worldwide year yhrpf1",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://euroweeklynews.com/spain-news/spain-s-incoming-pm-explains-remigration.html",
+      "title": "Spain's incoming PM explains remigration",
+      "description": "“Facilitate the return of Spaniards who have emigrated, expel immigrants who commit crimes and ensure irregular immigration does not generate rights to financial…",
+      "date": "2026-12-19",
+      "topics": [
+        "spain",
+        "immigration"
+      ],
+      "description_html": "<p><b>“Facilitate the return of Spaniards who have emigrated, expel immigrants who commit crimes and ensure irregular immigration does not generate rights to financial bene…</b></p>",
+      "_words": "the to in remigration spains three who 14 29 alberto and are attached become benefits commit controversial crimes december does election emigrated ensure expected expel facilitate feijoo financial following generate h has have his if immigrants immigration irregular man meant minister next not november nunez objectives of on partido populars pp prime return rights said spain spaniards speaking term that these things those victory",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://euroweeklynews.com/spain-news/spain-s-drug-money-launderettes.html",
+      "title": "Spain's drug money launderettes",
+      "description": "Spain is becoming a key base for criminal networks offering to clean drug-trafficking profits for international gangs, according to a new Europol report on Europe's…",
+      "date": "2026-12-19",
+      "topics": [
+        "crime",
+        "fraud"
+      ],
+      "description_html": "<h2>Spain is becoming a key base for criminal networks offering to clean drug-trafficking profits for international gangs, according to a new <a href=\"https://www.europol.europa.eu/publications-events/publications/beyond-money-laundering-evolving-architecture-of-criminal-finances\">Europol report on Europe's c…</a></h2>",
+      "_words": "criminal of to a financial for money networks on the 16 according almost and appear architecture are base becoming beyond business businesses clean commissions december describes disguise drug europes europol euros evolving finances gangs growing international is key launderers laundering legitimate like m make millions new now offering operating profits published report spain specialist taking trafficking wealth",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

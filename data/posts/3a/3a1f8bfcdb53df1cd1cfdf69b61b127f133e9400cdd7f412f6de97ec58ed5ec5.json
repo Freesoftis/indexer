@@ -1,0 +1,56 @@
+{
+  "url": "https://grahamcluley.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
+      "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
+      "description": "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking…",
+      "date": "2026-12-18",
+      "topics": [
+        "data-breaches",
+        "whatsapp"
+      ],
+      "description_html": "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking de…",
+      "_words": "that for to accessed again and are article ask blog booking bookings confirmed convincing data details guests hackers has hostelworld hot in messages more my names now numbers on pay phone read scammers security send the their travellers using whatsapp",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://grahamcluley.com/smashing-security-podcast-497/",
+      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+      "description": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it w…",
+      "_words": "and in the ai to 497 a account agents all answered any are cloud could cybersec danny data dms entirely episode explains frogger gaming generated girls got goth hacked hacker hid his hours how ignored inside instead into it meanwhile more nethack of palmer password podcast promised quotes recounts researchers scammers security sent simpsons slid smashing some someone spent steal stealing swapping tetris this videos was who win with womens",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
+      "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
+      "description": "If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be…",
+      "_words": "of a ai be might the about agent an anxious around article attacks because been blog company cyber derail enough feeling for from game good hacking hot if in lately leaving lying more my news on powered read rise security sliver tetris thats there to your youve",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    }
+  ]
+}

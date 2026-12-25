@@ -1,0 +1,58 @@
+{
+  "url": "https://www.dpanphoto.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.dpanphoto.com/day-308-field-of-flowers/",
+      "title": "Day 308: Field of Flowers",
+      "description": "2026-12-11 Hello! I saw a blog article on common default softwares or internet things, and I wanted to pitch in my default choices online. I've held off on talking…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": " <h3>2026-12-11</h3><p>Hello!</p><p>I saw <a href=\"https://www.wmprkr.xyz/defaults-2026/\">a blog article</a> on common default softwares or internet things, and I wanted to pitch in my default choices online.</p><p>I've held off on talking tech…</p>",
+      "_words": "a i my article because choices default for in like on or since then to 11 12 2026 all and at blog but changed common done dont exciting explain filled good has havent held hello internet it ive lazy lot make mostly not now off online pitch questionnaire realized sandwich saw seemed silly softwares star statement talking tech that themed theyre things this topic want wanted while writing",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.dpanphoto.com/day-307-pax-expo-hall/",
+      "title": "Day 307: PAX Expo Hall",
+      "description": "2026-12-10 Hello! I held ten interviews with attendees, booth showrunners, and staff at PAX Unplugged. Some of that was recorded, and I'm keeping that as stories for…",
+      "date": "2026-12-10",
+      "topics": [
+        "exhibitions",
+        "events"
+      ],
+      "description_html": " <h3>2026-12-10</h3><p>Hello!</p><p>I held ten interviews with attendees, booth showrunners, and staff at PAX Unplugged. Some of that was recorded, and I'm keeping that as stories for an…</p>",
+      "_words": "i and that was for in interviews one point the to with 10 12 2026 an anybody around as at attendees be before between booking booth circles considered conventions could cover double expos finish going held hello hoping im keeping late like looking media my next of offline often or panels pax project recorded respect running session showrunners some staff stories ten this time too unplugged unrelated world would",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.dpanphoto.com/day-306-jason-shanley-and-joinery/",
+      "title": "Day 306: Jason Shanley and Joinery",
+      "description": "2026-12-09 Hello! I talked with Jason Shanley, designer for the board game Joinery. I didn't record the short interview I held with him, but if my recollection…",
+      "date": "2026-12-09",
+      "topics": [
+        "gaming",
+        "indie-games"
+      ],
+      "description_html": " <h3>2026-12-09</h3><p>Hello!</p><p>I talked with Jason Shanley, designer for the board game Joinery. I didn't record the short interview I held with him, but if my recollection serves m…</p>",
+      "_words": "the game i a board for didnt money premiering spend to was with 09 12 1800s 2026 and any at be besides booths but designer enthusiast exciting exclusive expo games giving held hello him if in interview is it jason joinery many me must my or other passion previews project recollection record see serves set shanley short supporter talked that titles tra upcoming well were who willing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://h2use.com/feed/",
+  "posts": [
+    {
+      "link": "https://h2use.com/2026/11/19/getting-things-ready-for-carbon-fibre-cladding/",
+      "title": "Getting things ready for carbon-fibre cladding",
+      "description": "Following our last Grond update , the mould now spins. The next job is to give it something useful to spin: our first carbon-fibre tube. Before getting covered in…",
+      "date": "2026-11-19",
+      "topics": [
+        "crafts",
+        "textiles"
+      ],
+      "_words": "the to and carbon of epoxy first grond in is our we 500 actually around before can check cloth covered cure each enough experiment fairly fibre following get getting give groups hardener have hopefully i idea it job last layers mm mould next now plan prepare resin review section see simple six something spin spins them then three through tube two update useful wanted wet what whether with wrap",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://h2use.com/2026/11/17/grond-spins-development-update-15-november-2026/",
+      "title": "Grond spins – development update, 15 November 2026",
+      "description": "This article is continuation of another previous article on Grond. The idea here was to implement its traction – make it spin. I prepared drawing which looks pretty…",
+      "date": "2026-11-17",
+      "topics": [],
+      "_words": "it i and how on to article had idea is started the was which after agreed also amazingly another chatgpt codex continuation cool depict develop drawing few fit following grond here imagine implement in iterations its looks main make of openscad out p prepared pretty previous redraw seeing shopping so spin super then things this together too traction trying we well while wild worked working",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://h2use.com/2026/10/07/fun-with-skyciv/",
+      "title": "Fun with SkyCiv",
+      "description": "This was supposed to be a few quick checks of our blimp frame. We are now at V135. So yes, the “quick” part went very well. I have been having a lot of fun with…",
+      "date": "2026-10-07",
+      "topics": [],
+      "_words": "a of the and i frame it on our quick with after ambitious are at bad batteries be been bits blimp build carbon checks collection enormously fairly few find for fun have having hobby how idea is lessons lets loads lot making model much now one part parts phase project put rather respond screen see skyciv so string structural supposed tethers than that this to tubes us useful v135 very was we well went would yes",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

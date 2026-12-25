@@ -1,0 +1,63 @@
+{
+  "url": "https://briankeating.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://briankeating.com/what-if-nobody-understands-the-proof/",
+      "title": "What if nobody understands the proof?",
+      "description": "What if nobody understands the proof? In 2000, my friend Stephen Wolfram, the creator of Mathematica, used a computer to find the simplest axiom for logic.…",
+      "date": "2026-12-08",
+      "topics": [
+        "math",
+        "ai-and-math"
+      ],
+      "description_html": " <h2>What if nobody understands the proof?</h2> <p>In 2000, my friend Stephen Wolfram, the creator of Mathematica, used a computer to find the simplest axiom for logic. Twenty-six…</p>",
+      "_words": "the not of a nobody proof stephen to understands what 2000 and announced are arent asked at axiom book component computer creator directly discovering enough find for friend have him his humans i if in it later llms logic machines mathematica mathematicians mathematics mills my navier new openai other people proofs simplest six smart so stokes that theory thrown twenty understand used when wolfram yang years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://briankeating.com/losing-the-millennium-prize/",
+      "title": "Losing the Millennium Prize",
+      "description": "Losing the Millennium Prize The most important mathematical problem of this millennium may be one that no mathematician in the previous millennium thought of. And…",
+      "date": "2026-12-08",
+      "topics": [
+        "nobel-prize",
+        "math",
+        "contests"
+      ],
+      "description_html": " <h2>Losing the Millennium Prize</h2> <p>The most important mathematical problem of this millennium may be one that no mathematician in the previous millennium thought of. And the…</p>",
+      "_words": "the millennium in prize and for i losing mathematical no of prizes problems that to 1 2000 a abolish argued be century clay discovering each important institute is it its later lose mathematician mathematics may million mo most nobel not offered one or previous problem quarter sciences selected seven solution there think this thought time",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://briankeating.com/stockholm-keeps-sending-me-homework/",
+      "title": "Stockholm keeps sending me homework",
+      "description": "Stockholm keeps sending me homework Stockholm Keeps Sending Me Homework Dear Magicians, I wrote a whole book about why the Nobel Prize can be bad for science.…",
+      "date": "2026-12-08",
+      "topics": [
+        "sweden",
+        "nobel-prize",
+        "contests"
+      ],
+      "description_html": " <h2>Stockholm keeps sending me homework</h2> <p><strong>Stockholm Keeps Sending Me Homework</strong></p><p>Dear Magicians,</p><p>I wrote a whole book about why the Nobel Prize can be bad for science. Stockholm…</p>",
+      "_words": "the me homework keeps sending stockholm year a about can prize again ago alfred asked asks bad be benefited book changed committee dear decades discoveries done every for have havent humanity i in instructions little magicians my nobel nobels nominate objections or physics preceding recognize science so someone talks that they this to today whole why will work wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "11": 1
+      }
+    }
+  ]
+}

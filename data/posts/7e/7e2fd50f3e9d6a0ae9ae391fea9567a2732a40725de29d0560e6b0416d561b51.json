@@ -1,0 +1,61 @@
+{
+  "url": "https://zhenyi.gibber.blog/feed",
+  "posts": [
+    {
+      "link": "https://zhenyi.gibber.blog/the-story-of-fermats-last-theorem-part-15",
+      "title": "The Story of Fermat’s Last Theorem, Part 15",
+      "description": "In 1963, 10-year-old Andrew Wiles went to the library and found a book about a 300-year-old problem. He read a few pages, then flipped to the last chapter to find…",
+      "date": "2026-12-19",
+      "topics": [
+        "math-proofs",
+        "math"
+      ],
+      "description_html": "<p>In 1963, 10-year-old <a href=\"https://en.wikipedia.org/wiki/Andrew_Wiles\">Andrew Wiles</a> went to the library and found a book about a 300-year-old problem. He read a few pages, then flipped to the last chapter to find the…</p>",
+      "_words": "to the a be he answer coates flt him last old told wants wiles year 10 1963 300 about and andrew book but chapter fermats few find flipped found grew himself his hokage how ill in is john king library like luffy mathematician naruto no of on one or pages pirates problem proves read should stopped study supervisor then theorem there up useless wanted was went who work you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://zhenyi.gibber.blog/the-story-of-fermats-last-theorem-part-14",
+      "title": "The Story of Fermat’s Last Theorem, Part 14",
+      "description": "Just a small-town 1, living in a mod-3 ring. She took the midnight train going anywhere… Dear Miss Modulo, There are 3 numbers in my life. 0 is the boy next door. 2…",
+      "date": "2026-12-18",
+      "topics": [
+        "prime-numbers"
+      ],
+      "description_html": "<blockquote> <p>Just a small-town 1, living in a mod-3 ring. She took the midnight train going anywhere…</p> </blockquote> <p><em>Dear Miss Modulo,</em></p> <p><em>There are 3 numbers in my life. 0 is the boy next door. 2 i…</em></p>",
+      "_words": "0 a the you is one 3 and away but dear have in mod my numbers prime 1 2 3486784402 all anywhere are be boy close differences do door far for going hes i just left life living match may maybe mean midnight miss modulo next nice number oh perfect remainder ring she sincerely small so strip superficial sure sweetie then there theres thing to took town train what when which yours",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://zhenyi.gibber.blog/the-story-of-fermats-last-theorem-part-13",
+      "title": "The Story of Fermat’s Last Theorem, Part 13",
+      "description": "Today we want to talk about quantum math 1 . Specifically, we want to look at what happens when the numbers you work with are small. Like very very small. In 1900,…",
+      "date": "2026-12-16",
+      "topics": [
+        "math"
+      ],
+      "description_html": "<p>Today we want to talk about quantum math<a href=\"https://zhenyi.gibber.blog/the-story-of-fermats-last-theorem-part-13#fn1\">1</a>. Specifically, we want to look at what happens when the numbers you work with are small. Like very very small.</p> <p>In 1900, the…</p>",
+      "_words": "the and again number cut he in it small half happens planck to very want we what you 1 1900 a about anymore are at became by called constant couldnt eventually idea if itself later like look math mathematicians max multiply numbers physicist quantum so specifically stole talk that then this thought today took w when with work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "18": 1
+      }
+    }
+  ]
+}

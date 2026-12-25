@@ -1,0 +1,55 @@
+{
+  "url": "https://www.barbouri.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.barbouri.com/2026/06/11/hewlett-packard-3457a-multimeter/",
+      "title": "Hewlett Packard 3457A Multimeter",
+      "description": "Minor upgrades, maintenance, and cleanup of a Hewlett Packard HP 3457A digital multimeter. I purchased this HP 3457A multimeter…",
+      "date": "2026-06-12",
+      "topics": [],
+      "description_html": "Minor upgrades, maintenance, and cleanup of a Hewlett Packard HP 3457A digital multimeter. I purchased this HP 3457A multimeter a…",
+      "_words": "3457a and it multimeter hewlett hp of packard the a adhesive after all an arrived as best cleanup condition continue digital dirty errors had i in lots luckily maintenance minor no not on performing powers purchased reading residue self tests that this turned unit untested up upgrades very was when with",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.barbouri.com/2026/05/31/power-designs-inc-model-605-restoration/",
+      "title": "Power Designs Inc. Model 605 restoration",
+      "description": "With eleven power supplies already, I really didn’t need another one for the bench. Especially one from the early…",
+      "date": "2026-05-31",
+      "topics": [
+        "energy-infrastructure"
+      ],
+      "description_html": "With eleven power supplies already, I really didn’t need another one for the bench. Especially one from the early 60’s…",
+      "_words": "power of one 605 a designs inc model the 500 6 60s already and another at bench but continue didnt early eleven especially for from i is it ma maximum most need off output precision rare rated reading really restoration somewhat source supplies that this ticked volts was with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.barbouri.com/2026/05/27/victor-204r-calculator-checkup-and-cleanup/",
+      "title": "Victor 204R Calculator Checkup and Cleanup",
+      "description": "The Victor 204R is different, but very much the same calculator as the Victor 204 Medalist originally produced by Victor…",
+      "date": "2026-05-27",
+      "topics": [
+        "calculators",
+        "numbers"
+      ],
+      "description_html": "The Victor 204R is different, but very much the same calculator as the Victor 204 Medalist originally produced by Victor Comptomet…",
+      "_words": "victor calculator the 204r a and is this was 12 204 almost as at bargain better but by checkup cleanup comptometer continue corporation different digit function giveaway i made medalist memory much originally percent picked price produced reading same than that unit up very with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

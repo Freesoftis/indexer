@@ -1,0 +1,53 @@
+{
+  "url": "https://feed.infoq.com",
+  "posts": [
+    {
+      "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "description": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing…",
+      "date": "2026-12-19",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "<p>At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing cod…</p>",
+      "_words": "to and about million openai reach six the zhou 2026 ai andrew asked at bottleneck by code companys control customer engineering explained facing factory from help hoblitzell how jason keep leaders months moved needed new of one pace pull qcon requests requirements review software source teams testing two writing years york",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "description": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits…",
+      "date": "2026-12-19",
+      "topics": [
+        "cloudflare"
+      ],
+      "description_html": "<p>Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and…</p>",
+      "_words": "and a activity alerts allowing approaches as automatically available beta billable by can cloudflare costs customers durable feature for go has helping in initially introduced is limit limits losio management objects once pause pay predefined prevent reached receive recently renato set spend spending the thresholds to unexpected usage when workers you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+      "description": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "<p>At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not auth…</p>",
+      "_words": "that the at in 2026 actually agent agents ai an and andrew are arguing as authentication authorization by check conference covered cyber delegated each earns evidence for grants hard hoblitzell is keynote leads loops nancy narrow new not openai opened permission problem production products qcon revocation scoped services task they verified wang which who with york",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

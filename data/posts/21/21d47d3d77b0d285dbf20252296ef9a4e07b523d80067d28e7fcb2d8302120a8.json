@@ -1,0 +1,62 @@
+{
+  "url": "http://tandlemanbeerblog.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://tandlemanbeerblog.blogspot.com/2026/10/best-beery-visits-of-my-hols.html",
+      "title": "Best Beery Visits of My Hols",
+      "description": "We recently undertook a bit of a rail tour of what was titled five capitals. I suppose if you include the brief stop in Brussels it was. I've already mentioned the…",
+      "date": "2026-10-27",
+      "topics": [
+        "beer",
+        "travel",
+        "europe-travel"
+      ],
+      "_words": "a the of was in it bit brussels i so that we all already also an and because beer brief but cafe capital capitals central cologne fine five free had if include ive just know koelsc lets mentioned more my not obviously outlier post preceded previous rail reasonably recently short somewhere start stop suppose though titled to tour undertook usual very visit visits week welcome well what while with you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://tandlemanbeerblog.blogspot.com/2026/10/first-pint-is-sweetest.html",
+      "title": "First Pint is the Sweetest",
+      "description": "I've been suffering from dental problems which are ongoing and likely to continue expensively for some time. It looks like the many years of neglect by the Scottish…",
+      "date": "2026-10-11",
+      "topics": [
+        "dental-care",
+        "sugar",
+        "drinks"
+      ],
+      "_words": "i the of and it time a as many suppose that to up with all almost amalgam are been but by child children continue dental dentist dentistry did dont drinks eating ended expensively flavoured for from full is ive like likely looks made maybe mouth my neglect normal ongoing or problems recall schools scottish service soft some suffering sweets teeth unstraightened various was went which years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://tandlemanbeerblog.blogspot.com/2026/10/marstons-takes-knock-whither-draught.html",
+      "title": "Marstons Takes the Knock. Whither Draught Bass?",
+      "description": "Well, I suppose it was inevitable - but sooner than anyone expected - Carlsberg Britvic announced that Marstons Brewery in Burton on Trent will close. We used to…",
+      "date": "2026-10-09",
+      "topics": [
+        "beer"
+      ],
+      "_words": "in of a brewery and big breweries but carlsberg tetley that was already announced anyone at banks british britvic burton call cask close closed closure destruction different ditto expected for guises has i inevitable is it joshua large last leeds lot marstons now on order out sooner suppose than the their this to tour trent used various walker warrington we well whitbread will wolverhampton",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

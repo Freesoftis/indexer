@@ -1,0 +1,62 @@
+{
+  "url": "https://janikvonrotz.ch/index.xml",
+  "posts": [
+    {
+      "link": "https://janikvonrotz.ch/2026/12/18/mistral-5-flash-and-a-css-fix/",
+      "title": "Mistral 5 Flash and a CSS fix",
+      "description": "Mistral released a new model Mistral 5 Flash . Here is a first try. I created a simple prompt Add line breaks for links with these instructions: When I open this…",
+      "date": "2026-12-18",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>Mistral released a new model <a href=\"https://docs.mistral.ai/models/mistral-5-flash\">Mistral 5 Flash</a>. Here is a first try.</p> <p>I created a simple prompt <a href=\"https://codeberg.org/janikvonrotz/janikvonrotz.ch/src/branch/prompt-log/2026-12-18_add-line-breaks-for-links.md\">Add line breaks for links</a> with these instructions:</p> <pre><code>When I open this websi…</code></pre>",
+      "_words": "the a links and first for i it mistral on try website 5 add an are break breaks broken browser can check chromium codepen container created details empty execution flash followed gap gets headless here https in instru instructions io is issue launched like line link mark mobile model new not of open overflow prompt released resolved right rules simple sottek these this to vyjbvp when window with you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://janikvonrotz.ch/2026/12/18/xkcd-internet-friends/",
+      "title": "XKCD - Internet Friends",
+      "description": "XKCD is the most famous webcomic on the internet. It feels that it has always been there and will always be there. Well, as long as the internet exists. His latest…",
+      "date": "2026-12-18",
+      "topics": [
+        "internet",
+        "the-web",
+        "digital-life"
+      ],
+      "description_html": "<p>XKCD is the most famous webcomic on the internet. It feels that it has always been there and will always be there. Well, as long as the internet exists. His latest co…</p>",
+      "_words": "the internet is and it has of a always as comic one that there 166 across be been birth communities connected created dead exists famous feels first for forge friends friendships funny grew his instead latest long many memes most obvious on panel panels people reason reminiscence special this up we webcomic well were will with world xkcd years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://janikvonrotz.ch/2026/12/14/zellij/",
+      "title": "Zellij",
+      "description": "Zellij is a terminal multiplexer. Think of a multiplexer as the browser for the command line. It gives you access to tabs, sessions, and windows. I have been using…",
+      "date": "2026-12-14",
+      "topics": [
+        "zed-editor",
+        "tmux"
+      ],
+      "description_html": "<p><a href=\"https://zellij.dev/\">Zellij</a> is a terminal multiplexer. Think of a multiplexer as the browser for the command line. It gives you access to tabs, sessions, and windows. I have been using <a href=\"https://tmux.app/\">tm…</a></p>",
+      "_words": "a it to and i some the zellij does for have job multiplexer of time tmux access against ago all already are as at basic been better browser clipboard command copying features few first gives if is its know like line make minor missed nothing now nuisances or plugins quite requiring sessions tabs terminal text that there think tried useful using wanted well windows years you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

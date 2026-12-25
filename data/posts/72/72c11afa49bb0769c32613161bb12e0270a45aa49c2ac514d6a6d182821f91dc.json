@@ -1,0 +1,61 @@
+{
+  "url": "https://hrabovskyi.online/atom.xml",
+  "posts": [
+    {
+      "link": "https://hrabovskyi.online/writing/limitless-after-support/?utm_source=feed&utm_medium=rss",
+      "title": "My Limitless driver has never met a Limitless pendant",
+      "description": "What happens to a pendant when the company that made it is bought? The Limitless Pendant is the case in front of me. Limitless says it is no longer selling it as of…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>What happens to a pendant when the company that made it is bought? The Limitless Pendant is the case in front of me. Limitless says it is no longer selling it as of 5…</p>",
+      "_words": "is the and it a of pendant that to what 2026 after happens keep limitless no one 2025 5 app as bought case cloud company customers date december dri existing front in its longer lose made may me meta more nytka owners published reads recorder reports sale same says selling so support supports techcrunch than them throughout unknown when working",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "10": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://hrabovskyi.online/writing/nytka-custody/?utm_source=feed&utm_medium=rss",
+      "title": "Nytka lets a recorder forget audio only after the server has it",
+      "description": "A pendant records all day and a phone is not always in range. Where should the one copy of a conversation live while the phone is away, and when may anything delete…",
+      "date": "2026-12-15",
+      "topics": [
+        "smartphones",
+        "audio"
+      ],
+      "description_html": "<p>A pendant records all day and a phone is not always in range. Where should the one copy of a conversation live while the phone is away, and when may anything delete i…</p>",
+      "_words": "the is a it phone and copy away has hop one only pendant rule when while accepted after all always an answer answered anything applied at audio back conversation day delete deleted every freed in live may next not nytka nytkas of omi on pendants position range re reads records returns server should stores that three times to up where",
+      "_counts": {
+        "0": 11,
+        "1": 6,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://hrabovskyi.online/writing/nytka-what-it-is/?utm_source=feed&utm_medium=rss",
+      "title": "Self-hosting an Omi pendant means a Google Cloud project. Nytka is one install command.",
+      "description": "What does it take to keep the recordings from your Omi pendant on a machine you own? The vendor's own answer is its backend setup guide, and it asks for a Google…",
+      "date": "2026-12-15",
+      "topics": [
+        "cloud",
+        "software"
+      ],
+      "description_html": "<p>What does it take to keep the recordings from your Omi pendant on a machine you own? The vendor's own answer is its backend setup guide, and it asks for a Google Clou…</p>",
+      "_words": "and the a cloud is it an answer app for machine own that to transcription vendors with you android asks backend compose does endpoint every file firebase from google guide its keep key lets no nytka official omi on only openai other pendant pinecone project recording recordings redis replace sends server setup ships summaries swap take what yo your",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://aaronlynn.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://aaronlynn.com/force-multiplication/half-of-anthropic-expects-ai-to-do-80-percent-of-their-job/",
+      "title": "Half of Anthropic Expects AI to Do 80% of Their Job. Only 5% of Workers Agree.",
+      "description": "Half of Anthropic's staff expect AI to do 80% of…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-and-jobs"
+      ],
+      "description_html": "Half of Anthropic's staff expect AI to do 80% of thei…",
+      "_words": "of ai to 2030 5 80 against anthropics by comes do expect from gap half heres how into job so staff the their upskill us use what workers you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://aaronlynn.com/force-multiplication/dont-start-your-annual-review-with-ai/",
+      "title": "Don't Start Your Annual Review With AI (But Do Use It)",
+      "description": "Write your annual review from memory first, then…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-coding",
+        "ai-and-jobs"
+      ],
+      "description_html": "Write your annual review from memory first, then co…",
+      "_words": "your and to a ai annual challenge connect fill first from gaps in journals let memory mentor notes plans review tasks the then write",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://aaronlynn.com/force-multiplication/everyone-is-a-manager-from-day-one-now/",
+      "title": "Everyone Is a Manager From Day One Now",
+      "description": "Anthropic now hires fewer juniors while its AI…",
+      "date": "2026-12-01",
+      "topics": [
+        "management"
+      ],
+      "description_html": "Anthropic now hires fewer juniors while its AI agen…",
+      "_words": "its the 6 a agents ai anthropic day everyone fewer first from hires hours job juniors makes manager now of on staff that their times while work",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

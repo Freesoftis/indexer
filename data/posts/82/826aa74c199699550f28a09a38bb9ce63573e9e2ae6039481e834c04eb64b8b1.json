@@ -1,0 +1,53 @@
+{
+  "url": "https://tonsky.me/atom.xml",
+  "posts": [
+    {
+      "link": "https://tonsky.me/talks/#2026-11-22",
+      "title": "Talk: Clojure, интерфейсы и потерянные смыслы @ Организованное программирование",
+      "description": "С Кириллом Мокевниным обсуждаем, почему функциональные языки не выиграли в…",
+      "date": "2026-11-22",
+      "topics": [],
+      "description_html": " <p> </p> <p>С Кириллом Мокевниным обсуждаем, почему функциональные языки не выиграли в эпох…</p>",
+      "_words": "и в как с 40 ide linear агентная будет выиграли ии инструменты карьерои кириллом код куда меняет мокевниным не обсуждаем оказался после почему разработка разработчика ревью редакторы уходят функциональные что эпоху я языки",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://tonsky.me/design/#2026-07-squawkbox",
+      "title": "Logo: Squawkbox",
+      "description": "Squawkbox…",
+      "date": "2026-07-14",
+      "topics": [
+        "logos",
+        "gadgets"
+      ],
+      "description_html": " <br> <a href=\"https://squawkboxalarms.com/\">Squawkbox</a> is…",
+      "_words": "a boiler fleet is monitor squawkbox",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tonsky.me/blog/every-frame-perfect/",
+      "title": "Every Frame Perfect",
+      "description": "Translations: Russian A while ago I was reading about Wayland and this quote stuck with me: A stated goal of Wayland is “ every frame is perfect ”. And I think this…",
+      "date": "2026-06-25",
+      "topics": [
+        "wayland"
+      ],
+      "description_html": " <p><em>Translations: <a href=\"https://habr.com/ru/articles/1051492/\">Russian</a></em></p> <p>A while ago I was reading about Wayland and this quote stuck with me:</p> <blockquote> <p>A stated goal of Wayland is “<a href=\"https://wayland-book.com/protocol-design/design-patterns.html\">every frame is perfect</a>”.</p> </blockquote> <p>And I think this is…</p>",
+      "_words": "is to a i of wayland and this about be goal should take the able ago all any app applied are aspire at back but complex control could edit every explain frame gpu if it me modern moment perfect quote reading rule russian screenshot see side stacks stated stuck talking technical things think thumb too translations trying ui used very was we what while with you your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "6": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

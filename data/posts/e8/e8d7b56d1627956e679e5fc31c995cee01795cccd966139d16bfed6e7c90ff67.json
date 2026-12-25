@@ -1,0 +1,54 @@
+{
+  "url": "https://irreal.org/blog/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://irreal.org/blog/?p=14293",
+      "title": "TRAMP In Depth",
+      "description": "Pablo Murad has a really great post on all the ins and outs of TRAMP . Most Emacs users are at least vaguely familiar with TRAMP. The TL;DR is that it’s a way making…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p> Pablo Murad has a really great post on all <a href=\"https://pablomurad.com/tramp-in-depth/\">the ins and outs of TRAMP</a>. Most Emacs users are at least vaguely familiar with TRAMP. The TL;DR is that it’s a way making f…</p>",
+      "_words": "a on as is its the tramp are can emacs machine many of remote accessing all and appear at basic be but capabilities capable concerned different dr familiar far file files for great hard has how if ins it lan least local make making more most much murad often only outs overstate pablo people post protocols really same single so speak that they this tl to use useful users vaguely very way with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://irreal.org/blog/?p=14291",
+      "title": "🥩 Red Meat Friday: Saying The Quiet Part Out Loud",
+      "description": "Cory Althoff over at coryalthoff.com has an interesting post on how the AI companies are finally telling us the truth about their businesses . Althoff’s take on AI…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business",
+        "ai-hype"
+      ],
+      "description_html": "<p> Cory Althoff over at <a href=\"https://coryalthoff.com\">coryalthoff.com</a> has an interesting post <a href=\"https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud\">on how the AI companies are finally telling us the truth about their businesses</a>. Althoff’s take on AI is…</p>",
+      "_words": "the ai is althoff and but companies human on their about althoffs an are as at be been being better businesses com cory coryalthoff could day every evidence execution finally find getting goal has have how insisting interesting judgement mine much no nonetheless not of over post pretty promising replacing same smarter smartest soon supporters supporting take technology telling th than that truth us will",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://irreal.org/blog/?p=14287",
+      "title": "Auto Revert Tail Mode",
+      "description": "James Dyer over at Emacs Dwelling has a short offering about something that I didn’t know about. His post discusses auto-revert-tail-mode . It’s like the Unix tail…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p> James Dyer over at <a href=\"https://emacs.dyerdwelling.family\">Emacs Dwelling</a> has a short offering about something that I didn’t know about. His post discusses <a href=\"https://emacs.dyerdwelling.family/emacs/20261215081647-emacs--auto-revert-tail-mode-tailing-a-file-without-leaving-emacs/\">auto-revert-tail-mode</a>. It’s like the <a href=\"https://en.wikipedia.org/wiki/Tail_(Unix)\">Unix tail com…</a></p>",
+      "_words": "the a emacs mode of tail to about at auto but file in is its revert unix added and better command continuously course didnt discusses displays does dwelling dyer end f files has his i it james know like log monitor monitors offering option over post real same short something stay t than that thats thing those time typical us use valuable want whatever who with within",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

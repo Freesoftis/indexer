@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.nickleghorn.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.nickleghorn.com/2026/12/18/mistral-5-nano-preview-vs-qwen3-8-flash-next/",
+      "title": "Mistral 5 Nano Preview vs Qwen3.8 Flash Next",
+      "description": "My dual-GPU inference box isn’t the same machine it was when I started benchmarking it. Since the last round of posts, I’ve pulled the old RTX 2060, put an RTX 5070…",
+      "date": "2026-12-18",
+      "topics": [
+        "llms",
+        "gpu",
+        "pc-hardware"
+      ],
+      "description_html": " <p>My dual-GPU inference box isn’t the same machine it was when I started benchmarking it. Since the last round of posts, I’ve pulled the old RTX 2060, put an RTX 5070 i…</p>",
+      "_words": "the a box on rtx to and head it ive this 2060 5060 5070 8 along an bar basalt benchmarking bios chipset cpus dual engine finally first flash from gpu has i in inference is isnt its lanes last machine model moved my new newer next of old over place posts proper pulled put qwen3 resizable round ru runs same setup shuffled since slot so started strata that through ti turned update was way when",
+      "_counts": {
+        "0": 11,
+        "1": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.nickleghorn.com/2026/12/05/qwen3-8-flash-next-vs-qwen-4-on-my-home-inference-box-fast-isnt-the-same-as-right/",
+      "title": "Qwen3.8 Flash Next vs. Qwen 4 on my home inference box: fast isn’t the same as right",
+      "description": "Qwen3.8 Flash Next has been my daily driver for a few weeks now. It handles my chat agent and a handful of overnight automation jobs, and it hasn’t given me a reason…",
+      "date": "2026-12-05",
+      "topics": [
+        "llms",
+        "benchmarks"
+      ],
+      "description_html": " <p>Qwen3.8 Flash Next has been my daily driver for a few weeks now. It handles my chat agent and a handful of overnight automation jobs, and it hasn’t given me a reason…</p>",
+      "_words": "the a and it my i models of on ran so to with you 35b 4 8 a3b agent answers anything at automation been before benchmark benchmarks both but changed chat daily driver elsewhere few flash for given handful handles has hasnt jobs kind known look makes me more much next now only overnight perfect qwen qwen3 re reason result same scores showed speed spot suite swap tell than that thats then through twice two up want weeks",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.nickleghorn.com/2026/12/04/qwen-4-35b-a3b-q4_k_xl-on-strata-with-an-rtx-5060-ti/",
+      "title": "Qwen 4 35B-A3B Q4_K_XL on Strata with an RTX 5060 Ti",
+      "description": "Qwen 4 35B-A3B, a mixture-of-experts model in the UD-Q4_K_XL quant with a 262,144-token context, on Strata 0.1.74 with an RTX 5060 Ti 16 GB. Generation ran at 126.7…",
+      "date": "2026-12-05",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <p>Qwen 4 35B-A3B, a mixture-of-experts model in the UD-Q4_K_XL quant with a 262,144-token context, on Strata 0.1.74 with an RTX 5060 Ti 16 GB. Generation ran at 126.7 t…</p>",
+      "_words": "s 7 at and of the tok token with 0 126 14 2 a first generation model scored 07 1 10 144 14k 16 25 262 35b 4 492 5060 538 6 64k 74 a3b an answers cold context decoding ended every experts gb in is it its judge k load metric mixture on open out passed prompt q4 quant qwen ran reading result rtx short speculative speed start strata test ti tokens ud version warm which xl",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "9": 2,
+        "18": 1
+      }
+    }
+  ]
+}

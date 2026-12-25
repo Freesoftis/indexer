@@ -1,0 +1,62 @@
+{
+  "url": "https://manasiwibi.com/rss/",
+  "posts": [
+    {
+      "link": "https://manasiwibi.com/mapping-out-the-drapac26-submission-proposal-entries-by-numbers-and-topics/",
+      "title": "Mapping out the DRAPAC26 Submission proposal entries by numbers and topics",
+      "description": "The Digital Rights in Asia-Pacific Assembly (DRAPAC) 2026 is an important gathering of digital rights advocates, policymakers, activists, and technologists dedicated…",
+      "date": "2026-04-01",
+      "topics": [
+        "policy-proposals",
+        "digital-policy"
+      ],
+      "description_html": " <p>The Digital Rights in Asia-Pacific Assembly (DRAPAC) 2026 is an important gathering of digital rights advocates, policymakers, activists, and technologists dedicated…</p>",
+      "_words": "and the to digital in rights asia drapac for i ideas important is of pacific 2026 able activists addressing advocates all am an are assembly be believe dedicated discussing excited gathering get gist how im individuals interested issues it look much organizations over policymakers pressing region sessions submitting technologists their them this very what years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://manasiwibi.com/playing-around-with-agentic-ai/",
+      "title": "Playing Around with Agentic AI",
+      "description": "How I turned a rarely used gaming laptop into an AI agentic infrastructure. The AI agentic platform is widely talked about, and that sparked my interest in the…",
+      "date": "2026-03-25",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>How I turned a rarely used gaming laptop into an AI agentic infrastructure.</p><p>The AI agentic platform is widely talked about, and that sparked my interest in the possibi…</p>",
+      "_words": "my the agentic ai i it to an and infrastructure into laptop of possibilities tools use a about ag apps are around available been considering could cpp decided exploring extent gaming give had has host how im in interest is llama llm local lying make making model much openclaw personal platform rarely self so sparked talked that turn turned used useful widely without",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://manasiwibi.com/reflecting-on-my-cisa-certification/",
+      "title": "Reflecting on My CISA Certification",
+      "description": "I passed and am now certified as a Certified Information Systems Auditor (CISA). Now what? I got the opportunity to go through the CISA course and pass ISACA's CISA…",
+      "date": "2026-03-04",
+      "topics": [
+        "certifications",
+        "careers",
+        "security"
+      ],
+      "description_html": " <p>I passed and am now certified as a Certified Information Systems Auditor (CISA). Now what?</p><p>I got the opportunity to go through the CISA course and pass ISACA's CISA ce…</p>",
+      "_words": "i the and a cisa as certified in it now passed what am an audi auditor before between carefully certification course exam felt finally first gap go got have industry information intensely is isacas journey know knowledge lack long nevertheless of opportunity over pass past practices prepared quite realized still systems theoretically there through to took try two was worked years",
+      "_counts": {
+        "0": 7,
+        "2": 6,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

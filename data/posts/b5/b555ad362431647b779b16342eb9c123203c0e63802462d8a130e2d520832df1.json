@@ -1,0 +1,60 @@
+{
+  "url": "https://lngnmn2.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://lngnmn2.github.io/articles/on-annas-archive-raid/",
+      "title": "On The Anna's Archive Raid",
+      "description": "I could not call myself a “reader”, leave alone a “writer”, but I spent most of my time reading, mostly trash on the Internet’s gutters. Nevertheless, everything…",
+      "date": "2026-12-16",
+      "topics": [
+        "readers",
+        "books"
+      ],
+      "description_html": "<p>I could not call myself a “reader”, leave alone a “writer”, but I spent most of my time reading, mostly trash on the Internet’s gutters.</p> <p>Nevertheless, everything…</p>",
+      "_words": "a i of the and book good alike almost alone am amplified books bunch but by call could created dying effort enshittification every everything everyting fiction gutters industry internets into just leave llms low made most mostly my myself nevertheless not now on owe pretentious printed process publishing reader reading recent single slop spent stream textbooks time to today trash turned universal verbiage writer",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://lngnmn2.github.io/articles/claude-became-unusable-after-the-ipo/",
+      "title": "Claude Became Unusable Afer The IPO",
+      "description": "Just like said before – after the IPO making it profitable will be other people’s problem. Now a free-tier Claude session runs for just a few…",
+      "date": "2026-12-08",
+      "topics": [
+        "claude",
+        "stock-market"
+      ],
+      "description_html": "<p>Just like said before – after the IPO making it profitable will be other people’s problem.</p> <p>Now a free-tier Claude session runs for just a few seconds…</p>",
+      "_words": "the a and just free get ipo like so then 05 8 after ai annoying at barely be before but by claude continue didnt display few for fuck fucked go haters holds investigated it less literally making minute not now other paused peoples pm price problem profitable returns runs said seconds session stock than that this tier understand up usage we well why will yes you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://lngnmn2.github.io/articles/the-posy-quantum-meme-nsa-advise/",
+      "title": "The Post Quantum Meme NSA Advise",
+      "description": "The shit finally hit the fan, and literally everyone, even the governments and the AI meme stock traders are trying to take advantage, while it lasts, by throwing…",
+      "date": "2026-12-03",
+      "topics": [
+        "post-quantum",
+        "fourier-transforms"
+      ],
+      "description_html": "<p>The shit finally hit the fan, and literally everyone, even the governments and the AI meme stock traders are trying to take advantage, while it lasts, by throwing eve…</p>",
+      "_words": "the a and operation even is so actual advantage ai algebraic algorithm are been by calculations called ed25519 every everyone exploits fan fft finally finite governments group has hit in it justified lasts like literally mathematically meme more multi of one periodic problem same scheme shit shors sophisticated state stock structure sub take that this throwing to traders trying understood uses using way well while",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    }
+  ]
+}

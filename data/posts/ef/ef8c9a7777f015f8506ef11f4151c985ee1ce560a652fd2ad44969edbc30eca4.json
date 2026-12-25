@@ -1,0 +1,59 @@
+{
+  "url": "https://nielsleenheer.com/feed/",
+  "posts": [
+    {
+      "link": "https://nielsleenheer.com/articles/2026/css-is-doomed-rendering-doom-in-3d-with-css/",
+      "title": "CSS is DOOMed",
+      "description": "No, CSS is awesome. CSS is better than ever and it is only getting better. And that is why I built DOOM in CSS. Every wall, floor, barrel, and imp is a <div> ,…",
+      "date": "2026-03-27",
+      "topics": [
+        "css"
+      ],
+      "description_html": " <p>No, CSS is awesome. CSS is better than ever and it is only getting better. And that is why I built DOOM in CSS. Every wall, floor, barrel, and imp is a <code>&lt;div&gt;</code>, positio…</p>",
+      "_words": "css is and in the a awesome because better can do doom i it modern of why you 3d barrel browser built but div entirely ever every find floor game getting how imp its javascript limits logic more need no now only play positioned powerful really reason rendering right runs see so space than that to transforms using wall wanted what",
+      "_counts": {
+        "0": 8,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://nielsleenheer.com/articles/2025/making-a-low-budget-conference-look-high-budget-using-an-atem-video-mixer-and-a-long-usb-cable/",
+      "title": "Making a low-budget conference look high-budget using an ATEM video mixer and a long USB cable",
+      "description": "The Fronteers Conference made a comeback this year with a fresh concept, presenting unique technical challenges that we were excited to tackle. Fronteers Dark Mode…",
+      "date": "2025-10-05",
+      "topics": [
+        "events"
+      ],
+      "description_html": " <p>The Fronteers Conference made a comeback this year with a fresh concept, presenting unique technical challenges that we were excited to tackle. </p> <p><a href=\"https://fronteersconf.org\">Fronteers Dark Mode</a> wo…</p>",
+      "_words": "a and would be event for fronteers it the to wed 100 50 after afternoon an around bu budget challenges comeback compared concept conference cost dark dinner drinks editions especially evening excellent excited five four fresh frontend have in intimate low made members midnight mode more of only presenting previous regular run smaller speakers start tackle technical that this tickets unique until we were with year",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://nielsleenheer.com/articles/2025/the-user-agent-string-of-safari-on-ios-26-and-macos-26/",
+      "title": "The User-Agent string of Safari on iOS 26 and macOS 26",
+      "description": "User-agent strings are weird. They inform the server which application is communicating with them. In the case of a web browser, this string can contain the name and…",
+      "date": "2025-09-05",
+      "topics": [
+        "browsers",
+        "ai-agents"
+      ],
+      "description_html": " <p>User-agent strings are weird. They inform the server which application is communicating with them. In the case of a web browser, this string can contain the name and…</p>",
+      "_words": "the and browser sometimes they a agent but for in information is lie of reasons string to user which about also application are because browsers can case communicating compatibility contain device fingerpri historical inform limit lot name on operating reduce running server strings system them this version want web weird with",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

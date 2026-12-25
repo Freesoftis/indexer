@@ -1,0 +1,62 @@
+{
+  "url": "https://thelegionnaire.net/feed/",
+  "posts": [
+    {
+      "link": "https://thelegionnaire.net/2026/12/19/the-christmas-project-by-albert-w-vogt-iii/",
+      "title": "The Christmas Project, by Albert W. Vogt III",
+      "description": "I vaguely remember 1986, if not the precise Christmas of that year. One event ingrained in my memory is the Space Shuttle Challenger disaster, which occurred shortly…",
+      "date": "2026-12-19",
+      "topics": [
+        "christmas",
+        "christmas-books"
+      ],
+      "description_html": " <p>I vaguely remember 1986, if not the precise Christmas of that year. One event ingrained in my memory is the Space Shuttle <em>Challenger</em> disaster, which occurred shortly…</p>",
+      "_words": "that the my i at for grandparents how is not of one tell year 1986 24th 25th about after and aspect been began birthday but can challenger christmas could days december did disaster event family former have if in ingrained latter launch maternal memory occurred on or other our paternal precise remember roughly shortly shuttle sixth space than things those time vaguely was we which would you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://thelegionnaire.net/2026/12/18/avengers-doomsday-by-albert-w-vogt-iii/",
+      "title": "Avengers: Doomsday, by Albert W. Vogt III",
+      "description": "It is that time of the year again. I am not referring to Christmas, although the feast of the birth of the Messiah is a week from today. Instead, I am talking about…",
+      "date": "2026-12-18",
+      "topics": [
+        "prophecy",
+        "apocalypse"
+      ],
+      "description_html": " <p>It is that time of the year again. I am not referring to Christmas, although the feast of the birth of the Messiah is a week from today. Instead, I am talking about t…</p>",
+      "_words": "the i of that a will am be from is not to what about again although and another any avengers between birth but case christmas comparisons critics doomsday eschatological exercise feast film follows gi happens here how in instead it leave like making marvel messiah might other please referring release revelation see such talking tempting theological this time title today understand week with year you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://thelegionnaire.net/2026/12/17/love-the-coopers-by-albert-w-vogt-iii/",
+      "title": "Love the Coopers, by Albert W. Vogt III",
+      "description": "Occasionally, you can find a Christmas movie that is not made by Hallmark or is not some other country’s version of how Americans celebrate the holiday. Netflix has…",
+      "date": "2026-12-17",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " <p>Occasionally, you can find a Christmas movie that is not made by Hallmark or is not some other country’s version of how Americans celebrate the holiday. Netflix has a…</p>",
+      "_words": "of the a is that some holiday not real 2015 actually also americans and by can carols cast celebrate characters christmas coopers countrys examples find flick former go great had hallmark has how i in it latter lot love made motions movie much netflix noticed occasionally one or other production respects service singing snow speaking streaming there through too type value version while you",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "9": 1
+      }
+    }
+  ]
+}

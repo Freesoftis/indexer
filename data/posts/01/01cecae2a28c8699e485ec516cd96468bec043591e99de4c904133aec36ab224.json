@@ -1,0 +1,52 @@
+{
+  "url": "https://vikborges.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://vikborges.com/articles/cloud-coding-agents-in-my-pocket",
+      "title": "Cloud coding agents in my pocket",
+      "description": "My own coding-agent server, and the iPhone and…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "My own coding-agent server, and the iPhone and Ma…",
+      "_words": "it and how i to agent anywhere apps built coding from iphone is mac my own private run server stays talk the use",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://vikborges.com/articles/canang-sari-the-daily-offerings-of-bali",
+      "title": "Canang sari, the daily offerings of Bali",
+      "description": "One of my favorite traditions from my…",
+      "date": "2026-10-09",
+      "topics": [
+        "bali"
+      ],
+      "description_html": "One of my favorite traditions from my travels…",
+      "_words": "my the and balinese beaches day every favorite flower from of offerings on one place shrines sidewalks small traditions travels",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://vikborges.com/articles/a-local-on-device-screenshot-to-translate-for-macos",
+      "title": "A local, on-device \"screenshot to translate\" for macOS",
+      "description": "Like the macOS screenshot tool, but instead of saving pixels it…",
+      "date": "2026-09-14",
+      "topics": [
+        "screenshots"
+      ],
+      "description_html": "Like the macOS screenshot tool, but instead of saving pixels it tra…",
+      "_words": "and of your any but entirely exact get highlight instead into it language like live macos o own pixels region saving screen screenshot spot that the them tool translated translates you",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

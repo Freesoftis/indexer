@@ -1,0 +1,57 @@
+{
+  "url": "https://stal.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://stal.blogspot.com/2026/11/the-architecture-of-sparse-mixture-of.html",
+      "title": "THE ARCHITECTURE OF SPARSE MIXTURE OF EXPERTS",
+      "description": "CHAPTER I: THE SCALING PARADOX Modern deep learning has long operated under an aggressive scaling dogma. To build a more capable neural network, practitioners…",
+      "date": "2026-12-19",
+      "topics": [
+        "machine-learning",
+        "transformers"
+      ],
+      "description_html": "<p></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVOiQwoO_oS0sNr7KWtTn7jvxLcJOcoujHlFCTvdujYrVWrfD_ohbVaJeINU9zjKVRyXDHZ8sBYfjp17kIJssPuc1EHc2HFEHmKjhcSlO17DUMx0Do22l8K3z9AErVQaokS8-8GRXYCeTO354dD7qckc9WO_SErW7cqVbZtOV5jabH-dXPpUmnGg/s1600/image.png\"></a><br><br><br><p></p><h1>CHAPTER I: THE SCALING PARADOX</h1><p>Modern deep learning has long operated under an aggressive scaling dogma. To build a more capable neural network, practitioners historic…</p>",
+      "_words": "a scaling to aggressive an and approach architectures billion brute build by capable ceil chapter collided deep deepening dense dimensions dogma expanding force foundations from hard has hidden historically i inevitably it language layer learning long modern more multi natural network neural operated paradox parameter physical practitioners processing projections propelled recurrent scaled simple stacks the this transformer under uniformly units vocabulary while widening with",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://stal.blogspot.com/2026/12/the-language-server-protocol-journey.html",
+      "title": "THE LANGUAGE SERVER PROTOCOL: A JOURNEY FROM BASICS TO MASTERY",
+      "description": "Understanding the Foundation: What is the Language Server Protocol? The Language Server Protocol represents one of the most significant innovations in modern…",
+      "date": "2026-12-19",
+      "topics": [
+        "protocols",
+        "programming-languages"
+      ],
+      "description_html": "<h2><a href=\"https://blogger.googleusercontent.com/img/a/AVvXsEja--PpQ4FGCA-k0AVP631Z1Z-tLYfcMvs0zdAJgxHpzbfvuUI8CnOJEHVy3rsxAkayRfz4VQwFYQfX_0WaCa0ED1XxfoNf4rUt_Aepun_pIW6-NiSCOsYXVAZnlxtJN1HO1xAm65iNlpS8VVL3FSpd5axoPd8WwbFlUE-xp8HwQK3lzL_Po95vRQ\"></a><br><br></h2><p>Understanding the Foundation: What is the Language Server Protocol?</p><p>The Language Server Protocol represents one of the most significant innovations in modern software…</p>",
+      "_words": "the protocol language a development server you and are at before between communication core defines details developer dive foundation fundamental imagine in innovations intelligence into is its languages let lsp might modern most multiple of one problem programming represents services significant software solves standardized technical this tooling tools understand understanding us w we what with working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://stal.blogspot.com/2026/12/mathematical-patterns-hidden-strategies.html",
+      "title": "MATHEMATICAL PATTERNS: THE HIDDEN STRATEGIES OF PROFESSIONAL MATHEMATICIANS",
+      "description": "Part 1: Defining the Toolkit Introduction: The Art Behind Mathematical Discovery When we observe professional mathematicians at work, we often see only the polished…",
+      "date": "2026-12-18",
+      "topics": [
+        "math"
+      ],
+      "description_html": "<p> </p><h1><br><a href=\"https://blogger.googleusercontent.com/img/a/AVvXsEiCiF32bnotKEwNlfsKU08EuMBdlpIIvuSFy-K1CtI0cbu8HYTj80VTVVD6vHCqU58qWWUf4_-mJcnQjcUgWE_Dur24Gm8nJQr068WEbMYPQ7r5M_imvPV-Pdo7PilFCVbXGfGvT0ksCTSqerrM4a6D-nVg77x00GJ1bvt74xGhm0pFQka2Yrv1Ow\"></a><br></h1><h1>Part 1: Defining the Toolkit</h1><h2>Introduction: The Art Behind Mathematical Discovery</h2><p>When we observe professional mathematicians at work, we often see only the polished fin…</p>",
+      "_words": "the is and art strategic that we 1 about algorithms an applying arguments at beautiful behind creative crystalline deeply defining discovery elegant final following form formulas hidden introduction it leads logical mathematical mathematicians mathematics merely messy not observe often only or part pattern polished process product professional proofs recognition remains requires results see theorems these thinking to toolkit what when work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://roland.leth.ro/api/feed/tech",
+  "posts": [
+    {
+      "link": "https://roland.leth.ro/blog/tech/duplicate-data-after-icloud-sync-with-swiftdata",
+      "title": "Duplicate data after iCloud sync with SwiftData",
+      "description": "SwiftData can't enforce anything unique once it syncs through CloudKit, so duplicate data after iCloud sync is pretty much a given. Apple's SwiftData sync article…",
+      "date": "2026-12-19",
+      "topics": [
+        "data-duplication",
+        "icloud"
+      ],
+      "description_html": "<p>SwiftData can't enforce anything unique once it syncs through CloudKit, so duplicate data after iCloud sync is pretty much a given. <a href=\"https://developer.apple.com/documentation/swiftdata/syncing-model-data-across-a-persons-devices\">Apple's SwiftData sync article</a> lis…</p>",
+      "_words": "unique the cloudkit is sync a and data enforce it so swiftdata about after among anything apples are article at attribute because cant changes concurrently constraint constraints core doesnt duplicate even features for given guide icloud lists means much off once opportune option pretty property shorter store support synced syncs table through times to unable which",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://roland.leth.ro/blog/tech/default-mainactor-isolation-crashes-in-swift-6",
+      "title": "Default MainActor isolation crashes in Swift 6",
+      "description": "With MainActor as a module's default actor isolation, most isolation mistakes are compile errors. A few aren't: the code compiles clean, then crashes at runtime with…",
+      "date": "2026-12-15",
+      "topics": [
+        "swift",
+        "bugs"
+      ],
+      "description_html": "<p>With <code>MainActor</code> as a module's default actor isolation, most isolation mistakes are compile errors. A few aren't: the code compiles clean, then crashes at runtime with…</p>",
+      "_words": "the isolation default in swift with 6 a actor and are code crashes i mainactor 0466 2 all an apps arent as at below breakpoint build clean compile compiles crash errors exc few frames from hit is it kept language mistake mistakes mode modules most my new of ones runtime se setting tell theirs them then this under was way where which you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://roland.leth.ro/blog/tech/why-i-removed-apples-foundation-models-from-my-app",
+      "title": "Why I removed Apple's Foundation Models from my app",
+      "description": "Apple's Foundation Models framework does a really nice thing: you describe a Swift type, mark it @Generable (the macro that lets the model answer with an instance of…",
+      "date": "2026-12-12",
+      "topics": [
+        "swift"
+      ],
+      "description_html": "<p>Apple's <a href=\"https://developer.apple.com/documentation/foundationmodels\">Foundation Models</a> framework does a really nice thing: you describe a Swift type, mark it <code>@Generable</code> (the macro that lets the model answer with an instance of…</p>",
+      "_words": "a it i you and apples in instance model on that the type with 8 an answer answering around back butter days deleted describe device digest does eggs few filled food foundation framework generable hands hardened im journal kept later lets macro mark meals models naturally nice of parsing read really shouldv single string swift thing to toast twice two typed used where why without working",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://anil.recoil.org/news.xml",
+  "posts": [
+    {
+      "link": "https://anil.recoil.org/notes/uk-u16-open-publishing",
+      "title": "UK Universities can open outreach before the under-16 social ban next year",
+      "description": "Exec summary. From May 2027, under-16s in the UK will be barred from social media with infinite feeds or persuasive features , which covers the platforms most of our…",
+      "date": "2026-12-15",
+      "topics": [
+        "kids-online-safety",
+        "social-media"
+      ],
+      "description_html": "<p><strong>Exec summary.</strong> <em>From May 2027, under-16s in the UK will be barred from social media with <a href=\"https://anil.recoil.org/notes/uk-u16-open-publishing#whats-in-scope-for-the-u16-ban\">infinite feeds or persuasive features</a>, which covers the platforms most of our o…</em></p>",
+      "_words": "and the a colleges from our platforms summary to with 16s 2027 across action anyone barred be blogging bluesky call can covers currently discuss exec features feeds first follow for hosting i in infinite may media migration most newsfeeds of on or other outreach own persuasive publish rely run services shared social step syndicate teaching that then theres three uk under university video videos which will",
+      "_counts": {
+        "0": 5,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://anil.recoil.org/notes/2026w50",
+      "title": ".plan-26-50: Every patch you make, I'll be scanning you",
+      "description": "I signed up to the Society for Hopeful Technologists over the weekend! Lots of backers there I respect from the UK scene, so looking forward to helping this develop…",
+      "date": "2026-12-13",
+      "topics": [
+        "engineering-careers",
+        "tech-people"
+      ],
+      "description_html": "<p>I signed up to the <a href=\"https://hopeful.technology\">Society for Hopeful Technologists</a> over the weekend! Lots of <a href=\"https://hopeful.technology/about/\">backers</a> there I respect from the UK scene, so looking forward to helping this develop n…</p>",
+      "_words": "the i of was in to for he ken moody when 1940 2026 a also and backers cambridge colne computer develop earls forward from group hear helping his historical hopeful hosters kind lab looking lots many my next og one over passing phd professor project records research respect sad scene self signed so society starte started systems technologists there this uk unfailingly up very weekend with year years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://anil.recoil.org/notes/single-metrics-mislead-llms",
+      "title": "Avoid being misled by single metrics when evaluating AI-driven evidence summaries",
+      "description": "Policymakers are increasingly using AI to locate and summarise evidence related to their decisions. These AI systems are usually evaluated by a single score, such as…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-writing",
+        "using-ai"
+      ],
+      "description_html": "<p>Policymakers are <a href=\"https://doi.org/10.1016/j.tree.2024.04.007\">increasingly using AI</a> to locate and <a href=\"https://anil.recoil.org/papers/2024-ce-llm\">summarise evidence</a> related to their decisions. These AI systems are usually evaluated by a single score, such as <a href=\"https://doi.org/10.1016/j.crsus.2024.100132\">…</a></p>",
+      "_words": "are ai how their and as many score to a answers any be by community correct could decisions doing driven e evaluated evidence fabricated factually find found has holistic hypothesised increasingly leaderboards learning locate machine misleading much now of often on one or policymakers prefer references related relevant relying single studies such summarisation summarise systems that the these they using usually very we when with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

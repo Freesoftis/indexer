@@ -1,0 +1,58 @@
+{
+  "url": "https://lambdaland.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://lambdaland.org/posts/2026-12-18-year-of-linux-desktop/",
+      "title": "My Year of the Linux Desktop",
+      "description": "The fabled Year of the Linux Desktop does not arrive for everyone all at once: it arrives unto each as they are ready to receive its enlightenment. This year is my…",
+      "date": "2026-12-18",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>The fabled Year of the Linux Desktop does not arrive for everyone all at once: it arrives unto each as they are ready to receive its enlightenment.</p> <p>This year is <em>my</em> Ye…</p>",
+      "_words": "the to a i linux my of year at desktop first in it learned not use was again all and are arrive arrives as back bash before born borne closet computer does each either emacs enlightenment everyone experience fabled family for freebsd house how is its knew like mac machine no once os parents ready receive shell sitting system they this touch type unix unto wasnt with x",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://lambdaland.org/posts/2026-12-11-bicycles/",
+      "title": "Bicycles",
+      "description": "I love e-bikes. I have one that I rode quite a bit before the motor died. I could go places that I wouldn’t have been able to manage with a traditional bike. I liked…",
+      "date": "2026-12-11",
+      "topics": [
+        "cycling"
+      ],
+      "description_html": "<p>I love e-bikes. I have one that I rode quite a bit before the motor died. I could go places that I wouldn’t have been able to manage with a traditional bike. I liked…</p>",
+      "_words": "i a the to could e that they as bike bikes dont get have pedal people who able afford all an are at been before bit but day destinations died do effort even exertion fast given go it its just kid let like liked love manage match me motor motorcycle my on one places quite required ride rode school see some still take their traditional tune with wonderful wouldnt",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://lambdaland.org/posts/2026-10-01-measure/",
+      "title": "Be Careful What You Measure",
+      "description": "Goodhart’s Law states that, “when a measure becomes a target, it ceases to be a good measure.” A corollary to this that I thought of today is: Only measure that…",
+      "date": "2026-10-01",
+      "topics": [],
+      "description_html": "<p><a href=\"https://en.wikipedia.org/wiki/Goodhart%27s_law\">Goodhart’s Law</a> states that, “when a measure becomes a target, it ceases to be a good measure.” A corollary to this that I thought of today is:</p> <blockquote> <p>Only measure that which…</p></blockquote>",
+      "_words": "a measure you target are that to what and be becomes i is often some this useful can careful ceases changes comfortable consequences corollary easily good goodharts have incentives into it law make not of only organizations so states steer targets tell they think thought today turning unforeseen very way wh when which with",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "17": 1
+      }
+    }
+  ]
+}

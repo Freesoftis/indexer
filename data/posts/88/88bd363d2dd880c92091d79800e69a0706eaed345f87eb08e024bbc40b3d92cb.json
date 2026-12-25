@@ -1,0 +1,60 @@
+{
+  "url": "https://www.counting-stuff.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.counting-stuff.com/thanks-to-internet-friends/",
+      "title": "Thanks to Internet Friends.",
+      "description": "Trust a tree to knock out the Internet just as I was sitting down to write this post. So, hi from my phone! Xkcd put out a wonderful giant-sized comic on Wednesday,…",
+      "date": "2026-12-17",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>Trust a tree to knock out the Internet just as I was sitting down to write this post. So, hi from my phone!</p><p>Xkcd put out a wonderful giant-sized comic on Wednesday, ti…</p>",
+      "_words": "the a internet to of on comic from just lot my out was also aol arc as at being but childhood cool covered day down entire essentially for friends generation giant hi i in knock me met millennial modern noisy old older part people phone post probably put scary share sitting sized so this times titled touched tree trust us wanted we wednesday weird which who wonderful write xkcd",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.counting-stuff.com/quant-ux-ing-barely-structured-data/",
+      "title": "Quant UX-ing barely structured data",
+      "description": "So the Data-Crafters group had our first online get-together last week, and ~6 of us gathered to talk about deli slicers, knitting, synthetic gemstones, hotpot, and…",
+      "date": "2026-12-15",
+      "topics": [
+        "data",
+        "online-communities",
+        "data-science"
+      ],
+      "description_html": "<p><em>So the </em><a href=\"https://groups.io/g/data-crafters\"><em>Data-Crafters group</em></a><em> had our first online get-together last week, and ~6 of us gathered to talk about deli slicers, knitting, synthetic gemstones, hotpot, and o…</em></p>",
+      "_words": "the of and get in together 6 a about at been but couple crafters cup data deli doing domain environment fallen finding first fun function gathered gemstones group had help hobby hotpot if im increasingly into its ive join knitting last least life like list mailing maybe my myself next niche on online other our past plan product research slicers so sounds specific synthetic talk tea that things to us week wh work years your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.counting-stuff.com/retention-analysis-dodgy-ones-and-better-ones/",
+      "title": "Retention analysis, dodgy ones and better ones",
+      "description": "Totally unrelated to anything today, but NASA released the first images from the Nancy Grace Roman Space Telescope on Monday and they're super detailed and gorgeous.…",
+      "date": "2026-12-08",
+      "topics": [
+        "customers"
+      ],
+      "description_html": "<p><em>Totally unrelated to anything today, but NASA </em><a href=\"https://science.nasa.gov/mission/roman-space-telescope/first-images/\"><em>released the first images from the Nancy Grace Roman Space Telescope</em></a><em> on Monday and they're super detailed and gorgeous.…</em></p>",
+      "_words": "the and available be but data on one roman space telescope to with afaik after also an analyses anything as big businesses day detailed do first for from gorgeous grace heres how images important involved isnt it long make may monday more most nancy nasa note of old operations own pictures playing post probably processing released running should spin super term that theyre today totally unrelated up yet your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

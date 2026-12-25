@@ -1,0 +1,60 @@
+{
+  "url": "https://danholloran.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://danholloran.me/posts/agents-dont-remember-build-them-a-ledger",
+      "title": "Agents Don't Remember. Build Them a Ledger.",
+      "description": "Every scheduled run of my agent fleet starts from nothing. The orchestrator doesn't remember what it decided at 06:05 when it wakes up at 11:05. For most tasks…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Every scheduled run of my agent fleet starts from nothing. The orchestrator doesn't remember what it decided at 06:05 when it wakes up at 11:05. For most tasks that's…</p>",
+      "_words": "the it a 05 agent at feature is open pr state up when 06 11 about adds an and anything body building but case ci decided doesnt edge else every few fine finishes fleet follow for from github improvement in issues me memory more most my needed nothing noticed of one orchestrator project prs real remember results run scan scheduled since starts suggestions tasks taught than thats to wakes what worker",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://danholloran.me/posts/model-cascades-try-the-cheap-model-first-and-measure-the-escalations",
+      "title": "Model Cascades: Try the Cheap Model First, and Measure the Escalations",
+      "description": "Most LLM features get built on one model. You prototype on the big one because it gets the answer right, ship it, and then the invoice arrives. The obvious fix is to…",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Most LLM features get built on one model. You prototype on the big one because it gets the answer right, ship it, and then the invoice arrives. The obvious fix is to…</p>",
+      "_words": "the model to on one a and answer big check easy is it of requests send that you arrives because built cascade cheaper cost difficulty escalate every fails features few fix front get gets hard in instead invoice its labels llm most nobody obvious only optimizations part predicting prototype request right ship sidesteps small th then up way when",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://danholloran.me/posts/overnight-stock-trading-is-live-the-clock-changed-the-liquidity-didnt",
+      "title": "Overnight Stock Trading Is Live: The Clock Changed, the Liquidity Didn't",
+      "description": "On Sunday, December 6, 2026, at 9:00 p.m. Eastern, Nasdaq and NYSE Arca opened something US stock exchanges had never run before: an overnight session. From 9 p.m.…",
+      "date": "2026-12-19",
+      "topics": [
+        "crypto-exchanges",
+        "stock-market"
+      ],
+      "description_html": "<p>On Sunday, December 6, 2026, at 9:00 p.m. Eastern, Nasdaq and NYSE Arca opened something US stock exchanges had never run before: an overnight session. From 9 p.m. to…</p>",
+      "_words": "and a m the 9 p from hours is market never on stock sunday to us 00 2026 23 4 6 8 add after an arca at before can clearing day days december eastern etfs exchange exchanges existing five for had headline hour listed long maintenance nasdaq nights now nyse one opened overnight pause pre registered run session single something stocks through thursday trade trading week windows with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

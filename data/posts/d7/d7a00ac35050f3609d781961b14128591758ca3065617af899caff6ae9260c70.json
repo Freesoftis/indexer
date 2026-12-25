@@ -1,0 +1,61 @@
+{
+  "url": "https://markcarrigan.net/feed/",
+  "posts": [
+    {
+      "link": "https://markcarrigan.net/2026/12/17/ten-things-which-happened-in-my-life-in-2016/",
+      "title": "Ten things which happened in my life in 2026",
+      "description": "I’ve had Eliot’s line about having the experience but missing the meaning stuck in my head since finishing work last Friday. In the interests of ensuring I find the…",
+      "date": "2026-12-17",
+      "topics": [
+        "marathons",
+        "year-in-review",
+        "running"
+      ],
+      "description_html": " <p>I’ve had Eliot’s line about <em>having the experience but missing the meaning </em>stuck in my head since finishing work last Friday. In the interests of ensuring I find the m…</p>",
+      "_words": "in the a i of year eventful ive marathon meaning my this 5 about amazing and been broke but coffee do eliots ensuring experience feel find finishing first for friday further had half having head hour id interests last line made may miles missing never not number october on only physically ran reflecting rewarding run shops since sitting stuck such than threshold today two until very what work",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://markcarrigan.net/2026/12/16/spending-by-ai-firms-totally-outstrips-any-reasonable-expectation-of-near-term-profits/",
+      "title": "Spending by AI firms totally outstrips any reasonable expectation of near-term profits",
+      "description": "This is the most succinct statement of the bubble case I’ve found, from Ryan Cummings in the FT : Spending by the leading AI firms appears to be far outstripping any…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": " <p>This is the most succinct statement of the bubble case I’ve found, from <a href=\"https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff\">Ryan Cummings in the FT</a>:</p> <blockquote> <p>Spending by the leading AI firms appears to be far outstripping any r…</p></blockquote>",
+      "_words": "the to in ai bubble have of a about addition along and another any appears are as be bernstein build by case classic colleague cummings currently due effect enthusiasm estimated excessive expectation extraordinary far financial firms found from ft growth i investments is ive jared leading many markets most my near off others out outstripping pay previously profits reasonable requiring ryan spending statement succinct term these this with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://markcarrigan.net/2026/12/15/economic-realism-and-ai-doomerism/",
+      "title": "Economic realism and AI doomerism",
+      "description": "I increasingly find myself in a place that might be called doomer-adjacent . I was so completely wrong in my prediction that agents would prove incapable beyond a…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-risks",
+        "ai-business"
+      ],
+      "description_html": " <p>I increasingly find myself in a place that might be called <em>doomer-adjacent</em>. I was so completely wrong in my prediction that agents would prove incapable beyond a cert…</p>",
+      "_words": "that i the a im in might my there was actually adjacent agents and anything are at back be beyond by called capability certain completely continue current doomer far find frontier have ill incapable increasingly level m many models myself never now obvious of on organise past place point posed possibility prediction prove reached risks scale seriously so sophistication taking this thought thoughts to try up when which work would wrong",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

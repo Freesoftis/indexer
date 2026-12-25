@@ -1,0 +1,54 @@
+{
+  "url": "http://www.jasnell.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://jasnell.me/posts/activity-theory-and-ai",
+      "title": "Where the Understanding Lives",
+      "description": "Guide coding says the human holds the model. Activity theory…",
+      "date": "2026-12-18",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": "Guide coding says the human holds the model. Activity theory explai…",
+      "_words": "the guide it why activity and can coding enough explains for generation grow holds how human isnt means model next of open people projects says source that theory what who works",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://jasnell.me/posts/backpressure-for-humans",
+      "title": "Backpressure for Humans",
+      "description": "AI made contributions nearly free. Review is still slow, human and getting more…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "AI made contributions nearly free. Review is still slow, human and getting more…",
+      "_words": "and the about ai at bottleneck community contributions economics free getting human is it made more nearly none of paying people protecting psychology review slow still streams tell them us valuable what why without works",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://jasnell.me/posts/guide-coding",
+      "title": "Guide Coding: A Manifesto",
+      "description": "Vibe coding forgets the code exists. Guide coding is the other…",
+      "date": "2026-12-17",
+      "topics": [
+        "vibe-coding",
+        "ai-coding"
+      ],
+      "description_html": "Vibe coding forgets the code exists. Guide coding is the other way…",
+      "_words": "the coding is actually agent agents ai and code does exists forgets guide holds human legwork model other result something to understand vibe way with work you",
+      "_counts": {
+        "0": 7,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://developerlife.com/feed.xml",
+  "posts": [
+    {
+      "link": "http://developerlife.com/2026/09/25/rust-reborrowing/",
+      "title": "Rust Reborrowing, Aliasing, and Mutable References",
+      "description": "This example works, but why? Mental Model: “Variable Shadowing” Analogy 1. How Reborrowing Works Under the Hood Core Rules: Shared vs. Mutable References What If…",
+      "date": "2026-09-25",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <ul> <li><a href=\"http://developerlife.com/2026/09/25/rust-reborrowing/#this-example-works-but-why\">This example works, but why?</a> <ul> <li><a href=\"http://developerlife.com/2026/09/25/rust-reborrowing/#mental-model-variable-shadowing-analogy\">Mental Model: “Variable Shadowing” Analogy</a></li> </ul> </li> <li><a href=\"http://developerlife.com/2026/09/25/rust-reborrowing/#1-how-reborrowing-works-under-the-hood\">1. How Reborrowing Works Under the Hood</a> <ul> <li><a href=\"http://developerlife.com/2026/09/25/rust-reborrowing/#core-rules-shared-vs-mutable-references\">Core Rules: Shared vs. Mutable References</a></li> <li><a href=\"http://developerlife.com/2026/09/25/rust-reborrowing/#what-if-mutable-references-were-strictly-move-only\">What If Muta…</a></li></ul></li></ul>",
+      "_words": "the how what a borrow compiler mutable reborrowing references works 1 2 3 actually all analogy but capabilities checking compile core desugars example hood if inside interpreter is it lexical lifetimes loan means mental model move mut nll non only pausing polonius putting reborrow ref revolutionized rules shadowing shared strictly this time together trap under variable visua vs were why",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/",
+      "title": "To Async or Not to Async: Building a Rust MCP Server for rust-analyzer",
+      "description": "Pragmatism Over Dogma How We Got to “Async-by-Default” 1:1 Process Pipes vs. 1:N Network Servers 1. The End-to-End Flow 2. How MCP Layers Over LSP 3. No Need To…",
+      "date": "2026-08-22",
+      "topics": [
+        "rust",
+        "async-programming"
+      ],
+      "description_html": " <ul> <li><a href=\"http://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/#pragmatism-over-dogma\">Pragmatism Over Dogma</a></li> <li><a href=\"http://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/#how-we-got-to-async-by-default\">How We Got to “Async-by-Default”</a></li> <li><a href=\"http://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/#11-process-pipes-vs-1n-network-servers\">1:1 Process Pipes vs. 1:N Network Servers</a> <ul> <li><a href=\"http://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/#1-the-end-to-end-flow\">1. The End-to-End Flow</a></li> <li><a href=\"http://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/#2-how-mcp-layers-over-lsp\">2. How MCP Layers Over LSP</a></li> <li><a href=\"http://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/#3-no-need-to-multiplex-over-stdio\">3. No Need To Multi…</a></li></ul></li></ul>",
+      "_words": "1 over the thread 3 to 2 async dogma end how mcp pragmatism stdio tool we 4 advantages architecture build by channel choosing cold default deterministic drainer flow got illusion layers loop lsp main millisecond multiplex n need network no of pipes process reader request response right servers stack starts stderr stdout sub sync teardown traces transparent via vs when",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/",
+      "title": "Build with Naz : High-Performance Flat 2D Arrays in Rust (SIMD, L1 Cache)",
+      "description": "Overview YouTube video for this article Quick Summary for Developers Project Setup The Simple Approach The 1D Solution Ergonomic Array Access ( Index and IndexMut )…",
+      "date": "2026-07-14",
+      "topics": [
+        "rust",
+        "performance"
+      ],
+      "description_html": " <ul> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#overview\">Overview</a></li> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#youtube-video-for-this-article\">YouTube video for this article</a></li> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#quick-summary-for-developers\">Quick Summary for Developers</a></li> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#project-setup\">Project Setup</a></li> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#the-simple-approach\">The Simple Approach</a></li> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#the-1d-solution\">The 1D Solution</a> <ul> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#ergonomic-array-access-index-and-indexmut\">Ergonomic Array Access (<code>Index</code> and <code>IndexMut</code>)</a></li> </ul> </li> <li><a href=\"http://developerlife.com/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/#the-2d-iteration-trap\">The…</a></li></ul>",
+      "_words": "the for screen 1 3 benchmarks memory simd 1d 2 2d 4 5 6 access and approach array article cache clear compositing cpu developers diff ergonomic hardware how index indexmut it iteration note of on operations overhead overview performance prefetching primitive project proving quick raw read rule scroll setup simple solution staircase step summary this thumb trap types unlocking vectorization video with works youtube",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

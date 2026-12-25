@@ -1,0 +1,55 @@
+{
+  "url": "https://abhiroop.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://abhiroop.github.io/ML-Compilers/",
+      "title": "Navigating the Fragmented World of Machine Learning Compilers",
+      "description": "Machine Learning and AI have taken over the world, with LLMs diffusing into our software development toolchains, search engines, travel planners and almost every…",
+      "date": "2026-09-04",
+      "topics": [
+        "compilers"
+      ],
+      "_words": "and our software being compiler over taken toolchains a ai almost an are arithmetic average been by called containing control curiosity deployed development diffusing engineer engines every facet flow functions has have how however in instructions into involve language learning lives llms loops machine models my of other planners programming recursion search so the these traditional travel var with world would",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://abhiroop.github.io/remember/",
+      "title": "Remember why you started",
+      "description": "I think that it’s extraordinarily important that we in computer science keep fun in computing. When it started out, it was an awful lot of fun. Of course, the paying…",
+      "date": "2025-07-09",
+      "topics": [
+        "cs-education",
+        "computers"
+      ],
+      "_words": "we and i in of think began for fun it responsible that the them to were a after an are as awful complaints computer computing course customers directions dont error every extraordinarily feel free got if important its keep keeping lot machines new now off out paying perfect really science seriously setting shafted started stretching successful take their then these use was when while",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://abhiroop.github.io/Equality/",
+      "title": "On Equality",
+      "description": "One of the most fundamental notions in type theory is equality. There are various forms of equality, including propositional equality , judgmental equality , typal…",
+      "date": "2025-03-19",
+      "topics": [
+        "type-systems"
+      ],
+      "_words": "equality of in the to concept notions theory type a all among and any are at attempting believe best blog book build could cover deep easily expand exploration extensional forms fundamental goes homotopy i including instead intensional is its judgmental key length list most on once one others path post propositional there these this typal various",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

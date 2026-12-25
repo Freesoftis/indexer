@@ -1,0 +1,55 @@
+{
+  "url": "https://andrewshell.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://andrewshell.org/2026/12/discover-aggregator-debate/",
+      "title": "The Discover Debate and Why I Lean the Other Way",
+      "description": "Andy Sylvester recently brought to my attention via his post Concerning public display of RSS feed lists a rabbit hole leading to a thread on 32-Bit Cafe where…",
+      "date": "2026-12-18",
+      "topics": [
+        "rss"
+      ],
+      "description_html": "<p>Andy Sylvester recently brought to my attention via his post <a href=\"https://andysylvester.com/2026/12/09/concerning-public-display-of-rss-feed-lists/\">Concerning public display of RSS feed lists</a> a rabbit hole leading to a thread on 32-Bit Cafe where people…</p>",
+      "_words": "a to my about feed in public rss 32 accessible aggregator andy anyone around as attention bit bo brought cafe concerning context discover discussion display easily for having his hole including instance is issues its leading legal like lists lively make me moral of on people permission personal philosophy post pretty rabbit recently seems site someones specifically sweet sylvester the this thread via vs were where which without writing",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://andrewshell.org/2026/12/im-really-bummed-out-by/",
+      "title": null,
+      "description": "In reply to The end of Anna's Archive. I'm really bummed out by the shuttering of Anna's…",
+      "date": "2026-12-17",
+      "topics": [
+        "web-archiving",
+        "archiving"
+      ],
+      "description_html": "<p>In reply to <a href=\"https://annas-archive.pk/\">The end of Anna's Archive.</a></p> <p>I'm really bummed out by the shuttering of Anna's Ar…</p>",
+      "_words": "a annas archive of the harder in its to and bummed by content day drm empowerment end for from getting i im light like out paid really remove reply resources sad shining shuttering user was where world",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://andrewshell.org/2026/12/dave-winer-on-intelligent-machines-with-leo-laporte/",
+      "title": "Dave Winer on Intelligent Machines with Leo Laporte",
+      "description": "Dave Winer joins Leo Laporte on the…",
+      "date": "2026-12-03",
+      "topics": [
+        "tech-people",
+        "podcasts"
+      ],
+      "description_html": "Dave Winer joins Leo Laporte on the Int…",
+      "_words": "on the baba call dave episode intelligent joins laporte leo machines me podcast they watch winer youtube",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

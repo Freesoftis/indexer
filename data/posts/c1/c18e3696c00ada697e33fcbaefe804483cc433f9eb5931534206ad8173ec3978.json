@@ -1,0 +1,59 @@
+{
+  "url": "http://blogcampaigning.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "http://blogcampaigning.com/blog/your-ai-ad",
+      "title": "Nobody Wants Your Generative AI Ad.",
+      "description": "Generative AI is the future of the world. By next week, all white collar jobs will be gone. In less than three weeks, humanoid robots will be doing our manual work.…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai",
+        "ai-risks"
+      ],
+      "description_html": "<p><strong>Generative AI is the future of the world. </strong></p><p><strong>By next week, all white collar jobs will be gone. </strong></p><p><strong>In less than three weeks, humanoid robots will be doing our manual work. </strong></p><p><strong>W…</strong></p>",
+      "_words": "ai be is of or that the a dont generative in like three to well will all apocalypse are being but by collar companies crash doing economically economy either first forced four future gone have humanoid if induced jobs leisure less life living manual most my next our people post robots rogue scarcity society something sort succumbed than thought unfeasible week weeks white work world worlds",
+      "_counts": {
+        "0": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "http://blogcampaigning.com/blog/2025/8/30/ley-lines-14",
+      "title": "LEY LINES 14: Climate Change, Poetry, and The Politics Of The Future",
+      "description": "Greetings, Wanderer. Welcome back to Ley Lines, a regular series of miscellaneous things that I come across that interest, inspire, or intrigue me. Writing these…",
+      "date": "2026-12-03",
+      "topics": [
+        "poetry"
+      ],
+      "description_html": " <p>Greetings, Wanderer. </p><p>Welcome back to <a href=\"https://blogcampaigning.com/ley-lines\">Ley Lines, a regular series of miscellaneous things that I come across</a> that interest, inspire, or intrigue me. Writing these post…</p>",
+      "_words": "of a and the i 1 has is or that to writing 3 43 53 about across active also as back being but by come conscious consumer end friend from gets greetings hes inspire interest intrigue it just ley lines love me memorize mine miscellaneous more observe ongoing part plan poems posts practice read regular said series sharing there these things think time tougher wanderer way welcome what with xanadu year yo",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://blogcampaigning.com/blog/worlds-best-scifi",
+      "title": "Parker’s Favourite Science Fiction Books",
+      "description": "Every few years I write a slightly updated version of my favourite Science Fiction books. I’m obsessed with Science Fiction. It’s almost all I read. I used to run a…",
+      "date": "2026-11-03",
+      "topics": [
+        "fiction",
+        "reading",
+        "science-fiction"
+      ],
+      "description_html": "<p>Every few years I write a slightly updated version of my favourite Science Fiction books.</p><p>I’m obsessed with Science Fiction. It’s almost all I read. I used to run a Sc…</p>",
+      "_words": "i a and here the to about few fi fiction for love my of our read sci science absolutely ai all almost being bo book books can club contest covered criteria cyberpunk every favourite from genre have im in is it its ive like list more obsessed on posts previously reviews run see short should slightly some story that this understand updated used vancouver version we why with write years you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

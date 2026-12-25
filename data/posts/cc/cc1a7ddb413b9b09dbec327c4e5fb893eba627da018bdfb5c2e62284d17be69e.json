@@ -1,0 +1,59 @@
+{
+  "url": "https://therealadam.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://therealadam.com/2026/12/13/plonk-and-forget.html",
+      "title": "Plonk and forget",
+      "description": "A few months back, I got myself a guitar and amp. They are by no means fancy (Squier Telecaster, Boss practice amp), but they are excellent at two things that, it…",
+      "date": "2026-12-13",
+      "topics": [
+        "guitars"
+      ],
+      "description_html": "<p>A few months back, I got myself a guitar and amp. They are by no means fancy (Squier Telecaster, Boss practice amp), but they are excellent at two things that, it tur…</p>",
+      "_words": "are a amp at no to and but done guitar i it nice out the they when away back boss buying by can classic crucial dont excellent fancy few file files go got idle im immediately in its look looking looks means months myself on or organize paperwork pick plonk practice pull requests save sitting squier switch t telecaster that thats there theyre things tools turns two up way you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://therealadam.com/2026/11/30/my-best-nearly-unique-idea.html",
+      "title": null,
+      "description": "My best (nearly unique) idea about this whole agent coding thing is that the very first thing in your AGENTS/CLAUDE.md file should be something like I am meatbag and…",
+      "date": "2026-12-01",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>My best (nearly unique) idea about this whole agent coding thing is that the very first thing in your <code>AGENTS/CLAUDE.md</code> file should be something like <a href=\"https://github.com/therealadam/dotfiles/blob/main/claude/CLAUDE.md#interaction\">I am meatbag and…</a></p>",
+      "_words": "to as you agents and is it themselves thing things weird your about agent am are be best beyond calling clankers claude clinker coding constantly context english file first firstly fun going have heres i idea if in know lets like makes may md meatbag more my nearly peculiar read refer referring repai secondly should something stilted that the their they theyre this unique very well were when whole why window",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://therealadam.com/2026/11/24/you-can-just-do-research.html",
+      "title": "You can just do research",
+      "description": "But this isn’t really about the software. It’s about what software promises us—that it will help us become who we want to be, living the lives we find most…",
+      "date": "2026-11-24",
+      "topics": [
+        "software",
+        "research",
+        "hobbies"
+      ],
+      "description_html": "<blockquote> <p>But this isn’t really about the software. It’s about what software promises us—that it will help us become who we want to be, living the lives we find most meaningful…</p></blockquote>",
+      "_words": "about its the to it a and be describe of seems software that us we activity as because become but comes credentials find formal from fulfilling fun fundamentally has help idea idiosyncratic inquiry intellectual interest isnt just kind learning leisure life lives living me meaningful most not passion play promises reading really research stayed this w want what where who will with",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

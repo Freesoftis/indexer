@@ -1,0 +1,59 @@
+{
+  "url": "https://www.conradakunga.com/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://conradakunga.com/blog/using-openapi-with-results-in-aspnet/",
+      "title": "Using OpenAPI With Results In ASP.NET",
+      "description": "This post, Using OpenAPI With Results In ASP.NET , was originally posted on the blog Conrad Akunga - Building Software In .NET on Sunday, Dec 13, 2026 In a previous…",
+      "date": "2026-12-13",
+      "topics": [
+        "openapi"
+      ],
+      "description_html": " <h5><b>This post, <a href=\"https://conradakunga.com/blog/using-openapi-with-results-in-aspnet/\">Using OpenAPI With Results In ASP.NET</a>, was originally posted on the blog <a href=\"https://conradakunga.com/blog/\">Conrad Akunga - Building Software In .NET</a> on Sunday, Dec 13, 2026</b></h5> <p>In a previous po…</p>",
+      "_words": "in net the and asp post at between difference get is ok on openapi results that this typedresults using we 13 2026 a akunga benefit benefits blog building conrad dec documentation for free how immediate look looked of one originally posted previous result retaining same saw software sunday to typedresult was what while will with you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://conradakunga.com/blog/using-apt-vs-apt-get/",
+      "title": "Using apt vs apt-get",
+      "description": "This post, Using apt vs apt-get , was originally posted on the blog Conrad Akunga - Building Software In .NET on Saturday, Dec 12, 2026 If you use Linux, especially…",
+      "date": "2026-12-12",
+      "topics": [
+        "package-managers"
+      ],
+      "description_html": " <h5><b>This post, <a href=\"https://conradakunga.com/blog/using-apt-vs-apt-get/\">Using apt vs apt-get</a>, was originally posted on the blog <a href=\"https://conradakunga.com/blog/\">Conrad Akunga - Building Software In .NET</a> on Saturday, Dec 12, 2026</b></h5> <p>If you use Linux, especially <a href=\"https://www.debian.org/\">De…</a></p>",
+      "_words": "apt you get or documentation install of on one software tell use will yourpackagehere 12 2026 akunga an blog building can conrad debian dec derivatives especially if in installing into issue its like likely linux managers net originally os other package pi post posted raspberry run saturday some th the this two ubuntu uninstalling using vs was when while youve",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://conradakunga.com/blog/running-dotnet-on-alpine-linux/",
+      "title": "Running dotnet On Alpine Linux With dotnetup",
+      "description": "This post, Running dotnet On Alpine Linux With dotnetup , was originally posted on the blog Conrad Akunga - Building Software In .NET on Friday, Dec 11, 2026 In our…",
+      "date": "2026-12-11",
+      "topics": [
+        "linux",
+        "dotnet"
+      ],
+      "description_html": " <h5><b>This post, <a href=\"https://conradakunga.com/blog/running-dotnet-on-alpine-linux/\">Running dotnet On Alpine Linux With dotnetup</a>, was originally posted on the blog <a href=\"https://conradakunga.com/blog/\">Conrad Akunga - Building Software In .NET</a> on Friday, Dec 11, 2026</b></h5> <p>In our pr…</p>",
+      "_words": "the dotnetup in on post we alpine as at linux manager net of this toolchain ubuntu 11 2026 a akunga and blog building configuring conrad dec distribution dotnet follows footprint for friday how image installing is look looked much originally our posted previous running same set smaller software there time to up used using was wherea will with writing",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

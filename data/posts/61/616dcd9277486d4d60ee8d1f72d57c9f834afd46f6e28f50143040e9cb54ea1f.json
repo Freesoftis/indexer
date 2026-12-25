@@ -1,0 +1,48 @@
+{
+  "url": "https://mishtalk.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://mishtalk.com/economics/alternate-reality-does-putin-know-where-the-real-ukraine-front-like-is/",
+      "title": "Alternate Reality: Does Putin Know Where the Real Ukraine Front Like Is?",
+      "description": "Putin is off…",
+      "date": "2026-12-19",
+      "topics": [
+        "russia-ukraine"
+      ],
+      "description_html": "Putin is off by…",
+      "_words": "as 21 by in is miles much off places putin",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://mishtalk.com/economics/trumps-approval-rating-is-below-50-percent-on-everything-including-immigration/",
+      "title": "Trump’s Approval Rating Is Below 50 Percent on Everything Including Immigration",
+      "description": "Marquette University…",
+      "date": "2026-12-18",
+      "topics": [
+        "immigration"
+      ],
+      "description_html": "Marquette University ha…",
+      "_words": "a discuss great has lets marquette of over polls set time university",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://mishtalk.com/economics/the-last-remaining-sp-500-chart-gaps-are-poised-to-fill/",
+      "title": "The Last Remaining S&P 500 Chart Gaps Are Poised to Fill",
+      "description": "The S&P 500 has a date with 6,500 then 5,500. Time unknown but likely sooner than later. My long-term…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "The S&amp;P 500 has a date with 6,500 then 5,500. Time unknown but likely sooner than later. My long-term rea…",
+      "_words": "500 gaps that the a 5 6 above am believer but can date eventually fill firm for get happen has high however i index knows later likely long market my occur open p quite readers s sooner stock term than then time to understanding underwater unknown waiting when with you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "5": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://alexbrodt.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://alexbrodt.com/ai-saved-a-developer-two-hours",
+      "title": "AI already writes the code. What’s left to put in the proposal?",
+      "description": "The other day I was talking with some friends about how easy it is to build software with AI now. Even people who didn’t write a line of code for years are back to…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>The other day I was talking with some friends about how easy it is to build software with AI now. Even people who didn’t write a line of code for years are back to pr…</p>",
+      "_words": "the a i to who ai are for how in it me of people with about agents all already and apps back before bit build clients code coded conversation day didnt do easy even excited friends had have if imagine is like line making middle never now offer other our own presales programming question same showing software some someone talking team thats their there tools uncomfortable use uses was we what works wr write years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://alexbrodt.com/book-on-earth-as-it-is-beneath-ana-paula-maia",
+      "title": "On Earth As It Is Beneath - Ana Paula Maia",
+      "description": "I just finished reading On Earth As It Is Beneath, by Ana Paula Maia. I had high expectations for this book, especially because I really enjoy reading about prisons…",
+      "date": "2026-12-07",
+      "topics": [
+        "book-reviews",
+        "prisons"
+      ],
+      "description_html": "<p>I just finished reading On Earth As It Is Beneath, by Ana Paula Maia. I had high expectations for this book, especially because I really enjoy reading about prisons a…</p>",
+      "_words": "i the and about had reading this almost an ana are as author because beneath book books but by carandiru colony cruelty daily de disappointed earth enjoy especially estacao expectations experiences finished for forgotten great high in is isolated it just like maia memorias negle of on part paula penal place prison prisons really routine show sobrevivente story system takes time to um understand violence wanted was what where with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://alexbrodt.com/book-poor-folk-fyodor-dostoevsky",
+      "title": "Poor Folk - Fyodor Dostoevsky",
+      "description": "I read Poor Folk by Fyodor Dostoevsky. It was the first book of his I ever read and by coincidence it was also the first novel he published back in 1846. The whole…",
+      "date": "2026-11-24",
+      "topics": [
+        "book-reviews",
+        "russia"
+      ],
+      "description_html": "<p>I read Poor Folk by Fyodor Dostoevsky. It was the first book of his I ever read and by coincidence it was also the first novel he published back in 1846.</p> <p>The whole bo…</p>",
+      "_words": "the and book i in was by first it letters live of read their to 1846 affection almost also anxieties back be between both but close coincidence develops didnt dostoevsky each ever exchange extraordinary extreme folk fyodor happens he his honest is made makar meet moo much never not novel other poor poverty published routine story that these they think through two varvara very whole",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

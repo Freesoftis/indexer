@@ -1,0 +1,59 @@
+{
+  "url": "https://www.allthingsdemo.com/resources?format=rss",
+  "posts": [
+    {
+      "link": "https://www.allthingsdemo.com/resources/terminal-simulator-for-navattic-demos",
+      "title": "Terminal simulator for Navattic demos",
+      "description": "I built a browser-based terminal simulator to speed up creating Navattic demos. The output is specifically optimized for Navattic capture, ensuring clean recordings…",
+      "date": "2026-02-04",
+      "topics": [
+        "terminals",
+        "command-line"
+      ],
+      "description_html": "<p>I built a browser-based terminal simulator to speed up creating Navattic demos. The output is specifically optimized for Navattic capture, ensuring clean recordings w…</p>",
+      "_words": "terminal a browser in navattic the up with allthingsdemo and appear based built capture clean click com commands creating dealing demo demos directly during ensuring environments features for friction here https i interactions is it just key like live mistakes of on optimized or output outputs real realistic recordings script sequences sessions setting simulate simulator specifically speed that to typing use usual without your",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.allthingsdemo.com/resources/low-code-is-dead-long-livecode-how-i-replaced-low-code-by-an-llm",
+      "title": "Low-code is dead. Long live…code? How I replaced low-code by an LLM.",
+      "description": "Written by a human. Edited by rlnorthcutt . Grammar fixes by Grammarly. “ tldr; I’ve replaced low-code with LLM code. Read below for a full prompt history of a…",
+      "date": "2024-12-27",
+      "topics": [
+        "ai-coding",
+        "programming"
+      ],
+      "description_html": "<p>Written by a human. Edited by <a href=\"https://github.com/rlnorthcutt\">rlnorthcutt</a>. Grammar fixes by Grammarly.</p> <blockquote> “tldr; I’ve replaced low-code with LLM code. Read below for a full prompt history of a build.” </blockquote> <p>…</p>",
+      "_words": "a code low of by for the appsmith i ive site using acquia acquias acquisition advocated and app ar at became been below build builder builders called cohesion continued day drupal edited fan fixes full grammar grammarly hat heavily history huge human last little llm made many prompt read red replaced rlnorthcutt saas studio template things this tldr to which with written year",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.allthingsdemo.com/resources/full-saas-app-with-appsmith-and-pocketbase",
+      "title": "Full SaaS App with Appsmith and Pocketbase",
+      "description": "Next generation low code tools are really powerful - no longer they are low grade testing toys to build prototypes. You can now build powerful external or internal…",
+      "date": "2024-03-13",
+      "topics": [
+        "apps",
+        "app-development",
+        "self-hosting"
+      ],
+      "description_html": "<p>Next generation low code tools are really powerful - no longer they are low grade testing toys to build prototypes. You can now build powerful external or internal ap…</p>",
+      "_words": "and appsmith pocketbase to a are build for i low powerful really saas the tools about an anywhere application apps awesome because built can code database easy executable external fledged fully generation grade in interface internal is it its learn longer more next no now of one open or prototypes run runs single so source supabase super testing they those toys wanted with you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

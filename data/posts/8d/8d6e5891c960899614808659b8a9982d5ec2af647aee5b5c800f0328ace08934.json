@@ -1,0 +1,55 @@
+{
+  "url": "https://fanpu.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://fanpu.io/blog/2026/a-tale-of-two-regimes-adams-epsilon/",
+      "title": "A Tale of Two Regimes: Adam’s ε",
+      "description": "The canonical perception towards \\(\\varepsilon\\) in Adam/AdamW is a machine epsilon value to avoid numerical divide-by-zero errors. However, when gradients become…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>The canonical perception towards \\(\\varepsilon\\) in Adam/AdamW is a machine epsilon value to avoid numerical divide-by-zero errors. However, when gradients become sma…</p>",
+      "_words": "adam with actually as can eta gradients in is the this varepsilon when a adamw are avoid become behave by canonical choice descent differently divide doing during dynamics e either enough epsilon errors how however i influence larger late learning machine momentum much numerical of optimizer or perception post rate see sgd sign size small stage step than to towards training value we what zero",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://fanpu.io/blog/2026/notes-on-hyperparameter-tuning/",
+      "title": "Hyperparameter Tuning on Small Transformer Models",
+      "description": "Hyperparameter Tuning with Educated Priors At the scale of today’s expensive training runs, one can no longer rely on classical hyperparameter tuning techniques like…",
+      "date": "2026-12-15",
+      "topics": [
+        "machine-learning",
+        "transformers"
+      ],
+      "description_html": "<h2>Hyperparameter Tuning with Educated Priors</h2> <p>At the scale of today’s expensive training runs, one can no longer rely on classical hyperparameter tuning techniques like…</p>",
+      "_words": "the with decay how hyperparameter hyperparameters is of post this to tuning and at bayesian by can choose classical each educated expensive explore explores far for grid importance important in interact knob learning like little longer most no not on one optimal optimization or other priors rate rely runs scale schedulers search sensitive techniques they todays too training tune various very we weight will",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://fanpu.io/blog/2026/adamw-weights-are-an-ema-of-optimizer-updates/",
+      "title": "AdamW Weights Are an EMA of Optimizer Updates",
+      "description": "This is perhaps not surprising given the EMA-style updates for the momentum and second-moment buffers, but here we analyze it formally. Let \\(\\hat{m}_t, \\hat{v}_t\\)…",
+      "date": "2026-11-23",
+      "topics": [
+        "llms",
+        "statistics"
+      ],
+      "description_html": "<p>This is perhaps not surprising given the EMA-style updates for the momentum and second-moment buffers, but here we analyze it formally.</p> <p>Let \\(\\hat{m}_t, \\hat{v}_t\\) b…</p>",
+      "_words": "t hat the moment second and is m momentum u v we weight 1 adams analyze around at be bias buffers but by coordinate corrected decay decoupled each ema estimates for formally frac given has have here in it let means normalization normalized not our perhaps raw size sqrt statistics step style surprising that this timestep update updates varepsilon w with",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

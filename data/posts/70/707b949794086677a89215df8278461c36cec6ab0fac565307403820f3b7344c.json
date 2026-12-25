@@ -1,0 +1,54 @@
+{
+  "url": "https://gentang.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://gentang.github.io/en/blog/codex-safety/",
+      "title": "Is Codex Safe? What 38 Windows Tests Reveal About Risks, Sandbox Modes, and Safe Use",
+      "description": "Codex can create presentations, translate PDFs, organize documents, and change code. What files,…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "Codex can create presentations, translate PDFs, organize documents, and change code. What files,…",
+      "_words": "and can 38 access along approvals built change code codex create devices documents drawing everyday explain files for how in it its limits on organize other pdfs permissions presentations protection sandbox set software tests the to translate way we what windows work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://gentang.github.io/en/blog/workbuddy-safety/",
+      "title": "Is WorkBuddy Safe? What 38 Windows Tests Tell Us About File Protection, Program Permissions, and Safe Use",
+      "description": "If a folder survives deletion, are its permissions and the contents of your screen safe…",
+      "date": "2026-12-18",
+      "topics": [
+        "testing",
+        "sandboxing"
+      ],
+      "description_html": "If a folder survives deletion, are its permissions and the contents of your screen safe t…",
+      "_words": "and in folder its of the 38 a approvals are built case contents deletion drawing execution explain how if keep limits on permissions place protect rules safe sandbox screen survives tests to too we what windows workbuddy worst your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://gentang.github.io/en/blog/dsh-safety/",
+      "title": "Is DSH Safe? What 38 Windows Tests Tell Us About Workspaces, Approvals, and Safe Use",
+      "description": "Do a workspace and approval prompts keep your other files and software safe?…",
+      "date": "2026-12-18",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "Do a workspace and approval prompts keep your other files and software safe?…",
+      "_words": "and a workspace 38 access after approval broader do drawing dsh explain files folder keep limits needed of on other permissions program prompts protection receives safe software still tests the we windows your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

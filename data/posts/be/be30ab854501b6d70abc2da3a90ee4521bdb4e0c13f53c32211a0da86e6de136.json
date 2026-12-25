@@ -1,0 +1,57 @@
+{
+  "url": "https://www.irisclasson.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.irisclasson.com/2026/04/07/error-compileappmanifest-task-failed-unexpectedly/",
+      "title": "Error CompileAppManifest Task Failed Unexpectedly",
+      "description": "Iris Classon - In Love with Code https://www.irisclasson.com/2026/04/07/error-compileappmanifest-task-failed-unexpectedly/ - Hope you’ve had a lovely Easter! I…",
+      "date": "2026-04-07",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "Iris Classon - In Love with Code https://www.irisclasson.com/2026/04/07/error-compileappmanifest-task-failed-unexpectedly/ -<p>Hope you’ve had a lovely Easter! I caught…</p>",
+      "_words": "the a i and code easter flu for got had in week 04 07 2026 after am around at attempting away back base been before build but by came caught changes classon com compileappmanifest did error failed few finally follow hope hours https iris irisclasson love lovely means over plus pull quite recovering running screen staring still task there time to two unexpectedly updates various was which with work www youve",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.irisclasson.com/2026/03/31/fourth-edition-a-history-of-.net-web-development/",
+      "title": "Fourth Edition: A History of .NET Web Development",
+      "description": "Iris Classon - In Love with Code https://www.irisclasson.com/2026/03/31/fourth-edition-a-history-of-.net-web-development/ - The fourth edition of my .NET web…",
+      "date": "2026-03-31",
+      "topics": [
+        "dotnet"
+      ],
+      "description_html": "Iris Classon - In Love with Code https://www.irisclasson.com/2026/03/31/fourth-edition-a-history-of-.net-web-development/ -<p>The fourth edition of my .NET web developme…</p>",
+      "_words": "development in net the web com edition fourth has history https of 03 2000s 2026 31 4thed a and applications best book build capabilities changing classon code demands each early evolved historyofnetwebdevelopment how inception introduced iris irisclasson is its leanpub love my new out platform practices release reshaped responded significantly since to today understanding we with www",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.irisclasson.com/2026/03/29/github-copilot-model-training/",
+      "title": "GitHub Copilot Model Training",
+      "description": "Iris Classon - In Love with Code https://www.irisclasson.com/2026/03/29/github-copilot-model-training/ - A little reminder for those of you who haven’t logged in to…",
+      "date": "2026-03-29",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "Iris Classon - In Love with Code https://www.irisclasson.com/2026/03/29/github-copilot-model-training/ -<p>A little reminder for those of you who haven’t logged in to Gi…</p>",
+      "_words": "github copilot for in model you a april data interaction on to training update using your 03 2026 24 24th 29 account ai and be can change classon code com havent here https important iris irisclasson little logged love manage of opt out preferences reminder review setting settings start the their this those train unless well while who will with www",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

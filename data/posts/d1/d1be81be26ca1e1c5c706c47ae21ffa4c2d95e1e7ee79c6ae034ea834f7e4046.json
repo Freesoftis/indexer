@@ -1,0 +1,55 @@
+{
+  "url": "https://www.arunkant.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.arunkant.com/posts/building-a-toy-llm/",
+      "title": "Building a Toy GPT from Scratch in PyTorch",
+      "description": "Have you ever wondered what actually happens inside ChatGPT? I did. So I decided to build the smallest possible version from scratch in PyTorch. No libraries, no…",
+      "date": "2026-07-24",
+      "topics": [
+        "llms",
+        "chatgpt"
+      ],
+      "_words": "the will a i model you and build have it module no one to we actually at by character chatgpt clear code dataset decided did do each end ever from happens in inside into is just language larger learn level libraries llm matrices notebook once possible post pre pytorch scratch shakespeare smallest snap so thing this time tiny trained understand used version weights what wondered working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.arunkant.com/posts/cuda-from-ground-up/",
+      "title": "CUDA from the Ground Up",
+      "description": "Contents Introduction Anatomy of a Kernel Threads, Blocks, and Grids The Memory Model Two-Dimensional Grids The halo problem Checking for Errors Matrix…",
+      "date": "2026-06-30",
+      "topics": [
+        "cuda"
+      ],
+      "_words": "memory the and bank coalescing conflicts cuda grids introduction to warp a anatomy asynchronous before blocks c++ checking conclusion contents dimensional divergence errors execution fix for from global go going ground halo have if is kernel look matrix model modern multiplication next of padding parallel problem reduction shared shuffle st streams threads tiling two up where with written you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.arunkant.com/posts/co-authored-by-claude/",
+      "title": "How to Stop Claude from Ghostwriting Your Git History (And Fix It If It Already Did)",
+      "description": "Contents The “Almost” Solutions The Ultimate Fix: git filter-repo Step 1: Install git filter-repo Step 2: The Magic One-Liner Step 3: Re-link and Force Push…",
+      "date": "2026-06-01",
+      "topics": [
+        "git"
+      ],
+      "_words": "the a step ai and commit filter git magic of repo writes youve 1 2 3 almost assistants at attributions been block boilerplate but code coding contents even experienced fix for force future histor history i if install lately liner link looked message moment my neat on one perfect preventing probably push quick re recently repositorys rewriting solutions structures that ultimate using warning where you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

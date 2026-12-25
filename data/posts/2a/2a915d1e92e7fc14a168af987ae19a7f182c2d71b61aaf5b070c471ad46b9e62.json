@@ -1,0 +1,60 @@
+{
+  "url": "https://www.arpitjalan.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.arpitjalan.com/posts/starship-dawn-a-dark-theme-for-omarchy/",
+      "title": "Starship Dawn, a dark theme for Omarchy",
+      "description": "I am quite fussy about my wallpaper for someone who spends most of the day with a terminal open next to an editor. That’s Starship Dawn , a dark theme I made for…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>I am quite fussy about my wallpaper for someone who spends most of the day with a terminal open next to an editor.</p> <a href=\"https://www.arpitjalan.com/images/starship-dawn/preview.svg\"> </a> <p>That’s <a href=\"https://github.com/arpitjalan/omarchy-starship-dawn\">Starship Dawn</a>, a dark theme I made for <a href=\"https://omarchy.org/\">Omarc…</a></p>",
+      "_words": "the of a dawn for my 14 editor flight i in omarchy on starship thats theme wallpaper about along am an bottom calls can dark day desktop first free fussy goes grass half illustration is it ive left lifting made most next off open photograph picker quite right rocket screen see so someone spacexs spends strip terminal theres to where who with you",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.arpitjalan.com/posts/pipal-root-an-agent-first-development-server/",
+      "title": "Pipal Root, an agent-first development server",
+      "description": "I run Pipal, my AI harness, on the same cloud server as my notes . I used to set that server up with a series of Bash scripts over SSH. Now I use Pipal Root , one Go…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents",
+        "sudo",
+        "ai-coding"
+      ],
+      "description_html": "<p><a href=\"https://root.pipalai.org/\"></a></p> <p>I run Pipal, my AI harness, on the same cloud server as <a href=\"https://www.arpitjalan.com/posts/finding-my-way-around-zennotes/\">my notes</a>. I used to set that server up with a series of Bash scripts over SSH. Now I use <a href=\"https://root.pipalai.org/\">Pipal Root</a>, one Go bi…</p>",
+      "_words": "a i the for my on root server agent at its machine now over pipal set that to up with ai and anything applies as bash before binary built changed cloud code coding first fresh github go goes had harness is it me monday moved notes of one own person plan point repository run same scripts series shows ssh t terminal ubuntu use used weekend who you your",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://www.arpitjalan.com/posts/shade-a-darker-side-of-pipal/",
+      "title": "Shade, a darker side of Pipal",
+      "description": "I love Linux terminals and the tinkering spirit of ’90s hacker culture. When I change a few colors and pick a font I like, even a bare prompt starts to feel like…",
+      "date": "2026-12-08",
+      "topics": [
+        "shaders"
+      ],
+      "description_html": "<p>I love Linux terminals and the tinkering spirit of ’90s hacker culture. When I change a few colors and pick a font I like, even a bare prompt starts to feel like home…</p>",
+      "_words": "i a to the and pipal shade feel for hacker like made of that this when 90s all bare borrowed change chat colors comes culture darker do even explained few first font from have home how idea install is it last linux llms love new now open paragraph pick post prompt screen see side so spirit starts term terminals theme tinkering too wanted way web with wrote you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

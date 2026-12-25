@@ -1,0 +1,56 @@
+{
+  "url": "https://brainbaking.com/index.xml",
+  "posts": [
+    {
+      "link": "https://brainbaking.com/post/2026/12/emacs-conf-2026-aftermath/",
+      "title": "EmacsConf 2026: The Aftermath",
+      "description": "EmacsConf 2026 happened last weekend and I’ve had the privilege to give a talk on how to leverage auto backups. This post is a dump of the other talks I found…",
+      "date": "2026-12-18",
+      "topics": [
+        "backups"
+      ],
+      "description_html": " <p>EmacsConf 2026 <a href=\"https://brainbaking.com/post/2026/12/emacs-conf-2026/\">happened last weekend</a> and I’ve had the privilege to give a talk on how to leverage auto backups. This post is a dump of the other talks I found interes…</p>",
+      "_words": "the a of to 2026 and have i interesting ive talks as auto backups basically be because by can discover discussions dump editor emacsconf filtered found fun give had happened heres how in is it l last learned leverage live many members most new now on one online other out page panel post posted privilege said scroll so sure talk text that thats things this through topics videos way weekend what with you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://brainbaking.com/post/2026/12/dear-student-please-start-on-time/",
+      "title": "Dear Student, Please Start Your Assignment On Time",
+      "description": "This week marked the deadline of a Java project for our second-year bachelor applied computer science students. During grading, I noticed a pattern I’ve witnessed…",
+      "date": "2026-12-15",
+      "topics": [
+        "teaching",
+        "grading"
+      ],
+      "description_html": " <p>This week marked the deadline of a Java project for our second-year bachelor applied computer science students. During grading, I noticed a pattern I’ve witnessed bef…</p>",
+      "_words": "a the in more and before i of on students this time 2020 analysis applied are bachelor background bad bit commits committing computer conference counted days deadline during for frequently grades grading if interested ive java late less likely marked noticed number our pattern proceedings project published receive report science second sefi simply starting study they thorough to was week witnessed worked year youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://brainbaking.com/post/2026/12/emacs-conf-2026/",
+      "title": "This Weekend Is EmacsConf 2026",
+      "description": "This is a gentle reminder to throw any weekend plans into the bin and watch some lovely live streams of crazy people talking about a Lisp-style ecosystem of a bygone…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": " <p>This is a gentle reminder to throw any weekend plans into the bin and watch some lovely live streams of crazy people talking about a Lisp-style ecosystem of a bygone…</p>",
+      "_words": "a the to about emacs is its my of 10 13th 15 2026 accepted already and any approach as at been bin but bygone cet challenge check crazy ecosystem editor emacsconf era file first for gentle got here history i im in into lisp live local lovely m myself newcomer out people plans post published related reminder schedule since some streams style submitted summarising sunday talk talking that this throw up video watch weekend year",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

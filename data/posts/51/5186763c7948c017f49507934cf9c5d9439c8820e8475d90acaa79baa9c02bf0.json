@@ -1,0 +1,58 @@
+{
+  "url": "https://www.henryarmburgjennings.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://henryarmburgjennings.com/blog/the-death-of-context",
+      "title": "The Death of Context",
+      "description": "I've been watching the first Australia vs. New Zealand test match on Channel 7 in the South Australian heat over the past couple of days, and it's brought back some…",
+      "date": "2026-12-15",
+      "topics": [
+        "context-engineering",
+        "australia",
+        "cricket"
+      ],
+      "description_html": "<p>I've been watching the first Australia vs. New Zealand test match on Channel 7 in the South Australian heat over the past couple of days, and it's brought back some v…</p>",
+      "_words": "the in been ive and match of on over some test that watching we 7 a about air australia australian back brought care channel companies context couple cricket days earlier fact first for free from generally happening happy have heat i is its less memories might mulling my new past same shared small south summertime tech terrestrial thing think to tv very vs while why working years zealand",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://henryarmburgjennings.com/blog/jim-mullen-lifetime-award",
+      "title": "Congratulations to Jim Mullen on his Lifetime Achievement Award",
+      "description": "Proving just how out of touch I am now with the British jazz scene, I have only just found out that Jim Mullen has been awarded a Lifetime Achievement Award from the…",
+      "date": "2026-10-27",
+      "topics": [
+        "musicians"
+      ],
+      "description_html": "<p>Proving just how out of touch I am now with the British jazz scene, I have only just found out that <a href=\"https://en.wikipedia.org/wiki/Jim_Mullen\">Jim Mullen</a> has been awarded a <a href=\"https://wcom.org.uk/awards/jazz-lifetime-achievement-silver-medal/\">Lifetime Achievement Award from the…</a></p>",
+      "_words": "i a jim of with and just out that the about achievement always am anyone award awarded back been british brought campbell cant company deserving died dinner dozen form found from growing has have he him how id jazz learnt lifetime like lot more mullen mullens musicians my neighbours now on one only or paddy played playing proving scene share so story supportive think times to touch up was which worshipful yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://henryarmburgjennings.com/blog/when-to-hire-fractional-post-funding",
+      "title": "When to hire Fractional: Post-funding",
+      "description": "This is part of a short series about when you might want to hire a fractional VP of Engineering or CTO . The first was about mentoring. This one is about the months…",
+      "date": "2026-10-20",
+      "topics": [],
+      "description_html": "<p>This is part of a short series about when you might want to hire a fractional VP of Engineering <a href=\"https://henryarmburgjennings.com/blog/what-is-fractional-vp-of-eng\">or CTO</a>. <a href=\"https://henryarmburgjennings.com/blog/when-to-hire-fractional-mentoring\">The first</a> was about mentoring. This one is about the months ju…</p>",
+      "_words": "a about first more of or is just money round the them this you your after ambitious and angel are away be bets bigger can change congratulations cto decent dont engineering executing few fractional good hire less means mentoring might months most news on one part perhaps planning raise raised seed series short sized some straight takes things to vp want was what when worry youve",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://austin.eater.com/rss/index.xml",
+  "posts": [
+    {
+      "link": "https://austin.eater.com/restaurant-news/118849/austin-texas-new-restaurant-openings-winter-2027",
+      "title": "Austin’s Most Anticipated 2027 Winter Restaurant Openings",
+      "description": "Bun cha Hanoi. | Mam Mam Winter is often a scramble for restaurant openings in Austin , as new players rush to open and get their bearings before crowds descend on…",
+      "date": "2026-12-18",
+      "topics": [
+        "restaurants",
+        "asian-food"
+      ],
+      "description_html": " Bun cha Hanoi. | Mam Mam <p><strong>Winter is often a scramble</strong> for <a href=\"https://austin.eater.com/maps/new-restaurant-openings-austin\">restaurant openings in Austin</a>, as new players rush to open and get their bearings before crowds descend on the…</p>",
+      "_words": "in mam a and the austin for home is new to already alums as bearings before beloved bun by cha chicken chowchow city come conference crowds december descend famous fish former from get giving hallowed hanoi hoovers its march meat more of often olamai on open openings permanent pflugerv players pop restaurant rush sauce scramble south southwest still thai their theres three two up vietnamese welcomed wings winter",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://austin.eater.com/maps/south-congress-austin-best-restaurants-bars-dining-guide-where-to-eat-travis-heights-bouldin-creek",
+      "title": "Where to Eat and Drink on South Congress in Austin",
+      "description": "Sit down and stay a spell at the Equipment Room. | Nick Simonite South Congress Avenue (aka SoCo) is kind of like Austin’s second, cooler Downtown. Crowds of…",
+      "date": "2026-12-17",
+      "topics": [
+        "texas",
+        "restaurants"
+      ],
+      "description_html": " Sit down and stay a spell at the Equipment Room. | Nick Simonite <p>South Congress Avenue (aka SoCo) is kind of like Austin’s second, cooler Downtown. Crowds of Austinit…</p>",
+      "_words": "and of a in neighborhood the this aka alike at austinites austins avenue boutiques breakfast brunch capitol congress cooler crowds down downtown drink drinks eat end equipment even eventually everyone features for guide high importantly is kind like more nick on out restaurants room second simonite sit soco south spell spots state stay stores straight tacos taking texas to tourists view vintage visits want weave who will",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://austin.eater.com/maps/best-holiday-pop-up-bars-austin-festive-cocktails-christmas-winter",
+      "title": "The Best Holiday Pop-Up Bars in Austin",
+      "description": "Holiday cheer in Austin often means sweating through that seasonal ugly sweater, but there are plenty of places to enjoy festive cheer and order spiked eggnog and…",
+      "date": "2026-12-17",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " <p>Holiday cheer in Austin often means sweating through that seasonal ugly sweater, but there are plenty of places to enjoy festive cheer and order spiked eggnog and hot…</p>",
+      "_words": "and the a around cheer holiday in of apres are austin bar bars best but celebrators city dive eater eggnog elaborate embracin enjoy enthusiasts festive for gotten grinches handy hanukkah have hot increase map means more often order over place places plenty pop progressively put restaurants seasonal significant ski so spiked sweater sweating that themes there theres this through to toddies together town traditionalists ugly ups with years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

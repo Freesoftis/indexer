@@ -1,0 +1,58 @@
+{
+  "url": "https://www.gamified.uk/feed/",
+  "posts": [
+    {
+      "link": "https://www.gamified.uk/2026/10/28/delegated-loyalty-loyalty-in-an-ai-world/",
+      "title": "Delegated Loyalty – Loyalty in an AI World",
+      "description": "I know. Another blog and it’s not even 2027 yet! Recently Troy, CEO of Zitcha and my ultimate boss, wrote about a conversation he had had about AI shopping with…",
+      "date": "2026-10-28",
+      "topics": [
+        "consumers"
+      ],
+      "description_html": " <p>I know. Another blog and it’s not even 2027 yet!</p> <p>Recently Troy, CEO of Zitcha and my ultimate boss, wrote about a conversation he had had about AI shopping with Steve…</p>",
+      "_words": "the had about and he to ai brand steve wanted 2027 a another biddle blog boss can ceo conversation crux delegated discussion emotion even football for from got having here humanity i initial its know linkedin my new not of or original outcome potentia process purchase recently refereeing retailer search see shopping style that think trainers troy ultimate was whole with without wrote yet you zitcha",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.gamified.uk/2026/08/03/streaks-drive-stress-not-success/",
+      "title": "Streaks Drive Stress Not Success",
+      "description": "Streaks are everywhere. Streaks to “encourage” learners to come back every day to learn a language. Streaks to “encourage” players to come back to a game every day.…",
+      "date": "2026-08-03",
+      "topics": [],
+      "description_html": " <p>Streaks are everywhere.</p> <p>Streaks to “encourage” learners to come back every day to learn a language. Streaks to “encourage” players to come back to a game every day. S…</p>",
+      "_words": "to streaks encourage day every a are back come little messaging apps as behavioural bribery d everywhere exercise friends game i implemented in language learn learners message more my negative often on people players psychology simple than their there theyre unfortunately unsubtle users was with wrapped yeah",
+      "_counts": {
+        "0": 10,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.gamified.uk/2026/07/18/life-has-stats-what-games-teach-us-about-progress/",
+      "title": "Life Has Stats: What Games Teach Us About Progress",
+      "description": "Games are hard. Not always because the controls are complicated or the enemies are unfair, but because games often demand a surprisingly broad mix of skills.…",
+      "date": "2026-07-18",
+      "topics": [
+        "gaming",
+        "game-design"
+      ],
+      "description_html": " <p>Games are hard.</p> <p>Not always because the controls are complicated or the enemies are unfair, but because games often demand a surprisingly broad mix of skills.</p> <p>Hand-eye…</p>",
+      "_words": "are the because games of skills to a abilities adaptation agility all always and broad but by coming complicated controls coordination demand dragons eleven enemies eye g hand hard help how in involving just life many memory mental mix multitasking not observation occasionally often or other patience pattern players real recognition required same strategic surprisingly these thinking timing together turned understand unfair up words",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

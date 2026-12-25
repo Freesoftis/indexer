@@ -1,0 +1,60 @@
+{
+  "url": "https://thevimblog.com/feed/",
+  "posts": [
+    {
+      "link": "https://thevimblog.com/2026/04/18/socrates-on-how-to-examine-a-life/",
+      "title": "Socrates on How to Examine a Life",
+      "description": "Plato’s Apology includes one of the most influential and frequently quoted lines in Western philosophy: “the unexamined life is not worth living.” To readers, from…",
+      "date": "2026-04-18",
+      "topics": [
+        "ancient-philosophy",
+        "meaning-of-life",
+        "the-self"
+      ],
+      "_words": "the life to and is not one self unexamined with a about apology articulates associating by critically delphic equating evident examining frequently from in includes influential injunction introspect john know lines live living mantra meaning most of ones own philosophy platos quickly quoted readers reading reflect scholars should students stuhr take that think this thyse time well western worth",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://thevimblog.com/2026/02/28/a-president-without-a-politics/",
+      "title": "A President without a Politics",
+      "description": "The author reads the article A President Citizens who are bound to take part in public affairs must turn from the private interests and occasionally look at…",
+      "date": "2026-02-28",
+      "topics": [
+        "us-presidents",
+        "accountability",
+        "politics"
+      ],
+      "_words": "as to he i in the a affairs and are at common his is must that aid am article author bound can citizens comfort do each fellows from get help independent interests knowing like look loss man many not notices occasionally of offer often other others part president private public reads recently something soon suppose take than their them themselves there tocqueville took treated turn until used what who",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://thevimblog.com/2025/02/02/my-biggest-fear-for-the-second-trump-term/",
+      "title": "My Biggest Fear for the Second Trump Term",
+      "description": "“Who can separate his faith from his actions, or his belief from his occupations? Who can spread his hours before him, saying, ‘This for God, and this for myself;…",
+      "date": "2025-02-02",
+      "topics": [
+        "trump"
+      ],
+      "_words": "the his for this from my and can hours in self that to trump who would 2024 actions all are author beat before belief body campaign days despite during faith gibran god hear him homestretch i last moderate myself occupations of or other past piece prediction read saying separate shift somewhat soul space spread started t tentative through win wings your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://philippemnoel.posthaven.com/posts.atom",
+  "posts": [
+    {
+      "link": "https://philippemnoel.posthaven.com/community-contributions",
+      "title": "Community Contributions",
+      "description": "I used to believe that solving hard technical challenges was the most rewarding part of building a technical product. While that's a lot of fun, what's been even…",
+      "date": "2026-12-18",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": " <p>I used to believe that solving hard technical challenges was the most rewarding part of building a technical product. While that's a lot of fun, what's been even bett…</p>",
+      "_words": "a and building i of postgres technical that to 2023 aggregates an as become been believe better bm25 brings challenges contributors database denormalization elasticsearch encountered even eventual fast full fun hard helping how in is it just limitations lot ming most observed often old open paradedb part product rewarding search solving source started strangers support text thats the turned two used users was we whats when while with years",
+      "_counts": {
+        "0": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+      "title": "My Thoughts on the Rust Rewrite of Postgres",
+      "description": "The Rustification of Software It's been over 10 years since the 1.0 release of Rust, and nearly as long since the \"you should rewrite it in Rust\" meme started making…",
+      "date": "2026-12-18",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <h2><strong>The Rustification of Software</strong></h2><p>It's been over 10 years since the 1.0 release of Rust, and nearly as long since the \"you should rewrite it in Rust\" meme started making t…</p>",
+      "_words": "the rust in a data of over since 0 1 10 and apparently as because been c cal calendar command decade did ecosystem enough equivalent even fast gained have is it its java just last libraries long making manipulation many meme nearly or popular printing proliferated python recently release rewrite rewrote rounds rustification should software someone started systems thing too unix until wasnt written years you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://philippemnoel.posthaven.com/hiring-is-hard-heres-how-im-thinking-about-it",
+      "title": "Hiring is Hard",
+      "description": "We raised our Series A a few months ago. When we did, we were a team of 4. We're now 6, and I'm working to grow the team to around 8. What we’ve found is that…",
+      "date": "2026-11-04",
+      "topics": [
+        "teams",
+        "job-search",
+        "devops"
+      ],
+      "description_html": " <p>We raised our Series A a few months ago. When we did, we were a team of 4. We're now 6, and I'm working to grow the team to around 8.</p> <p>What we’ve found is that success…</p>",
+      "_words": "a and the to we were is of our team 4 6 8 about ago are around audience because being best building built care departments devtools did discerning few fields focused found function grow im in infra instead isnt like massive months not now or people raised recruiting respective saas sales scaling series small sprawling stay successfully teams that their tool typical want weve what whats when who why with working you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://mattfife.com/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://mattfife.com/?p=17526",
+      "title": "The cycle of collectables",
+      "description": "Chris Kohler shows up at Portland Retro Gaming Expo most years. He was here this year and talks about collecting video games. I think one of the best observations he…",
+      "date": "2026-12-19",
+      "topics": [
+        "collecting"
+      ],
+      "description_html": " <p>Chris Kohler shows up at Portland Retro Gaming Expo most years. He was here this year and talks about collecting video games. I think one of the best observations he…</p>",
+      "_words": "the he 10 cycle game is it of talks this was year years 1 25 a about and around at basically being best by can chris collectible collecting collectors exciting expo falls finally find for games gaming garbage gets here high i in involves items kohler life made maybe mentions most new observations obsolete ol one other portland priced rediscovered retro shows someone then think time to up video when who window you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mattfife.com/?p=17834",
+      "title": "AI is now finding space objects",
+      "description": "A student asked Claude to find a planet – and it found a dwarf planet…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "A student asked Claude to find a planet – and it found a dwarf planet by…",
+      "_words": "a planet by claude dwarf of the all and asked author co find finding found hes images in it just now on piles plowing prompt real student telescope through to typing",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://mattfife.com/?p=17524",
+      "title": "Cats in tape boxes",
+      "description": null,
+      "date": "2026-12-18",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    }
+  ]
+}

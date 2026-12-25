@@ -1,0 +1,60 @@
+{
+  "url": "https://lightfoot.dev/rss/",
+  "posts": [
+    {
+      "link": "https://lightfoot.dev/direct-i-o-for-cassandra-compaction-cutting-p99-read-latency-by-5x/",
+      "title": "Direct I/O for Cassandra Compaction: Cutting p99 Read Latency by 5x",
+      "description": "A patch I contributed to Apache Cassandra 6 cuts p99 read latency by 5x during compaction. Compaction pollutes the page cache with data the application knows is…",
+      "date": "2026-05-05",
+      "topics": [
+        "latency",
+        "databases",
+        "database-performance"
+      ],
+      "description_html": "<p>A <a href=\"https://github.com/apache/cassandra/pull/4178?ref=lightfoot.dev\">patch</a> I contributed to Apache Cassandra 6 cuts p99 read latency by 5x during compaction.</p><p>Compaction pollutes the page cache with data the application knows is throwa…</p>",
+      "_words": "the compaction on by cassandra data in is sorted throughput 5x 6 a apache application background but cache can contributed costs cuts dampen disk does during effect fast files first for i increasing isnt its kernel knows latencies latency later memory merging node not or p99 page patch pays pollutes price query read reducing s tail throwaway to unavoidable way with writes",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://lightfoot.dev/fintech-devcon-2025/",
+      "title": "Fintech Devcon 2025",
+      "description": "It wasn't only my first time presenting at a conference, but my first ever conference. Fintech Devcon is a three-day conference targeted at builders in the Fintech…",
+      "date": "2025-09-28",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p>It wasn't only my first time <strong>presenting</strong> at a conference, but my first <strong>ever</strong> conference.</p><p>Fintech Devcon is a three-day conference targeted at builders in the Fintech ind…</p>",
+      "_words": "conference the in a at by developers fintech first is it my only rooms across and as builders but classroom considerable created day denver devcon different downtown esque event ever fin for four hosted hotel industry known larger located moov of one presenting room sheraton significantly six size smaller spread targeted there three time was wasnt were windows",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://lightfoot.dev/why-arent-you-idempotent/",
+      "title": "Why Aren't You Idempotent?",
+      "description": "Idempotency doesn't get the attention it deserves. It enables a distributed system to be both resilient and performant . If, like us, you’re building low-latency…",
+      "date": "2025-01-19",
+      "topics": [
+        "distributed-systems",
+        "apis"
+      ],
+      "description_html": "<p><strong>Idempotency </strong>doesn't get the attention it deserves. </p><p>It enables a distributed system to be both <strong>resilient</strong> and <strong>performant</strong>. </p><p>If, like us, you’re building low-latency APIs…</p>",
+      "_words": "it the idempotency is and be for if same that this times a achieves action an api apis article as attention both breaching building deserves distributed doesnt doing enables endpoints face get how http just latency like low many matter may means multiple no of once outcome penalties performant processed quality repeat request resilient significant slas system time to us what worth you your youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

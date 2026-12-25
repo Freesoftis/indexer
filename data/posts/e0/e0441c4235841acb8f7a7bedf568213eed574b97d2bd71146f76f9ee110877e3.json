@@ -1,0 +1,62 @@
+{
+  "url": "https://benjamingeer.name/en/index.xml",
+  "posts": [
+    {
+      "link": "https://benjamingeer.eu/en/post/hypermedia-rust/",
+      "title": "Writing a hypermedia app in Rust",
+      "description": "This is the third post in a series: Writing safe hypermedia apps for a resource-constrained world , which introduces the series Writing a hypermedia app in Go this…",
+      "date": "2026-10-05",
+      "topics": [
+        "rust",
+        "web-apps"
+      ],
+      "description_html": "<p>This is the third post in a series:</p> <ol> <li><a href=\"https://benjamingeer.eu/en/post/hypermedia/\">Writing safe hypermedia apps for a resource-constrained world</a>, which introduces the series</li> <li><a href=\"https://benjamingeer.eu/en/post/hypermedia-go/\">Writing a hypermedia app in Go</a></li> <li>this pos…</li></ol>",
+      "_words": "a hypermedia the application in app is of post series this writing alternative an and applications apps as attributes can constrained contacts crud declarative driven example for go good how htm illustrates interface introduces it javascript library list manages on overview page provide resource safe simple single some systems that third tiny to user which with world",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://benjamingeer.eu/en/post/hypermedia-go/",
+      "title": "Writing a hypermedia app in Go",
+      "description": "This is the second post in a series: Writing safe hypermedia apps for a resource-constrained world , which introduces the series this post Writing a hypermedia app…",
+      "date": "2026-10-05",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "<p>This is the second post in a series:</p> <ol> <li><a href=\"https://benjamingeer.eu/en/post/hypermedia/\">Writing safe hypermedia apps for a resource-constrained world</a>, which introduces the series</li> <li>this post</li> <li><a href=\"https://benjamingeer.eu/en/post/hypermedia-rust/\">Writing a hypermedia app in…</a></li></ol>",
+      "_words": "a hypermedia the application in app is of post series this writing alternative an and applications apps as attri can constrained contacts crud declarative driven example for good how htmx illustrates interface introduces it javascript library list manages overview page provide resource rust safe second simple single some systems that tiny to user which with world",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://benjamingeer.eu/en/post/hypermedia/",
+      "title": "Writing safe hypermedia apps for a resource-constrained world",
+      "description": "When I was developing web applications in the 1990s, it was common for the server to generate HTML pages using templates, and a lot of template engines were written…",
+      "date": "2026-10-05",
+      "topics": [
+        "html",
+        "javascript",
+        "web-apps"
+      ],
+      "description_html": "<p>When I was developing web applications in the 1990s, it was common for the server to generate HTML pages using templates, and a lot of template engines were written f…</p>",
+      "_words": "the in and applications a for html it me server spa this to was 1990s 2000s an became browser by common cumbersome developing early engines framework generate generates i including ive javascript json like lot mainly maintain of on one or page pages part returns single some starting struck template templates that theyre typescript using web were when widespread worked written",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

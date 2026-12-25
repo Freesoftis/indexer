@@ -1,0 +1,51 @@
+{
+  "url": "https://quin.fyi/rss.xml",
+  "posts": [
+    {
+      "link": "https://quin.fyi/posts/what-code-looks-like.html",
+      "title": "What code looks like when you're blind",
+      "description": "I write code in Notepad2, listen to it at…",
+      "date": "2026-12-18",
+      "topics": [
+        "code",
+        "braille"
+      ],
+      "description_html": "I write code in Notepad2, listen to it at abou…",
+      "_words": "a i in it 910 about and at braille code im listen made minute notepad2 of picture pretty sure that to up variety words write",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://quin.fyi/posts/paperback-rust.html",
+      "title": "Rewriting Paperback in Rust, mostly by hand",
+      "description": "Paperback started as a C++ app. After six months of memory…",
+      "date": "2026-12-15",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "Paperback started as a C++ app. After six months of memory…",
+      "_words": "and c++ of the a after app as bugs by core eleven gone hand i in its last later memory months mostly paperback ports rewrote rust six started vcpkg was weeks",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://quin.fyi/posts/japanese-braille.html",
+      "title": "I accidentally helped improve Japanese braille back-translation",
+      "description": "A feature request for Japanese braille in…",
+      "date": "2026-12-15",
+      "topics": [
+        "braille"
+      ],
+      "description_html": "A feature request for Japanese braille in P…",
+      "_words": "a brackets braille chasing dont feature for i in into japanese language of paperback request speak three through turned weeks",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

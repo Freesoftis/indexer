@@ -1,0 +1,59 @@
+{
+  "url": "https://smist08.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://smist08.wordpress.com/2026/12/18/personal-digital-disaster-resiliency/",
+      "title": "Personal Digital Disaster Resiliency",
+      "description": "Introduction The Canadian government has been promoting people to build digital resiliency in the face of cyber attacks driven by AI bots and hackers overwhelming…",
+      "date": "2026-12-18",
+      "topics": [
+        "security",
+        "data-privacy"
+      ],
+      "description_html": " <h1>Introduction</h1> <p>The Canadian government has been <a href=\"https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009\">promoting</a> people to build digital resiliency in the face of cyber attacks driven by AI bots and hackers overwhelming var…</p>",
+      "_words": "the government to and digital hackers of that 2026 22 a ai also attacks away been bill bit bots build by c can canadian canadians corporate cyber data doors driven expect experience face from giving has in information introduction is just man not opens overwhelming paradoxical passed people peoples privacy private promoting resiliency rights services since stealing taking this understanding various we",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://smist08.wordpress.com/2026/12/11/asahi-linux-on-an-m1-macbook-air/",
+      "title": "Asahi Linux on an M1 MacBook Air",
+      "description": "Introduction Apple makes good hardware that lasts a long time. However, they aren’t very good about software support on older hardware. It seems the operating…",
+      "date": "2026-12-11",
+      "topics": [
+        "mac",
+        "macbooks"
+      ],
+      "description_html": " <h1>Introduction</h1> <p>Apple makes good hardware that lasts a long time. However, they aren’t very good about software support on older hardware. It seems the operating softwar…</p>",
+      "_words": "the based hardware a about and for good linux macbooks older on software support that they aged an apple arent arm before but camps can club coding drive even few goes has however in intel introduction is it kids lasts local long macs makes maximize memory middle mint new of old operating our out put quite running seems ssd this time use very way we well what work you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://smist08.wordpress.com/2026/12/04/corporate-versus-national-interests/",
+      "title": "Corporate versus National Interests",
+      "description": "Introduction The recent Nvidia scandals have highlighted the conflict between the international corporations that rule the world and countries that like to think…",
+      "date": "2026-12-04",
+      "topics": [
+        "nvidia",
+        "corporate-power"
+      ],
+      "description_html": " <h1>Introduction</h1> <p>The recent Nvidia scandals have highlighted the conflict between the international corporations that rule the world and countries that like to think they…</p>",
+      "_words": "the a of are corporations countries have in nvidia that they to 22 accepted and at between bribery business can catch caught conflict conflicting doing felt gave highlighted honor including international introduction is it laws like lot maximize mesh national or power profits recent required rule same scandals shareholders so some still sue their them think time trump twe usa way when where while world",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

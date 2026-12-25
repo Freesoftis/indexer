@@ -1,0 +1,60 @@
+{
+  "url": "https://www.thehistoryblog.com/feed",
+  "posts": [
+    {
+      "link": "https://www.thehistoryblog.com/archives/77606",
+      "title": "Tutankhamun’s ostrich feather hand fan on display for first time",
+      "description": "After a year of conservation, King Tutankhamun’s royal ostrich feather fan has gone on display at the Grand Egyptian Museum (GEM) in Cairo for the first time since…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><a href=\"http://www.thehistoryblog.com/wp-content/uploads/2026/12/Tut-ostrich-feather-fan.jpg\"></a>After a year of conservation, <a href=\"https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586138\">King Tutankhamun’s royal ostrich feather fan has gone on display</a> at the Grand Egyptian Museum (GEM) in Cairo for the first time since it…</p>",
+      "_words": "the of a in fans king were 1922 after ago among at attendants bears burial by cairo carter century chamber conservation cool discovered display egyptian eight elaborately fan feather first for found funerary furnishings gem gilded golden gone grand great has howard it large lavish museum on one opened ostrich over pharaoh relief royal sealed seven since them time to tomb tutan tutankhamun tutankhamuns was waved when wooden year",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.thehistoryblog.com/archives/77600",
+      "title": "Gold funerary mask found in Archaic necropolis in Greece",
+      "description": "A gold funeral mask discovered in the Archaic necropolis at the archaeological site of Rasnica is the first of its kind found in Macedonia. It is a flat piece of…",
+      "date": "2026-12-18",
+      "topics": [
+        "archaeology",
+        "art",
+        "burial"
+      ],
+      "description_html": "<p><a href=\"http://www.thehistoryblog.com/wp-content/uploads/2026/12/Gold-foil-mask.jpg\"></a>A <a href=\"https://sdk.mk/index.php/kultura/zlatnata-pogrebna-maska-od-nekropolata-kaj-koroshishta-ke-bide-izlozhena-deneska-do-18-chasot-vo-arheoloshkiot-muzej/\">gold funeral mask discovered in the Archaic necropolis</a> at the archaeological site of Rasnica is the first of its kind found in Macedonia. It is a flat piece of gold…</p>",
+      "_words": "a the of in mask and bronze found funeral gold is like military 6th also archaeological archaic as at b burial c century dates discovered face first flat foil furnishings grave helmet human included including it its kind macedonia nature necropolis non not objects part piece prestigious rasnica rich shaped shield site spears sword that to typical vessels was well were",
+      "_counts": {
+        "0": 8,
+        "2": 6,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.thehistoryblog.com/archives/77594",
+      "title": "Archaic bronze horse found under sanctuary in Greece",
+      "description": "Archaeologists excavating the site of an Archaic-era sanctuary to Apollo on the Cycladic island of Despotiko have unearthed an intact figurine of a horse from the…",
+      "date": "2026-12-17",
+      "topics": [
+        "archaeology",
+        "temples"
+      ],
+      "description_html": "<p>Archaeologists excavating the site of an Archaic-era sanctuary to Apollo on the Cycladic island of Despotiko have unearthed an <a href=\"https://greekreporter.com/2026/12/15/bronze-horse-greek-island-despotiko/\">intact figurine of a horse</a> from the lat…</p>",
+      "_words": "the of it a an archaeologists building found layer sanctuary site to under 2016 8th already and apollo archaic at b been c century contains cycladic d deeper despotiko does dubbed era excavated excavating extended figurine first foundations from had have horse in intact investigate is island its kind late mandra on returned structure temple this unearthed was whether which year",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

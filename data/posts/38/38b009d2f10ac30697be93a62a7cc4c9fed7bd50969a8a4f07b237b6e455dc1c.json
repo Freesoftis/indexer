@@ -1,0 +1,59 @@
+{
+  "url": "http://feeds.feedburner.com/KrebsOnSecurity",
+  "posts": [
+    {
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the…",
+      "date": "2026-12-16",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": "<p>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S.…</p>",
+      "_words": "and the by of platforms recent to a across ai america are attack based breaches buried but corporate cyberattack cybercriminals data day easy experts exploiting fbi finding government has have help in infosec intrusions jo not novel organizations outages pinpointing proliferation rampant rapidly recently s security skeletons speed streamline success tech that their them these torrent u unleashed up use vulnerabilities warn weeks where with zero",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "description": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting…",
+      "date": "2026-12-11",
+      "topics": [
+        "cryptocurrency",
+        "crypto-exchanges"
+      ],
+      "description_html": "<p><strong>Cryptomus</strong>, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russi…</p>",
+      "_words": "a the in brand cryptomus new sanctioned adopted and are banks benefiting billions botnet by can cryptocurrency currently customer cybercrime dollars domains enigmoss exchange exchanges facing fifth for friendly has if infrastructure is its k kingdom like name now octob of on or processing rapidly recently reincarnation russian sanctions seized since storefront swap that to transactions transitioning u undertaking united weeks",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The…",
+      "date": "2026-12-09",
+      "topics": [
+        "outlook",
+        "software-patches",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p><strong>Microsoft</strong> today released updates to plug more than 1,300 security holes in <strong>Windows</strong> and related software, the second-largest Patch Tuesday ever for Redmond. The softwa…</p>",
+      "_words": "the 1 critical for in microsoft patch software to tuesday 105 2026 300 326 a access addressed also and are as at attacker attackers awstoys bug closing com email ever exchange exploiting from giant holes including largest least mailboxes meaning more or outlook plug rated read redmond related released second security send server shutterstock than that today unpatched updates vulnerabilities vulnerable warned web windows yet",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    }
+  ]
+}

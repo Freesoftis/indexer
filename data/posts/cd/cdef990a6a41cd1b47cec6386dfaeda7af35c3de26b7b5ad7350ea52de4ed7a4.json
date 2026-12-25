@@ -1,0 +1,50 @@
+{
+  "url": "https://yusufaytas.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://yusufaytas.com/where-the-uncertainty-went",
+      "title": "Where the Uncertainty Went",
+      "description": "How social proof and boring technology bias…",
+      "date": "2026-12-02",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "How social proof and boring technology bias hi…",
+      "_words": "the and architecture bias boring disappear from hide how in making not proof risk room social software system technology uncertainty",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://yusufaytas.com/who-teaches-the-gut-feeling",
+      "title": "Who Teaches the Gut Feeling",
+      "description": "How can junior engineers develop judgment when AI…",
+      "date": "2026-11-23",
+      "topics": [
+        "ai-in-education"
+      ],
+      "description_html": "How can junior engineers develop judgment when AI so…",
+      "_words": "to ai better can develop engineers from how judgment junior learn making onboarding problems reason solves starts the they time together used when with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://yusufaytas.com/in-praise-of-bureaucracy",
+      "title": "In Praise of Bureaucracy",
+      "description": "Good bureaucracy gives people autonomy and keeps…",
+      "date": "2026-11-16",
+      "topics": [
+        "management"
+      ],
+      "description_html": "Good bureaucracy gives people autonomy and keeps org…",
+      "_words": "people and are autonomy bureaucracy challenge exceptional gives good having is keeps knowing leave organizations rules the when which working worth",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

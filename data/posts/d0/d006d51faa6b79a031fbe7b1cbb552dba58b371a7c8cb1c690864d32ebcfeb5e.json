@@ -1,0 +1,60 @@
+{
+  "url": "https://dcaulfield.com/feed",
+  "posts": [
+    {
+      "link": "https://dcaulfield.com/pre-ai-post-ai-thought",
+      "title": "Problem Solving: Pre-AI vs. Post-AI",
+      "description": "The breakdown of my day before AI: 2-3 tricky tasks per day Agree direction, then go and do the low level 'easier' tasks. More relaxed, more periods for deep work.…",
+      "date": "2026-12-12",
+      "topics": [
+        "building-with-ai",
+        "ai-and-jobs"
+      ],
+      "description_html": "<h2>The breakdown of my day before AI:</h2> <p></p> <ul> <li>2-3 tricky tasks per day</li> <li>Agree direction, then go and do the low level 'easier' tasks.</li> <li>More relaxed, more periods for deep work.</li> <li>Dr…</li></ul>",
+      "_words": "and day low more tasks go level of per the work 2 3 a about after agree ai are as automated away back because before breakdown build but context deep depth difficult direction do drained easier effort eg essentially for gathering high hours info intensive learning longer lots multiple my overall periods problems relaxed reporting result slow switching ta then thought to topics tricky upskill value with wouldnt",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://dcaulfield.com/memorisation-chatgpt",
+      "title": "Memorisation Still Matters in the Age of ChatGPT",
+      "description": "Information is instantly accessible and with the coming of ChatGPT, now everyting is instantly understandable. I can type \"Explain quantum physics to me like I'm a…",
+      "date": "2026-01-14",
+      "topics": [
+        "memories",
+        "chatgpt"
+      ],
+      "description_html": "<p>Information is instantly accessible and with the coming of ChatGPT, now everyting is instantly understandable. I can type \"Explain quantum physics to me like I'm a fi…</p>",
+      "_words": "we i instantly is the to a and can information it of about access accessible answer anyway back cant cares chatgpt cohesive coming correct dont essays events everyting except explain five for get have historical im in instant know learning like liked me memorising multiplication need never now old or physics point quantum remove school since tables type understand understandable was what who with year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://dcaulfield.com/complexity-kills-systems",
+      "title": "Complexity Kills Systems",
+      "description": "What is Chunking? Chunking refers to how our brains prefer to group information. Our working memory can hold about 3 pieces of information simultaneously, with the…",
+      "date": "2026-01-14",
+      "topics": [
+        "complexity",
+        "information"
+      ],
+      "description_html": "<h2>What is Chunking?</h2> <p><a href=\"https://en.wikipedia.org/wiki/Chunking_(psychology)\">Chunking</a> refers to how our brains prefer to group information. Our working memory can hold about <a href=\"https://www.sciencedirect.com/topics/computer-science/working-memory-capacity?utm_source=chatgpt.com\">3 pieces</a> of information simultaneously, with the ab…</p>",
+      "_words": "information to of our chunk group the we at brain can chunking is it retain 3 5 a ability about amount and bad between brains by creating faster finding front handling have help hold how if in large lots memory or pieces prefer pretty refers relationships same simultaneously so stretch time us what with working",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://philparsons.co.uk/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://philparsons.co.uk/blog/prioritising-main-thread-work-with-the-scheduler-api/",
+      "title": "Prioritising main thread work with the Scheduler API",
+      "description": "Everything a page does runs on the browser's main thread, one task at a time. Event handlers, rendering, timers and network messages all take their turn. While one…",
+      "date": "2026-12-19",
+      "topics": [
+        "scheduling"
+      ],
+      "description_html": "<p>Everything a page does runs on the browser's main thread, one task at a time. Event handlers, rendering, timers and network messages all take their turn. While one ta…</p>",
+      "_words": "the a task page runs browser but cant everything one tell to which all analytics and api at browsers button can decides does else event handlers including it lets main matters messages most network next of on own pages person pressing prioritized recording rendering responding response scheduling someone take their thread time timers turn using wait waits while work",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://philparsons.co.uk/blog/isolating-micro-frontends-with-scoped-custom-element-registries/",
+      "title": "Isolating micro-frontends with scoped custom element registries",
+      "description": "A page has one custom element registry, and an element can only be defined in it once. A design system built with web components defines its elements there, such as…",
+      "date": "2026-12-12",
+      "topics": [
+        "frontend",
+        "software"
+      ],
+      "description_html": "<p>A page has one custom element registry, and an element can only be defined in it once. A design system built with web components defines its elements there, such as a…</p>",
+      "_words": "a page the element of that can custom design every has have it its part system to all an and as be becomes built button buttons components defined defines ds elements for frontends in limit make means micro once one only registries registry release remove root same scoped several shadow share such teams there they together upgrading use uses version web when with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://philparsons.co.uk/blog/asserting-on-telemetry-in-micro-frontend-tests/",
+      "title": "Asserting on telemetry in micro-frontend tests",
+      "description": "In part 3 order entry ran in Storybook, a test harness and the deployed app, with an adapter for each. Its end-to-end specs ran in two tiers: the harness against a…",
+      "date": "2026-12-08",
+      "topics": [
+        "telemetry"
+      ],
+      "description_html": "<p>In <a href=\"https://philparsons.co.uk/blog/developing-and-testing-micro-frontends-in-isolation/\">part 3</a> order entry ran in Storybook, a test harness and the deployed app, with an adapter for each. Its end-to-end specs ran in two tiers: the harness against a mo…</p>",
+      "_words": "the in to a and app deployed order against backend end entry for harness its one ran trace with 3 adapter add an apps behind bids collector each entrys go is isnt it linked mocked of outside part port post real request rest spans specs starts still storybook t telemetry test thing this tiers two update well",
+      "_counts": {
+        "0": 12,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "19": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://kevinbpatel.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://kevinbpatel.com/blog/shimmer-1-0",
+      "title": "Shimmer 1.0",
+      "description": "The light and dark icons for Shimmer. Last week I shared Shimmer , my Moonlight client for the Mac. At the end of that post, I said PS5 support would probably be…",
+      "date": "2026-11-19",
+      "topics": [
+        "software-releases",
+        "playstation"
+      ],
+      "description_html": "The light and dark icons for Shimmer. <p>Last week I shared <a href=\"https://kevinbpatel.com/blog/shimmer\">Shimmer</a>, my <a href=\"https://moonlight-stream.org/\">Moonlight</a> client for the Mac. At the end of that post, I said <a href=\"https://kevinbpatel.com/blog/shimmer#:~:text=I%20was%20thinking%20of%20adding%20support%20for%20PS5\">PS5 support</a> would probably be featu…</p>",
+      "_words": "the for i shimmer to and app be mac ps5 support 0 1 adaptive add all also are as at best bloat but changes client dark decided dualsense end feature full game happens haptics heres icons in it last latest light main make moonlight my of official one open over play post probably protocol reconsidered remote said same shared so sonys source streaming t takion that these v20 version week which would",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://kevinbpatel.com/blog/shimmer",
+      "title": "Shimmer",
+      "description": "The light and dark icons for Shimmer. Disclaimer Shimmer was forked from Glimmer and developed entirely via agentic coding. Support the author of Glimmer here .…",
+      "date": "2026-11-10",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "The light and dark icons for Shimmer. <p>Disclaimer</p> <p>Shimmer was forked from <a href=\"https://github.com/Se7enbrc/glimmer\">Glimmer</a> and developed entirely via agentic coding. Support the author of Glimmer <a href=\"https://github.com/sponsors/Se7enbrc\">here</a>.</p> <p>Really…</p>",
+      "_words": "a shimmer and glimmer on the here picture via with 120 2 3 30 5k 6 agentic apple apps are at author been building built but client coding controller dark demos developed disclaimer dualsense entirely ethernet excited few fighter focus for forked fps from icons in is ive light mac mbps mode moonlight of pairing ps5 really resolution share streaming street studio support that to using was",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://kevinbpatel.com/blog/deskpilot",
+      "title": "Deskpilot",
+      "description": "The light and dark icons for Deskpilot . Disclaimer I am not in any way sponsored by or affiliated with Ergodriven . Really excited to finally make Deskpilot public…",
+      "date": "2026-10-29",
+      "topics": [
+        "mac"
+      ],
+      "description_html": " <p><em>The light and dark icons for <a href=\"https://github.com/slaughterhousesoftware/deskpilot\">Deskpilot</a>.</em></p> <p>Disclaimer</p> <p>I am not in any way sponsored by or affiliated with <a href=\"https://ergodriven.com/\">Ergodriven</a>.</p> <p>Really excited to finally make <a href=\"https://github.com/slaughterhousesoftware/deskpilot\">Deskpilot</a> public aft…</p>",
+      "_words": "the and app a after deskpilot ergodriven for i in it its my on to 0 6 affiliated against alternative am an android any astra bluetooth by dark decompiled desk disclaimer download engineer excited few finally first games getting had however icons ios iteration light mac macbook make months native not of official old or pro protocol public really reverse seeing sponsored tempo test their way with working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

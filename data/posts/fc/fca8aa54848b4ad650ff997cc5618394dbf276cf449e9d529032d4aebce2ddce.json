@@ -1,0 +1,61 @@
+{
+  "url": "https://www.mrkwatkins.co.uk/rss/",
+  "posts": [
+    {
+      "link": "https://www.mrkwatkins.co.uk/perfecting-an-ai-agent-for-deathchase/",
+      "title": "Perfecting an AI Agent for Deathchase",
+      "description": "Continuing on from the last post and the post before I have been teaching AIs to play ZX Spectrum games. The focus has been on Deathchase , a racing/shooter game,…",
+      "date": "2026-06-15",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Continuing on from the <a href=\"https://www.mrkwatkins.co.uk/perfecting-an-ai-agent-for-deathchase/more-on-teaching-an-ai-to-play-zx-spectrum-games\">last post</a> and the <a href=\"https://www.mrkwatkins.co.uk/perfecting-an-ai-agent-for-deathchase/teaching-an-ai-to-play-zx-spectrum-games\">post before</a> I have been teaching AIs to play ZX Spectrum games. The focus has been on <a href=\"https://en.wikipedia.org/wiki/Deathchase?ref=mrkwatkins.co.uk\">Deathchase</a>, a racing/shooter game, and…</p>",
+      "_words": "the and i post to from have a been bugs id in last mentioned on ray agreed ais anyscale as asking away before behind c chat company continuing deathchase decided discuss due focus framework game games good got happened has hit hitting how made many meeting move never play progress racing shooter since someone spectrum teaching that their they too touch use zx",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.mrkwatkins.co.uk/more-on-teaching-an-ai-to-play-zx-spectrum-games/",
+      "title": "More on Teaching an AI to Play ZX Spectrum Games",
+      "description": "My last post covered my first steps in teaching an AI to play ZX Spectrum games. I've made quite a bit of progress since then so thought I'd share. Game…",
+      "date": "2025-10-05",
+      "topics": [
+        "game-ai",
+        "using-ai"
+      ],
+      "description_html": "<p>My <a href=\"https://www.mrkwatkins.co.uk/teaching-an-ai-to-play-zx-spectrum-games\">last post</a> covered my first steps in teaching an AI to play ZX Spectrum games. I've made quite a bit of progress since then so thought I'd share.</p> <h2>Game Configuration</h2>…",
+      "_words": "to in game train a ai an games ive my so the their this yaml allow and be bit c# can changed code configuration control covered doing etc everything extract favourite files first i id it last made need needed now of other own people play post previously progress question quite reset score share since specified spectrum start steps teaching then there things thought training was will write you zx",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.mrkwatkins.co.uk/teaching-an-ai-to-play-zx-spectrum-games/",
+      "title": "Teaching an AI to Play ZX Spectrum Games",
+      "description": "So this all started by doing a lot of yak shaving : For my Oakley compiler I realised I needed a way to build Z80 assembly code programmatically in C#, a project I…",
+      "date": "2025-03-02",
+      "topics": [
+        "assembly-language",
+        "compilers"
+      ],
+      "description_html": "<p>So this all started by doing a lot of <a href=\"https://projects.csail.mit.edu/gsb/old-archive/gsb-archive/gsb2000-02-11.html?ref=mrkwatkins.co.uk\">yak shaving</a>:</p> <ul> <li>For my <a href=\"https://www.mrkwatkins.co.uk/tag/oakley/\">Oakley compiler</a> I realised I needed a way to build Z80 assembly code programmatically in C#, a project I cal…</li></ul>",
+      "_words": "i the a of an assembly code compiler for it oakley project so this to z80 abstract add all and asm assembler ast at be build by c# called compile core could decided doing easily files good have in lot made main make mistake mrkwatkins my needed now oakasm off on parser point programmatically realised share shaving span started syntax that thinking top tree way well with would yak",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

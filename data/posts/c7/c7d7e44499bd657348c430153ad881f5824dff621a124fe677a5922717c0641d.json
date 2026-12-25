@@ -1,0 +1,59 @@
+{
+  "url": "http://feeds.arstechnica.com/arstechnica/index",
+  "posts": [
+    {
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "description": "Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting…",
+      "date": "2026-12-19",
+      "topics": [
+        "dune"
+      ],
+      "description_html": " <p>Director Denis Villeneuve read Frank Herbert’s <em>Dune</em> at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting th…</p>",
+      "_words": "the a and dune is messiah novel of that villeneuve 14 acclaimed adapting at atreides be big brilliantly bringing but chalamet critically denis dense director dreamed epic felt few film films for frank garnering good he herberts incomplete into measure nominations on oscar paced paul problem read really scale screen sluggishly splitting story succeeded suitably third timothee to tome two visionary whe without would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "description": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written…",
+      "date": "2026-12-19",
+      "topics": [
+        "carbon-emissions"
+      ],
+      "description_html": " <p>Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written th…</p>",
+      "_words": "the a for and even gas have methane of rules acknowledged an as at barrel be business by casually companies component continues driver effect effectively failed federal from global good government handling has if infrastructure invisible level main natural need no oil oilfield on past records released remains right routinely significant such taken temperature theyd to ton unregulated us warming way world written yet",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "description": "Manufacturing and disposing of plastics pump carbon dioxide into the atmosphere. The idea of running this process backward and making plastics using CO 2 itself as a…",
+      "date": "2026-12-18",
+      "topics": [
+        "plastics",
+        "carbon-emissions",
+        "chemistry"
+      ],
+      "description_html": " <p>Manufacturing and disposing of plastics pump carbon dioxide into the atmosphere. The idea of running this process backward and making plastics using CO2 itself as a r…</p>",
+      "_words": "a 2 co of plastics and in the to 1969 aida as atmosphere backward but by carbon century change chem chemist combined dioxide disposing doctoral former found half have idea ingredient inoue inoues into itself japanese later led making manufacturing material may molecules more new niche one originated other polycarbonates process produce pump raw remains running science shohei students study takuzo than that this using way when with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

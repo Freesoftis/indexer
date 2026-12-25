@@ -1,0 +1,60 @@
+{
+  "url": "https://www.emgoto.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.emgoto.com/books/call-me-traitor/",
+      "title": "Call Me Traitor",
+      "description": "Book review for Call Me Traitor by Everina Maxwell. I rated it 4.5 stars. Call Me Traitor follows En, who has been ordered to help root out traitors living in the…",
+      "date": "2026-12-19",
+      "topics": [
+        "book-reviews",
+        "military"
+      ],
+      "description_html": "Book review for Call Me Traitor by Everina Maxwell. I rated it 4.5 stars.<p></p> <p><em>Call Me Traitor</em> follows En, who has been ordered to help root out traitors living in the iso…</p>",
+      "_words": "to and her she by call en i in me re traitor 4 5 a aligned any be been best book brainwashed commanding comments disobedient does e everina far follow follows for has help herself if is isolated it keep knows line living machine maxwell meets mountainous of officer ordered orders out peninsula pretty programmed rated review root snarky so soon stars stay that the thinking thoughts towards traitors veers war way who will",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.emgoto.com/museums-2026/",
+      "title": "Tokyo museums I visited in 2026",
+      "description": "I knew that Tokyo had a couple of big art and science museums near Ueno station, but I found myself amazed at how many little museums Tokyo has - they’re everywhere!…",
+      "date": "2026-12-17",
+      "topics": [
+        "japan",
+        "museums"
+      ],
+      "description_html": "<p>I knew that Tokyo had a couple of big art and science museums near Ueno station, but I found myself amazed at how many little museums Tokyo has - they’re everywhere!…</p>",
+      "_words": "i the tokyo a art museum museums of in is metropolitan teien that visited 1400 2026 about amazed and around at back big building but couple each everywhere first for found got had has heres how individually interesting itself knew little many meguro myself near never o posts quite round science so station summer these theyre thing this to ueno up work writing yen",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.emgoto.com/mt-hirugatake/",
+      "title": "Mt Hirugatake: Tanzawa traverse hike",
+      "description": "Mt Hirugatake (蛭ヶ岳, hiru-ga-take ) is the highest peak in Kanagawa's Tanzawa mountain range, standing at 1673m. Tanzawa is a very popular area for day hikers in the…",
+      "date": "2026-12-16",
+      "topics": [
+        "hiking",
+        "landscapes"
+      ],
+      "description_html": " <p>Mt Hirugatake (蛭ヶ岳, <em>hiru-ga-take</em>) is the highest peak in Kanagawa's <a href=\"https://www.emgoto.com/tanzawa/\">Tanzawa</a> mountain range, standing at 1673m. Tanzawa is a very popular area for day hikers in the wi…</p>",
+      "_words": "a tanzawa the at i it and day hirugatake in is mountain mt of range to year 1673m 2 area by centre challenge comes decided doing especially for fuji ga great habit highest hiked hikers hiru ive kanagawas lately least made months myself ni nishi once peak per popular since spent standing started such take this traverse up very views visiting visitor wanted winter with 蛭ヶ岳",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

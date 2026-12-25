@@ -1,0 +1,62 @@
+{
+  "url": "https://cjelupton.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://cjelupton.wordpress.com/2026/12/15/random-lisp-libraries-revisited/",
+      "title": "Random Lisp Libraries: Revisited",
+      "description": "I wasn’t entirely satisfied with last Thursday’s weekly pitch for the Random Lisp Libraries project, for Declaration Auditing. On one hand, I liked it so much that I…",
+      "date": "2026-12-15",
+      "topics": [
+        "lisp",
+        "software-libraries"
+      ],
+      "description_html": " <p>I wasn’t entirely satisfied with last Thursday’s weekly pitch for the Random Lisp Libraries project, for Declaration Auditing. On one hand, I liked it so much that I…</p>",
+      "_words": "i the it for didnt libraries lisp much over project random so that to 500 about also and another auditing blog bother but cl claude credit decided declaration duet entirely falsify finishing folded hand how into last library like liked me on one out pitch pitching ported post promotional put roadmap satisfied testing thursdays try use utility was wasnt week weekend weekly with yet",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://cjelupton.wordpress.com/2026/12/14/learn-lisp-the-hard-way-part-one/",
+      "title": "Learn Lisp The Hard Way: Part One",
+      "description": "I’m pleased to announce that I’ve finished drafting Part One of Learn Lisp The Hard Way. Claude is much better for technical writing than other models, and is…",
+      "date": "2026-12-14",
+      "topics": [
+        "lisp",
+        "claude"
+      ],
+      "description_html": " <p>I’m pleased to announce that I’ve finished drafting Part One of Learn Lisp The Hard Way. Claude is much better for technical writing than other models, and is actuall…</p>",
+      "_words": "and for to as in is the writing a able actually already announce be better book chapter claude complete completing correctly drafting effort epigraphs every exercise finished had hard i identify im imitate it ive languages learn lisp models much my of one other out overplanning part perfectionism place plan pleased programming propensity proposed prose skills style technical templates than that this turned useful voice way well",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://cjelupton.wordpress.com/2026/12/11/cl-figlet/",
+      "title": "CL-FIGLET",
+      "description": "At long last, the Common Lisp community has a native, portable rewrite of FIGlet for all your effin’ sweet ASCII-art needs. I’d like to take credit, but between…",
+      "date": "2026-12-11",
+      "topics": [
+        "lisp",
+        "fonts"
+      ],
+      "description_html": " <p>At long last, the Common Lisp community has a native, portable rewrite of FIGlet for all your effin’ sweet ASCII-art needs. I’d like to take credit, but between Claud…</p>",
+      "_words": "the i to a all and as at figlet of across additional against anything art ascii be between but c cl claude code codebase common community credit decisions demanded design do documentation easy effin falsify for generating had hardly has id implementation implementations in insisted install it itself last like lisp long made native needs page platforms portable reference rewrite rigorously showcase some sweet take testing well your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://sergiolema.dev/feed/atom/",
+  "posts": [
+    {
+      "link": "https://sergiolema.dev/2026/12/14/graphql-vs-rest-strapi-to-nodejs/",
+      "title": "GraphQL vs REST: Why I Started with GraphQL and Moved to a REST Backend",
+      "description": "I started the back office of a 10k-user mobile app with Strapi and GraphQL.…",
+      "date": "2026-12-14",
+      "_words": "a the and i to why 10k 3 5 app at back backend call custom first from graphql half heres home how it js mobile moved node of office page rest right second seconds started strapi under user was went with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://sergiolema.dev/2026/12/07/build-app-from-scratch-with-ai-agents/",
+      "title": "Building an App from Scratch with AI: Why My Agent Pipeline Failed and What Worked",
+      "description": "I tried to build a taxi fee sharing app with a chain of Claude Code…",
+      "date": "2026-12-07",
+      "_words": "a and i 2 acting app as at build by chain claude code dba designer drifted engineers fee files first four hand heres it markdown now of owner product sharing skills step taxi the to tried why with write",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://sergiolema.dev/2026/11/30/gcp-vm-deployment-pipeline-docker-vs-pip-wheel/",
+      "title": "Deploying to GCP VMs with GitHub Actions: Docker vs Pip Wheel, and a Cleanup Policy That Broke Prod",
+      "description": "How I make sure every GPU instance in a GCP instance group starts…",
+      "date": "2026-11-30",
+      "_words": "a instance the wheel actions and cleanup code deleted docker every gcp github gpu group how i image in instead latest make my of pip policy production repository starts sure that with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

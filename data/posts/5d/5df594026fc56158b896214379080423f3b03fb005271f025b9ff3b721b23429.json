@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.colinbreck.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.colinbreck.com/an-industry-wide-proposal-to-vet-all-rust-crates-with-ai/",
+      "title": "An Industry-Wide Proposal to Vet All Rust Crates With AI",
+      "description": "Many organizations—including the leading AI model and infrastructure companies such as Amazon, Anthropic, Google, Microsoft, OpenAI, and SpaceX—are using the Rust…",
+      "date": "2026-12-13",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Many organizations—including the leading AI model and infrastructure companies such as Amazon, Anthropic, Google, Microsoft, OpenAI, and SpaceX—are using the Rust pro…</p>",
+      "_words": "and the of as cargo for rust safety vet 1 2 a addition ai amazon anthropic are at audits be can chain companies compile computing crates dependencies e efficient enforcing google guarantees in including infrastructure is known language leading many memory microsoft model native openai organizations party performance programming resources runtime spacex such supply that they third time to tool type use used using value verify",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.colinbreck.com/one-hundred-blogs/",
+      "title": "One Hundred Blogs",
+      "description": "My last blog post was the hundredth one I have published. I started this blog in March of 2014 and it has been one of the best things I’ve ever done. It feels…",
+      "date": "2026-11-08",
+      "topics": [],
+      "description_html": "<p>My last blog post was the hundredth one I have published. I started this blog in March of 2014 and it has been one of the best things I’ve ever done. It feels necessa…</p>",
+      "_words": "i blog the to and my of one this it post started 1 2014 a about ago almost are been best character development done essays ever feels first has have hope hundred hundredth in including individuals intentions is ive last march month necessary new on once or organizations published reflect software something teams temperament things thirteen twice was welcome what when write wrote years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/",
+      "title": "I Don’t Want to Read What You Didn’t Write",
+      "description": "People who rarely produced original writing are suddenly producing extensive design proposals, business plans, documentation, presentations, tickets, pull requests,…",
+      "date": "2026-09-20",
+      "topics": [
+        "ai-writing",
+        "building-with-ai"
+      ],
+      "description_html": "<p>People who rarely produced original writing are suddenly producing extensive design proposals, business plans, documentation, presentations, tickets, pull requests, b…</p>",
+      "_words": "ai is and writing all by for i im in a almost anything are articles better blog business but describe design documentation essay express extensive faster fed finding frustration generated helping how it me meeting my original pattern people plans presentations produced producing proposals pull rarely reading requests see suddenly summaries terrible that this tickets to unreadable up value want who with write written",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

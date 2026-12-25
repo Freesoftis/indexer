@@ -1,0 +1,55 @@
+{
+  "url": "https://www.marcnitzsche.de/rss/",
+  "posts": [
+    {
+      "link": "https://www.marcnitzsche.de/dont-kill-the-question/",
+      "title": "Don't kill the question",
+      "description": "I have a habit of quickly searching online whenever I don’t know something. Not even a second passes before I type my question into the search box or prompt an LLM.…",
+      "date": "2026-08-22",
+      "topics": [],
+      "description_html": "<p>I have a habit of quickly searching online whenever I don’t know something. Not even a second passes before I type my question into the search box or prompt an LLM. I…</p>",
+      "_words": "it and i you question the to your a about dont know my of on when an answer asleep before box brain but cant comes dinner during even eventual fall flirt forget get habit have home immediately in into leading life llm marinate most move not online or passes prompt quickly search searching second something stop then thinking time trying type up way whenever with youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.marcnitzsche.de/my-favorite-salad/",
+      "title": "My Favorite Salad",
+      "description": "My dear friends, Do you know those ingredients that make people say, “Woah, this person can cook !”? Like when you add lemon zest to a dish and it suddenly tastes…",
+      "date": "2025-12-13",
+      "topics": [
+        "salads",
+        "recipes"
+      ],
+      "description_html": "<p>My dear friends,</p><p>Do you know those ingredients that make people say, “Woah, this person can <em>cook</em>!”? Like when you add lemon zest to a dish and it suddenly tastes reall…</p>",
+      "_words": "i a and it my to when you dish favorite ingredients ive make abso add addicted become call can collected confession cook cut dear do each freshly friends ground have in individual ingredient instead is its just know lemon like longer meticulously no now of or people pepper person powder premium prepare really result salad say such suddenly tastes tested that the this those use woah zest",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.marcnitzsche.de/know-where-youre-going/",
+      "title": "Know where you’re going",
+      "description": "I always bump into other people. Peacefully walking down the sidewalk, there’s suddenly this other person approaching. Our eyes lock and the mind games begin: ”Will…",
+      "date": "2025-08-05",
+      "topics": [],
+      "description_html": "<p>I always bump into other people. Peacefully walking down the sidewalk, there’s suddenly this other person approaching. Our eyes lock and the mind games begin: ”Will y…</p>",
+      "_words": "the of other and this we i into like mind move our person to 5 always another approaching around awkwardly begging begin bump clumsy course dance down each eyes fuck games goes happe hear in is keeps left lock more my next on only past peacefully people pigeons predictions question right run sidewalk so suddenly that then theres times top until walking where why will wrong you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

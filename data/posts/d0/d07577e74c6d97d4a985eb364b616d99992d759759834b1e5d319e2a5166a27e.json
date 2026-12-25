@@ -1,0 +1,51 @@
+{
+  "url": "https://thelosangelesbeat.com/feed/",
+  "posts": [
+    {
+      "link": "https://thelosangelesbeat.com/2026/12/holiday-cheer-in-la-where-to-celebrate-the-season-part-2/",
+      "title": "Holiday Cheer in LA: Where to Celebrate the Season (Part 2)",
+      "description": "Image credit: Chado Tea Room. Christmas is next week. In the meantime, why not indulge in some holiday cheer around L.A.? Catch The Muppet Christmas Carol on the big…",
+      "date": "2026-12-17",
+      "topics": [
+        "holidays",
+        "christmas"
+      ],
+      "description_html": "<p>Image credit: Chado Tea Room.</p> <p>Christmas is next week. In the meantime, why not indulge in some holiday cheer around L.A.? Catch <em>The Muppet Christmas Carol</em> on the big…</p>",
+      "_words": "a the at in of and around christmas cove holiday krampus tea to afternoon big carol carolers catch chado change cheer credit darker elsewhere enjoy glass image indulge is l la listen make meantime more muppet next not on oshanter outside raise ride road room rounds savor scenery screen season seasonal short side some steam take tam then torrance town train trip vidiots week why",
+      "_counts": {
+        "0": 7,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://thelosangelesbeat.com/2026/12/santa-sabbath-and-its-ok-at-the-redwood-12-19/",
+      "title": "Santa Sabbath and It’s OK at the Redwood 12/19",
+      "description": null,
+      "date": "2026-12-16",
+      "topics": [
+        "churches"
+      ],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://thelosangelesbeat.com/2026/12/movies-till-dawn-nothing-but-struggle-plus-puppets/",
+      "title": "Movies Till Dawn: Nothing But Struggle, Plus Puppets",
+      "description": "* indicates that this title is also available to view on various streaming platforms, which can be located by clicking here . Please note that streaming options may…",
+      "date": "2026-12-13",
+      "topics": [
+        "sequels",
+        "aliens",
+        "movies"
+      ],
+      "description_html": "<p><strong>* indicates that this title is also available to view on various streaming platforms, which can be located by clicking <a href=\"http://justwatch.com\">here</a>. Please note that streaming options may di…</strong></p>",
+      "_words": "a by of planet streaming that the to video 1956 also altair an and arrow available be can clicking crew differ disappearance distant etc expedition features finds forbidden force from here home in indicates investigates is its iv led leslie located may nielsen note on options pidgeon platforms please presentations scientist sole spaceship stalwart supplemental survivor terms there these this title various view visuals walter which",
+      "_counts": {
+        "0": 2,
+        "9": 1
+      }
+    }
+  ]
+}

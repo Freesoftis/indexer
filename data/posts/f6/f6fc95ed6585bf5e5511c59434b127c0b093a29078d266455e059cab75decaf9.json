@@ -1,0 +1,55 @@
+{
+  "url": "https://menga.net/feed",
+  "posts": [
+    {
+      "link": "https://menga.net/when-who-what-is-the-best-inbox-configuration",
+      "title": "when/who/what is the best inbox configuration",
+      "description": "A reason some people have some really strong feelings towards specific email interfaces is from the way…",
+      "date": "2026-12-17",
+      "topics": [
+        "email"
+      ],
+      "description_html": "A reason some people have some really strong feelings towards specific email interfaces is from the way…",
+      "_words": "the is message to way email in inbox some a an are at because best bottom configured feelings follow from has have interfaces list messages newest people really reason set specific strong supposed thats threads towards when work",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://menga.net/jackson-surfcaster-is-weird",
+      "title": "jackson surfcaster is weird",
+      "description": "A long time ago I talked about a guitar made an even longer time ago, the Charvel Surfcaster. The modern…",
+      "date": "2026-12-13",
+      "topics": [
+        "guitars"
+      ],
+      "description_html": "A long time ago I talked about a guitar made an even longer time ago, the Charvel Surfcaster. The modern v…",
+      "_words": "guitar a is surfcaster the about ago because charvel i of this time absolutely an call doesnt even it its jackson just long longer made make metal modern name nothing one surf talked there version weird",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://menga.net/fighting-with-archive-formats",
+      "title": "fighting with archive formats",
+      "description": "What's funny about archive formats these days is that a lot more attention is being given to them.…",
+      "date": "2026-12-13",
+      "topics": [
+        "archiving",
+        "zip-files"
+      ],
+      "description_html": "What's funny about archive formats these days is that a lot more attention is being given to them. Wh…",
+      "_words": "and archive days formats is the then a about answer arj around attention back bbs been being discovered drives easy ever for funny given hard have i ive lately lot messing more prices rar seen since ssds that them these to was whats which why with you zip",
+      "_counts": {
+        "0": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://pauginer.com/rss",
+  "posts": [
+    {
+      "link": "https://pauginer.com/post/836378532718510080",
+      "title": "African language and digital justice",
+      "description": "The research report on African languages and digital justice has been led by Who´s Knoeldege? and the Distributed AI Research Institute (DAIR). I was glad to…",
+      "date": "2026-12-18",
+      "topics": [
+        "africa",
+        "translation"
+      ],
+      "description_html": "<p>The <a href=\"https://langtech.whoseknowledge.org/docs/ENG_Report.pdf\">research report on African languages and digital justice</a> has been led by <a href=\"https://whoseknowledge.org/\">Who´s Knoeldege?</a> and the <a href=\"https://dair-institute.org/\">Distributed AI Research Institute</a> (DAIR). </p><p>I was glad to particip…</p>",
+      "_words": "the and of research to a by in on one tools african ai as available been content creation dair describes design digital distributed emphasizing facilitate focus for foundation giner glad has humans i initial institute involvement justice knoeldege language languages led manual meant my participate pau quality quick rather related report role s sharing start than tra translation was who wikimedia wikipedia",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://pauginer.com/post/821880541162995712",
+      "title": "The design of Article Guidance",
+      "description": "Article Guidance , the project that kept me busy the last few months, is available as an experiment on a few pilot Wikipedias. The goal is to help the less…",
+      "date": "2026-07-11",
+      "topics": [
+        "wikis"
+      ],
+      "description_html": "<p><a href=\"https://www.mediawiki.org/wiki/Article_guidance\">Article Guidance</a>, the project that kept me busy the last few months, is available as an experiment on a few pilot Wikipedias. The goal is to help the less experienced…</p>",
+      "_words": "a the wikipedia is article articles few in new of on to activity an and are as available b busy by can common creating creation deleted editors english environment experienced experiment feature finally for goal guidance help join kept last less me months most motivation newcomers pilot project real rewarding simple starting that this those use while wikipedias you",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://pauginer.com/post/742793952951943168",
+      "title": "Keep & Share: exploring concepts for the future of Wikipedia",
+      "description": "Learning is a journey. Currently, Wikipedia is a great resource to support you in your learning journey. In this exploration, I illustrated how Wikipedia could…",
+      "date": "2024-02-19",
+      "topics": [
+        "wikis",
+        "online-learning"
+      ],
+      "description_html": "<p>Learning is a journey. Currently, Wikipedia is a great resource to support you in your learning journey. In this exploration, I illustrated how Wikipedia could suppor…</p>",
+      "_words": "in and journey learning the a below ideas illustrated is some support this to video wikipedia airports are at between consecutive could currently d detailed different discussed events exploration francisco great how i key more nairobi needs of parts people presented prototyped recent resource responding san sessions through two unconference were you your",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

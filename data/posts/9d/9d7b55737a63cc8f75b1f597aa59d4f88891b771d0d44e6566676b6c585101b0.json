@@ -1,0 +1,58 @@
+{
+  "url": "https://blog.sntxrr.dev/rss/",
+  "posts": [
+    {
+      "link": "https://blog.sntxrr.dev/video-showcase-r2/",
+      "title": "Swampcraft: My videos live in a bucket now (and one of them uploaded itself)",
+      "description": "I've been making short screen recordings of swamp doing things, like deploying to production from a Stream Deck or running a swamp serve worker in an Apple…",
+      "date": "2026-12-04",
+      "topics": [
+        "videos",
+        "youtube"
+      ],
+      "description_html": "<p>I've been making short screen recordings of swamp doing things, like deploying to production from a Stream Deck or running a swamp <code>serve</code> worker in an Apple container.…</p>",
+      "_words": "a and i them each few for of on swamp that to already an anywhere apple bandwidth been cents charge cloudflare container costs could deck deploying didnt doesnt doing domain from have hosting in ive keep like link making megabytes myself nothing one or paste people production put r2 recordings running screen serve shor short small so storage stream theyre things want wanted watch when worker working would youtube",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.sntxrr.dev/swampstrap-swamp-cant-install-swamp/",
+      "title": "Swampstrap - swamp can't install swamp",
+      "description": "I got a new workstation this week. It's a Pop!_OS box that sits next to ufo , the Mac I've been living on, and ufo's shell setup is a pile of Ansible managed blocks,…",
+      "date": "2026-11-26",
+      "topics": [],
+      "description_html": "<p>I got a new workstation this week. It's a Pop!_OS box that sits next to <code>ufo</code>, the Mac I've been living on, and <code>ufo's</code> shell setup is a pile of <code>Ansible </code>managed blocks, a…</p>",
+      "_words": "a the and of an been box evening functions got is ive new swamp this time to across aliases ansible are blocks command comments copying documented files finding i in instead its learning living longer mac managed move my next on one ones os out pile pop public repo setup shell short sits so spend takes than that though ufo ufos under usual version week were which whose workstation",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://blog.sntxrr.dev/herdr-swamp-club-theme/",
+      "title": "I made my terminal look like a swamp (and it croaks)",
+      "description": "I spend most of my day in herdr now. If you haven't run into it, it's a terminal workspace manager built for coding agents: workspaces, tabs, panes, and a sidebar…",
+      "date": "2026-10-14",
+      "topics": [
+        "terminal-multiplexers",
+        "command-line"
+      ],
+      "description_html": "<p>I spend most of my day in <a href=\"https://herdr.dev/?ref=blog.sntxrr.dev\">herdr</a> now. If you haven't run into it, it's a terminal workspace manager built for coding agents: workspaces, tabs, panes, and a sidebar tha…</p>",
+      "_words": "a is and i in which you it of one sidebar swamp that time about agent agents also at been built claude club coding com day done five for game going got has havent herdr if into its ive last lately learning look lot manager most my now on once or panes public reall run sessions sitting six spend spending tabs tells terminal the there waiting when whole working workspace workspaces wrote youve",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

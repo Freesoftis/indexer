@@ -1,0 +1,60 @@
+{
+  "url": "https://www.pcworld.com/feed",
+  "posts": [
+    {
+      "link": "https://www.pcworld.com/article/3317348/the-next-avengers-film-is-coming-but-what-is-secret-wars.html",
+      "title": "The next Avengers film is coming… but what is Secret Wars?",
+      "description": "Whether you like it or not, Avengers: Doomsday has arrived with massive ramifications for the MCU. Like 2018’s Avengers: Infinity War , the fifth main Marvel…",
+      "date": "2026-12-19",
+      "topics": [
+        "superheroes"
+      ],
+      "description_html": " <p>Whether you like it or not, <em>Avengers: Doomsday</em> has arrived with massive ramifications for the MCU. </p> <p>Like 2018’s <em>Avengers: Infinity War</em>, the fifth main Marvel ensemble…</p>",
+      "_words": "the avengers is for currently doomsday film like of to 17 2018s 2027 a admittedly amongst an and arc arrived as bleak comics critical december due ending ensemble fifth half has in infinity it known main marvel massive mcu movie much not on only or production ramifications reception release secret sets so story strong title took underway up war wars well whether which with you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.pcworld.com/article/3314020/compare-20-ai-models-side-by-side-for-life-for-a-one-time-55-30-through-12-20.html",
+      "title": "Compare 20+ AI models side by side for life for a one-time $55.30 through 12/20",
+      "description": "TL;DR: ChatPlayground AI compares answers from 20+ AI models in one window, and a lifetime Unlimited Plan is $55.30 (reg. $619) with code GIFT30. AI can speed up…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-business",
+        "chatbots",
+        "ai"
+      ],
+      "description_html": " <p><strong>TL;DR:</strong> <a href=\"https://shop.pcworld.com/sales/chatplayground-ai-unlimited-plan-lifetime-subscriptions?utm_source=pcworld.com&amp;utm_content=PS-22019&amp;utm_medium=Referral&amp;utm_campaign=chatplayground-ai-lifetime-subscription-unlimited-plan-2026-12-13&amp;utm_term=SALE-328541\">ChatPlayground AI</a> compares answers from 20+ AI models in one window, and a lifetime Unlimited Plan is $55.30 (reg. $619) with code GIFT30.</p> <p>AI can <a href=\"https://shop.pcworld.com/sales/chatplayground-ai-unlimited-plan-lifetime-subscriptions?utm_source=pcworld.com&amp;utm_content=PS-22019&amp;utm_medium=Referral&amp;utm_campaign=chatplayground-ai-lifetime-subscription-unlimited-plan-2026-12-13&amp;utm_term=SALE-328541\">speed up your…</a></p>",
+      "_words": "ai a 30 55 and can chatplayground lifetime models one to 11 20 20+ 59 619 access answers at become between bouncing brings but chatgpt claude code compares dashboard dec different dr drain find for from gemini get gift30 in into is just llama m model other p payment plan platforms productivity pt quickly reg right single speed the through time tl top unified unlimited up which window with workflow you your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.pcworld.com/article/3314002/quickbooks-desktop-pro-plus-2024-drops-to-289-97-for-a-year-of-bookkeeping.html",
+      "title": "QuickBooks Desktop Pro Plus 2024 drops to $289.97 for a year of bookkeeping",
+      "description": "TL;DR: QuickBooks Desktop Pro Plus 2024 is small business accounting software for Windows, and a 1-year subscription is $289.97 (reg. $536). A spreadsheet is enough…",
+      "date": "2026-12-19",
+      "topics": [
+        "prices",
+        "accounting"
+      ],
+      "description_html": " <p><strong>TL;DR:</strong> <a href=\"https://shop.pcworld.com/sales/intuit-quickbooks-desktop-pro-2024-1-user-for-windows-1-year-subscription?utm_source=pcworld.com&amp;utm_content=PS-22020&amp;utm_medium=Referral&amp;utm_campaign=intuit-quickbooks-desktop-pro-plus-2024-for-windows-1-user-1-year-subscription-2026-12-11&amp;utm_term=SALE-329463\">QuickBooks Desktop Pro Plus 2024</a> is small business accounting software for Windows, and a 1-year subscription is $289.97 (reg. $536).</p> <p>A spreadsheet is enough t…</p>",
+      "_words": "a for is quickbooks 1 2024 289 536 97 and business desktop every plus pro reg small subscription the to windows year accounting after all away bills customer dr enough from in invoices it itself keeping keeps numbers of one program puts receipts showing software spreadsheet start straight takes that time tl track until up vendor week work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "22": 1
+      }
+    }
+  ]
+}

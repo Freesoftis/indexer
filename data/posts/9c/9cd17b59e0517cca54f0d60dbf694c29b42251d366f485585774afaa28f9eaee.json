@@ -1,0 +1,44 @@
+{
+  "url": "https://www.internazionale.it/sitemaps/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.internazionale.it/opinione/piero-zardo/2026/12/19/trenta-film-del-2026",
+      "title": "Trenta film del 2026",
+      "description": "Da Possible love a Fjord, da…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><a href=\"https://www.internazionale.it/opinione/piero-zardo/2026/12/19/trenta-film-del-2026\"></a></p><p>Da Possible love a Fjord, da Di…</p>",
+      "_words": "a da alcuni dei dellanno digger ecco film fjord gradiva la leggi love migliori possible",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.internazionale.it/notizie/alessandro-lubello/2026/12/19/crisi-auto-germania",
+      "title": "Più ore, stesso stipendio per gli operai tedeschi",
+      "description": "Per evitare chiusure e licenziamenti, i metalmeccanici…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><a href=\"https://www.internazionale.it/notizie/alessandro-lubello/2026/12/19/crisi-auto-germania\"></a></p><p>Per evitare chiusure e licenziamenti, i metalmeccanici r…</p>",
+      "_words": "i 35 a alla bastare chiusure di e evitare lauto leggi licenziamenti ma metalmeccanici non ore per potrebbero rinunciano sacrifici salvare settimana storica tedesca",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.internazionale.it/notizie/federico-grazzini/2026/12/18/un-natale-sotto-la-pioggia",
+      "title": "Un Natale sotto la pioggia",
+      "description": "È in arrivo un’ampia area di bassa…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p><a href=\"https://www.internazionale.it/notizie/federico-grazzini/2026/12/18/un-natale-sotto-la-pioggia\"></a></p><p>È in arrivo un’ampia area di bassa pressi…</p>",
+      "_words": "di area arrivo bassa che dallatlantico e in la leggi penisola perturbazioni portera pressione serie su tutta una unampia",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

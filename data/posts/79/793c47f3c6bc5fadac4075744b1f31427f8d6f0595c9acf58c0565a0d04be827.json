@@ -1,0 +1,49 @@
+{
+  "url": "https://schalkneethling.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://schalkneethling.com/posts/subq-savant-versus-a-claude-agent-with-search-tools/",
+      "title": "SubQ Savant Versus a Claude Agent With Search Tools: Findings, Cost, and Time",
+      "description": "I ran the same 12 questions on the same code through SubQ Savant's single large…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "I ran the same 12 questions on the same code through SubQ Savant's single large promp…",
+      "_words": "the and code how it on same through what 12 a agent can claude compares cost each far found i large long models one only post prompt questions ran review savants search single subq this took trust two you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://schalkneethling.com/posts/property-based-tests-with-fast-check/",
+      "title": "Property-Based Tests With fast-check: Turning a List of Examples Into a Rule",
+      "description": "Unit tests check the cases you thought of.…",
+      "date": "2026-12-11",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "Unit tests check the cases you thought of. Property-base…",
+      "_words": "check tests the with based behind cases code combined elevate fast mutation of property quality rule test testing them they thought unit you your",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://schalkneethling.com/posts/property-based-ui-testing-with-bombadil/",
+      "title": "Property-Based UI Testing With Bombadil: Letting a Browser Look for Bugs",
+      "description": "What property-based testing is, how Bombadil…",
+      "date": "2026-12-07",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "What property-based testing is, how Bombadil app…",
+      "_words": "and how it testing to a applies based bombadil check compares fast is mutation playwright property running ui web what",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    }
+  ]
+}

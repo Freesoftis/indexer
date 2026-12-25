@@ -1,0 +1,62 @@
+{
+  "url": "https://blog.samaltman.com/posts.atom",
+  "posts": [
+    {
+      "link": "https://blog.samaltman.com/how-to-be-successful",
+      "title": "How To Be Successful",
+      "description": "I’ve observed thousands of founders and thought a lot about what it takes to make a huge amount of money or to create something important. Usually, people start off…",
+      "date": "2026-12-19",
+      "topics": [
+        "success",
+        "startups"
+      ],
+      "description_html": " <p>I’ve observed thousands of founders and thought a lot about what it takes to make a huge amount of money or to create something important. Usually, people start off w…</p>",
+      "_words": "to of a and success the 1 about here it or outlier wanting 13 achieve already amount anyone applies are baseline but create degree do easier effort end everything former founders how huge important in into is ive latter lot make money much observed off once people privilege put reached something start such takes that thought thoughts thousands through turn up usually want what work youve",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.samaltman.com/idea-generation",
+      "title": "Idea Generation",
+      "description": "The most common question prospective startup founders ask is how to get ideas for startups. The second most common question is if you have any ideas for their…",
+      "date": "2026-12-19",
+      "topics": [
+        "startups",
+        "ideas"
+      ],
+      "description_html": " <p>The most common question prospective startup founders ask is how to get ideas for startups. The second most common question is if you have any ideas for their startup…</p>",
+      "_words": "ideas startup the for founders is most of to a an common have idea in no question you almost always among any ask but company course doesnt every experiment founder funding generate get giving good having how i if important lots need new once prospective qualities running second seemingly startups their think this tried will with work yc",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "9": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://blog.samaltman.com/2279512",
+      "title": "-",
+      "description": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this case I am sharing a photo…",
+      "date": "2026-12-19",
+      "topics": [
+        "photography",
+        "personal-life"
+      ],
+      "description_html": " <p>Here is a photo of my family. I love them more than anything.<br><br> </p> <p> </p> <p></p><p>Images have power, I hope. Normally we try to be pretty private, but in this case I am sharing a photo i…</p>",
+      "_words": "the a i in it about am at have house me no person photo power 3 45 ago an and anything article be bounced but case cocktail days did dissuade family few first from got here hope hopes hurt images incendiary is last love matter might molotov more morning my next night normally of off one our pretty private s sharing than thankfully that them there they think this throwing to too try was we what words",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://medium.com/feed/@techlatest.net",
+  "posts": [
+    {
+      "link": "https://medium.com/@techlatest.net/techlatest-ai-tech-weekly-47-ce633ce1e80c?source=rss-ac54111dfa34------2",
+      "title": "TechLatest AI & Tech Weekly #47",
+      "description": "Welcome to this week’s edition of TechLatest AI & Tech Weekly 👋 Here’s a curated roundup of our latest blogs, notable product launches, and the most interesting AI &…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": "<p>Welcome to this week’s edition of <strong>TechLatest AI &amp; Tech Weekly</strong> 👋</p><p>Here’s a curated roundup of our latest blogs, notable product launches, and the most interesting AI &amp; M…</p>",
+      "_words": "ai dec and 14 19 2026 launches ml of product roundup this updates weeks a advancements agentic agents autonomous blogs capabilities curated developers developments edition emphasize enterprises for from frontier funding heres include infrastruct interesting key latest massive model most news notable our practical reshaping rounds tech techlatest the these to valuations weekly welcome with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://medium.com/@techlatest.net/how-to-connect-the-hermes-agent-mobile-app-to-your-self-hosted-ai-agent-a-complete-hands-on-guide-f9378eb67d52?source=rss-ac54111dfa34------2",
+      "title": "How to Connect the Hermes Agent Mobile App to Your Self-Hosted AI Agent: A Complete Hands-On Guide",
+      "description": "AI agents are no longer limited to desktop applications and terminal interfaces. With the release of the Hermes Agent mobile application, users can now access their…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "using-ai"
+      ],
+      "description_html": "<p>AI agents are no longer limited to desktop applications and terminal interfaces. With the release of the Hermes Agent mobile application, users can now access their p…</p>",
+      "_words": "of the agents hermes on their agent ai application can hosted infrastructure mobile self users a access and applications are aspects cloud config desktop directly entirely for from including instead interesting interfaces is its limited longer managed most no now one own personal release relying run running servers service smartphones support terminal to with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://medium.com/@techlatest.net/how-to-use-openclaw-web-search-and-data-scraping-with-apify-06f5a7187271?source=rss-ac54111dfa34------2",
+      "title": "How to Use OpenClaw Web Search and Data Scraping with Apify",
+      "description": "I’ve been experimenting with AI agents quite a bit lately, and one thing I’ve noticed is that giving an agent access to reliable external data makes it significantly…",
+      "date": "2026-12-16",
+      "topics": [
+        "web-scraping",
+        "ai-agents",
+        "openclaw"
+      ],
+      "description_html": "<p>I’ve been experimenting with AI agents quite a bit lately, and one thing I’ve noticed is that giving an agent access to reliable external data makes it significantly…</p>",
+      "_words": "to ai and apify is it ive of with a access actors agent agents already an been bit building but capable collect comes data different discover every experimenting external giving google if in information integration lately makes models more noticed one openclaw or provides quite ready reliable scrape scrapers search significantly specialized structured that thats thing thousands tools use useful want websites what where without working you yourself",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    }
+  ]
+}

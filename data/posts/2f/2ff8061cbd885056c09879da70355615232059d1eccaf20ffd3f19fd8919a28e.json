@@ -1,0 +1,58 @@
+{
+  "url": "https://blog.stangroome.com/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "nginx as a reverse proxy",
+      "description": "I've spent over 12 years running nginx as a reverse proxy in production environments and I consistently see public examples solve problems the hard way, or leave…",
+      "date": "2026-12-09",
+      "topics": [
+        "nginx"
+      ],
+      "description_html": "<p>I've spent over 12 years running nginx as a reverse proxy in production environments and I consistently see public examples solve problems the hard way, or leave subt…</p>",
+      "_words": "a nginx in to and be configuration for or reverse the 12 as backward brain bugs caddy can check compared compatibility consistently directives dump environments envoy essentially examples fair fairly follows great hard has i including involved is ive leave legacy like long modern more o of over problems production proxies proxy public record running see so solve spent subtle their track traefik way what years your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "From Ubuntu to Rocky",
+      "description": "I spent over ten years working with the Ubuntu Linux distribution in production environments then I changed employer and I've now spent about two years working with…",
+      "date": "2026-12-08",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>I spent over ten years working with the Ubuntu Linux distribution in production environments then I changed employer and I've now spent about two years working with R…</p>",
+      "_words": "the linux and i distribution from is ive rocky spent ubuntu with working years about along changed choices commercial debian derived design difference differences directly distri document ecosystem employer encountered enterprise environments free hat heritage however id in inherits instead its notable now over package primary production red rhel ten then thought two way",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": null,
+      "title": "Libvirt NAT and Docker",
+      "description": "Writing this for myself because it has bitten me twice this year and I keep forgetting the solution. On Fedora 44, installing Docker from the system…",
+      "date": "2026-11-08",
+      "topics": [
+        "docker",
+        "virtualization"
+      ],
+      "description_html": "<p>Writing this for myself because it has bitten me twice this year and I keep forgetting the solution.</p> <p>On Fedora 44, installing Docker from the system reposito…</p>",
+      "_words": "the to a and default docker installing iptables it network this vm 44 be because bitten by chain connectivity considers defaulting deny drop due experimental fedora for forgetting forward from gives has having i in instead keep libvirt me myself nat nftables no on policy repositories results running seemingly so solution still support system twice uses v29 which with writing year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

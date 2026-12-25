@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.j2i.net/feed/",
+  "posts": [
+    {
+      "link": "https://blog.j2i.net/2026/12/15/using-c26-on-windows/",
+      "title": "Using C++26 On Windows",
+      "description": "On Windows, Microsoft Visual C++/Microsoft Visual Studio is my preferred environment for C++ development. I’ve been wanting to try out some C++ 26 features.…",
+      "date": "2026-12-15",
+      "topics": [
+        "c++",
+        "programming-languages",
+        "compilers"
+      ],
+      "description_html": " <p>On Windows, Microsoft Visual C++/Microsoft Visual Studio is my preferred environment for C++ development. I’ve been wanting to try out some C++ 26 features. Presently…</p>",
+      "_words": "c++ to features is microsoft 26 and for has i implementation ive more on out some that the try visual 2026 about an anyone available back be been december development documented environment follow here ill implemented it its language may my of path preferred presently refer standard studio talking th took want wanted wanting while will windows working",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://blog.j2i.net/2026/12/01/java-card-installing-code-to-the-card/",
+      "title": "Java Card: Installing Code to the Card",
+      "description": "Some time ago I looked at JavaCard development, but I focused on using a PC to read data from JavaCards. Here, I want to shift my focus and talk about running my own…",
+      "date": "2026-12-01",
+      "topics": [
+        "java",
+        "programming"
+      ],
+      "description_html": " <p><a href=\"https://blog.j2i.net/2024/06/13/hardware-for-java-card-development/\">Some time ago</a> I looked at JavaCard development, but I focused on using a PC to read data from JavaCards. Here, I want to shift my focus and talk about running my own…</p>",
+      "_words": "a i and to development we at code environment get into my on want about ago any application applications before blank but capabilities card cards complex constraints create data dive focus focused from hello here if in javacard javacards just look looked need own pc posting read run running setting shift some talk the then this time understand up using will wont working world you",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.j2i.net/2026/11/17/npu-setup-on-the-orange-pi-6-plus/",
+      "title": "NPU Setup on the Orange Pi 6 Plus",
+      "description": "The OrangePi includes an NPU. But to take advantage of it, there are hardware specific components that must be installed to take advantage of it. Some code, such as…",
+      "date": "2026-11-17",
+      "topics": [
+        "hardware"
+      ],
+      "description_html": " <p>The OrangePi includes an NPU. But to take advantage of it, there are hardware specific components that must be installed to take advantage of it. Some code, such as O…</p>",
+      "_words": "the to but of some advantage as be code information it may npu such take that they 6 an are before components contains conversion conveyed criticisms device doing example far for gets hardware have i in includes installed is just make manual modules must needed one onnx orange orangepi pi plus require see so specific th there this through usable use want way work",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

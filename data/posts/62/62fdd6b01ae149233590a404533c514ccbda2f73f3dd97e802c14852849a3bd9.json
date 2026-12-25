@@ -1,0 +1,57 @@
+{
+  "url": "https://www.hudin.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.hudin.com/hudin-top-100-wines-2026/",
+      "title": "Hudin Top 100 Wines 2026",
+      "description": "The Hudin Top 100 - 2026 is out now! To date, 2026 is a year that saw reviews and coverage of several thousand wines reviewed from Spain, France, Greece, and Eastern…",
+      "date": "2026-12-15",
+      "topics": [
+        "wine",
+        "year-in-review"
+      ],
+      "description_html": "The Hudin Top 100 - 2026 is out now! To date, 2026 is a year that saw reviews and coverage of several thousand wines reviewed from Spain, France, Greece, and Eastern…",
+      "_words": "the and of 2026 a year in is saw tasting wine 100 160 articles as been coverage date during eastern enologist europe final for france from fronts greece hudin if it its list lost lot ma many marks michel no now on other out people prominent reason release released report reports reviewed reviews rolland several spain such than that this thousand to top total trying weve which wines with world writer",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.hudin.com/reports/hudin-top-100-2026/",
+      "title": "Hudin Top 100 2026",
+      "description": "This list is comprised of the wines tasted throughout the 2026 calendar year for Hudin.com. Tastings were in various formats from regional tastings to winery visits…",
+      "date": "2026-12-15",
+      "topics": [
+        "wine"
+      ],
+      "description_html": "This list is comprised of the wines tasted throughout the 2026 calendar year for Hudin.com. Tastings were in various formats from regional tastings to winery visits…",
+      "_words": "the and are at for in of tastings to winery wines 2026 about along alphabetically available calendar com comprised criterion formats from full hudin invited is list listed lunches more name not notations note notes office or order our paid please price quality ranking read received regional samples scores selection sorting subscribers tasted tasting that this throughout times various via viewing visits were winemaker with year",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.hudin.com/vinevinu-minho-portugal/",
+      "title": "Vinevinu, Minho, Portugal",
+      "description": "Vinevinu is the project of Manuel and António Luís Cerdeira, a curious father-son winemaking team given that the two of them are basically polar opposites in terms…",
+      "date": "2026-12-14",
+      "topics": [
+        "wine"
+      ],
+      "description_html": "<p>Vinevinu is the project of Manuel and António Luís Cerdeira, a curious father-son winemaking team given that the two of them are basically polar opposites in terms of…</p>",
+      "_words": "a his in of project 2024 and antonio father luis manuel son that the there was winemaking 1974 after also approach are as aspect basically but cerdeira curious de enology established familys finished for founded fresh given had is larger new on opposites personality polar quinta soalheiro start story studies t team terms them this two vinevinu who winery with working",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

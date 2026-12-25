@@ -1,0 +1,50 @@
+{
+  "url": "https://peppe8o.com/feed/",
+  "posts": [
+    {
+      "link": "https://peppe8o.com/litert-raspberry-pi-5-cpu-vs-gpu-benchmarks/",
+      "title": "I Tested LiteRT on a 2GB Raspberry Pi 5: CPU Beats GPU for AI Models",
+      "description": "Last Updated on 14th December 2026 by peppe8o tested by peppe8o | litert-cli 0.3.0.dev20261209 | RPi 5 B 2GB | Raspberry Pi OS 13 (Trixie)…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai"
+      ],
+      "_words": "litert on peppe8o pi raspberry 0 2gb 5 a ai by for i models tested the 13 14th 2026 3 and appeared as b beats board can cli computer cpu december dev20261209 first gpu its know known last layer lite llm lm more name new os post read rpi run tensorflow to trixie updated wanted was what",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://peppe8o.com/ws2812b-neopixel-raspberry-pi-pico-micropython/",
+      "title": "12 NeoPixel Effects & Browser Control on Raspberry Pi Pico 2 W (MicroPython)",
+      "description": "Last Updated on 27th November 2026 by peppe8o This tutorial will show you how to connect and control a Neopixel from a Raspberry PI Pico 2W (or…",
+      "date": "2026-11-27",
+      "topics": [],
+      "_words": "on pi pico raspberry to a control effects for micropython neopixel peppe8o will 12 2 2026 27th 2w able and answer any appeared be because beginners browser by connect create especially fancy first from home how i its last led model more november or post quick read show simple the this tutorial updated use w you your",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://peppe8o.com/install-llama-cpp-raspberry-pi/",
+      "title": "I Ran llama.cpp on a 2GB Raspberry Pi: Setup, Benchmarks & Speed Tips",
+      "description": "Last Updated on 20th November 2026 by peppe8o tested by peppe8o | llama.cpp v1.0.0-dev | RPi 5B 2GB | Raspberry Pi OS 13 (Trixie) In this…",
+      "date": "2026-11-20",
+      "topics": [
+        "llms"
+      ],
+      "_words": "on cpp llama peppe8o pi raspberry 0 2gb a by i you 13 2026 20th 5b ai and any appeared assistant benchmarks boards can computer dev first get how in install last local more november os paid post ran read rpi running setup show so speed tested that the this tips to trixie tutorial updated use v1 will without",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

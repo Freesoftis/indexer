@@ -1,0 +1,56 @@
+{
+  "url": "https://swizec.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship",
+      "title": "Interview about AI agents, code review, and Owning What You Ship",
+      "description": "When AI writes all the code, who’s responsible for keeping the system running? We talked about this with Francisks on The Bay Signal podcast.…",
+      "date": "2026-12-16",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<p>When AI writes all the code, who’s responsible for keeping the system running? We talked about this with Francisks on The Bay Signal podcast.</p> <p><a href=\"https://youtu.be/oXfslDBDPog\">https://youtu.be/oXfslDB…</a></p>",
+      "_words": "how the we code i people when with about ago ai all amazing an and as at b bay be business can coding cycles desktop do engineering everything example for francisks from got gym https hype into it its keeping lets like making my on or own oxfsldbdpog partners podcast problems responsible review running signal sisters software solve start still system talked their this three to two use vibe web went were what whos why work writes youtu",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet",
+      "title": "Vibe coding is the new spreadsheet",
+      "description": "The world runs on \"that spreadsheet our intern built that one summer\" . Little one-off apps full of complex logic running entire businesses. No version control, no…",
+      "date": "2026-12-12",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<p>The world runs on <em>\"that spreadsheet our intern built that one summer\"</em>.</p> <p>Little one-off apps full of complex logic running entire businesses. No version control, no tes…</p>",
+      "_words": "the that no one world and in of up accounting apps backed be built business businesses c complex computer control crumbles data department deployments dies entire full fully grew i if intern little local logic loss management may off office on or our project rarely rebuild running runs sales small spreadsheet summer support take tests thats to unrecoverable version warehousing weeks whatever whole work would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it",
+      "title": "If you liked it you shoulda put a linter on it",
+      "description": "This week for the first time in months I thought \"huh, I'm not drowning in code review, there's time to think, what is going on\" . It was wonderful. We are shipping…",
+      "date": "2026-12-08",
+      "topics": [
+        "code-review"
+      ],
+      "description_html": "<p>This week for the first time in months I thought <em>\"huh, I'm not drowning in code review, there's time to think, what is going on\"</em>. It was wonderful.</p> <p>We are shipping mo…</p>",
+      "_words": "in and code we for i not on the time to 100ms 3s a about agent all an app are as august be can churn custom customer down drowning ever example feels finally first focus from get going got guardr huh human im improvements interactions is it its last like linters lot months more most no of past prioritized proud review shipping slop than that theres think this thought using was week what wonderful wouldnt wrote year you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://ghuntley.com/rss/",
+  "posts": [
+    {
+      "link": "https://ghuntley.com/agony/",
+      "title": "automatically verifying software via loops of agony",
+      "description": "In the Dune universe, the 'agony box' is a secret Bene Gesserit device that inflicts escalating, unbearable pain by inducing nerve-node pain without causing physical…",
+      "date": "2026-12-14",
+      "topics": [
+        "formal-verification",
+        "ai-coding"
+      ],
+      "description_html": "<p>In the Dune universe, the 'agony box' is a secret Bene Gesserit device that inflicts escalating, unbearable pain by inducing nerve-node pain without causing physical…</p>",
+      "_words": "a in the agony ai box but formal is of pain software to you about as automatically bene blog by can causing chair correctness create created damage device dune escalating first generated gesserit how i ill inducing inflicts interest lot mainstream making methods nee nerve node noise out own physical post pull secret show that there theres this unbearable universe up use using verification verify which without your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ghuntley.com/answer/",
+      "title": "the answer to ai is engineering",
+      "description": "The security take-off is here, and the answer isn't more AI. It's engineering. I gave a talk at AI DevCon New York about patching the planet with Nix and agents, how…",
+      "date": "2026-11-11",
+      "topics": [
+        "ai",
+        "ai-security",
+        "ai-coding"
+      ],
+      "description_html": "<p>The security take-off is here, and the answer isn't more AI. It's engineering. I gave a talk at AI DevCon New York about patching the planet with Nix and agents, how…</p>",
+      "_words": "the and about how i security to a ai at round talk with agents answer any back based bonus build conference cool days devcon different do engineering everyone factories faster gave got hearing here incid incidents is isnt its last loops losing more new nix of off on patching planet pressure property respond sleep software something spent take testing through two wanted without york you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://ghuntley.com/patch/",
+      "title": "patch the planet",
+      "description": "I don't know if you've seen this, but a CA just got popped. Their keys got leaked, which means the industry as a whole now has some pretty major problems. It was…",
+      "date": "2026-10-20",
+      "topics": [
+        "software-patches"
+      ],
+      "description_html": "<p>I don't know if you've seen this, but a CA just got popped. Their keys got leaked, which means the industry as a whole now has some pretty major problems. It was reve…</p>",
+      "_words": "this a ca compromise emudhra got intermediate is ive now the ago and as blog but discovered done dont ease easiest ever few first fixing has hours i if im industry it its just keys know leaked major means new nix of one patches perhaps popped post pretty probably problems revealed security seen simple some that their tricks two understand up was which whole why with without wondering writing youre youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

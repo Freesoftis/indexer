@@ -1,0 +1,61 @@
+{
+  "url": "https://sharathdevulapalli.com/atom/",
+  "posts": [
+    {
+      "link": "https://sharathdevulapalli.com/practical-wisdom/",
+      "title": "Judgment Cannot Be Turned Into a Checklist",
+      "description": "Hypothesis: Organisations respond to bad decisions by writing more rules: checklists, playbooks, approval matrices. Rules do help, but only with one kind of failure:…",
+      "date": "2026-12-17",
+      "topics": [
+        "decision-making"
+      ],
+      "description_html": " <p><strong>Hypothesis:</strong> Organisations respond to bad decisions by writing more rules: checklists, playbooks, approval matrices. Rules do help, but only with one kind of failure:…</p>",
+      "_words": "the to rules checklists do failure organisations a agrees and approval argued aristotle bad be best but by called cannot capacity correctly decisions everyone evidence for forgetting free harder help him hypothesis is it judgment kind matrices misreading more no nothing of on one only phronesis playbooks practical read reduced respond situation situations step supports that they use which wisdom with writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://sharathdevulapalli.com/mood-fear-audience/",
+      "title": "Mood, Fear, Audience: Three Masters of a Weak Character",
+      "description": "Hypothesis: When a person's actions do not follow from their stated values, the cause is usually one of three substitutes for judgment: mood (I act when I feel like…",
+      "date": "2026-12-17",
+      "topics": [
+        "behavior"
+      ],
+      "description_html": " <p><strong>Hypothesis:</strong> When a person's actions do not follow from their stated values, the cause is usually one of three substitutes for judgment: mood (I act when I feel like i…</p>",
+      "_words": "of the i act and is to a audience fear it mood none not three when absence acting actions advice avoid be cause character common condition conten decides different disapproval discomfort do each feel fits follow for from harder has hypothesis in judgment like one or persons remedy seen settled stated substitutes table their them try usually values well which willpower with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://sharathdevulapalli.com/risk-averse-ais/",
+      "title": "Should We Want Risk-Averse AIs?",
+      "description": "Hypothesis: \"Make the AI cautious\" sounds like one safety instruction, but it covers two different things. One is an AI's attitude to risk over its own resources and…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-risks",
+        "risk-management",
+        "ai"
+      ],
+      "description_html": " <p><strong>Hypothesis:</strong> \"Make the AI cautious\" sounds like one safety instruction, but it covers two different things. One is an AI's attitude to risk over its own resources and…</p>",
+      "_words": "a risk is the ai it an and attitude because choices here one to ais are averse aversion but caution cautious control covers deal desirable different fails for gamble hypothesis instruction its legitimate like make makes many maximal mistake modest not on other over overrides own peoples power prefers resources safe safety seizing sounds strong takes things two user users when who",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

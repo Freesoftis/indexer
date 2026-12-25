@@ -1,0 +1,58 @@
+{
+  "url": "https://www.unrelatedshit.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.unrelatedshit.com/2026/01/25/radtel-rt-900-with-chirp/",
+      "title": "radtel RT-900 with CHIRP",
+      "description": "I just got myself a radtel RT-900 2m/70cm radio to play around with as you can now pick those up on Amazon sometimes for as little as 30 bucks – which seems like a…",
+      "date": "2026-01-25",
+      "topics": [
+        "radio"
+      ],
+      "description_html": "<p>I just got myself a radtel RT-900 2m/70cm radio to play around with as you can now pick those up on <a href=\"https://amzn.to/49FDlDf\">Amazon</a> sometimes for as little as 30 bucks – which seems like a st…</p>",
+      "_words": "a to as cable even it just like little radio the you 2m 30 70cm 900 amazon android application around ble bother bucks built but can chinese considering exp for get going got great handy i if im in is kennwood me mildly myself not now on pick play program programming put radtel receiver rt seems serial someone sometimes special steal style sucks those up use using wants way what which who with without your youre",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.unrelatedshit.com/2025/02/08/truenas-scale-online-expand-disks/",
+      "title": "TrueNAS Scale: online expand disks",
+      "description": "Say you’re running a TrueNAS Scale VM for some reason instead of running it on baremetal and you have your zpool on a virtual disk that’s getting full. You can…",
+      "date": "2025-02-08",
+      "topics": [
+        "zfs",
+        "nas"
+      ],
+      "description_html": "<p>Say you’re running a TrueNAS Scale VM for some reason instead of running it on baremetal and you have your zpool on a virtual disk that’s getting full. You can either…</p>",
+      "_words": "you of a your add and as at disk getting in it just on pool running some the to vdevs virtual 2025 across again all another baremetal be bunch but can cant data either end ever expand for from full future gets have if increase increments instead least messy might need point possible reason remove say scale size so striped that thats truenas up vm with youre zpool",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://www.unrelatedshit.com/2023/05/28/workgroup-bridge-with-older-cisco-accesspoints-and-new-mobility-express-releases/",
+      "title": "Workgroup Bridge with older Cisco Accesspoints and new Mobility Express Releases",
+      "description": "Since I just spent the better part of a weekend to finally get this working, here’s a nasty little bug that took forever to track down: Starting from 8.10.150.0 if…",
+      "date": "2023-05-28",
+      "topics": [
+        "home-networking"
+      ],
+      "description_html": "<p>Since I just spent the better part of a weekend to finally get this working, here’s a nasty little bug that took forever to track down: Starting from 8.10.150.0 if yo…</p>",
+      "_words": "to a this you connect if just little of the your 0 10 150 8 accesspoints associate at authentication better bit bug cannot ci cisco down eap error exactly failed familiar finally forever found from get helpful heres i in is messages mode nasty need network not older one otherwise part point post probably security setting since some spent starting that they took track tweak various very want weekend wgb wont working youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://www.andrew-turnbull.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.andrew-turnbull.com/where-designers-go-from-here/",
+      "title": "Where Designers Go From Here",
+      "description": "What happens when the barriers that once constrained a profession are suddenly released? Like a dam collapsing under pressure, the sheer force of the change hits…",
+      "date": "2026-04-13",
+      "topics": [
+        "designers",
+        "ai-coding"
+      ],
+      "description_html": "<p>What happens when the barriers that once constrained a profession are suddenly released? Like a dam collapsing under pressure, the sheer force of the change hits like…</p>",
+      "_words": "a the like to been of product what adopt ai also amidst are as barriers be bit capabilities change chatgpt collapsing constrained counterparts dam design designer designers discovering drown engineering feels force happens have hits i in it leader new not now once or our pa pressure profession release released right sheer since skeptical slower suddenly than that thats tidal trying turmoil under ve wave when while whole",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.andrew-turnbull.com/what-most-people-get-wrong-about-the-future-of-ai-and-product-design/",
+      "title": "What most people get wrong about the future of AI and product design",
+      "description": "We've all heard a version of it. AI will make designers more efficient, therefore the new skill designers need to rely on is taste. Or judgement. Pick the word that…",
+      "date": "2026-04-08",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>We've all heard a version of it. AI will make designers more efficient, therefore the new skill designers need to rely on is taste. Or judgement. Pick the word that m…</p>",
+      "_words": "the is make ai and designers efficient more or that will you 10x a all believers best better bombarded but c corporate efficiency everyone faster feel from heard hurry idea implied influencers it judgement knows layoffs listening makes meaning messaging need new of on pick production real rely skill suite taste therefore this threat to true up version were weve with word work yawn yourself",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.andrew-turnbull.com/ux-product-bridging-strategy-delivery/",
+      "title": "UX 🤝 Product: Bridging Strategy & Delivery",
+      "description": "The lines between UX and Product have never been thinner (or more contentious). What happens when both disciplines try to occupy the same space, and how do we manage…",
+      "date": "2026-03-14",
+      "topics": [
+        "product-management"
+      ],
+      "description_html": "<p>The lines between UX and Product have never been thinner (or more contentious). What happens when both disciplines try to occupy the same space, and how do we manage…</p>",
+      "_words": "the and how product ux between is more relationship strategy what accurately ai are as be been both boundary bridging but changing contentious critical delivery designers disciplines do ever evolved for happens have it just lines manage meant might never occupy of official or oriented over same space spanners subtitle talk tension than that thinner time to try we when why",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://sacredcows.ai/rss.xml",
+  "posts": [
+    {
+      "link": "https://sacredcows.ai/2026/are-neo-clouds-really-hyperscale/",
+      "title": "Are Neoclouds Really \"Hyperscale\"?",
+      "description": "Hyperscale is a whole…",
+      "date": "2026-11-18",
+      "topics": [],
+      "_words": "a and arent close hyperscale is level most neoclouds other whole",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://sacredcows.ai/2026/sacrificing-the-iac-sacred-cow/",
+      "title": "Sacrificing the IaC Sacred Cow for my Birthday",
+      "description": "As Swamp Club launches and I blow…",
+      "date": "2026-10-14",
+      "_words": "a agentic and as blow can candles club future i launches look new of ops out start swamp to towards we",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://sacredcows.ai/2026/herding-pets/",
+      "title": "Herding Pets",
+      "description": "Infrastructure architecture is…",
+      "date": "2026-10-12",
+      "_words": "again and architecture are changing collect due here infrastructure is once pets the their they to want",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

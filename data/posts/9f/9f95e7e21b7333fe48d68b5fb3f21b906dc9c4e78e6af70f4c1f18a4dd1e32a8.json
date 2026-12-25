@@ -1,0 +1,55 @@
+{
+  "url": "https://yizcounty.rodeo/atom.xml",
+  "posts": [
+    {
+      "link": "https://yizcounty.rodeo/weird-guy-on-the-bus/",
+      "title": "weird guy on the bus",
+      "description": "today there was a weird guy on the bus. he was a normal guy really but he was wearing a bright pink helmet and on the seat next to him was a big cubic bag that said…",
+      "date": "2026-11-17",
+      "topics": [],
+      "_words": "was he a and on the weird or bus but guy is of that to wasnt we appeal bag big bike body bright car couch cubic dash delivery dishonest door find food for fuel helmet him hog it just labour like next normal not our outsourcing petty pink really sacrificing said scooter seat sit so someone something their there today try us wearing while whole",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "6": 4,
+        "7": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://yizcounty.rodeo/natures-herbert/",
+      "title": "nature's herbert",
+      "description": "at the fancy iga a man is handing out samples of a miscellaneous substance. his bright orange shirt says nature's s herbert . the name on his badge says: herbert.…",
+      "date": "2026-11-17",
+      "topics": [],
+      "_words": "jim latte the a herbert and asks his man says alf another are ask at bad badge bright by bypasser called cappuccino choices cup fancy feeling for handing he her him i iga in inform is jon labels macchiato me miscellaneous name natures no nose obliges of on one orange out paper past right s samples scrunches she shirt something substance taking that there three to total up walks",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://yizcounty.rodeo/no-more-gemstones/",
+      "title": "no more gemstones",
+      "description": "for a while i wrote in a purple notebook. nothing interesting, just a diary. highlight of the day, what happened, weekend plans, etcetera. i kept it up five months…",
+      "date": "2026-10-24",
+      "topics": [
+        "journaling",
+        "writing"
+      ],
+      "_words": "a and i day at fuckem in it notebook of that the then was writing accidentally against aint crazy decided diamonds diary dusty etcetera even fell first five for future gemstone happened highlight hindsight id if intentionally interesting is just kept like look months my not nothing out past plans practice present purple rebel say selves shit shone time to up way weekend what while wrote",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

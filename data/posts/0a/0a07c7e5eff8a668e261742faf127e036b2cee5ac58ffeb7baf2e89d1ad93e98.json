@@ -1,0 +1,58 @@
+{
+  "url": "https://payton.codes/feed/",
+  "posts": [
+    {
+      "link": "https://payton.codes/2026/12/19/making-dd-reactions-more-interesting/",
+      "title": "Making D&D Reactions more interesting",
+      "description": "I recently watched this video which presents some cool D&D homebrew ideas for Reactions . The gist is that reactions are typically only ever used for Opportunity…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <p>I recently watched this video which presents some cool D&amp;D homebrew ideas for <strong>Reactions</strong>. </p> <p>The gist is that reactions are typically only ever used for <strong>Opportunity Attac…</strong></p>",
+      "_words": "for a or reactions to choice d interesting is that the theres which always an and are as attacks character classes consider cool counterspell deflect do even ever extremely gist has homebrew i ideas like make missiles no nothing occasionally of offs only opportunity optimal parry particular player presents rare recently result some something this trade typically used video watched when",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://payton.codes/2026/12/15/my-granola-recipe/",
+      "title": "My granola recipe",
+      "description": "There was a time when I was living in Boston and I got really excited about cooking (vegan cooking in particular). I learned everything I could, read tons of…",
+      "date": "2026-12-15",
+      "topics": [
+        "recipes",
+        "food-diary"
+      ],
+      "description_html": " <p>There was a time when I was living in Boston and I got really excited about cooking (vegan cooking in particular). I learned everything I could, read tons of cookbook…</p>",
+      "_words": "i of was a it and cooking even from in out really something time to about all bagels boston bread but buy charm churned cookbooks could crackers else enjoyed everything excited experimented fun got its kitchen learned learning living lost lot make making much my one over particular pickles read reason recipes scratch someone sorts there theres thing tons turns vegan were when with yogurt",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://payton.codes/2026/12/12/introducing-myself-by-ursula-k-le-guin/",
+      "title": "“Introducing Myself”, by Ursula K. Le Guin",
+      "description": "I was in a small bookshop in Scotland and saw a book of poems by one of my favorite writers, the late, legendary, Ursula K. Le Guin. One of the poems that caught my…",
+      "date": "2026-12-12",
+      "topics": [
+        "poetry"
+      ],
+      "description_html": " <p>I was in a small bookshop in Scotland and saw a book of poems by one of my favorite writers, the late, legendary, Ursula K. Le Guin. One of the poems that caught my e…</p>",
+      "_words": "the in was i of a and book guin heres it le my one poems to you 1992 able bookshop both but by can captures caught condition encourage eye favorite human if into introducing k late legendary mind myself oppresses originally our people perfectly poem read really ridiculous saw scotland see small society that think ursula wave way ways which whole writers written",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

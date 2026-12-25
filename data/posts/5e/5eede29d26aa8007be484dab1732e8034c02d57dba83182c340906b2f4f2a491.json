@@ -1,0 +1,55 @@
+{
+  "url": "https://www.dedoimedo.com/rss_feed.xml",
+  "posts": [
+    {
+      "link": "https://www.dedoimedo.com/computers/vlc-transcode-audio-delay-key-frame-missing.html",
+      "title": "VLC-transcoded media files audio delay in version 3.0.24",
+      "description": "Let's wrap the week with an arcane topic. Here's a tutorial on how to resolve version-specific video-audio sync issue in MP4 playback in VLC 3.0.24 for media files…",
+      "date": "2026-12-18",
+      "topics": [
+        "vlc"
+      ],
+      "description_html": "Let's wrap the week with an arcane topic. Here's a tutorial on how to resolve version-specific video-audio sync issue in MP4 playback in VLC 3.0.24 for media files tr…",
+      "_words": "and vlc in to how media mp4 of other the using video 0 24 3 a an arcane at audio bug by comparison deeper encoding ff ffprobe files first for heres including information insert issue it itself keyframe lets likely linux macos missing multiple offline on overview platforms playback players problem quickly resolve smart specific sync timestamp topic transcoded tutorial tv version versions week when with wrap zero",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.dedoimedo.com/computers/slimbook-titan-report-11.html",
+      "title": "Slimbook Titan report 11 - Upgrade to Kubuntu 24.04",
+      "description": "Oh, you ain't gonna be happy with me today. But hey, I ain't happy. This is my long-term usage review and report 11 of the Slimbook Titan laptop, covering major…",
+      "date": "2026-12-16",
+      "topics": [
+        "ubuntu"
+      ],
+      "description_html": "Oh, you ain't gonna be happy with me today. But hey, I ain't happy. This is my long-term usage review and report 11 of the Slimbook Titan laptop, covering major upgra…",
+      "_words": "upgrade and 04 aint happy lts with 11 22 24 32 ambiguous associated be bit boot but compatibility covering edge errors failure from gonna hey i insufficient is kubuntu laptop libraries like long major me my of oh on p party post process questions report results review setup several slimbook snap software space speed steam term the third this thunderbird titan to today truecrypt usage various veracrypt virtualbox vpn wine you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.dedoimedo.com/computers/samsung-a54-report-14.html",
+      "title": "Samsung A54 smartphone & One UI 9.0 upgrade",
+      "description": "I've written a review and report 14 of my Samsung A54 mid-range smartphone long-term usage, including fast and smooth One UI…",
+      "date": "2026-12-11",
+      "topics": [
+        "smartphones"
+      ],
+      "description_html": "I've written a review and report 14 of my Samsung A54 mid-range smartphone long-term usage, including fast and smooth One UI 9…",
+      "_words": "and my 0 14 9 a a54 android annoyances baseline battery browsing camera change disturb do fast fresh fun general have including ive life like long menu mid more new no not of one performance play privacy range report review safe samsung security settings smartphone smooth some store term to toggle transparency ui upgrade usability usage written",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

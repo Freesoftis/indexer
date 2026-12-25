@@ -1,0 +1,50 @@
+{
+  "url": "https://showgirls.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://showgirls.bearblog.dev/0171/",
+      "title": "0171",
+      "description": "A carefully constructed screenplay. Nomi showed us her nails three months ago. I…",
+      "date": "2026-12-19",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p>A carefully constructed screenplay. Nomi showed us her nails three months ago. I d…</p>",
+      "_words": "but i nails a ago and are becomes carefully common connors constructed didnt does her heroine important know language like miss months nomi now of screenplay showed something striking the them three trivial us villain visually",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://showgirls.bearblog.dev/0170/",
+      "title": "0170",
+      "description": "These repeated shots often leave me lost for words. What I know for sure is that…",
+      "date": "2026-12-18",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p>These repeated shots often leave me lost for words. What I know for sure is that…</p>",
+      "_words": "a the for is 90s as end even film final gesture goodwill her here i inventive know leave lost me might of often opera owes peasants perhaps queen repeated scene shots soap statement still sure that these to too what words",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://showgirls.bearblog.dev/0169/",
+      "title": "0169",
+      "description": "How effective is that turn and focus pull, taking us from the mirrors straight…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>How effective is that turn and focus pull, taking us from the mirrors straight int…</p>",
+      "_words": "her the of to a and as at catch editor effective eyes feels few focus forward frames from gaze has how into is it look mirrors move on peak pull refusing repeated seems stillness straight taking that though time turn us",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

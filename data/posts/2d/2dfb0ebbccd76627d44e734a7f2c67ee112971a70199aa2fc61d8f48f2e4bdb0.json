@@ -1,0 +1,49 @@
+{
+  "url": "https://hafiz.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://hafiz.dev/blog/laravel-december-security-fixes-composer-audit",
+      "title": "composer audit Missed December's Laravel Security Fixes. Which Ones Reach a Real App?",
+      "description": "composer audit flagged Guzzle and Carbon on my…",
+      "date": "2026-12-17",
+      "topics": [
+        "laravel"
+      ],
+      "description_html": "composer audit flagged Guzzle and Carbon on my L…",
+      "_words": "laravel my against and app audit but carbon checked code composer decembers each fixes flagged guzzle i livewire none of on one or",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://hafiz.dev/blog/laravel-go-tutorial-deploy-laravel-cloud",
+      "title": "Laravel Go Tutorial: Build Your First App and Deploy It to Laravel Cloud",
+      "description": "I built a reading list on Laravel Go v0.3.0…",
+      "date": "2026-12-14",
+      "topics": [
+        "laravel"
+      ],
+      "description_html": "I built a reading list on Laravel Go v0.3.0 an…",
+      "_words": "and every it laravel 0 3 a broke built cloud command config five go i line list on places reading shipped the to v0",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://hafiz.dev/blog/laravel-bus-chain-vs-batch-vs-durable-workflow-worker-crash",
+      "title": "Bus::chain vs Bus::batch vs Durable Workflow: I Killed the Worker Mid-Step",
+      "description": "One three-step job built three ways, one SIGKILL…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "One three-step job built three ways, one SIGKILL…",
+      "_words": "three 2 one step all built default each failed here into is job needed recover seconds settings sigkill to ways what with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

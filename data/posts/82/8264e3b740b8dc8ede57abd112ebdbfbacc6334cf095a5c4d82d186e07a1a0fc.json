@@ -1,0 +1,56 @@
+{
+  "url": "https://dropbox.tech/feed",
+  "posts": [
+    {
+      "link": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
+      "title": "How AI Protected helps creators share their work with an invisible watermark",
+      "description": "Generative AI has changed what it means to share visual work online. For artists, photographers, illustrators, and designers, sharing work publicly is how people…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai",
+        "ai-security"
+      ],
+      "description_html": " <p>Generative AI has changed what it means to share visual work online. For artists, photographers, illustrators, and designers, sharing work publicly is how people disc…</p>",
+      "_words": "ai and creators from generative images it share the to work across another artists as become built can changed client consent datasets designers discover experience f folders for galleries give has how illustrators is knowledge large material means models on online option or people photographers portfolios posts protected public publicly scraped shared sharing social they train training visual we web what when without",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
+      "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
+      "description": "AI is changing how software engineers work, from suggesting a few lines of code as they type to taking on multi-step tasks that span large codebases. The more work…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": " <p>AI is changing how software engineers work, from suggesting a few lines of code as they type to taking on multi-step tasks that span large codebases. The more work we…</p>",
+      "_words": "ai that the they to tokens a and as code how many models more of on process work accomplish actually agents are at based can changing charge chunks codebases coding connect dropbox engineering engineers few for from generate give grows is large leaders lines multi need providers small so software span spend step suggesting taking tasks teams text their type usage use way we what",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
+      "title": "How two engineer side projects became the agent taking action inside Dropbox",
+      "description": "AI can help people turn an idea into a first draft, but getting to something usable depends on more than a prompt. It needs the files and context behind the request,…",
+      "date": "2026-11-05",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": " <p>AI can help people turn an idea into a first draft, but getting to something usable depends on more than a prompt. It needs the files and context behind the request,…</p>",
+      "_words": "and the to a people can files request their work about ai already an as ask behind bringing but carry content context depends draft dropbox experience first folders for getting help idea into it keep materials more needs new on organizing out pieces preparing prompt questions refine renaming result review shar so software something such tasks than they those together turn usable way were where with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://deevybee.blogspot.com/feeds/posts/default?alt=rss",
+  "posts": [
+    {
+      "link": "https://deevybee.blogspot.com/2026/09/trust-in-data-reproducibility-packages.html",
+      "title": "Trust in data: reproducibility packages do not guarantee validity",
+      "description": "Note : This post builds on a series of PubPeer comments made here . Last year the World Bank made news when it announced that all its outputs would include a…",
+      "date": "2026-09-26",
+      "topics": [
+        "provenance",
+        "data-analysis",
+        "research-studies"
+      ],
+      "description_html": "<p><i><b>Note</b>: This post builds on a series of PubPeer comments made <a href=\"https://pubpeer.com/publications/46E83C2C42833A8984920FD0BBCC0D#0\">here</a>.</i></p> <p>Last year the <a href=\"https://www.bitss.org/the-world-banks-reproducible-research-initiative-raising-the-bar-for-transparency-in-development-economics/ \">World Bank made news</a> when it announced that all its outputs would include a reproducib…</p>",
+      "_words": "the in and of a all code data economics it made this 2026 announced as availability avenell bank bishop builds clinical comments compared contains fields figures following here include is its journals last lead major needed news note on other outputs package post public pubpeer regard report reproduce reproducibility series some such tables that to trials when which widespread with world would year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://deevybee.blogspot.com/2026/07/how-paper-mills-go-straight-without.html",
+      "title": "How paper mills go straight (without going clean): a shift to dual-use services",
+      "description": "Guest post by Matt Spick Photo: Parsadanov/Shutterstock.com From relative obscurity, paper mills have recently moved into the spotlight of academic attention. These…",
+      "date": "2026-08-17",
+      "topics": [
+        "research"
+      ],
+      "description_html": "<br><h3><i>Guest post by Matt Spick</i></h3><br><table><tbody><tr><td><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBbIbnAl4IGvXu02zt-y6uDVK8zP45eJ6jGnNusuG98pCZ2HfkGmQgRejRslmwUXGLIBfheFgBmQA2eeRKV65QVQ75dXXbbLRZSzEouKqlkH5MdNEOyXPQ5YSosGQ7-xWBNKa95iVrgsIQ9kgirWRc-zHaiEoXOQSxKIpGXqeohYhDerWarFjx0kkGpLQ/s5500/prohibition_gangster.jpg\"></a></td></tr><tr><td><blockquote><blockquote> Photo: Parsadanov/Shutterstock.com</blockquote></blockquote></td></tr></tbody></table><br><p> </p><p></p> From relative obscurity, paper mills have recently moved into the <a href=\"https://doi.org/10.1073/pnas.2420092122\">spotlight</a> of academic attention. These o…",
+      "_words": "of are estimated paper that the to 1 10 2 2022 5 a academic ai all around at attention authors being but by cancer citations com enhance fields from growing guest have in into manuscripts many matt metrics mill mills moved obscurity or organisations outputs overall overwhelmed papers parsadanov photo post proportion published rapidly recent recently relative scholarly scientific screening sell shutterstock so spick spotlight study these was which",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://deevybee.blogspot.com/2026/08/acceleration-of-arms-race-between.html",
+      "title": "Acceleration of the arms race between fraudsters and honest researchers",
+      "description": "I was recently asked to review a paper that piqued my curiosity. From the abstract it sounded as if it was a secondary analysis of a dataset that I had deposited in…",
+      "date": "2026-08-16",
+      "topics": [
+        "fraud"
+      ],
+      "description_html": "<p> I was recently asked to review a paper that piqued my curiosity. From the abstract it sounded as if it was a secondary analysis of a dataset that I had deposited in a…</p>",
+      "_words": "i the a it was as data in my repository and code had if review that were abstract analysis arrived asked at authors available behalf but complied curiosity dataset deposited described didnt do editor from id match of on only paper piqued pointed python quite recently requested said script secondary sounded stored suspe to usually what when where",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "10": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "url": "https://davesmithhayes.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://davesmithhayes.com/blog/php2hell",
+      "title": "php 2 hell",
+      "description": "Handling the…",
+      "date": "2026-10-28",
+      "topics": [
+        "php"
+      ],
+      "description_html": "Handling the fallout…",
+      "_words": "the disclosure fallout handling of php2shell vulnerability",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://davesmithhayes.com/blog/sharing-files",
+      "title": "Sharing Files with Clients",
+      "description": "A blog post wherein I talk…",
+      "date": "2026-10-13",
+      "topics": [
+        "files",
+        "side-projects"
+      ],
+      "description_html": "A blog post wherein I talk about…",
+      "_words": "a about and away big blog from i instance moving post projectsend setting talk tech up wherein",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://davesmithhayes.com/blog/js-modules",
+      "title": "Understanding JavaScript Modules",
+      "description": "I have spent too…",
+      "date": "2026-10-07",
+      "topics": [
+        "javascript"
+      ],
+      "description_html": "I have spent too l…",
+      "_words": "about have i javascript long modules spent thinking too",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

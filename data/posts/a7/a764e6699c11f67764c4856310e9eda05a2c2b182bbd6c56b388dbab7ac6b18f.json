@@ -1,0 +1,56 @@
+{
+  "url": "https://www.ganymede.tv/feed/",
+  "posts": [
+    {
+      "link": "https://www.ganymede.tv/2026/11/geek-up-tos-down/",
+      "title": "Geek Up, TOS Down",
+      "description": "GOOD NEWS FOR POTTY-MOUTHED ARCHIVISTS! A chap called Jon Williams has brilliantly converted 2006’s interactive DVD Beat The Geek into a playable browser game . I’ve…",
+      "date": "2026-11-09",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p><strong>GOOD NEWS FOR POTTY-MOUTHED ARCHIVISTS!</strong> A <a href=\"https://www.facebook.com/groups/2200488328/posts/10164750083903329/\">chap called Jon Williams</a> has brilliantly converted 2006’s interactive DVD <em>Beat The Geek</em> into <a href=\"https://red-dwarf-beat-the-geek.pages.dev/\">a playable browser game</a>. I’ve h…</p>",
+      "_words": "a the for and archivists browser dvd it mouthed news potty 2006s applaud bad basically beat brilliantly called chap code converted dwarf efforts emulator ephemera even feels from game games geek github good had has indistinguishable interactive into ive jon like massively mini notable of piece playable preserve quick real red run seems test theres these thing to too tos we whatnot williams within work your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.ganymede.tv/2026/10/dwarfcast-181-book-club-17-titan-part-one/",
+      "title": "DwarfCast 181 – Book Club #17: Titan (Part One)",
+      "description": "“Chekhov’s Croissant” Oh yes. Just under five whole years since we finished covering every single Red Dwarf novel in ludicrous depth, the DwarfCast Book Club is…",
+      "date": "2026-10-13",
+      "topics": [
+        "book-releases"
+      ],
+      "description_html": "<p><em><strong>“Chekhov’s Croissant”</strong></em></p> <p>Oh yes. Just under five whole years since <a href=\"https://www.ganymede.tv/2021/10/dwarfcast-145-book-club-16-backwards-part-five/\">we finished covering</a> every single <em>Red Dwarf</em> novel in ludicrous depth, the DwarfCast Book Club is back,…</p>",
+      "_words": "to the a book have it our you addition afternoon all analysis and andrew back bringing but by chekhovs club collective covering croissant depth dwarf dwarfcast every expected finished five grant gritty in is just latest little long longer ludicrous making marshalls may new nitty novel of oh podcast prequel ready red releasing rob shelves side since single so start tackle take taken than that under universe up us we were whole years yes youll",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.ganymede.tv/2026/09/its-the-connecting-wall/",
+      "title": "It’s the Connecting Wall!",
+      "description": "About a week ago, I had a dream that there was a DwarfCast -themed connecting wall on an episode of Only Connect . For those not familiar with the programme, it's a…",
+      "date": "2026-09-14",
+      "topics": [],
+      "description_html": "About a week ago, I had a dream that there was a <a href=\"https://www.ganymede.tv/category/dwarfcasts/\">DwarfCast</a>-themed connecting wall on an episode of <a href=\"https://www.bbc.co.uk/programmes/b00lskhg\"><em>Only Connect</em></a>. For those not familiar with the programme, it's a qui…",
+      "_words": "a four the of to and as is on there wall about ago aim all an are be belong between big but careful categories clues connect connecting connections displayed dream dwarfcast each episode familiar find for group had i identify in items its jumbled links name not often only particular programme quiz r round seemingly sets show sixteen task that themed then theres they this those unconnected up was week where with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://brianlovin.com/writing/rss.xml",
+  "posts": [
+    {
+      "link": "https://brianlovin.com/writing/grok-bot-first-impressions-kcJun01",
+      "title": "Grok Bot first impressions",
+      "description": "With Grok Bot you don't juggle threads, you juggle named/personified agents. This seems like a ~fine mental model: hire a team of specialists that can talk among…",
+      "date": "2026-08-13",
+      "topics": [
+        "bots",
+        "ai-agents",
+        "queues"
+      ],
+      "description_html": " <ul><li>With <a href=\"https://x.ai/bot\">Grok Bot</a> you don't juggle threads, you juggle named/personified agents. This seems like a ~fine mental model: hire a team of specialists that can talk among them…</li></ul>",
+      "_words": "a you to agent dont it juggle task that this thread want agents among an another bot but can chunky creates distract done fine first found get give grok havent hire i if in interrupt just like long mental messages mid model multitask named of or personified problems queue really seems single some specialists spin takes talk team tech themselves threads time up way when with within work world youd",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://brianlovin.com/writing/how-im-feeling-about-ai-in-august-2026-O7e1TFS",
+      "title": "How I’m feeling about AI in August 2026",
+      "description": "I used Figma a lot in the last couple of weeks without AI and it was good. Great, even! Got into flow, mocked up some pretty pixels, and didn't fall into a hell-loop…",
+      "date": "2026-08-07",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<ul><li>I used Figma a lot in the last couple of weeks without AI and it was good. Great, even! Got into flow, mocked up some pretty pixels, and didn't fall into a hell-loop…</li></ul>",
+      "_words": "a and i the of ai devin figma in into only used agents background backswing before claude cloud code codex coding couple dead designers didnt discourse even executed fall fighting flow for good got great hadnt hell hope horrendous im is it its juggling last loop lot mocked models new on pixels predict pretty prototype really ship should slight some taste theyll up version was web weeks well without",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://brianlovin.com/writing/give-your-agent-a-laboratory-pt-ii-KjFnCW9",
+      "title": "Give your agent a laboratory, pt. II",
+      "description": "Two recent examples of giving Claude Code a laboratory to find the optimal path through some tedious engineering problems: 1. Extracting markdown from email…",
+      "date": "2026-03-10",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>Two recent examples of giving Claude Code a laboratory to find the optimal path through some tedious engineering problems:</p> <h3><strong>1. Extracting markdown from email newslette…</strong></h3>",
+      "_words": "i to but email forward newsletters so some 1 a added all an and around at can capture chains claude code cou crappy emails engineering etc examples extracting feature find footers from giving headers help if into junk laboratory libraries library links long markdown mid nasty of optimal out parse path pixels poked pretty problems recent redirect shiori suck tedious the they this through tracking turns two were with wondered you your",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

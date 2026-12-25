@@ -1,0 +1,54 @@
+{
+  "url": "https://malura.de/en/feed.xml",
+  "posts": [
+    {
+      "link": "https://malura.de/en/blog/islands-and-coastlines",
+      "title": "Islands and Coastlines",
+      "description": "Noise always fills the whole map. A distance to the…",
+      "date": "2026-12-19",
+      "topics": [
+        "islands"
+      ],
+      "description_html": "Noise always fills the whole map. A distance to the middl…",
+      "_words": "the a and always an as border cone cut distance falloff fills into island it level map middle mistakes noise off sea to turn typical whole with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://malura.de/en/blog/domain-warping",
+      "title": "Domain Warping",
+      "description": "Round hills are boring. Read the height not at the point itself but at…",
+      "date": "2026-12-16",
+      "topics": [
+        "hiking"
+      ],
+      "description_html": "Round hills are boring. Read the height not at the point itself but at…",
+      "_words": "and the at one a are bent boring but by field get height hills itself map noise not of point question read ridges round second shifted stage tears two valleys warp when winding you",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://malura.de/en/blog/spatial-hashing",
+      "title": "Spatial Hashing",
+      "description": "Two thousand circles, 1,999,000 pairs per step, and a grid that turns…",
+      "date": "2026-12-13",
+      "topics": [
+        "hashing"
+      ],
+      "description_html": "Two thousand circles, 1,999,000 pairs per step, and a grid that turns…",
+      "_words": "a and circles grid that thousand to 000 1 999 against cell cells drag few happens hash in into of pairs per quadtree question several size step the turns two what with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

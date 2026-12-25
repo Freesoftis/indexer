@@ -1,0 +1,58 @@
+{
+  "url": "https://7ynk3r.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://7ynk3r.github.io/2026/12/15/the-outcome-engineers-playbook/",
+      "title": "The Outcome Engineer’s Playbook",
+      "description": "On a Monday a few weeks ago my team’s board had eleven tickets in the ready column. One of the engineers on my team didn’t pick one up. Instead, he spent the morning…",
+      "date": "2026-12-15",
+      "topics": [
+        "ticketing",
+        "bugs",
+        "pull-requests"
+      ],
+      "description_html": "<p>On a Monday a few weeks ago my team’s board had eleven tickets in the ready column. One of the engineers on my team didn’t pick one up. Instead, he spent the morning…</p>",
+      "_words": "the a had in on one three by he import my of same tickets were ago an behind board clear column complaint confusion couldnt customers didnt different eleven engineers few filed finished for friday instead monday more morning people pick pull queue reading ready request screen shipped spent status support team teams tell them threads two up weeks whether words workarounds",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://7ynk3r.github.io/2026/10/12/the-smartest-work-is-not-exempt/",
+      "title": "The Smartest Work Is Not Exempt",
+      "description": "OpenAI published 719 mathematical manuscripts on October 6, 2026, from an internal model aimed at about 4,000 problems. A typical result took around three hours of…",
+      "date": "2026-10-12",
+      "topics": [],
+      "description_html": "<p><a href=\"https://openai.com/index/sharing-ai-progress-in-mathematics/\">OpenAI</a> published 719 mathematical manuscripts on October 6, 2026, from an internal model aimed at about 4,000 problems. A typical result took around three hours of co…</p>",
+      "_words": "a the they at i progress start when with work 000 2026 4 6 719 about aimed an argument around be been claim compute do everyone example field fine for from have hours impossible in internal is it knowledge making manuscripts mathematical me model name not october of on openai or people problems published recognized reports research result saving showed someone sound status tells this three to took typical up want was will year",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://7ynk3r.github.io/2026/09/28/jev-a-fast-cheap-system-one-for-your-agents-system-two/",
+      "title": "Jev: A Fast, Cheap System One for Your Agent’s System Two",
+      "description": "Daniel Kahneman split thinking into two systems: System 1, fast and intuitive, and System 2, slow and deliberate. Every LLM we call from an agent is doing System 2…",
+      "date": "2026-09-28",
+      "topics": [
+        "jev",
+        "ai"
+      ],
+      "description_html": "<p><a href=\"https://grokipedia.com/page/Daniel_Kahneman\">Daniel Kahneman</a> split thinking into two systems: System 1, fast and intuitive, and System 2, slow and deliberate. Every LLM we call from an agent is doing System 2 wo…</p>",
+      "_words": "a and system the call is what 2 ai fast from it jev model token 1 acc actual agent an argument built by calibrated daniel deliberate doing even every for generating half in into intuitive isnt its judgment kahneman llm most name needs no of one or other paragraph question reasoning returns slow software split systems takes they thinking two typesafe we when work yes",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

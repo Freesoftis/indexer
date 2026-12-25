@@ -1,0 +1,56 @@
+{
+  "url": "https://derekhanson.blog/feed/",
+  "posts": [
+    {
+      "link": "https://derekhanson.blog/7774-2/",
+      "title": "AI Lounge: AI Founder & Builder Community Overview",
+      "description": "https://ai.lounge.ai/ I just got an invite to this AI Lounge…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "https://ai.lounge.ai/ I just got an invite to this AI Lounge commu…",
+      "_words": "ai it lounge this about already an and anyone be community curious else got gotten has heard https i if im in invite its joining just of or something to what worth would",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://derekhanson.blog/7764-2/",
+      "title": "Reviving Blogs: Own Your Content, Audience, and AI Use",
+      "description": "https://openchannels.fm/shrinking-the-web-back-to-your-own-blog/ Another…",
+      "date": "2026-12-18",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "https://openchannels.fm/shrinking-the-web-back-to-your-own-blog/ Another…",
+      "_words": "a the to about always an another back blog blogging bob comeback dun episode fm fun give having https it listen make new on open openchannels opportunity own podcast shrinking signal talk we web with your",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://derekhanson.blog/7755-2/",
+      "title": "Astra 6.3 Builds Five WordPress Block Themes for React",
+      "description": "I wanted to do something different than the “video game” builds with Astra 6.3. I told it to build me five block themes that would be ready to submit to the…",
+      "date": "2026-12-18",
+      "topics": [
+        "themes",
+        "react"
+      ],
+      "description_html": " <p>I wanted to do something different than the “video game” builds with Astra 6.3. I told it to build me five block themes that would be ready to submit to the WordPress…</p>",
+      "_words": "to i wordpress build do that themes want 5 and block it me showcase the you 3 6 a all astra at be builds can component components dev different directory five game get go here https index look mcp my of or org particular prompt reactbits ready set something started studio submit than theme this together told video wanted was what with would",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

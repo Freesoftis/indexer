@@ -1,0 +1,54 @@
+{
+  "url": "https://www.alabamas42.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.alabamas42.com/traffic/georgia-man-killed-in-cleburne-county-crash/",
+      "title": "Georgia man killed in Cleburne County crash",
+      "description": "CLEBURNE COUNTY, Ala. (WIAT) -- A Georgia man was killed in a single-vehicle crash in Cleburne County. Daniel…",
+      "date": "2026-12-19",
+      "topics": [
+        "obituaries",
+        "car-accidents"
+      ],
+      "description_html": "CLEBURNE COUNTY, Ala. (WIAT) -- A Georgia man was killed in a single-vehicle crash in Cleburne County. Daniel M…",
+      "_words": "a the cleburne county was and crash in mason motorcycle 58 69 ala at daniel dead ditch driving from ga georgia killed lawrenceville left man occurred of on overturned pronounced roadway scene single struck that thrown vehicle wiat",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.alabamas42.com/sports/alabama/russell-throws-4-td-passes-in-no-13-alabamas-gasparilla-bowl-win-over-cincinnati/",
+      "title": "Russell throws 4 TD passes in No. 13 Alabama’s Gasparilla Bowl win over Cincinnati",
+      "description": "TAMPA, Fla. (AP) — Keelon Russell passed for 263 yards and four touchdowns, Trae’shawn Brown ran for 112 yards…",
+      "date": "2026-12-19",
+      "topics": [
+        "american-football",
+        "college-sports"
+      ],
+      "description_html": "TAMPA, Fla. (AP) — Keelon Russell passed for 263 yards and four touchdowns, Trae’shawn Brown ran for 112 yards…",
+      "_words": "for on yards 112 alabama and the 10 13 263 27 3 37 a added ap at beat bowl brown cincinnati crimson disappointing eight finished fla four friday gasparilla in james keelon no passed ran raymond receptions rico russell scott season stadium tampa tide touchdowns traeshawn",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.alabamas42.com/news/local/uab-announces-new-athletics-director/",
+      "title": "UAB announces new athletics director",
+      "description": "BIRMINGHAM, Ala. (WIAT) -- The University of Alabama at Birmingham announced Will Lawler as its new director of athletics.…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "BIRMINGHAM, Ala. (WIAT) -- The University of Alabama at Birmingham announced Will Lawler as its new director of athletics. La…",
+      "_words": "of and birmingham he lawler player the university a ala alabama also announced as at athlete athletics comes compensation director efforts for from georgia georgias image its led likeness management montevallo name native new nil oversaw primary responsibility student team to uab where wiat will with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    }
+  ]
+}

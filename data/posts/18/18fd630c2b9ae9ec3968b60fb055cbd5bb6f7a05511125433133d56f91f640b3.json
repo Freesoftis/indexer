@@ -1,0 +1,37 @@
+{
+  "url": "https://arsh.zip/rss.xml",
+  "posts": [
+    {
+      "link": "https://arsh.zip/posts/shredbench/",
+      "title": "Can Claude Opus unshred a document?",
+      "description": "I shredded one page seven ways, from…",
+      "date": "2026-12-12",
+      "_words": "to 2 400 6 a and claude each fresh from gave i noisy one opus page pile seven shredded specks strips ways",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://arsh.zip/posts/north-east-arrow/",
+      "title": "The curious case of the north-east arrow",
+      "description": "Why are…",
+      "date": "2026-11-12",
+      "_words": "ai are built full of suddenly websites why",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://arsh.zip/posts/jev-games/",
+      "title": "Testing Jev's Limits: Encoding, Beliefs, and Bits",
+      "description": "I gave Jev a Base64…",
+      "date": "2026-09-23",
+      "_words": "a base64 few games gave i it jev made play small string then",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

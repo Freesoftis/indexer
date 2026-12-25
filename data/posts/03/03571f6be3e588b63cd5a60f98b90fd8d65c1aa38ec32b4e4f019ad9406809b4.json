@@ -1,0 +1,62 @@
+{
+  "url": "https://joshfrye.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://joshfrye.com/blog/2026/12/patching-the-cachyos-installer-iso/",
+      "title": "Patching the CachyOS ISO to Fix a Broken Installer",
+      "description": "The last time I installed CachyOS, the installer died partway through and I had to patch its Python code by hand on the live USB. I went to install it again, and the…",
+      "date": "2026-12-18",
+      "topics": [
+        "iso-images",
+        "bugs"
+      ],
+      "description_html": "<p>The last time I installed CachyOS, the installer died partway through and I had to patch its Python code by hand on the live USB. I went to install it again, and the…</p>",
+      "_words": "the i calamares in to and bug cachyos died installer is iso time 13 261123 again build by cal check code command failing fix had hand heres how install installed it its last lib line live main modules mount on one partway patch put py python root s12ljf8x signals sigpipe still subprocess there this through tmp umount usb uses usr v went with yourself",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://joshfrye.com/blog/2026/08/lightsaber-repair-replacing-a-fried-tc4056a-ic/",
+      "title": "Lightsaber Repair: Replacing a fried TC4056A IC",
+      "description": "I recently fixed a lightsaber that went completely dead and refused to take a charge. When your weapon goes dark like that, there’s only one thing to do: break out…",
+      "date": "2026-08-03",
+      "topics": [
+        "hardware-repair"
+      ],
+      "description_html": "<p>I recently fixed a lightsaber that went completely dead and refused to take a charge. When your weapon goes dark like that, there’s only one thing to do: break out th…</p>",
+      "_words": "the i a and step to by fixed out schematics that 1 actually batterys before board break breakdown charge checked circuit completely dark dead diagnosed diagnosis diving do draw get goes had heres hot how internal into iron issue it just lightsaber like make multimeter of one only power prob pulling recently refused soldering some started sure take theres thing up voltage weapon weeds went when your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://joshfrye.com/blog/2026/07/diagnosing-wheel-imbalance-with-ffmpeg/",
+      "title": "Diagnosing Wheel Imbalance with a GoPro and FFmpeg",
+      "description": "There’s nothing quite as annoying as a highway speed vibration you can’t track down. You get the wheels balanced and the alignment checked, but at 70 MPH the…",
+      "date": "2026-07-18",
+      "topics": [
+        "car-handling",
+        "vibrations"
+      ],
+      "description_html": "<p>There’s nothing quite as annoying as a highway speed vibration you can’t track down. You get the wheels balanced and the alignment checked, but at 70 MPH the steering…</p>",
+      "_words": "the to and a i as at car frame gopro wheel you 70 alignment annoying asse balanced bolted but cant causing checked decided diagnose differencing down ffmpeg get guessing heres highway how isolate it measuring mechanical mounted mph nothing of pointed problem quite setup shakes speed start steering still stop suspension theres track under use used vibration vibrations visually was wheels which",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

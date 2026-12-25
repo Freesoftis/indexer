@@ -1,0 +1,57 @@
+{
+  "url": "https://dropbear.xyz/feed/",
+  "posts": [
+    {
+      "link": "https://dropbear.xyz/2026/11/06/retiring-enc-com-au/",
+      "title": "Retiring enc.com.au",
+      "description": "TLDR : If you see something from enc.com.au after September 2026, it’s not me. In 2002 I decided I needed a more catchy domain name. While the previous one,…",
+      "date": "2026-11-06",
+      "topics": [
+        "domain-names"
+      ],
+      "description_html": " <blockquote> <p><strong>TLDR</strong>: If you see something from enc.com.au after September 2026, it’s not me.</p> </blockquote> <p>In 2002 I decided I needed a more catchy domain name. While the previous one, eye-net.co…</p>",
+      "_words": "in 2002 au com i the a consulting domain enc eye more net september was with 2026 about after and any born can capture case catchy company connected decided directly first from had has having if it its itself late letter machine me my name needed not october one previous rebuilt sat saying see site so something sure th then thought three tldr wayback we while you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://dropbear.xyz/2026/07/21/wordpress-7-0-2-for-debian/",
+      "title": "WordPress 7.0.2 for Debian",
+      "description": "I have just uploaded WordPress version 7.0.2 for Debian. This fixes two serious security bugs CVE-2026-60137 and CVE-2026-63030. Chained together, this gives a RCE…",
+      "date": "2026-07-21",
+      "topics": [
+        "cve"
+      ],
+      "description_html": " <p>I have just uploaded WordPress version 7.0.2 for Debian. This fixes two serious security bugs CVE-2026-60137 and CVE-2026-63030. Chained together, this gives a RCE an…</p>",
+      "_words": "6 and the 2026 8 cve debian have in is x 0 60137 7 9 as below bugs for only rce so sqli this to trixie two wordpress 2 5 63030 a active also are available been chained exploitation fixes forky gives has i its just one security sent serious sid soon these together update updates uploaded version vulnerable which while",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "11": 2,
+        "28": 1
+      }
+    },
+    {
+      "link": "https://dropbear.xyz/2026/01/19/wordpress-6-9-for-debian/",
+      "title": "WordPress 6.9 for Debian",
+      "description": "The Debian packages for WordPress version 6.9 were uploaded today. The upstream website says you can add notes and…",
+      "date": "2026-01-19",
+      "topics": [
+        "debian",
+        "note-taking"
+      ],
+      "description_html": " <p>The Debian packages for WordPress version 6.9 were uploaded today. The upstream website says you can add notes and…</p>",
+      "_words": "the and for 6 9 about add an annoyed around at but can change debian easier editing experience generally get graphics has if im initial it least making move much nicer not notes packages people personally same says seems simple stayed stuff sure that things to today uploaded upstream version website were wordpress you",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "url": "https://blog.ironboundsoftware.com/feed",
+  "posts": [
+    {
+      "link": "http://blog.ironboundsoftware.com/2026/12/get-it-started",
+      "title": "Get it started",
+      "description": "Action. Action beget action. Stuck? Do one small thing. That will lead to more “obvious” things you could do. Before you know it, you’ve done a ton of things. I had…",
+      "date": "2026-12-19",
+      "topics": [
+        "bots"
+      ],
+      "description_html": "<p>Action.</p> <p>Action beget action. Stuck? Do one small thing.</p> <p>That will lead to more “obvious” things you could do. Before you know it, you’ve done a ton of things.</p> <p>I had 2…</p>",
+      "_words": "i action and ideas to 2 as could do in it of some them things track was you 1 a all are before beget bots but capture captures case done dry great had im just know lead lose more now obvious off on one or putting refine setting shower sit small so soon started stuck taking tasks that the there they thing thinking this those ton trying unless up what will with wont youve",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "http://blog.ironboundsoftware.com/2026/12/nostalgia",
+      "title": "On Nostalgia",
+      "description": "Yesterday’s xkcd was pretty awesome and for a lot of people a nice stroll down memory lane. It was for me too, but I have to confess I don’t spend a lot of time…",
+      "date": "2026-12-18",
+      "topics": [
+        "nostalgia"
+      ],
+      "description_html": "<p>Yesterday’s <a href=\"https://xkcd.com/3338/\">xkcd</a> was pretty awesome and for a lot of people a nice stroll down memory lane. It was for me too, but I have to confess I don’t spend a lot of time being…</p>",
+      "_words": "the a for i to it was but forward lot me of reason that think way xkcd and any at awesome back because being confess develop do does dont down guy had has have hold im in interesting internet its kinda knows lane like little look looking maybe memory needs never nice nostalgic on others p people pointed pretty rate real spend stroll time too whatever who why yesterdays",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "http://blog.ironboundsoftware.com/2026/12/human-after-all",
+      "title": "Human after all",
+      "description": "It is funny to me that so much of the AI knoweldge that is put out, and changes almost daily, is directly applicable to humans also. Basically, you seem to get…",
+      "date": "2026-12-17",
+      "topics": [
+        "llms",
+        "ai",
+        "ai-agents"
+      ],
+      "description_html": "<p>It is funny to me that so much of the AI knoweldge that is put out, and changes almost daily, is directly applicable to humans also.</p> <p>Basically, you seem to get better…</p>",
+      "_words": "that to is it you a ai and better clear human me on so the would your agents almost also an applicable are basically be changes check daily directly dna follows funny get guess h have humans i if imprints in instructions its knoweldge knowledge like llm llms makes much non now of our out outputs put results seem shouldnt surprising there train trained treat way ways wonder work",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "17": 1
+      }
+    }
+  ]
+}

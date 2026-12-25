@@ -1,0 +1,51 @@
+{
+  "url": "https://blog.knuthaugen.no/rss.xml",
+  "posts": [
+    {
+      "link": "http://localhost:4000/labs/2025/12/26/speech-api.html",
+      "title": "The Web Speech API",
+      "description": "API…",
+      "date": "2025-12-25",
+      "topics": [],
+      "description_html": "<h2>API…</h2>",
+      "_words": "api overview",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "http://localhost:4000/code/2025/12/05/the-case-for-pnpm.html",
+      "title": "The Case for pnpm",
+      "description": "If you’re one of those unlucky souls that need permission or backing to choose something else than npm as your JavaScript package management tool, this article is for you. My previous post was on how to try to deal with a huge dependency tree in…",
+      "date": "2025-12-04",
+      "topics": [
+        "npm",
+        "dependency-management"
+      ],
+      "description_html": "<p>If you’re one of those unlucky souls that need permission or backing to choose something else than <code>npm</code> as your JavaScript package management tool, this article is for you. My <a href=\"http://localhost:4000/code/2025/11/28/living-with-deep-dependency-structures.html\">previous post</a> was on how to try to deal with a huge dependency tree in thes…</p>",
+      "_words": "to a article as backing choose deal dependency else for how huge if in is javascript management my need npm of on one or package permission post previous something souls than that this those tool tree try unlucky was with you your youre",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "http://localhost:4000/code/2025/11/28/living-with-deep-dependency-structures.html",
+      "title": "Living With Deep Dependency Structures",
+      "description": "At the time of writing this, we are in the aftermath of Shai-hulud 2.0 1 , which came on the back of the two first rounds of attacks from the first version of Shai-hulud 2 3 . Supply chain attacks is nothing new under the sun, and the JavaScript…",
+      "date": "2025-11-27",
+      "topics": [
+        "supply-chain-security",
+        "javascript"
+      ],
+      "description_html": "<p>At the time of writing this, we are in the aftermath of <a href=\"https://www.wiz.io/blog/shai-hulud-2-0-ongoing-supply-chain-attack\">Shai-hulud 2.0</a><a href=\"http://localhost:4000/code/2025/11/28/living-with-deep-dependency-structures.html#ref1\">1</a>, which came on the back of the two first rounds of attacks from the first version of Shai-hulud<a href=\"http://localhost:4000/code/2025/11/28/living-with-deep-dependency-structures.html#ref2\">2</a> <a href=\"http://localhost:4000/code/2025/11/28/living-with-deep-dependency-structures.html#ref3\">3</a>. Supply chain attacks is nothing new under the sun, and the JavaScript ecosyste…</p>",
+      "_words": "the of 2 attacks first hulud shai 0 1 3 aftermath and are at back came chain from in is javascript new nothing on rounds sun supply this time two under version we which writing",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://mehrankhalili.com/subvrt/rss/",
+  "posts": [
+    {
+      "link": "https://mehrankhalili.com/xmas-2026/",
+      "title": "Advice nobody asked for",
+      "description": "It’s nearly Christmas, Athens is alternating between storms and blue skies, and the radiators in my apartment building are staying off because of a stubborn…",
+      "date": "2026-12-18",
+      "topics": [
+        "home-heating",
+        "travel"
+      ],
+      "description_html": "<p>It’s nearly Christmas, Athens is alternating between storms and blue skies, and the radiators in my apartment building are staying off because of a stubborn neighbour…</p>",
+      "_words": "for in a and of i my that the to alternating apartment are athens be because before between blue building but cafe calls christmas clear do family gas have heating heres huddled ill is its learned leaving list luxembourg me meeting might most muc nearly neighbour notice off on or organising radiators rooms see shared shortly skies staying storms stubborn suck systems tear these things truly waiting work worked you youll zoom",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mehrankhalili.com/repression/",
+      "title": "Arrested at dinner",
+      "description": "Imagine: you’re on a work trip in a foreign country. You’ve had a day of political exchanges, positive energy and camaraderie with colleagues you don’t see in person…",
+      "date": "2026-12-14",
+      "topics": [
+        "police"
+      ],
+      "description_html": "<p>Imagine: you’re on a work trip in a foreign country. You’ve had a day of political exchanges, positive energy and camaraderie with colleagues you don’t see in person…</p>",
+      "_words": "a in you and as of some the to youre 15 away back camaraderie car cell colleagues come continuing cops country day deport dinner discussions dont down dressed drivers eats energy exchanges faces finally food for foreign had handcuff hours imagine new often on over person political positive put restaurant see sitting speed suddenly them then they together trip uber well wine with work wtf your youve",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mehrankhalili.com/climate-organising/",
+      "title": "You can’t organise against weather",
+      "description": "Hey climate journalists and activists! Part of the problem with organising around climate change is how it’s framed. See this recent headline in The Guardian. Name…",
+      "date": "2026-12-04",
+      "topics": [
+        "climate-change",
+        "weather"
+      ],
+      "description_html": "<p>Hey climate journalists and activists!</p><p>Part of the problem with organising around climate change is how it’s framed. See <a href=\"https://www.theguardian.com/environment/2026/nov/12/world-heading-for-irrevocable-overshoot-of-global-temperature-thresholds-analysis-warns\">this recent headline</a> in The Guardian.</p><h2>Name and…</h2>",
+      "_words": "the and climate is its in of this with activists after against all anybody anything around become cant change coverage doing everywhere for framed guardian heading headline hey how if ima instead issue journalists lets like name nobody on organise organising paralysed part passive prep problem readers recent see shame sit so start then tight to topics true use voice weather well whats world you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

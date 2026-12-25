@@ -1,0 +1,58 @@
+{
+  "url": "https://ervin.ipsquad.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/",
+      "title": "Web Review, Week 2026-51",
+      "description": "Let’s go for my web review for the week 2026-51. xkcd: Internet Friends Tags: tech, internet, culture, commons How not to pause on this beautiful xkcd. It’s…",
+      "date": "2026-12-18",
+      "topics": [
+        "internet"
+      ],
+      "description_html": "<p>Let’s go for my web review for the week 2026-51.</p> <h4>xkcd: Internet Friends</h4> <p><em>Tags: tech, internet, culture, commons</em></p> <p>How not to pause on this beautiful xkcd. It’s definitel…</p>",
+      "_words": "the internet it for its that to we and have is not this xkcd 2026 51 a about alternatives are be beautiful but by carries choice collectively commons culture definitely distracted doesnt doing friends go good got how if just lets like my nostalgia obvious on pause platforms problem reason review rounds said shows sti still tags tech there used want web week well",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/",
+      "title": "Web Review, Week 2026-50",
+      "description": "Let’s go for my web review for the week 2026-50. Your attention costs $100k Tags: tech, social-media, attention-economy, twitter If you didn’t notice, this kind of…",
+      "date": "2026-12-11",
+      "topics": [
+        "year-in-review",
+        "ai"
+      ],
+      "description_html": "<p>Let’s go for my web review for the week 2026-50.</p> <h4>Your attention costs $100k</h4> <p><em>Tags: tech, social-media, attention-economy, twitter</em></p> <p>If you didn’t notice, this kind of ga…</p>",
+      "_words": "attention the 100k about ai costs for is its of privacy tags tech this your 2026 50 a and being business challenging com deep didnt economy ethics game go gpt https if im inevitability kind learning lets machine media meredith my not notice on pockets politics relevant review rigged security social something surveillance timely tornikeo totally twitter very web week whittaker you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ervin.ipsquad.net/blog/2026/12/04/web-review-week-2026-49/",
+      "title": "Web Review, Week 2026-49",
+      "description": "Let’s go for my web review for the week 2026-49. Why I can’t sell you a €1 email inbox Tags: tech, email, europe, law OK… This is awkward. There’s something really…",
+      "date": "2026-12-04",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>Let’s go for my web review for the week 2026-49.</p> <h4>Why I can’t sell you a €1 email inbox</h4> <p><em>Tags: tech, email, europe, law</em></p> <p>OK… This is awkward. There’s something really wr…</p>",
+      "_words": "the email a for hype is tech cant https i inbox sell tags theres why you 1 2026 49 about agency and application awkward brings cannibalizing consequences constant dire economics eur1 europe future go indeed io it jannis kill law lets my nis2 of ok on politics problem providers really review running silicon something this to tries valley web week with wrong www",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

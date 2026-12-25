@@ -1,0 +1,43 @@
+{
+  "url": "https://sumantmath.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://sumantmath.wordpress.com/2026/12/15/real-analysis-notes/",
+      "title": "Real Analysis Notes",
+      "description": "Study Guide: Real Analysis – Lecture 1 Ramanujan College | What Makes Real Analysis Tick? Central theme: The Least Upper Bound Property (LUB), also called order…",
+      "date": "2026-12-15",
+      "topics": [
+        "math-proofs",
+        "math"
+      ],
+      "description_html": " <h1><strong>Study Guide: Real Analysis – Lecture 1</strong></h1> <p>Ramanujan College | What Makes Real Analysis Tick?</p> <p><strong>Central theme:</strong> The Least Upper Bound Property (LUB), also called order compl…</p>",
+      "_words": "the real analysis 1 lecture makes guide is property study tick what also and approach based begins bound by called central clarifyin college completeness definitions examples follows for fundamental it least lecturer lecturers lub mathematical number on order part proofs ramanujan suitable summary system that theme this transcript uploaded upper",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://sumantmath.wordpress.com/2026/12/07/ap-calculus-bc-area-between-curves-polar-coordinates-2/",
+      "title": "AP Calculus BC Area between Curves Polar Coordinates",
+      "description": null,
+      "date": "2026-12-07",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://sumantmath.wordpress.com/2026/12/07/ap-calculus-bc-area-between-curves-polar-coordinates/",
+      "title": "AP Calculus BC Area between Curves Polar Coordinates",
+      "description": null,
+      "date": "2026-12-07",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    }
+  ]
+}

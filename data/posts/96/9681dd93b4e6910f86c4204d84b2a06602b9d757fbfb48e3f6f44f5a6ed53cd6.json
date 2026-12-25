@@ -1,0 +1,62 @@
+{
+  "url": "https://dissociatedpress.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://dissociatedpress.net/thats-not-a-project/",
+      "title": "That's not a project...",
+      "description": "Most days, I do “frontline” for LWN. That means I check the inbox several times a day to see if any subscribers are having problems, follow up on typo reports (thank…",
+      "date": "2026-11-25",
+      "topics": [
+        "open-source",
+        "side-projects"
+      ],
+      "description_html": " <p></p> <p>Most days, I do “frontline” for LWN. That means I check the inbox several times a day to see if any subscribers are having problems, follow up on typo reports (thank…</p>",
+      "_words": "a or up any as get i news not rule tips to we about ago along an and are believe check clash day days didnt do email few field follow for frontline gotten guesstimate have having heads id if in inbox it kind lines lwn many means months most mostly of on one open problems project release reports see several some something souls source subscribers thank that the those times tip tons too two typo until wed week you",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://dissociatedpress.net/lets-get-smol/",
+      "title": "Let's get smol",
+      "description": "I created my first web site in 1995. I hosted the site with my ISP, a local provider in Kirksville, MO. The ISP generously gave its customers a few megabytes of…",
+      "date": "2026-06-14",
+      "topics": [
+        "personal-websites",
+        "websites",
+        "self-hosting"
+      ],
+      "description_html": " <p>I created my first web site in 1995. I hosted the site with my ISP, a local provider in Kirksville, MO. The ISP generously gave its customers a few megabytes of space…</p>",
+      "_words": "site a i my no the and few if in isp not of sites static think 1995 all because been certainly created css customers did didnt dinky exist first gave generously had host hosted html images invented its javascript just kirksville little local machine megabytes mo most nor pre provider really record sadly so space term then theres they this to wanted was wayback web were which with yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://dissociatedpress.net/averia-is-easy-on-the-eyes/",
+      "title": "Avería is easy on the eyes",
+      "description": "Avería: the average font I spend more time than I care to admit staring at computer screens. It’s an occupational hazard, literally, of writing about tech for a…",
+      "date": "2025-11-10",
+      "topics": [
+        "fonts",
+        "emacs"
+      ],
+      "description_html": " <h2>Avería: the <em>average</em> font</h2> <p>I spend more time than I care to admit staring at computer screens. It’s an occupational hazard, literally, of writing about tech for a livin…</p>",
+      "_words": "to i a that the and at averia case easy is of staring time 1 about abyss across admit an average being boring care characters code computer different displays distinguish driven editor emacs few find font fonts for have hazard in into isnt it its l like literally living look makes more much nicely occupational one pleasant quite ran read recently screens spend spent tech test text than this writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

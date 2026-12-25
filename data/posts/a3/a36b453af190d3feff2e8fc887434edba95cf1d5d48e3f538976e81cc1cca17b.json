@@ -1,0 +1,57 @@
+{
+  "url": "https://norootforrobots.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://norootforrobots.com/episodes/claude-code-prompt-injection-the-agent-read-the-script-the-server-sent-a-different-one/",
+      "title": "Claude Code prompt injection: the agent read the script. The server sent a different one.",
+      "description": "A skill tells a coding agent to install a setup script with curl piped into a shell. The agent…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "A skill tells a coding agent to install a setup script with curl piped into a shell. The agent downloa…",
+      "_words": "the a script it agent and command downloads again agents coding curl describes different finds harmless install into piped read reads report runs second sends server setup shell skill tells that then time to with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://norootforrobots.com/episodes/a-worker-can-die-at-any-moment-i-built-it-that-way/",
+      "title": "Stateless coding agents: a worker can die at any moment. I built it that way.",
+      "description": "My team's coding agents run on more than twenty machines, and every one of them is allowed to die in the…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "My team's coding agents run on more than twenty machines, and every one of them is allowed to die in the mi…",
+      "_words": "of on one the else run so was a agents allowed and anything at before built coding day decided developer die died down every far has i in is its loses machines middle more my nobody none notices own price purpose shot some teams than them to twenty unpushed work worst",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://norootforrobots.com/episodes/ai-software-factory-explained-the-pipeline-is-the-easy-part/",
+      "title": "AI software factory explained: the pipeline is the easy part",
+      "description": "Seventy to a hundred tickets a week. Not for the company. Per person.…",
+      "date": "2026-12-16",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "Seventy to a hundred tickets a week. Not for the company. Per person. Nobod…",
+      "_words": "the a is of to what ai an and called code company factory for get gets hundred in it most nobody not out per person pipeline pull request see seventy software that ticket tickets types week you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    }
+  ]
+}

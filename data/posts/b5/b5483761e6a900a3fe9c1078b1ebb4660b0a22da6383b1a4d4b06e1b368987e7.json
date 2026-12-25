@@ -1,0 +1,53 @@
+{
+  "url": "https://irthoughts.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://irthoughts.wordpress.com/2026/06/08/testing-ai-with-word-ladder-games/",
+      "title": "Testing AI with word “ladder” games",
+      "description": "Goal: Testing AI with word “ladder” games. Challenge: Find the shortest path to change the word WHITE to BLACK. Game Rules: Change one letter at a time and using…",
+      "date": "2026-06-08",
+      "topics": [
+        "game-ai",
+        "word-games"
+      ],
+      "_words": "black white and the with words a brack challenge change i one to trice trick trite using word write 7 8 ai answers at brick different edit few find found game games gave gemini goal google here incorrect is it ladder letter me of only overcoming path results rules shite shortest slack slice slick slite testing time track tried two valid ways",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://irthoughts.wordpress.com/2025/10/26/super-solid-phase-a-new-kind-of-materials-made-of-crystallized-light/",
+      "title": "Super-solid Phase: A new kind of materials made of “crystallized” light",
+      "description": "Speculated many years ago, speculated by Walter Russell,…",
+      "date": "2025-10-26",
+      "topics": [
+        "quantum"
+      ],
+      "_words": "by materials speculated 2025 ago and applications are computers documented in many now of pondered possible quantum russell somehow tesla these they to walter years",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://irthoughts.wordpress.com/2025/10/24/still-staring-at-search-results/",
+      "title": "Still staring at search results?",
+      "description": "Stated back about 10 years ago at Minerazzi.com index page: “Because staring at search results ended with the last century.” Today? Here is a great article on…",
+      "date": "2025-10-24",
+      "topics": [
+        "search",
+        "chatbots",
+        "google"
+      ],
+      "_words": "ai atlas browser chatgpt the 10 a at com is openais search stated web 2025 22 about ago and article as assert back because century chatgpts chrome cnn comet company driven ended f first google great here https in index isnt it its july last launched makes massive minerazzi most on only openai page paradigm perplexity reach results staring tech they this today well with www years yet",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

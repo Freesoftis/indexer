@@ -1,0 +1,59 @@
+{
+  "url": "https://sagarnangare.com/feed/",
+  "posts": [
+    {
+      "link": "https://sagarnangare.com/invention-of-the-first-automatic-switching-by-almon-strowger/",
+      "title": "Invention of The First Automatic Switching by Almon Strowger",
+      "description": "In the early days of telephony, the Bell System focused primarily on maintaining the quality of conversations and ensuring reliable signal transmission over wires.…",
+      "date": "2026-12-15",
+      "topics": [
+        "telephony",
+        "bells",
+        "electronics"
+      ],
+      "description_html": "<p>In the early days of telephony, the Bell System focused primarily on maintaining the quality of conversations and ensuring reliable signal transmission over wires. Ho…</p>",
+      "_words": "of the an and strowger a almon as automatic be became bell calls capable complex connected connecting connections conversations could created days developed early ensuring expensive focused for group how however in increased increasingly initially inventors like maintaining managing mechanism number on opportunity over primarily quality reliable rethink signal small subscribe subscribers switching system telephone telephony this to transmission wires",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://sagarnangare.com/how-programmability-becomes-the-foundation-of-ai-driven-network-operations/",
+      "title": "How Programmability Becomes the Foundation of AI-Driven Network Operations",
+      "description": "Originally published on ACL Digital website . Why separating the control plane from the data plane lets AI operate a network, not just watch it. Modern telecom and…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": " <p>Originally published on <a href=\"https://www.acldigital.com/blogs/programmability-foundation-ai-driven-network-operations\">ACL Digital website</a>.</p> <p><em>Why separating the control plane from the data plane lets AI operate a network, not just watch it.</em></p> <p>Modern telecom and ent…</p>",
+      "_words": "ai the a an and control data plane software than acl allows architecture at by can changes dashboard decoupling diagnostic digital engine enterprise execute from generate human in initiatives it just lets modern monitoring more most network networks not on operate operational originally passive planes process published rather real remains separating stall teams telecom telemetry that time to underlying watch website why without yet",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sagarnangare.com/how-agentic-ai-will-reshape-telecom-operations-and-customer-care/",
+      "title": "How Agentic AI Will Reshape Telecom Operations and Customer Care",
+      "description": "There is a lot of momentum around bringing AI and Agentic AI into telecom networks. To me, the biggest near-term value sits in planning, optimizing, and running…",
+      "date": "2026-12-10",
+      "topics": [
+        "ai-agents",
+        "ai-business"
+      ],
+      "description_html": "<p>There is a lot of momentum around bringing AI and Agentic AI into telecom networks. To me, the biggest near-term value sits in planning, optimizing, and running netwo…</p>",
+      "_words": "and a ai operations customer in into network planning telecom the across agentic agents alongside architectures around bell biggest breaks bringing came care concepts consulting context core down environments exploring fit for from helpful how i is it lot making me momentum much near networks of optimizing practical running sample se shows sits smarter telco term there to value while whitepaper",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

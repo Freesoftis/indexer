@@ -1,0 +1,59 @@
+{
+  "url": "http://addxorrol.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://addxorrol.blogspot.com/2026/11/about-model-wellbeing-and-simulated.html",
+      "title": "About \"model wellbeing\" and simulated minds",
+      "description": "In the public discourse on AI, a term that crops up repeatedly is \"model wellbeing\" -- in essence, should we treat a model like a living being, and take care that it…",
+      "date": "2026-11-26",
+      "topics": [
+        "llms",
+        "simulations"
+      ],
+      "description_html": "<p>In the public discourse on AI, a term that crops up repeatedly is \"model wellbeing\" -- in essence, should we treat a model like a living being, and take care that it…</p>",
+      "_words": "a the and experiment in is forecast i like model that this thought to weather about acc ai being care characters clarify computational consider crops discourse essence experiments have imagine infinite it lets living most my near novel of on please post power produce public repeatedly should source take term thoughts treat treated two up we well wellbeing would",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "http://addxorrol.blogspot.com/2026/08/three-important-steps-in-my-maturation.html",
+      "title": "Three important steps in my maturation process",
+      "description": "My father passed recently, and he was twice my age. I am approximately the same age that he was when I was born, and I am now \"the old generation\" - there's no one…",
+      "date": "2026-08-21",
+      "topics": [
+        "aging"
+      ],
+      "description_html": "<p>My father passed recently, and he was twice my age. I am approximately the same age that he was when I was born, and I am now \"the old generation\" - there's no one le…</p>",
+      "_words": "i the in and was 2011 a age am at generation google he joined me my of recently same senior that when 30 50s above approximately be being born bunch company completed demographics father folks had having just left mainstream more no now old one ones passed skews stints than their there theres time turned twice very were with younger",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "5": 2,
+        "22": 1
+      }
+    },
+    {
+      "link": "http://addxorrol.blogspot.com/2026/06/rl-economics-morally-charged-terms-and.html",
+      "title": "RL economics, morally charged terms, and \"distillation\"",
+      "description": "After a number of Twitter discussions, and repeating myself a lot in these discussions, it is time to write a short note on the economics of advancing LLM…",
+      "date": "2026-06-15",
+      "topics": [
+        "machine-learning",
+        "llms"
+      ],
+      "description_html": "<p>After a number of Twitter discussions, and repeating myself a lot in these discussions, it is time to write a short note on the economics of advancing LLM capabilitie…</p>",
+      "_words": "a of and on the to about data discussions human in out we advance advancing after are been capabilities coining copies curated distillation do economics except has how internet is it its l llm llms lot models my myself narrow new note number principles propaganda ran refusal repeating rl run sense short since specific stubborn term these through time train training twitter use when while words write",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

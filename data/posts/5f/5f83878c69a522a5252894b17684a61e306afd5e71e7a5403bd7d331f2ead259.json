@@ -1,0 +1,54 @@
+{
+  "url": "https://taoofmac.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://taoofmac.com/space/blog/2026/12/19/1932?utm_content=atom",
+      "title": "2026 In Review",
+      "description": "Like last year , this is my somewhat rushed recollection of the year that was–and I’m just going to say it up front: AI was probably my single largest waste of time…",
+      "date": "2026-12-19",
+      "topics": [
+        "year-in-review",
+        "ai"
+      ],
+      "description_html": " <p>Like <a href=\"https://taoofmac.com/space/blog/2025/12/21/1800#2025-in-review\">last year</a>, this is my somewhat rushed recollection of the year that was–and I’m just going to say it up front: <a href=\"https://taoofmac.com/space/ai#artificial-intelligence\">AI</a> was probably my single largest <em>waste of time</em> in…</p>",
+      "_words": "and that i it year are faster in is like my not of stuff the was 2026 a addictive after ai as at better but cases did do does down even feel front going hel help here im indeed its ive joy just kept largest last many me more myself obvious often on pretty probably reasons recollection rushed say single slow something somewhat spark spent telling this time to up waste we whole would yet",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://taoofmac.com/space/notes/2026/12/18/2203?utm_content=atom",
+      "title": "Notes for December 13–18",
+      "description": "I’m starting to understand why some people find the holiday season depressing. It’s cold, I’ve ended several days with a miserable headache, and I’m not really…",
+      "date": "2026-12-19",
+      "topics": [
+        "holidays"
+      ],
+      "description_html": " <p>I’m starting to understand why some people find the holiday season depressing. It’s cold, I’ve ended several days with a miserable headache, and I’m not really enjoyi…</p>",
+      "_words": "a its the to and i im ive news of out really so tune 20 an any anything between burnout but cold could creep days depressing ended enjoying find focused forward hard headache holiday in is it kind managed marker meetings minute miserable not obvious oh old on or otherwise people pomodoro prett pretty season several slices some spent starting tapping tech timer trick understand week which whole why with work works",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://taoofmac.com/space/photos/2026/12/19/1121?utm_content=atom",
+      "title": "Aurore",
+      "description": "Yes, this is Blender, and it is…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai"
+      ],
+      "description_html": " Yes, this is Blender, and it is…",
+      "_words": "i is this ai and blender but do driven it kind more of often should thing think yes",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

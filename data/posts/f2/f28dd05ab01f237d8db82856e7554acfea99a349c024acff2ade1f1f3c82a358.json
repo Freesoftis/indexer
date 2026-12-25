@@ -1,0 +1,60 @@
+{
+  "url": "https://clouatre.ca/rss.xml",
+  "posts": [
+    {
+      "link": "https://clouatre.ca/posts/verify-x402-endpoints/",
+      "title": "Verifying x402 Endpoints: The 5-Check Buyer Recipe",
+      "description": "Buyer-side verification surfaced all 4 hostile-seller failure modes, 3 caught by preflight checks and the replay blocked by chain state, and flagged 1 of 3…",
+      "date": "2026-12-19",
+      "topics": [
+        "payments",
+        "verification"
+      ],
+      "description_html": "<p>Buyer-side verification surfaced all 4 hostile-seller failure modes, 3 caught by preflight checks and the replay blocked by chain state, and flagged 1 of 3 third-part…</p>",
+      "_words": "the and 3 a by checks end hostile seller settlement 0 01 1 2 4 after all any base before below blocked broken buyer caught chain confirmed costs endpoints evidence exists failure first flagged for full happy in is it last mainnet modes money not of on one or party path preflight probing recipes replay reproduced request run side signature so state surfaced t table third three to two usdc verification verified verify",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://clouatre.ca/posts/pay-per-call-margins-treasury/",
+      "title": "Pay-Per-Call APIs: $0.005 Calls, Measured Treasury Costs",
+      "description": "Twelve sealed off-ramp conversions, sized from $1 to $100, measured the treasury question directly: converting USDC, a dollar-pegged stablecoin, to fiat cost exactly…",
+      "date": "2026-12-19",
+      "topics": [
+        "currency",
+        "pricing"
+      ],
+      "description_html": "<p>Twelve sealed off-ramp conversions, sized from $1 to $100, measured the treasury question directly: converting USDC, a dollar-pegged stablecoin, to fiat cost exactly…</p>",
+      "_words": "the on to 0 a and exchange 00 1 100 20 2026 advertised apis business call chain change clouatre conversions converting cost digital directly dollar economics every exactly fiat figure from hashes in independent is issuer l loss measured mechanics of off or p pay pegged per places profit question quoted rail rails ramp rate recogni records revenue sealed sized stablecoin three traceable transfer treasury twelve two unit usdc",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://clouatre.ca/posts/agent-payments-x402/",
+      "title": "x402 on Cloudflare Workers: AI Agents Pay Per Call in USDC",
+      "description": "Agents pay per call on this site with zero account infrastructure, settled in USDC (USD Coin, a dollar-pegged stablecoin) on Base and Solana. Live endpoints include…",
+      "date": "2026-12-19",
+      "topics": [
+        "cloudflare",
+        "ai-agents"
+      ],
+      "description_html": "<p>Agents pay per call on this site with zero account infrastructure, settled in USDC (USD Coin, a dollar-pegged stablecoin) on Base and Solana. Live endpoints include <code>P…</code></p>",
+      "_words": "and 0 post v1 005 decision model on readiness resume scoring with 05 2 a account agent agents are attestation audit base call checks clef cloudflares coin degrade deterministic dollar domain ed25519 endpoints eval evaluation explicit in include infrastructure judge judging live o outputs pay pegged per probabilistic settled site solana split stablecoin this to typed usd usdc warnings zero",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

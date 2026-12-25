@@ -1,0 +1,54 @@
+{
+  "url": "https://codecube.net/feed/",
+  "posts": [
+    {
+      "link": "https://codecube.net/2026/12/building-an-mcp-server-with-aspnet-core/",
+      "title": "Building an MCP Server with ASP.NET Core and .NET 10",
+      "description": "I built a small MCP server with ASP.NET Core on .NET 10. It lets…",
+      "date": "2026-12-17",
+      "topics": [
+        "mcp",
+        "ai-agents"
+      ],
+      "description_html": "I built a small MCP server with ASP.NET Core on .NET 10. It lets a…",
+      "_words": "a an and it net 10 agent asp bit built case contrived core example fictional file finds i in investigation is lets mcp on save server small support the through what with work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://codecube.net/2026/12/audio-watermark/",
+      "title": "Hiding a Signature in Sound",
+      "description": "A while back I saw a post about several AI agents in a room,…",
+      "date": "2026-12-09",
+      "topics": [
+        "speech-to-text"
+      ],
+      "description_html": "A while back I saw a post about several AI agents in a room, talki…",
+      "_words": "a in room about agents ai and another applications back crosses each i if it lands loud other out post practical question raised saw several speech synthesized talking to while",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://codecube.net/2026/11/mission-control-how-i-work/",
+      "title": "Mission Control: How I Run My Work With an AI Agent",
+      "description": "Everybody's brain works differently. The way I think, the way I…",
+      "date": "2026-11-24",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "Everybody's brain works differently. The way I think, the way I re…",
+      "_words": "i the way and a agent ai an are brain day differently every everybodys lose mine of other pattern people remember shows talk things think to track u who with work works",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "4": 1
+      }
+    }
+  ]
+}

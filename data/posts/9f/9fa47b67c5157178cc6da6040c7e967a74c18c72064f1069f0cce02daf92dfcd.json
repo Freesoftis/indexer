@@ -1,0 +1,59 @@
+{
+  "url": "https://shojiwax.com/feed/",
+  "posts": [
+    {
+      "link": "https://shojiwax.com/2026/12/18/are-street-photographers-now-part-of-the-privacy-problem/",
+      "title": "Are street photographers now part of the privacy problem?",
+      "description": "It was the smile that caught my attention. And the way she stood out in the crowd. So I photographed her . And all those around her. Because art. I have written…",
+      "date": "2026-12-18",
+      "topics": [
+        "photography",
+        "surveillance"
+      ],
+      "description_html": " <p><strong>It was the smile</strong> that caught my attention. And the way she stood out in the crowd. <strong>So I photographed her</strong>. And all those around her. Because art.</p> <p>I have written before…</p>",
+      "_words": "the i of and ethics for her in is it my now or people photos street to with a about advan all around art at attention be because before big but caught clear compromising crowd degrading embarrassing exponential go have least legal live me near no on out perfectly photographed photography public she shooting smile so spaces stood struggles take taking that those was way where written",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://shojiwax.com/2026/12/18/promoting-growth/",
+      "title": "Promoting growth.",
+      "description": "Quite serendipitously, and just after my post about taking Instagram for a spin rollover ( read it here ), Pixelfed has totally overhauled its browser interface. And…",
+      "date": "2026-12-18",
+      "topics": [
+        "instagram",
+        "pixel-art"
+      ],
+      "description_html": " <p>Quite serendipitously, and just after my post about taking Instagram for a spin rollover (<a href=\"https://shojiwax.com/2026/12/07/i-revisited-instagram-and-boy-was-it-shit/\">read it here</a>), <a href=\"https://pixelfed.org/\">Pixelfed</a> has totally overhauled its browser interface.</p> <p>And it…</p>",
+      "_words": "and instagram it the a app for is pixelfed privacy snooping about advertising after algorithms are browser but centric corporate data familiar has have hegemony here if interface its just latter like magnificent media my not of on overhauled phone photo platform post quite re read rollover security serendipitously settings social spin taking this those totally try who with without you your",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://shojiwax.com/2026/12/12/how-to-quickly-check-the-legitimacy-of-any-link/",
+      "title": "How to quickly check the legitimacy of any link.",
+      "description": "With the online security environment becoming increasingly sketchy right now, here is a quick way to check the legitimacy of any links sent to you. And right now you…",
+      "date": "2026-12-11",
+      "topics": [
+        "links",
+        "malware",
+        "website-security"
+      ],
+      "description_html": " <p>With the online security environment becoming increasingly sketchy right now, here is a quick way to check the legitimacy of any links sent to you. </p> <p>And right now you…</p>",
+      "_words": "the a of you and by is links now right security sent to ana any are becoming box bunch but can check cybersecurity environment essentially even friends have here high increasingly index industry information into it just legitimacy link once online open page paste provide quick search see should showing site sketchy suspicion table tech they this trusted up used vendor virustotal way when will with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

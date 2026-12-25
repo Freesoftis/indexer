@@ -1,0 +1,45 @@
+{
+  "url": "http://feeds.feedburner.com/CrackedRSS",
+  "posts": [
+    {
+      "link": "https://www.cracked.com/article_49519_wheel-of-fortune-began-as-hangman-the-game-show.html?newsletter-cat=movies-tv",
+      "title": "'Wheel of Fortune' Began as 'Hangman: The Game Show'",
+      "description": "By Amanda…",
+      "date": "2025-12-25",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " By Amanda Manne…",
+      "_words": "2025 25th amanda by december mannen published",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.cracked.com/article_49518_this-is-the-most-surprising-comedian-named-in-johnny-carsons-secret-ban-list.html?newsletter-cat=comedy",
+      "title": "This Is The Most Surprising Comedian Named In Johnny Carson’s Secret Ban List",
+      "description": "By Keegan…",
+      "date": "2025-12-25",
+      "topics": [],
+      "description_html": " By Keegan Kelly…",
+      "_words": "2025 25th by december keegan kelly published",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.cracked.com/article_49492_the-hersheys-kisses-christmas-bells-commercial-was-a-last-minute-improv.html?newsletter-cat=movies-tv",
+      "title": "The Hershey's Kisses 'Christmas Bells' Commercial Was a Last-Minute Improv",
+      "description": "By Amanda…",
+      "date": "2025-12-25",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " By Amanda Manne…",
+      "_words": "2025 25th amanda by december mannen published",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

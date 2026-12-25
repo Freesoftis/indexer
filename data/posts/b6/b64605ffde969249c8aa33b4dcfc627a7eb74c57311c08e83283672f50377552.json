@@ -1,0 +1,58 @@
+{
+  "url": "https://erikjohannes.no/index.xml",
+  "posts": [
+    {
+      "link": "https://erikjohannes.no/posts/20261106-computer-power-and-human-treason/index.html",
+      "title": "Computer power and human treason",
+      "description": "A short story—or perhaps an orphaned chapter in a non-existing book—with a premise inspired by misspelling the title of Joseph Weizenbaum's famous work (and one of…",
+      "date": "2026-11-06",
+      "topics": [],
+      "description_html": "<p><em>A short story—or perhaps an orphaned chapter in a non-existing book—with a premise inspired by misspelling the title of Joseph Weizenbaum's famous work (and one of my…</em></p>",
+      "_words": "a his of the and he one afford against an assignment behind book books brea brows but by called chapter clunky couldnt device down ears even existing famous favourite for gnawing had hastily headset hours in inspired irritatingly is it joseph matthew mind misspelling more my non off or orphaned part paved perhaps post premise remove road scrambling series short smooth still story taking ten this title to walked weizenbaums with without work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://erikjohannes.no/posts/20261030-glimpses-of-growth-season/index.html",
+      "title": "Glimpses of growth season",
+      "description": "For the three last summers we have been growing our own vegetables. It has been both fun and fulfilling. The learning curve is steep when you don't have any previous…",
+      "date": "2026-10-30",
+      "topics": [
+        "vegetables",
+        "lawn-care",
+        "crops"
+      ],
+      "description_html": "<p></p> <p>For the three last summers we have been growing our own vegetables. It has been both fun and fulfilling. The learning curve is steep when you don't have any previous…</p>",
+      "_words": "have and been the is we a for has in it learning not of you always any biggest both by crop curve diligent doesnt doing dont easy enough experience few finding fulfilling fun general grow growing having hurdle last lot much or our own plenty previous quickly require shows soil space steep summers there things though three time to too vegetables weeding when whether which work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://erikjohannes.no/posts/20261023-the-future-of-the-internet/index.html",
+      "title": "The future of the internet",
+      "description": "This is yet another lament on the consequences of widespread use of generative AI, though a bit more aggressive than usual. Only proceed if you're still not tired of…",
+      "date": "2026-10-23",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": "<p><em>This is yet another lament on the consequences of widespread use of generative AI, though a bit more aggressive than usual. Only proceed if you're still not tired of…</em></p>",
+      "_words": "of the a about aggressive and is not only tracking websites with advertising ai already another attention bad bit bloated capitalism complaining consequences economy feeling future generative had have i if im internets lament language large many models more nonexistent on one people privacy problems proceed so still surveillance techniques than that this though tired use usual virtually w we widespread yet youre",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

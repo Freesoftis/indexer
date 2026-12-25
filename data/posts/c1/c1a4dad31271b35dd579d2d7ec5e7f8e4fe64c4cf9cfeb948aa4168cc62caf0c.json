@@ -1,0 +1,58 @@
+{
+  "url": "https://www.ben-evans.com/benedictevans?format=rss",
+  "posts": [
+    {
+      "link": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
+      "title": "AI, tools and transformation",
+      "description": "The typical big American company today has hundreds, and perhaps thousands, of different pieces of software. It has giant ‘big iron’ horizontal systems of record…",
+      "date": "2026-09-03",
+      "topics": [
+        "software",
+        "ai-coding"
+      ],
+      "_words": "and has of hundreds it the big company 10 a actually american applications are automations being databases department different doesnt down even for giant horizontal how iron its know like meg more much often paying perhaps pieces quite record right running saas sap scripts software spreadsheet systems then there thousands to today typical used vertical very what whats wi workday workflows yet",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.ben-evans.com/benedictevans/2026/7/9/ways-to-think-about-token-pricing",
+      "title": "Ways to think about token pricing",
+      "description": "There are only two things you can say with certainty about token prices: we’re in a supply crunch, and this is unstable. All of the variables are in play, and the…",
+      "date": "2026-07-09",
+      "topics": [
+        "llm-tokens",
+        "supply-and-demand"
+      ],
+      "_words": "the of a and in are at have power to whether about all analysis arrive become but can capture certainty commodity crunch end equilibrium few foundation frantic get is leverage lot low margin market models new next now only or out over play prices pricing question remains right say shaken strategic supply sustainable that there they things this time token two unstable value variables we were will with years you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.ben-evans.com/benedictevans/2026/5/24/ai-job-exposure",
+      "title": "Predicting AI job exposure",
+      "description": "It would be really nice if we had some way to analyse which jobs, companies and industries were exposed to AI, and if we could assign scores, and build charts, and…",
+      "date": "2026-05-24",
+      "topics": [
+        "ai-and-jobs",
+        "ai-risks"
+      ],
+      "_words": "and of to we ai charts if in is jobs some that the which a against analyse assign be been big bound build building bunch busy but census companies could create crunching data destroy every exposed had have i industries it know language large last like m making map models nice ones other others people principle progress really scores tables technology think this three very viral wave way were would years",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

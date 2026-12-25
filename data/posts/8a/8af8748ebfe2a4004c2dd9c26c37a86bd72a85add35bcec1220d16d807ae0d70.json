@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.fabiomanganiello.com/rss",
+  "posts": [
+    {
+      "link": "https://blog.fabiomanganiello.com/article/Yonder-groups",
+      "title": "Federated groups and communities in Yonder",
+      "description": "The problem: a group is not a person Creating and running a community What a group post looks like on the wire Inbound: the trust rules Private communities and…",
+      "date": "2026-12-04",
+      "topics": [
+        "community"
+      ],
+      "description_html": " <ul> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder-groups#the-problem-a-group-is-not-a-person\">The problem: a group is not a person</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder-groups#creating-and-running-a-community\">Creating and running a community</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder-groups#what-a-group-post-looks-like-on-the-wire\">What a group post looks like on the wire</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder-groups#inbound-the-trust-rules\">Inbound: the trust rules</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder-groups#private-communities-and-audience-scope\">Private communities and audien…</a></li></ul>",
+      "_words": "a and the what communities community for group is it like mastodon audience by creating downvotes fa finding finds fix follows forks has how inbound inspired interop its just looks lost microblogging moderators not notifications on person post private problem remote replies reply rules running scope search see so still subscriptions thread trust try unverified users votes was wire yonder",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.fabiomanganiello.com/article/Yonder-events",
+      "title": "Support for federated events in Yonder",
+      "description": "Post by @fabio The post above is a real event, authored from Yonder's composer and rendered from the embedded status. This article is about how it got there — and…",
+      "date": "2026-11-25",
+      "topics": [
+        "events",
+        "social-media"
+      ],
+      "description_html": " <a href=\"https://manganiello.tech/statuses/117677491892523975/embed\">Post by @fabio</a> <p>The post above is a real event, authored from Yonder's composer and rendered from the embedded status.</p> <p>This article is about how it got there — and how…</p>",
+      "_words": "the a and events from how it to by is post that this 8a8e about above account activitypub also an are article authored better composer embedded event fabio feature federated fediverse feel fep free got have i if implementations in many microblogging network of on other people problem real rendered rsvp sense servers so status support supports there travels use using way world yonders you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.fabiomanganiello.com/article/Yonder",
+      "title": "Yonder — An uncompromising ActivityPub server",
+      "description": "Reasons for yet another ActivityPub server The beginning — Mastodon Down the rabbit whole — Akkoma Building Yonder Name and meaning What you get Posting & timelines…",
+      "date": "2026-11-15",
+      "topics": [
+        "mastodon",
+        "servers",
+        "social-media"
+      ],
+      "description_html": " <ul> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#reasons-for-yet-another-activitypub-server\">Reasons for yet another ActivityPub server</a><ul> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#the-beginning-mastodon\">The beginning — Mastodon</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#down-the-rabbit-whole-akkoma\">Down the rabbit whole — Akkoma</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#building-yonder\">Building Yonder</a></li> </ul> </li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#name-and-meaning\">Name and meaning</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#what-you-get\">What you get</a><ul> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#posting-timelines\">Posting &amp; timelines</a></li> <li><a href=\"https://blog.fabiomanganiello.com/article/Yonder#social-federated\">S…</a></li></ul></li></ul>",
+      "_words": "the another federated account activitypub administration akkoma all and api as beginning binary building compares conversations crate direct docker down download embeddables extensions for full get handful hashtags how images inline it latex mastodon meaning messages migration moderation name new of picture platform posting quickstart rabbit real reasons release s see server social time timelines trending useful webmentions what whats whole yet yonder you",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

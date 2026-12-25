@@ -1,0 +1,51 @@
+{
+  "url": "https://www.tastereport.com/blog-feed.xml",
+  "posts": [
+    {
+      "link": "https://www.tastereport.com/post/a-night-of-loaves-and-fishes-making-lobster-rolls-for-the-holidays",
+      "title": "A NIGHT OF LOAVES AND FISHES: Making lobster rolls for the holidays",
+      "description": "A perfect seafood treat for…",
+      "date": "2026-12-13",
+      "topics": [
+        "holiday-food"
+      ],
+      "_words": "a but canadian christmas easy elegant eve for lobster perfect roll seafood the treat",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.tastereport.com/post/visions-of-sugarplums-host-a-holiday-cookie-party-or-baking-day",
+      "title": "VISIONS OF SUGARPLUMS: Host a holiday cookie party or baking day",
+      "description": "It's Christmas baking season, time to gather…",
+      "date": "2026-12-11",
+      "topics": [
+        "cookies",
+        "christmas"
+      ],
+      "_words": "to a bake baking christmas family favourites friends gather holiday its kids miracle nostalgic of season some those time up your",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.tastereport.com/post/marilena-laid-back-luxury",
+      "title": "MARILENA: Laid back luxury",
+      "description": "Marilena Cafe + Raw bar offers an opulent and welcoming dining experience, thanks to Chef Kristian Eligh's focus on hospitality By CINDA CHAVICH When it comes to…",
+      "date": "2026-11-28",
+      "topics": [
+        "restaurants",
+        "cocktails"
+      ],
+      "_words": "a of and an dining for its on to with bar belly beluga big bit bite blini by cafe carefully caviar chavich chef cinda cocktail comes crafted creme elighs everyone experience fine focus fraiche has hospitality icy idea it japanese kristian list lobster luxury marilena offers opulence opulent or others own perfect piece raw ribeye salty seafood sized some steak thanks the their topped tower tuna welcoming when whole wine",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

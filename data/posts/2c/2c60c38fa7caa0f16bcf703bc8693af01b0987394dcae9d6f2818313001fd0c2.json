@@ -1,0 +1,64 @@
+{
+  "url": "https://thonyc.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://thonyc.wordpress.com/2026/12/19/lxxv/",
+      "title": "LXXV",
+      "description": "I got a letter this week from the Minister President of Bavaria, or at least from his office. It would appear that reaching the age of seventy-five is enough excuse…",
+      "date": "2026-12-19",
+      "topics": [
+        "letters",
+        "cardmaking"
+      ],
+      "description_html": " <p>I got a letter this week from the Minister President of Bavaria, or at least from his office. It would appear that reaching the age of seventy-five is enough excuse f…</p>",
+      "_words": "the a from of i got and is letter office to adam age also an appear at ba banal bavaria birthday card council creep dont enough equivalent excuse five for form german happy his it just know lastly least literally man mayors minister money my obnoxious or parish postcard president quite reaching sending seventy signature somebody state that they think this time waste week who with would",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "4": 4,
+        "5": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://thonyc.wordpress.com/2026/12/16/the-evolution-of-a-mathematical-instrument-iv/",
+      "title": "The evolution of a mathematical instrument IV",
+      "description": "In the first episode of this series, we looked at Galileo’s military or proportional compass, also called the sector in English, and the plagiarism dispute that he…",
+      "date": "2026-12-16",
+      "topics": [
+        "math",
+        "history-of-science",
+        "inventions"
+      ],
+      "description_html": " <p>In the first episode of this series, we looked at Galileo’s military or proportional compass, also called the sector in English, and the plagiarism dispute that he ha…</p>",
+      "_words": "the compass proportional that and at in or we looked 1580 1626 also are arrive baldassarre called capra claim claims dispute dividers english episode episodes first galileo galileos had he i invented linear many mentioned military next now of people perfected plagiarism predecessors reduction rule sector series this to two unfounded with",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://thonyc.wordpress.com/2026/12/10/take-it-to-the-limit-one-more-time-a-history-of-calculus-x/",
+      "title": "Take it to the limit one more time – a history of calculus X",
+      "description": "The sixteenth century revival of the works of Archimedes and the use of the method of exhaustion, with direct reference to Archimedes, by Frederico Commandino…",
+      "date": "2026-12-10",
+      "topics": [
+        "history-of-science"
+      ],
+      "description_html": " <p>The sixteenth century revival of the works of Archimedes and the use of the method of exhaustion, with direct reference to Archimedes, by Frederico Commandino (1509-1…</p>",
+      "_words": "of the in and century 1575 archimedes by de his to 1494 1509 1548 1565 1685 a adva aequalibus almost bologna but centre centro commandino completed direct discussions exhaustion first francesco frederico gravitatis gravity indivisibles infinitesimals infinity liber mathematicians maurolico method momentis published reference revival seventeenth sixteenth solids triggered use with works",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

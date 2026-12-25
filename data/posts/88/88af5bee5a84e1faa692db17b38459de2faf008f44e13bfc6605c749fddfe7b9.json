@@ -1,0 +1,58 @@
+{
+  "url": "https://wpewebkit.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://wpewebkit.org/security/WSA-2026-0008.html",
+      "title": "WebKitGTK and WPE WebKit Security Advisory WSA-2026-0008",
+      "description": "Date Reported: December 18, 2026 Advisory ID: WSA-2026-0008 CVE identifiers: CVE-2026-112697 , CVE-2026-112702 , CVE-2026-113949 , CVE-2026-132500 , CVE-2026-135055…",
+      "date": "2026-12-18",
+      "topics": [
+        "cve"
+      ],
+      "description_html": "<ul> <li> <p>Date Reported: <strong>December 18, 2026</strong></p> </li> <li> <p>Advisory ID: <strong>WSA-2026-0008</strong></p> </li> <li> <p>CVE identifiers: <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-112697\">CVE-2026-112697</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-112702\">CVE-2026-112702</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-113949\">CVE-2026-113949</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-132500\">CVE-2026-132500</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-135055\">CVE-2026-135055</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-146739\">CVE-…</a></p></li></ul>",
+      "_words": "2026 cve 112697 and to webkit webkitgtk wpe 0008 112702 113949 132500 135055 146739 154236 18 2 3 54 advisory affected amy arbitrary before burnett code codex content crafted credit date december description discovered execution id identifiers impact in lead maliciously may openai processing reported security several versions vulnerabilities web were wsa 은태 장",
+      "_counts": {
+        "0": 10,
+        "1": 9,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://wpewebkit.org/release/wpewebkit-2.55.2.html",
+      "title": "WPE WebKit 2.55.2 released",
+      "description": "This is a development release leading towards the 2.56 series. What’s new in WPE WebKit 2.55.2? Enable GPU process by default for WebGL. Make it possible to start a…",
+      "date": "2026-12-18",
+      "topics": [
+        "webgpu",
+        "rendering",
+        "web-video"
+      ],
+      "description_html": "<p>This is a development release leading towards the 2.56 series.</p> <h3>What’s new in WPE WebKit 2.55.2?</h3> <ul> <li>Enable GPU process by default for WebGL.</li> <li>Make it possible to start a r…</li></ul>",
+      "_words": "the 2 a for rendering add buffer in is new still this to when wpe 55 56 agent and api as be being by completed composited default development discarded enable fix frame fulls function glitches gpu it leading make marking may not one possible previous prime process quirk release released running series signals start that towards update used user video view was webgl webkit whats while wpeplatform",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://wpewebkit.org/release/wpewebkit-2.54.5.html",
+      "title": "WPE WebKit 2.54.5 released",
+      "description": "This is a bug fix release in the stable 2.54 series. What’s new in WPE WebKit 2.54.5? Add missing PGO instrumentation for the Skia graphics library. Fix font optical…",
+      "date": "2026-12-14",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>This is a bug fix release in the stable 2.54 series.</p> <h3>What’s new in WPE WebKit 2.54.5?</h3> <ul> <li>Add missing PGO instrumentation for the Skia graphics library.</li> <li>Fix font optical…</li></ul>",
+      "_words": "fix in wpe 2 54 a being input method not the underline 5 add and applied borders bug by calls caused collapsed color colors copy css experiences font for graphics half incorrect instrumentation is jitter library loading makes medi missing new of optical painted pgo pixel release repeated series set setting sizing skia stable table than them thinner this to webkit webxr whats when with xrlocateviews zoom",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

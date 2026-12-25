@@ -1,0 +1,53 @@
+{
+  "url": "https://kevinlynagh.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://kevinlynagh.com/newsletter/2026_10_29_llm_programming_and_theory_building/",
+      "title": "LLM programming and theory building",
+      "description": "LLM programming and theory building Last newsletter I was unhappy with my Tasktron workflow harness: The explicit state machine and reified effect design worked ,…",
+      "date": "2026-10-29",
+      "topics": [
+        "llms",
+        "ai-coding",
+        "workflows"
+      ],
+      "_words": "the and a design do i on then to workflow based behavior being building but code concise core crashes detre directly durable effect effects embarked evident explicit express find harness harnesss hoping instead intended it last let llm machine memoized more my newsletter obscured programming raison reified rewrite robust self something state steps tasktron that theory transp unhappy was while with worked would x y z",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://kevinlynagh.com/newsletter/2026_09_task_workflow/",
+      "title": "Multitouch UI, remote microcontroller flashing, LLM task workflow",
+      "description": "Hi friends, I’ve been focused on a few projects I’m not quite ready to discuss yet, so this issue is a bit of a smorgasbord of thoughts and vibe-coded tool releases:…",
+      "date": "2026-09-13",
+      "topics": [
+        "touchscreens"
+      ],
+      "_words": "a 6 is oct of on to 20 26 4b 8 accessible activity after also and any be been bit city coded debugger discuss favorite few focused food friends hang harness have hi if ill im in into issue it ive just know let llm me microcontroller milan multi musings network new not or pi probetron programmer projects quite raspberry ready releases scrolling sept smorgasbord so still task this thoughts tool touch turning vibe want why workflow years yet york you zooming",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://kevinlynagh.com/newsletter/2026_07_kevins_kicad_helpers/",
+      "title": "KiCad helpers and caliper improvements",
+      "description": "Hi friends, This newsletter we’re streamlining the process of creating circuit boards and revisiting the DIY electronic calipers project from two years ago. Kevin’s…",
+      "date": "2026-07-12",
+      "topics": [
+        "pcb-design"
+      ],
+      "_words": "a and the around back circuit first i in my with 2010 2015 ago arduino averaging board boards calipers cell creating designed diy dozen during electronic electronics for friends from helpers hi is ive kevins keyboards kicad leather m made making mechanical newsletter notable of one pandemic pcb pcbs phone playing process project revisiting roughly since spike started streamlining then this two via walnut weird were year years",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

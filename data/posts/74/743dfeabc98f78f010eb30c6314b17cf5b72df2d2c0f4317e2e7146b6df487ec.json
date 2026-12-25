@@ -1,0 +1,61 @@
+{
+  "url": "https://joel.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://joel.net/building-a-native-app-install-experience-with-a-progressive-web-app-pwa",
+      "title": "Building a native app install experience with a Progressive Web App (PWA)",
+      "description": "Turn any website into an Installable App How I make web apps that install to the home screen (Android and iOS), launch full-screen (not in-browser), work offline,…",
+      "date": "2026-07-08",
+      "topics": [
+        "web-apps"
+      ],
+      "description_html": "<h1>Turn any website into an Installable App</h1> <p>How I make web apps that install to the home screen (Android and iOS), launch full-screen (not in-browser), work offline, and…</p>",
+      "_words": "app in install to an and it the android button on screen website 1 2 a any apps becoming browser chrome class com custom finish first for full hands header heres home how i installable installed into ios launch like looks make not off offer offline open ordinary os phone sho show showustv start tap tapping that try turn tv us want web what work your yourself",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://joel.net/javascript-and-type-narrowing-magic",
+      "title": "JavaScript and Type Narrowing Magic",
+      "description": "Type Narrowing allows the IDE (development environment) to narrow down the object type, from a union type, to a more specific type. Bullsh*t Example In this bullsh*t…",
+      "date": "2025-04-16",
+      "topics": [
+        "type-systems"
+      ],
+      "description_html": "<p>Type Narrowing allows the IDE (development environment) to narrow down the object type, from a union type, to a more specific type.</p> <h2>Bullsh*t Example</h2> <p>In this bullsh*t…</p>",
+      "_words": "type the a number string an be bullsh can down example exists ide it knows narrowing on only t that to union allows also and api by checking development do dont either environment from if in is meaning more narrow narrowed now object or please re specific this tofixed touppercase value with ya",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 3,
+        "5": 2,
+        "22": 1
+      }
+    },
+    {
+      "link": "https://joel.net/first-beta-of-my-indie-game-dungeon-sweeper-a-knights-adventure",
+      "title": "First Beta of My Indie Game Dungeon Sweeper: A Knights Adventure",
+      "description": "There is still a lot of work to be done, but I finally have something \"playable\" 🔥 I would describe it as a mashup of Mine Sweeper and a rogue-like dungeon crawler…",
+      "date": "2023-04-25",
+      "topics": [
+        "gaming",
+        "indie-games"
+      ],
+      "description_html": "<p>There is still a lot of work to be done, but I finally have something \"playable\" 🔥</p> <p>I would describe it as a mashup of Mine Sweeper and a rogue-like dungeon crawler RP…</p>",
+      "_words": "i the a game is to and as but do it like need of playable still you active be blast bugs change complete crawler deal demo describe development done dungeon expect f features feedback finally find first fun have help heres if im in its know lot love mashup mine project right rogue rpg seeking so something sweeper thats there think truly up what work works would your",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

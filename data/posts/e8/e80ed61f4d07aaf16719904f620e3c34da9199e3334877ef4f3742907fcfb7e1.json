@@ -1,0 +1,61 @@
+{
+  "url": "https://jesseleite.com/feed",
+  "posts": [
+    {
+      "link": "https://jesseleite.com/2026/clause-and-effect",
+      "title": "Clause and Effect",
+      "description": "At the end of the last post , I used a multi-clause function to demonstrate the power of pattern matching in Elixir . What are multi-clause functions though, and how…",
+      "date": "2026-10-27",
+      "topics": [
+        "functions"
+      ],
+      "description_html": "<p>At the end of the <a href=\"https://jesseleite.com/2026/pattern-match-made-in-heaven\">last post</a>, I used a <em>multi-clause function</em> to demonstrate the power of pattern matching in <a href=\"https://elixir-lang.org/\">Elixir</a>. What are multi-clause functions though, and how is…</p>",
+      "_words": "function a the in and class clause greet is multi name of only user with you are at blow by can defined demonstrate elixir end error even example fatal for functions given have how i if it languages last many matching message namespace one or pattern per php possible post power public redeclare return same string this though to twice up used welc what will",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jesseleite.com/2026/pattern-match-made-in-heaven",
+      "title": "Pattern Match Made in Heaven",
+      "description": "In most languages, = is merely an assignment operator. In Elixir , = is actually called the match operator , and it's one of the first things you'll learn in Elixir…",
+      "date": "2026-02-28",
+      "topics": [
+        "equality",
+        "elixir",
+        "syntax"
+      ],
+      "description_html": "<p>In most languages, <code>=</code> is merely an <em>assignment</em> operator. In <a href=\"https://elixir-lang.org/\">Elixir</a>, <code>=</code> is actually called the <em>match operator</em>, and it's one of the first things you'll learn in Elixir tha…</p>",
+      "_words": "the is elixir in actually against assignment matching of operator side that along an and basic becomes binding brain but called can completely complex course data first for happening here its jesse just languages learn left match matched merely might more most name one powerful rewire right start still structure things this use variables way we whats when you youll your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jesseleite.com/2025/the-glorious-pipe-operator",
+      "title": "The Glorious Pipe Operator",
+      "description": "One of the first game-changing features people learn about in functional programming is the pipe operator, which allows us to pass and transform data fluently…",
+      "date": "2025-09-22",
+      "topics": [
+        "elixir"
+      ],
+      "description_html": "<p>One of the first game-changing features people learn about in functional programming is the pipe operator, which allows us to pass and transform data fluently through…</p>",
+      "_words": "the enum of sort to uniq and first in is names on operator side a about allows an argument as changing data directly elixir equivalent essentially expression features fluently function functional game into it learn left most next one output pass passes passing people pipe pipeline programming result right simply takes this through transform us which",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

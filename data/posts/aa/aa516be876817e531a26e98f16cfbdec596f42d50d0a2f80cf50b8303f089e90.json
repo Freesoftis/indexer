@@ -1,0 +1,58 @@
+{
+  "url": "https://webcodr.io/index.xml",
+  "posts": [
+    {
+      "link": "https://webcodr.io/2026/07/jwtd-your-fully-local-cli-jwt-decoder/",
+      "title": "jwtd - your fully local CLI JWT decoder",
+      "description": "A few months ago I looked for a local JWT decoder and didn’t like what I found, so I decided to write a small CLI-based decoder that works fully offline. No token…",
+      "date": "2026-07-24",
+      "topics": [
+        "jwt",
+        "json"
+      ],
+      "_words": "a i jwt the to and contents decode decoder go just name no or that ago asked based big but cli console could decided decrypt didnt ever fancy few for found friend fully if in it its jose json jwe jwtd leave like local looked machine months nope nothing offline on pe print program running short signatures small so tiny token tool useful verify wanted was what will with works write written",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://webcodr.io/2026/07/find-things-even-faster-with-srchr/",
+      "title": "Find things even faster with srchr",
+      "description": "Inspired by my last post about rgp and fdp I got the idea to combine both into a more powerful and easier tool called srchr . It’s a TUI written in Rust and uses…",
+      "date": "2026-07-05",
+      "topics": [
+        "packaging"
+      ],
+      "_words": "and in srchr a but package the 64 aarch64 about an are as available bat both by called com combine comes curl currently dependencies easier external fd fdp for fssl fzf githubusercontent got https i idea inspired instal installation into is it its last libraries linux macos main managers more my no not one or post powerful raw rg rgp rust same script similar there theres to tool tui uses via webcodr windows written x86",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://webcodr.io/2026/07/using-fd-rg-fzf-and-bat-to-find-things-fast/",
+      "title": "Using fd, rg, fzf and bat to find things fast",
+      "description": "Modern terminal programs like fd or rg make it really easy to find stuff, but there’s still room for improvement. In this post I will show you how to use fish to…",
+      "date": "2026-07-05",
+      "topics": [
+        "file-search",
+        "software-tools",
+        "command-line-tools"
+      ],
+      "_words": "to fd and for rg a file find first i in know or stuff terminal the this with you above already an bat but content dont easy even feel fish free friendly from functions fzf how if improvement interactive is it like list make modern more names other post preview programs really replacement room search section show skip small still that theres things tools two use user will write",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://logicmatters.net/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://logicmatters.net/blog/three-poets.html",
+      "title": "Three poets",
+      "description": "Still hospitalized, and still assaulted with heavy doses of antibiotics every four hours day and night, I find my ability to concentrate on longer-form prose is…",
+      "date": "2026-12-14",
+      "topics": [
+        "poetry"
+      ],
+      "description_html": " <p></p> <p>Still hospitalized, and still assaulted with heavy doses of antibiotics every four hours day and night, I find my ability to concentrate on longer-form prose is under…</p>",
+      "_words": "and the 2026 carcanet i new of recent still to with a ability also amount antibiotics assaulted been book both by collected concentrate day different dirt doses established evening every fair find first form four graeme great have heavy highlights hospitalized hours in include is jeffrey long longer me my night not on poems poetry prose reading rich richardsons so though traditional understandably very wainwrights weeks",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://logicmatters.net/blog/weyl4.html",
+      "title": "Learning from Weyl, Ch. 4",
+      "description": "I found Ch. 4, “Weyl on Generality, Circularity and the Foundations of Mathematics”, by Janet Folina, too hand-waving for comfort. “Impredicative definitions are…",
+      "date": "2026-12-13",
+      "topics": [
+        "math",
+        "math-proofs",
+        "philosophy"
+      ],
+      "description_html": " <p>I found Ch. 4, “Weyl on Generality, Circularity and the Foundations of Mathematics”, by Janet Folina, too hand-waving for comfort. “Impredicative definitions are inhe…</p>",
+      "_words": "and is on p the are circular in of really that weyl 4 51 53 57 a agree all at by ch circularity comfort definitions earth extent folina folinas for found foundations generality goes hand i impredicative inherently intuition it janet key least logically man mathematics number oh poincare position primarily proofs pure ramseys room sense so some tallest theme to too valid waving weyls what",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://logicmatters.net/blog/weyl.html",
+      "title": "Learning from Weyl, Chs 1–3",
+      "description": "As I previously announced, there is a newly published collection of papers edited by Laura Crosilla, Øystein Linnebo and Michael Rathjen, under the title Pillars of…",
+      "date": "2026-12-11",
+      "topics": [
+        "philosophy"
+      ],
+      "description_html": " <p>As I previously announced, there is a newly published collection of papers edited by Laura Crosilla, Øystein Linnebo and Michael Rathjen, under the title <em>Pillars of E…</em></p>",
+      "_words": "the of a and books focus i is title 2026 also announced as at both broader but by career chapters co collection crosilla despite edited enduring essays from hermann his in just laura learning linnebo long look michael might namely narrower newly note on one oup over papers pillars plan predicativism previously published ranging rathjen seventeen strength suggest than themes there these they to turn under weyl weyls wide work øystein",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

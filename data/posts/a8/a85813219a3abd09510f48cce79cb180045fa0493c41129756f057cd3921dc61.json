@@ -1,0 +1,54 @@
+{
+  "url": "https://ivanthinking.net/tags/ios-development/index.xml",
+  "posts": [
+    {
+      "link": "https://ivanthinking.net/2026/12/18/holograms-on-iphone-duo-using-eye-tracking-and/",
+      "title": null,
+      "description": "Holograms on iPhone Duo using eye tracking and…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p><a href=\"https://www.reddit.com/r/iPhoneDuo/comments/1yfptrg/check_out_this_prototype_of_my_new_app_that_makes/\">Holograms on iPhone Duo</a> using eye tracking and disto…</p>",
+      "_words": "the a about across and apple development distorting duo eye fold forced holograms i ios iphone just learned mesh on perspective term tracking using",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://ivanthinking.net/2026/12/18/little-memory-2.5-your-year/",
+      "title": "Little Memory 2.5: Your Year",
+      "description": "A core idea of Little Memory is that it helps you to look back and reflect on your life. I’ve found personally that the New Year (and birthdays) are natural markers…",
+      "date": "2026-12-18",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>A core idea of Little Memory is that it helps you to look back and reflect on your life. I’ve found personally that the New Year (and birthdays) are natural markers t…</p>",
+      "_words": "a year that the and can of to is it little look memory reflect you your 2 2026 5 against all also are back birthdays chance core december forgotten found give grown happened have help helps how idea illuminate in into ive january life like markers may much natural new on out over personally perspective put seeing span summary things time us we weve with within",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ivanthinking.net/2026/12/18/chatting-with-an-old-software-engineer-friend-i/",
+      "title": null,
+      "description": "Chatting with an old software engineer friend I hadn’t seen in a while: I can finally do all the things I’ve wanted to do. Not all of my tech friends are in the same…",
+      "date": "2026-12-18",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<p>Chatting with an old software engineer friend I hadn’t seen in a while:</p> <blockquote> <p>I can finally do all the things I’ve wanted to do.</p> </blockquote> <p>Not all of my tech friends are in the same…</p>",
+      "_words": "the to all agentic and are between coding do i in it now of things a able about an annoying be being bits boat can chatting doing engineer finally folks for friend friends fully going gone hadnt ive like managin manual me mixing my not old one ones others programming right same seems seen skip software some split still talked tech thing this two up upgrading wanted was way we while who with xcode",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

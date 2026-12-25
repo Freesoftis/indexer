@@ -1,0 +1,59 @@
+{
+  "url": "https://martincapodici.com/feed/",
+  "posts": [
+    {
+      "link": "https://martincapodici.com/2026/08/01/weekly-ai-learnings-4-5/",
+      "title": "Weekly AI Learnings #4, #5",
+      "description": "Weeks 4 & 5 What I tried: Hermes — I found using Hermes to try to orchestrate work a bit tricky, especially around getting containers to work correctly, i.e. I got…",
+      "date": "2026-08-01",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <h2>Weeks 4 &amp; 5</h2> <p>What I tried:</p> <p><strong>Hermes</strong> — I found using Hermes to try to orchestrate work a bit tricky, especially around getting containers to work correctly, i.e. I got er…</p>",
+      "_words": "i to a hermes able being for not the this work 4 5 about around as be beyond bit but can chat claude container containers correctly could coupled course e errors especially file found getting got great imagine is issue it made me move moved of on once orchestrate other profile remotely single skill start stuff subscription t things too tricky tried try use useful using want weeks what where will with you",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://martincapodici.com/2026/07/18/weekly-ai-learnings-3/",
+      "title": "Weekly AI Learnings #3",
+      "description": "Time for some more “weekly” learnings! Although it has been 19 days. This week I have been looking to discover how people get towards “Level 4” in Boris Cherny’s…",
+      "date": "2026-07-18",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": " <p>Time for some more “weekly” learnings! Although it has been 19 days. This week I have been looking to discover how people get towards “Level 4” in Boris Cherny’s <a href=\"https://claude.ai/code/artifact/bfdfaef9-bc62-4dfe-ba9e-c58a26c9accf\">step…</a></p>",
+      "_words": "a and for i ai been it me they this to video 19 4 adoption although board boris bugs by chernys course created days deduped discover feedback first flow found garage get has have how hunting in kanban learnings level like looking more of on people product ranked rather scrolled seemed setup showed showing some steps teach than that the their them through tickets time tonbis towards trying week weekly went were where youtube",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://martincapodici.com/2026/06/29/weekly-ai-learnings-2/",
+      "title": "Weekly AI Learnings #2",
+      "description": "Detour — Prompt Caching This was an impromptu find. I came across https://kreidemann.com/blog/prompt-caching , it is mostly about prompt caching security and timing…",
+      "date": "2026-06-29",
+      "topics": [
+        "caching",
+        "kv-cache"
+      ],
+      "description_html": " <h2>Detour — Prompt Caching</h2> <p>This was an impromptu find. I came across <a href=\"https://kreidemann.com/blog/prompt-caching\">https://kreidemann.com/blog/prompt-caching</a>, it is mostly about prompt caching security and timing at…</p>",
+      "_words": "prompt caching this and the cache https is it system a about across all an as attacks be bearblog blog but by came can cheaper com concept detour dev does faster find for good highlights hit hole how i image impromptu introduce kreidemann kv links making messages mostly next of or pretty rabbit sankalp security shared someone they timing to turns users was well works your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://tanjas.blog/feed/",
+  "posts": [
+    {
+      "link": "https://tanjas.blog/my-macbook-air-needs-a-sidekick/",
+      "title": "My Macbook Air needs a sidekick",
+      "description": "On a daily basis I have about a hundred browser tabs open. Some are for work, some are things I’ll definitely read later, and some are there because closing them…",
+      "date": "2026-12-15",
+      "topics": [
+        "mac",
+        "browser-tabs"
+      ],
+      "description_html": "<p>On a daily basis I have about a hundred browser tabs open. Some are for work, some are things I’ll definitely read later, and some are there because closing them feel…</p>",
+      "_words": "and are i a some have ill my on open something tabs things while 24 about after air basically basis because best both browser building chatgpt claude close closing could daily damned definitely does during else feels figma fomo for gb get gets has hot hours hundred indesign it its know later like losing macbook memory notion of read sluggish sometimes study the them there too with work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://tanjas.blog/nothing-holds-me-back/",
+      "title": "Nothing holds me back",
+      "description": "On November 6, I attended Enterprise UX, where Chris Noessel presented ideas from his new book, Designing Assistant Technology [1] . Much of his talk was about…",
+      "date": "2026-11-30",
+      "topics": [
+        "ai-and-the-mind"
+      ],
+      "description_html": "<p>On November 6, I attended Enterprise UX, where Chris Noessel presented ideas from his new book, <em>Designing Assistant Technology [1]</em>. Much of his talk was about deskill…</p>",
+      "_words": "i his thinking doing it my of talk technology the to when with 1 6 a abilities about ai and assistant at attended book but chris designing deskilling dont enterprise expected from happens ideas in increasingly isnt its less little look me much myself new noessel not november on our over own presented quite rather response see sometimes stayed summary takes than this too ux was way what where work",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://tanjas.blog/dear-notion/",
+      "title": "Dear Notion, I love you.",
+      "description": "I've been a Notion user since July 2016. A pretty enthusiastic one. So enthusiastic that I emailed Ivan Zhao, Notion's co-founder, personally with my ideas and…",
+      "date": "2026-11-01",
+      "topics": [
+        "notion"
+      ],
+      "description_html": "<p>I've been a Notion user since July 2016. A pretty enthusiastic one. So enthusiastic that I emailed Ivan Zhao, Notion's co-founder, personally with my ideas and frustr…</p>",
+      "_words": "i a and it enthusiastic for ideas me my notion templates that to with 2016 2017 access after again appreciate became because been bless co complicated did drifted emailed found founder frustrations good guy have he him in ivan ive journaling july lifetime maybe notions of off one or others personally poor pretty really share shut since slight so those too up use user wanted was while zhao",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

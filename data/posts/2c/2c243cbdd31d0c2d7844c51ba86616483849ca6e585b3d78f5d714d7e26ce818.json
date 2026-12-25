@@ -1,0 +1,57 @@
+{
+  "url": "https://research.veryserious.systems/rss/",
+  "posts": [
+    {
+      "link": "https://research.veryserious.systems/dprk-infrastructure-mapped/",
+      "title": "Putting DPRK infrastructure on the map",
+      "description": "The short answer The 63 servers we attribute to DPRK actors sit in Western commercial cloud: the United States (27), the United Kingdom (18), France (6), Germany…",
+      "date": "2026-12-06",
+      "topics": [
+        "korea"
+      ],
+      "description_html": "<h2>The short answer</h2><p>The 63 servers we attribute to DPRK actors sit in Western commercial cloud: the United States (27), the United Kingdom (18), France (6), Germany (3),…</p>",
+      "_words": "the 18 3 in network servers united waterplum 1 10 2 27 4 6 63 7 8 9 a actors and answer attribute bhd box by carries cloud cloudzy commercial dacom dprk evoxt finland france germany hivelocity host hosting indicators is italy japan kimsuky kingdom korea korean lg net netherlands one only polinrider routerhosting russia sdn server short sit south states technologies then tier to uae unc5342 we western",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://research.veryserious.systems/inside-the-dprks-overlord-campaign/",
+      "title": "Inside the DPRK's Overlord campaign",
+      "description": "Since early November, I've been tracking this campaign, originally reported as a GitHub repo compromise spreading the \"OverLord\" stealer by SafeDep. A month later,…",
+      "date": "2026-12-02",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<p>Since early November, I've been tracking this campaign, originally reported as a GitHub repo compromise spreading the \"OverLord\" stealer by SafeDep.</p><p>A month later, I'v…</p>",
+      "_words": "a it the against and been campaign infrastructure its ive much of starts this to able actions as back best by commit compromise developers development dprk early forged get github how is later month november offensive open originally other overlord powers profile relates repo reported safedep since so software source spreading started stealer taking that today tracking uncover victim wed with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://research.veryserious.systems/load-root-loot-coruna-ios-hits-the-mainstream/",
+      "title": "Load, Root, Loot - Coruna IOS hits the mainstream",
+      "description": "Inside the injected track.js: clipboard clippers, keychain dumps and an undocumented iOS exploit chain The exploit kit names its delivery stages after birds —…",
+      "date": "2026-11-16",
+      "topics": [
+        "security",
+        "ios",
+        "malware"
+      ],
+      "description_html": "<h1>Inside the injected track.js: clipboard clippers, keychain dumps and an undocumented iOS exploit chain</h1><p>The exploit kit names its delivery stages after birds — cassowar…</p>",
+      "_words": "the is and exploit ios keychain on one stages after all an birds bluebird but by came capability cassowary chain clipboard clippers cloud collect cosmetic credential delivery device dump dumps every google in infrastructure injected inside it its jacurutu js kit locale names naming not of seedbell staging stored terrorbird this those timezone track tweet underneath undocumented version via victims which",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

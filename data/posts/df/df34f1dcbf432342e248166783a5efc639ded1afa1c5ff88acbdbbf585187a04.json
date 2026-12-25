@@ -1,0 +1,55 @@
+{
+  "url": "https://blog.kathyreid.id.au/feed/",
+  "posts": [
+    {
+      "link": "https://blog.kathyreid.id.au/2026/01/23/make-whisper-speak-australian-everything-open-2026/",
+      "title": "Teaching Whisper to speak Australian at Everything Open 2026",
+      "description": "Today I ran a tutorial at Everything Open 2026 at the University of Canberra called Make Whisper speak Australian with Mozilla Data Collective speech datasets .…",
+      "date": "2026-10-28",
+      "topics": [
+        "speech-to-text",
+        "voice-interfaces"
+      ],
+      "_words": "the at it open to 2026 australian everything is of tutorial whisper 1 43 a an and assistant australia called canberra collective community data datasets days here hour i if in july kind learn linux make many minutes missed mozilla needs now on online or own pace people ran run so some speak speech thanks these through today university update video voice want watch why with work you your youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.kathyreid.id.au/2025/07/06/openais-new-device-is-a-data-capture-tool-because-weve-reached-peak-token/",
+      "title": "OpenAI’s new device is a data capture tool, because we’ve reached Peak Token",
+      "description": "Much has been made of the recent announcement of the collaboration between OpenAI co-founder Sam Altman and Apple design guru Jony Ive on a new hardware device (Jess…",
+      "date": "2025-07-06",
+      "topics": [
+        "openai",
+        "ai"
+      ],
+      "_words": "the and device hardware has of a ai been market on about altman announcement another apple between co collaboration design dont failures followed form founder given guru however humane into it ive jess jony less made might morrison much n need new niche openai opportunity pi r1 rabbit recent ryan sam serves speak speculation such surely take to toms verge we weatherbed written",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.kathyreid.id.au/2025/06/25/book-review-technocolonialism-by-mirca-madianou/",
+      "title": "Book review: Technocolonialism by Mirca Madianou",
+      "description": "Mirca Madianou’s Technocolonialism shows how six logics of digital humanitarianism - humanitarian accountability, audit, capitalism, technosolutionism,…",
+      "date": "2025-06-25",
+      "topics": [
+        "philosophy",
+        "digital-policy"
+      ],
+      "_words": "of and digital logics a accountability audit brief capitalism colonial colonialism combine demonstrating disempowerment echoes examples extraction far fieldwork first from geographies history how humanitarian humanitarianism in int its lesson madianou madianous marginalisation mirca multiple on paternalisation practices provides reaching reproduce resistance securitization shows six solutions technocolonialism technosolutionism the through to together using",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    }
+  ]
+}

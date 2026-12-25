@@ -1,0 +1,59 @@
+{
+  "url": "https://deadparrotbbs.com/feed/",
+  "posts": [
+    {
+      "link": "https://deadparrotbbs.com/could-virtualbox-be-nearing-the-end-of-the-road/",
+      "title": "Could VirtualBox Be Nearing the End of the Road?",
+      "description": "On December 14, Phoronix reported that Oracle VirtualBox may be approaching the end of active development. The evidence is substantial enough to take seriously:…",
+      "date": "2026-12-15",
+      "topics": [
+        "virtualization",
+        "oracle-database"
+      ],
+      "description_html": "<p>On December 14, <a href=\"https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End\">Phoronix reported</a> that Oracle VirtualBox may be approaching the end of active development. The evidence is substantial enough to take seriously: sever…</p>",
+      "_words": "the oracle virtualbox development longtime that to 14 a able account active activity after and another apparently approaching be being contacted created december developer developers discussion dropped end enough espenlaub evidence flathub github have in is klaus left longer may newly no of official on people phoronix reported repository september seriously several sharply substantial take there update were wrote",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://deadparrotbbs.com/everyone-wants-a-reddit-alternative-nobody-has-built-one/",
+      "title": "Everyone Wants a Reddit Alternative. Nobody Has Built One",
+      "description": "The title is deliberately overstated. There are Reddit alternatives, and some are quite good at what they do. Lemmy offers federated communities with familiar link…",
+      "date": "2026-12-13",
+      "topics": [
+        "forums",
+        "social-media"
+      ],
+      "description_html": "<p>The title is deliberately overstated. There are Reddit alternatives, and some are quite good at what they do. <a href=\"https://join-lemmy.org/docs/index.html\">Lemmy</a> offers federated communities with familiar link ag…</p>",
+      "_words": "and is are has of reddit the what a activitypub aggregation alternatives another approach as at based becom building centralized collection communities deliberately discuit discussion do done familiar federated forum good in lemmy link mbin microblogging mixing none offer offers overstated own piefed quite replace similar sites smaller some such system takes their them there they things threaded tildes title variations voting while whole with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://deadparrotbbs.com/the-forum-renaissance-hasnt-started-yet-the-conditions-for-one-have/",
+      "title": "The Forum Renaissance Hasn’t Started Yet. The Conditions for One Have",
+      "description": "I think the conditions for a comeback of independent forums are better now than they’ve been in fifteen years. I don’t think the numbers show that comeback happening…",
+      "date": "2026-12-09",
+      "topics": [
+        "forums"
+      ],
+      "description_html": "<p>I think the conditions for a comeback of independent forums are better now than they’ve been in fifteen years. I don’t think the numbers show that comeback happening…</p>",
+      "_words": "the and are i to a comeback forums happening in reddit think up actually arent been being better blur can claims conditions data discord dont easy fed fifteen for going gradual independent independently is it its leaving let not now numbers of one only or replace return run s same second see separate show shows slower smaller than that them theyve thing those together two what with years yet",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

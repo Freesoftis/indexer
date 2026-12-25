@@ -1,0 +1,65 @@
+{
+  "url": "https://www.thomasknoll.info/rss/",
+  "posts": [
+    {
+      "link": "https://www.thomasknoll.info/what-was-i-thinking/",
+      "title": "What Was I Thinking?",
+      "description": "I am not entirely certain what I think until I go through the alchemy of transmuting the feelings in my body and the voices in my head into a string of words that…",
+      "date": "2026-10-30",
+      "topics": [
+        "consciousness"
+      ],
+      "description_html": "<p>I am not entirely certain what I think until I go through the alchemy of transmuting the feelings in my body and the voices in my head into a string of words that can…</p>",
+      "_words": "in the i my to and head of body days even feelings how me or that voices 2025 a alchemy all along am are arguments back be can certain critical else entirely feels for future g go had have hours into is lying more not notice now often olde own passed putting scry someone string them think this through transmuting truth until wait what words writing ye",
+      "_counts": {
+        "0": 7,
+        "2": 6,
+        "3": 5,
+        "4": 4,
+        "5": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.thomasknoll.info/writing-thinking-doing/",
+      "title": "writing → thinking → doing",
+      "description": "I don’t really believe “knowledge work” even exists. (And if it does, it is definitely being made irrelevant by LLMs.) But, I do believe “thinking work” exists. I…",
+      "date": "2026-09-29",
+      "topics": [
+        "thinking",
+        "knowledge",
+        "ideas"
+      ],
+      "description_html": "<p></p><p>I don’t really believe “knowledge work” even exists. (And if it does, it is <em>definitely</em> being made irrelevant by LLMs.) But, I do believe “thinking work” exists.</p><p>I don’…</p>",
+      "_words": "i believe is the to dont really thinking a cut doing exists if it minutes they work 40 60 and are ax being but by contrast definitely do does down effective even first had highlighting how important in irrelevant knowledge llms made measure more once or say sharpening spend there think tree twice way when would",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.thomasknoll.info/self-healing-leadership/",
+      "title": "Self Healing Leadership",
+      "description": "What is Self Healing Leadership? Self Healing Leadership is a practice designed to help leaders recognize the thoughts, feelings, and beliefs that create resistance…",
+      "date": "2026-09-28",
+      "topics": [
+        "leadership",
+        "healing"
+      ],
+      "description_html": "<h3>What is Self Healing Leadership?</h3><p>Self Healing Leadership is a practice designed to help leaders recognize the thoughts, feelings, and beliefs that create resistance in…</p>",
+      "_words": "and a self you healing or the what back give in is leadership their to actions are beliefs bits break broken call can cast conversations create decisions designed do doctor feelings for from heal help holding holds if it lead leaders leg medicine pain practice prevent realign recognize reintegrate resistance some splint that them they thoughts truest why your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://www.fullmoonfiberart.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.fullmoonfiberart.com/2026/12/18/my-picture-of-the-day-540/",
+      "title": "My Picture Of The Day",
+      "description": "The post My Picture Of…",
+      "date": "2026-12-18",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<p>The post <a href=\"https://www.fullmoonfiberart.com/2026/12/18/my-picture-of-the-day-540/\">My Picture Of…</a></p>",
+      "_words": "the appeared com day first fullmoonfiberart my of on picture post",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.fullmoonfiberart.com/2026/12/18/a-scarf-from-the-wool-of-my-sheep/",
+      "title": "A Scarf From The Wool Of My Sheep",
+      "description": "“I knitted this scarf with the wool from your sheep”, Tess wrote me in the note that came in the box with the scarf. First I felt it, the earthy, fullness of the…",
+      "date": "2026-12-18",
+      "topics": [
+        "sheep-and-goats",
+        "knitting"
+      ],
+      "description_html": "<p></p> <p>“I knitted this scarf with the wool from your sheep”, Tess wrote me in the note that came in the box with the scarf.</p> <p>First I felt it, the earthy, fullness of the wool…</p>",
+      "_words": "the i from it my in of scarf and first sheep tess with wool after an around at batch because behind box came colors constance day dyed earlier earthy felt for fullness gray hands has held knitted looked me natural neck next nose note purple received robin snowed that then this to up walk went whiff white woods wrapped wrote yarn your",
+      "_counts": {
+        "0": 11,
+        "1": 6,
+        "2": 5,
+        "5": 4,
+        "6": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.fullmoonfiberart.com/2026/12/18/good-work-on-my-rose-quilt/",
+      "title": "Good Work On My “Rose Quilt’",
+      "description": "I got a lot of work done on my Rose Quilt today. I began sewing together all those smaller pieces to each other. The first ones were easy because they were the only…",
+      "date": "2026-12-18",
+      "topics": [
+        "quilting",
+        "sewing"
+      ],
+      "description_html": "<p></p> <p>I got a lot of work done on my <em>Rose Quilt</em> today.</p> <p>I began sewing together all those smaller pieces to each other. The first ones were easy because they were the only o…</p>",
+      "_words": "the i they together a to are fabric of ones pale pieces so them were above add all as be because began behind but came cast done each easily easy fabrics first fit florals got had hadnt have if in intended it just lot most my on only other others over perfectly pink purple quilt rose sewing sewn shear smaller solid some that those today two wanted which with work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

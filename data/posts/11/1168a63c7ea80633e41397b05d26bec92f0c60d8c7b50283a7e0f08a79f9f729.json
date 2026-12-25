@@ -1,0 +1,61 @@
+{
+  "url": "https://medium.com/feed/airbnb-engineering/tagged/android",
+  "posts": [
+    {
+      "link": "https://medium.com/airbnb-engineering/how-we-enable-airbnb-team-members-to-code-like-a-mobile-engineer-d7181a20399f?source=rss----53c7c27702d5--android",
+      "title": "How we enable Airbnb team members to code like a mobile engineer",
+      "description": "Our peer-to-peer learning program that’s accelerating the growth of mobile engineering. Intro As part of the TechEd team, our team’s goal is to enable our technical…",
+      "date": "2026-08-18",
+      "topics": [
+        "airbnb",
+        "online-learning",
+        "teams"
+      ],
+      "description_html": "<h4>Our peer-to-peer learning program that’s accelerating the growth of mobile engineering.</h4><h3>Intro</h3><p>As part of the TechEd team, our team’s goal is to enable our technical tal…</p>",
+      "_words": "the of engineering our programs and is learning needs one peer program teams to we about accelerating addressing also as at broader code common constantly continuous create curated data employee enable for goal growth however intro mobile more most new on onboarding organization part science such talent team teched technical thats these think through times work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://medium.com/airbnb-engineering/making-airbnbs-android-app-more-accessible-75618172be6?source=rss----53c7c27702d5--android",
+      "title": "Making Airbnb’s Android app more accessible",
+      "description": "By: Julia Fu , Peter Elliott At Airbnb, we have been consciously designing and building products to be equally usable by all users. Making our mobile apps and…",
+      "date": "2026-07-15",
+      "topics": [
+        "airbnb",
+        "apps"
+      ],
+      "description_html": "<p><strong>By:</strong> <a href=\"https://www.linkedin.com/in/julia-fu-3844b712/\">Julia Fu</a>, <a href=\"https://www.linkedin.com/in/peter-elliott-777125144/\">Peter Elliott</a></p><p>At Airbnb, we have been consciously designing and building products to be equally usable by all users. Making our mobile apps and websites…</p>",
+      "_words": "the and of we with accessible by have more our people to a airbnb aligns all also anywhere app apps article at be been belong building but can civil companys complies consciously creating designing disabilities efforts elements elliott equally example for fu highlight in julia labeling law made make making mission mobile not only peter products rights some supports this ui usable users websites where world",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://medium.com/airbnb-engineering/better-android-testing-at-airbnb-661a554a8c8b?source=rss----53c7c27702d5--android",
+      "title": "Better Android testing at Airbnb, Part 5",
+      "description": "Better Android testing at Airbnb — Part 5: Test architecture In the fifth part of our series on Android testing at Airbnb, we take a close look at the architecture…",
+      "date": "2026-07-10",
+      "topics": [
+        "testing",
+        "airbnb"
+      ],
+      "description_html": "<h3>Better Android testing at Airbnb — Part 5: Test architecture</h3><p><em>In the fifth part of our series on Android testing at Airbnb, we take a close look at the architecture of…</em></p>",
+      "_words": "how of testing we at in on our the this a airbnb and android architecture integration is part series system 5 amoun approached architected are article better built close depth detection errors fair fifth framework go gracefully handled idle includes installments into it laid look mocking out previous state take test top ui",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "10": 2,
+        "20": 1
+      }
+    }
+  ]
+}

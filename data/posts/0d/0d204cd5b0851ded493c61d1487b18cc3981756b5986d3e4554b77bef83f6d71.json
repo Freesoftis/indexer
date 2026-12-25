@@ -1,0 +1,60 @@
+{
+  "url": "https://ewolff.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://ewolff.com/2026/12/08/bduf-yagni-residuality-theory.html",
+      "title": "BDUF, YAGNI, or Residuality Theory?",
+      "description": "BDUF One approach is Big Design Up Front . The goal is to create a sophisticated system that can meet all possible requirements because it is highly flexible. This…",
+      "date": "2026-12-08",
+      "topics": [
+        "programming-languages",
+        "software-architecture"
+      ],
+      "description_html": "<h2>BDUF</h2> <p>One approach is <strong>Big Design Up Front</strong>. The goal is to create a sophisticated system that can meet all possible requirements because it is highly flexible. This lea…</p>",
+      "_words": "is the because that to be complexity flexibility flexible in it system a adapted added all and any approach architecture bduf becomes benefits big can cannot case complex create deliver design designed does easily experience front goal highly increases leads meet not often one places possible problems provided requirements several shows sophisticated t this unfortunately up wrong",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ewolff.com/2026/11/13/replication-consistency-domain-driven-design.html",
+      "title": "Replication, Consistency, and Domain-driven Design",
+      "description": "By Eberhard Wolff One problem many projects struggle with is legacy database schemas. Like almost everything else, they have “evolved over time”. In other words,…",
+      "date": "2026-11-13",
+      "topics": [
+        "databases",
+        "database-replication"
+      ],
+      "description_html": "<p><strong>By Eberhard Wolff</strong></p> <p>One problem many projects struggle with is legacy database schemas. Like almost everything else, they have “evolved over time”. In other words, they…</p>",
+      "_words": "database in are complicated the they a access addition almost and anymore applications backward by changes compatible coordination deal eberhard else even everything evolved getting great have is keep legacy like many means more multiple nobody of often one only other over point possible practice problem projects really require same schema schemas struggle such that them this those time to typically understands where with wolff words",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://ewolff.com/2026/09/16/stable-architecture-good-architecture.html",
+      "title": "Stable Architecture – Good Architecture?",
+      "description": "At the same time, software architecture also seems to somehow stand for important decisions – and some even claim that software architecture is about “the important…",
+      "date": "2026-09-16",
+      "topics": [
+        "architecture",
+        "software-architecture",
+        "software-engineering"
+      ],
+      "description_html": "<p>At the same time, software architecture also seems to somehow stand for important decisions – and some even claim that software architecture is about <a href=\"https://martinfowler.com/architecture/\">“the important s…</a></p>",
+      "_words": "the architecture and decisions important right to about at get is of project software that a also assumed be beginning claim even for goal guaranteed if importance lead make may pratically remain same seems some somehow stability stable stand stuff success things those time understandably we whatever",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

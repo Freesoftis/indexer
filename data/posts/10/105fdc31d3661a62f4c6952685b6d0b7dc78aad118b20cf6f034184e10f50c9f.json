@@ -1,0 +1,59 @@
+{
+  "url": "https://sandervanderburg.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://sandervanderburg.blogspot.com/2026/12/running-freebsd-71-on-my-retro-pc.html",
+      "title": "Running FreeBSD 7.1 on my retro PC",
+      "description": "In my last three blog posts I have shown that I have constructed three kinds of Linux deployments from scratch for my retro PC . Each of these deployments…",
+      "date": "2026-12-09",
+      "topics": [
+        "bsd",
+        "linux"
+      ],
+      "description_html": "<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdf_PDQPzMJciTr26QUG-3hYqp0UzSCnXaLOuZC9k6iQitiH3OfxY30qPkl9yI8oMkkas4Uuz7G9NJydcQ0yacgAOEm6O-BIMYDUheOVFfLUkDSvhyEnjt6LRX1LRD4wEa-LyQIKNozT6oszQ1mW69lfzrn7zp37TOiOy9h6bV1lDUU4SQIBnXEecno1cN/s4000/freebsd-splashscreen.jpg\"></a> <br> In my last three blog posts I have shown that I have constructed three kinds of Linux deployments from scratch for <a href=\"https://sandervanderburg.blogspot.com/2025/10/building-late-90s-retro-pc.html\">my retro PC</a>. Each of these deployments demonstrate…",
+      "_words": "a of i three deployments early for from have kinds linux my that the to 1999 2000 2002 2008 2010 all allows am and as at back because become blog cards cf2ide compact constructed convienent demonstrate desktop device di different drive each easily experience experiment flash hard has in it last late machine me mid pc periods posts quite replacement retro scratch shown switch these time using with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://sandervanderburg.blogspot.com/2026/11/building-customized-linux-distribution.html",
+      "title": "Building a customized Linux distribution with packages from 1999-2000 for my retro PC",
+      "description": "In my previous two blog posts, I have shown two kinds of custom vintage Linux distribution deployments (based on Linux From Scratch ) for my late 90s retro PC . The…",
+      "date": "2026-11-26",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYYO1CPodaTP8vCqZyCgIdvXHjrrN3N0XJLKjJN0Qaejxo8gCgRBqfQpGQZJvecT4LdylGgv2Hzr4GIgXeC8vWAtIAUsnU1aCnII0XeSdcXFx9wlthkHyVt0s7PyFna4uBIJKkUMY8hUs89VsalHPj_uuKBbFPIlrLjx6IW1tGdri5zAu8tTRFVVNMABlZ/s4000/ul244-applications.jpg\"></a> <br> In my previous two blog posts, I have shown two kinds of custom vintage Linux distribution deployments (based on <a href=\"https://linuxfromscratch.org\">Linux From Scratch</a>) for <a href=\"https://sandervanderburg.blogspot.com/2025/10/building-late-90s-retro-pc.html\">my late 90s retro PC</a>. <a href=\"https://sandervanderburg.blogspot.com/2026/04/building-customized-linux-distribution.html\">The fir…</a>",
+      "_words": "from the to i my retro two and have in late linux on pc that 2002 2008 90s ability addition applications based be blog build can code contains custom deployments distribution do early first for furthermore interesting it kinds me modified mostly motivated of posts previous projects reasons running scratch second shown so software source studied system there these vintage wa wanted were",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://sandervanderburg.blogspot.com/2026/09/building-customized-linux-distribution.html",
+      "title": "Building a customized Linux distribution with packages from 2008-2010 for my retro PC",
+      "description": "In my previous blog post , I have shown a custom built Linux distribution based on Linux From Scratch (LFS) for my late 90s, early 00s retro PC to run Linux software…",
+      "date": "2026-11-16",
+      "topics": [
+        "linux",
+        "build-systems"
+      ],
+      "description_html": "<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayOvemIstECfgWHL4CKV5DVp9O9Bp2v8UxQVR4x8THfNs7h_bodAFj6HjtKxJOdj3FCIPTPoHncotiy6ZsbVKMEWhPy4ulu9AE0yIH1uJXDwJ50lojDi2ctowAae5PPrysRvsAcHxMvRK4hCBtuOF0k8F_V9naUD_UlGJfAqSp9v1A1ABOgUWh49lW5eu/s4000/ul64retropc.jpg\"></a> <br> In <a href=\"https://sandervanderburg.blogspot.com/2026/04/building-customized-linux-distribution.html\">my previous blog post</a>, I have shown a custom built Linux distribution based on <a href=\"https://www.linuxfromscratch.org\">Linux From Scratch (LFS)</a> for my late 90s, early 00s retro PC to run Linux software t…",
+      "_words": "i that my linux to a build custom from have lfs the with 00s 2001 2009 90s although am and are automate based between blog built called cbt construction developed distribution early find for happy in interesting is late limitations m make manageable number of on pc period post previous process processes quite realized result retro run salvaged scratch shown software there time tool used",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

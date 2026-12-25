@@ -1,0 +1,56 @@
+{
+  "url": "https://www.mikemcbrideonline.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.mikemcbrideonline.com/2026/12/shame-if-something-happened-to-it/",
+      "title": "Shame if Something Happened To It",
+      "description": "Before you get carried away and think I'm calling AI one big conspiracy to make money, I'm not saying they're creating an AI cybersecurity problem and then turning…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-security",
+        "ai-risks"
+      ],
+      "description_html": "<p>Before you get carried away and think I'm calling AI one big conspiracy to make money, I'm not saying they're creating an AI cybersecurity problem and then turning ar…</p>",
+      "_words": "to ai and the a an are im of security that they think tools about actors against also around away bad before big calling carried conspiracy creates creating cybersecurity dont end get hand i it lot make money more not on once one opportunity other potential predictions problem protect risks saw saying sell selling smart start started suspicion talk their then theyre this turning unfortunately using world you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.mikemcbrideonline.com/2026/12/shared-links-bi-weekly-dec-13-2026/",
+      "title": "Shared Links (bi-weekly) Dec. 13, 2026",
+      "description": "? ? ? For more like this, subscribe to the newsletter and get these links and more in…",
+      "date": "2026-12-13",
+      "topics": [
+        "newsletters"
+      ],
+      "description_html": "<p></p> <p>For more like this, <a href=\"https://mikemcbride.substack.com\">subscribe to the newsletter</a> and get these links and more in your e…</p>",
+      "_words": "more the to and like links this 13 2026 appeared bi consider dec email feed first for get if in mcbride mike newsletter on online post rss see shared subscribe subscribing these want weekly you your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.mikemcbrideonline.com/2026/12/worth-reading-dont-blame-cyber-attacks-for-recent-outages-the-real-villain-is-the-us-economy/",
+      "title": "Worth Reading – Don’t blame cyber-attacks for recent outages. The real villain is the US economy",
+      "description": "It's my opinion that the rapid change in technology, especially AI and its ability to find vulnerabilities, is causing a lot of this, but Bruce makes an interesting…",
+      "date": "2026-12-10",
+      "topics": [
+        "outages",
+        "ai-security"
+      ],
+      "description_html": "<p>It's my opinion that the rapid change in technology, especially AI and its ability to find vulnerabilities, is causing a lot of this, but Bruce makes an interesting p…</p>",
+      "_words": "but change its to ai and as in rapid that the a ability admins allow an bruce cant causing could doesnt economic equity especially even exists find finds for fu have i inevitable interesting investment is keep leading lot makes mistakes my new not of on opinion our point private problems quickly return slow solutions some structure technology they think this throw today together up vulnerabilities wants we which within",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://pylonofthemonth.org/feed/atom/",
+  "posts": [
+    {
+      "link": "https://pylonofthemonth.org/2026/11/01/pylon-of-the-month-november-2026/",
+      "title": "Pylon of the Month – November 2026",
+      "description": "November’s Pylon of the Month is a first for the blog, because it’s part of a stage set for Beabadoobee’s Powerlines Tour . I grabbed the image from…",
+      "date": "2026-11-01",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <p>November’s Pylon of the Month is a first for the blog, because it’s part of a stage set for Beabadoobee’s <a href=\"https://en.wikipedia.org/wiki/The_Powerlines_Tour\">Powerlines Tour</a>. I grabbed <a href=\"https://www.instagram.com/p/De2G1AfjeoB/\">the image</a> from @danielprichardson…</p>",
+      "_words": "the pylon of to a and for i it month my on set 1 1826 album at attention beabadoobee beabadoobees because before behind blog came danielprichardson design eldest fabulous first from grabbed group had hav her hes image in instagram is its know latest liked listening live looks lounge man noticed novembers octobers onstage part powerlines radio radvxz son spotify stage that tour was when you",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://pylonofthemonth.org/2026/10/04/pylon-of-the-month-october-2026/",
+      "title": "Pylon of the Month – October 2026",
+      "description": "The start of the academic year is always very busy and so September slipped by pylonless. October’s Pylon of the Month will hopefully make up for that. It was drawn…",
+      "date": "2026-10-04",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <p>The start of the academic year is always very busy and so September slipped by pylonless. October’s Pylon of the Month will hopefully make up for that. It was drawn b…</p>",
+      "_words": "the is it of a and by pylon that 400 above academic also always arm as being below busy colleague cowley cross drawn for friend grid here hopefully i identifies in infrastructure just kv line longer make map me middle month my national near northmoor octobers on ones open out oxford pylonless september seven slipped so springs start tells than think this to trusty up very walking was west whilst wild will year",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://pylonofthemonth.org/2026/08/15/pylon-of-the-month-august-2026/",
+      "title": "Pylon of the Month – August 2026",
+      "description": "August’s Pylon of the Month comes from the Sperrin Mountains in Northern Ireland where I spent a few enjoyable days earlier in the month. After the sustained heat in…",
+      "date": "2026-08-15",
+      "topics": [
+        "travel",
+        "weather",
+        "python"
+      ],
+      "description_html": " <p>August’s Pylon of the Month comes from the <a href=\"https://discovernorthernireland.com/things-to-do/outdoors-nature/sperrins/\">Sperrin Mountains</a> in Northern Ireland where I spent a few enjoyable days earlier in the month. After the sustained heat in…</p>",
+      "_words": "the in as from i line month of on pylon runs to was 10 275kv a about after almost and augusts be biomass but comes cooler coolkeeragh days degrees earlier england enjoyable exact few have heat ireland is it lisahally location magherafelt mountains near northern not or pleasurable punctilious rained recording somewhere south spent sperrin sperrins sustained temperatures that this through usual where",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

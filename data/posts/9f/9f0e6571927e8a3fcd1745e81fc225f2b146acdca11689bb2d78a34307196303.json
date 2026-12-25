@@ -1,0 +1,43 @@
+{
+  "url": "https://lincolnmullen.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://www.theatlantic.com/ideas/2026/06/ai-open-ai-anthropic/687689/",
+      "title": null,
+      "description": "A sentence that has stuck with me since I read it this summer: A guiding principle of the emerging AI age is this: When intelligence…",
+      "date": null,
+      "_words": "is i that the valuable a it rare still this to when about above adjusting age ai am and atlantic but came cultivating earlier emerging guiding has in individu intelligence linked longer me my no of plentiful post primarily principle programming read sentence since skill stuck summer volition was with world wrote",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://lincolnmullen.com/blog/interpretation-over-exploration/",
+      "title": "Interpretation over exploration",
+      "description": "The Pudding is one of my favorite sites on the internet, full of fascinating and whimsical data visualizations. Occasionally the…",
+      "date": null,
+      "_words": "the menus and at historical is of on site to an as by city collection data details did exploratory fascinating favorite find first from full in interface internet library look looks my new nypl occasionally offered one or other public pudding recently sites takes they topics two visualizations whimsical with york",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://historyarthistory.gmu.edu/hist-phd-25th",
+      "title": null,
+      "description": "This weekend the GMU Department of History and Art…",
+      "date": null,
+      "_words": "history the of 25th and anniversary art celebrating department gmu in is phd program reception symposium this today tomorrow weekend",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    }
+  ]
+}

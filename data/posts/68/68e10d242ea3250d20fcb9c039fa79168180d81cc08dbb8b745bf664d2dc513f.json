@@ -1,0 +1,51 @@
+{
+  "url": "https://al-bab.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://al-bab.com/blog/2026/09/un-agency-accuses-former-syrian-regime-covert-nuclear-activities",
+      "title": "UN agency accuses former Syrian regime of covert nuclear activities",
+      "description": "By Brian Whitaker UN agency accuses former Syrian regime of covert nuclear activities Since the fall of the Assad regime more information has been emerging about the…",
+      "date": "2026-09-02",
+      "topics": [
+        "united-nations",
+        "nuclear-weapons"
+      ],
+      "description_html": "By Brian Whitaker UN agency accuses former Syrian regime of covert nuclear activities <p> </p><p>Since the fall of the Assad regime more information has been emerging about the…</p>",
+      "_words": "the of agency nuclear regime a activities by former has non report to un about according accused accuses activi also and assad atomic been breach brian but chemical compliance convention covert emerging energy extent facilities failed fall in information international it leaked material more now proliferation since syrian syrias treaty undeclared weapons whitaker with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://al-bab.com/blog/2026/08/jordanian-football-chief-complains-attempt-blackmail-him-supporting-infantino",
+      "title": "Jordanian football chief complains of attempt to blackmail him into supporting Infantino",
+      "description": "By Brian Whitaker Jordanian football chief complains of attempt to blackmail him into supporting Infantino The head of Jordan’s Football Association claimed…",
+      "date": "2026-08-05",
+      "topics": [],
+      "description_html": "By Brian Whitaker Jordanian football chief complains of attempt to blackmail him into supporting Infantino <p> <br>The head of Jordan’s Football Association claimed yesterday…</p>",
+      "_words": "of jordanian the to a and attempt blackmail fifa football him infantino into president supporting abdullah al ali an association been bin brian brother by chief claimed complains criticised deducting fa from gianni government had half head hussein in is jordans king lengthy made much on payments players post prince said staff tax that too us whitaker who x yesterday",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://al-bab.com/gnrd-scandal-compilation-page-3",
+      "title": "The GNRD scandal: compilation (page 3)",
+      "description": "The GNRD scandal:…",
+      "date": "2026-07-27",
+      "topics": [],
+      "description_html": " The GNRD scandal: comp…",
+      "_words": "07 14 2026 27 3 40 admin compilation gnrd mon page scandal the",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

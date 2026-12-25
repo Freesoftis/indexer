@@ -1,0 +1,62 @@
+{
+  "url": "https://stevereads.com/feed/",
+  "posts": [
+    {
+      "link": "https://stevereads.com/2026/12/19/tiny-math-bits-vol-2-mortgage-payments/",
+      "title": "Tiny math bits vol. 2: mortgage payments",
+      "description": "Another little math thing I worked out a few years ago, which turns out to be handy, is how much your monthly mortgage payment will be if it’s (for instance) a…",
+      "date": "2026-12-19",
+      "topics": [
+        "mortgages",
+        "loans",
+        "monthly-costs"
+      ],
+      "description_html": " <p>Another little math thing I worked out a few years ago, which turns out to be handy, is how much your monthly mortgage payment will be if it’s (for instance) a 30-yea…</p>",
+      "_words": "p a n for its pay you 0 100000 amount be every fixed instance k lets loan mortgage out payment to with your 30 after ago another few fun handy how i if is kinda left let little math month monthly much of pa principal rate say so some stand start suppose thats the thing time turns which will worked year years youre",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "23": 1
+      }
+    },
+    {
+      "link": "https://stevereads.com/2026/12/17/tiny-math-bits-vol-1-the-12-days-of-christmas/",
+      "title": "Tiny math bits vol. 1: the 12 days of Christmas",
+      "description": "A little math thing that I worked out a few years ago and think about at this time of year: how many gifts, in total, does the Twelve Days of Christmas singer…",
+      "date": "2026-12-17",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": " <p>A little math thing that I worked out a few years ago and think about at this time of year: how many gifts, in total, does the Twelve Days of Christmas singer receive…</p>",
+      "_words": "n the a of on or christmas day he she 1 and days gifts gives how many partridge plus receive that 12 about ago all an arbitrary at does few first gave her him i if in integer it just little love math more out rather second singer singers th than thing think this time total true tw twelve were worked would year years",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "6": 3,
+        "10": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://stevereads.com/2026/12/08/in-praise-of-sean-m-carrolls-mindscape-podcast/",
+      "title": "In praise of Sean M. Carroll’s Mindscape podcast",
+      "description": "A quick shout out to the Mindscape podcast . He interviews guests who don’t typically appear anywhere else, discussing topics that few other podcasts cover. (The…",
+      "date": "2026-12-08",
+      "topics": [
+        "podcasts"
+      ],
+      "description_html": " <p>A quick shout out to the <a href=\"https://preposterousuniverse.com/podcast/\">Mindscape podcast</a>. He interviews guests who don’t typically appear anywhere else, discussing topics that few other podcasts cover. (The same…</p>",
+      "_words": "the and of that about books is learned mindscape other podcast a any anywhere appear calm carroll clarity concept cover cowens depravity discussing donne dont else few from guests have he hell henry i ii in incoherence interviews iv ive john logical makes moral on out podcasts quick read richard same shout so special thing those to topics true tyler typically way which who wouldnt",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

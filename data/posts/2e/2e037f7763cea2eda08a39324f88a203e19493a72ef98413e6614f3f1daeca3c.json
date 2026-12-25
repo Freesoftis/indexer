@@ -1,0 +1,56 @@
+{
+  "url": "https://deadeclipse666.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://deadeclipse666.blogspot.com/2026/06/moving-to-new-blog-avoiding-google.html",
+      "title": "Moving to new blog, avoiding google censorship,",
+      "description": "-----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512 Moving from blogger since google started flagging personal research blogs as \"malware\" and…",
+      "date": "2026-06-15",
+      "topics": [
+        "blog-migration"
+      ],
+      "description_html": "<p>-----BEGIN PGP SIGNED MESSAGE-----</p><p>Hash: SHA512</p><p><br></p><p>Moving from blogger since google started flagging personal research blogs as \"malware\" and \"malicio…</p>",
+      "_words": "pgp begin blog signature 2lg61ynqeax7mfr4yt8jkr and as awvhakeeb7fforcs0 bkmcrpjqr6jt blogger blogs bo4taqc chfpuxe7tv18a0 content dev end flagging from g6u+ google hash https ihuearykab0wiqrjtvaf malicious malware message moving mwgy new personal projectnightcrawler quysfmjrf4lmfi4w research s sbaucajbyswakcrdfforcs0 sha512 signed since started ucdcyshpswh4wkw+",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://deadeclipse666.blogspot.com/2026/06/rogueplanet-quick-history.html",
+      "title": "RoguePlanet, a quick history",
+      "description": "-----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512 In initial development, it was confirmed that this vulnerability was a remote code execution. It required an attacker…",
+      "date": "2026-06-15",
+      "topics": [
+        "security-vulnerabilities",
+        "linux-kernel"
+      ],
+      "description_html": "<p> -----BEGIN PGP SIGNED MESSAGE-----</p><p>Hash: SHA512</p><p><br></p><p>In initial development, it was confirmed that this vulnerability was a remote code execution. It required an attacker to…</p>",
+      "_words": "a was in it the to victim an open rce remote smb and attacker begin by code coerce coercing confirmed defender development enabled end evaluation execution exploitation files has hash initial its just message nothin obviously other outcome overwriting own pgp possible r2l required resulted scenario server sha512 share signed succesful symlink that this up vhd vulnerability where wraps x",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://deadeclipse666.blogspot.com/2026/06/greatxml-bitlocker-that-seems-to-only.html",
+      "title": "GreatXML a bitlocker bypass that seems to only work if you ever had Defender Offline Scan",
+      "description": "-----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512 This was an accidental discovery, it took a total of 4 hours to find this. If you ever attempted to use Windows…",
+      "date": "2026-06-12",
+      "topics": [
+        "pgp"
+      ],
+      "description_html": "<p> -----BEGIN PGP SIGNED MESSAGE-----</p><p>Hash: SHA512</p><p><br></p><p>This was an accidental discovery, it took a total of 4 hours to find this.</p><p><br></p><p>If you ever attempted to use Windows Defender…</p>",
+      "_words": "can https to you a ever git greatxml if offline scan the this 4 accidental an attempted automatically be because begin bitlocker bug bypass churc com defender definitely details dev discovery feature find found github hash here hours im it message msnightmare nightmareeclipse of pgp projectnightcrawler sha512 signed still took total trigger unsure use using vulnerable was windows without youre",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

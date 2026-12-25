@@ -1,0 +1,62 @@
+{
+  "url": "https://brendanmcleod.dev/feed.rss",
+  "posts": [
+    {
+      "link": "https://brendanmcleod.dev/2026/12/16/pax-unplugged-2026",
+      "title": "pax unplugged 2026",
+      "description": "I returned to PAX Unplugged in Philadelphia at the start of December, and it was a hugely successful trip: I got to see a ton of friends, play some games, and…",
+      "date": "2026-12-16",
+      "topics": [
+        "travel",
+        "bags"
+      ],
+      "description_html": " <p></p> <p>I returned to PAX Unplugged in Philadelphia at the start of December, and it was a hugely successful trip: I got to see a ton of friends, play some games, and recharg…</p>",
+      "_words": "i a it and my of the to trip was in not or see year above acquisitions any at batteries be believe bigger booklet bought but by can con creative december friends games glad got haul hugely im means might most need needed next pax perfect philadelphia photo play pretty recharge restrained returned sized some start successful suitcase that this though ton tried unplugged were what you zine",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "10": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://brendanmcleod.dev/2026/11/27/smile-like-you-mean-it-06-the-honourable-schoolboy",
+      "title": "smile like you mean it - 06 - the honourable schoolboy",
+      "description": "Book six of the Smiliad is John le Carré’s eighth novel, 1977’s The Honourable Schoolboy, which immediately follows the earth-shaking events of Tinker Tailor. It is…",
+      "date": "2026-11-27",
+      "topics": [
+        "book-reviews",
+        "books"
+      ],
+      "description_html": " <p>Book six of the Smiliad is John le Carré’s eighth novel, 1977’s <em>The Honourable Schoolboy,</em> which immediately follows the earth-shaking events of <em>Tinker Tailor.</em> It is t…</p>",
+      "_words": "the is of it book and tinker to which 1977s 606 a against amounting as at away books called came carres concerns counterpart date earth eighth events far follows his honourable immediately in informally its john karla le least length longest many name not novel ongoing pages regards schoolboy second shaking six smiley smileys smiliad soviet spy struggle surprising tailor that three trilogy very who",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://brendanmcleod.dev/2026/11/15/oeuvre-eraserhead",
+      "title": "oeuvre - eraserhead",
+      "description": "Welcome to my new podcast, OEUVRE , a show about cinema! The first season will cover the films of David Lynch. Content warnings for this film include: body horror,…",
+      "date": "2026-11-15",
+      "topics": [
+        "horror",
+        "movies"
+      ],
+      "description_html": " <p>Welcome to my new podcast, OEUVRE, a show about cinema! The first season will cover the films of David Lynch.</p> <p>Content warnings for this film include: body horror, s…</p>",
+      "_words": "the and child of about david film his 1977s 3 a abandonment abuse animal assault body cartoons cinema content cover death decapitation discussion early elephant episode eraserhead experiences films first for hill horror include includes infanticide influenced life love lynch lynchs man my new next oeuvre podcast reputation rot season sexual show sickness silent talk that this time to warnings we welcome will",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

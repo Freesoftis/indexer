@@ -1,0 +1,57 @@
+{
+  "url": "https://notes.secretsauce.net/index.xml",
+  "posts": [
+    {
+      "link": "http://notes.secretsauce.net/notes/2026/09/27_lunar-terminator-paradox.html",
+      "title": "Lunar terminator paradox",
+      "description": "There's an optical illusion known by names like the \"lunar terminator paradox\". This has much discussion and descriptions online, but none made sense in my head, so…",
+      "date": "2026-09-27",
+      "topics": [
+        "moon",
+        "sunsets"
+      ],
+      "description_html": "<p> There's an optical illusion known by names like the \"lunar terminator paradox\". This has much discussion and descriptions online, but none made sense in my head, so I…</p>",
+      "_words": "the is sun this by i illuminated in moon paradox so to was we what a after always an and below but camping descriptions discussion down expect figure friend going happens has head illusion isnt known like looking lunar made mountains much my names none of on online optical out point portion program recently sense sunset terminator theres towards up were where with would wrote",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "http://notes.secretsauce.net/notes/2026/04/04_simple-gpx-export-from-ridewithgps.html",
+      "title": "Simple gpx export from ridewithgps",
+      "description": "The Tour de Los Padres is coming! The race organizer post the route on ridewithgps . This works, but has convoluted interfaces for people not wanting to use their…",
+      "date": "2026-04-04",
+      "topics": [
+        "data-export"
+      ],
+      "description_html": "<p> The <a href=\"https://tourdelospadres.weebly.com/\">Tour de Los Padres</a> is coming! The race organizer post <a href=\"https://ridewithgps.com/routes/54493422\">the route on ridewithgps</a>. This works, but has convoluted interfaces for people not wanting to use their serv…</p>",
+      "_words": "the their a data flavors gpx import of ridewithgps s script to two all amp bin but coming convoluted de def export exporter file for from has herere i including interfaces into is ive json just los not omits on organizer padres people plain post py python3 quote race re replace return route seen service simple so sys this those tour use usr wanting waypoints works wrote xml",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://notes.secretsauce.net/notes/2026/01/18_mrcal-25-released.html",
+      "title": "mrcal 2.5 released!",
+      "description": "mrcal 2.5 is out: the release notes . Once again , this is mostly a bug-fix release en route to the big new features coming in 3.0. One cool thing is that these…",
+      "date": "2026-01-18",
+      "topics": [
+        "computer-vision",
+        "calibration"
+      ],
+      "description_html": "<p> <a href=\"https://mrcal.secretsauce.net/\">mrcal</a> 2.5 is out: <a href=\"https://mrcal.secretsauce.net/news-2.5.html\">the release notes</a>. Once <i>again</i>, this is mostly a bug-fix release en route to the big new features coming in 3.0. </p> <p> One cool thing is that these tools h…</p>",
+      "_words": "and is lenses of different extremely have in lots many release the to with 0 2 3 5 a across again be been big bug calibrated cam coming considered containing contexts cool en enough experimental features fix great highlights ive joint kinds longer matured mostly mrcal narrow new no notes now once one organizations out projects route some success systems that these they thing this tools used wide",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://startdebugging.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://startdebugging.net/2026/12/claude-code-2-1-352-deny-and-ask-rules-on-one-mcp-tool-parameter/",
+      "title": "Claude Code 2.1.352: deny and ask rules can now target one parameter of an MCP tool",
+      "description": "Claude Code 2.1.352 lets settings files hold deny and ask rules such as…",
+      "date": "2026-12-19",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "Claude Code 2.1.352 lets settings files hold deny and ask rules such as mcp_…",
+      "_words": "and files mcp the 1 2 352 a an around as ask branch claude code deny gaps github here hold is it lets level main matches matching of parameter plan push rules settings single such syntax to tool top what",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://startdebugging.net/2026/12/does-a-linq-join-across-two-ef-core-dbsets-run-as-one-sql-query/",
+      "title": "Does a LINQ join across two EF Core DbSets run as one SQL query?",
+      "description": "Yes: a join, cross join, LeftJoin, Any subquery or Concat across two DbSets in…",
+      "date": "2026-12-19",
+      "topics": [
+        "entity-framework",
+        "sql-joins"
+      ],
+      "description_html": "Yes: a join, cross join, LeftJoin, Any subquery or Concat across two DbSets in on…",
+      "_words": "one which a command join query send two 0 1 11 across and any becomes concat core cross dbsets ef in interceptor leftjoin linq measured on or shapes sql statement subquery throw with yes",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://startdebugging.net/2026/12/fix-nu1202-not-compatible-with-net10-0-netframework-version-v10-0/",
+      "title": "Fix: NU1202 \"Package is not compatible with net10.0 (.NETFramework,Version=v10.0)\"",
+      "description": "A stale MSBuildSDKsPath environment variable makes dotnet…",
+      "date": "2026-12-19",
+      "topics": [
+        "dotnet"
+      ],
+      "description_html": "A stale MSBuildSDKsPath environment variable makes dotnet loa…",
+      "_words": "0 a and sdks variable 10 5 an as before delete dotnet environment framework load makes msbuildsdkspath net net10 new old open read shell stale targets the",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

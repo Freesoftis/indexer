@@ -1,0 +1,60 @@
+{
+  "url": "https://kblog.blog/feed/",
+  "posts": [
+    {
+      "link": "https://kblog.blog/2026/12/19/borne/",
+      "title": "borne",
+      "description": "My message from the Oracle. one long blue behind a vast green the colors sail inside their…",
+      "date": "2026-12-19",
+      "topics": [
+        "poetic-prose"
+      ],
+      "description_html": " <p>My message from the Oracle.</p> <p>one long blue<br>behind a vast green</p> <p>the colors sail inside<br>their surro…</p>",
+      "_words": "the from like a almost another behind blue breath breathe by colors confined eddie eternitys eye flowers gem green inside just lets long me message my not of one oracle remembers sail self something stay surroundings their time vast vedder was when who with yet",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://kblog.blog/2026/12/12/hearkening/",
+      "title": "hearkening",
+      "description": "My message from the Oracle. As is often the case, I began to understand it better when I started looking for art and music to accompany it. ask the wind what was not…",
+      "date": "2026-12-12",
+      "topics": [
+        "music",
+        "singing"
+      ],
+      "description_html": " <p>My message from the Oracle. As is often the case, I began to understand it better when I started looking for art and music to accompany it.</p> <p>ask the wind<br>what was not s…</p>",
+      "_words": "the and to is it i my not this we when accompany after art as ask began behind better between born but car case coda do each for friendship from have heres if interested james language like listen looking me message moon mother music now of often oracle other proper recalls said sea seems shadow somehow song started storms story tongue understand want was weather what whispering who why wind yet youre",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://kblog.blog/2026/12/05/untranslatable/",
+      "title": "untranslatable",
+      "description": "My message from the Oracle. This was influenced by my attempts this week to do Melissa’s interesting prompt for Tanka Tuesday , to write a haiku and translate it…",
+      "date": "2026-12-05",
+      "topics": [
+        "poetry"
+      ],
+      "description_html": " <p>My message from the Oracle. This was influenced by my attempts this week to do Melissa’s interesting <strong><a href=\"https://tankatuesday.com/2026/11/24/tankatuesday-poetry-challenge-no-92-lost-in-translation-11-24-26/\">prompt for Tanka Tuesday</a></strong>, to write a haiku and translate it back…</p>",
+      "_words": "i to a was haiku this and from it my say what written about am at attempts back be bird but by can do english for forth give had happens in influenced instead interesting japanese like melissas message moment not nothing of oracle poem prompt proper real see should skilled so struggling tanka that the thought translate tree tru true try trying tuesday use very week where would write writing",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://medium.com/feed/@eisenbergeffect",
+  "posts": [
+    {
+      "link": "https://eisenbergeffect.medium.com/the-web-platform-still-matters-when-ai-writes-the-code-556e09675049?source=rss-257e6cfa66b3------2",
+      "title": "The web platform still matters when AI writes the code",
+      "description": "When you review a piece of UI code, can you explain why it works? That question matters whether you wrote the code yourself, inherited it from another developer, or…",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>When you review a piece of UI code, can you explain why it works?</p><p>That question matters whether you wrote the code yourself, inherited it from another developer, or pr…</p>",
+      "_words": "it a you an can code does questions the what when with about after ai and another answerin are assistant assistive behavior control convincing developer explain focus form from go happens how identifies important inherited interaction its keyboard leaving look matters of on operate or piece produced question resets review someone technology that those to ui unanswered web where whether while why works wrote yourself",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://eisenbergeffect.medium.com/last-call-july-250-sale-ends-july-31-a1511437ecab?source=rss-257e6cfa66b3------2",
+      "title": "Last Call: July 250 Sale Ends July 31",
+      "description": "The July 250 Sale for Web Component Engineering ends July 31. Until then, you can use code JULY250 at checkout to save $250 on the course. I created Web Component…",
+      "date": "2026-07-29",
+      "topics": [
+        "sales-deals",
+        "web-development",
+        "javascript"
+      ],
+      "description_html": "<p>The July 250 Sale for Web Component Engineering ends July 31.</p><p>Until then, you can use code JULY250 at checkout to save $250 on the course.</p><p>I created Web Component Engin…</p>",
+      "_words": "the web engineering for of 250 component components course is it july on platform to understanding you 31 a are around as at basics buildin built but can checkout code created custom deeper developers elements ends fit how i july250 lens limited modern more not pieces practical sale save then together ui until use uses want when who",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://eisenbergeffect.medium.com/july-250-sale-250-off-web-component-engineering-01d02b151bc8?source=rss-257e6cfa66b3------2",
+      "title": "July 250 Sale: $250 Off Web Component Engineering",
+      "description": "With July 4th marking America’s 250th anniversary, I’m running a special July-long sale on my Web Component Engineering course . From now through July 31, you can…",
+      "date": "2026-07-01",
+      "topics": [
+        "web-development",
+        "prices"
+      ],
+      "description_html": "<p>With July 4th marking America’s 250th anniversary, I’m running a special July-long sale on <a href=\"https://bluespire.com/course/web-component-engineering/\">my Web Component Engineering course</a>.</p><p>From now through July 31, you can use t…</p>",
+      "_words": "the web course engineering july on a and component my of through to 250 250th 31 4th americas anniversary at beyond build can checkout code components core deeper depth designed developers durable for framework from im in is its july250 knowledge lens long marking modern more move now only paced running sale save self special standards ui understanding use want who with you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

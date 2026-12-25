@@ -1,0 +1,53 @@
+{
+  "url": "https://quentinpain.com/feed/",
+  "posts": [
+    {
+      "link": "https://quentinpain.com/music/tetrachords-show-how-s-are-added-one-by-one-to-change-the-key/",
+      "title": "Tetrachords show how #s are added one by one to change the key",
+      "description": "Auto ☾ Where Do Sharps Come From? Building Keys with Tetrachords Every major scale is made of two identical 4-note shapes called tetrachords . Each one follows the…",
+      "date": "2026-12-16",
+      "topics": [],
+      "_words": "key new one tetrachord the 4 and each from scale sharps tetrachords whole 1 5 8 accident accidental adds auto building called carried chain come cycle degrees direction do every exactly flats follows half happens identical is keeps keys labels last lower made major neat note notes of over pattern play run shapes sharp something string them together two upper where with",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://quentinpain.com/music/the-blues-pattern-for-guitar/",
+      "title": "The blues pattern for guitar",
+      "description": "Auto ☾ From Pentatonic to Blues The Blues Scale Ladder Take the pentatonic ladder, add one extra note to every rung, and you’ve got the blues scale. That note is the…",
+      "date": "2026-12-16",
+      "topics": [
+        "guitars"
+      ],
+      "_words": "the rung blues ladder note scale 1 2 and blue notes of on one pentatonic play to 3 4 5 a above add always at auto climb crying d e every extra focus fret from full g got heart intervals is it its key labels lick off or rest root show sits sound take tense that youve",
+      "_counts": {
+        "0": 10,
+        "1": 7,
+        "2": 6,
+        "3": 5,
+        "4": 4,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://quentinpain.com/music/minor-scales-across-the-fretboard-using-the-ladder-pattern/",
+      "title": "Minor scales across the fretboard using the ladder pattern",
+      "description": "Auto ☾ Minor Scales Made Simple The Pentatonic Ladder One small shape, two notes then three notes , repeats every two strings and climbs diagonally across the neck.…",
+      "date": "2026-12-16",
+      "topics": [],
+      "_words": "rung the minor notes pentatonic 2 ladder two 1 3 and e key natural play 6 a across add any auto b can climb climbs d diagonally every extra focus full g how in intervals it l labels learn made neck note octaves of once one other over repeats rest root scale scales shape show simple small strings then three you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

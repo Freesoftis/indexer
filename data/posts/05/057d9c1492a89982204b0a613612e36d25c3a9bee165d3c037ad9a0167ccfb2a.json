@@ -1,0 +1,65 @@
+{
+  "url": "https://edspi31415.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://edspi31415.blogspot.com/2026/12/casio-fx-cg-100-python-solving.html",
+      "title": "Casio fx-CG 100 Python: Solving the Differential Equation dy/dx – A * y = B",
+      "description": "Casio fx-CG 100 Python: Solving the Differential Equation dy/dx – A * y = B Introduction and Derivation The equation is fairly easy to solve dy/dx – A * y = B,…",
+      "date": "2026-12-19",
+      "topics": [
+        "differential-equations",
+        "python"
+      ],
+      "description_html": "<p> <b>Casio fx-CG 100 Python: Solving the Differential Equation dy/dx – A * y = B</b></p> <p><b><br></b></p><p><b>Introduction and Derivation</b></p> <p> <br> </p> <p> The equation is fairly easy to solve dy/dx – A * y = B, becaus…</p>",
+      "_words": "a b y dx dy 1 the equation let ln of to x φ0 100 and arbitrary because both can casio cg constants derivation differential do easy fairly fx integral introduction is numerical python represent separation sides so solve solving taking technique then use variables we φ#",
+      "_counts": {
+        "0": 14,
+        "1": 9,
+        "3": 7,
+        "5": 6,
+        "6": 4,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://edspi31415.blogspot.com/2026/12/keystroke-labs-guide-for-financial.html",
+      "title": "Keystroke Labs: Guide for Financial Calculators",
+      "description": "Keystroke Labs: Guide for Financial Calculators The website in today’s blog is done by Keystroke Labs. I am not affiliated with Keystroke Labs. Keystroke features…",
+      "date": "2026-12-19",
+      "topics": [
+        "calculators"
+      ],
+      "description_html": "<p><b>Keystroke Labs: Guide for Financial Calculators</b></p> <p><br> </p> <p> <br> </p> <p><i>The website in today’s blog is done by Keystroke Labs. I am not affiliated with Keystroke Labs. Keystroke features cal…</i></p>",
+      "_words": "keystroke calculators for labs apps and android is the to web with 12 12c 13 2026 a affiliated along am app as ba based blog by calculator common covered done easy en features financial follow four free guide h has hp https i ii in keystrokelabs links name new not of page plus pokevision read that there todays tutorials under website",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://edspi31415.blogspot.com/2026/12/swiss-micros-dm32-finding-single-root.html",
+      "title": "Swiss Micros DM32: Finding a Single Root of the Depressed Cubic Equation x^3 = A * x + B",
+      "description": "Swiss Micros DM32: Finding a Single Root of the Depressed Cubic Equation x^3 = A * x + B Finding formulas to solve cubic equations is a challenge. Closed formulas…",
+      "date": "2026-12-12",
+      "topics": [
+        "solvers",
+        "numerical-methods"
+      ],
+      "description_html": "<p> <b>Swiss Micros DM32: Finding a Single Root of the </b><b>Depressed Cubic</b><b> Equation x^3 = A * x + B </b> </p> <p><br> </p> <p>Finding formulas to solve cubic equations is a challenge. Closed formulas inv…</p>",
+      "_words": "a cubic x of the depressed quadratic to 3 b equation equations find finding formula formulas is one roots 0 2 as better blog challenge closed dm32 form girolamo involve involves known lacks micros nearly root several simplified single solve step steps swiss term that todays twice unlike",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "19": 1
+      }
+    }
+  ]
+}

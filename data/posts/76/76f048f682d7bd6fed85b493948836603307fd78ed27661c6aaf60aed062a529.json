@@ -1,0 +1,59 @@
+{
+  "url": "https://jbkempf.com/index.xml",
+  "posts": [
+    {
+      "link": "https://jbkempf.com/blog/2026/multimedia-patents-dolby/",
+      "title": "Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD.",
+      "description": "After MPEG-1, MPEG-2 and MPEG-4 Visual , let’s look at a few more multimedia formats that we still use quite a lot: AC-3 (Dolby Digital), E-AC-3 (Dolby Digital…",
+      "date": "2026-12-17",
+      "topics": [
+        "videos",
+        "audio"
+      ],
+      "description_html": "<p>After <a href=\"https://jbkempf.com/blog/2026/multimedia-patents-dolby/blog/2026/multimedia-patents-mpeg-1-2-4/\">MPEG-1, MPEG-2 and MPEG-4 Visual</a>, let’s look at a few more multimedia formats that we still use quite a lot: <strong>AC-3</strong> (Dolby Digital), <strong>E-AC-3</strong> (Dolby Digital Plus), <strong>…</strong></p>",
+      "_words": "in a dolby mpeg we 3 ac and 4 digital few ffmpeg for have more quite truehd using vlc 1 2 2001 after all an at be been before bit codecs complicated decoder e even formats had implementations is la lets liba52 look lossless lot meridian mlp multimedia of one open packing plus source started still than that the them use visual which years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "description": "Multimedia patents in 2026 When working on open source multimedia, notably on VLC and FFmpeg , we spend quite a bit of time ignoring patents . :D And sometimes…",
+      "date": "2026-12-15",
+      "topics": [
+        "patents"
+      ],
+      "description_html": "<h2>Multimedia patents in 2026</h2> <p>When working on open source multimedia, notably on <a href=\"https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/blog/tag/VLC/\">VLC</a> and <a href=\"https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/blog/tag/FFmpeg/\">FFmpeg</a>, we spend quite a bit of time <strong>ignoring patents</strong>. :D And sometimes busting…</p>",
+      "_words": "and of a patents in multimedia lot on quite the them 20 2000s 2026 90s after are art bit busting but by copyright d developments difficult early expire few ffmpeg h happened ignoring is it know late makes many notably open patented prior quality quicker showing so sometimes source spend still than there those time to too usually varying vlc way we what when which working years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jbkempf.com/blog/2026/checkasm/",
+      "title": "One checkasm to rule them all",
+      "description": "Developers in the VideoLAN community have been working on checkasm , a reusable, cross-platform library for testing and benchmarking hand-written assembly and…",
+      "date": "2026-11-30",
+      "topics": [
+        "videos",
+        "compilers"
+      ],
+      "description_html": "<p>Developers in the <a href=\"https://jbkempf.com/blog/2026/checkasm/blog/tag/VideoLAN/\">VideoLAN</a> community have been working on <strong><a href=\"https://code.videolan.org/videolan/checkasm\">checkasm</a></strong>, a reusable, cross-platform library for testing and benchmarking hand-written assembly and intrinsi…</p>",
+      "_words": "and for in the a been checkasm it library standalone videolan 1 2 4 5 against assembly benchmarking bsd by c clause code community cross dav1d dav2d day developed developers ffmpeg forms from hand has have intrinsics is its licence multimedia now on one originally other own platform project projects reference released replaced reusable switched testing to under used uses various ve working written x264 years",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

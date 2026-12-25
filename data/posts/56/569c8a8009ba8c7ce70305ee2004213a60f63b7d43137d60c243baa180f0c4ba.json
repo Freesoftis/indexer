@@ -1,0 +1,56 @@
+{
+  "url": "https://www.adrian.idv.hk/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.adrian.idv.hk/2026-12-12-bzxl20-yolactpp/",
+      "title": "Bolya et al (2020) YOLACT++",
+      "description": "This paper is an extension of the YOLACT . It adds deformable convolutions, improved prediction head anchor scales and aspect ratios, and a lightweight branch to…",
+      "date": "2026-12-12",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>This paper is an extension of the <a href=\"https://www.adrian.idv.hk/2025-06-22-bzxl19-yolact\">YOLACT</a>. It adds deformable convolutions, improved prediction head anchor scales and aspect ratios, and a lightweight branch to score…</p>",
+      "_words": "the and masks to branch improved mask paper still a adds an anchor are aspect assembled boxes branches classes coefficients convolutions deformable directly extension fast head help improve in is it lightweight m model nms of output parallel pc predicted prediction predicts prototype quality ratios remains reports same scales score semantic sigma that then this top training using yolact",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.adrian.idv.hk/2026-11-28-pyenv-uv/",
+      "title": "Selecting between uv and pyenv",
+      "description": "A Python project may need some dependent packages. There are multiple ways to allow projects with conflicting package configuration to run. The central idea is to…",
+      "date": "2026-11-28",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>A Python project may need some dependent packages. There are multiple ways to allow projects with conflicting package configuration to run. The central idea is to set…</p>",
+      "_words": "to and are project python the uv environments in pyenv there tools virtualenv a allow also among appropriate built but can central concern configuration conflicting create dependencies dependent each environ for four has here idea is it lockfiles manages may multiple need one other package packages pick pip projects run set some support switch that up virtual ways with you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.adrian.idv.hk/2026-10-28-darktablemask/",
+      "title": "Darktable Mask and Feathering",
+      "description": "In Darktable , you can set a mask and then set the feathering on the mask. A mask is, indeed, has the same size as the entire image regardless what you drew. It sets…",
+      "date": "2026-10-28",
+      "topics": [],
+      "description_html": "<p>In <a href=\"https://github.com/darktable-org/darktable/\">Darktable</a>, you can set a mask and then set the feathering on the mask. A mask is, indeed, has the same size as the entire image regardless what you drew. It sets a…</p>",
+      "_words": "the has mask opacity a and circle drawn feathering in on pixel radius set you 0 1 an as assume between border can darktable drew e each entire every fade falloff formula geometric i image indeed inner inside inverted is it lets modifies non of one out outer outside pixels r regardless same sets size specifically then using what",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

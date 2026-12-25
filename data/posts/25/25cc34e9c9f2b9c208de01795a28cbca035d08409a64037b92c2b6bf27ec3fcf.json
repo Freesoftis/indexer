@@ -1,0 +1,48 @@
+{
+  "url": "https://nchagnet.eu/rss.xml",
+  "posts": [
+    {
+      "link": "https://nchagnet.eu/blog/programming-for-busy-people?source=rss",
+      "title": "Programming for busy people",
+      "description": "A basic introduction to…",
+      "date": "2026-12-17",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "A basic introduction to pro…",
+      "_words": "a for are basic busy course experts introduction non programming to too who",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://nchagnet.eu/blog/finally-understand-gadts?source=rss",
+      "title": "I finally understand GADTs",
+      "description": "Generalized Algebraic…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "Generalized Algebraic D…",
+      "_words": "a algebraic blackjack data game generalized helped me model of types",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://nchagnet.eu/blog/ocaml-or-dromafaire?source=rss",
+      "title": "Is it an OCaml or Drom'à faire?",
+      "description": "A guided tour of OCaml…",
+      "date": "2026-12-11",
+      "topics": [
+        "ocaml",
+        "task-management"
+      ],
+      "description_html": "A guided tour of OCaml t…",
+      "_words": "a end of app development guided ocaml the through to todo tour",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

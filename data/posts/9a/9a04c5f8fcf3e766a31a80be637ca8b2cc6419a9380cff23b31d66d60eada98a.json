@@ -1,0 +1,62 @@
+{
+  "url": "https://hugovk.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://hugovk.dev/blog/2026/steering-council-results/",
+      "title": "Steering Council results",
+      "description": "The Python Steering Council 2027 election results are in and congratulations to the new Python Steering Council! Dino Viehland Emma Smith Savannah Ostrowski Thomas…",
+      "date": "2026-12-17",
+      "topics": [
+        "local-government",
+        "python",
+        "voting"
+      ],
+      "description_html": "<p>The <a href=\"https://peps.python.org/pep-8108/\">Python Steering Council 2027</a> election <a href=\"https://discuss.python.org/t/voting-for-steering-council-election-2027-term-will-open-december-2-2026-aoe/110407/10/?u=hugovk\">results are in</a> and congratulations to the new Python Steering Council!</p> <ul> <li><a href=\"https://www.linkedin.com/in/dinoviehland/\">Dino Viehland</a></li> <li><a href=\"https://hachyderm.io/@emmatyping\">Emma Smith</a></li> <li><a href=\"https://fosstodon.org/@savannah/115712735914446109\">Savannah Ostrowski</a></li> <li><a href=\"https://social.coop/@Yhg1s\">Thomas Wo…</a></li></ul>",
+      "_words": "the and council dino emma for python results savannah steering system thomas to you yury 0 2027 5 a are barry between bloc can candidate congratulations dealt election fifth first galin give her his how in is multi new ostrowski pablo per place se second selivanov seventh smith star stars starting term tie time use viehland voting warsaw we welcome where winner with wouters",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://hugovk.dev/blog/2026/cheerio-pyio/",
+      "title": "Cheerio, _pyio!",
+      "description": "This likely won’t affect you, but just merged in Python 3.16: “gh-163124: Remove the _pyio module” . _pyio is the pure Python implementation of the io module . _io…",
+      "date": "2026-12-09",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>This likely won’t affect you, but just merged in Python 3.16: <a href=\"https://github.com/python/cpython/pull/163169\">“gh-163124: Remove the <code>_pyio</code> module”</a>.</p> <ul> <li><code>_pyio</code> is the pure Python implementation of the <a href=\"https://docs.python.org/3/library/io.html\"><code>io</code> module</a>.</li> <li><code>_io</code> is t…</li></ul>",
+      "_words": "the python c in is module must pyio and be but implementation io pure remove 16 163124 3 399 accelerator affect allowed also are as cody compatibility drop faster gh implementations implemented just library likely maloney merged modules of one pass pep replacements requirements same says standard staying suite test that this wont you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://hugovk.dev/blog/2026/steering-council-election/",
+      "title": "Steering Council election",
+      "description": "The Python Steering Council election is on! This year nine candidates are running for the five seats, and only two have served before. This is the first time all…",
+      "date": "2026-12-02",
+      "topics": [
+        "python",
+        "elections",
+        "voting"
+      ],
+      "description_html": "<p>The Python Steering Council election is on!</p> <p>This year nine candidates are running for the five seats, and only two have served before.</p> <p>This is the first time all nomi…</p>",
+      "_words": "the is this and first for before election in more nominations on pep python to year 13 8108 a all apart are arrive came candidates council days deadline five from governance have language links most multi new nine nomination only our running seats second see served special statements steering system than their three time two using voting week winner with",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

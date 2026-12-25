@@ -1,0 +1,64 @@
+{
+  "url": "https://www.howsweeteats.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.howsweeteats.com/2026/12/currently-crushing-on-655/",
+      "title": "Currently Crushing On.",
+      "description": "Hello hello! This week on the blog, I shared this roasted cauliflower with cranberry vinaigrette . I also shared this pear pancetta puff pastry and these everything…",
+      "date": "2026-12-19",
+      "topics": [
+        "gifts",
+        "shopping",
+        "food"
+      ],
+      "description_html": "<p></p> <p>Hello hello!</p> <p>This week on the blog, I shared <a href=\"https://www.howsweeteats.com/2026/12/roasted-cauliflower-with-cranberry-vinaigrette/\">this roasted cauliflower with cranberry vinaigrette</a>. I also shared <a href=\"https://www.howsweeteats.com/2026/12/pear-pancetta-and-brie-puff-pastry/\">this pear pancetta puff pastry</a> and <a href=\"https://www.howsweeteats.com/2026/12/everything-cheddar-biscuits/\">these everything ch…</a></p>",
+      "_words": "for the this ages also and boys can find gift guides hello here i my shared to you 10 25 4 6 8 additional amazon annual are beauty biscuits blog breakfast cauliflower cheddar cranberry everything girls host in inlaws kids kitchen lover m men on pancetta parents pastry pear puff roasted ror stocking stuffers them these tween under vinaigrette week with women",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.howsweeteats.com/2026/12/everything-cheddar-biscuits/",
+      "title": "Everything Cheddar Breakfast Biscuits.",
+      "description": "To have the best breakfast sandwich, make these everything cheddar biscuits! Sky high, flaky buttery biscuits studded with cheddar cheese and covered with everything…",
+      "date": "2026-12-18",
+      "topics": [
+        "food",
+        "sandwiches",
+        "desserts"
+      ],
+      "description_html": "<p><em>To have the best breakfast sandwich, make these everything cheddar biscuits! Sky high, flaky buttery biscuits studded with cheddar cheese and covered with everything…</em></p>",
+      "_words": "and best everything the biscuits breakfast cheddar make with are buttery flaky sandwiches they a absolutely bacon breakfasts call cheese cheesy covered crunchy divine eggs ever for have hi high indulgent inside it my sandwich savory season seasoning sky some studded stuff there these tis to top",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "9": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.howsweeteats.com/2026/12/pear-pancetta-and-brie-puff-pastry/",
+      "title": "Pear, Pancetta and Brie Puff Pastry.",
+      "description": "This pear pancetta and brie puff pastry is a lovely little appetizer or easy dinner in the winter season. Buttery, flaky crust, melty brie cheese, juicy pears and…",
+      "date": "2026-12-16",
+      "topics": [
+        "food",
+        "holiday-food"
+      ],
+      "description_html": "<p><em>This pear pancetta and brie puff pastry is a lovely little appetizer or easy dinner in the winter season. Buttery, flaky crust, melty brie cheese, juicy pears and sal…</em></p>",
+      "_words": "a and brie pancetta pastry puff the dinner easy for in is or pear season tart this add appetizer are as be big buttery cheese crust delicious doesnt drizzle easier everyone festive flaky get greens honey hot it juicy little love lovely melty most of pears perfectly salad salty serve simple start than throw to together toppings whether will winter with you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://brenontheroad.com/feed/",
+  "posts": [
+    {
+      "link": "https://brenontheroad.com/cruising-around-paramaribo-suriname/",
+      "title": "Cruising Around Paramaribo, Suriname",
+      "description": "Suriname is one of those countries that isn’t talked about much, even in traveller’s circles. In fact, even after nearly 13 years of running this blog, and…",
+      "date": "2026-12-18",
+      "topics": [
+        "travel",
+        "countries"
+      ],
+      "description_html": " <p>Suriname is one of those countries that isn’t talked about much, even in traveller’s circles. In fact, even after nearly 13 years of running this blog, and travelling…</p>",
+      "_words": "and even in is of a countries much that time travellers you 13 70 about after all america anyone are argentina backpacking been big blog brazil circles colombia continent dont dos fact for full have hitter huge hundreds i if isnt it ive makes meeting met must nearly need one or over peru running sense south suriname talked thats the there think this those thousands through to travelling world years",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://brenontheroad.com/how-to-get-a-suriname-e-visa-dont-do-what-i-did/",
+      "title": "How To Get A Suriname E-Visa (Don’t Do What I Did!)",
+      "description": "I’m travelling to Suriname for a tournament. I’m flying from Singapore, so I need to overnight in Amsterdam. It’s alright, Amsterdam isn’t so bad. I land in…",
+      "date": "2026-11-11",
+      "topics": [
+        "travel",
+        "netherlands"
+      ],
+      "description_html": " <p>I’m travelling to Suriname for a tournament. I’m flying from Singapore, so I need to overnight in Amsterdam. It’s alright, Amsterdam isn’t so bad. </p> <p>I land in Amsterdam…</p>",
+      "_words": "i and im to amsterdam in its a cold good no so suriname the travelling actually airport alright at bad bed burger but ceiling cheap do eats flying for freezing fries from get going hate hotel isnt just land lie middle my need not nothing of on order outside overnight pretty requi schiphol shuttle singapore stare then tomorrow tournament uber visa way winter",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://brenontheroad.com/one-night-and-morning-in-male/",
+      "title": "One Night (And Morning) In Malé",
+      "description": "After my week in Fulhadhoo I had to stay a night in Malé before my flight home. That was perfect, because how could I come to the Maldives without exploring the…",
+      "date": "2026-11-10",
+      "topics": [
+        "travel",
+        "hotels"
+      ],
+      "description_html": " <p>After <a href=\"https://brenontheroad.com/where-to-stay-fulhadhoo-guide/\">my week in Fulhadhoo</a> I had to stay a night in Malé before my flight home. That was perfect, because how could I come to the Maldives without exploring the capit…</p>",
+      "_words": "the to a i male at hotel in maldives my of on stay was which actually after airpo available be because before being boutique capital come comfort could despite end ended exploring far flight four from fulhadhoo great had home hot hotels how it its lemonrock many night one only or out perfect places seemed spot staying strange thankfully that there three time tourist turned up wasnt week without",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "http://feeds.feedburner.com/se-radio",
+  "posts": [
+    {
+      "link": "https://se-radio.net/2026/12/se-radio-751-hari-krishnan-on-intent-driven-development/",
+      "title": "SE Radio 751: Hari Krishnan on Intent-Driven Development",
+      "description": "Hari Krishnan , author of \"Spec-Driven Development: Engineering with Intent\" and maintainer for OpenSpec, speaks with Host Brijesh Ammanath about intent-driven…",
+      "date": "2026-12-16",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "<p><strong>Hari Krishnan</strong>, author of \"Spec-Driven Development: Engineering with Intent\" and maintainer for OpenSpec, speaks with Host Brijesh Ammanath about intent-driven develop…</p>",
+      "_words": "development driven the intent for spec and hari of to with a about ad also ammanath an approach author brijesh brownf code differs discussion engineering episode examines explains explores fix from harness hoc host how it krishnan maintainer make maturity models openspec paradigm prompting required role shift speaks success this various",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://se-radio.net/2026/12/se-radio-750-jose-valim-on-the-elixir-type-system/",
+      "title": "SE Radio 750: José Valim on the Elixir Type System",
+      "description": "José Valim , creator of the Elixir programming language, Chief Adoption Officer at Dashbit, and author of three programming books, speaks with SE Radio host…",
+      "date": "2026-12-11",
+      "topics": [
+        "elixir"
+      ],
+      "description_html": "<p><strong>José Valim</strong>, creator of the Elixir programming language, Chief Adoption Officer at Dashbit, and author of three programming books, speaks with SE Radio host Gavin…</p>",
+      "_words": "elixir and in the 20 jose of programming 1 2023 about adoption at author benefit books brings built changes chief codebase compilation creator dashbit definitions describes examine existing faster from gavin gradual henry host how including json language library module now officer radio right se since speaks standard support syntax system they three times to type types updates v1 valim what with your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://se-radio.net/2026/12/se-radio-749-sachin-singh-on-the-network-time-protocol",
+      "title": "SE Radio 749: Sachin Singh on the Network Time Protocol",
+      "description": "Sachin Singh, former software engineering lead for time synchronizsation at AWS, discusses the Network Time Protocol (NTP) -- a key protocol for communicating time…",
+      "date": "2026-12-02",
+      "topics": [
+        "time-sync"
+      ],
+      "description_html": "<p>Sachin Singh, former software engineering lead for time synchronizsation at AWS, discusses the Network Time Protocol (NTP) -- a key protocol for communicating time be…</p>",
+      "_words": "the ntp time at for how protocol with a about accurate allows along an and atomic aws background between clocks communicating computer considerations davey develo devices discuss discusses engineering experience former highly him host important internet is jason key lead network of operating over practical sachin sachins scale service singh software speaks synchronize synchronizsation they this timekeeping to us various way why",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

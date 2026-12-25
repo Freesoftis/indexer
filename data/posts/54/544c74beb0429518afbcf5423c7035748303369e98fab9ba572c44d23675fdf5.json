@@ -1,0 +1,56 @@
+{
+  "url": "https://blog.mah7.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.mah7.com/agent-machine-interface",
+      "title": "Agent Machine Interface: letting an agent work machines that have no API",
+      "description": "AMI gives an agent a screen and a keyboard on the far side of a cable, so it can…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "AMI gives an agent a screen and a keyboard on the far side of a cable, so it can opera…",
+      "_words": "it a and what on the agent ami an appliances bios cable can costs down far gives installed installers is keyboard locked measures menus nothing of operate reaches run screen side so them to tool where with wrong",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://blog.mah7.com/byline-writing-with-a-model",
+      "title": "Byline: write with a model and still be able to say who wrote it",
+      "description": "Byline is a local writing studio for books, papers and policies. The…",
+      "date": "2026-12-16",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "Byline is a local writing studio for books, papers and policies. The m…",
+      "_words": "the is a and word ai books by byline counted files for from git history in local manuscript markdown model papers plain policies same statement studio under use writes writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://blog.mah7.com/generators-and-inverters",
+      "title": "Generators and inverters: the generator made power and the inverter refused it",
+      "description": "A portable generator that runs a few hertz above 60 and an…",
+      "date": "2026-12-16",
+      "topics": [
+        "electricity"
+      ],
+      "description_html": "A portable generator that runs a few hertz above 60 and an inverter-charge…",
+      "_words": "a that and is what why 60 about above an before buying charger check either few fix frequency generator helps hertz inverter load logged not one portable real resistive runs strict to we",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

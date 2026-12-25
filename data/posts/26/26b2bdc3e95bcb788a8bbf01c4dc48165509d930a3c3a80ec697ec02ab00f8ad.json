@@ -1,0 +1,42 @@
+{
+  "url": "https://barry-williams.com/feed/",
+  "posts": [
+    {
+      "link": "https://barry-williams.com/he-is-what-he-was-and-he-does-what-he-is/",
+      "title": "He Is What He Was And He Does What He Is",
+      "description": "People act different At every goddamn turn.…",
+      "date": "2026-11-30",
+      "topics": [],
+      "_words": "to a act ask at burned candle different downwind every for getting goddamn hold most part people stand the them turn up wind you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://barry-williams.com/they-argued-over-vocabulary/",
+      "title": "They Argued Over Vocabulary",
+      "description": "I says stop to myself And then I don’t.…",
+      "date": "2026-11-11",
+      "topics": [],
+      "_words": "i and bin but change dont given ill inability like liven myself not pretend says shits stop that then to wont",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://barry-williams.com/the-birth-of-weetail/",
+      "title": "The Birth Of Weetail",
+      "description": "They were marketing shit that wasn’t fit For…",
+      "date": "2026-11-09",
+      "topics": [],
+      "_words": "they we were and chumps consumption did far fit for go how know marketing redeem shit that themselves to wasnt what would",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

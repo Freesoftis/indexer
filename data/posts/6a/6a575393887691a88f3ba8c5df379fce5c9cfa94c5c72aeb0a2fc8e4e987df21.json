@@ -1,0 +1,42 @@
+{
+  "url": "https://www.mrafayaleem.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://mrafayaleem.com/blog/sandboxing-claude-cli-with-tart-on-apple-silicon",
+      "title": "Sandboxing Claude CLI with Tart on Apple Silicon",
+      "description": "A few months ago, I wrote about leveraging a Claude-Obsidian based workflow to help with my personal tax filing. I have been experimenting with similar iterations of…",
+      "date": "2026-06-19",
+      "topics": [
+        "llms",
+        "privileges"
+      ],
+      "description_html": "<p>A few months ago, I wrote about <a href=\"https://mrafayaleem.com/blog/improving-personal-tax-filing-with-claude-obsidian\">leveraging a Claude-Obsidian</a> based workflow to help with my personal tax filing. I have been experimenting with similar iterations of…</p>",
+      "_words": "i with and have to a at harnesses llm permissions personal the work about ago based be been both but claude completing constantly dangerously effective experimenting few filing flag for found help how in infamous is iterations leveraging likes me months more much my nagging never obsidian of one run safely settings similar skip struggled tax that these thing various without workflow workflows wrote",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mrafayaleem.com/blog/improving-personal-tax-filing-with-claude-obsidian",
+      "title": "Improving personal tax filing with Claude CLI and Obsidian",
+      "description": "Recently, I found myself in the same part of the year when I do my wife's and my personal taxes here in Canada. Personal income tax filing deadline for most…",
+      "date": "2026-03-28",
+      "topics": [
+        "taxes",
+        "llms",
+        "productivity"
+      ],
+      "description_html": "<p>Recently, I found myself in the same part of the year when I do my wife's and my personal taxes here in Canada. Personal income tax filing deadline for most Canadians…</p>",
+      "_words": "i my personal and the year as for in income of taxes ai also amazing apart april at been both canada canadians chatgpt claude deadline disposal do each end engine filing first found from had has have help here included is it life looking m me most myself oil out part prompts recently same such tax this to tools turns up using usually varied was well what when where which wifes with work workflows",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

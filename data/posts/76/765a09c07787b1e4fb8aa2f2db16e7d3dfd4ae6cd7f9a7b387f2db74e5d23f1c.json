@@ -1,0 +1,64 @@
+{
+  "url": "https://velade.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://velade.org/blog/vela-0-2/",
+      "title": "Vela 0.2 is out: the second beta",
+      "description": "Vela 0.2, the second beta, is out! 🎉 It’s been exactly one month since 0.1 , and in that time the desktop has taken a much bigger leap than I had planned for. In the…",
+      "date": "2026-12-02",
+      "topics": [
+        "beta-releases",
+        "software-releases"
+      ],
+      "description_html": "<p><strong>Vela 0.2, the second beta, is out!</strong> 🎉 It’s been exactly one month since <a href=\"https://velade.org/blog/vela-0-1/\">0.1</a>, and in that time the desktop has taken a much bigger leap than I had planned for.</p> <p>In the 0…</p>",
+      "_words": "the 0 and for that 1 2 a has i in input is keyboard on out things vela an announcement around asking been beta bigger community concrete customization desktop differently exactly first focus grown had its leap methods month much one pen planned reasons screen second settings since small specific start started taken taskbar than themes time touch turned two very would wrote",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://velade.org/blog/bigger-than-it-looks/",
+      "title": "Vela is bigger than it looks",
+      "description": "It’s been almost two weeks since the last post. I missed writing here! I have actually written a few drafts, but I haven’t published them: they’re still just ideas,…",
+      "date": "2026-11-22",
+      "topics": [
+        "software-releases",
+        "ram",
+        "bugs"
+      ],
+      "description_html": "<p>It’s been almost two weeks since the last post. I missed writing here! I have actually written a few drafts, but I haven’t published them: they’re still just ideas, a…</p>",
+      "_words": "a i the 0 1 them about and few has in one since two weeks 2 actually ago all almost backported been beta but came changed concrete days drafts fixes for from happened have havent here hint ideas including is its just last long lot missed moved of once out post published ram rendering some something specific still talk text thats theres these theyre to want way weve what where writing written",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://velade.org/blog/daily-driver/",
+      "title": "I built a Linux desktop. Then I forgot I was using it",
+      "description": "When I started designing Vela, on September 26, I felt something that’s hard to describe. After a few hours of work I already had an interface with a taskbar, and…",
+      "date": "2026-11-09",
+      "topics": [
+        "linux",
+        "windows",
+        "desktops"
+      ],
+      "description_html": "<p>When I started designing Vela, on September 26, I felt something that’s hard to describe. After a few hours of work I already had an interface with a taskbar, and tha…</p>",
+      "_words": "i it to a and all an day had like on taskbar that then vela was 26 after ago almost already but could describe designing do eternity every expected feels felt few free get glad hadnt hard hours huge im in interface its ive may me much night not of open practically remotely september since single six some something sound started taken thats the there time weeks when windows with work worked",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

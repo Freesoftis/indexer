@@ -1,0 +1,56 @@
+{
+  "url": "https://thraxil.org/feeds/main",
+  "posts": [
+    {
+      "link": "https://thraxil.org//users/anders/posts/2026/08/08/the-last-web-framework-you-ll-ever-need",
+      "title": "The last web framework you'll ever need",
+      "description": "After that he began waking up in the morning with a transparent jelly like a tadpole’s tail all over his mouth. This jelly was what the scientists call un-D.T.,…",
+      "date": "2026-08-08",
+      "topics": [],
+      "description_html": "<blockquote> <p> After that he began waking up in the morning with a transparent jelly like a tadpole’s tail all over his mouth. This jelly was what the scientists call un-D.T., Undif…</p></blockquote>",
+      "_words": "the a grow his it jelly like and he mouth of on would after all any anywhere began body burning burroughs call can d engineering fell flesh gasoline glob hands has him human in into kind las lunch morning naked off over pieces s scientists seems software spent stick t tadpoles tail tear that there this tissue to transparent un undifferentiated up waking was what which whole william with world",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://thraxil.org//users/anders/posts/2026/05/30/in-the-age-of-llms-token-usage-is-a-recurring-topic",
+      "title": "In the age of LLMs, token usage is a recurring topic",
+      "description": "Note: I wrote this blog post for work . Just cross posting here for my own records. When we first started building RAG systems with early models, context windows…",
+      "date": "2026-05-30",
+      "topics": [
+        "context-windows",
+        "llm-tokens"
+      ],
+      "description_html": " Note: I wrote this blog post <a href=\"https://www.askflux.ai/llms-token-usage/\">for work</a>. Just cross posting here for my own records. <p> When we first started building RAG systems with early models, context windows were…</p>",
+      "_words": "of systems to are building context for just much were windows with 8k agent ambitious amounts and blog but cleverness complex cross d deal early effectively engineering figure files first here how hundreds i in it large larger like millions models more multi my note now our out own post posting process rag range records single some started step that the this thousands tiny tokens took we when work wrote",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://thraxil.org//users/anders/posts/2023/08/19/hn-traffic",
+      "title": "HN Traffic",
+      "description": "The other day, a recent post here made it to the front page of Hacker News : I don’t know if that still counts as a huge amount of traffic, but there was definitely…",
+      "date": "2023-08-19",
+      "topics": [
+        "web-performance",
+        "backend-performance"
+      ],
+      "description_html": "<p> The other day, a <a href=\"https://thraxil.org/users/anders/posts/2023/08/05/on-to-elixir\">recent post</a> here made it to the front page of <a href=\"https://news.ycombinator.com\">Hacker News</a>:</p> <p> </p> <p> I don’t know if that still counts as a huge amount of traffic, but there was definitely a…</p>",
+      "_words": "the a of to amount here i it phoenix with 24 all and are as attention basically be beyond box built but caching counts day dealing definitely does dont elixir framework front graphs hacker hour how huge if in interesting know large made might news on or other out over page paid performance performs period post reasonably recent same scaling show site spike still that there thought traffic was web what when zero",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

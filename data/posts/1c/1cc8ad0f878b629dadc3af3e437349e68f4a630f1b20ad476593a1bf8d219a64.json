@@ -1,0 +1,59 @@
+{
+  "url": "https://www.jefftk.com/news.rss",
+  "posts": [
+    {
+      "link": "https://www.jefftk.com/p/3d-printer",
+      "title": "3D Printer",
+      "description": "My dad gave me a 3D printer as an early birthday present, and I'm pretty excited about it. So are the kids: It's a used Prusa MK4S that someone built from a kit…",
+      "date": "2026-12-18",
+      "topics": [
+        "3d-printing",
+        "printing"
+      ],
+      "description_html": "<p> My dad gave me a 3D printer as an early birthday present, and I'm pretty excited about it. So are the kids: </p><p> <a href=\"https://www.jefftk.com/lily-watching-print-big.jpg\"></a></p> <p></p> <p> It's a used <a href=\"https://www.prusa3d.com/product/original-prusa-mk4s-3d-printer-kit/\">Prusa MK4S</a> that someone built from a kit befor…</p>",
+      "_words": "a it and of they 3d are as before first for in kids the about an articulated birthday black built bunch colored connected dad did didnt down dragon each early excited from full gave get given go have ideas im its ive kit make me might mk4s multi my neat our pla present pretty print printer prusa realizing sections seeing separate shimmer small so someone spool that time to today used want was we what",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.jefftk.com/p/the-us-voiceprint-legal-situation-is-a-mess",
+      "title": "The US Voiceprint Legal Situation is a Mess",
+      "description": "A week ago I vibecoded a speaker-labeling supplement for the Granola AI notetaker. Talking with friends, people have been surprised at the combination of (a) people…",
+      "date": "2026-12-17",
+      "topics": [
+        "audio"
+      ],
+      "description_html": "<p> A week ago I <a href=\"https://www.jefftk.com/p/vibecoding-speaker-labeling-to-supplement-granola\">vibecoded a speaker-labeling supplement</a> for the Granola AI notetaker. Talking with friends, people have been surprised at the combination of (a) people r…</p>",
+      "_words": "a the to i in is and granola it not of people want with able added ago ai all an around at b be been built c combination distinguish doesnt fable feature for friends have hour its labeling law need notetaker one person probably really reason recognize recording risk see settled speaker speakers supplement surprised talki talking that these think this three under vibecoded voiceprints we week when you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.jefftk.com/p/instant-emacs-over-laggy-connections",
+      "title": "Instant Emacs over Laggy Connections",
+      "description": "I edit my blog posts by logging into my server and running emacs in the terminal on an 11MB HTML file . Perhaps this is silly, but it works for me . A few years ago…",
+      "date": "2026-12-16",
+      "topics": [
+        "performance",
+        "ssh"
+      ],
+      "description_html": "<p> I edit my blog posts by logging into my server and running <code>emacs</code> in the terminal on an <a href=\"https://www.jefftk.com/p/mixedhtml-mode-for-emacs\">11MB HTML file</a>. Perhaps this is silly, but it <a href=\"https://www.jefftk.com/p/retrogrouch\">works for me</a>. A <a href=\"https://www.jefftk.com/p/mosh\">few years ago</a> I s…</p>",
+      "_words": "a and but for the to typing i in it mosh my server you your 1 11mb ago an back be blog by can changer connections dont edit emacs few file game gone has html immediately into is laggy like line logging makes me message of on only painfully perhaps posts predictions result running see show silly simple single slow ssh switched terminal things this traditional until was which with works years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

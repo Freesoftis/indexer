@@ -1,0 +1,52 @@
+{
+  "url": "https://blog.stackdump.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.stackdump.com/posts/check-the-move-not-the-mind",
+      "title": "Check the Move, Not the Mind",
+      "description": "This week an Anthropic transcript showed a model announcing it would hide its reasoning in a made-up…",
+      "date": "2026-12-10",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "This week an Anthropic transcript showed a model announcing it would hide its reasoning in a made-up langua…",
+      "_words": "a make the agents and in to an announcing answer anthropic between channel effect every grader hide is it its language legal made mechanism microsoft model neuralese our read reasoning showed stop talk that this thoughts transcript transition trying typed up warned week would",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://blog.stackdump.com/posts/llm-trilemma",
+      "title": "The LLM Trilemma: Knowledge, Speed, Control",
+      "description": "Every LLM system trades off knowledge, speed and control: pick two. The…",
+      "date": "2026-11-29",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "Every LLM system trades off knowledge, speed and control: pick two. The wa…",
+      "_words": "and the agent an between compiling control corners every exploring finds into is it knowledge llm loop model move off out over pick runs speed structure system that time to trades two way what with without work",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://blog.stackdump.com/posts/lineage",
+      "title": "Lineage",
+      "description": "How the thinking behind pflow and BeatScript developed, from a…",
+      "date": "2026-11-24",
+      "topics": [
+        "javascript"
+      ],
+      "description_html": "How the thinking behind pflow and BeatScript developed, from a b…",
+      "_words": "a from in the to 2025 an and beatscript behind blog built developed each happened how it link nets november ontology order pflow record relaunch short steps thinking with",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    }
+  ]
+}

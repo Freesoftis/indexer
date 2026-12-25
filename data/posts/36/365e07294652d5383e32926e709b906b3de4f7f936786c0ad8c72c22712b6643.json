@@ -1,0 +1,54 @@
+{
+  "url": "https://vandragt.com/feed",
+  "posts": [
+    {
+      "link": "https://vandragt.com/status/955",
+      "title": null,
+      "description": "Added some instructions to my LLM system about preventing over-engineering: before…",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Added some instructions to my LLM system about preventing over-engineering: before raising…</p>",
+      "_words": "we and hit if to a about added are before cases check code edge engineering esoteric evidence fixing have help instructions issue it less likely llm my new not on over overcomplicate preventing problem raising should some spend system the this time",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://vandragt.com/status/954",
+      "title": null,
+      "description": "Asked codex to help optimise a game for mobile. We agreed on a plan. It didn’t…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-coding",
+        "rendering"
+      ],
+      "description_html": "<p>Asked codex to help optimise a game for mobile. We agreed on a plan. It didn’t…</p>",
+      "_words": "a for game mobile on optimise to agreed asked based build but codex didnt effort engine from godot hated help html i in it layout my order plan renderer result say second state syncing the we well",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://vandragt.com/status/953",
+      "title": null,
+      "description": "Publish a feed? #DailyFeed now checks your feed for the problems…",
+      "date": "2026-12-16",
+      "topics": [
+        "rss"
+      ],
+      "description_html": "<p>Publish a feed? <a href=\"https://vandragt.com/tag/dailyfeed\">#DailyFeed</a> now checks your feed for the problems tha…</p>",
+      "_words": "feed your dailyfeed of the a address check checks com enter find for https make miss now or posts problems publish readers see that to vandragt we website what",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

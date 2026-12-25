@@ -1,0 +1,60 @@
+{
+  "url": "https://dkolak0.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://dkolak0.wordpress.com/2026/03/18/freebsd-14-4-release-on-a-2003-hp-compaq-tc1100-tablet-pc/",
+      "title": "FreeBSD 14.4 RELEASE on a 2003 HP Compaq TC1100 Tablet-PC",
+      "description": "Lately I found a HP Compaq TC1100 Tablet-PC for free!! So, you know what that means. It’s time for installing FreeBSD on it! It has a Pentium M CPU, 512M of DDR RAM,…",
+      "date": "2026-03-18",
+      "topics": [
+        "bsd"
+      ],
+      "_words": "a i and freebsd it 14 4 for i386 iso of release usb 1m 32m 40g 420 512m as booted bs compaq conv cpu da1 dd ddr dev disk doas dvd1 entire flashed found free freebsds from geforce4 go gpu grabbed guided has hdd hp ide if installation installing into its know lately m means nvidia on partit pc pentium ram so started stylus sync tablet tc1100 that the then time ufs up used using website what with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://dkolak0.wordpress.com/2026/02/07/get-wi-fi-on-freebsd-on-every-macbook-mac-or-any-other-laptop-pcs-that-freebsd-doesnt-supports/",
+      "title": "Get Wi-Fi on FreeBSD on every MacBook, Mac or any other Laptop/PCs that FreeBSD doesn’t supports.",
+      "description": "Using Wi-Fi on FreeBSD is a bit hit or miss. For example some ThinkPads uses Realtek, Mediatek or Qualcomm wireless devices. Or MacBooks in other hand, uses Realtek…",
+      "date": "2026-02-07",
+      "topics": [
+        "bsd",
+        "wifi"
+      ],
+      "_words": "of or i it some to an and because fi freebsd in on realtek that us uses very wi a all alternative bit but card devices doesnt dongle dont ethernet even example external extra find for found give hand hit if im is its just like macbooks may mediatek mind miss not one other plugged qualcomm small so thats thinkpads this those tried up usb use used users using wants who wireless",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://dkolak0.wordpress.com/2026/02/06/my-freebsd-experience-on-my-thinkpad-x1-carbon-gen-8/",
+      "title": "My FreeBSD experience on my ThinkPad X1 Carbon Gen 8",
+      "description": "I bought a ThinkPad X1 Carbon Gen 8 last month and I just loved it. It has 2 USB-C 3.2 Gen 2 / Thunderbolt 3, a USB 3.2 Gen 1, a HDMI 1.4b and a Headphone /…",
+      "date": "2026-02-06",
+      "topics": [
+        "bsd",
+        "laptops",
+        "usb"
+      ],
+      "_words": "and a 2 3 gen i it the 1 have on thinkpad usb an ethernet has one port side this 4b 5mm 8 adap always because before both bought but button c carbon combo doesnt external hdmi headphone home is jack just labs last left love loved microphone month networking of other power sad t470s t480 they thunderbolt to used x1",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "4": 4,
+        "8": 3,
+        "13": 2,
+        "20": 1
+      }
+    }
+  ]
+}

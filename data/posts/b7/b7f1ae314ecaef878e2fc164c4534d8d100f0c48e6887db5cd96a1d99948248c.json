@@ -1,0 +1,55 @@
+{
+  "url": "https://alanbuxton.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://alanbuxton.wordpress.com/2026/12/18/sap-ariba-coupa/",
+      "title": "SAP -> Ariba -> Coupa -> ?",
+      "description": "Somewhat inspired by Nico Bac’s post about Coupa vs Zip . I’ve seen a general pattern in enterprise software that means that the more successful you get in B2B the…",
+      "date": "2026-12-18",
+      "topics": [
+        "b2b-marketing"
+      ],
+      "description_html": " <p>Somewhat inspired by <a href=\"https://lnkd.in/p/eZAxYXU3\">Nico Bac’s post about Coupa vs Zip</a>. </p> <p>I’ve seen a general pattern in enterprise software that means that the more successful you get in B2B the har…</p>",
+      "_words": "the in means and for general get more pattern products that which a about an arrives b2b bacs becomes bigger boardrooms brand build by coupa deals enterprise go great harder heres initial innovative inspired is it ive new next nico over plateaus post powerpoint prioritising product relationships ripe seen so software some somewhat spending successes successful tech their they time to upstart vs with you zip",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://alanbuxton.wordpress.com/2026/12/11/ai-locksmiths-and-the-boy-who-cried-wolf/",
+      "title": "AI Locksmiths and The Boy Who Cried Wolf",
+      "description": "From this LinkedIn Post by Stephen Redmond: When a locksmith shows the world how easily a particular lock might be picked, it may be seen as a genuine public…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": " <p>From <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7535297091888103424/\">this LinkedIn Post</a> by Stephen Redmond:</p> <blockquote> <p>When a locksmith shows the world how easily a particular lock might be picked, it may be seen as a genuine public service.…</p></blockquote>",
+      "_words": "the a be it on already are for locksmith may might that they to when working ai all also as book broken by commenting course cryp doing door easily from genuine good has how irksome is its know linkedin lock locksmiths manufacturers of order particular people picked post public redmond seem seen service shows something somewhat start stephen tells them this urgent very what who world",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://alanbuxton.wordpress.com/2026/11/28/on-ai-native-and-coupa-vs-zip/",
+      "title": "On “AI Native” and Coupa vs Zip",
+      "description": "Nico Bac has a really interesting, provocative post on LinkedIn about who is better in AI, Zip or Coupa, and about the nature of AI-first products . He makes one…",
+      "date": "2026-11-28",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": " <p><a href=\"https://www.linkedin.com/in/nico-bac-dpnow/\">Nico Bac</a> has a really interesting, provocative post on LinkedIn about <a href=\"https://lnkd.in/p/einXh4NE\">who is better in AI, Zip or Coupa, and about the nature of AI-first products</a>.</p> <p>He makes one asser…</p>",
+      "_words": "a the ai about and assertion in nico of on question started to 2022 any bac be before better both but can chat claim comment considered cou coupa do first goes gpt had has he here i interesting is linkedin makes moment more native nature not november one or out platform platforms poses post products provocative provoking quickly ran really say so space that these thought view what who writing zip",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

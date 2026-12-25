@@ -1,0 +1,59 @@
+{
+  "url": "https://www.estragon.news/rss/",
+  "posts": [
+    {
+      "link": "https://www.estragon.news/literary-attractor-states/",
+      "title": "Literary Attractor States",
+      "description": "Another week, another scandal: last month, a short story bearing many of the hallmarks of AI writing won the Caine Prize, a literary award for the best short story…",
+      "date": "2026-11-17",
+      "topics": [
+        "short-stories",
+        "ai-and-books",
+        "ai-writing"
+      ],
+      "description_html": "<p>Another week, another scandal: last month, a short story bearing many of the hallmarks of AI writing won the Caine Prize, a literary award for the best short story by…</p>",
+      "_words": "the short story ai of prize a another caine literary this admittedly african almadia an and arrufat as award bazaar bearing being best by commonwealth du english flagged fnac for hallmarks harpers in international is joins just language last less many month novel one prestigious prix quickly roman scandal scandals several sho ventosa was week won writer writing year",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.estragon.news/building-a-better-chatterbox/",
+      "title": "Building a Better Chatterbox",
+      "description": "Mr. Chatterbox The Victorian Gentleman chatbot Chat with Mr. Chatterbox Collection on Huggingface Code on GitHub Model Homepage If I could pick out any…",
+      "date": "2026-10-14",
+      "topics": [
+        "chatbots",
+        "reflecting-on-the-past"
+      ],
+      "description_html": " <h2>Mr. Chatterbox</h2> <p>The Victorian Gentleman chatbot</p> <a href=\"https://huggingface.co/spaces/tventurella/mr_chatterbox?ref=estragon.news\"> <strong>Chat with Mr. Chatterbox</strong> </a> <a href=\"https://huggingface.co/collections/tventurella/mr-chatterbox?ref=estragon.news\"> <strong>Collection on Huggingface</strong> </a> <a href=\"https://github.com/tripv/mr.chatterbox/tree/main?ref=estragon.news\"> <strong>Code on GitHub</strong> </a> <a href=\"https://chatter-labs.org/mrchatterbox/?ref=estragon.news\"> <strong>Model Homepage</strong> </a> <p>If I could pick out any science-fictio…</p>",
+      "_words": "the i to by chatterbox have mr of on past we a always and any are assumptions but can chat chatbot choose code cognitively collection could dangers device different difficult encountering expectations fictional garage gentleman github glimpse homepage huggingface if in into is liv live machine model modernity my notwithstanding out paradox pick saturating science shake temporal that time travel victorian wanted ways with would",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.estragon.news/seeking-synthfeld/",
+      "title": "Seeking Synthfeld",
+      "description": "For the last week or so, I’ve been in a holding pattern. I have a baby coming any day now, but as anybody who has had a baby can tell you, they rarely arrive on…",
+      "date": "2026-06-16",
+      "topics": [],
+      "description_html": "<p>For the last week or so, I’ve been in a holding pattern. I have a baby coming any day now, but as anybody who has had a baby can tell you, they rarely arrive on sched…</p>",
+      "_words": "a i and have as baby been day for in my of on the any anybody arrive audiences behave bereft big but can certain character characters coming diversions expect graduate had hands has holding is ive job last maintain maintaining means now or part particul pattern rarely schedule school screenwriters screenwriting seinfeld so some speak tell that their they time to took usual voice wait watching way week who you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

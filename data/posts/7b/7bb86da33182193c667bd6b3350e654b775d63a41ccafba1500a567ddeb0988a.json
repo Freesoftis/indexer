@@ -1,0 +1,60 @@
+{
+  "url": "https://iamashley.co.uk/rss/",
+  "posts": [
+    {
+      "link": "https://iamashley.co.uk/10-years-in-business-rambl/",
+      "title": "Celebrating 1 year of self-service",
+      "description": "A year ago I tentatively launched With Jack's self-service system . After 9 years of manually processing every enquiry, it was a gamble switching to self-service.…",
+      "date": "2026-11-24",
+      "topics": [
+        "small-business"
+      ],
+      "description_html": "<p>A year ago I tentatively launched With Jack's <a href=\"https://new.withjack.co.uk/quote/?ref=iamashley.co.uk\">self-service system</a>. After 9 years of manually processing every enquiry, it was a gamble switching to self-service. Cash…</p>",
+      "_words": "a i of was self service to 0 9 actually after ago audit becoming been by carrying cashflow celebratory could coverholder customers enquiry every existing fear gamble have it jacks launched level lloyds manually many meant migrate moment my new on over overshadowed people processing regular regulatory reset responsibility should sign so successfully switching system tentatively that there top unknowns up were what whole with would year years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://iamashley.co.uk/half-way-there-reflecting-on-with-jacks-rebuild/",
+      "title": "Half way there: reflecting on With Jack's rebuild",
+      "description": "In March I began the mammoth task of transitioning ~1,400 customers over to my new platform. I've written about: my plans to migrate existing customers to a new…",
+      "date": "2026-09-29",
+      "topics": [
+        "careers"
+      ],
+      "description_html": "<p>In March I began the mammoth task of transitioning ~1,400 customers over to my new platform. I've written about:</p><ul><li><a href=\"https://iamashley.co.uk/migrating-1-400-customers-to-a-new-system-without-chaos-heres-my-plan/\">my plans to migrate existing customers to a new platfo…</a></li></ul>",
+      "_words": "the to ive my customers for i more myself new of platform rebuild that 1 400 6 a about and automate began belt burnt business created end existing first goal had half have im in involves ironic is its mammoth march me migrate month months now occasion on one out over part plans pretty remind short stress task taught term than this through transitioning under way what work written yet",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://iamashley.co.uk/what-the-first-month-has-taught-me-about-migrating-1-400-customers-to-a-new-system/",
+      "title": "What the first month has taught me about migrating ~ 1,400 customers to a new system",
+      "description": "March was one of the most intense months I’ve had in a long time. It threw everything at once: migrating customers onto my new quote-and-bind system, packing up my…",
+      "date": "2026-04-27",
+      "topics": [
+        "customers",
+        "careers",
+        "migrations"
+      ],
+      "description_html": "<p>March was one of the most intense months I’ve had in a long time. It threw everything at once: migrating customers onto my new quote-and-bind system, packing up my ho…</p>",
+      "_words": "my a of customers new the to and i system 1 15 400 about as at audit before began bind but buyer chaos coverholder day everything existing first going had heres home in intense it ive last long mammoth march migrate migrating missives month months most on once one onto our over packing plans platform quote signing site summary task threw through time transitioning up was withdrawing without wrote years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "10": 1
+      }
+    }
+  ]
+}

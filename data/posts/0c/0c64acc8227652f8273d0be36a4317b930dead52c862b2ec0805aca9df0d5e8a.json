@@ -1,0 +1,59 @@
+{
+  "url": "https://allinnet.info/feed/",
+  "posts": [
+    {
+      "link": "https://allinnet.info/news/mount-ararat-the-mountain-remembered-by-three-civilizations/",
+      "title": "Mount Ararat: The Mountain Remembered by Three Civilizations",
+      "description": "On a clear day, Ararat is so sharply visible from Yerevan that it seems you could walk to it. In fact the summit lies about 54 kilometers away in a straight line, on…",
+      "date": "2026-12-19",
+      "topics": [
+        "landscapes",
+        "mountains"
+      ],
+      "description_html": " <p>On a clear day, Ararat is so sharply visible from Yerevan that it seems you could walk to it. In fact the summit lies about 54 kilometers away in a straight line, on…</p>",
+      "_words": "the to ararat a and in armenian day is it lake meters on 137 3 5 54 925 about away between border clear compound could dominates dormant fact far from greater halfway highland kilometers lies line little masis mountain northeast of peaks present rises roughly seems sevan sharply side so southwest stands straight summit t that turkey two van visible volcano walk with yerevan you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://allinnet.info/history/arminiya-the-arab-province-in-the-transcaucasus/",
+      "title": "Arminiya: The Arab Province in the Transcaucasus",
+      "description": "In the 7th century, the Arabs, having conquered the Armenian Highlands and the lands north of the Araxes River, united them into a single province and named it…",
+      "date": "2026-12-17",
+      "topics": [
+        "middle-east",
+        "ancient-history"
+      ],
+      "description_html": " <p>In the 7th century, the Arabs, having conquered the Armenian Highlands and the lands north of the Araxes River, united them into a single province and named it <a href=\"https://en.wikipedia.org/wiki/Arminiya\">Armini…</a></p>",
+      "_words": "the and of dvin in it province 632 640 7th a abbasid ad adharbayjan administrative against albania an arab arabs araxes armenia armenian arminiya began boundaries caliphates campaigns caucasian century conquered died first having highlands history iberia included into its lands later lay muhammad named neighboring north prophet region river single south them to umayyad unit united was while with",
+      "_counts": {
+        "0": 13,
+        "1": 4,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://allinnet.info/world/father-crespi-and-the-gold-of-the-tayos-cave/",
+      "title": "Father Crespi and the Gold of the Tayos Cave",
+      "description": "Ecuador’s history holds a story where missionary work, a museum of antiquities, golden plates marked with undeciphered signs, and the question of a link between…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": " <p>Ecuador’s history holds a story where missionary work, a museum of antiquities, golden plates marked with undeciphered signs, and the question of a link between dista…</p>",
+      "_words": "a in of the and carlo crespi he italy on priest salesian was 1891 1917 28 29 all antiquities at between born central children civilizations congregation croci cuenca distant ecuadors family figure from golden his history holds is its january link man marked may meet missionary museum ordained peasant plates question signs sixteen story third thirteen took undeciphered vows where wikipedia with work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

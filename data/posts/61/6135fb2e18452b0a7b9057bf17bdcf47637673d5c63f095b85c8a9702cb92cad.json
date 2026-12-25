@@ -1,0 +1,55 @@
+{
+  "url": "https://feeds.megaphone.fm/darknetdiaries",
+  "posts": [
+    {
+      "link": "https://darknetdiaries.com/episode/184",
+      "title": "184: NoirNet 2",
+      "description": "A holiday special: NoirNet 2. The office is empty, but someone is still inside the company's servers. One sysadmin stays late to find who's lurking in the wires.…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <p>A holiday special: NoirNet 2. The office is empty, but someone is still inside the company's servers. One sysadmin stays late to find who's lurking in the wires.</p><h3>Spons…</h3>",
+      "_words": "the is and by data incogni so stays to your 2 30 420 60 a across automating brokers but can choose companys days empty episode every exposed exposure find helps holiday in info inside its late legal lurking noirnet office offline one over personal plan re removal remove requests scanner searches see servers someone special sponsored sponsors still submitting sysadmin them this unlimited web wh whats whos wider wires with you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://darknetdiaries.com/episode/183/",
+      "title": "183: S1REN",
+      "description": "S1REN breaks into some of the most secure places in the U.S., and companies pay her to do it. But sometimes the doors she opens lead to things she wishes she'd never…",
+      "date": "2026-12-01",
+      "topics": [
+        "security",
+        "ai-business"
+      ],
+      "description_html": " <p>S1REN breaks into some of the most secure places in the U.S., and companies pay her to do it. But sometimes the doors she opens lead to things she wishes she'd never…</p>",
+      "_words": "and ramp the to ai discord s1rens she spending a across bme2zanydh breaks bringing but by can comes companies control controls do doors financial for from gg guardrails her in into io is it lead most never of opens operations pay personal places platform providers real s s1ren secure see seen server set shed show sirensecurity site some sometimes sponsors support team things this time u visibility wishes with you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://darknetdiaries.com/episode/182/",
+      "title": "182: Blackshades",
+      "description": "What if you got infected by a friend who wanted to spy on you? This is the story of how BlackShades spread to more than half a million machines, and 97 people got…",
+      "date": "2026-11-03",
+      "topics": [
+        "ai-business",
+        "security"
+      ],
+      "description_html": " <p>What if you got infected by a friend who wanted to spy on you? This is the story of how BlackShades spread to more than half a million machines, and 97 people got arr…</p>",
+      "_words": "a and drata is this to comes for from got more of ramp show support the you 97 ai arrested at audit automation blackshades businesses by com compliance darknetdiaries driven friend governance half helping how if infected learn machines management million modernize on people platform ready risk scale securely sponsors spread spy stay story than that thousands trust uses wanted what who",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

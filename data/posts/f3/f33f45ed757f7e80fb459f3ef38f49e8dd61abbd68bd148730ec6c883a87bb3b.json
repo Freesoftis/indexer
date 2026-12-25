@@ -1,0 +1,57 @@
+{
+  "url": "https://interfacecafe.com/rss/",
+  "posts": [
+    {
+      "link": "https://interfacecafe.com/i-wrote-a-book-design-subject-to-change-set-margins-132/",
+      "title": "📙 I Wrote a Book: Design Subject to Change, Set Margins’ #132",
+      "description": "For this doubleshot, I'm interrupting the normal flow to make an announcement: my book, Design Subject to Change: Human Agency in the Digital Interface, is up for…",
+      "date": "2026-12-10",
+      "topics": [
+        "book-releases",
+        "business-books",
+        "books"
+      ],
+      "description_html": "<p>For this doubleshot, I'm interrupting the normal flow to make an announcement: my book, <em>Design Subject to Change: Human Agency in the Digital Interface,</em> is up for pre…</p>",
+      "_words": "the to a an book for from that what with 12 agency and announcement basements become been behind change come create design designing digital doubleshot dynamic flow glass grapples grounding has human im in industry intangible interface interrupting is its ive kept last make margins means medium my next normal of out physical plastic preorder record set silico so software spent spring subject thats this up working years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://interfacecafe.com/whats-being-expressed-by-materials-new-turn/",
+      "title": "What’s Being Expressed by Material’s New Turn",
+      "description": "This week, my colleagues at Google Design posted an overview of the new energy-based visual/motion styles being brought to the company's intelligent interfaces. One…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>This week, my colleagues at Google Design <a href=\"https://design.google/library/google-ai-era-visual-identity\">posted an overview</a> of the new energy-based visual/motion styles being brought to the company's intelligent interfaces. </p><p>One r…</p>",
+      "_words": "i the this a at be being design material new of to 3 an anyth as augmented based biased brought but colleagues companys complemented cropping dont energy expressive from google here in intelligent interfaces is its look lot may motion my myself one or overview part perspective post posted reaction replaced revealing saw signaled simple so styles team that think treatment up visual wanted was week what whether wont",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://interfacecafe.com/graphic-designers-after-graphic-design-jarrett-fuller/",
+      "title": "Graphic Designers After Graphic Design—Jarrett Fuller",
+      "description": "In this episode , I sit down with Jarrett Fuller—a multidisciplinary designer, educator, writer, and host of the Scratching the Surface podcast. We dig into some of…",
+      "date": "2026-10-28",
+      "topics": [
+        "designers",
+        "design-systems"
+      ],
+      "description_html": "<p>In this episode , I sit down with Jarrett Fuller—a multidisciplinary designer, educator, writer, and host of the <em>Scratching the Surface</em> podcast. We dig into some of t…</p>",
+      "_words": "the of and design designer do graphic it jarrett we a after artist as at book change contemporary designers dig does down drawing educator episode evolving field from fuller fundamental ha his host how i in into is journeys latest looks maker matter most multidisciplinary performer podcast practitioners publisher questions researcher scratching sit some surface surrounding this today what who why with writer",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

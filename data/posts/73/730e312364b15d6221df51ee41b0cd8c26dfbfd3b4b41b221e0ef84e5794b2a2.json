@@ -1,0 +1,50 @@
+{
+  "url": "https://benenewton.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://benenewton.com/blog/iphone-light-gun-night-flight",
+      "title": "My iPhone Is a Light Gun Now",
+      "description": "Night Flight is a hidden light-gun game on…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "Night Flight is a hidden light-gun game on benenewton…",
+      "_words": "a on the aim and at benenewton camera cmd code com e flight game gun hidden is laptop light night phones press qr scan screen shift shoot to your",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://benenewton.com/blog/blackops-bug-fixes-claude-duet-builder",
+      "title": "My BlackOps Bugs Get Fixed and Merged While I'm Not Looking",
+      "description": "Why I dropped the sortie and Claude Code API trigger…",
+      "date": "2026-12-16",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "Why I dropped the sortie and Claude Code API trigger…",
+      "_words": "and claude an api blackops bugs check code critical dropped duet fixes for hourly how i in me merges non now sortie the them trigger why without",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://benenewton.com/blog/ultimate-obsidian-daily-note",
+      "title": "My Ultimate Obsidian Daily Note, Section by Section",
+      "description": "My Obsidian daily note section by section:…",
+      "date": "2026-12-10",
+      "topics": [
+        "obsidian",
+        "note-taking"
+      ],
+      "description_html": "My Obsidian daily note section by section: templat…",
+      "_words": "section a and block by capture daily dataview dos id log meeting my note notes obsidian queries skeleton syntax template to work",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    }
+  ]
+}

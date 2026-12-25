@@ -1,0 +1,47 @@
+{
+  "url": "https://tattoocoder.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://tattoocoder.com/what-a-skill-ci-gate-can-and-cant-prove/",
+      "title": "What a Skill CI Gate Can and Can't Prove",
+      "description": "Build a version-pinned Agent Skills CI…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "Build a version-pinned Agent Skills CI ga…",
+      "_words": "and a agent build ci findings from gate observed pinned policy routing sensei separate skills spec token version with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://tattoocoder.com/run-waza-evals-through-harbor-then-bring-the-evidence-back/",
+      "title": "Run Waza evals through Harbor, then bring the evidence back",
+      "description": "If you write evals for agent…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-evals"
+      ],
+      "description_html": "If you write evals for agent skill…",
+      "_words": "agent and eval evals for if in into lives one probably run skills the this tool write you youve",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tattoocoder.com/pycontainer-build-v041-python-container-images-no-docker-required/",
+      "title": "pycontainer-build v0.4.1: Python container images, no Docker required",
+      "description": "A year ago I wrote Building…",
+      "date": "2026-12-07",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "A year ago I wrote Building conta…",
+      "_words": "a ago at building container docker i images pitch point simple the tool was without wrote year",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

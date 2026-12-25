@@ -1,0 +1,41 @@
+{
+  "url": "https://tylerbarron.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://tylerbarron.com/blog/runescape-rascals",
+      "title": "Runescape Rascals",
+      "description": "I…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "I Accident…",
+      "_words": "a accidentally built company i",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tylerbarron.com/blog/2026GoalsReview",
+      "title": "2026 Goals Review",
+      "description": "2026…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "2026…",
+      "_words": "2026 goals review",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://tylerbarron.com/blog/2027Goals",
+      "title": "2027 Goals",
+      "description": "20…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "202…",
+      "_words": "2027 goals",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

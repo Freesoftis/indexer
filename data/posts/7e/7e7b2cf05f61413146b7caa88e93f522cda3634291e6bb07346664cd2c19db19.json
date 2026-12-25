@@ -1,0 +1,60 @@
+{
+  "url": "https://michaelgogins.tumblr.com/rss",
+  "posts": [
+    {
+      "link": "https://michaelgogins.tumblr.com/post/835694045150035968",
+      "title": "Where Is the Cut?",
+      "description": "Note : this post was refined with the use of ChatGPT. In his Gibbs Lecture of December 26, 1951, Some Basic Theorems on the Foundations of Mathematics and Their…",
+      "date": "2026-12-11",
+      "topics": [
+        "math"
+      ],
+      "description_html": "<p><i>Note</i>: this post was refined with the use of ChatGPT.</p><p>In his Gibbs Lecture of December 26, 1951, <i>Some Basic Theorems on the Foundations of Mathematics and Their Implica…</i></p>",
+      "_words": "of the problems mathematical 1951 26 a absolutely and any argued at axiomatic basic be beyond but by cannot chatgpt december every exhausted exist fixed following foundations gibbs godel his hold human implications in kurt least lecture mathematica mathematics mechanical merely mind must not note on one particular post powers procedure refined some system that their theorems there this undecidable unsolvable use was with within",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://michaelgogins.tumblr.com/post/835605412849057792",
+      "title": "Complexity Depth",
+      "description": "The past months have seen an extraordinary spate of proofs by artificial intelligence in the highest reaches of higher mathematics. I will mention only the proofs of…",
+      "date": "2026-12-10",
+      "topics": [
+        "math-proofs",
+        "complexity",
+        "riemann-hypothesis"
+      ],
+      "description_html": "<p>The past months have seen an extraordinary spate of proofs by artificial intelligence in the highest reaches of higher mathematics. I will mention only the proofs of…</p>",
+      "_words": "the of are proofs and been have there to a abc act actually an artificial but by conjecture deciding digest disconcerted efforts existence extraordinary getting has higher highest hypothesis i important in intelligence into least many mathematicians mathematics mention months more now only organized past physicists progress reaches riemann say seen spate these towards understand undertaking various will",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://michaelgogins.tumblr.com/post/833980410891468800",
+      "title": "A Disparity from Which We Must Learn",
+      "description": "With the release of a Lean proof for the general Riemann hypothesis, artificial intelligence has demonstrated competence in proving theorems at least at the level of…",
+      "date": "2026-11-22",
+      "topics": [
+        "ai-and-math"
+      ],
+      "description_html": "<p>With the release of a Lean proof for the general Riemann hypothesis, artificial intelligence has demonstrated competence in proving theorems <i>at least</i> at the level of…</p>",
+      "_words": "the a and for at disparity has in is not of that to an ar artificial baby been car change city competence demonstrated dishes do dog driving enter general have higher highly historys house humanoid hypothesis intelligence it lean least level mapped mathematicians operate or possible probably proof proposed proving release riemann robot self significant some still theorems this top unknown walk with yet",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

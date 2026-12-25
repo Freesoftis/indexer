@@ -1,0 +1,58 @@
+{
+  "url": "https://ovidem.com/feed",
+  "posts": [
+    {
+      "link": "https://ovidem.com/blog/pomodoro-technique",
+      "title": "Using the Pomodoro Technique for more energy",
+      "description": "An individual’s attention span varies depending on different factors . Originally developed by Francesco Cirillo in the late 1980s, the Pomodoro Technique sets 25…",
+      "date": "2026-03-08",
+      "topics": [],
+      "description_html": "<p>An individual’s attention span varies <a href=\"https://www.sedonasky.org/blog/average-human-attention-span\">depending on different factors</a>. Originally developed by Francesco Cirillo in the late 1980s, the <a href=\"https://en.wikipedia.org/wiki/Pomodoro_Technique\">Pomodoro Technique</a> sets 25 minu…</p>",
+      "_words": "the breaks in to an by energy of pomodoro technique that you 1980s 25 5 a able and as asks attention average avoids baseline between cirillo consistent day depending developed different effort extra factors finish focused for francesco idea individuals is it late maintain minute minutes on originally put rhythm rhythmic sets span t take taking throughout times using varies want where your youre",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://ovidem.com/blog/new-habit",
+      "title": "Finding space for a new habit",
+      "description": "Forming a habit is known to take 21 days. This is actually a myth. It’s true that there is a point when your routine becomes a habit that no longer requires added…",
+      "date": "2026-02-08",
+      "topics": [
+        "habits",
+        "routines"
+      ],
+      "description_html": "<p>Forming a habit is known to take 21 days. <a href=\"https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/\">This is actually a myth.</a> It’s true that there is a point when your routine becomes a habit that no longer requires added ene…</p>",
+      "_words": "a of the to habit is that for new person times 21 activity actually added amount and are becomes best but couple days do during energy forming from get goal going have help here how instead its key known longer maintain me methods myth needed no perform point repetition requires routine slow so start take there this time true utilize varies what when worked y year years you your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "4": 4,
+        "6": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ovidem.com/blog/2025-year-in-review",
+      "title": "2025 year in review",
+      "description": "This year has certainly been tumultuous! For me personally, this included a car accident . Still, I continued working on Blocks Edit's expansion to web things, as…",
+      "date": "2025-12-31",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>This year has certainly been tumultuous! For me personally, this included a <a href=\"https://ovidem.com/blog/physical-mental-stress/\">car accident</a>. Still, I continued working on Blocks Edit's expansion to web things, as well…</p>",
+      "_words": "a and guide to web aisle along an as blocks for forms indie on this with accident approach been came car certainly components continued couple creator design discovery edit editing edits email expanded expansion feature features has i included introduced list me newsletter of page personally still t template the things tumultuous upgrades we websites well work working year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

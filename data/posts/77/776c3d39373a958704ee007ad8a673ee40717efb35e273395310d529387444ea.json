@@ -1,0 +1,57 @@
+{
+  "url": "https://marketoonist.com/feed/atom",
+  "posts": [
+    {
+      "link": "https://marketoonist.com/2026/12/santas-ai-agents.html",
+      "title": "Santa’s AI Agents",
+      "description": "I drew this week’s cartoon on the hype gap of AI agents. Companies often overestimate what autonomous agents can do and underestimate the work it takes to manage…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-and-jobs",
+        "ai-agents"
+      ],
+      "description_html": "<p></p><p>I drew this week’s cartoon on the hype gap of AI agents. Companies often overestimate what autonomous agents can do and underestimate the work it takes to manage them…</p>",
+      "_words": "ai the of to agents bcg brain work 47 a actual and autonomous because before can cartoon cognitive coined comes companies describe do doing drew f found from fry gains gap having hype i it itself load manage managing many marketers more now often on overestimate overseeing performance pressure reported revamp separate spend study takes than that them this time too tools underestimate weeks what workers workforces",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://marketoonist.com/2026/12/circle-back-season.html",
+      "title": "Circle-Back Season",
+      "description": "I drew this week’s cartoon after hearing December described as “circle-back season” at work — an annual tradition of putting off projects until the new year. An…",
+      "date": "2026-12-07",
+      "topics": [],
+      "description_html": "<p></p><p>I drew this week’s cartoon after hearing December described as “circle-back season” at work — an annual tradition of putting off projects until the new year.</p> <p>An Atlas…</p>",
+      "_words": "we projects an and back circle new of than the to year a abandoned after annual as at atlassian can cartoon december described do dont drew easier end far five found gal gets handle hearing i in into its john lets marketing more no off on one other possibly postpone professors pushed putting really say season simply sometimes survey take that third this those times tradition until up want weeks work zauberman",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://marketoonist.com/2026/11/remotely-in-person.html",
+      "title": "Remotely In Person",
+      "description": "I doodled this week’s cartoon in a recent Zoom meeting where several attendees joined separately from desks just a few feet apart (I’m always doodling in meetings).…",
+      "date": "2026-11-30",
+      "topics": [
+        "office-work"
+      ],
+      "description_html": "<p></p><p>I doodled this week’s cartoon in a recent Zoom meeting where several attendees joined separately from desks just a few feet apart (I’m always doodling in meetings). S…</p>",
+      "_words": "the a in to and are occupancy of office return work zoom 65 after always apart attendees balance barometer cartoon companies continue day desks doodled doodling era even feet few figuring from gain high hybrid i im itsel joined just kastle mandates meeting meetings momentum more out pandemic peak people person post recent recently remote reported separately several six started still this weeks where working years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://1q43.blog/en/feed/",
+  "posts": [
+    {
+      "link": "https://1q43.blog/en/post/12513/",
+      "title": "Why is Anthropic racist?",
+      "description": "If you rely heavily on overseas AI tools while living in China, you have probably long since grown used to being treated like a kind of cyber second-class citizen.…",
+      "date": "2026-07-01",
+      "topics": [
+        "racism",
+        "claude"
+      ],
+      "_words": "you a in need of on the 2026 30 account ai alive and anthropic banned be being blunt but card china citizen class claudecode clean community constantly control credit cyber done exceeded foreign grown has have heavily if imagination june kept kind like living long might my next node overseas painstakingly posted probably proxy r reddits rely risk round second since still swept that this time to tools treated up used user what while worry",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://1q43.blog/en/post/12472/",
+      "title": "How to Connect Third-Party APIs to Notion AI",
+      "description": "This blog post was originally written in Chinese and translated into English by AI. The author did not proofread the translation, so there may be errors. If you can…",
+      "date": "2026-05-12",
+      "topics": [
+        "notion",
+        "ai-agents"
+      ],
+      "_words": "the ai blog to agents and can chinese custom not notion post read you 12346 1q43 a able about apis are as author be but by connect connecting did does e english errors here https hubble i if in information into is it may original originally p party previously private problem proofread radius seem so there third this translated translation treating universe using was without written wrote",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://1q43.blog/en/post/12358/",
+      "title": "A New Concept for AI Memory Layers: the Hubble Radius",
+      "description": "This blog post was originally written in Chinese and translated into English by AI. The author did not proofread the translation, so there may be errors. If you can…",
+      "date": "2026-05-06",
+      "topics": [
+        "ai-agents"
+      ],
+      "_words": "the i ai blog is know what can chinese layer post read third you 12336 1q43 agent an and author be been building by call contextual did english errors few first for have https hubble if in into layers may memory might months my not of original originally over p past proofread radius second shou should so that there this three translated translation was written",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

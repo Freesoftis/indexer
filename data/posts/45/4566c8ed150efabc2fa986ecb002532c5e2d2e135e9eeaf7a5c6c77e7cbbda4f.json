@@ -1,0 +1,56 @@
+{
+  "url": "https://www.norio.be/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.norio.be/blog/zero-tap-sign-in-restoration.html",
+      "title": "Zero-Tap Sign-In Restoration: not just an app change",
+      "description": "Google Play keeps raising the bar for apps. One of the upcoming requirements is Zero-Tap Sign-In Restoration . From April 2027, apps that let users sign in must also…",
+      "date": "2026-12-09",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<p>Google Play keeps raising the bar for apps. One of the upcoming requirements is <em>Zero-Tap Sign-In Restoration</em>. From April 2027, apps that let users sign in must also s…</p>",
+      "_words": "the a apps from in it sign android device is new of on one your 2027 again along also and april at automatically backup bar cloud come copies data developers do doesnt first for get glance google isnt item keeps let like list looks more much must old or phone play problem raising requirements restoration session solves tap that their them to upcoming users usually what when yo you zero",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.norio.be/blog/introducing-dreamer.html",
+      "title": "Introducing Dreamer, a Screen Saver for Android",
+      "description": "Building apps for customers is fun, but sometimes you have to scratch your own itch. I’m proud to release Dreamer , a screen saver for Android. Dreamer turns your…",
+      "date": "2026-10-20",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<p>Building apps for customers is fun, but sometimes you have to scratch your own itch. I’m proud to release <a href=\"https://dreamer.norio.be/\">Dreamer</a>, a screen saver for Android.</p> <p></p> <p>Dreamer turns your idle…</p>",
+      "_words": "hand you a and dreamer for fractals is or picked screen space to your android animals any apps building but by categories chosen customers every filler four from fun galaxies get have hide high idle im images into itch james landscapes like nature no of own phone photo photos proud release resolution saver scratch show slideshow sometimes tablet telescope the turns tv webb what whichever wildlife",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.norio.be/blog/studentencodex-8.html",
+      "title": "Studentencodex 8",
+      "description": "Version 8 of the Studentencodex app is out, right in time for the start of the new academic year later this month. Studentencodex contains all of Flanders’ student…",
+      "date": "2026-09-02",
+      "topics": [
+        "apps",
+        "android"
+      ],
+      "description_html": "<p>Version 8 of the <a href=\"https://play.google.com/store/apps/details?id=be.icedesign.studentencodex\">Studentencodex</a> app is out, right in time for the start of the new academic year later this month. Studentencodex contains all of Flanders’ student so…</p>",
+      "_words": "the a and of any app new profile songs studentencodex this you 8 ability academic add adding all are at base baseline by can cantus contains doesnt entirely faster favorite features feel find flanders focused for in instead is its later lyrics making month music need on one out powerful previous quickly releases right search sheets so start startup student time to unlike version what with year",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

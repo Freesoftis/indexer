@@ -1,0 +1,45 @@
+{
+  "url": "https://stackoverflow.blog/feed/",
+  "posts": [
+    {
+      "link": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+      "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+      "description": null,
+      "date": "2026-12-18",
+      "topics": [
+        "ai-security"
+      ],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/",
+      "title": "Understanding evals, Part 1: Machine learning evaluation",
+      "description": null,
+      "date": "2026-12-18",
+      "topics": [
+        "ai-evals"
+      ],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
+      "title": "Harnessing the cache to make your favorite AI faster",
+      "description": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Philippe Tillet,…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "ai-agents"
+      ],
+      "description_html": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Philippe Tillet, membe…",
+      "_words": "and the balancing in inference of openai about across agent agentic at bottlenecks cache caching chats code episode ferrari gershenson harnesses having head help immutability joe kernels kv layer load matthew members mode models multi on optimize own part philippe preserving prompt ryan stack staff systems team technical their this tillet two with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

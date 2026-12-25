@@ -1,0 +1,61 @@
+{
+  "url": "https://rldane.space/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://rldane.space/do-we-deserve-to-be-happy.html",
+      "title": "Do We Deserve To Be Happy?",
+      "description": "I'm not a likely audience for a show like Ted Lasso : I almost never cared for sports, and I always viewed the extreme obsession with my own country's strange…",
+      "date": "2026-12-19",
+      "topics": [
+        "happiness",
+        "football"
+      ],
+      "description_html": "<p>I'm not a likely audience for a show like <a href=\"https://en.wikipedia.org/wiki/Ted_Lasso\">Ted Lasso</a>: I almost never cared for sports, and I always viewed the extreme obsession with my own country's strange version…</p>",
+      "_words": "i and the a characters for like my not on show with almost always are audience by cared caught charm considerable countrys dave disdain extreme football four friend h highly his if im in it just lasso likely never nevertheless obsession of over own persistence positivity recommendations recommended roughly season slowly so sports spot strange suspicion ted title to tuned up usually version viewed was won",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://rldane.space/sullied-memories.html",
+      "title": "Sullied Memories",
+      "description": "Image remixed from the original sourced from vecteezy.com Content Warning: this blog post discusses religion in both a positive and negative light, and is one of the…",
+      "date": "2026-12-14",
+      "topics": [
+        "religion",
+        "memories",
+        "hymns"
+      ],
+      "description_html": "<p> <br> <em>Image remixed from the original sourced from <a href=\"https://www.vecteezy.com/png/1207755-broken-record\">vecteezy.com</a></em></p> <p> </p> <h5>Content Warning: this blog post discusses religion in both a positive and negative light, and is one of the…</h5>",
+      "_words": "i of the to and my a from in it this allow altogether apparent appointment as blog both com content couldnt day discusses driving drop feel free get had head if image instances is isnt light negative non on one original other peruse played playing please pluralism positive post posts queued rare religion religious remixed repeat rid seem so some song sourced t that thing up vecteezy veil warning was where yoga your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rldane.space/knowember.html",
+      "title": "Knowember",
+      "description": "Ever since Junited , I've enjoyed following Robert Birming , and paying attention to his monthly blogging themes/challenges. This month's challenge was a fairly easy…",
+      "date": "2026-11-30",
+      "topics": [
+        "blogging",
+        "challenges"
+      ],
+      "description_html": "<p>Ever since <a href=\"https://rldane.space/junited-2026.html\">Junited</a>, I've enjoyed following <a href=\"https://robertbirming.com\">Robert Birming</a>, and paying attention to his monthly blogging themes/challenges.</p> <p>This month's <a href=\"https://robertbirming.com/knowember/\">challenge</a> was a fairly easy on…</p>",
+      "_words": "to but is the a and challenge im more on about ado attention birming blogging challenges continuing day easy enjoyed entry ever fairly fashion flesh following for further had have here his i in ive junited knowember last later lot me mine monthly months my myself nevertheless no november one paying planned possible robert say since sometimes spirit submitting that themes this tired try typical was will willing with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

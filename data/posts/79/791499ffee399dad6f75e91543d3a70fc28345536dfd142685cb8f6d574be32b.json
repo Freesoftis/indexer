@@ -1,0 +1,59 @@
+{
+  "url": "https://alokda.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://alokda.wordpress.com/2026/12/04/when-the-hacker-is-an-agent-part-2-the-machine-feeds-itself/",
+      "title": "When the Hacker Is an Agent, Part 2: The Machine Feeds Itself",
+      "description": "In Part 1 I argued that the attacker has changed. We have gone from human hackers, to hackers helped by AI, to AI agents that carry out most of an attack on their…",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-security",
+        "ai",
+        "ai-agents"
+      ],
+      "description_html": " <p>In <a href=\"https://alokda.wordpress.com/2026/11/27/when-the-hacker-is-an-agent/\">Part 1</a> I argued that the attacker has changed. We have gone from human hackers, to hackers helped by AI, to AI agents that carry out most of an attack on their own…</p>",
+      "_words": "ai i that the in of to 1 a argued hackers on part advance agents also an arguments as assumptions at attack attacker because being both build by carry changed computers criminals defence from gone hands happens hardware has have helped human is lasting look make models most nothing out own post running stealing stop systems their these this those todays tool treated true we what when will with worth",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://alokda.wordpress.com/2026/11/27/when-the-hacker-is-an-agent/",
+      "title": "When the Hacker Is an Agent",
+      "description": "The attacker has changed For most of the internet’s history, every cyber attack needed human time. A person had to search the network for weak points, read the code,…",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": " <h2>The attacker has changed</h2> <p>For most of the internet’s history, every cyber attack needed human time. A person had to search the network for weak points, read the code,…</p>",
+      "_words": "the to a ai and attack changed for hackers have human limit many so that agents arguments attacker attackers attacks away by can code could cyber data every from going gone had happen has helped history hours how i in internets is make most natural needed network of on one only people person points post prediction read search sort stolen there this three through time was we weak work write",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://alokda.wordpress.com/2026/11/01/scared-of-falling-behind-on-ai-thats-not-where-the-risk-is/",
+      "title": "Agentic AI’s real risk: losing the plot.",
+      "description": "These are the five questions I heard most, from more than one senior executive this year. The wording is mine; the gist is theirs. “We’ve bought licences for two…",
+      "date": "2026-11-01",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>These are the five questions I heard most, from more than one senior executive this year. The wording is mine; the gist is theirs.</p> <ol> <li>“We’ve bought licences for two agen…</li></ol>",
+      "_words": "the agents to we agent are can end is more one our productive questions these 20 agentic ai an bought but by claims cost cut deploy does executive five for from gist headcount heard i licences like look make mine most of on platforms process reasonable roi run sales senior should standardise team than theirs this two want weve what whats where which with wording year",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

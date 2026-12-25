@@ -1,0 +1,57 @@
+{
+  "url": "https://michael.kjorling.se/feeds/fulltext.xml",
+  "posts": [
+    {
+      "link": "https://michael.kjorling.se/blog/2026/revoking-eddsa-openpgp-0x9017cfbf3621e53d/",
+      "title": "Revoking my EDDSA OpenPGP key 0x9017CFBF3621E53D",
+      "description": "As a consequence of recent developments in cryptography (see my previous blog post On the move to post-quantum cryptography (PQC) ), the security of order 256 bits…",
+      "date": "2026-12-08",
+      "topics": [
+        "elliptic-curves",
+        "pgp",
+        "tls"
+      ],
+      "description_html": "<p>As a consequence of recent developments in cryptography (see my previous blog post <a href=\"https://michael.kjorling.se/blog/2026/on-the-move-to-pqc/\">On the move to post-quantum cryptography (PQC)</a>), the security of order 256 bits ell…</p>",
+      "_words": "of the to as a consequence cryptography enough have i my on post 03 06 12 16 2026 256 access act am are been bits blog but called claims curve curve25519 developments do eddsa elliptic expertise for from has in into judge key keys made me move not openpgp order parties pqc previous qualified quantum question recent revoked security see sufficient that them there this utc validity who widely",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://michael.kjorling.se/blog/2026/on-the-move-to-pqc/",
+      "title": "On the move to post-quantum cryptography (PQC)",
+      "description": "NOTE: This post discusses rapidly evolving events. Over the past few days, the Web has practically been ablaze after a United States National Security Agency press…",
+      "date": "2026-12-06",
+      "topics": [
+        "post-quantum",
+        "elliptic-curves"
+      ],
+      "description_html": "<p><strong>NOTE:</strong> This post discusses rapidly evolving events.</p> <p>Over the past few days, the Web has practically been ablaze after a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">United States National Security Agency press re…</a></p>",
+      "_words": "and agency national security the a of post press release states united ablaze after along alongside an away been corresponding cryptography cyber cybersecurity days director discusses events evolving few firefox for from google has immediate infrastructure moving mozilla note office over past practically push quantum rapidly recommendation their this thunderbird toward web with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://michael.kjorling.se/blog/2026/links-11/",
+      "title": "Links: November 2026",
+      "description": "TCP port 0 is an odd one. Itʼs rather hard to get to by normal means, at least on *nix systems including Linux, but it turns out some people do; most likely…",
+      "date": "2026-11-30",
+      "topics": [],
+      "description_html": "<ul> <li>TCP port 0 is an odd one. Itʼs rather hard to get to by normal means, at least on *nix systems including Linux, but it turns out some people do; most likely unintenti…</li></ul>",
+      "_words": "to a an are be but it port really that the there 0 administrator animated apparently as at because bedtime by can content do does exist exposed get hard has header i if image in including internet is itʼs leander least likely linked linux means most network nix normal not odd on one out page past people rather reading recommend revisiting scrolled shouldnʼt some story systems tcp things turns unintentionally v warning wouldnʼt you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    }
+  ]
+}

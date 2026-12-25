@@ -1,0 +1,60 @@
+{
+  "url": "https://thesneeze.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://thesneeze.com/sneeze-rewind-horns-of-christmas-morn/",
+      "title": "Sneeze Rewind - Horns of Christmas Morn",
+      "description": "Let’s go back in time to 2004, when my son Lux asked for a scooter and a horn. He now has his own money to obtain…",
+      "date": "2026-12-19",
+      "topics": [
+        "christmas",
+        "musical-instruments"
+      ],
+      "description_html": "<p>Let’s go back in time to 2004, when my son Lux asked for a scooter and a horn. He now has his own money to obtain all…</p>",
+      "_words": "the a to he sneeze 2004 all an and antique appeared as asked back bagpipes but christmas first foghorn for gift go going has his horn horns i im in is kidding lets lux mention money morn my noisy not now objects obtain of on own post rewind scooter son such this those time true wants was were when",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://thesneeze.com/new-comic-book-sounds-for-the-modern-age/",
+      "title": "FWOOMF - New Comic Book Sounds for the Modern Age",
+      "description": "In comic books, words for sound effects (or onomatopoeia for you fancies) are a time-honored tradition. There are dozens out there from POW to…",
+      "date": "2026-12-18",
+      "topics": [
+        "comics",
+        "superheroes"
+      ],
+      "description_html": "<p>In comic books, words for sound effects (or onomatopoeia for you fancies) are a time-honored tradition. There are dozens out there from POW to KABLA…</p>",
+      "_words": "for the are a comic i there to age and appeared bamf big blades book books but collection dozens effects fancies first from fwoomf have held honored in kablam like long mans marvel modern new nightcrawlers now on onomatopoeia or out post pow present sneeze snikt sound sounds spider teleportation that three thwip time tradition webs wolverines words would you",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://thesneeze.com/oh-christmas-fez-oh-christmas-fez/",
+      "title": "Oh Christmas Fez, Oh Christmas Fez…",
+      "description": "Here at Sneeze Haus, the tree is not truly decorated until Lux places a fez on top. He started it a few years…",
+      "date": "2026-12-18",
+      "topics": [
+        "christmas",
+        "trees"
+      ],
+      "description_html": "<p>Here at Sneeze Haus, the tree is not truly decorated until Lux places a fez on top. He started it a few years ago.…</p>",
+      "_words": "a fez the tree christmas it its not oh on sneeze ago and appeared as at bold bones but can cheek choice confidence decorated every fashion few first good has haus he heck here i if is love lux off places post pull sexy started top truly until years your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

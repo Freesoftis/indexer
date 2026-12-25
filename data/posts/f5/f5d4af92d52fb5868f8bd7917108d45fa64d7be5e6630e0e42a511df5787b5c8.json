@@ -1,0 +1,59 @@
+{
+  "url": "https://aituglo.com/rss/",
+  "posts": [
+    {
+      "link": "https://aituglo.com/aituweek-111/",
+      "title": "Artex, A new brand, and Agents",
+      "description": "This week, I wanted to try the Artex project everyone has been talking about and see whether it could actually help with bug bounty. I also started working on a new…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>This week, I wanted to try the Artex project everyone has been talking about and see whether it could actually help with bug bounty. I also started working on a new p…</p>",
+      "_words": "i and artex it a to about agent on project try wanted week actually also an as been bounty bug built connect could cybersecurity everyone excited findings for genuinely give gives has help im installed is last looked manage mcps mentioned multi my new orchestrator place promising review see server skills specifically started supports talking that the this whether with workflows working you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://aituglo.com/aituweek-110/",
+      "title": "Agents, Physical company, and Biarritz",
+      "description": "I've had a chance to test the new setup with OpenBot quite a bit, so I can already tell you whether it's actually effective for bug bounty or not. I've also been…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I've had a chance to test the new setup with OpenBot quite a bit, so I can already tell you whether it's actually effective for bug bounty or not.</p><p>I've also been think…</p>",
+      "_words": "its i the to a and ive day for little openbot think you about actually agents already also as been bit bounty bug by can chance cool do effective few future great had id interface it last lately like looks lot new next not or over perfect personal practical quite really respo setup shape so started starting take tell test testing thinking told use very week what whether with years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://aituglo.com/aituweek-109/",
+      "title": "AI agents, OpenBot, and building a company",
+      "description": "I wanted to try a new tool this week, and I wanted to tell you about it and see if it might interest you. I am also in the middle of changing my company status here…",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I wanted to try a new tool this week, and I wanted to tell you about it and see if it might interest you.</p><p>I am also in the middle of changing my company status here in…</p>",
+      "_words": "and i the we it to in of all can have is new see that think this wanted will you a about agent agents ai also am an changing company delegate do else final france future give handle here if intelligent interest interesting middle might my not one or our pocket possibilities reached shape somewhere status talk tasks tell tool try want week what whenever",
+      "_counts": {
+        "0": 5,
+        "4": 4,
+        "6": 3,
+        "8": 2,
+        "20": 1
+      }
+    }
+  ]
+}

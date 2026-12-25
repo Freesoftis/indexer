@@ -1,0 +1,63 @@
+{
+  "url": "https://www.sicpers.info/feed/",
+  "posts": [
+    {
+      "link": "https://www.sicpers.info/2026/12/building-sessionready-with-axminster/",
+      "title": "Building SessionReady with Axminster",
+      "description": "I recently launched SessionReady , a web app companion to the traditional music repository at TheSession . SessionReady suggests a tune from your tunebook to…",
+      "date": "2026-12-15",
+      "topics": [
+        "music"
+      ],
+      "description_html": " <p>I recently launched <a href=\"https://sessionready.co.uk/\">SessionReady</a>, a web app companion to the traditional music repository at <a href=\"https://thesession.org/\">TheSession</a>. SessionReady suggests a tune from your tunebook to practise.…</p>",
+      "_words": "the tune a sessionready you by from or suggests to your aide an and app at bars but can case companion confidence default ear first four i in it just launched mark memoire memory music need next normally of optionally pick play players practise practised quickly recently recording repository session show shows that thesession title traditional tunebook tunes up web whole youve",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.sicpers.info/2026/12/its-not-taste-that-you-provide/",
+      "title": "It’s not taste that you provide",
+      "description": "In the last three-ish years, and more so over this last year than the previous ones, AI-generated code has gone from an interesting parlour trick to usable quality…",
+      "date": "2026-12-11",
+      "topics": [
+        "programming",
+        "ai-coding"
+      ],
+      "description_html": " <p>In the last three-ish years, and more so over this last year than the previous ones, AI-generated code has gone from an interesting parlour trick to usable quality at…</p>",
+      "_words": "the and code is that an at in last one process so still to we a ai answer are artefact asking bring certainly do engineers for from generated gone has immediate inevitably interesting ish isnt it its more most my obvious of ones output over parlour participate previous quality scale software speed table tangib than this three trick us usable validly was what which year years",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.sicpers.info/2026/12/on-post-ai-economics/",
+      "title": "On post-AI economics",
+      "description": "People are asking the question “what does economics look like when nobody has a job because the AIs/robots can do everything?” It’s a question that contains its own…",
+      "date": "2026-12-09",
+      "topics": [
+        "robotics",
+        "ai-business",
+        "ai-and-jobs"
+      ],
+      "description_html": " <p>People are asking the question “what does economics look like when nobody has a job because the AIs/robots can do everything?” It’s a question that contains its own c…</p>",
+      "_words": "the job that a are they who commission do does has have its people person question robot to wants where ais and asking because but can contains contradiction doing dont economics everything for from get imagine is left like longer look money no nobody one own pay robots so someone theres unless what when",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "3": 5,
+        "4": 3,
+        "7": 2,
+        "20": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://www.livethemovies.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.livethemovies.com/blog/the-prom-lobby-and-staircase-from-10-things-i-hate-about-you",
+      "title": "The prom lobby and staircase from \"10 Things I Hate About You\"",
+      "description": "LOCATION The lobby, staircase, and landing of the Paramount Theatre, which stood in as the Padua Prom in the 1999 film “10 Things I Hate About You.” ADDRESS…",
+      "date": "2026-08-01",
+      "topics": [
+        "stairs",
+        "theatre"
+      ],
+      "description_html": "<p><strong>LOCATION</strong></p><p>The lobby, staircase, and landing of the Paramount Theatre, which stood in as the Padua Prom in the 1999 film “10 Things I Hate About You.”</p><p><strong>ADDRESS</strong></p><p>Paramount Th…</p>",
+      "_words": "the of in 10 a about and classic film hate i paramount seattle theatre things which you 1999 1999s 911 98101 adapted address around as builds character com exper filmed for from high julia kat landing lobby location much padua pine prom rom school shakespeares shrew staircase stiles stood street taming teen to totally tracks wa was washington website william",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.livethemovies.com/blog/vanderpump-a-paris-from-vanderpump-rules",
+      "title": "Vanderpump a Paris from \"Vanderpump Rules\"",
+      "description": "LOCATION Vanderpump a Paris, Lisa Vanderpump’s Las Vegas restaurant where Katie, Lala, Kristina, and Raquel met Lisa and Katie’s mom Teri for dinner in a season 10…",
+      "date": "2025-08-09",
+      "topics": [
+        "paris"
+      ],
+      "description_html": "<p><strong>LOCATION</strong></p><p>Vanderpump a Paris, Lisa Vanderpump’s Las Vegas restaurant where Katie, Lala, Kristina, and Raquel met Lisa and Katie’s mom Teri for dinner in a season 10 epi…</p>",
+      "_words": "vanderpump las paris vegas a and lisa 10 at in nv of restaurant rules season 2096 3655 796 877 89109 address blvd casino dinner during empire en episode expanding for her hotel is katie katies kristina lala location met mom never not opened raquel ro south teri the vanderpumps website where",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "4": 4,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.livethemovies.com/blog/pacey-and-joeys-roadside-kiss-from-dawsons-creek",
+      "title": "Pacey and Joey's roadside kiss from \"Dawson's Creek\"",
+      "description": "LOCATION The roadside bend where Pacey kisses Joey in season 3, kicking off a monumental chain of events. ADDRESS The water side of the bend on Airlie Road between…",
+      "date": "2025-08-08",
+      "topics": [],
+      "description_html": "<p><strong>LOCATION</strong></p><p>The roadside bend where Pacey kisses Joey in season 3, kicking off a monumental chain of events.</p><p><strong>ADDRESS</strong></p><p>The water side of the bend on Airlie Road between Bradl…</p>",
+      "_words": "the of road 3 a about and bend creek i in joey kisses moment pacey season side where address airlie between billion book bradley called car chain changed dawsons dollar edgewater entire even events his holmes im it jackson joshua katie kicking kiss lane location monumental nc off on one over point pulls roadside talking theres to trajectory was water when wilmington",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "18": 1
+      }
+    }
+  ]
+}

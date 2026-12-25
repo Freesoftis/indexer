@@ -1,0 +1,58 @@
+{
+  "url": "https://cdn.jwz.org/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.jwz.org/blog/2026/12/chip-heist/",
+      "title": "Chip heist",
+      "description": "Authorities near Los Angeles recovered an estimated $200 million in stolen Nvidia chips after chasing down a stolen tractor-trailer. Officers in Ontario, California,…",
+      "date": "2026-12-17",
+      "topics": [
+        "crime-news",
+        "crime"
+      ],
+      "description_html": "<a href=\"https://abc7news.com/story/2-arrested-200m-stolen-nvidia-chips-recovered-tractor-trailers-fontana-california/20168488/\"></a><a href=\"https://abc7news.com/story/2-arrested-200m-stolen-nvidia-chips-recovered-tractor-trailers-fontana-california/20168488/\">Authorities near Los Angeles recovered an estimated $200 million in stolen Nvidia chips after chasing down a stolen tractor-trailer.</a> <p></p><blockquote>Officers in Ontario, California,…</blockquote>",
+      "_words": "a in stolen cargo force task the theft to trailer 200 according after ago am an and angeles arrests authorities been being california chasing chips down empire estimated far fontana found freeway has have headset i identify informed inland involved jen later los made may million near now nvidia officers on ontario others over palmdale police pulled recovered second so taps that tractor truck two was week who working",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.jwz.org/blog/2026/12/git-annoyances/",
+      "title": "git annoyances",
+      "description": "I use git for version control on my various web sites, and pretty regularly it spits out incomprehensible errors or otherwise gets its head stuck up its ass, and I'd…",
+      "date": "2026-12-16",
+      "topics": [
+        "git"
+      ],
+      "description_html": " I use git for version control on my various web sites, and pretty regularly it spits out incomprehensible errors or otherwise gets its head stuck up its ass, and I'd…",
+      "_words": "git how i or the and do for is it its of on suggestions use am anyway ass bare completely control core cvsroot design dna doing errors filemode form gets head heres id in incomprehensible like make my non not other otherwise out parts pretty re real regularly repo sites something spits stop stuck than that thats things to true uninterested up various version web what workflow you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.jwz.org/blog/2026/12/family-go-to-the-bad-house/",
+      "title": "Family Go To The Bad House",
+      "description": "\"Having just moved into a new house, Mother, Father and Child discover that there may be an evil presence living with them. An unlicensed supercut film, edited from…",
+      "date": "2026-12-16",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<a href=\"https://www.youtube.com/watch?v=JwE7w10ELpk\"></a><i>\"Having just moved into a new house, Mother, Father and Child discover that there may be an evil presence living with them. An unlicensed supercut film, edited from n…</i>",
+      "_words": "a and an but into new the to with 389 400 all aneviloldhouse anyone be cant child combined discover dlp download edit edited entertaining even evil familiar father film from full got having horror house i id it just kaleidascopic length like living looks make may mirror mother moved movies nearly offline or password presence story supercut tell that them there this torrent unlicensed update url usual variations version video watch yt",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

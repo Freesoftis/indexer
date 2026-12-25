@@ -1,0 +1,63 @@
+{
+  "url": "https://www.richardosgood.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.richardosgood.com/posts/defcon-and-the-canbus-project/",
+      "title": "DEFCON and the CANBUS Project",
+      "description": "DEFCON The Contest Back in August I was able to go to DEFCON 34. I hadn't been since DEFCON 30 when I gave a talk about my ham radio hacking project . Usually when I…",
+      "date": "2026-12-17",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p></p> <h1>DEFCON</h1> <h2>The Contest</h2> <p>Back in August I was able to go to DEFCON 34. I hadn't been since DEFCON 30 when I gave a talk about my <a href=\"https://www.richardosgood.com/posts/hacking-ham-radio-rce-in-winaprs/\">ham radio hacking project</a>. Usually when I g…</p>",
+      "_words": "to i defcon and do of usually a all dont go much my the try when 30 34 able about any around at august back been but commit contest fear find for found fun gave hacking hadnt ham have impossible in interesting it its ive keep missing on one open options other out plan project radio see since so sort talk tha theres thing things wander want was",
+      "_counts": {
+        "0": 10,
+        "1": 7,
+        "2": 5,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.richardosgood.com/posts/banned-book-library/",
+      "title": "Banned Book Library",
+      "description": "Overview A long while back I had an idea to hack a WiFi smart light bulb to do something more useful to me. Actually, I had a few different ideas of things to do…",
+      "date": "2026-06-15",
+      "topics": [
+        "books",
+        "libraries"
+      ],
+      "description_html": "<p></p> <h1>Overview</h1> <p>A long while back I had an idea to hack a WiFi smart light bulb to do something more useful to me. Actually, I had a few different ideas of things to do with…</p>",
+      "_words": "to a of you the an banned books could do had i idea ideas light one that these was wifi access actually and back book bulb bulbs copy device different digital few go hack have hosting if important install it lived long me modify more on open overview point server smart something somewher somewhere stick them then theoretically things thought useful web were while with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://www.richardosgood.com/posts/rss/",
+      "title": "RSS",
+      "description": "I've tried using RSS readers a few times in the past. I had liked the idea of RSS but for whatever reason it never stuck. I think what tended to happen was that my…",
+      "date": "2026-03-22",
+      "topics": [
+        "rss",
+        "reading"
+      ],
+      "description_html": "<p>I've tried using RSS readers a few times in the past. I had liked the idea of RSS but for whatever reason it never stuck. I think what tended to happen was that my re…</p>",
+      "_words": "i of the to and would but every had it list longer rss a all almost an articles backed chosen didnt eventually feeds feel felt few follow for from get grow happen have idea in ive ju liked my never obligation one or otherwise overwhelming past post read readers reading reason single so some start stuck tended that them think those time times tried uninteresting unread up using was were what whatever",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

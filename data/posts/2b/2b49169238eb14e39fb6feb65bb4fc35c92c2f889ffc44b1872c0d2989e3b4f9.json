@@ -1,0 +1,57 @@
+{
+  "url": "https://whenyougetasecond.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://whenyougetasecond.bearblog.dev/vol-12/",
+      "title": "Vol. 12",
+      "description": "Well ok look I had a whole bit about how it sucks end of year lists come earlier and earlier, we all remember Black Messiah dropping a bomb on every publications…",
+      "date": "2026-12-10",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>Well ok look I had a whole bit about how it sucks end of year lists come earlier and earlier, we all remember Black Messiah dropping a bomb on every publications plan…</p>",
+      "_words": "i of the a and earlier for going highlighting lists some stuff this through about album all am as bit black bomb catching come coming cool currently december do dropping end even every first had how imagine in interesting intro it like little look maybe messiah my new ok on out plans preamble process publications remember rolex scotch section som still sucks time to up using we well which while whole year",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://whenyougetasecond.bearblog.dev/vol-11/",
+      "title": "Vol. 11",
+      "description": "After actually quite enjoying having a more structured theme (or well any theme at all) to last release, you might be thinking American Thanksgiving would lead to…",
+      "date": "2026-11-28",
+      "topics": [
+        "christmas-books",
+        "music"
+      ],
+      "description_html": "<p>After actually quite enjoying having a more structured theme (or well any theme at all) to last release, you might be thinking American Thanksgiving would lead to ano…</p>",
+      "_words": "theme to be is well a and one the this about actually after all also american another any anyone at back because business christmas enjoying enough friendsgiving gotta having here holiday i inundated it last late lead me might more normal o of or our out probably quite read really release running sml so sorry structured taking talk thanksgiving themed thinking time took usual volume will with would wrong yokota you youd",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://whenyougetasecond.bearblog.dev/vol-10/",
+      "title": "Vol. 10",
+      "description": "We did it, the big ten, double figures. Nobody said we couldn't do it and we proved everyone right in the end. Still, nice to use the occasion to bust out our first…",
+      "date": "2026-11-12",
+      "topics": [
+        "music",
+        "albums"
+      ],
+      "description_html": "<p>We did it, the big ten, double figures. Nobody said we couldn't do it and we proved everyone right in the end. Still, nice to use the occasion to bust out our first r…</p>",
+      "_words": "to and it the we compilation for me records about another are as asking because better between big bust by couldnt curation did different do double each end enough everyone excuse explore fascinated figures first get go going how in just nice nobody not occasion othe our out people place proved real really right said school somebody songs start still stupid talk ten than theme they transition use volume what yet",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

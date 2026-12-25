@@ -1,0 +1,54 @@
+{
+  "url": "https://finestructure.co/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://finestructure.co/blog/2026/2/6/thoughts-on-llms",
+      "title": "Thoughts on LLMs",
+      "description": "I find it difficult to coherently collect my thoughts on LLMs. They’re undeniably an interesting technology. There are also people I follow online that I have a lot…",
+      "date": "2026-02-08",
+      "topics": [
+        "llms",
+        "using-ai"
+      ],
+      "_words": "i a llms of to difficult find in it on technology that their theyre about also an and are aspects bigg but case coherently collect couple due even every excited finding follow for free get have interested interesting its ive largely lot making many my online people plans provenance respect something strong thats the there think thoughts time times trust trying undeniably used useful whom work yet",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://finestructure.co/blog/2023/2/1/podcast-appearance-empower-apps-episode-141",
+      "title": "Podcast appearance: Empower Apps, Episode 141",
+      "description": "Dave Verwer and I were on Leo Dion’s podcast “Empower Apps” to talk about our work…",
+      "date": "2023-02-01",
+      "topics": [
+        "podcasts"
+      ],
+      "_words": "the and apps as empower improvements our to 141 about dave dions docc episode for i index leo next on package plans plugin podcast publishing search support swift talk verwer well were with work year",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://finestructure.co/blog/2021/1/22/podcast-appearance-swift-by-sundell-episode-75",
+      "title": "Podcast appearance: Swift by Sundell, Episode 75",
+      "description": "Belated post: In June of 2020, I had the pleasure of being on John Sundell’s podcast “Swift by Sundell” together with Dave Verwer…",
+      "date": "2023-02-01",
+      "topics": [
+        "swift",
+        "podcasts"
+      ],
+      "_words": "swift of and by in package sundell the 2020 75 about also being belated composing currently dave dependency deploying ecosystem episode had i index is john june launched libraries management more much newly on our overall pleasure podcast post production server side state sundells swifts talk to together verwer what with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

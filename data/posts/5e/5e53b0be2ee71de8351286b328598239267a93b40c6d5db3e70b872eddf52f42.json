@@ -1,0 +1,58 @@
+{
+  "url": "http://feeds.jamesmead.org/floehopper-blog",
+  "posts": [
+    {
+      "link": "https://jamesmead.org/blog/2026-04-19-organisation-specific-git-authentication-and-commit-signing",
+      "title": "Organisation-specific git authentication and commit signing",
+      "description": "Recently I wanted to use a separate SSH key for work on repositories in a specific GitHub organisation, but continue to use a single GitHub user account. I already…",
+      "date": "2026-04-19",
+      "topics": [
+        "credentials",
+        "ssh"
+      ],
+      "description_html": " <p>Recently I wanted to use a separate SSH key for work on repositories in a specific GitHub organisation, but continue to use a single GitHub user account. I already ha…</p>",
+      "_words": "to a for github i in organisation specific ssh and continue key my that use wanted 1password account address already an authentication both but commit commits complication configuration email extend git had incorporate ive keys manage managed notes now on one recently repositories separate sets signing single some the used user using w was which with work",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "9": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jamesmead.org/blog/2026-04-04-adding-human-json-to-my-website",
+      "title": "Adding human.json to my website",
+      "description": "Prompted by reading this blog post by Bastian Tzovaras , I've added a human.json file to this website to assert my authorship of the content and vouch for the…",
+      "date": "2026-04-04",
+      "topics": [
+        "json"
+      ],
+      "description_html": " <p>Prompted by reading <a href=\"https://tzovar.as/maintaining-a-human-web-with-humans-json-aiblacklist/\">this blog post by Bastian Tzovaras</a>, I've added <a href=\"https://jamesmead.org/human.json\">a <code>human.json</code> file</a> to this website to assert my authorship of the content and vouch for the \"humanit…</p>",
+      "_words": "to and of the this a added ai by content generative human ive json on other web website also an as assert authorship avoid bastian between blog crawlable create dont each explain file for humanity i identity if indieweb know my ownership post prompted propagates protocol reading sites slashpage that through trust tzovaras url use uses using vouch vouches we websites you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://jamesmead.org/blog/2025-03-30-configuring-zed-editor-to-use-htmlbeautifier-as-formatter-in-erb-template",
+      "title": "Configuring Zed editor to use HTML Beautifier as a formatter in ERB templates",
+      "description": "Following on from my previous post about configuring Zed editor to use ERB Lint as a formatter , here's how to configure Zed to use Paul 's excellent HTML Beautifier…",
+      "date": "2025-03-30",
+      "topics": [
+        "html"
+      ],
+      "description_html": " <p>Following on from my previous post about <a href=\"https://jamesmead.org/blog/2025-03-30-configuring-zed-editor-to-use-erb-lint-as-formatter\">configuring Zed editor to use ERB Lint as a formatter</a>, here's how to configure <a href=\"https://zed.dev/\">Zed</a> to use <a href=\"https://po-ru.com/\">Paul</a>'s excellent <a href=\"https://github.com/threedaymonk/htmlbeautifier\">HTML Beautifier</a> as…</p>",
+      "_words": "as erb formatter to a html zed beautifier configure files following use about adding arguments blank bundle by command configuring editor either excellent exec external for from global heres how htmlbeautifier in json keep languages lines lint my on or paul post previous project s settings specific templates the well your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "url": "https://www.unixtutorial.org/index.xml",
+  "posts": [
+    {
+      "link": "https://www.unixtutorial.org/ai/hermes-openclaw-codex-claude-code/",
+      "title": "Hermes, OpenClaw, Codex CLI, and Claude Code Compared",
+      "description": "Hermes, OpenClaw, OpenAI Codex CLI, and Claude Code can…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-coding",
+        "command-line"
+      ],
+      "description_html": "Hermes, OpenClaw, OpenAI Codex CLI, and Claude Code can…",
+      "_words": "and 1 10 4 7 all call can claude cli code codex commands files hermes interchangeable look makes openai openclaw overlap read run terminal that them tools",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.unixtutorial.org/ai/claude-code/",
+      "title": "Claude Code",
+      "description": "Claude Code is Anthropic’s developer-focused coding agent. Its…",
+      "date": "2026-12-09",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "Claude Code is Anthropic’s developer-focused coding agent. Its…",
+      "_words": "a agent and anthropics can claude client code coding commands connect developer edit execute external files focused inspect is its mcp repository run shell terminal tests through tools",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.unixtutorial.org/ai/hermes-agent/",
+      "title": "Hermes Agent",
+      "description": "Hermes Agent is an open-source agent from Nous Research. It can inspect and change…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "Hermes Agent is an open-source agent from Nous Research. It can inspect and change…",
+      "_words": "agent and research a administration also an assistance but can change coding documents from hermes includes inspect is it its like lived long messaging nous open project repositories scheduled scope source system work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

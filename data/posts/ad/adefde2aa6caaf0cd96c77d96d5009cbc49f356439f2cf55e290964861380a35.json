@@ -1,0 +1,57 @@
+{
+  "url": "https://www.philsimon.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.philsimon.com/creating-advanced-data-visualizations-in-notion/",
+      "title": "Creating Advanced Data Visualizations in Notion",
+      "description": "Longtime Notion users like me remember the application's nascent days. Its powerful databases didn’t exist. Charts and forms wouldn't arrive for years . AI agents,…",
+      "date": "2026-12-18",
+      "topics": [
+        "notion",
+        "visualization",
+        "using-ai"
+      ],
+      "description_html": "<p>Longtime Notion users like me remember the application's nascent days. Its powerful databases didn’t exist. Charts and forms wouldn't arrive for <a href=\"https://www.notion.com/releases/2024-08-13?ref=philsimon.com\">years</a>. AI agents, off…</p>",
+      "_words": "for the and major notion release 0 1 18 2016 2026 a advanced agents ai any applications arrive automations by charts command context databases days decade december details didnt dreams exist features forms from heres highlighting hundreds in interface its last launches like line longtime me mode nascent notions of offline other over pipe powerful quick releases remember replay row select timeline to users version were wouldnt years",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.philsimon.com/visualizing-your-claude-activity/",
+      "title": "Visualizing Your Claude Activity",
+      "description": "Ever since I began writing The Visual Organization , I've been obsessed with interactive dataviz tools. While at ASU, I taught a course on the subject . Students…",
+      "date": "2026-12-17",
+      "topics": [
+        "claude",
+        "visualization"
+      ],
+      "description_html": "<p>Ever since I began writing <a href=\"https://www.philsimon.com/book-the-visual-organization/\"><em>The Visual Organization</em></a>, I've been obsessed with interactive dataviz tools. While at ASU, I taught <a href=\"https://www.philsimon.com/academia-courses/\">a course on the subject</a>. Students used T…</p>",
+      "_words": "can you a about i or the to tools ai and anything asu at been began by claude compelling course create dataviz determine easily either else even ever excel geek health how if interactive ive just make many obsessed on organization out powerbi project quick since speak stalwarts stories students subject tableau taught teach tell that theyre those time todays tokens type unnecessary us used users using visual visuals while with writing your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.philsimon.com/notion-page-inventory/",
+      "title": "How to Generate an Exhaustive Notion Page Inventory",
+      "description": "Notion has shipped myriad improvements to its core product over the years. For example, this past February, the company dropped Library . Think of it as a central…",
+      "date": "2026-12-08",
+      "topics": [
+        "notion"
+      ],
+      "description_html": "<p>Notion has shipped myriad improvements to its core product over the years. For example, this past February, the company dropped <a href=\"https://www.notion.com/help/manage-your-library?ref=philsimon.com\">Library</a>. Think of it as a central hub…</p>",
+      "_words": "as it library the notion pages to of users a access agents all allows an and browse by central click company core created describes dropped enlarge example exhaustive february for has have however hub image improvements is its lacks lets list more myriad notionai notions on over past product quickly recent sha shipped skills teamspace teamspaces that their think this useful years you",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "7": 2,
+        "9": 1
+      }
+    }
+  ]
+}

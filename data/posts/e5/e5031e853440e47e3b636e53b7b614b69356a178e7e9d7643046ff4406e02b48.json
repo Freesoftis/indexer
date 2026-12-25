@@ -1,0 +1,58 @@
+{
+  "url": "https://olshansky.info/index.xml",
+  "posts": [
+    {
+      "link": "https://olshansky.info/tix/2026-12-13-democracy-in-america/",
+      "title": "Democracy in America",
+      "description": "Patrick Collison is a modern-day Warren Buffett. I could list all the similarities I see in their behavior and personalities, but one thing sums it up for me.…",
+      "date": "2026-12-14",
+      "topics": [
+        "democracy",
+        "politicians"
+      ],
+      "description_html": "<p>Patrick Collison is a modern-day Warren Buffett.</p> <p>I could list all the similarities I see in their behavior and personalities, but one thing sums it up for me. <strong>Patrick…</strong></p>",
+      "_words": "i to in is all for had of on patrick the a america an and annual are aversion behavior buffett but capture ceo collison could course cultural cultures day democracy explanations forward his it letter list look many me modern moments one only opa other personalities planet post provoking reading reasons recent see shareholders similarities so sorts substack sums that their them thing this thought understandable up warren whose writing",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://olshansky.info/tix/2026-11-29-deciding-what-isnt-good-enough-yet/",
+      "title": "Deciding What Isn’t Good Enough Yet",
+      "description": "Simon Willison shared this quote from Graham Dumpleton, the creator of mod_wsgi, and it resonated with me. The AI may be doing a lot of the work on the surface, but…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<p>Simon Willison shared this quote from Graham Dumpleton, the creator of mod_wsgi, and it resonated with me.</p> <blockquote> <p>The AI may be doing a lot of the work on the surface, <strong>but d…</strong></p></blockquote>",
+      "_words": "the to and of a ai be dumpleton graham i is it me mod simon something with work would wsgi am as but choice creator deciding doing down enough for from getting good hard in isnt keep lifestyle lot may muru on out polishing prepared put quote resonated shared still surface that things this too trust turns twenty until useful via what willi willison wrong years yet you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://olshansky.info/tix/2026-12-05-software-and-simulation-theory/",
+      "title": "Software Applications: From scrambled eggs to cosmic simulations",
+      "description": "Is taste all that remains? How much digital ink has been spilled on this idea? Software has been commoditized. All that remains is taste. To a degree, it’s true.…",
+      "date": "2026-12-13",
+      "topics": [
+        "software",
+        "software-engineering"
+      ],
+      "description_html": "<h2>Is taste all that remains?</h2> <p>How much digital ink has been spilled on this idea?</p> <blockquote> <p>Software has been commoditized. All that remains is taste.</p></blockquote> <p>To a degree, it’s true. Ever…</p>",
+      "_words": "to is all has its software that and been build decide remains taste the through what a about apps bugs building but buying by commoditized countless degree digital dont even everyone favorite flows hand hard harder hours how idea importantly ink integratio more much my not now of on one someone spent spilled still things this thought true working write you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

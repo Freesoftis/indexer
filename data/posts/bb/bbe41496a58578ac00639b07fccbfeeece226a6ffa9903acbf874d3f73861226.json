@@ -1,0 +1,60 @@
+{
+  "url": "https://thegatewithbriancohen.com/feed/",
+  "posts": [
+    {
+      "link": "https://thegatewithbriancohen.com/briquette-in-new-orleans-restaurant-review/",
+      "title": "Briquette in New Orleans. Restaurant Review.",
+      "description": "We were in the mood for a good dinner during our business trip in New Orleans. Briquette seemed as though it would fit the bill that evening. It was within walking…",
+      "date": "2026-12-19",
+      "topics": [
+        "restaurants",
+        "hotels",
+        "pubs-and-bars"
+      ],
+      "description_html": "<p>We were in the mood for a good dinner during our business trip in New Orleans. Briquette seemed as though it would fit the bill that evening. It was within walking di…</p>",
+      "_words": "the briquette in new orleans a and is it of was which added an architecture as balconies bill bonus building business by casual complete contemporary dinner distance during evening features fit for good hilton hotel interior its kitchen located marked metal mood open our property restaurant riverside seemed signature style that though trip typical walking we were with within would wraparound yet",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://thegatewithbriancohen.com/cuverville-island-in-antarctica/",
+      "title": "Cuverville Island in Antarctica",
+      "description": "Cuverville Island was on the agenda for the morning of our second full day in Antarctica — and when I looked…",
+      "date": "2026-12-19",
+      "topics": [
+        "islands"
+      ],
+      "description_html": "<p>Cuverville Island was on the agenda for the morning of our second full day in Antarctica — and when I looked outs…</p>",
+      "_words": "the of and antarctica cuverville in island looked on our after agenda amazing appeared balcony both brilliant day first for from full gate i just little morning outside post promise second stateroom sunshine up very waking was weather when wind with",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://thegatewithbriancohen.com/behind-the-scenes-tour-of-yotel-london-city/",
+      "title": "Behind the Scenes Tour of YOTEL London City, Select by Hilton",
+      "description": "Whenever I think of YOTEL, I think of it as a convenient lodging option at select airports around the world — but then, I was…",
+      "date": "2026-12-19",
+      "topics": [
+        "hotels",
+        "london"
+      ],
+      "description_html": "<p>Whenever I think of YOTEL, I think of it as a convenient lodging option at select airports around the world — but then, I was invited…</p>",
+      "_words": "the of i select tour yotel a by city hilton hotel london property think was airport airports an appeared around as at behind but convenient first gate in invited is it lodging near nowhere obviously on option participate post scenes then to whenever which world",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

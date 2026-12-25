@@ -1,0 +1,59 @@
+{
+  "url": "https://www.franksonnenbergonline.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.franksonnenbergonline.com/blog/if-everythings-a-priority-then-nothings-a-priority/",
+      "title": "If Everything’s a Priority, Then Nothing’s a Priority",
+      "description": "Should your highest priorities receive the greatest share of your time, attention, and resources? Most of us would say “yes.” Yet our actions often paint a different…",
+      "date": "2026-12-15",
+      "topics": [
+        "prioritization",
+        "decision-making"
+      ],
+      "description_html": "<p>Should your highest priorities receive the greatest share of your time, attention, and resources? Most of us would say “yes.” Yet our actions often paint a different…</p>",
+      "_words": "we your of a and if priorities so to why 10 actions are as attention be but caught come different do doesnt dont easy efforts everything get greatest here highest hoped important in it its l logical lose make matters most often our paint picture priority rather receive resources say share should sight spreading successful than thats the then thin time together too trivial up us want ways whats wonder would yes yet you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.franksonnenbergonline.com/blog/the-10-pillars-of-self-leadership/",
+      "title": "The 10 Pillars of Self-Leadership",
+      "description": "Life is full of things beyond our control: An unexpected snowstorm that shuts everything down, a back injury that strikes at the worst possible moment, or traffic…",
+      "date": "2026-12-08",
+      "topics": [
+        "leadership"
+      ],
+      "description_html": "<p>Life is full of things beyond our control: An unexpected snowstorm that shuts everything down, a back injury that strikes at the worst possible moment, or traffic tha…</p>",
+      "_words": "you that the control life of as everything things your a all already an and are at back begins beyond can cant challenges choices course cultivate daily down frustrating full habits happens how influence injury is just late leadership makes moment navigate or our part possible respond rushing self shuts snowstorm strikes theyre those traffic unexpected us w way were when while worst",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.franksonnenbergonline.com/blog/dont-catch-someone-elses-crazy/",
+      "title": "Don’t Catch Someone Else’s Crazy",
+      "description": "Is it me, or have people become more mean-spirited these days? You don’t have to look far to see people ranting on social media, belittling others in public, or…",
+      "date": "2026-12-01",
+      "topics": [
+        "social-media",
+        "toxic-behavior"
+      ],
+      "description_html": "<p>Is it me, or have people become more mean-spirited these days? You don’t have to look far to see people ranting on social media, belittling others in public, or turni…</p>",
+      "_words": "you a and people have into like look on or that to what are attack attacks be become belittling beneath comments crazy criticize days debate disparage do dont enough far friendly how if impose in innocent is it matter me mean media more ones only opinions others personal political public ranting right say see servers should social spirited the their theirs them these they theyre treat turn turning werent",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://www.keithcirkel.co.uk/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.keithcirkel.co.uk/too-much-color/",
+      "title": "Too Much Color",
+      "description": "I've been working a lot on colours (or \"color\") in CSS, for csskit 's minifier. This gives me the unfortunate burden of now having Opinions™ about colours. I also…",
+      "date": "2026-03-09",
+      "topics": [
+        "colors"
+      ],
+      "description_html": "<p>I've been working a lot on colours (or \"color\") in CSS, for <a href=\"https://csskit.rs/\">csskit</a>'s minifier. This gives me the unfortunate burden of now having Opinions™ about colours. I also buil…</p>",
+      "_words": "the a colours in minifier 0 color csskit i is oklch precise this 304219 659432 about also and are bad been built burden can css currently during ecosystem enough fails for get gives has having hopes how ive just like lot me minify not now of on opinionstm or pass project rate rather s smarter some suite test tests that to trying unfortunate vanity ways wondered work working worst",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.keithcirkel.co.uk/bad-at-css/",
+      "title": "Bad At Css",
+      "description": "The wonderful people at nn1.dev invited me to talk at their January meetup. Below is the video of this: Powered by youtube embed video generator The slides are also…",
+      "date": "2026-02-02",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p>The wonderful people at <a href=\"https://nn1.dev/\">nn1.dev</a> invited me to talk at their January meetup. Below is the video of this:</p> <p>The <a href=\"https://www.keithcirkel.co.uk/bad-at-css-slides/\">slides are also available</a>. But below is the blog-posty ver…</p>",
+      "_words": "at the bad to css it as below i im is me my of that video 2024 also always and are available being blog but by can confidently couple dev embed even generator get github has hasnt html invited january javascript journey just meetup nn1 on past people point posty powered profile recently said say says slides so taken talk their this version was where wonderful years youtube",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.keithcirkel.co.uk/joining-mozilla/",
+      "title": "Joining Mozilla",
+      "description": "Today marks my first day in a new role: the DOM Core team at Mozilla. If you've read my prior post titled 100 patches to 5 browsers in 18 months then maybe this…",
+      "date": "2025-04-15",
+      "topics": [
+        "firefox",
+        "browsers"
+      ],
+      "description_html": "<p>Today marks my first day in a new role: the DOM Core team at Mozilla. If you've read my prior post titled <a href=\"https://www.keithcirkel.co.uk/100-patches-to-5-browsers-in-18-months/\">100 patches to 5 browsers in 18 months</a> then maybe this isn't…</p>",
+      "_words": "i the to a in it browsers for looking maybe my new post this wasnt 100 18 5 8 almost always am and answer at because been being call contributing core day doing dom first forward from has hired hopes if is isnt job line love marks months mozilla no of or out patches prior probably push read really role roles should spent surprise team that then titled today wanted was web y you youve",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

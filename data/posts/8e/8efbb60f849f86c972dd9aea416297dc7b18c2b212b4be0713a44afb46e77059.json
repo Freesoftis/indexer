@@ -1,0 +1,50 @@
+{
+  "url": "https://alan.is/feed/",
+  "posts": [
+    {
+      "link": "https://alan.is/insights/advisor-consultant-operator/",
+      "title": "Advisor, Consultant, or Operator: Which Kind of Help Do You Need?",
+      "description": "Before you hire outside help, know if you need…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "Before you hire outside help, know if you need a…",
+      "_words": "you hire advisor an and another bad before consultant engagements help if know most need one operator or outside start want when",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://alan.is/insights/michael-caine-the-ordinary-man-on-screen/",
+      "title": "Michael Caine, the Ordinary Man on Screen",
+      "description": "Michael Caine's passing hit harder than most. Here…",
+      "date": "2026-12-04",
+      "topics": [
+        "michael-caine"
+      ],
+      "description_html": "Michael Caine's passing hit harder than most. Here i…",
+      "_words": "the alfie and brought caines closer familys father films for from harder here hit is italian job me michael most my one passing than thank that to you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://alan.is/insights/why-hire-engineers-when-you-can-vibe-code-it-14-reasons/",
+      "title": "Why Hire Engineers When You Can Vibe Code It? 14 Reasons",
+      "description": "Why hire engineers when AI can build the app? 14…",
+      "date": "2026-11-26",
+      "topics": [
+        "vibe-coding",
+        "ai-coding"
+      ],
+      "description_html": "Why hire engineers when AI can build the app? 14…",
+      "_words": "a and 14 ai app build can coded compliance engineers from hire is not product prototype reasons scaling security support the to vibe when why",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

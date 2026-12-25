@@ -1,0 +1,64 @@
+{
+  "url": "https://www.physicsmatt.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "http://www.physicsmatt.com/blog/2026/9/14/paper-explainer-dark-radiation-sticks-together-dark-qcd-and-the-hubble-tension",
+      "title": "Paper Explainer: Dark Radiation Sticks Together: Dark QCD and the Hubble Tension",
+      "description": "This is an explainer for my new paper \"Dark Radiation Sticks Together: Dark QCD and the Hubble Tension\" with Rutgers postdocs Nico Fernandez and Eric Putney. In this…",
+      "date": "2026-09-16",
+      "topics": [
+        "particle-physics",
+        "cosmology",
+        "astronomy"
+      ],
+      "description_html": "<p>This is an explainer for my new paper <a href=\"https://arxiv.org/abs/2609.16120\">\"Dark Radiation Sticks Together: Dark QCD and the Hubble Tension\"</a> with Rutgers postdocs Nico Fernandez and Eric Putney. In this…</p>",
+      "_words": "dark the of a in physics this we and paper qcd sector that an are changing chromodynamics creating eric explainer fernandez for has history how hubble interactions is it long matter model modifies my new nico postdocs propose proposed putney quantum radiation resolves rutgers see self show similar some standing sticks te tension to together unfolds universe way which with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://www.physicsmatt.com/blog/2026/5/10/the-dumbest-thing-ive-read-this-week-ii-space-mirrors",
+      "title": "The Dumbest Thing I've Read This Week II: Space Mirrors",
+      "description": "I'm Sorry, But You Will Have To Do Math In The Future Mirrors in space are a dumb idea. Put that aside for a second. I want to talk about math, and how physicists…",
+      "date": "2026-05-11",
+      "topics": [
+        "math",
+        "ai-and-math"
+      ],
+      "description_html": "<h1>I'm Sorry, But You Will Have To Do Math In The Future</h1> <p>Mirrors in space are a dumb idea. </p> <p>Put that aside for a second.</p> <p>I want to talk about math, and how physicists use…</p>",
+      "_words": "to math and you are a be i in need or want why about across ai all arts as aside at because better but do drama dumb even for future get going have history how idea im its less liberal literate mathematically mirrors more ne new no of on part physicists process put sciences second skills some sorry space stuff talk than that the these they thought tools touch use using will with writing your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://www.physicsmatt.com/blog/2025/12/11/paper-explainer-clearpotential-revealing-local-dark-matter-in-three-dimensions",
+      "title": "Paper Explainer: ClearPotential: Revealing Local Dark Matter in Three Dimensions",
+      "description": "This is a paper explainer for my recent work with my graduate student Eric Putney, previous Rutgers postdoc (now at Institute of Basic Science in Korea), and my…",
+      "date": "2025-12-12",
+      "topics": [
+        "particle-physics",
+        "astronomy"
+      ],
+      "description_html": "<p>This is a paper explainer for my <a href=\"https://arxiv.org/abs/2512.09989\">recent work</a> with my graduate student Eric Putney, previous Rutgers postdoc (now at Institute of Basic Science in Korea), and my Rutge…</p>",
+      "_words": "the of and is my this a paper rutgers to about acceleration as at basic by colleague collective culmination david density earth eric explainer for gaia goal graduate gravitational here in institute ive korea larger mass measure measured milk motion near now papers postdoc potential previous project putney recent science series shih space stars student telescope use which with work written",
+      "_counts": {
+        "0": 9,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

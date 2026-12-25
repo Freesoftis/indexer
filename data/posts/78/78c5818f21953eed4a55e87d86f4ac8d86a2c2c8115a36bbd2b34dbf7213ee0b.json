@@ -1,0 +1,57 @@
+{
+  "url": "https://www.ciccarello.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.ciccarello.me/posts/2026/12/18/wm-lib/",
+      "title": "Short Note",
+      "description": "Announcing a new webmention library for Node.js! I’ve published version 3.0.0 of @aciccarello/webmention on npm. This is a project inspired by Remy Sharp’s…",
+      "date": "2026-12-18",
+      "topics": [
+        "javascript",
+        "npm",
+        "rss"
+      ],
+      "description_html": " <p>Announcing a new webmention library for Node.js! I’ve published <a href=\"https://github.com/aciccarello/wm/releases/tag/v3.0.0\">version 3.0.0</a> of <a href=\"https://www.npmjs.com/package/@aciccarello/webmention\">@aciccarello/webmention</a> on npm. This is a project inspired by <a href=\"https://remysharp.com/\">Remy Sharp’s</a> <a href=\"https://www.npmjs.com/package/@remy/webmention\">@remy/webm…</a></p>",
+      "_words": "webmention 0 a also and but dropped feeds for is ive npm of on remy this 3 about aciccarello alert all announcing app be by dependencies easier excited favor focusing functionality h i im in inspired js library maintenance make microformats modern more nearly new node noise package parsing project published reduce removed reworked rss sharps should simpler some support the there to version web which",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.ciccarello.me/posts/2026/12/17/holiday-flights/",
+      "title": "Photo Post",
+      "description": "I got some great photos during my 3 flights this trip. It’s always fascinating to see the world from above. Buildings look insignificant. Mountains manage to look…",
+      "date": "2026-12-17",
+      "topics": [
+        "photography",
+        "lakes"
+      ],
+      "description_html": " <p>I got some great photos during my 3 flights this trip. It’s always fascinating to see the world from above. Buildings look insignificant. Mountains manage to look bot…</p>",
+      "_words": "the i and of to both locations look on recognized some 3 70 a above always bigger breckenridge buildings color dillon drive during effect emerald even fascinating flight flights from got great ground in insignificant is its joshua lake lakes later like looked manage matchin morena most mountains my near past photos point reservoir see shape smaller this tree trip up used visible water we world",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.ciccarello.me/posts/2026/11/28/sidewalk-stains/",
+      "title": "Photo Post",
+      "description": "The rain and leaves made these cool stains on the…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <p>The rain and leaves made these cool stains on the sid…</p>",
+      "_words": "the nbsp also and bridge com cool eh fam fun instagram leaves little made near on posted rain sidewalk stains swing these to walk with www",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

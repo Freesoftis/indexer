@@ -1,0 +1,60 @@
+{
+  "url": "https://point.free/atom.xml",
+  "posts": [
+    {
+      "link": "https://point.free/blog/bootstrap-failed/",
+      "title": "Stepping Back from the NixOS Moderation Bootstrap Process",
+      "description": "I almost didn’t post this. But I’ve seen how others have represented this issue in public and semi-public channels, and I felt it was good to both correct the…",
+      "date": "2026-08-08",
+      "topics": [
+        "nix",
+        "politics",
+        "elections"
+      ],
+      "description_html": "<p>I almost didn’t post this. But I’ve seen how others have represented this issue in public and semi-public channels, and I felt it was good to both correct the record,…</p>",
+      "_words": "the and my not this an as i im of on post public that to a accurate almost also anyone both but channels closing correct didnt distance do door e electorate ensure failures felt from good hand has have how ill in issue it ive later misrepresent misrepresented moderation one or others perspective please position record reiterate represented sc second seen semi silence so themselves use using view was",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://point.free/blog/terminology-beyond-the-nixos-trademark/",
+      "title": "Terminology beyond the NixOS Trademark",
+      "description": "A quick one. NixOS recently got a trademark. Awesome. Now what. As a governance insider, I’ll give you a general gist of what this likely means: Using the word…",
+      "date": "2026-08-04",
+      "topics": [
+        "nix"
+      ],
+      "description_html": "<p>A quick one. NixOS recently got a trademark. Awesome. Now what.</p> <p>As a governance insider, I’ll give you a general gist of what this likely means:</p> <ul> <li>Using the word <em>“NixOs…</em></li></ul>",
+      "_words": "a nixos using be for is of the this what advice ai albeit also as avoid awesome best can cases conflict confusion course foundation general generally get gist give got governance gu id ill in insider it just legal likely logo may means nix nixos++ no not now official one only or permitted product products projects quick recently rewrite similar so some there trademark treatment used when with wont word you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://point.free/blog/the-ai-bioweapon-risk-isnt-jailbreaks/",
+      "title": "The AI bioweapon risk isn't jailbreaks",
+      "description": "What a Danish threat assessment gets right about AI I read Det biologiske trusselsbillede 2026 , published this summer by the Centre for Biosecurity and…",
+      "date": "2026-07-25",
+      "topics": [
+        "ai-regulation",
+        "ai-risks"
+      ],
+      "description_html": "<h3>What a Danish threat assessment gets right about AI</h3> <p>I read <em>Det biologiske trusselsbillede 2026</em>, published this summer by the <a href=\"https://www.biosikring.dk\">Centre for Biosecurity and Biopreparednes…</a></p>",
+      "_words": "the and a assessment i is right to 2020 2026 about ai alignment alre already are artificial at biological biologiske biopreparedness biosecurity brings by care cbb centre circles danish denmarks det first for gets guardrails here holistic in institut intelligence it its made man more national now of on perspective published read reason seen serum since statens summer than that think this threat threats trusselsbillede typically update what",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    }
+  ]
+}

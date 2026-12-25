@@ -1,0 +1,61 @@
+{
+  "url": "https://widdershins.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://widdershins.verja.net/end-of-year-what-i-found-what-i-liked-and-what-sucked/",
+      "title": "2026... What I Built, What I Lost and What I Learned",
+      "description": "Well, 2026 is quickly approaching its end. It's been a turbulent year for me, and I think for the rest of the world too. So, I thought I would hit the high points,…",
+      "date": "2026-12-17",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>Well, 2026 is quickly approaching its end. It's been a turbulent year for me, and I think for the rest of the world too.</p> <p>So, I thought I would hit the high points, gi…</p>",
+      "_words": "the i to for of it me year a and its that things this 2026 after an approaching as ass be been big close comes deserve discovered end find give have high hit honest is joy last love more most on points professional quickly rediscovering reflect rest so some sp spent struggling sucked tech ten think thirty thought too turbulent was well when world would yeah years",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://widdershins.verja.net/re-re-software-is-not-a-moral-contract/",
+      "title": "RE: re: software is not a moral contract",
+      "description": "Back in October I wrote \" Nobody Cares That You're Leaving Proton .\" Yesterday I read this response to Yee Chie's \" re: software is not a moral contract ,\" and while…",
+      "date": "2026-12-14",
+      "topics": [
+        "ethics",
+        "companies"
+      ],
+      "description_html": "<p>Back in October I wrote \"<a href=\"https://widdershins.verja.net/nobody-cares-that-youre-leaving-proton/\">Nobody Cares That You're Leaving Proton</a>.\" Yesterday I read this response to Yee Chie's \"<a href=\"https://blog.avas.space/software-moral-contract-reply/\">re: software is not a moral contract</a>,\" and while it i…</p>",
+      "_words": "i a and it to about back in isnt moral not on that the they what admit aimed argued at author away background can cares check chies chunk companies company contract especially every for from give good is leaving me money nobody october of overlaps part post proton pushes re read response run software superiority switches theyre this upfront wanting when while why with wrote yee yesterday youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://widdershins.verja.net/re-drawing-a-line-on-ai/",
+      "title": "RE: Drawing a line on AI",
+      "description": "I read this post over on onlinegoddess.net and found myself nodding along the whole way through. Honestly, it was refreshing. It's rare these days to find someone…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-hype",
+        "ai-writing"
+      ],
+      "description_html": "<p>I read <a href=\"https://onlinegoddess.net/2026/12/drawing-a-line-on-ai/\">this post over on onlinegoddess.net</a> and found myself nodding along the whole way through. Honestly, it was refreshing. It's rare these days to find someone tal…</p>",
+      "_words": "the it to and her its of on that thats this through was a about ai along answers crept curated days earth either end find found going has honestly i into is isnt kind life lists little myself net nodding none notification onlinegoddess or over phone playlist point post quick rare read refreshing screaming search selling shattering she someone stuff summaries supposed talking these way ways what who whole world",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

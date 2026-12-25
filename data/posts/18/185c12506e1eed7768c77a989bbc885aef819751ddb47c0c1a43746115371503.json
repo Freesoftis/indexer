@@ -1,0 +1,57 @@
+{
+  "url": "https://www.devingaffney.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.devingaffney.com/the-knowledge-is-at-the-edges/",
+      "title": "The Knowledge Is at the Edges",
+      "description": "Mercury ran a profile of me last week, written by Brooke Jackson-Glidden , which is generous and gets the thing I care about right. The part worth extending is the…",
+      "date": "2026-09-12",
+      "topics": [
+        "knowledge",
+        "journalism"
+      ],
+      "description_html": "<p>Mercury <a href=\"https://mercury.com/blog/devin-gaffney-graze-social-founder-flipboard?ref=devingaffney.com\">ran a profile of me</a> last week, written by <a href=\"https://mercury.com/blog/authors/brooke-jackson-glidden?ref=devingaffney.com\">Brooke Jackson-Glidden</a>, which is generous and gets the thing I care about right. The part worth extending is the mec…</p>",
+      "_words": "which a by the about are feed gets is mls of somebody who worth accounts actually afternoon an and beat brooke built care central encodes ever every extending generous glidden graze i its jackson judgments knows last maintained me mechanism mercury more noise part profile ran ranking reading reliably right rumors set subject system than thing transfer waste watches week whole will writers written your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.devingaffney.com/graze-is-joining-flipboard/",
+      "title": "Graze is joining Flipboard",
+      "description": "Almost two years ago I wrote a post here about a repo called sky-feeder , which at the time was about four days old and consisted mostly of a JSON schema and a great…",
+      "date": "2026-08-26",
+      "topics": [],
+      "description_html": "<p>Almost two years ago I wrote <a href=\"https://www.devingaffney.com/algorithmic-feeds-on-bluesky/\">a post here about a repo called sky-feeder</a>, which at the time was about four days old and consisted mostly of a JSON schema and a great d…</p>",
+      "_words": "and a the be that to about of was able ago almost arbitrarily assembling at blocks boolean building called chain checks classifiers consisted days deal declarative engin enough eventually feeder feeds filters four full great here i idea if json logic ml mostly need nested old optimism ought people post primitive regex repo schema should similarity sky them time together two vector were which with wouldnt wrote years you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.devingaffney.com/algorithmic-feeds-on-bluesky/",
+      "title": "The Future is Algorithmic Feeds on Bluesky",
+      "description": "If the original sin of Web 1.0 was the pop-up ad , the original sin of web 2.0 was the move to algorithmic feeds. Opaque optimization strategies aimed at maximizing…",
+      "date": "2024-11-08",
+      "topics": [
+        "the-web"
+      ],
+      "description_html": "<p>If the original sin of Web 1.0 was the <a href=\"https://www.theatlantic.com/technology/archive/2014/08/advertising-is-the-internets-original-sin/376041/?single_page=true&amp;ref=devingaffney.com\">pop-up ad</a>, the original sin of web 2.0 was the move to algorithmic feeds. Opaque optimization strategies aimed at maximizing pr…</p>",
+      "_words": "the of was 0 and as at original sin web what 1 2 about ad aimed algorithmic an apps became billed bubbles c catalyst chambers concept discourse dorm echo externally feed feeds filter for goods have if increasingly its large leveraged maximizing move now once opaque optimization otherwise php pop private projects proof public rails revenue room sake spawning strategies to toxic unprecedented up were writ zenith",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

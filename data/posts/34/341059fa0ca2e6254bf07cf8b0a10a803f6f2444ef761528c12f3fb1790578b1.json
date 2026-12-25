@@ -1,0 +1,57 @@
+{
+  "url": "https://brookeallen.com/feed/",
+  "posts": [
+    {
+      "link": "https://brookeallen.com/2026/12/15/how-to-write-like-me/",
+      "title": "How to Write Like Me",
+      "description": "Does AI Know How to Write Like You? I asked ChatGPT if it was aware of the difference between me and a female author named Brooke Allen . Brooke Allen. It said it…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": " <h2>Does AI Know How to Write Like You?</h2> <p>I asked ChatGPT if it was aware of the difference between me and a female author named <a href=\"https://www.encyclopedia.com/arts/educational-magazines/allen-brooke-1956\">Brooke Allen</a>. Brooke Allen. It said it was.…</p>",
+      "_words": "it the and asked i of said to a allen brooke guide had how if like on pretraining was write ai alone author aware based been between both br chatgpt could cuff difference do does female following for gemini google hers in insufficient know me my named off pretrained produce produced questions rather same than that then us voice work writing you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "8": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://brookeallen.com/2026/11/29/how-well-does-your-chatbot-know-you/",
+      "title": "How well does your chatbot know you?",
+      "description": "Book recommendations from Fetch, my generic chatbot, and Alex, my co-author at AlexBakerloo.com . To find out how well your chatbot knows you, ask it to recommend a…",
+      "date": "2026-11-29",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <p>Book recommendations from Fetch, my generic chatbot, and Alex, my co-author at <a href=\"https://AlexBakerloo.com\">AlexBakerloo.com</a>.</p> <h3>To find out how well your chatbot knows you, ask it to recommend a bo…</h3>",
+      "_words": "a book my to your by change chatbot from it life recommend that the will 30 65 73 alex alexbakerloo and ask asked at author bot bots chatbots co cody collier com companies discusses fetch find for frankl generic hassids he how i knows mans meaning of out piece post prompt r read recommendations recommended ruben search substack time try unpopular viktor well where who with you yourself",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://brookeallen.com/2026/10/16/yes-to-kings-no-to-tyrants/",
+      "title": "Yes to Kings (No to Tyrants)",
+      "description": "The American “No Kings” protests was rebranded as “No Tyrants” or “No Dictators “ in certain foreign countries where adorable monarchs contribute greately to the…",
+      "date": "2026-10-16",
+      "topics": [
+        "monarchy",
+        "us-presidents"
+      ],
+      "description_html": " <p><strong>The American “No Kings” protests was rebranded as “No Tyrants” or “No Dictators</strong>“<strong> in certain foreign countries where adorable monarchs contribute greately to the touri…</strong></p>",
+      "_words": "no to and in kings the tyrants adorable allowances american americas any as be beautiful big certain contribute could countries dictators different exchange executive explains for foreign generous greately healthcare how i industry it lets lifetime make monarchs most my one or order people political power powerful president propose proposed protests rebranded reward royal should their titles tourism trump was we wealth where why with yes",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

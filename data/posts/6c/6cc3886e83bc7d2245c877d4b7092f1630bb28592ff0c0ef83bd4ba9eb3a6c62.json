@@ -1,0 +1,59 @@
+{
+  "url": "https://batsov.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://batsov.com/articles/2026/12/15/why-wont-my-mac-go-to-sleep/",
+      "title": "Why Won’t My Mac Go to Sleep?",
+      "description": "For a while now my MacBook has refused to go to sleep on its own. I’d leave it idle for an hour, come back and the display would still be on, happily burning through…",
+      "date": "2026-12-15",
+      "topics": [
+        "suspend-and-wake"
+      ],
+      "description_html": "<p>For a while now my MacBook has refused to go to sleep on its own. I’d leave it idle for an hour, come back and the display would still be on, happily burning through…</p>",
+      "_words": "the i it on to a and for id in 1 actually an annoyances annoyed any asked back battery be burning claude closing code come completely display enough entirely finally fine go got had happily has hour idle if ignores ignoring into its just kept leave lid look macbook middle most my not now of one own passing problem refused session sleep small so something still thats through today true unrelated was way while worked would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://batsov.com/articles/2026/12/07/updating-all-git-repos-in-a-folder/",
+      "title": "Updating All Git Repos in a Folder",
+      "description": "I often switch between two computers, and every time I do I’m greeted by a bunch of Git repos that are a few days (or weeks) behind. I typically keep related…",
+      "date": "2026-12-07",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>I often switch between two computers, and every time I do I’m greeted by a bunch of Git repos that are a few days (or weeks) behind. I typically keep related projects…</p>",
+      "_words": "a i one time to and by git in or projects repos that after are behind between breaks built bunch but command computers days discovering do doesnt e every everything faster few find folder for forgotten from g go greeted have im it its just keep l of often only parent pull related shell simple simply single so something switch sync than the there this two typically under useful visiting weeks work youve",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://batsov.com/articles/2026/11/05/neocaml-0-11-oxcaml-indentation-styles-and-odoc/",
+      "title": "Neocaml 0.11: OxCaml, Indentation Styles, and odoc",
+      "description": "I’m happy to announce that neocaml 0.11 is out! I never got around to writing about 0.10, which was mostly about neocaml-utop (a utop backend that talks to utop via…",
+      "date": "2026-11-05",
+      "topics": [
+        "ocaml",
+        "software-releases"
+      ],
+      "description_html": "<p>I’m happy to announce that <a href=\"https://github.com/bbatsov/neocaml/releases/tag/v0.11.0\">neocaml 0.11</a> is out! I never got around to writing about 0.10, which was mostly about <code>neocaml-utop</code> (a <a href=\"https://github.com/ocaml-community/utop\"><code>utop</code></a> backend that talks to <code>utop</code> via i…</p>",
+      "_words": "0 a is that to utop 1 11 about and around as but for its neocaml out support 10 announce any backend before better by changelog corner different docum editor got grand happy i im in indentation it ive just long lot me mostly much native never now of oxcaml pretending protocol release stand stopped story styles talks the there theres things three twice via was which writing",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

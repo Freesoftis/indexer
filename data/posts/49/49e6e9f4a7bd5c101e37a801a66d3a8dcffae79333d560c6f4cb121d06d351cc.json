@@ -1,0 +1,59 @@
+{
+  "url": "https://molily.de/feed.xml",
+  "posts": [
+    {
+      "link": "https://molily.de/web-dev-education/",
+      "title": "The death of web development education",
+      "description": "In a personal blog post, Baldur Bjarnason describes how he worked in various fields and positions: as an author, publisher, consultant, developer, educator, as well…",
+      "date": "2026-09-13",
+      "topics": [
+        "the-web"
+      ],
+      "description_html": "<p>In a personal blog post, <a href=\"https://www.baldurbjarnason.com/2026/the-story-of-this-blog-so-far/\">Baldur Bjarnason describes</a> how he worked in various fields and positions: as an author, publisher, consultant, developer, educator, as well a…</p>",
+      "_words": "as for in the a and creative of too adding alienate an are author baldur bjarnason blog communities conception considered consultant describes developer do economically educator either example field fields fit he how injury insult interdisciplinary into job jobs long narrow none not or people personal positions post producer publisher radio respective t technical term their these to tv various viable well were who worked you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://molily.de/safe-websurfing/",
+      "title": "My practical approach to surfing the web safely",
+      "description": "The web is a dangerous place. While modern browser security architecture protects against many threats, security vulnerabilities are found and fixed every day.…",
+      "date": "2026-08-18",
+      "topics": [
+        "the-web",
+        "security",
+        "browsers"
+      ],
+      "description_html": "<p>The web is a dangerous place. While modern browser security architecture protects against many threats, security vulnerabilities are found and fixed every day. Throug…</p>",
+      "_words": "and security are many on our sites the threats a accessibility across ads against ai arbitrary architecture browser browsing but can chatbots code cookie dangerous data day every execute exploits fixed found history invade is machine malicious modern more mundane notices oligarchs overlays place popups privacy protects read send tech there through to track trackers us user users vulnerabilities web websites while",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://molily.de/bookmarking-tool/",
+      "title": "My bookmarking tool",
+      "description": "The most important online tool I use is a bookmarking service. I’ve been collecting more than 41,000 bookmarks over the course of 17 years. And these are only the…",
+      "date": "2026-08-07",
+      "topics": [
+        "bookmarks"
+      ],
+      "description_html": "<p>The most important online tool I use is a bookmarking service. I’ve been collecting more than 41,000 bookmarks over the course of 17 years. And these are only the one…</p>",
+      "_words": "the and bookmarks i that an are collecting in of these 000 17 41 6 a archive b been bookmarking course discussed document exports frequented important imports invaluable is ive journal life listened me more most my numerous ones online only opera over personal preoccupied read relocations represent service so spaces started survived than they to tool topics use watched were what years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

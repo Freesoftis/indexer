@@ -1,0 +1,60 @@
+{
+  "url": "https://sekor.eu.org/index.xml",
+  "posts": [
+    {
+      "link": "https://sekor.eu.org/note/patch-things-up/",
+      "title": "patch things up",
+      "description": "# create a patch (pick one) git diff src/style.css > my.patch # uncommitted changes git diff HEAD~1 -- src/style.css > my.patch # vs previous commit git diff…",
+      "date": "2026-11-25",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<pre><code># create a patch (pick one)\ngit diff src/style.css &gt; my.patch # uncommitted changes\ngit diff HEAD~1 -- src/style.css &gt; my.patch # vs previous commit\ngit diff origin/m…</code></pre>",
+      "_words": "style css src patch diff my git a orig tmp label u vs 1 apply b back before changes commit copy cp create edit editing github head main needs of one origin original pick previous r revert the uncommitted up without",
+      "_counts": {
+        "0": 12,
+        "1": 9,
+        "3": 6,
+        "4": 5,
+        "6": 4,
+        "7": 3,
+        "10": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://sekor.eu.org/note/change-firefox-tabs-back-to-square-corners/",
+      "title": "Change Firefox tabs back to square corners",
+      "description": "How do I change the tabs back to square corners? Type about:config in the…",
+      "date": "2026-10-28",
+      "topics": [
+        "browser-tabs"
+      ],
+      "description_html": "<p>How do I change the tabs back to square corners?</p> <p>Type <code>about:config</code> in the…</p>",
+      "_words": "to change the 1608888 about address and back bar browser click config corners do double en enabled false for how https i in it its mozilla nova org questions search square support tabs type us value",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://sekor.eu.org/note/push-to-multiple-git-remotes/",
+      "title": "Push to multiple git remotes with one command",
+      "description": "Push to multiple git remotes with one command I keep my main repo on a self-hosted server and mirror it to GitHub. Two remotes, one command. 1. Add the remotes git…",
+      "date": "2026-10-20",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p><strong>Push to multiple git remotes with one command</strong></p> <p>I keep my main repo on a self-hosted server and mirror it to GitHub. Two remotes, one command.</p> <p><strong>1. Add the remotes</strong></p> <pre><code>git re…</code></pre>",
+      "_words": "git add github repo alias push remote remotes to aurcade command in one pushall the user 1 2 2222 a all an and both check com compl config even gitconfig hosted i it keep main mirror multiple my myserver now on only or org pushes repos self server shows ssh tab this two up v with",
+      "_counts": {
+        "0": 12,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "16": 1
+      }
+    }
+  ]
+}

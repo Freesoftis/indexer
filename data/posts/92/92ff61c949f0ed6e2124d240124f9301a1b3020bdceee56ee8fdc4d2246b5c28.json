@@ -1,0 +1,64 @@
+{
+  "url": "https://frostyx.cz/feed",
+  "posts": [
+    {
+      "link": "http://frostyx.cz/posts/fuck-your-bloatware-i-m-off-to-grapheneos",
+      "title": "Fuck your bloatware, I'm off to GrapheneOS",
+      "description": "Pardon my language, but I am fed up with this bullshit, and I refuse to entertain it any longer. In the past, I used the lowest of the low-tier phones and had zero…",
+      "date": "2026-12-16",
+      "topics": [
+        "smartphones",
+        "android"
+      ],
+      "description_html": "<p>Pardon my language, but I am fed up with this bullshit, and I refuse to entertain it any longer. In the past, I used the lowest of the low-tier phones and had zero ex…</p>",
+      "_words": "i the of that to a and but in it so 8a ago am an any are as bullshit buy cannot currently daily decided device did drive entertain every expectations extra fed google had hardware having hope is just language longer low lowest me mid my needed new not now once only pardon past pay phone phones pixel range re refuse released replacing shit telling them they this tier two up upper used was which with year years you zero",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "http://frostyx.cz/posts/running-fedora-review-on-every-commit",
+      "title": "Running fedora-review on every commit",
+      "description": "I think we should automatically run the fedora-review tool for every PR and every commit in the Fedora DistGit . I talked about this idea on the Fedora Podcast and…",
+      "date": "2026-12-05",
+      "topics": [
+        "fedora",
+        "git",
+        "reviewing"
+      ],
+      "description_html": "<p>I think we should automatically run the <a href=\"https://forge.fedoraproject.org/packaging/FedoraReview\">fedora-review</a> tool for every PR and every commit in the <a href=\"https://src.fedoraproject.org/\">Fedora DistGit</a>. I talked about this idea on the <a href=\"https://youtu.be/m59OdC3BLp0?t=1763\">Fedora Podcast</a> and <a href=\"https://discussion.fedoraproject.org/t/running-fedora-review-on-every-commit/178858\">Fed…</a></p>",
+      "_words": "the fedora and to a on review any distgit every for i it like pr this about ago automatically be before but can chance comment commit community demand discussion everyone feature first give id idea in inflicting is issues now packager podcast potential propo ready report run shipped should some talked think time tool trigger try type unsuspecting upon we you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "http://frostyx.cz/posts/fedora-review-service-got-hacked",
+      "title": "Fedora Review Service got hacked",
+      "description": "TL;DR: Everything is fine, no user data was compromised, no action is required. The Fedora Review Service listens for updates on package review tickets,…",
+      "date": "2026-12-05",
+      "topics": [
+        "fedora",
+        "data-breaches"
+      ],
+      "description_html": "<p>TL;DR: Everything is fine, no user data was compromised, no action is required.</p> <p>The <a href=\"https://github.com/FrostyX/fedora-review-service\">Fedora Review Service</a> listens for updates on package review tickets, automatically…</p>",
+      "_words": "the review on a and fedora is no package service this was action ago an archaic automatically builds by ci compromised copr couple data days done dr ethical everything fine for fortunately from give got hack hacked i in kultekin listens mortem of our over ozgun packages post process proposed provides required rudimentary runs situation them tickets tl to tool updates user wakefield wanted who you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "url": "https://hoskinsoncharles.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://hoskinsoncharles.blogspot.com/2025/12/what-horizon-kept.html",
+      "title": "What the Horizon Kept",
+      "description": "The old fisherman said, “The ocean’s too quiet,” and I knew he didn’t mean calm. He said it the way you talk about a winch that slips once and then pretends it didn’t. Nets came up intact and empty. Not torn, not fouled—just empty, as though we’d…",
+      "date": "2025-12-26",
+      "topics": [
+        "oceans"
+      ],
+      "_words": "and the didnt empty he it not said a about as calm came fisherman fouled i intact just knew mean nets oceans old once pretends quiet slips talk that then though too torn up way wed winch you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://hoskinsoncharles.blogspot.com/2021/12/i-cant-believe-its-not-buddhism-my-week.html",
+      "title": "I Can't Believe It's not Buddhism: My Week Long Journey through Silent Mindfulness",
+      "description": "Being the CEO of a technology company in the Cryptocurrency space is a brutal affair. There is really nothing like the 24/7 blast of information, scandals, new protocols, concepts ranging from NFTs and the metaverse to a constantly changing…",
+      "date": "2021-12-18",
+      "topics": [
+        "buddhism"
+      ],
+      "_words": "the a is of 24 7 affair and being blast brutal ceo changing company concepts constantly cryptocurrency from in information like metaverse new nfts nothing protocols ranging really scandals space technology there to",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://hoskinsoncharles.blogspot.com/2018/07/brief-lessons-from-being-ceo-in.html",
+      "title": "Brief Lessons from Being a CEO in the Cryptocurrency Space",
+      "description": "Professionally, I've been in the space since 2013 and almost all of that experience has been in some form of a leadership role (usually the CEO or director of something). After some reflections- thanks to my many long haul flights crossing either…",
+      "date": "2018-07-03",
+      "topics": [
+        "cryptocurrency"
+      ],
+      "_words": "of been in some the 2013 a after all almost and ceo crossing director either experience flights form has haul ive leadership long many my or professionally reflections role since something space thanks that to usually",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    }
+  ]
+}

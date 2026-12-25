@@ -1,0 +1,60 @@
+{
+  "url": "https://jonnyzzz.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jonnyzzz.com/blog/2026/11/20/complexity-abstractions/",
+      "title": "Disposable Software – Abstractions Are the Complexity?",
+      "description": "In the previous post we discussed whether rewriting software could become cheaper than maintaining it. This time I want to look at abstractions . Abstractions…",
+      "date": "2026-11-20",
+      "topics": [
+        "abstraction",
+        "software-engineering",
+        "http"
+      ],
+      "description_html": "<p>In the <a href=\"https://jonnyzzz.com/blog/2026/11/18/rewriting-cheaper-than-maintaining/\">previous post</a> we discussed whether rewriting software could become cheaper than maintaining it. This time I want to look at <a href=\"https://en.wikipedia.org/wiki/Abstraction_(computer_science)\">abstractions</a>.</p> <h2>Abstractions</h2> <p>Software…</p>",
+      "_words": "the abstractions it of to a browser http in page software with and at basic become cheaper consider content could deals discussed engine engineering fetch for full graphics html i internet is isolation javascript look maintaining many next on over phone post previous process render rewriting runs some starts tcp than things this time uses usually version want we whether which you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jonnyzzz.com/blog/2026/11/18/rewriting-cheaper-than-maintaining/",
+      "title": "What If Rewriting Software Becomes Cheaper Than Maintaining It?",
+      "description": "Today I was discussing the cost of maintaining software with a friend. We both come from software engineering backgrounds. We quickly started talking about…",
+      "date": "2026-11-18",
+      "topics": [
+        "software",
+        "ai-coding"
+      ],
+      "description_html": "<p>Today I was discussing the cost of maintaining software with a friend. We both come from software engineering backgrounds. We quickly started talking about architectu…</p>",
+      "_words": "we a it and for in software someone that the was about again an application architecture assume backgrounds becomes both builds can cheaper code come company cost design discussing engineering expensive experience friend from getting happens i if imagine is just maintain maintainability maintaining of our project quickly reporting seasonal so started talking then today way what whether with wondered works writing years your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://jonnyzzz.com/blog/2026/09/27/my-software-could-have-been-a-skill/",
+      "title": "My Software Could Have Been a Skill: Stevedore",
+      "description": "Stevedore has been running my services for almost a year. I never used it myself. I have not seen the code either. It could have been a Skill. Updated in November…",
+      "date": "2026-09-27",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>Stevedore has been running my services for almost a year. I never used it myself. I have not seen the code either. It could have been a Skill.</p> <p><em>Updated in November 202…</em></p>",
+      "_words": "i a it to and at been containers have home manage my services the with year 16gb 2026 about ago all almost as code could devices either for got ha had has how in into kubernetes mainly more myself never not november of on other pi quickly ram raspberry realized reflections run running scale seen several skill started starts stevedore story such systems that this tvs updated used was when",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "16": 1
+      }
+    }
+  ]
+}

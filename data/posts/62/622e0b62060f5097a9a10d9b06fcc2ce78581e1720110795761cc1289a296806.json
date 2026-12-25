@@ -1,0 +1,57 @@
+{
+  "url": "https://erkan.se/feed/",
+  "posts": [
+    {
+      "link": "https://erkan.se/are-we-overcomplicating-content-optimization-for-ai-search/",
+      "title": "Are We Overcomplicating Content Optimization for AI Search?",
+      "description": "AI has ignited the world of search optimization with new tools, functionality and an ever-growing list of requirements. Thinking back to how content optimization…",
+      "date": "2026-10-28",
+      "topics": [
+        "ai-search"
+      ],
+      "description_html": " <p>AI has ignited the world of search optimization with new tools, functionality and an ever-growing list of requirements. Thinking back to how content optimization work…</p>",
+      "_words": "of did the years ago back have i just my optimization really to we 10 a ai an and answers career colleagues compared content couple development easy even ever for functionality growing has how if ignited insane into it list looking makes me more most new not or overcomplicate pace question realised requirements search so than that then they things thinking three today tools was wer with worked world",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://erkan.se/keyword-research-with-mcp-and-claude-code-is-a-game-changer/",
+      "title": "Keyword Research With MCP and Claude Code Is a Game Changer",
+      "description": "Keyword research is actually more useful when you stop treating it as a process for finding individual keywords to optimise individual pages for. Instead, keyword…",
+      "date": "2026-09-13",
+      "topics": [
+        "search"
+      ],
+      "description_html": " <p>Keyword research is actually more useful when you stop treating it as a process for finding individual keywords to optimise individual pages for. Instead, keyword dat…</p>",
+      "_words": "for a keyword actually as becomes individual is it should the this topics what which act and architecture are can cover data does finding guiding instead interesting keywords large longer more no on optimise page pages particularly people process question rank research searching simply site star stop supports those to treating understanding useful website websites when whether you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://erkan.se/why-seo-audits-dont-turn-into-results/",
+      "title": "Why SEO Audits Don’t Turn Into Results",
+      "description": "I have seen it too many times. An audit is delivered, either externally or internally, followed by a few meetings where everyone agrees that something should be…",
+      "date": "2026-09-06",
+      "topics": [
+        "audits",
+        "seo"
+      ],
+      "description_html": " <p>I have seen it too many times. An audit is delivered, either externally or internally, followed by a few meetings where everyone agrees that something should be done.…</p>",
+      "_words": "the and a be findings is might to work agree agrees an anyone au audit before but by can changes decide delivered developers done either everyone experience explain externally few followed get happens has have i implementing in internally investigate it left lot many matters meetings my nothing of or prioritised recommendations seen should someone something start still team that them then there times too valid what where with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

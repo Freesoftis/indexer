@@ -1,0 +1,44 @@
+{
+  "url": "https://cheztervargas.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://cheztervargas.com/notes/20261219210355/",
+      "title": "📝 19 December 2026 // Entry 01",
+      "description": "I am so happy to have witnessed the end of Final…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "I am so happy to have witnessed the end of Final Li…",
+      "_words": "i life the to absolute am are catch cinema end final from happy have martyn need of on past pov rsquo s seasons series so up witnessed",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://cheztervargas.com/notes/20261218180146/",
+      "title": "📝 18 December 2026 // Entry 01",
+      "description": "I should have a sit with myself soon and just take a whole…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "I should have a sit with myself soon and just take a whole afternoon…",
+      "_words": "a and bookmarks my whole adding afternoon are around browser day entries even getting have here i just messy myself new or organising page should sit soon take things to with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://cheztervargas.com/notes/20261217164022/",
+      "title": "❤️ 17 December 2026 // Entry 02",
+      "description": "Chezter…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>Chezter like…</p>",
+      "_words": "chezter friends internet liked xkcd",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

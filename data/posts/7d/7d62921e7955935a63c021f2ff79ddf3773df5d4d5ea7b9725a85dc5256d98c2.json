@@ -1,0 +1,60 @@
+{
+  "url": "https://www.exakat.io/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.exakat.io/php-frameworks-are-moving-into-the-server/",
+      "title": "PHP Frameworks Are Moving Into the Server",
+      "description": "PHP Frameworks Are Moving Into the Server For most of its life, PHP has lived beside the web server, not inside it. A request reaches Apache or Nginx, the server…",
+      "date": "2026-12-17",
+      "topics": [
+        "php",
+        "client-server"
+      ],
+      "description_html": "<h1><a href=\"https://www.exakat.io/wp-content/uploads/2026/12/pouring.640.jpg\"></a>PHP Frameworks Are Moving Into the Server</h1> <p>For most of its life, PHP has lived beside the web server, not inside it. A request reaches Apache or Nginx, the server hand…</p>",
+      "_words": "the php is it server a for frameworks from process request that to and apache are around back beside bottom built but changing connection container database discarded everything framework goes hands has inside into its life lived might model most moving next nginx not of or outrageous reaches rebuilt response router runs scratch script some sound time top web",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.exakat.io/php-on-the-desktop-the-elephant-leaves-the-server/",
+      "title": "PHP on the Desktop: The Elephant Leaves the Server",
+      "description": "PHP on the Desktop: The Elephant Leaves the Server PHP lives on a server, talking to a browser. PHP has lived there for thirty years. More than a few people now…",
+      "date": "2026-12-17",
+      "topics": [
+        "php"
+      ],
+      "description_html": "<h1><a href=\"https://www.exakat.io/wp-content/uploads/2026/12/mobile.640.jpg\"></a>PHP on the Desktop: The Elephant Leaves the Server</h1> <p>PHP lives on a server, talking to a browser. PHP has lived there for thirty years. More than a few people now think…</p>",
+      "_words": "a the on php this to and desktop of server they you article before browser calls cli coffee comfort ecosystem elephant emerging enough few for four has in is its itself javascript kotlin learn leave leaves lived lives long mobile month more now or out pack people refuse should small so start stay stubborn swift talking th than that there think thirty tour want was ways whatever years zone",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.exakat.io/recently-updated-pie-extensions-20/",
+      "title": "Recently updated PIE extensions #20",
+      "description": "Recently updated PIE extensions #20 (since December 10th, 2026) 35 PHP Pie extensions were updated. This week shows a wave of performance-focused updates (caching,…",
+      "date": "2026-12-17",
+      "topics": [
+        "php",
+        "software"
+      ],
+      "description_html": "<h2><a href=\"https://www.exakat.io/wp-content/uploads/2026/10/php-pie.640.png\"></a>Recently updated PIE extensions #20 (since December 10th, 2026)</h2> <p>35 PHP Pie extensions were updated.</p> <p>This week shows a wave of performance-focused updates (caching, gR…</p>",
+      "_words": "extensions performance php 0 ai and of pie the typst updated 10th 20 2026 35 6 a app based bringing caching carthage code coverage data december eng ext extension focused for formats growing grpc infrastructure integrations native network parsing processing protocols recently runtime rust shows since software specialized strength text this to true typesetting updates wave week were with",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

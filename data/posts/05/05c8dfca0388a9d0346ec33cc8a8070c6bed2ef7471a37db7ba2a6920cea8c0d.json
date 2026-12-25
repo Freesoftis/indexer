@@ -1,0 +1,62 @@
+{
+  "url": "https://blog.sixeyed.com/rss",
+  "posts": [
+    {
+      "link": "https://blog.sixeyed.com/five-things-you-didnt-know-about-claude/",
+      "title": "Five Things You Didn’t Know About Claude (December 2026)",
+      "description": "It’s hard to keep up with Claude. The pace of development is ridiculous and it’s easy to miss whole new features and new ways of working. You’ll get the What’s new…",
+      "date": "2026-12-02",
+      "topics": [
+        "claude",
+        "claude-code"
+      ],
+      "description_html": "<p>It’s hard to keep up with Claude. The pace of development is ridiculous and it’s easy to miss whole new features and new ways of working. You’ll get the <em>What’s new in…</em></p>",
+      "_words": "claude and the new to of a changelog code features is its you about always at but can create curious desktop development easy email experimental explori for from get great hard im in just keep lot miss need occasionally one pace really ridiculous scheduled staying summarise task things up use ways whats which whole with work working writing youll",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.sixeyed.com/claude-at-work-my-new-book/",
+      "title": "Claude at Work: My New Book",
+      "description": "My new book Claude at Work is available now on the Manning Early Access Program. It’s a hands-on exploration of the whole Claude platform, covering the web and…",
+      "date": "2026-09-22",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "<p>My new book <em>Claude at Work</em> is available now on the Manning Early Access Program. It’s a hands-on exploration of the whole Claude platform, covering the web and mobile…</p>",
+      "_words": "and the claude a get ai as at book chapters new now on to work you about access agent ask available been can code could covering desktop direct early exploration feedback first for hands improvements interfaces is its loop manning meap mobile my needs of platform program questions read reviewed sdk sign six soon suggest theyve up web who whole written youll",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.sixeyed.com/build-medic-self-healing-ci-agent/",
+      "title": "Build Medic: An Agent that Helps Builds Run Green",
+      "description": "In one of my projects we run a long integration test pipeline. About 1,400 tests run in a suite which would take 80 hours to run sequentially; the full run takes 70…",
+      "date": "2026-07-05",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>In one of my projects we run a long integration test pipeline. About 1,400 tests run in a suite which would take 80 hours to run sequentially; the full run takes 70 m…</p>",
+      "_words": "run in the a and server build of plus runners stack suite test tests to we 1 400 70 80 about aggressive all api backends become components couple database deploys each for full healthy hours integration its long minutes multiple my net one own parallel parallelism pipeline projects python runner running sequentially shard sql starts take takes then waits which with would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

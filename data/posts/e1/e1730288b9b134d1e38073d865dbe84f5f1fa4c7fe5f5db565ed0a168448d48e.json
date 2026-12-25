@@ -1,0 +1,60 @@
+{
+  "url": "https://unprocreate.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://unprocreate.bearblog.dev/ai-vegan/",
+      "title": "I am not strong enough to be vegan, but I try my best",
+      "description": "As I sit here, I find myself constantly thinking about all the creative projects I've always wanted to tackle. All these ideas haunting my days and nights, wanting…",
+      "date": "2026-12-18",
+      "topics": [
+        "side-projects",
+        "mental-health",
+        "vegan"
+      ],
+      "description_html": "<p>As I sit here, I find myself constantly thinking about all the creative projects I've always wanted to tackle. All these ideas haunting my days and nights, wanting to…</p>",
+      "_words": "what i if my the all and are in of out these to a about always as be beginner combination constantly creative days differently find frie had has haunting hea here hubris ideas impostor into is it ive let me mhnd myself nights none not on perfectionism point projects sharing sit small something stopped syndrome tackle than thats thinking this thoughts time trash turns until up wanted wanting waste world worth",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://unprocreate.bearblog.dev/slopocalypse-1/",
+      "title": "Queen's Domain and wikis are the latest victim of the Slopocalypse",
+      "description": "Ladies and gentlemen, I am sad to inform you that after finishing Queen's Domain I must now vent my frustration about the continued slopocalypse haunting the…",
+      "date": "2026-12-10",
+      "topics": [
+        "indie-games"
+      ],
+      "description_html": "<p>Ladies and gentlemen, I am sad to inform you that after finishing <em>Queen's Domain</em> I must now vent my frustration about the continued slopocalypse haunting the internet…</p>",
+      "_words": "and the it that you at domain i its of queens very a about action adventure after all am bastard by child continued dark exploration fantasy finishing focuses for frustration fun game gentlemen good haunting if in inform interes internet is know ladies look metroid morrowind mostly must my not now on play puzzles raised recently released sad seems should slopocalypse solving souls then those to vent was",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://unprocreate.bearblog.dev/thinkers-overestimation/",
+      "title": "The incredible comedy of wanting too much and doing too little",
+      "description": "Lol. Lmao, even. I started this blog 'bout a year ago with multiple goals in mind. Many of them were pretty pragmatic: I am not a Poster™ of things on the internet,…",
+      "date": "2026-11-28",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>Lol. Lmao, even.</p> <p>I started this blog 'bout a year ago with multiple goals in mind.<br> Many of them were pretty pragmatic: I am not a Poster™ of things on the internet, a…</p>",
+      "_words": "a i of in the to and is not pretty that this wanted about ago am anything anyways ask back behind blog bout change chunk consistent demand do dont especially even for get goal goals going good habit hadnt how internet it lmao loftier lol many me mind multiple my on pace please postertm pragmatic really research should since started talk tha them theory things time want were with work writing written year",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

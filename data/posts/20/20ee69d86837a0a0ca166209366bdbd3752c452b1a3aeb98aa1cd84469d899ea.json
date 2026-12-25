@@ -1,0 +1,55 @@
+{
+  "url": "https://procedural-generation.tumblr.com/rss",
+  "posts": [
+    {
+      "link": "https://procedural-generation.tumblr.com/post/821519452290105345",
+      "title": "flow field noise with perlin noise",
+      "description": "bokkescrapbook :…",
+      "date": "2026-07-07",
+      "topics": [],
+      "description_html": "<p><a href=\"https://bokkescrapbook.tumblr.com/post/768046983607894016/flow-field-noise-with-perlin-noise\">bokkescrapbook</a>:</p><blockquote><p>fl…</p></blockquote>",
+      "_words": "noise bokkescrapbook field flow perlin with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://procedural-generation.tumblr.com/post/821415922689507328",
+      "title": "Stochastic Geomophical Transport for Terrain Erosion Simulation",
+      "description": "One major way to model terrain has been through simulating erosion: how the rock weathers away is a big component of the vibe of the landscape on a geological scale.…",
+      "date": "2026-07-06",
+      "topics": [
+        "terrain"
+      ],
+      "description_html": "<p>One major way to model terrain has been through simulating erosion: how the rock weathers away is a big component of the vibe of the landscape on a geological scale.…</p>",
+      "_words": "and of the a both erosion is major that to way afterwards also another approaches away b been big but component components cordonnier couple course eschew from geological goes guillaume handles has how in itself landscape material mcdonald model mountains new nicholas noise on one perlin realism related rivers rock scale short simulating simulation teleological terrain theres this through vibe weathers where which",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://procedural-generation.tumblr.com/post/708160396876562432",
+      "title": "The end of Twitter bots",
+      "description": "ALT View on Twitter Twitter is removing the free API access, which will have the inevitable consequence of driving most twitter bots into extinction. I’ve written a…",
+      "date": "2023-02-02",
+      "topics": [
+        "bots",
+        "twitter"
+      ],
+      "description_html": "ALT<p><a href=\"https://twitter.com/v21/status/1621068786827927559\">View on Twitter</a></p><p>Twitter is removing the free API access, which will have the inevitable consequence of driving most twitter bots into extinction. </p><p>I’ve written a <a href=\"https://procedural-generation.tumblr.com/archive/tagged/twitter%20bot\">fai…</a></p>",
+      "_words": "the of bots one twitter a and art as have is most on use which will about access accessible alt an api bit bot by compton consequence creative driving eulogy extinction fair for forms free generative heres i ill in inevitable into ive kate miss more now over particularly peri poetics prolific removing since stand talk that therefore theyre think to view written years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

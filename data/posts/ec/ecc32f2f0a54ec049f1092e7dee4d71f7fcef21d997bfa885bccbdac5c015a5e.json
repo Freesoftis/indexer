@@ -1,0 +1,61 @@
+{
+  "url": "https://patrickwu.space/atom.xml",
+  "posts": [
+    {
+      "link": "https://patrickwu.blog/2026/12/10/server-backup/",
+      "title": "Backing Up Server Locally",
+      "description": "What? As seasons change my financial situation changes, I see my servers come and go (?). When a server must go, I will usually keep a copy of my server locally just…",
+      "date": "2026-12-10",
+      "topics": [
+        "backups",
+        "servers"
+      ],
+      "description_html": "<h2>What?</h2> <p>As seasons changemy financial situation changes, I see my servers come and go (?). When a server must go, I will usually keep a copy of my server locally just t…</p>",
+      "_words": "i to and it a go my again as backup do how just keep post server time what can change changes come copy decided described else every everyone financial forget forgetting future happens however laugh like locally make me must of online part previous provider read search seasons see servers service situation such sure that the this usually when will would write your",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://patrickwu.blog/2026/12/09/macro-microblogging/",
+      "title": "Macro Microblogging",
+      "description": "I like microblogging. I sometimes realize that I get too deep and try to cut down my usage, but then I cannot resist the urge and just go back. I originally posted a…",
+      "date": "2026-12-09",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": "<p>I like microblogging.</p> <p>I sometimes realize that I get too deep and try to cut down my usage, but then I cannot resist the urge and just go back.</p> <p>I originally posted a…</p>",
+      "_words": "i and a fediverse the to by my of sites then acquired after are as at back began blessing but cannot communities curse cut deep diverse dou down elon generations get go goes got have host hosted it its just kinda like lot microblogging moved mstdn on originally own posted realize resist self social some sometimes started that three time too trials truly try twitter until urge usage",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://patrickwu.blog/2026/02/02/linux-pc98/",
+      "title": "How to properly set up Neko Project II Kai to play PC-98 games on Fedora",
+      "description": "In search of the sound Recently, I had a sudden urge to play PC-98 games, so I downloaded some from the great World Wide Web and followed people's suggestion to use…",
+      "date": "2026-02-02",
+      "topics": [
+        "fedora"
+      ],
+      "description_html": "<h2>In search of the sound</h2> <p>Recently, I had a sudden urge to play PC-98 games, so I downloaded some from the great World Wide Web and followed people's suggestion to use N…</p>",
+      "_words": "the i to a and downloaded games had ii in kai neko no project sound tried version which with 98 after all be but compile core cores could decided flatpak followed for from great it load matter messing missing of or out pc peoples play recently retroarch search so some started steam sudden suggestion then there turned urge use was web what while wide world",
+      "_counts": {
+        "0": 8,
+        "1": 7,
+        "2": 4,
+        "3": 2,
+        "19": 1
+      }
+    }
+  ]
+}

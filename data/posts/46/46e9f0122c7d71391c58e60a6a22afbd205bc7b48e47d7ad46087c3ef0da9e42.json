@@ -1,0 +1,39 @@
+{
+  "url": "https://jcf.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://jcf.dev/the-shortest-loop-wins",
+      "title": "The Shortest Loop Wins",
+      "description": "Compilers, REPLs, experiments and…",
+      "date": "2026-12-16",
+      "topics": [],
+      "_words": "all and are compilers experiments how language learn long models must question repls same the to wait you",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://jcf.dev/textmate-died-so-vs-code-could-live",
+      "title": "TextMate Died So VS Code Could Live",
+      "description": "The editor wars are…",
+      "date": "2026-12-09",
+      "topics": [],
+      "_words": "the about and are editor is moat new openness restart to wars",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://jcf.dev/plain-text-was-an-accident",
+      "title": "Plain Text Was an Accident",
+      "description": "If code has two…",
+      "date": "2026-12-02",
+      "topics": [],
+      "_words": "audiences code does has have if it one representation two why",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

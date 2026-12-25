@@ -1,0 +1,58 @@
+{
+  "url": "https://pdx.eater.com/rss/index.xml",
+  "posts": [
+    {
+      "link": "https://pdx.eater.com/maps/best-portland-chinese-food-restaurants-szechuan-sichuan",
+      "title": "The Best Chinese Food in Portland",
+      "description": "Dumplings at Jade Rabbit. | Waz Wu Chinese takeout is a classic for a reason: chewy noodles, bright stir-fries, and soothing soups comprise just a small segment of…",
+      "date": "2026-12-18",
+      "topics": [
+        "asian-food",
+        "china"
+      ],
+      "description_html": " Dumplings at Jade Rabbit. | Waz Wu <p>Chinese takeout is a classic for a reason: chewy noodles, bright stir-fries, and soothing soups comprise just a small segment of th…</p>",
+      "_words": "a and of the big chinese for in small arrival asian at available bright chains chewy classic complex comprise creating cuisine din diners dough dumplings exciting expanding family few food fries fung grow have is jade just last like mixture noodles options players portlands rabbit reason restaurants run scene segment signal soothing soups stir stirred tai takeout tons town up variety vast waz whats wu years zone",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://pdx.eater.com/maps/best-seafood-restaurants-portland-fish-oysters",
+      "title": "The Best Seafood in Portland",
+      "description": "Portland may be a 90-minute drive from the ocean (on a good day), but the collective love for seafood here is that of a coastal hamlet. Oregon salmon and rockfish,…",
+      "date": "2026-12-16",
+      "topics": [
+        "portland",
+        "fisheries"
+      ],
+      "description_html": " <p>Portland may be a 90-minute drive from the ocean (on a good day), but the collective love for seafood here is that of a coastal hamlet. Oregon salmon and rockfish, al…</p>",
+      "_words": "and the a of but for 90 along are bass be been both careful clams coastal collective considerable considering crabs day drive even eye fish flavors foods found fresh freshwater from good hamlet have here is it long love many may minute northwest not nutritional ocean on oregon oysters pacific portland prized region rockfish s salmon seafood shellfish staple subtle takes that thats their throughout trout value varieties with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://pdx.eater.com/restaurant-news/110441/acropolis-steakhouse-plus-new-owner-renovation-50th-anniversary",
+      "title": "Portland’s Favorite Strip Club Steakhouse Finds New Owners",
+      "description": "The Acropolis Steakhouse has transferred to new ownership after listing for sale in December 2025. | Andrew Jankowski/Eater PDX When the year began, it wasn’t clear…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " The Acropolis Steakhouse has transferred to new ownership after listing for sale in December 2025. | Andrew Jankowski/Eater PDX <p><strong>When the year began, it</strong> wasn’t clear i…</p>",
+      "_words": "the in steakhouse acropolis acropoliss and club december for it sale 2019 2025 2026 after andrew anestis began bobby building clear died eater family fans feared financially founder haralambos has if its jankowski last listed listing make new of ownership pandemic pdx polizos portland run show southeast strip struggled through to transferred wake was wasnt when who without would year",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

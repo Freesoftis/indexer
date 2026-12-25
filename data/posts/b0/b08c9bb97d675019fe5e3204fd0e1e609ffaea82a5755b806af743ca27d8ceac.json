@@ -1,0 +1,36 @@
+{
+  "url": "https://www.jrzs.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.jrzs.dev/blog/what-the-heck-is-jev",
+      "title": "What the Heck Is Jev?!",
+      "description": "Jev is a fast decision model…",
+      "date": null,
+      "_words": "a ai and answers chooses decision fast for from is jev model new opens supplied that up uses",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.jrzs.dev/blog/claude-watermarking-ai-text",
+      "title": "How Claude Could Watermark Text Without Invisible Characters",
+      "description": "Anthropic started watermarking text…",
+      "date": null,
+      "_words": "actually anthropic cents claude could generates how like my on something started text that two watermarking work",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.jrzs.dev/blog/recovering-from-agentic-coding",
+      "title": "Recovering From Agentic Coding",
+      "description": "Long term AI use is less about…",
+      "date": null,
+      "_words": "about ai but complexity customers delivering is less long managing more quickly term to use value",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

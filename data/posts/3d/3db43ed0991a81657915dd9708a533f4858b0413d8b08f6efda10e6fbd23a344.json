@@ -1,0 +1,58 @@
+{
+  "url": "https://martinelli.ch/feed/",
+  "posts": [
+    {
+      "link": "https://martinelli.ch/testing-in-the-ai-unified-process-the-specification-is-the-oracle/",
+      "title": "Testing in the AI Unified Process: The Specification Is the Oracle",
+      "description": "Google AI Mode explained testing in the AI Unified Process well, but with outdated details. Here is the current state:…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding",
+        "testing"
+      ],
+      "description_html": "<p>Google AI Mode explained testing in the AI Unified Process well, but with outdated details. Here is the current state: the…</p>",
+      "_words": "the is ai specification against in oracle process testing unified and appeared at but coverage current details explained first google here integration layer lines martinelli measured mode not on outdated post start state tests well with",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://martinelli.ch/modernization-starts-with-technology-independent-specs/",
+      "title": "Modernization Starts with Technology-Independent Specs",
+      "description": "Modernization projects take much longer than planned. The reason is not the new technology, it is the missing…",
+      "date": "2026-12-19",
+      "topics": [
+        "technology"
+      ],
+      "description_html": "<p>Modernization projects take much longer than planned. The reason is not the new technology, it is the missing specifica…</p>",
+      "_words": "the is not technology and independent it modernization specs appeared be but code does first helps how intent longer martinelli missing much must new on planned post projects reason runs show specification starts swap take test than truth why with",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://martinelli.ch/is-spec-driven-development-dead/",
+      "title": "Is Spec-Driven Development dead?",
+      "description": "In the last few weeks I read it more and more often: Spec-Driven Development is already dead. The models are now so…",
+      "date": "2026-12-16",
+      "topics": [
+        "spec-driven-development"
+      ],
+      "description_html": "<p>In the last few weeks I read it more and more often: Spec-Driven Development is already dead. The models are now so goo…</p>",
+      "_words": "the is a and dead development driven good i more spec ai already appeared are argument does enough few first for in it last longer martinelli mixes models need no now often on post prompt read rest so specification that them think this to two up weeks write wrong you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

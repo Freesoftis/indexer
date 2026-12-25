@@ -1,0 +1,60 @@
+{
+  "url": "https://tomlooman.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://tomlooman.com/setup-unreal-engine-cpp-rider/",
+      "title": "Setting up Rider for C++ and Unreal Engine",
+      "description": "In this article we will install JetBrains Rider for use with Unreal Engine 5 to set up your C++ development environment . These steps are for a fresh machine, with…",
+      "date": "2026-10-23",
+      "topics": [
+        "c++",
+        "software-installation",
+        "build-systems"
+      ],
+      "description_html": "<p>In this article we will install <strong>JetBrains Rider</strong> for use with <strong>Unreal Engine 5</strong> to set up your <strong>C++ development environment</strong>. These steps are for a fresh machine, with Unr…</p>",
+      "_words": "for the versions with 5 are article engine install jetbrains rider steps this unreal we will 6 a and as at bump c++ carefully certain component demonstrated dependencies depending development each environment epic fresh in installed it machine moments newer note of older on please read required requires set should specific that these to today too u up use windows work your",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://tomlooman.com/unreal-engine-cpp-course-rebuilt/",
+      "title": "Rebuilding My Unreal Engine C++ Course for UE5",
+      "description": "Five years after the original C++ course launched, I have rebuilt it from the ground up in Unreal Engine 5.6, supporting newer versions including 5.8, a refined…",
+      "date": "2026-09-08",
+      "topics": [
+        "c++",
+        "side-projects"
+      ],
+      "description_html": "<p>Five years after the original C++ course launched, I have rebuilt it from the ground up in Unreal Engine 5.6, supporting newer versions including 5.8, a refined curri…</p>",
+      "_words": "and i engine in unreal years 5 a c++ course five from have launched of the 2021 30 6 8 after around at built curriculum developing development everything exactly game games ground had hours including it later learned lessons more newer original originally professional re rebu rebuilt recorded refined september stanford supporting taught teaching than university up versions was",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://tomlooman.com/unreal-engine-5-8-performance-highlights/",
+      "title": "Unreal Engine 5.8 Performance Highlights",
+      "description": "It is time again for possibly the last Performance Highlights overview for Unreal Engine 5 . The release of UE 5.8 marks the final release before Epic Games is…",
+      "date": "2026-08-27",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<p>It is time again for possibly the last <strong>Performance Highlights overview for Unreal Engine 5</strong>. The release of UE 5.8 marks the final release before Epic Games is moving…</p>",
+      "_words": "5 ue the 8 engine of performance unreal 6 features for highlights is release to 7 a added again although and article as been before brings by couple development efforts epic existing experimental final focus games have imp it last major marks mesh moving new optimize oriented overview possibly stabilize still such terrain that this time version",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

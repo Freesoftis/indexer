@@ -1,0 +1,61 @@
+{
+  "url": "https://www.amadousall.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.amadousall.com/delete-your-agents-md-except-the-few-lines-that-matter/",
+      "title": "Delete your AGENTS.md (except the few lines that matter)",
+      "description": "Open your AGENTS.md file. Does it describe your folder structure? Does it explain that you run npm install to install dependencies and npm test to run the unit…",
+      "date": "2026-10-24",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Open your <code>AGENTS.md</code> file. Does it describe your folder structure? Does it explain that you run <code>npm install</code> to install dependencies and <code>npm test</code> to run the unit tests?…</p>",
+      "_words": "it to does agent the you your a and for in install npm run agents almost amount are ask babys be can clean code delete dependencies describe deserves discover enough especially explain few file folder hard if its lines maintainable md most nothing of on open own precise projects reasonable short should skills stay stop structure test tests that time unit use well what write",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.amadousall.com/my-essential-tools-for-developing-on-mac-in-2026/",
+      "title": "My essential tools for developing on Mac in 2026",
+      "description": "Today, I’m sharing a list of essential software and tools I use daily as a developer on my Mac in 2026. Command-line tools Homebrew I’m starting this list with…",
+      "date": "2026-06-25",
+      "topics": [
+        "homebrew",
+        "mac"
+      ],
+      "description_html": "<p>Today, I’m sharing a list of essential software and tools I use daily as a developer on my Mac in 2026.</p> <h2>Command-line tools</h2> <h3>Homebrew</h3> <p>I’m starting this list with <a href=\"https://brew.sh/?ref=amadousall.com\">Homebr…</a></p>",
+      "_words": "homebrew the in install tools a and command i im list macos my of on with 2026 apple as bash bin brew c com consider curl daily developer essential follow following fssl githubusercontent h have https including instructions line mac manager most must natively package raw really run sharing should software starting terminal this to today use",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.amadousall.com/tips-for-improving-your-skills-and-becoming-an-expert-in-angular/",
+      "title": "Tips for improving your skills and becoming an expert in Angular",
+      "description": "I often get messages from developers asking how to improve their skills or become experts in Angular. In this article, I'd like to share some insights: Master the…",
+      "date": "2025-11-08",
+      "topics": [
+        "angular",
+        "learning"
+      ],
+      "description_html": "<p>I often get messages from developers asking how to improve their skills or become experts in Angular. In this article, I'd like to share some insights:</p> <ol> <li>Master the fun…</li></ol>",
+      "_words": "the in master angular developers experts fundamentals of share to web with a ai angulars article asking basics be become believe can cautious code documentation explore framework from get how i id improve informed insights intensively it knowledge like many messages mistakenly often or practice read skills some source specialize stay their they this thoroughly understanding without work your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

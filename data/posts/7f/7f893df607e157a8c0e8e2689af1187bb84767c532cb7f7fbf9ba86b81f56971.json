@@ -1,0 +1,54 @@
+{
+  "url": "https://thelastdriverlicenseholder.com/feed/",
+  "posts": [
+    {
+      "link": "https://thelastdriverlicenseholder.com/2026/12/18/waymos-safety-statistics-and-ratings/",
+      "title": "Waymo’s Safety Statistics and Ratings",
+      "description": "Two years after Swiss Re first analyzed the accident statistics, the insurer has released a new report . The report analyzed motor vehicle liability claims covering…",
+      "date": "2026-12-18",
+      "topics": [
+        "driving"
+      ],
+      "description_html": " <p>Two years after Swiss Re first analyzed the accident statistics, the insurer has released a <a href=\"https://waymo.com/blog/2026/12/swissre220milestudy/\">new report</a>. The report analyzed motor vehicle liability claims covering a…</p>",
+      "_words": "million the 1 a analyzed and in miles report 2019 2026 220 25 3 31 353 40 5 7 accident after angeles area atlanta austin autonomous bay between claims conducted covering driven eightfold exclusively first francisco from fully has increased insurer january kil kilometers liability los march mode more motor new of operations passengers phoenix re released san statistics swiss than total two vehicle while with years",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://thelastdriverlicenseholder.com/2026/12/18/kodiak-official-starts-driverless-truck-operation/",
+      "title": "Kodiak Official Starts Driverless Truck Operation",
+      "description": "After eight years of development and four years of a total of 1,400 trips with a safety driver on the route between Dallas and Houston, Texas, a truck equipped with…",
+      "date": "2026-12-18",
+      "topics": [
+        "trucks"
+      ],
+      "description_html": " <p>After eight years of development and four years of a total of 1,400 trips with a safety driver on the route between Dallas and Houston, Texas, a truck equipped with t…</p>",
+      "_words": "the a on driverless of route with and driver first kodiak trips years 1 2026 219 350 400 45 5 after are between cab commercial completed customer daily dallas december development drivers eight equipped for four furniture houston i ikea in its kilometer made mile ne no nothing now one operates retailer safety service swedish system texas this total trip truck was",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://thelastdriverlicenseholder.com/2026/12/18/wayve-vehicle-spotted-charging-in-leonberg/",
+      "title": "Wayve Vehicle Spotted Charging in Leonberg",
+      "description": "This Wayve vehicle was spotted by Markus Huber on…",
+      "date": "2026-12-18",
+      "topics": [
+        "charging"
+      ],
+      "description_html": " <p>This Wayve vehicle was spotted by <em>Markus Huber</em> on Dec…</p>",
+      "_words": "in this was 16 2026 also article at by charger charging december german huber leonberg markus on published spotted tesla the vehicle wayve while",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

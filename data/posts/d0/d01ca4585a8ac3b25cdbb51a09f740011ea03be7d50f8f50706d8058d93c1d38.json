@@ -1,0 +1,59 @@
+{
+  "url": "https://hveem.no/feed/",
+  "posts": [
+    {
+      "link": "http://hveem.no/better-LLM-memory-system",
+      "title": "better LLM memory system",
+      "description": "Better context management for Pi with local LLM What im trying to improve is the context manangement problems with hosting LLM locally. Context goes in VRAM, and…",
+      "date": "2026-10-20",
+      "topics": [
+        "llms",
+        "context-windows",
+        "ai-agents"
+      ],
+      "description_html": " <h1>Better context management for Pi with local LLM</h1> <p>What im trying to improve is the context manangement problems with hosting LLM locally. Context goes in VRAM, and VRAM…</p>",
+      "_words": "context the is what with and better different doing for llm model of that vram agent agents both by can dealing downside easily forgets get given goes harnesses have hosting im improve in instructions it local locally lowering management manangement methods more much one performance pi precious problems quality resource running speed this to trying usually was were window",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "http://hveem.no/hacking-flexit-cu60",
+      "title": "hacking flexit cu60",
+      "description": "Reading Flexit ventilation data over WiFi So I have a Flexit ventilation unit at home (the UNI 2), the kind with a CU60 controller and a CI600 wall panel that tells…",
+      "date": "2026-06-09",
+      "topics": [
+        "esp32"
+      ],
+      "description_html": " <h1>Reading Flexit ventilation data over WiFi</h1> <p>So I have a <a href=\"https://www.flexit.no/\">Flexit</a> ventilation unit at home (the UNI 2), the kind with a CU60 controller and a CI600 wall panel that tells y…</p>",
+      "_words": "a the and flexit i esphome in modbus my on own panel server that ventilation wall you 2 any at bathroom be behind bump ci600 controller cu60 dashboards data database fan fish fl found frying geek have home kind lets like little locked nice not numbers over pretends project reading respecting self so tells temperature those to uni unit up wanted when wifi with youre",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "http://hveem.no/visualizing-latency-variance-with-grafana",
+      "title": "visualizing latency variance with grafana",
+      "description": "Visualizing latency variance with Grafana Measuring ICMP latency is a core tool for monitoring your network performance and is a common method for discovering…",
+      "date": "2015-05-22",
+      "topics": [
+        "grafana",
+        "latency"
+      ],
+      "description_html": " <h1>Visualizing latency variance with Grafana</h1> <p>Measuring ICMP latency is a core tool for monitoring your network performance and is a common method for discovering symptom…</p>",
+      "_words": "a is latency of and can database for i number problems rrdtool smokeping that tool variance with as best big but common contenders core different discovering display grafana has have huge icmp if in its know many measuring method metrics monitoring network new nicely performance reveal scaling series space symptoms the there time to underlying uses visualizing wanted you your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

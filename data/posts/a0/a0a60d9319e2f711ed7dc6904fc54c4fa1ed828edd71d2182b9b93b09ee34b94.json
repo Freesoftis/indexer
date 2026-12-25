@@ -1,0 +1,59 @@
+{
+  "url": "https://y.tsutsumi.io/feed/index.xml",
+  "posts": [
+    {
+      "link": "https://y.tsutsumi.io/software-engineering-with-agents/",
+      "title": "Software Engineering with Agents",
+      "description": "Software engineering has changed significantly in 2026. For many, code reviews are flooding our queue, and agents write most, if not all, of the code. In many cases,…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Software engineering has changed significantly in 2026. For many, code reviews are flooding our queue, and agents write most, if not all, of the code. In many cases,…</p>",
+      "_words": "in and code how improve agents find many so that the 2026 a abstracted all also an any are articulated be boolean can cases changed discrete do does engineering environment features flooding for from goal has hillclimb if individual insights iteratively latency meaning medium metric most non not of on our provide queue reviews significantly software this to valuable value we were when with work write",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://y.tsutsumi.io/coding-style-guide",
+      "title": "My coding style guide",
+      "description": "I was reading the tiger style guide for coding, and it made me think about my own coding philosophy. I added a page here that I’ll update over time. styleguides of…",
+      "date": "2026-12-06",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<p>I was reading the <a href=\"https://tigerstyle.dev/\">tiger style</a> guide for coding, and it made me think about my own coding philosophy. I added a page here that I’ll update over time.</p> <ul> <li>styleguides of no…</li></ul>",
+      "_words": "the functions to and coding for general i put top a about added after branching calling code composition content dedicated dev directly down facing follows guide have helpers here https ill intuition it logic made me my near note of organization out over own page philosophy read reading smaller some specifically structure style styleguides that then think this those tiger tigerstyle time update user was well",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://y.tsutsumi.io/cohen-kappa/",
+      "title": "Cohen’s Kappa",
+      "description": "Cohen’s Kappa is pretty interesting - it’s a way to measure how much two independent classifiers agree, beyond what you’d expect by chance. It’s written out as: κ =…",
+      "date": "2026-11-16",
+      "topics": [
+        "probability"
+      ],
+      "description_html": "<p>Cohen’s Kappa is pretty interesting - it’s a way to measure how much two independent classifiers agree, beyond what you’d expect by chance. It’s written out as:</p> <p>where…</p>",
+      "_words": "p k the a e b is agreement and by chance classifiers how items its much o of to two where 1 agree are as assigned beyond both category classifie cohens each effectively expect expected fraction fractions independent interesting it kappa labeled measure measures observed out pretty same so that way what written youd κ",
+      "_counts": {
+        "0": 10,
+        "1": 6,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "21": 1
+      }
+    }
+  ]
+}

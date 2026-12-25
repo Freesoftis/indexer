@@ -1,0 +1,63 @@
+{
+  "url": "https://dev.to/feed/kasuken",
+  "posts": [
+    {
+      "link": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "title": "The 8 Claude Code mods I'm using right now",
+      "description": "I have two 49-inch monitors stacked on top of each other and I still manage to run out of space in a terminal. The middle of my lower screen is where I read code and…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": "<p>I have two 49-inch monitors stacked on top of each other and I still manage to run out of space in a terminal.</p> <p>The middle of my lower screen is where I read code and…</p>",
+      "_words": "a i of the and code have in on one run 49 above adds animate another answer at can changes claude did each either few finish inch is job just last lines look lower manage middle mods monitors my narrow other out over part prompt puts question read review right screen see session side sit small space specific stacked still strip successful terminal test that to top two use very we when where which window",
+      "_counts": {
+        "0": 6,
+        "4": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://dev.to/playfulprogramming/connect-claude-code-or-codex-to-a-raspberry-pi-without-sharing-your-password-29m4",
+      "title": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password",
+      "description": "You want a coding agent to check a service on your Raspberry Pi. It needs to run a command over SSH, and the connection asks for a password. Pasting that password…",
+      "date": "2026-12-01",
+      "topics": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "description_html": "<p>You want a coding agent to check a service on your Raspberry Pi. It needs to run a command over SSH, and the connection asks for a password.</p> <p>Pasting that password int…</p>",
+      "_words": "a the ssh password agent client into pis raspberry to access an and approach are argument asks authenticate authentication base can check coding command configure connection conversation describes documentation for here invoke is it key keys let needs on or over own pasting pi prompt putting remote right run script service step that then tool unnecessary want without you your yourself",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://dev.to/playfulprogramming/i-captured-89-product-pages-in-less-than-30-seconds-then-codex-built-the-presentation-41d",
+      "title": "I Captured 89 Product Pages in Less Than 30 Seconds. Then Codex Built the Presentation.",
+      "description": "In the first article in this series , I described how I take a product from a brainstorm to a production release with AI. In the follow-up about finding the first…",
+      "date": "2026-11-24",
+      "topics": [
+        "linkedin",
+        "products",
+        "presentations"
+      ],
+      "description_html": "<p>In <a href=\"https://dev.to/playfulprogramming/how-i-build-products-with-ai-from-a-brainstorm-to-a-production-release-3h3f\">the first article in this series</a>, I described how I take a product from a brainstorm to a production release with AI. In <a href=\"https://dev.to/playfulprogramming/i-can-build-the-product-with-ai-getting-the-first-users-is-harder-1pap\">the follow-up about finding the first user…</a></p>",
+      "_words": "the a i in first of product about article how it this to with ai and at beyond brainstorm circles collected could current described difficulty do encountering explaining finding follow for from is linkedin looks my needed needs part presentation prod production reaching release reused screenshots see series someone take that them they time up users visuals what work wrote",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    }
+  ]
+}

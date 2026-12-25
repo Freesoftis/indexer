@@ -1,0 +1,57 @@
+{
+  "url": "https://brittany-ellich.offprint.app/feed",
+  "posts": [
+    {
+      "link": "https://brittany-ellich.offprint.app/a/3n4vg6pm7gl23-agent-apps-interoperable-apps-your-personal-agent-can-use",
+      "title": "Agent Apps: interoperable apps your personal agent can use",
+      "description": "The best app I’ve used lately is one I don't have to open to update if I don't want to. My agent uses it for me. I can tell my agent what I want, and it handles the…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "apps"
+      ],
+      "description_html": "<p>The best app I’ve used lately is one I don't have to open to update if I don't want to. My agent uses it for me. I can tell my agent what I want, and it handles the r…</p>",
+      "_words": "i it to agent and for my the want app books can data dont he in one tabhoard that uses what a account any asked at best called coworker ends handles have his if interact is ive lately later links made me of open reading recently rest saving sharing signed started tell then tried type typed up update use used was when where with your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 3,
+        "9": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://brittany-ellich.offprint.app/a/3mypjxxufes23-working-with-clay",
+      "title": "Working with clay",
+      "description": "I originally wrote this essay as part of The Pragmatic Engineer Essay Contest and am sharing it now! I joined GitHub from a small medical education startup in May…",
+      "date": "2026-10-25",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p><em> I originally wrote this essay as part of </em><a href=\"https://blog.pragmaticengineer.com/how-software-engineering-is-changing-an-essay-challenge/\"><em>The Pragmatic Engineer Essay Contest</em></a><em> and am sharing it now!</em></p><p>I joined GitHub from a small medical education startup in May 2022…</p>",
+      "_words": "it and the a of at essay github i still was 2022 about ai am among as before being but came code company completions contest copilot could developers do during education ended engineer felt from gaining in intellisense interesting joined like lot may medical mostly now originally part pragmatic resembled resharper revolutionary rise sharing small some startup that this time to tools traction up very what work wrote",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://brittany-ellich.offprint.app/a/3mrpzcvrhke23-ai-as-a-tool-for-the-mental-load",
+      "title": "AI as a Tool for the Mental Load",
+      "description": "Earlier this year I wanted to plan a family vacation. For anyone who has ever planned a trip for young kids, you know that that is actually a lot of work. Planning…",
+      "date": "2026-07-30",
+      "topics": [],
+      "description_html": "<p>Earlier this year I wanted to plan a family vacation.</p><p>For anyone who has ever planned a trip for young kids, you know that that is actually a lot of work. Planning mea…</p>",
+      "_words": "a meant the to for it about actually and kids that trip advance anyone assuage at booking building buy could doing earlier enjoy ever excited family fears get has hunting i in is journey know list lot my new of packing places plan plane planned planning preparation prepping remembering researching right so something stay their them they this tickets time vacation wanted who work year you young",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

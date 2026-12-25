@@ -1,0 +1,59 @@
+{
+  "url": "https://www.ssp.sh/brain/index.xml",
+  "posts": [
+    {
+      "link": "https://www.ssp.sh/brain/sharing-as-second-brain-note-vs-a-blog-post/",
+      "title": "Notes Compound, Blogs Compile: When I Update a Note vs. Publish a Post",
+      "description": "I like to collect notes over time on my Second Brain , and eventually, when I figure something substantial to share, something I learned, I write a blog post about…",
+      "date": "2026-12-18",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": " <p>I like to collect notes over time on my <a href=\"https://www.ssp.sh/brain/second-brain/\">Second Brain</a>, and eventually, when I figure something substantial to share, something I learned, I write a blog post about it.</p>…",
+      "_words": "i to and are blog long share term the about brain helps in me my notes second something time a blogging but capture collect compounding compounds current eventually everything figure for how including is it knowledge learned like mind more no of on over post posts publishing refine strategy substantial too updates whatever when whereas write",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "9": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://www.ssp.sh/brain/ai-writing/",
+      "title": "Writing with AI: What's the Best Approach?",
+      "description": "If it’s read by a human it should also be written by a human . Nothing worse than having to read through a stack of elaborated text that has been generated on a…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": " <p><a href=\"https://www.ssp.sh/brain/if-consumed-by-a-human-should-be-written-by-human/\">If it’s read by a human it should also be written by a human</a>. Nothing worse than having to read through a stack of elaborated text that has been generated on a small…</p>",
+      "_words": "the a writing and ai by human look on read that they all also always at based be been between bloated busy but coding complex dall differences e elaborated extended feels first generated generation has having if image it its like naval nice nothing of over prompt prompts ravikant raw same shared should sight small stack styles text than through time to unnatural usually worse writi written",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.ssp.sh/brain/smart-note-taking/",
+      "title": "Smart Note Taking",
+      "description": "Why is this important? Because without the smart , you’ll add more clutter to your system, leading to minor organization and more stress. For your mind to relax, you…",
+      "date": "2026-12-18",
+      "topics": [
+        "note-taking"
+      ],
+      "description_html": " <p>Why is this important? Because without the <em>smart</em>, you’ll add more clutter to your system, leading to minor organization and more stress.</p> <p>For your mind to relax, you n…</p>",
+      "_words": "to the in is more your i let my note of system taking them this a add agree all an and approach because best blank book by choice clutter doing dumping editor external file for from general go head important into journaling journey leading mind minor need off one organization other principle relax release smart stress strongly text things thoughts usually why with without you youll",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

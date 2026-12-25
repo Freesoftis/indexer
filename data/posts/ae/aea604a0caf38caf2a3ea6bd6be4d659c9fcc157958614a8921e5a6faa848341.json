@@ -1,0 +1,58 @@
+{
+  "url": "https://unsung.aresluna.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://unsung.aresluna.org/why-specifically-rhythm-nation",
+      "title": "“Why, specifically, Rhythm Nation?”",
+      "description": "A few years ago, Raymond Chen on his blog The Old New Thing shared a story of a very peculiar bug : A colleague of mine shared a story from Windows XP product…",
+      "date": "2026-12-19",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>A few years ago, Raymond Chen on his blog The Old New Thing shared <a href=\"https://devblogs.microsoft.com/oldnewthing/20220816-00/?p=106994/\">a story of a very peculiar bug</a>:</p> <blockquote><p>A colleague of mine shared a story from Windows XP product support.…</p></blockquote>",
+      "_words": "a the of that have not playing shared story to would ago an artistic be blog bug certain chen colleague computer crash discovered discovery during few for from his i in investigate investigation is jacksons janet judgement laboratory laptops major manufacturer mine models music must nation new old on one peculiar problem product raymond rhythm set support they thing this up very video wanted windows xp years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://unsung.aresluna.org/never-cover-something-beautiful-with-something-ugly",
+      "title": "“Never cover something beautiful with something ugly.”",
+      "description": "From Windows User Experience Interaction Guidelines for Windows 7/Vista , evergreen, spoken plainly: Don’t be annoying. Most likely, anything users routinely dismiss…",
+      "date": "2026-12-19",
+      "topics": [
+        "appearance"
+      ],
+      "description_html": "<p>From <a href=\"https://archive.org/details/UXGuide\">Windows User Experience Interaction Guidelines for Windows 7/Vista</a>, evergreen, spoken plainly:</p> <blockquote><p>Don’t be annoying.</p> <ul> <li>Most likely, anything users routinely dismiss w…</li></ul></blockquote>",
+      "_words": "something users about anything be care dont for never windows with 7 action and annoying any as beautiful confirmations cover dismiss error especially evergreen experience from guidelines interaction interrupt is likely messages most notifications or performing plainly redesigned removed repeatedly routinely see should sound spoken such they this true ugly use user vista warnings without",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://unsung.aresluna.org/were-starting-to-see-some-nuance-come-through-that-just-wasnt-there-before",
+      "title": "“We’re starting to see some nuance come through that just wasn’t there before.”",
+      "description": "My initial reaction to watching the video of resurrecting a painting after a botched restoration linked by Jason Kottke… = 2x) and (width >= 700px)\"…",
+      "date": "2026-12-18",
+      "topics": [
+        "painting",
+        "art"
+      ],
+      "description_html": "<p>My initial reaction to watching the video of <a href=\"https://kottke.org/26/12/rescuing-an-art-restoration-fail\">resurrecting a painting after a botched restoration</a> linked by Jason Kottke…</p> <a href=\"https://www.youtube.com/watch?v=EWsjGj4MPuA\"> </a> <p>…was very similar to what he wrote:</p> <blockquote><p>Art conse…</p></blockquote>",
+      "_words": "avif to 700px a aresluna before come https image just media nuance org play see some srcset starting that there through type unsung wasnt were width yt1 1600w 2096w 2x 3x after and botched by initial jason kottke linked my of or painting reaction restoration resurrecting the ver video was watching",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "27": 1
+      }
+    }
+  ]
+}

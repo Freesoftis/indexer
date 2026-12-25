@@ -1,0 +1,54 @@
+{
+  "url": "https://danielbowen.com/feed/",
+  "posts": [
+    {
+      "link": "https://danielbowen.com/2026/12/18/the-ai-menace/",
+      "title": "The AI menace",
+      "description": "Some thoughts on the current spate of intrusions and attacks affecting computer systems in Australia and around the world. Artificial intelligence may or may not be…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": " <p>Some thoughts on the current spate of intrusions and attacks <a href=\"https://en.wikipedia.org/wiki/2026_Australian_cyberattacks\">affecting computer systems in Australia</a> and around the world.</p> <p>Artificial intelligence may or may not be b…</p>",
+      "_words": "the and of is a attacks but computer in intrusions may not on to about affecting ai analysing area around artificial at australia available be behind code current decades definitely difference does excel frequency good highest huge information intelligence it its lot made or profile programming reading some spate speed systems thanks that theres things this thoughts very web where world writing",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://danielbowen.com/2026/12/06/what-to-do-about-srl/",
+      "title": "What to do about SRL?",
+      "description": "The new state government has announced Rod Eddington will review the Suburban Rail Loop , with the report completed by end of February. A lot of money has already…",
+      "date": "2026-12-06",
+      "topics": [],
+      "description_html": " <p>The new state government <a href=\"https://www.premier.vic.gov.au/wilson-liberal-and-nationals-government-launches-srl-review\">has announced</a> Rod Eddington will review the <a href=\"https://bigbuild.vic.gov.au/projects/suburban-rail-loop\">Suburban Rail Loop</a>, with the report completed by end of February.</p> <p>A lot of money has already been…</p>",
+      "_words": "the and been has have of some station this a age already announced apparently are arrived article assuming boring by cancel completed completely dont eddington end february floated government had ideas including instagram it l loop lot machines money moving new north notes on options paywall post previously progressed rail report review rod so sounds southland spent started state suburban they tunnel view what which will with work works",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://danielbowen.com/2026/12/02/state-election-some-observations/",
+      "title": "State election: some observations",
+      "description": "So the 2026 State Election is over, and the results are emphatic (even though not finalised yet ). Some observations from me. To state the obvious, Labor lost this…",
+      "date": "2026-12-02",
+      "topics": [
+        "elections"
+      ],
+      "description_html": " <p>So the 2026 State Election is over, and the results are emphatic (even though <a href=\"https://www.abc.net.au/news/elections/vic/2026/results\">not finalised yet</a>).</p> <p>Some observations from me.</p> <p>To state the obvious, <strong>Labor lost this <a href=\"https://www.abc.net.au/news/elections/vic/2026/results\">bad…</a></strong></p>",
+      "_words": "the to but by labor lost primary state vote 2026 a and anybody are arent badly be case certainly clearly coalition coalitions didnt election elections emphatic even finalised for from here incumbent is its labors lot me minor moved not observations obvious of opposition over parties people plummeted really results rise said seems so some that theyre this though votes wanted while winning with won yet",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

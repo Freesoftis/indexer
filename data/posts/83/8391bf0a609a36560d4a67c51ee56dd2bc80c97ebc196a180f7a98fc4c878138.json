@@ -1,0 +1,62 @@
+{
+  "url": "https://henry.catalinismith.se/feed.xml",
+  "posts": [
+    {
+      "link": "https://henry.catalinismith.se/2026/12/18/box-now-has-better-screen-reader-accessibility-than-rex/",
+      "title": "Box now has better screen reader accessibility than Rex",
+      "description": "After a few hours of good honest retrofitting work tonight, my native macOS terminal Box now delivers screen reader accessibiilty that’s superior to Superlogical’s…",
+      "date": "2026-12-17",
+      "topics": [
+        "accessibility",
+        "terminals"
+      ],
+      "description_html": "<p>After a few hours of good honest retrofitting work tonight, my native macOS terminal <a href=\"https://henry.catalinismith.se/box\">Box</a> now delivers screen reader accessibiilty that’s superior to Superlogical’s <a href=\"https://www.superlogical.com/rex\">Re…</a></p>",
+      "_words": "a of the to goals in rex run about accessibiilty action after and applications are as bit boast both box button by click comman command commands couple delivers demo facts few find follows for good honest hours im invoke it its ive little macos my native now out palette possible proud reader retrofitting running sake same screen sequence sidebar simple some superior superlogicals terminal thats this those tonight user want work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://henry.catalinismith.se/2026/12/16/lessons-learned-while-building-a-rex-inspired-zellij-client/",
+      "title": "Lessons learned while building a Rex-inspired Zellij client",
+      "description": "Last week’s Our position on Rex and Superlogical post from the Zellij project turned my life upside down for a while. I thought the post made some strong points…",
+      "date": "2026-12-15",
+      "topics": [
+        "terminal-multiplexers",
+        "open-source"
+      ],
+      "description_html": "<p>Last week’s <a href=\"https://zellij.dev/news/rex-closed-source/\">Our position on Rex and Superlogical</a> post from the Zellij project turned my life upside down for a while. I thought the post made some strong points about…</p>",
+      "_words": "the my of that was a and box design for from life open post rex some source to value while zellij about an build client days dissonance down educational end excellent experience few fir i idea in incorporates inspired last made me missing much on our over points position project result rexs strong superlogical thinking thought took try turned upside weeks",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "5": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://henry.catalinismith.se/2026/11/30/my-lmk-when-skill-with-akut-tutan-and-zarvox/",
+      "title": "My ‘lmk when’ skill with akut-tutan and Zarvox",
+      "description": "Sometimes I need an audible alert about the outcome of a long running task in an agent session, and it’s gradually morphed into a whole little person skill called…",
+      "date": "2026-11-29",
+      "topics": [
+        "alerting",
+        "ai-agents"
+      ],
+      "description_html": "<p>Sometimes I need an audible alert about the outcome of a long running task in an agent session, and it’s gradually morphed into a whole little person skill called <a href=\"https://github.com/henrycatalinismith/skills/blob/main/lmk-when/SKILL.md\">lmk…</a></p>",
+      "_words": "a and the to an about agent alert i in it its lmk of when 00 27 akut at attributes audible bit bug called comes demo due fix fuck game gradually height helicopter heres img into is ive layout little live long missing morphed need off on outcome page person play quick reproduce running session shift skill so sometimes taken task tell then trumpet tutan where which while whole width works",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

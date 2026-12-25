@@ -1,0 +1,58 @@
+{
+  "url": "https://sf.eater.com/rss/index.xml",
+  "posts": [
+    {
+      "link": "https://sf.eater.com/restaurant-news/214286/aster-flowers-wine-bar-san-francisco",
+      "title": "Indulge in Flower-Studded Butter Towers, Wine, and Florals at This New San Francisco Wine Bar",
+      "description": "Aster Flowers & Wine , a new wine bar in San Francisco, is set to open on a busy strip of Divisadero Street in mid-January. Owned by Amanda Vidmar, the space has…",
+      "date": "2026-12-18",
+      "topics": [
+        "wine",
+        "flowers"
+      ],
+      "description_html": " <p><a href=\"https://astersanfrancisco.com/\">Aster Flowers &amp; Wine</a>, a new wine bar in San Francisco, is set to open on a busy strip of Divisadero Street in mid-January. Owned by Amanda Vidmar, the space has opera…</p>",
+      "_words": "a the is to wine and as but for in into 2026 adjacent amanda arranging aster august bar base been bent bites business busy by divisadero first floral florist flourishing flower flowers foray francisco has her hospitality industry its january maltese masterpieces mediterranean mid move new next now of on open operated owned phase ready san serving set shes shop since some space street strip this vidmar vidmars with years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://sf.eater.com/maps/best-restaurants-sonoma",
+      "title": "The 13 Best Restaurants in Sonoma County",
+      "description": "What makes a “best” restaurant in Sonoma County, where the produce is always impeccable, the wine is award-winning, and the offerings dazzle to the point of choice…",
+      "date": "2026-12-17",
+      "topics": [
+        "restaurants"
+      ],
+      "description_html": " <p>What makes a “best” restaurant in Sonoma County, where the produce is always impeccable, the wine is award-winning, and the offerings dazzle to the point of choice pa…</p>",
+      "_words": "the of in is a and best list on sonoma absolute abundant always an are award be californias choice combination combined county dazzle driving elusive focused following food for high impeccable intentional location makes many mix most offerings one paralysis point points price produce quality regions restaurant restaurants surveying to variety vibes ways we what when where wine winning with worth yes",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sf.eater.com/restaurant-news/214126/san-francisco-bay-area-restaurant-closures-december-2026",
+      "title": "The Vegan Mob Food Truck Says Goodbye to Oakland in December",
+      "description": "Vegan Mob owner Toriano Gordon. | Shemp This is a curated list of the Bay Area’s most notable and permanent restaurant and bar closures, with new updates published…",
+      "date": "2026-12-15",
+      "topics": [
+        "restaurants"
+      ],
+      "description_html": " Vegan Mob owner Toriano Gordon. | Shemp <p><em>This is a <a href=\"https://sf.eater.com/closings\">curated list</a> of the Bay Area’s most notable and permanent restaurant and bar closures, with new updates published on…</em></p>",
+      "_words": "a is the and permanent restaurant of that 15 23 areas as bar bay canno casual chronicle closed closing closure closures curated december dog drop employees fast francisco gordon it its line list missed mission mob monday most new notable november once or owner published quik rock san see shemp simply states temporary then this though told toriano unclear updates us vegan we week were whether with",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "8": 1
+      }
+    }
+  ]
+}

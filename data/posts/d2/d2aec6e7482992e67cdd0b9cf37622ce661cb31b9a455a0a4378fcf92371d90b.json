@@ -1,0 +1,54 @@
+{
+  "url": "https://danielpunkass.micro.blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://danielpunkass.micro.blog/2026/12/13/one-criticism-of-ai-is.html",
+      "title": null,
+      "description": "One criticism of AI is that it always agrees…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>One criticism of AI is that it always agrees with…</p>",
+      "_words": "of mode one agrees ai always an behaviors criticism infinite is it ive just mine not pull punches that thats to trained with you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://danielpunkass.micro.blog/2026/12/13/ive-noticed-that-people-whether.html",
+      "title": null,
+      "description": "I’ve noticed that people, whether they are against AI or for it, have a hard time…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>I’ve noticed that people, whether they are against AI or for it, have a hard time differentiating…</p>",
+      "_words": "ai that it one solutions the a against ais and are between but descriptions differentiating distinction for forever hard have involvement is its ive letter noticed of only or other out people perpetuates profound shuts they time use used whether",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://danielpunkass.micro.blog/2026/12/13/there-is-a-puritanism-in.html",
+      "title": null,
+      "description": "There is a puritanism in the coding world that is slowing down otherwise-brilliant developers. If…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>There is a puritanism in the coding world that is slowing down otherwise-brilliant developers. If y…</p>",
+      "_words": "you is a ai code if not outcome refuse the achieve an and because beliefs brilliant coding developers down ethical fooling for i in its moral or otherwise puritanism real respect slowing that there tool well wish world youre yourself",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

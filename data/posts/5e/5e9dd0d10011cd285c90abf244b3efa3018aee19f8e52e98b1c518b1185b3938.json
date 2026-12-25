@@ -1,0 +1,55 @@
+{
+  "url": "https://distractionware.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://distractionware.com/blog/2026/10/the-latest/",
+      "title": "The Latest",
+      "description": "Hello all! Happy, uh, 2026? Sorry it’s been so long, you know how it is. You get busy, time goes by, and then all of a sudden it’s October and there’s way too much…",
+      "date": "2026-10-24",
+      "topics": [],
+      "description_html": "<p></p> <p>Hello all! Happy, uh, 2026? Sorry it’s been so long, you know how it is. You get busy, time goes by, and then all of a sudden it’s October and there’s way too much to…</p>",
+      "_words": "a to and been in its about all i is it ive my so time too up way write you 2026 an as at autumn big blog box busy by cat cover curled day east everything feet finally for gelato get goes good happy hello here him how know lately little london long making much october of one post quietly rainy small something sorry sudden talk thats then theres this thought uh update was what",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://distractionware.com/blog/2025/12/wizard-game/",
+      "title": "Wizard Game",
+      "description": "Hey hey, me again, making a rare blog post! Just wanna mark a game jam attempt! I decided to have a go at making something for this year’s 7dfps. I didn’t finish it…",
+      "date": "2025-12-14",
+      "topics": [
+        "gaming",
+        "indie-games"
+      ],
+      "description_html": "<p></p> <p>Hey hey, me again, making a rare blog post! Just wanna mark a game jam attempt!</p> <p>I decided to have a go at making something for this year’s 7dfps. I didn’t finish it i…</p>",
+      "_words": "a i it to all at for game hey ill in just like making so this too 7dfps about again apart attempt blog but decided describe didnt doing exactly fall feels few finish fragile go going have heres if im is itll its jam leave mark maybe me more much new now particular post project rare say screenshots see something that the time title try up wanna well what where wizard working wrap year years yet",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://distractionware.com/blog/2025/11/egg-ost/",
+      "title": "Egg OST",
+      "description": "Got one last Egg related thing to talk about: the game’s soundtrack! All the music in the game is either Public Domain or Creative Commons, mostly from modarchive ,…",
+      "date": "2025-11-04",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p></p> <p>Got one last Egg related thing to talk about: the game’s soundtrack! All the music in the game is either Public Domain or Creative Commons, mostly from <a href=\"https://modarchive.org\">modarchive</a>, wi…</p>",
+      "_words": "the game i in this to all egg from how made much so thing used you your a about available better collecti commons creative domain eight either few for games got hope is its ive jose k last like love making modarchive mostly music musicians my of one only opengameart or out particular public related shout silly songs soundtrack talk thank three tracks way who whole with work",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

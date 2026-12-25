@@ -1,0 +1,59 @@
+{
+  "url": "http://blog.hubspot.com/CMS/UI/Modules/BizBlogger/rss.aspx?tabid=6307&moduleid=8441&maxcount=25",
+  "posts": [
+    {
+      "link": "https://blog.hubspot.com/marketing/original-research-for-aeo",
+      "title": "The role of unique data and proprietary research in AEO",
+      "description": "Companies publish research to enhance their brand reputation and attract leads. But in the answer engine era, there’s another important reason: Proprietary research…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-business",
+        "seo"
+      ],
+      "description_html": "<p>Companies publish research to enhance their brand reputation and attract leads. But in the answer engine era, there’s another important reason: Proprietary research p…</p>",
+      "_words": "and answer of research that content data engines in the theres to 1 153 2026 58 a aeo ai another are as attract better brand brands but can citable companies engine enhance era exclusive for format found full global hubspots important is it leads lik marketers no optimizing platforms proprietary provides publish pursue reason report reputation reward search state surface surveyed their time",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers",
+      "title": "Why your brand is invisible in AI-generated answers",
+      "description": "A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitors. Your brand isn’t one of them, and most teams have no…",
+      "date": "2026-12-16",
+      "topics": [
+        "chatgpt",
+        "ai-business"
+      ],
+      "description_html": "<p>A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitors. Your brand isn’t one of them, and most teams have no way…</p>",
+      "_words": "and of the your a answer its brand chatgpt how in no to accurately aeo answers appears asks because best black blind box but buyer category competitors engine engines fixable frustrating gemini happened have improving is isnt it know like longer most names often one optimization perplexity practice recommend see spent spot teams that thats them those three tool way we weve year",
+      "_counts": {
+        "0": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.hubspot.com/marketing/prioritize-aeo-recommendations",
+      "title": "How to prioritize your AEO recommendations without guessing",
+      "description": "Answer engine optimization (AEO) is relatively new, but we now have enough data to stop guessing about how to prioritize AEO recommendations. Three years into this…",
+      "date": "2026-12-16",
+      "topics": [
+        "optimization",
+        "prioritization"
+      ],
+      "description_html": "<p>Answer engine optimization (AEO) is relatively new, but we now have enough data to stop guessing about how to prioritize AEO recommendations. Three years into this em…</p>",
+      "_words": "the of aeo as on to a and data for this about advice answer back best blog both but contents details done emerging engine enough experiments field grown guessing guide has have here how hubspot ill im into is latest lot mountain new now optimization past practices practitioner prioritize recommendations relatively research share someone stop table three up us we well what whats whos worked works writing year years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    }
+  ]
+}

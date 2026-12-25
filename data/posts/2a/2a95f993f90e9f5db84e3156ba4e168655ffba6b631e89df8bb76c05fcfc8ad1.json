@@ -1,0 +1,63 @@
+{
+  "url": "https://thorsell.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://thorsell.io/2026/12/18/are-llms-good.html",
+      "title": "Are LLMs good (enough)?",
+      "description": "There’s a shiny new tool in the toolbox: Large Language Models, and over the past couple of weeks I have spent a lot of time talking to people about whether LLMs are…",
+      "date": "2026-12-17",
+      "topics": [
+        "llms",
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>There’s a shiny new tool in the toolbox: Large Language Models, and over the past couple of weeks I have spent a lot of time talking to people about whether LLMs are…</p>",
+      "_words": "llms are they a because good have i in the and code me of people that write about bad by can conversations couple different dont evaluate fast help language large like lot make metrics models more new not noticed novel on opinions or over p past productive shiny solve spent super talking theres these time to tool toolbox very way weeks whether which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "10": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://thorsell.io/2026/10/16/gitops.html",
+      "title": "Why is GitOps so good?",
+      "description": "I have done my fair share of tinkering. Poking around in servers and fixing things ; iterating through and trying different settings until it finally worked ; not to…",
+      "date": "2026-10-15",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>I have done my fair share of tinkering. Poking around in servers and <em>fixing things</em>; iterating through and trying different settings until <em>it finally worked</em>; not to me…</p>",
+      "_words": "i and have in to around how if it me not of things what again at be but clicking cloud configured content deployment different do done dont ended exactly fair finally fixing front idea iterating least mention might my need no now only or poking portals realise remember say servers settings share some something stops the this through tinkering trying until up various were with worked working works",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://thorsell.io/2026/07/21/github-ssh-keys.html",
+      "title": "GitHub suddenly rejected my SSH key (the fix was a .pub file?!)",
+      "description": "Today, git pull stopped working on my main laptop. Permission denied (publickey) , out of nowhere. I had changed nothing, the key was still registered on GitHub, and…",
+      "date": "2026-07-20",
+      "topics": [
+        "credentials",
+        "git"
+      ],
+      "description_html": "<p>Today, <code>git pull</code> stopped working on my main laptop. <code>Permission denied (publickey)</code>, out of nowhere. I had changed nothing, the key was still registered on GitHub, and p…</p>",
+      "_words": "the was key rsa and another laptop my on 1 512 al algorithm changed check clean config denied fine from full git github githubs had hole i ill main mathematically modern nothing nowhere of ok openssl out page permission publickey pull pulling rabbit registered repository said same session sha2 signature sound spare ssh status still stopped today troubleshooting with worked working you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

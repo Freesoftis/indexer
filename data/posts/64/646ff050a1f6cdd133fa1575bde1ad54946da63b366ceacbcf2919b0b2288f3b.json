@@ -1,0 +1,37 @@
+{
+  "url": "https://parthkabra.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://parthkabra.me/ai/tips-for-vibe-coding",
+      "title": "Vibe coding tips for people who don't code",
+      "description": "Tips for building apps with AI when you don't…",
+      "date": "2026-12-11",
+      "_words": "ai you a and apps at building change code copy dont for including interview let one piece prompts time tips to use voice when with your",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://parthkabra.me/blog/creating-a-driving-app-with-appshelf",
+      "title": "Creating a driving game with appshelf.org",
+      "description": "A fully…",
+      "date": "2026-07-26",
+      "_words": "15 a fully functional game in minutes",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://parthkabra.me/blog/introducing-appshelf",
+      "title": "HTML apps with superpowers",
+      "description": "Turn a single HTML file…",
+      "date": "2026-07-21",
+      "_words": "a and app data file html in into owned shareable sign single synced turn user with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

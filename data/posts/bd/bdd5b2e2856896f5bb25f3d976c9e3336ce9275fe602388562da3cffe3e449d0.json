@@ -1,0 +1,61 @@
+{
+  "url": "https://yeechie.nl/feed",
+  "posts": [
+    {
+      "link": "https://yeechie.nl/re-what-moral-contracts-are-we-signing-on-slave-labour-and-breakfast",
+      "title": "Re: What Moral Contracts Are We Signing? On Slave Labour and Breakfast",
+      "description": "In reply to: Brennan Seems like my earlier post picked up a bit of traction. Thanks to Brennan for the fair reply, and for a genuinely educational morning read.…",
+      "date": "2026-12-16",
+      "topics": [
+        "contracts",
+        "accountability",
+        "corporate-power"
+      ],
+      "description_html": " <p>In reply to: <a href=\"https://brennan.day/what-moral-contracts-are-we-signing-on-slave-labour-and-breakfast/#comments\">Brennan</a></p><p>Seems like my <a href=\"https://yeechie.nl/software-is-not-a-moral-contract\">earlier post</a> picked up a bit of traction. Thanks to Brennan for the fair reply, and for a genuinely educational morning read.</p><p>Separat…</p>",
+      "_words": "to a for the and brennan in it of reply audit awareness bit clothes coffee drama earlier educational end every expecting fair from genuinely good groceries guilt into is lecture like lot makes more morning most my out people personal perspective picked post push puts read really regular responsibility see seems sense separating software someone systemic than thanks they tool traction turning up us use user without zooming",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://yeechie.nl/re-control-your-data",
+      "title": "Re: Control your data",
+      "description": "In reply to Rishi Dass . All these recent breaches, as mentioned by you and me , have made me think more than twice about my security and privacy. Lately, I've been…",
+      "date": "2026-12-15",
+      "topics": [
+        "password-managers",
+        "authentication"
+      ],
+      "description_html": " <p>In reply to <a href=\"https://rishidass.net/posts/manage-sensitive-information\">Rishi Dass</a>.</p><p>All these recent breaches, as mentioned by you and <a href=\"https://yeechie.nl/breach-fatigue\">me</a>, have made me think more than twice about my security and privacy. Lately, I've been cons…</p>",
+      "_words": "and for i in an been ive me my the using 2fa a about alias all also as breaches built by choice considering dass easy fly generating have integration its keep lately like made managers mentioned more new not now on pass passkeys password privacy proton quite really recent recently reply rishi security service signing simplelogin some started switching than their there these think though time to tokens too twice up when you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://yeechie.nl/follow-up-software-is-not-a-moral-contract",
+      "title": "Follow-up: Software is not a moral contract",
+      "description": "In reply to: Ava , Drew DeVault and Kev Quirk . So, my last post Software is not a moral contract actually got a few replies across the small web. Drew DeVault and…",
+      "date": "2026-12-14",
+      "topics": [
+        "software"
+      ],
+      "description_html": " <p>In reply to: <a href=\"https://blog.avas.space/software-moral-contract-reply/\">Ava</a>, <a href=\"https://drewdevault.com/replies/Re-Software-is-not-a-moral-contract/\">Drew DeVault</a> and <a href=\"https://kevquirk.com/software-is-not-a-moral-contract\">Kev Quirk</a>.</p><p>So, my last post <a href=\"https://yeechie.nl/software-is-not-a-moral-contract\"><em>Software is not a moral contract</em></a> actually got a few replies across the small web. Drew DeVault and Ava p…</p>",
+      "_words": "and to a drew on post across actually ava devault i in it kev mastodon quirk so the with agreeing already amazon an anyone apple asking back chimed companies contract dass draws everyth few figured google got his id is just last like line linked me meta moral my not of older own pointed pushed put related replied replies reply rishi small software web where",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "19": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://ewakened.com/rss",
+  "posts": [
+    {
+      "link": "https://ewakened.com/the-age-of-personal-apps-is-here",
+      "title": "The Age of Personal Apps is Here",
+      "description": "It was a Tuesday night. I was in the basement clearing email in Apple Mail, and I pressed e . Nothing happened. I pressed it again. Still nothing. My hands had spent…",
+      "date": "2026-10-08",
+      "topics": [
+        "apps"
+      ],
+      "description_html": " <p>It was a Tuesday night. I was in the basement clearing email in Apple Mail, and I pressed <code>e</code>.</p> <p>Nothing happened.</p> <p>I pressed it again. Still nothing. My hands had spent y…</p>",
+      "_words": "and i it in they a to wanted was archive built e nothing pressed superhuman the again app apple apps basement but care claude clearing codex didnt email for front gmail great had hands happened hover is j k knew mail message mouse move my night of over personal product reaching so spent still that them tuesday well which without years you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "9": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://ewakened.com/introducing-runner",
+      "title": "Introducing Runner",
+      "description": "It was December 28th. I woke up at 6am and Cursor had been running all night. I had Claude working while I slept, writing code, pushing commits, doing things that…",
+      "date": "2026-04-21",
+      "topics": [],
+      "description_html": " <p>It was December 28th. I woke up at 6am and Cursor had been running all night. I had Claude working while I slept, writing code, pushing commits, doing things that wou…</p>",
+      "_words": "i the and at had a wasnt 28th 6am agentic agora all back be been break charlie christmas claude co code coffee cold commits couldnt cursor day december doing ended epiphanies founders full getting go going got have it just life me my night of one only out pushing realizing running same screen similar sitting slept staring taken taste that there things to turns up was when while woke workflow working would writing yitong",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://ewakened.com/how-i-build-dec-2025-edition",
+      "title": "How I build: Dec 2025 Edition",
+      "description": "I treat AI as a tool and like any tool, people can use the same tools in different ways to acheive different results. I recently realized that I use AI differently…",
+      "date": "2025-12-01",
+      "topics": [
+        "using-ai",
+        "ai-coding"
+      ],
+      "description_html": " <p>I treat AI as a tool and like any tool, people can use the same tools in different ways to acheive different results. I recently realized that I use AI differently th…</p>",
+      "_words": "i to ai a and before code different dont that the tool tools use 3 about acheive any app application as at build built can colleagues crud dash differently encouraged get golden have havent how important in its least like mobile my of or people realized recently remember results rule same share simple so some something tab tactics talk than times treat understand using view was ways when you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

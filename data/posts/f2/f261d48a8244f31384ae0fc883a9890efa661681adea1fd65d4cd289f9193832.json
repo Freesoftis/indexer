@@ -1,0 +1,57 @@
+{
+  "url": "https://mike.puddingtime.org/index.xml",
+  "posts": [
+    {
+      "link": "https://mike.puddingtime.org/notes/2026-12-19-i-see-animations-on-apple-music/",
+      "title": "I see animations on Apple Music. I guess…",
+      "description": "I see animations on Apple Music. I guess I didn’t expect…",
+      "date": "2026-12-19",
+      "topics": [
+        "animation",
+        "music"
+      ],
+      "description_html": "<p>I see animations on Apple Music. I guess I didn’t expect Ambi…</p>",
+      "_words": "i to music the this 1 a about airports ambient and animations apple day didnt drop expect for get guess line listen look nice on out see treatment window",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://mike.puddingtime.org/notes/2026-12-19-gh-dash-is-a-github-cli/",
+      "title": "gh-dash is a GitHub CLI plugin that keeps…",
+      "description": "gh-dash is a GitHub CLI plugin that keeps me from context-switching…",
+      "date": "2026-12-19",
+      "topics": [
+        "terminals"
+      ],
+      "description_html": "<p><code>gh-dash</code> is a GitHub CLI plugin that keeps me from context-switching out…</p>",
+      "_words": "in a my of out about and cli context dash drop factory faster from get gh github have i is it keeps line me plugin queue rex session sitting switching terminals that the this tickets to way",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://mike.puddingtime.org/posts/2026-12-16-not-even-complaining/",
+      "title": "Not even complaining",
+      "description": "I’m in the unpleasant position of the Dune series having been a formative reading experience for me, and coming to understand over the years that the source material…",
+      "date": "2026-12-16",
+      "topics": [
+        "dune",
+        "book-reviews"
+      ],
+      "description_html": "<p>I’m in the unpleasant position of the Dune series having been a formative reading experience for me, and coming to understand over the years that the source material…</p>",
+      "_words": "a the of and its that believe to you adapt adventure after been building came coming dune experience fantasy first for formative gives great had has having i if im in interesting is issues it left lot material me much novel on over own philosophical play position product reading retcon room science series some sort source still story taking terms then time understand unpleasant very was what with world years youre",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "9": 1
+      }
+    }
+  ]
+}

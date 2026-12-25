@@ -1,0 +1,58 @@
+{
+  "url": "https://rakhim.exotext.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://rakhim.exotext.com/are-vibe-coded-games-making-me-a-substance-dualist",
+      "title": "Are vibe-coded games making me a substance dualist?",
+      "description": "Seeing vibe-coded videogames lately makes me feel weird. The uncanny valley effect isn't \"almost real but not quite\" which is the case with AI-generated photos and…",
+      "date": "2026-11-18",
+      "topics": [
+        "vibe-coding",
+        "gaming"
+      ],
+      "description_html": "<p>Seeing vibe-coded videogames lately makes me feel weird. The uncanny valley effect isn't \"almost real but not quite\" which is the case with AI-generated photos and vi…</p>",
+      "_words": "but feel is makes not of the a ai almost and generated human in me quite seeing weird what absence action an art as case coded effect explicit feels game games if im isnt it its lately literally more most nor photos piece real really regardless religious soul soulless spiritual there this those uncanny valley vibe video videogames videos way when which with you",
+      "_counts": {
+        "0": 3,
+        "7": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
+      "title": "I wish tech companies knew more about me",
+      "description": "\"Tech companies are spying on us\" is a truism at this point. Endless articles and investigations have ensured that everybody is aware: they are spying on us, they…",
+      "date": "2026-11-03",
+      "topics": [
+        "espionage",
+        "engineering-careers"
+      ],
+      "description_html": "<p>\"Tech companies are spying on us\" is a truism at this point. Endless articles and investigations have ensured that everybody is aware: they are spying on us, they lis…</p>",
+      "_words": "they i know spying to us a are become have is on or that this about ads all and anything articles at aware be before big bought close companies conversations data depressed endless ensured everybody felt fired for get going happens he in investigations it just learning listen machine mattress more never our ourselves point pregnant products purchased result shown tech than truism we youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rakhim.exotext.com/making-human-languages-irrelevant",
+      "title": "Making human languages irrelevant",
+      "description": "If global large-scale human communication continues to be concentrated within large social media platforms and content providers like YouTube, human languages may…",
+      "date": "2026-03-31",
+      "topics": [
+        "languages",
+        "localization"
+      ],
+      "description_html": "<p>If global large-scale human communication continues to be concentrated within large social media platforms and content providers like YouTube, human languages may bec…</p>",
+      "_words": "in reddit the a and finnish human i large of thread actual all any at be become but can communication concentrated content continues e engine f fi finland for g global google if irrelevant is it languages like live makes may media most not param platforms prioritizes providers result results scale search see sense simple so social something sometimes sort space such that time tl to translate url when with within youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://www.wonderfullynothing.com/blog-feed.xml",
+  "posts": [
+    {
+      "link": "https://www.wonderfullynothing.com/post/go-viral-with-your-love",
+      "title": "Go Viral With Your LOVE!",
+      "description": "Joy, bliss, and ecstasy are contagious, but so are fear, sadness, and…",
+      "date": "2026-12-19",
+      "topics": [
+        "joy",
+        "infectious-diseases"
+      ],
+      "description_html": "Joy, bliss, and ecstasy are contagious, but so are fear, sadness, and dis…",
+      "_words": "and are joy love a aint allow because bliss but contagious cure disconnection divine ecstasy fear for go honey madness sadness so spreading there to today viral virus what you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://www.wonderfullynothing.com/post/rest-as-awareness",
+      "title": "Rest as Awareness",
+      "description": "The world is a passing shadow that gets its life from…",
+      "date": "2026-12-17",
+      "topics": [
+        "poetic-prose"
+      ],
+      "description_html": "The world is a passing shadow that gets its life from y…",
+      "_words": "the and a attachment body energetic expand from gets infinite is its life like observe open passing seer shadow sky that watch without world you your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.wonderfullynothing.com/post/rogue",
+      "title": "Rogue ️",
+      "description": "“I do not meditate or do energetic work so that I can assimilate into a…",
+      "date": "2026-12-16",
+      "topics": [
+        "meditation",
+        "roguelikes"
+      ],
+      "description_html": "⁣“I do not meditate or do energetic work so that I can assimilate into a…",
+      "_words": "i and do can energetic meditate so society unconscious work a assimilate create earth heaven into my not on or own sick that the transcend",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

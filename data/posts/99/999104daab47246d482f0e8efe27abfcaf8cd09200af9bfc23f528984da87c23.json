@@ -1,0 +1,60 @@
+{
+  "url": "https://racc.at/blog/feed/",
+  "posts": [
+    {
+      "link": "https://racc.at/blog/?id=14",
+      "title": "Links",
+      "description": "Links The main page of my website is starting to get a little crowded with a mix of internal and external links. For this reason, I'm making this blog post to…",
+      "date": "2026-12-10",
+      "topics": [
+        "links",
+        "social-media"
+      ],
+      "description_html": " <h1>Links</h1> <p>The <a href=\"https://racc.at/\">main page</a> of my website is starting to get a little crowded with a mix of internal and external links. For this reason, I'm making this blog post to aggrega…</p>",
+      "_words": "of the a links this for in is little my to wafrn account active aggregate am and any are art as blog bluesky code codeberg crowded dumping ea external forgejo format furaffinity get github hosted how i im instant internal itaku its limitations link list main making mastodon media messaging mix most newgrounds order page perfect post reason same self sites social space starting these tumblr website with without",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://racc.at/blog/?id=39",
+      "title": "Embarrass Yourself",
+      "description": "Embarrass Yourself Fear of failure holds me back. That has been the case for a good while now, and I know that this is the case, and I need to fight and kill that…",
+      "date": "2026-09-28",
+      "topics": [
+        "embarrassment",
+        "reflection"
+      ],
+      "description_html": " <h1>Embarrass Yourself</h1> <p>Fear of failure holds me back. That has been the case for a good while now, and I <em>know</em> that this is the case, and I need to fight and kill that par…</p>",
+      "_words": "and was i of that a my this to case embarrass for me myself the 10 15 afraid ago back bad been better both caused complete done dumb e even failure fear fight from front good got has holds however if in is it kid kill know lot meant mind need not now offline on one online or part peers qualities say shamelessness stuff their utter what while who worse years yourself",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "9": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://racc.at/blog/?id=38",
+      "title": "How do I play the role?",
+      "description": "How do I play the role? If you've peeked at my Ask Box , you may have noticed an answer authored by Teal Haden, one of my characters. It's the one I wrote in a…",
+      "date": "2026-09-18",
+      "topics": [
+        "characters"
+      ],
+      "description_html": " <h1>How do I play the role?</h1> <p>If you've peeked at my <a href=\"https://racc.at/ask\">Ask Box</a>, you may have noticed an answer authored by Teal Haden, one of my characters. It's the one <a href=\"https://racc.at/ask/#q-374\">I wrote in a differe…</a></p>",
+      "_words": "i the a character like that as ask at do in my of one roleplayed same something also an and answer are authored be box by characters chat color concept different fun haden have havent how if im is it its little may myself night noticed on ones others pages peeked play popular role room rusty teal th think this though to tumblr with would wrote you youve",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

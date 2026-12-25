@@ -1,0 +1,62 @@
+{
+  "url": "https://rust.ai/rss/",
+  "posts": [
+    {
+      "link": "https://rust.ai/vermod/",
+      "title": "The secret in an empty search result",
+      "description": "Dudley wants to know whether the bakery is putting pistachios in the new cake. In the bakery's notebook, he can read the shopping lists. The recipes are private. He…",
+      "date": "2026-12-16",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<p>Dudley wants to know whether the bakery is putting pistachios in the new cake. In the bakery's notebook, he can read the shopping lists. The recipes are private.</p><p>He ty…</p>",
+      "_words": "the a dudley in to and from he i it read search you about all are at bakery bakerys book box cake can decision did dont for found good had have into is know lean learn lists little match new notebook nothing ocaml once one opening permission pistachio pistachios private putting recipes returns rust same says secret shopping thank that then thought types using wants way where whether writing",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://rust.ai/announcing-fpilfp/",
+      "title": "Functional Programming in Lean for Functional Programmers",
+      "description": "First Pair Press is publishing Functional Programming in Lean for Functional Programmers , FPILFP for short. It is an adaptation of David Thrane Christiansen's…",
+      "date": "2026-12-14",
+      "topics": [
+        "programming-languages",
+        "programming-books",
+        "programming"
+      ],
+      "description_html": "<p>First Pair Press is publishing <em>Functional Programming in Lean for Functional Programmers</em>, FPILFP for short. It is an adaptation of David Thrane Christiansen's <a href=\"https://lean-lang.org/functional_programming_in_lean/?ref=rust.ai\"><em>Functio…</em></a></p>",
+      "_words": "is it a book for functional in lean programming christiansens first of one teaches the two who adaptation an and as assumes but can compiled david do fpilfp functionally good half has introduction language need never not pair press program programmed programmers publishing reader readers short so standard subj subjects that thrane to what",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "9": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://rust.ai/diskproxy/",
+      "title": "diskproxy: virtual disks for stable camera ingest and offline photo libraries",
+      "description": "A camera card I had already ingested started copying from the beginning after my laptop changed timezones. The pictures were still there, the card identity was still…",
+      "date": "2026-10-27",
+      "topics": [
+        "photo-storage",
+        "files",
+        "filesystems"
+      ],
+      "description_html": "<p>A camera card I had already ingested started copying from the beginning after my laptop changed timezones. The pictures were still there, the card identity was still…</p>",
+      "_words": "a the that card changed files had i not still there through to after again already an and became beginning camera can controlled copying directory disk diskproxy exfat expose filenames filesystem from generated identity import ingest ingested interrupted it its laptop my never o of old pictures presents problem program resume rust serve source started thousands timezones view wanted was webdav were writes",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

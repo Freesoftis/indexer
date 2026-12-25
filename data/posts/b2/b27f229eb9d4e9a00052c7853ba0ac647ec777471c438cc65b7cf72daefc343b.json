@@ -1,0 +1,57 @@
+{
+  "url": "https://baronhk.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://baronhk.wordpress.com/2026/12/16/i-ditched-car-ownership/",
+      "title": "I Ditched Car Ownership.",
+      "description": "This is just a blog post about a personal issue that keeps coming up. Over my life I’ve owned a lot of cars. The reason there were so many is because by the time I…",
+      "date": "2026-12-16",
+      "topics": [
+        "cars"
+      ],
+      "description_html": " <p><strong>This is just a blog post about a personal issue that keeps coming up.</strong></p> <p>Over my life I’ve owned a lot of cars. The reason there were so many is because by the time I co…</p>",
+      "_words": "a the that was it my of about and engine i is just afford because blog by car cars cheap coming complete could crankshaft eight exceeded got had have in issue ive june keeps leaking life lot malfunction many mechanic months one over overhaul owned part personal post prior problem reason required rid said seal shot so started there this time up usually value vehicle were when would",
+      "_counts": {
+        "0": 7,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://baronhk.wordpress.com/2026/12/14/why-kubuntu-lts/",
+      "title": "Why Kubuntu LTS?",
+      "description": "Some people have asked me why I use Kubuntu LTS on my systems. The short version is that picking the wrong operating system can have a low barrier to entry, with…",
+      "date": "2026-12-14",
+      "topics": [
+        "linux",
+        "operating-systems"
+      ],
+      "description_html": " <p><strong>Some people have asked me why I use Kubuntu LTS on my systems.</strong></p> <p>The short version is that picking the wrong operating system can have a low barrier to entry, with comp…</p>",
+      "_words": "a the all have i it some system that to always and as asked at barrier because better broke can come compromises couldnt debts didnt due entry even former got hassle how is kubuntu later low lts me most much my nearly on operating people perform picking remember requirement run short something sometimes systems technical than they things too upgrades use user users version very want was well were when why windows with workarounds wrong you",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://baronhk.wordpress.com/2026/12/13/os-age-verification-and-free-software/",
+      "title": "OS Age Verification and Free Software",
+      "description": "MidnightBSD has added a unix daemon that implements the age verification requirements for Illinois, California, Colorado. (Definition: BSD distributions are…",
+      "date": "2026-12-13",
+      "topics": [
+        "unix",
+        "operating-systems"
+      ],
+      "description_html": " <p>MidnightBSD has added a unix daemon that <a href=\"https://www.midnightbsd.org/notes/4.1/index.html\">implements the age verification requirements for Illinois, California, Colorado.</a></p> <p>(Definition: BSD distributions are typically…</p>",
+      "_words": "and bsd distributions to unix for gnu linux operating systems a added advantages age although any are be california colorado daemon definition despite down easier fondness go hardware has have i illinois implements ive like liked midnightbsd more my never open other pc requirements sat set similar software source superficially support system tend that the trueos typically up used verification",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

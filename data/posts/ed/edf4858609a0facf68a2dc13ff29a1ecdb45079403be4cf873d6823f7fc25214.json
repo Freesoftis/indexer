@@ -1,0 +1,53 @@
+{
+  "url": "https://liveinnovation.org/feed/",
+  "posts": [
+    {
+      "link": "https://liveinnovation.org/anthropomorphism-in-ai-chatbots/",
+      "title": "Anthropomorphism in AI: Why Friendly Chatbots Lower Your Guard",
+      "description": "Imagine asking an online shopping assistant for advice. It replies with warm humor, a thoughtful pause, and friendly encouragement. Within seconds, your skepticism…",
+      "date": "2026-12-15",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "<p>Imagine asking an online shopping assistant for advice. It replies with warm humor, a thoughtful pause, and friendly encouragement. Within seconds, your skepticism fa…</p>",
+      "_words": "and our a an anthropomorphism human is software warm with advice alert asking assistant automatic brains buy cautious click cold communicates does emotions encouragement fades for friendly habit however humor i imagine intentions it make menus minds moment non of online onto pause projecting remain replies seconds shopping skepticism the things thoughtful through tone trust us wallet what when why within you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://liveinnovation.org/social-proof-ai-fake-reviews/",
+      "title": "How AI Uses Social Proof to Manufacture Fake 5-Star Crowds",
+      "description": "Imagine comparing two nearly identical pairs of earbuds online. One has 38 reviews, while the other boasts 14,000 five-star ratings. Most shoppers trust the larger…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>Imagine comparing two nearly identical pairs of earbuds online. One has 38 reviews, while the other boasts 14,000 five-star ratings. Most shoppers trust the larger cr…</p>",
+      "_words": "the crowd is of other proof social trust what 000 14 38 accurate ai and boasts buying can comparing copy deciding do earbuds energy five following generative glowing has helps however identical imagine in larger manufacture mental most natural nearly one online or our pairs people psychology ratings reviews safe saves seconds shoppers star tendency that thinking to today twice two us we when while why without worth",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://liveinnovation.org/cocktail-party-effect-ai-advertising/",
+      "title": "How the Cocktail Party Effect in AI Advertising Hijacks Your Focus",
+      "description": "You scroll past hundreds of online ads every day without remembering a single brand. Then one post stops your thumb cold—mentioning your exact city, your late-night…",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": "<p>You scroll past hundreds of online ads every day without remembering a single brand. Then one post stops your thumb cold—mentioning your exact city, your late-night s…</p>",
+      "_words": "the your a cocktail effect of party to you accident ad ads ai an and are as back banner blindn brand city classic cluttered cold consumers day developed digital engineered engines every exact exploit feeds for habits have hundreds is isnt jolt known late mentioning modern night one online pain past post psychological recognition reflex remembering scroll searched single sleep stops sudden survive that then thumb what without yesterday",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

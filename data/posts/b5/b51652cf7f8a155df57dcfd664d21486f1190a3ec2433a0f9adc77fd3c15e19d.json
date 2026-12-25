@@ -1,0 +1,58 @@
+{
+  "url": "https://medium.com/feed/pinterest-engineering",
+  "posts": [
+    {
+      "link": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+      "title": "Building an internal data science agent at Pinterest",
+      "description": "Rahul Chaudhary, Sr. Data Scientist Pinterest is a data-driven company. Teams across the business rely on data to make decisions every day, but getting a trustworthy…",
+      "date": "2026-12-11",
+      "topics": [
+        "data-science"
+      ],
+      "description_html": "<p>Rahul Chaudhary, Sr. Data Scientist</p><p>Pinterest is a data-driven company. Teams across the business rely on data to make decisions every day, but getting a trustworthy a…</p>",
+      "_words": "data a science the an pinterest scientist that to across agent analysis and answer assumptions breaking built business but chaudhary close company context core dash day decisions deep driven employees every gap gathering getting has having helps internal is knowledge make meant of often on or our partner rahul rely sql sr stating team teams through trustworthy warehouse way work would",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+      "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+      "description": "Zehao Xu | Sr Data Scientist; Kevin O’Sullivan | Staff Data Scientist; Attila Dobi | Sr. Staff Data Scientist; Aravindh Manickavasagam | Staff Technical Program…",
+      "date": "2026-12-08",
+      "topics": [
+        "data-analysis"
+      ],
+      "description_html": "<p>Zehao Xu | Sr Data Scientist; Kevin O’Sullivan | Staff Data Scientist; Attila Dobi | Sr. Staff Data Scientist; Aravindh Manickavasagam | Staff Technical Program Manag…</p>",
+      "_words": "data scientist prevalence staff across and manager pinterest sr adding already aravindh arms attila by calibrating calibration can content cost daily dobi experiment experiments global has hundreds ii kevin labeling labels manickavasagam measure of once osullivan paek produce program reusing scale segments technical that the to tony tracks we why with without xu zehao",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
+      "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+      "description": "Author: Tan Wang | Staff Software Engineer, Agent Platform Introduction At Pinterest, we want engineers to leverage AI and have the flexible funding to do so.…",
+      "date": "2026-12-01",
+      "topics": [
+        "budgeting"
+      ],
+      "description_html": "<p>Author: Tan Wang | Staff Software Engineer, Agent Platform</p><h3>Introduction</h3><p>At Pinterest, we want engineers to leverage AI and have the flexible funding to do so. Builders…</p>",
+      "_words": "to and their budget managers need needs on spend the without adjustments agent ai arise assign at author builders develop do engineer engineers finance flexible for funding goes have individual introduction is iterate its know leaders leverage money more needing of one our pinterest platform products see shape so software spending staff tan teams test that them wait wang want we week when where",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

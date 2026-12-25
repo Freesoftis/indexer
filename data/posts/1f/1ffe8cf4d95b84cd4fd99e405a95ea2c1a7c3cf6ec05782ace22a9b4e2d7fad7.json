@@ -1,0 +1,55 @@
+{
+  "url": "https://bencornia.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://bencornia.com/blog/the-soul-of-craftsmanship",
+      "title": "The Soul of Craftsmanship",
+      "description": "I have been musing on my career transition from welding to programming. Welding was an obvious, well-laid path for me. My dad and grandpa were both welders. My…",
+      "date": "2026-08-08",
+      "topics": [],
+      "description_html": " <p>I have been musing on my career transition from welding to programming. Welding was an obvious, well-laid path for me. My dad and grandpa were both welders. My great-…</p>",
+      "_words": "i in my the a was welding and great it of on that to 13 80s an been blacksmith books both career collection complete dad dads detail diagrams discovered drawing dug ebay even for found from grandfather grandpa had have he instruction into laid manuals me musing notebook obvious one over path pored programming purchased school second set them trade transition used volume welders well were when",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://bencornia.com/blog/recap-software-should-work-2026",
+      "title": "Recap: Software Should Work 2026",
+      "description": "I attended my first software conference! The conference, hosted in Columbia, Missouri, was named Software Should Work [ 1 ] . I really enjoyed what every speaker had…",
+      "date": "2026-07-28",
+      "topics": [
+        "software"
+      ],
+      "description_html": " <p>I attended my first software conference! The conference, hosted in Columbia, Missouri, was named Software Should Work [<a href=\"https://bencornia.com/blog/recap-software-should-work-2026#_footnotedef_1\">1</a>]. I really enjoyed what every speaker had to…</p>",
+      "_words": "software conference i the to a and in is it will 1 adopting al an ascetic attended away besides bring businesses cars columbia contract convey couple devices enjoyed essential every first from had here homes hopefully hosted intelligibly intensely lifestyle medical missouri modern my named of our phones really runs should social society speaker table themes there took touch was were what work",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://bencornia.com/blog/overcoming-informational-risk",
+      "title": "Overcoming Informational Risk",
+      "description": "Introduction As a software engineer, performing intensive intellectual work makes you susceptible to burnout. It’s easy to imagine that digging ditches 12 hours a…",
+      "date": "2026-04-12",
+      "topics": [
+        "burnout"
+      ],
+      "description_html": " <h2><a href=\"https://bencornia.com/blog/overcoming-informational-risk#_introduction\"></a>Introduction</h2> <p>As a software engineer, performing intensive intellectual work makes you susceptible to burnout. It’s easy to imagine that digging ditches 12 hours a day…</p>",
+      "_words": "a to as its new of out that wear work your 12 added after also amount beliefs body bug burnout come contradiction contradicts day digging ditches easy engineer example exhaustion following for ha held hours if imagine information informational intellectual intensive introduction is makes may mental mind or performing possible previously reports requirement result risks significant software susceptible task the user would you",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://terrytao.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/",
+      "title": "A motivated explanation of the negative solution to the invariant subspace problem",
+      "description": "I’ve uploaded to the arXiv my paper “ A motivated explanation of the negative solution to the invariant subspace problem “. This (somewhat experimental) paper builds…",
+      "date": "2026-12-15",
+      "topics": [
+        "linear-algebra",
+        "math-proofs"
+      ],
+      "description_html": " <p> I’ve uploaded to the arXiv my paper “<a href=\"https://arxiv.org/abs/2612.21477\">A motivated explanation of the negative solution to the invariant subspace problem</a>“. This (somewhat experimental) paper builds up…</p>",
+      "_words": "the to of paper ai generated i invariant my negative problem solution subspace a an any arxiv basic builds but close could densely experimental explanation five for here hour initial is it ive long me motivated motivation only pages point provided read reading recent recorded somewhat strategy this took understand uploaded upon very where which without written",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/",
+      "title": "More posts, repositories, interviews",
+      "description": "Elena Bunina and Alexei Miasnikov, “ Viewpoint of Optimistic Mathematicians “ Frank Calegari, “ The future of math “ “ AI-generated proof commentaries “, curated by…",
+      "date": "2026-12-13",
+      "topics": [
+        "math",
+        "math-proofs"
+      ],
+      "description_html": " <ul> <li>Elena Bunina and Alexei Miasnikov, “<a href=\"https://maidenhead.solutions/blog/optimistic-mathematicians/\">Viewpoint of Optimistic Mathematicians</a>“</li> <li>Frank Calegari, “<a href=\"https://galoisrepresentations.org/2026/12/12/the-future-of-math/\">The future of math</a>“</li> <li>“<a href=\"https://serfatysylvia.github.io/AI-proofs-commentary/\">AI-generated proof commentaries</a>“, curated by Sylvia…</li></ul>",
+      "_words": "the of math 2026 my 3 7 ai alexei an and answer arboretum bunina by calegari channel city commentaries curated dec december elena essentials evening fields frank from future generated hall interviews invariant jordan kansas library linda mathematicians medalist miasnikov michael negative optimistic own personal problem proof reading science serfaty six some subspace sylvia tao tere terence to viewpoint with youtube",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/",
+      "title": "Anonymath.ai",
+      "description": "[This is a guest post by Raghu Meka . -T.] This is to bring attention to a new publication venue anonymath.ai . Whether you uncover a result yourself or an AI solves…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-regulation",
+        "ai-writing"
+      ],
+      "description_html": " <p><em>[This is a guest post by <a href=\"https://hackmd.io/@raghum/index\">Raghu Meka</a>. -T.]</em></p> <p>This is to bring attention to a new publication venue <a href=\"http://anonymath.ai/\">anonymath.ai</a>.</p> <p>Whether you uncover a result yourself or an AI solves a…</p>",
+      "_words": "to ai a you anonymath credit is of the this 100 all an another attention avoiding belongs breakthroughs bring by claiming discovery disseminate driven en findings for generated goal guest hazard incidentally lets may meka moral name new on or post problem publication purely putting raghu result route share solves submitting t that ultimately uncover us valuable venue want whether while without work your yourself",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

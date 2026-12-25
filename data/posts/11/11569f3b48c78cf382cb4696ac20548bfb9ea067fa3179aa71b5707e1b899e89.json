@@ -1,0 +1,59 @@
+{
+  "url": "https://news.mit.edu/rss/topic/science-technology-and-society",
+  "posts": [
+    {
+      "link": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+      "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+      "description": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States’ position, navigation, and timing (PNT) needs — think Google…",
+      "date": "2026-12-18",
+      "topics": [
+        "gps",
+        "sensors"
+      ],
+      "description_html": "<p>Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States’ position, navigation, and timing (PNT) needs — think Google map…</p>",
+      "_words": "the and been gps lincoln to 1990s a acknowledge advanc air as at banking control defense diamond electronics even experts fei field for frequency from global gold google has have however inc innovation lab laboratory laboratorys limitations magnetic maps militarys mit move navigation needs new of online or pnt position positioning researchers s sensor since standard states system think timing traffic u unit united with working",
+      "_counts": {
+        "0": 7,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
+      "title": "Four MIT students named 2027 Marshall Scholars",
+      "description": "Four MIT seniors — Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos — have been awarded Marshall Scholarships to pursue graduate studies in the…",
+      "date": "2026-12-18",
+      "topics": [
+        "academia",
+        "university-degrees",
+        "college-costs"
+      ],
+      "description_html": "<p>Four MIT seniors — Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos — have been awarded Marshall Scholarships to pursue graduate studies in the Un…</p>",
+      "_words": "the in to and any by mit pursue scholarships 50 advanced advised american annabel are associate at awarded been benard british competitive dean deeksha degrees each ewing exceptional four funded gives government graduate granted have highly k kim kingdom kumaresh manuel marshall mentored michael of opportunity scholars scholarship seniors students studies subject tiong tsoukatos u united university up were year young",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://news.mit.edu/2026/no-application-required-edgerton-center-1215",
+      "title": "No application required",
+      "description": "“I actually have a video from when I first came here, which is kind of crazy,” says John Zhang ’19, SM ’21, PhD ’26, who recently earned his doctorate in mechanical…",
+      "date": "2026-12-15",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>“I actually have a video from when I first came here, which is kind of crazy,” says John Zhang ’19, SM ’21, PhD ’26, who recently earned his doctorate in mechanical e…</p>",
+      "_words": "i the a in came clip first from have he here his me of photos to video when 19 2013 21 26 4 409 actually anything as because but crazy doctorate earned engineering for grainy is its john kind lab lands made makerspace mechanical never on or phd project recently room says scrolls shows sm something student summer surprising take that this through time took videos want which who zhang",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "18": 1
+      }
+    }
+  ]
+}

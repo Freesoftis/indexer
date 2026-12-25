@@ -1,0 +1,57 @@
+{
+  "url": "https://www.daniel.pizza/feed.xml",
+  "posts": [
+    {
+      "link": "https://science.nasa.gov/mission/roman-space-telescope/first-images/?ref=daniel.pizza",
+      "title": "Roman’s First Images",
+      "description": "Link: https://science.nasa.gov/mission/roman-space-telescope/first-images/?ref=daniel.pizza The core of the Milky Way and the galaxy Fornax A, seen by the Roman…",
+      "date": "2026-12-08",
+      "topics": [
+        "astronomy",
+        "rome",
+        "photography"
+      ],
+      "description_html": "<p><strong>Link:</strong> <a href=\"https://science.nasa.gov/mission/roman-space-telescope/first-images/?ref=daniel.pizza\">https://science.nasa.gov/mission/roman-space-telescope/first-images/?ref=daniel.pizza</a></p> The core of the Milky Way and the galaxy Fornax A, seen by the Roman Space…",
+      "_words": "the and by images nasa roman space telescope first i of this worried a all am as at awe because caltech core daniel even fornax from galaxy gov grace https in ipac is like link look m mesmerised milky mission morning most nancy photos pizza ref register released s same science seen so something stsci that them these time unreal us was way whenever wont",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.noemamag.com/now-entering-the-era-of-bleh/?ref=daniel.pizza",
+      "title": "Now Entering: The Era of Bleh",
+      "description": "Link: https://www.noemamag.com/now-entering-the-era-of-bleh/?ref=daniel.pizza Illustration by Daria Mussienko for Noema Magazine Aaron Horwath with a fantastic essay…",
+      "date": "2026-11-16",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p><strong>Link:</strong> <a href=\"https://www.noemamag.com/now-entering-the-era-of-bleh/?ref=daniel.pizza\">https://www.noemamag.com/now-entering-the-era-of-bleh/?ref=daniel.pizza</a></p> Illustration by Daria Mussienko for Noema Magazine <p><a href=\"https://www.noemamag.com/author/aaronhorwath/?ref=daniel.pizza\">Aaron Horwath</a> with a fantastic essay…</p>",
+      "_words": "the of bleh era for they unique a aaron aggregate ai all an and are be behind by com companies daniel daria entering essay fantastic filters forcing hi horwath how https if illustration implementing individuals keep left link magazine make mindlessly mussienko noema noemamag now on optimising or organizations people pizza points ref same selling talented talents teams that their through ultimately up use will with work www",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.patreon.com/everyframeapainting/posts/newsletter-issue-173032051?ref=daniel.pizza",
+      "title": "The Return of Every Frame a Painting",
+      "description": "Link: https://www.patreon.com/everyframeapainting/posts/newsletter-issue-173032051?ref=daniel.pizza Now, on the cusp of 2027, we’ve decided to build something new…",
+      "date": "2026-11-05",
+      "topics": [
+        "painting"
+      ],
+      "description_html": "<p><strong>Link:</strong> <a href=\"https://www.patreon.com/everyframeapainting/posts/newsletter-issue-173032051?ref=daniel.pizza\">https://www.patreon.com/everyframeapainting/posts/newsletter-issue-173032051?ref=daniel.pizza</a></p> <blockquote> <p>Now, on the cusp of 2027, we’ve decided to build something new tha…</p></blockquote>",
+      "_words": "of the a every frame in on to were weve 173032051 2027 and are back build called calling channel cinema com cusp daniel decided do done encapsulates essays everyframeapainting everyones everything favourite feed for future https issue it link my new newsletter now painting past patreon pizza posts published reading ref rss series simply something subscribed taylor thank that they tony trying very video what where www you youtube",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

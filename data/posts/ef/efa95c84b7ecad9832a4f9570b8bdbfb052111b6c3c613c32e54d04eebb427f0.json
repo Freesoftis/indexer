@@ -1,0 +1,60 @@
+{
+  "url": "https://blog.puer-robustus.eu/feed.xml",
+  "posts": [
+    {
+      "link": "http://blog.puer-robustus.eu/post/smartify/",
+      "title": "Smartifying a humidifier",
+      "description": "I’ve recently got my hands on a humidifier which can be controlled via a single knob in a range from OFF to MAX . This is a bit suboptimal from a control perspective…",
+      "date": "2026-10-13",
+      "topics": [
+        "home-heating",
+        "smart-home"
+      ],
+      "description_html": "<p>I’ve recently got my hands on a humidifier which can be controlled via a single knob in a range from <code>OFF</code> to <code>MAX</code>. This is a bit suboptimal from a control perspective i…</p>",
+      "_words": "a to in from humidifier is which without 35 50 adjusts and band be between bit can certain constant control controlled dumb environment example fairly for fortunately full got hands home humidity if intervention into it its ive keep knob like living manual max my off on one perspective range recently relative room scale single smart straightforward suboptimal that the this turn using via want winter within you your",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "http://blog.puer-robustus.eu/post/gsoc25-at-debian/",
+      "title": "My Google Summer of Code '25 at Debian",
+      "description": "I’ve participated in this year’s Google Summer of Code (GSoC) program and have been working on the small (90h) “autopkgtests for the rsync package” project at Debian…",
+      "date": "2025-08-01",
+      "topics": [
+        "programming-languages",
+        "software"
+      ],
+      "description_html": "<p>I’ve participated in this year’s <a href=\"https://summerofcode.withgoogle.com/\">Google Summer of Code</a> (GSoC) program and have been working on the small (90h) “autopkgtests for the rsync package” project at <a href=\"https://www.debian.org\">Debian</a>.</p>…",
+      "_words": "for the to you and as gsoc in ive me proposal writing 90h a an at autopkgtests been before can code criteria debian down familiarity following go google have language many my narrow need of on only organization organizations package participate participated preferably program programming project projects python rsync select shell since small start summer things this used want well with work working woul years",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://blog.puer-robustus.eu/post/reading-list/",
+      "title": "Reviews and summaries revisited",
+      "description": "The reading list export setup described in this post has been superseded as of 16.12.2026. In the beginning of July I have announced that I want to write…",
+      "date": "2024-11-19",
+      "topics": [
+        "reading",
+        "reviews"
+      ],
+      "description_html": "<p>The reading list export setup described in this post has been superseded as of 16.12.2026.</p> <p>In the beginning of July I have <a href=\"http://blog.puer-robustus.eu/post/reviews/\">announced</a> that I want to write reviews/summ…</p>",
+      "_words": "i the in to of read a and as could posts that 12 16 2026 addition announced be been beginning blog book books built by conclude described export far for from further has have is ive judging july list listen managed mean more movies my nothing one podcasts post psalm publish reading reviewed reviews setup since single summaries superseded them then this thus time truth want watch wild write",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

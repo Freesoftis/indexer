@@ -1,0 +1,60 @@
+{
+  "url": "https://holowczak.com/feed/",
+  "posts": [
+    {
+      "link": "https://holowczak.com/creating-a-google-cloud-run-function/",
+      "title": "Creating a Google Cloud Run Function to Retrieve data from an API and store it in Google Cloud Storage",
+      "description": "Updated: 20261028 Introduction This tutorial introduces Google Cloud Run Functions . Google Cloud Run functions (formerly Google Cloud Functions) are a serverless,…",
+      "date": "2026-10-29",
+      "topics": [
+        "cloud",
+        "google"
+      ],
+      "description_html": "<p><strong>Updated: 20261028</strong> </p> <h2>Introduction</h2> <p> This tutorial introduces <a href=\"https://cloud.google.com/functions\">Google Cloud Run Functions</a>. Google Cloud Run functions (formerly Google Cloud Functions) are a serverless, eve…</p>",
+      "_words": "cloud functions google are run this 20261028 a allows and automatically based by changes code compute connection data deploy driven easy enabling event events example for formerly http infrastructure introduces introduction like managing of on or purpose requests scale serverless service services single small snippets specific that the to traffic triggered tuto tutorial underlying updated without you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://holowczak.com/getting-started-with-dbt-cloud-dbt-studio-and-google-bigquery/",
+      "title": "Getting Started with dbt Cloud, dbt Studio and Google BigQuery",
+      "description": "Updated: 20260121 The purpose of this tutorial is to introduce data engineers to the basic functionality of dbt Cloud services by connecting dbt Studio to Google…",
+      "date": "2026-01-21",
+      "topics": [
+        "databases",
+        "google"
+      ],
+      "description_html": "<p>Updated: 20260121</p> <p> The purpose of this tutorial is to introduce data engineers to the basic functionality of dbt Cloud services by connecting dbt Studio to Google BigQ…</p>",
+      "_words": "the to and bigquery data google this tutorial a be dbt of should warehouse 1 20260121 accounts basic before by cloud code configured connecting create created database dataset engineers following for functionality github hold hos in introduce is management or prerequisites project purpose services set source starting studio systems that up updated uses will",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://holowczak.com/reverse-engineering-a-google-bigquery-schema-with-dbschema-10/",
+      "title": "Reverse Engineering a Google BigQuery schema with DbSchema 10.5",
+      "description": "Updated: 20260915 Introduction The purpose of this tutorial is to demonstrate how to reverse engineer a Google BigQuery dataset into a physical level diagram using…",
+      "date": "2026-01-12",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<p>Updated: 20260915</p> <h2>Introduction</h2> <p> The purpose of this tutorial is to demonstrate how to reverse engineer a Google BigQuery dataset into a physical level diagram using th…</p>",
+      "_words": "a the of provide reverse to an and better engineering existing is physical schema 10 20260915 5 application applications be bigquery can dataset dbschema demonstrate developers diagram documentation engineer er from google guidance how into introduction level model on or overall p picture process purpose reconstructing software this tutorial updated used using version when with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

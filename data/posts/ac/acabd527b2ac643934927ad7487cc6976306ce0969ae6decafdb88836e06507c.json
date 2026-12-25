@@ -1,0 +1,55 @@
+{
+  "url": "https://seanelvidge.com/feed",
+  "posts": [
+    {
+      "link": "https://seanelvidge.com/articles/2026/All_England_football_league_results_version_2/",
+      "title": "All England football league results (v2)",
+      "description": "I originally put together a plain text (CSV) of English league results going back to 1888 so I could ask questions like “ how much has home advantage changed? ”…",
+      "date": "2026-12-01",
+      "topics": [
+        "football-history"
+      ],
+      "description_html": " <p>I originally put together a plain text (CSV) of English league results going back to 1888 so I could ask questions like “<a href=\"https://seanelvidge.com/articles/2025/Home_advantage_in_English_football/\">how much has home advantage changed?</a>” without…</p>",
+      "_words": "a i the could of 1888 2 advantage also and ask assembling available back been changed clubs corrections csv data database english file first for going had has have history home how however it knew league like look maintaining missed much once originally other part particular people plain put questions results round saturday so someone something spending spot started text their those to together up using valuable version w was way weekend who without",
+      "_counts": {
+        "0": 4,
+        "3": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://seanelvidge.com/articles/2026/Prem_manager_names/",
+      "title": "Frankly, Graham, That’s Quite a Coincidence",
+      "description": "Today I watched Coventry City, managed by Frank Lampard, beat Crystal Palace, managed by Thomas Frank (3-2, shameless plug for my football database ). At the start…",
+      "date": "2026-11-21",
+      "topics": [
+        "football"
+      ],
+      "description_html": "<p>Today I watched Coventry City, managed by Frank Lampard, beat Crystal Palace, managed by Thomas Frank (3-2, shameless plug for my <a href=\"https://github.com/seanelvidge/England-football-results\">football database</a>). At the start of…</p>",
+      "_words": "the before 2 by faced first frank had managed manager my to today 0 2023 3 a and another april as asked at beat chelsea city coventry crystal database ever football for fr friend has i in including knew lampard lampards league lost match me met name next of off own palace plug premier same several shameless sitting start surname their these they this thomas time times two was wasnt watched we when whose",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://seanelvidge.com/articles/2026/Football_rankings_and_winning_margins/",
+      "title": "Does a 4–0 Win Tell Us More Than a 1–0 Win?",
+      "description": "A 1–0 win and a 4–0 win both earn three points. For a model trying to estimate how strong a team is, though, the score might tell us something extra. In my original…",
+      "date": "2026-10-24",
+      "topics": [
+        "sports"
+      ],
+      "description_html": "<p>A 1–0 win and a 4–0 win both earn three points. For a model trying to estimate how strong a team is, though, the score might tell us something extra.</p> <p>In <a href=\"https://seanelvidge.com/articles/2025/Football_team_rankings/\">my original a…</a></p>",
+      "_words": "a team that win 0 about an and how model more strength than the to 1 4 along articl article both can described each earn established estimate extra football for hidden i in is know little might move moves my on one original points quickly rankings ratings respond result routine score side something strong surprising teams tell though three tracks trying uncertainty unexpected us was we with",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

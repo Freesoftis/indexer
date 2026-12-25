@@ -1,0 +1,62 @@
+{
+  "url": "https://marisabel.nl/social/rss/",
+  "posts": [
+    {
+      "link": "https://marisabel.nl/social/post.php?type=post&id=555",
+      "title": "💬 free days for writing days",
+      "description": "free days for writing days The first day of holidays (for me!). I will be spending today, Monday and Tuesday, working on the year posts —mainly books and writing,…",
+      "date": "2026-12-18",
+      "topics": [
+        "writing"
+      ],
+      "description_html": " <h2>free days for writing days</h2> <p>The first day of holidays (for me!). I will be spending today, Monday and Tuesday, working on the year posts —mainly books and writing, ins…</p>",
+      "_words": "i the and days for of to writing books on be home stay will a at become camp cannot clean day deep each first focus free generic holidays hours house if instead is learned library loved mainly me monday off plan posts public read reading review spending tantalize those today took tuesday two want what working writer year",
+      "_counts": {
+        "0": 8,
+        "2": 5,
+        "3": 4,
+        "8": 3,
+        "10": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://marisabel.nl/social/post.php?type=post&id=554",
+      "title": "💬 The story that keeps on giving",
+      "description": "The story that keeps on giving Yesterday I — finally — began writing the third draft of my novella novel. After scrutinizing the outline, I realized I stripped most…",
+      "date": "2026-12-15",
+      "topics": [
+        "books",
+        "story"
+      ],
+      "description_html": " <h2>The story that keeps on giving</h2> <p>Yesterday I —<em>finally</em>— began writing the third draft of my novella novel. After scrutinizing the outline, I realized I stripped most of…</p>",
+      "_words": "the i story to after of what decided my plot realized three a amount began draft each far finally from getting giving had in increase into keeps look m made missing months most needed novel novella on other outline pieces plots pov quiet restrain same scrutinizing shine stripped that then they third this thus told was while words writing yesterday",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://marisabel.nl/social/post.php?type=post&id=553",
+      "title": "💬 Of We & I",
+      "description": "Of We & I It is strange. Very strange. I am revising my very — very very very — detailed outline for my novella ( 15,000 words, no joke ). Been at it for about two…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": " <h2>Of We &amp; I</h2> <p>It is strange. Very strange. I am revising my very —<strong>very very very</strong>— detailed outline for my novella (<em>15,000 words, no joke</em>). Been at it for about two weeks…</p>",
+      "_words": "very i we it strange is my need of the to am days for in revise this 000 15 a about all an as at been detailed distance do echo evening however if joke no not novella now other outline part pattern read recognized research revising speak subtle sure than these two update weeks when words yet",
+      "_counts": {
+        "0": 9,
+        "1": 8,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "11": 2,
+        "17": 1
+      }
+    }
+  ]
+}

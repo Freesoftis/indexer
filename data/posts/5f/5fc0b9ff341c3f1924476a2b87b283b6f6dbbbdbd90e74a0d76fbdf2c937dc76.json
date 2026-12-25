@@ -1,0 +1,60 @@
+{
+  "url": "https://joeyh.name/blog/index.rss",
+  "posts": [
+    {
+      "link": "http://joeyh.name/blog/entry/the_one_ring/",
+      "title": "the one ring",
+      "description": "I'm really worried for free software these days. There are signs that it may be the end of its current cycle. The most scary of those is the one that tempts me.…",
+      "date": "2026-12-15",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>I'm really worried for free software these days. There are signs that it may be the end of its current cycle. The most scary of those is the one that tempts me.</p> <p>There…</p>",
+      "_words": "the its of that a code and are human implementation is no proof source which 1 about assembly be both but care correctness current cycle days effectively end ever for formal free has humans im in it may me most need one part proven really scary signs software specification t tempts thats theorems there theres these those tls to understand will worried wrote",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "http://joeyh.name/blog/entry/Debian_and_the_sirens/",
+      "title": "Debian and the sirens",
+      "description": "Thirty years ago I became a Debian developer. Twelve years ago I left the project. I left because it seemed that the Debian ship had become too slow to turn, too…",
+      "date": "2026-08-29",
+      "topics": [
+        "debian",
+        "llms"
+      ],
+      "description_html": "<p>Thirty years ago I became a Debian developer. Twelve years ago I left the project. I left because it seemed that the Debian ship had become too slow to turn, too barn…</p>",
+      "_words": "debian a it i of that the ago left little to too what years added allow and barnacled be became because become bit but could decisions developer development each exploring flexability friction from fruitfully had im in individually is less llm made ok possibility prevented probably project resolve seemed series ship slow space strongly thirty today turn twelve use vast will with writi",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://joeyh.name/blog/entry/my_harddrive_is_probably_not_full/",
+      "title": "my harddrive is probably not full",
+      "description": "I enjoyed reading this post by Marginalia \"Your harddrive is probably full\" You can construct an entropic argument that there are simply more ways for a harddrive to…",
+      "date": "2026-07-29",
+      "topics": [
+        "disk-space"
+      ],
+      "description_html": "<p>I enjoyed reading this post by Marginalia <a href=\"https://www.marginalia.nu/log/a_139_hdd/\">\"Your harddrive is probably full\"</a></p> <blockquote> You can construct an entropic argument that there are simply more ways for a harddrive to…</blockquote>",
+      "_words": "full i any can is it a almost be drive harddrive more my of post than that this ways 75 amount an and are argument as at blog but by check construct course disk easily empty enjoyed entropic feel for free hard how in indeed laptop made marginalia me never predicted probably ran reading simply space there thought time to up very was which while without writing you your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "19": 1
+      }
+    }
+  ]
+}

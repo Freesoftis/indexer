@@ -1,0 +1,63 @@
+{
+  "url": "https://rohithuppala.com/atom/",
+  "posts": [
+    {
+      "link": "https://rohithuppala.com/2026-review/",
+      "title": "2026 - Review",
+      "description": "Feels like the year came and went in the blink of an eye. If I had to sum it up, I’d call it a year of equilibrium for the optimist in me, and a year of stagnation…",
+      "date": "2026-12-13",
+      "topics": [
+        "year-in-review",
+        "side-projects"
+      ],
+      "description_html": "<p>Feels like the year came and went in the blink of an eye. If I had to sum it up, I’d call it a year of equilibrium for the optimist in me, and a year of stagnation fo…</p>",
+      "_words": "of a and it the in year an for to up achieved addition ahead are as been blink building but call came desk discovered downs equilibrium eye far feels few from full functional gear great had here hft highlights i id if im into its kickboxing like lots me my optimist overall pessimist plenty proud pushing routine scaling scratch so stagnation sum take three training ups went weve what will years you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rohithuppala.com/freedom-of-speech/",
+      "title": "Freedom of speech",
+      "description": "I remember the first time I engaged in a debate very clearly. It was in middle school, when an external teacher came to teach us about the value of freedom of…",
+      "date": "2025-09-13",
+      "topics": [
+        "freedom",
+        "debate",
+        "schools"
+      ],
+      "description_html": "<p>I remember the first time I engaged in a debate very clearly. It was in middle school, when an external teacher came to teach us about the value of freedom of speech,…</p>",
+      "_words": "of the was a he i in about and debate freedom speech what 14 alone an as barely becoming came clearly conversation democracy democratic didnt dry engaged external first honestly importance interest into it its jumped kids knew let losing middle moment much old prevalence realized remember school society straight talking teach teacher that time to understand us value very we were when year",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://rohithuppala.com/my-rules-for-engagement/",
+      "title": "My Rules for Engagement",
+      "description": "I spent all my twenties thinking time was the most important asset you could ever have, but lately that belief has been shattered. I think the most important thing…",
+      "date": "2025-06-07",
+      "topics": [
+        "personal-life",
+        "life-choices"
+      ],
+      "description_html": "<p>I spent all my twenties thinking time was the most important asset you could ever have, but lately that belief has been shattered. I think the most important thing is…</p>",
+      "_words": "the i in and my time to you about all could do have important it its most so that world 30s am anything are asset attention away be been belief but cut diverts down early ever experience from fullest has is lately me moments needs not now own pe ruthlessly shattered spent still there thing things think thinking this those twenties want was waste way what with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "20": 1
+      }
+    }
+  ]
+}

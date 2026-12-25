@@ -1,0 +1,64 @@
+{
+  "url": "https://gonzalo123.com/feed/",
+  "posts": [
+    {
+      "link": "https://gonzalo123.com/2026/12/14/embedding-claude-code-in-your-own-web-application-with-the-claude-agent-sdk/",
+      "title": "Embedding Claude Code in Your Own Web Application with the Claude Agent SDK",
+      "description": "What if I could ask Claude Code for a change and try it out in the same browser tab? I built a web playground with a chat on the left and a running application on…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "claude"
+      ],
+      "description_html": " <p>What if I could ask Claude Code for a change and try it out in the same browser tab?</p> <p>I built a web playground with a chat on the left and a running application on the…</p>",
+      "_words": "the a i and claude change for ask can chat files in it on to workspace agent amazon application as bedrock browser build built clic code copy could docker edit gives if inference inside left of open out playground preview python right run running runs same sdk small source starts tab task that tools tracker try updates uses web what when with",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://gonzalo123.com/2026/10/19/reactive-and-proactive-ai-agents-in-microsoft-teams-with-python-and-strands/",
+      "title": "Reactive and Proactive AI Agents in Microsoft Teams with Python and Strands",
+      "description": "I wanted to connect an AI agent to a Microsoft Teams channel. Someone mentions the assistant, the agent does its work, and the answer appears in Teams. I also wanted…",
+      "date": "2026-10-19",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>I wanted to connect an AI agent to a Microsoft Teams channel. Someone mentions the assistant, the agent does its work, and the answer appears in Teams. I also wanted…</p>",
+      "_words": "the a agent an i to teams and for its outgoing someone wanted webhook administrator ai also answer appears application ask assistant bot but channel configure connect constraint could credentials did direction does event have in inpu mentions message microsoft not opposite poc posts practical register so starts support there this uses waiting was with without work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "6": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://gonzalo123.com/2026/09/28/adaptive-sampling-with-opentelemetry-and-aws-x-ray-in-python-applications/",
+      "title": "Adaptive Sampling with OpenTelemetry and AWS X-Ray in Python applications",
+      "description": "When we work with telemetry in production environments, we need to balance the cost vs. observability trade-off. Send everything to your tracing backend, and watch…",
+      "date": "2026-09-28",
+      "topics": [
+        "telemetry",
+        "aws",
+        "testing"
+      ],
+      "description_html": " <p>When we work with telemetry in production environments, we need to balance the cost vs. observability trade-off. Send everything to your tracing backend, and watch yo…</p>",
+      "_words": "the and need aws errors sampling to we when with you your 100 a actually adaptive aggressively are at backend balance because bill capture configurable cost critical debugging environments everything explode for idea in is miss most normal observability of off opentelemetry operations production ray sample send solution straightforward telemetry them those too traces tracing trade vs watch while work x youll",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "url": "https://geometrycurriculum.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://geometrycurriculum.wordpress.com/2026/12/16/the-rise-of-coordinate-geometry/",
+      "title": "The Rise Of Coordinate Geometry",
+      "description": "Most topics in the modern Geometry curriculum have a similar story of how they got there. Generally, some version of each of them was in Euclid’s Elements in 300…",
+      "date": "2026-12-16",
+      "topics": [
+        "geography",
+        "education",
+        "ancient-philosophy"
+      ],
+      "description_html": " <p>Most topics in the modern Geometry curriculum have a similar story of how they got there. Generally, some version of each of them was in Euclid’s Elements in 300 BCE.…</p>",
+      "_words": "the in of geometry coordinate elements is that them then there to topics 1700s 300 a american analogy ancient and bad bce be completely curriculum each euclids generally got greek greeks have his how included into it late legendre made minor modern most one over reformulation refr revisions similar some story study textbooks they today topic version was we with would years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://geometrycurriculum.wordpress.com/2026/12/13/lost-gems-from-euclid-ii-5-and-ii-6/",
+      "title": "Lost Gems From Euclid: II.5 and II.6",
+      "description": "Euclid’s Elements has about 465 propositions spread over 13 books. The ‘Euclidean’ Geometry we study today is found mainly in books 1, 3, 4, and 6. Out of 48…",
+      "date": "2026-12-13",
+      "topics": [
+        "geometry",
+        "math"
+      ],
+      "description_html": " <p>Euclid’s Elements has about 465 propositions spread over 13 books. The ‘Euclidean’ Geometry we study today is found mainly in books 1, 3, 4, and 6. Out of 48 proposit…</p>",
+      "_words": "of book in out the geometry is propositions still today 1 3 48 are books them 13 14 2 25 37 4 44 465 6 a about and around between but curriculum elements euclidean euclids for found has last learned mainly modern most only others over part place proposition seemingly sort spread studied study that there though we with",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "5": 3,
+        "10": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://geometrycurriculum.wordpress.com/2026/12/05/lost-gems-from-euclid-i-44/",
+      "title": "Lost Gems From Euclid: I. 44",
+      "description": "Euclid’s Elements is surprisingly readable for people already familiar with high school Geometry. You have to get used to some of the vocabulary and style but the…",
+      "date": "2026-12-05",
+      "topics": [
+        "math",
+        "geometry"
+      ],
+      "description_html": " <p>Euclid’s Elements is surprisingly readable for people already familiar with high school Geometry. You have to get used to some of the vocabulary and style but the fir…</p>",
+      "_words": "of i the and elements 48 geometry propositions to 14 34 42 43 44 45 75 a about already are book books but compass constructions contain course curriculum edge euclids familiar first for four get has have high in include is learn longer no only part people readable school six some still straight style surprisingly them theorems these today used vocabulary we what whi which with you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

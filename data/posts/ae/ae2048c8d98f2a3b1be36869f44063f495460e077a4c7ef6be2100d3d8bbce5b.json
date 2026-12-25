@@ -1,0 +1,53 @@
+{
+  "url": "https://wrw.blackgrid.com.au/atom.xml",
+  "posts": [
+    {
+      "link": "https://wrw.blackgrid.com.au/why-pulsegrid-is-needed/",
+      "title": "Why PulseGrid Is Needed",
+      "description": "A customer sends the information you asked for. They test the changes. They reply with a careful list of what works and what still needs attention. Then they wait.…",
+      "date": "2026-12-03",
+      "topics": [
+        "customers"
+      ],
+      "_words": "the that they a an at customer for information is list of still what again and as asked asks attention been can careful changes current delivery directed even expensive explain failed feedback fixed has it item lose marked meeting needs next nobody our own position prompted pulsegrid quickly reflects reply reported sends some someone test then though to trust wait way which with works you",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://wrw.blackgrid.com.au/pulsegrid-a-shared-board-for-people-and-agents/",
+      "title": "PulseGrid: A Shared Board for People and Agents",
+      "description": "Earlier this month, I wrote about the three layers that make always-on agents useful . One idea kept coming back: people and agents need to work from the same board.…",
+      "date": "2026-11-26",
+      "topics": [
+        "ai-agents"
+      ],
+      "_words": "a the agents and is that to board it people where work your about ai all also always answer assistant back been building cloud colleague coming customer do earlier fairly finishes from good happened i idea ive kept know layers look make month need on one own picks practical principle problem project pulsegrid same session share tasks their they this three tomorrow up useful wants what wrote",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://wrw.blackgrid.com.au/shadowgrid-bring-your-own-ai-to-revit/",
+      "title": "ShadowGrid: possibly the last Revit add-in you’ll ever need",
+      "description": "ShadowGrid could be the last Revit add-in you ever need. For the little tools I keep building, that is where I want to get to: install it once, then keep adding…",
+      "date": "2026-11-20",
+      "topics": [
+        "tools"
+      ],
+      "_words": "the i to a building get it keep little over revit simple tools way add adding ai and as be check come could doing elements ever fairly faster find first for has have in install is jobs last made me much need new of once or out parameter repetitive same scripts shadowgrid something spent starts stop take task that then these up usually version want wanted was what where with work writing years you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

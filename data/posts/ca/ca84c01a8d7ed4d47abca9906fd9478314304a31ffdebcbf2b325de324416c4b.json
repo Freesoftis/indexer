@@ -1,0 +1,55 @@
+{
+  "url": "https://fastwonderblog.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://fastwonderblog.com/2026/09/15/fixing-the-leadership-gap-threatening-open-source-projects/",
+      "title": "Fixing the leadership gap threatening open source projects",
+      "description": "I’m excited to be attending and presenting at my first ASF Community Over Code in October! It’s an event that I’ve always wanted to attend, but for whatever reason,…",
+      "date": "2026-12-09",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": " <p>I’m excited to be attending and presenting at my first ASF <a href=\"https://communityovercode.apache.org/events/glasgow-2026/\">Community Over Code</a> in October! It’s an event that I’ve always wanted to attend, but for whatever reason, I…</p>",
+      "_words": "to and code community my open over source that the this who 2026 a about always an anyone asf at attend attending be blog brand but can could deliver do event excited first fit fix for gap glasgow has i im in into it its ive knows leadership like me never new now october or perfect place presenting projects quite reads reason regularly schedule seems seen sustainabi talk threatening time until wanted we what whatever",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://fastwonderblog.com/2026/11/04/strategic-approach-to-demonstrating-the-value-of-oss-efforts/",
+      "title": "Strategic Approach to Demonstrating the Value of OSS Efforts",
+      "description": "Helping organizations demonstrate open source value is a topic that is really important to me, so I’ve been blogging and giving presentations about it frequently…",
+      "date": "2026-11-27",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": " <p>Helping organizations demonstrate open source value is a topic that is really important to me, so I’ve been <a href=\"https://fastwonderblog.com/2026/06/08/a-strategic-approach-to-demonstrating-the-value-of-oss-efforts/\">blogging and giving presentations</a> about it frequently over…</p>",
+      "_words": "the a about and been i in is it ive open source to 2026 article at bit blogging but called change continuing delivered demonstrate eu even event every evolve foundations frequently giving helping important information just linux me most october of organizations over particularly past prague presentation presentations proud really register single so summit talk that their time topic value version w was with year",
+      "_counts": {
+        "0": 8,
+        "1": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://fastwonderblog.com/2026/11/23/considering-open-source-viability-for-digital-sovereignty/",
+      "title": "Considering Open Source Viability for Digital Sovereignty",
+      "description": "Assessing the viability of open source software (OSS) doesn’t get enough attention during conversations about digital sovereignty. This is something that I think…",
+      "date": "2026-11-23",
+      "topics": [
+        "open-source",
+        "software"
+      ],
+      "description_html": " <p>Assessing the viability of open source software (OSS) doesn’t get enough attention during conversations about digital sovereignty. This is something that I think abou…</p>",
+      "_words": "of the a about as on oss software viability all also and around assessing attention burnout chains conversations dependencies digital director doesnt during enough executive few frequently funding general get given have i impact in is ive lab like maintainer more my nature non open part programs quite related research role something source sovereignty stewardship supply talks that think this topi topics volunteer we where which",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

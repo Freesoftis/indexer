@@ -1,0 +1,62 @@
+{
+  "url": "https://plengegen.com/feed/",
+  "posts": [
+    {
+      "link": "https://plengegen.com/blog/line-shafts-to-unit-drives/",
+      "title": "Tearing Out the Line Shaft: AI and the Way We Work in Drug R&D",
+      "description": "This is a short version. The full essay, with figures, tables and sources, is on Substack and as a PDF . The essay starts with a confession: I now use AI to write my…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p> </p><p>This is a short version. The full essay, with figures, tables and sources, is on <a href=\"https://substack.com/home/post/p-229656167\">Substack</a> and as a <a href=\"https://eadn-wc04-20411218.nxedge.io/wp-content/uploads/Line-shafts_to_unit-drives_vFINAL.pdf\">PDF</a>.</p> <p>The essay starts with a confession: I now use AI to write my b…</p>",
+      "_words": "a i the is now on and at before essay it my takes this time to with you about ai as benefit blank blogs but confession convince days draft figures first full least legitimate let making me mine minutes more most of often page pdf previously reading said several short small sources spend spent stared starts stop substack t tables ten there thing thinking try use version write",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://plengegen.com/blog/uda/",
+      "title": "Where the next mega-blockbusters come from: underdeveloped disease areas",
+      "description": "In 2017, shortly after I joined Celgene, a small group of us wrote a white paper on a bet: the first company to reset the immune system in autoimmune disease would…",
+      "date": "2026-12-14",
+      "topics": [
+        "pharma",
+        "immune-system",
+        "medicine"
+      ],
+      "description_html": "<p></p> <p>In 2017, shortly after I joined Celgene, a small group of us wrote a white paper on a bet: the first company to reset the immune system in autoimmune disease would le…</p>",
+      "_words": "the in a to and autoimmune car first t we 2017 after an application approve are bet cd19 celgene cells company decade did disease diseases do drug early encouraging exist filed free group had have how i idea immune it joined just knew later lead lupus market nearly next no not november of on ongoing other paper produced remissions reset shortly signs small system ten trials us was while white would wrote years yet",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://plengegen.com/blog/drug-abundance-more-molecules-same-bottleneck/",
+      "title": "Drug Abundance: More Molecules, Same Bottleneck",
+      "description": "On Substack I posted an essay on “drug abundance”. The essay builds directly on Uneven Frontiers by Benjamine Liu, co-founder and CEO of Formation Bio (July 29,…",
+      "date": "2026-12-08",
+      "topics": [
+        "pharma",
+        "drugs",
+        "medicine"
+      ],
+      "description_html": "<p></p> <p>On Substack I posted an essay on “drug abundance”. The essay builds directly on <a href=\"https://www.formation.bio/blog/uneven-frontiers\">Uneven Frontiers</a> by Benjamine Liu, co-founder and CEO of Formation Bio (July 29, 2026;…</p>",
+      "_words": "and the abundance by is on development drug essay 2026 29 a16z ai also an argument becoming benjamine benjamines bio biopharma bottleneck bound builds ceo cheap clinical co concentrates directly discovery fast formation founder framing frontiers i july like liu meets of patients posted published result sites software stays substack th that time transform uneven unevenly value where while will",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "9": 1
+      }
+    }
+  ]
+}

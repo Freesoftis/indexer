@@ -1,0 +1,55 @@
+{
+  "url": "https://spaf.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://spaf.wordpress.com/2026/07/10/over-on-the-cerias-blog/",
+      "title": "Over on the CERIAS Blog…",
+      "description": "Too many people are prone to accepting hype and myths about computing, and that often leads to poor decisions. 20 years ago, my first post in the CERIAS blog…",
+      "date": "2026-07-10",
+      "topics": [
+        "llms"
+      ],
+      "_words": "that and the to security years 20 2017 30 a about accepting addressed ago ai already an analysts are around at blog cerias changes claim computing decisions developers example first folk had hype improve in incident is leads llms machinery make many monthly my myth mythmaking myths needed nist often onc optional password people poor post prone responders retire same software survived too unfortunately until wisdom work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://spaf.wordpress.com/2026/05/13/revisiting-the-ghost/",
+      "title": "Revisiting The Ghost",
+      "description": "Something brought the movie Ghost in the Shell to mind, and I cannot quite place what. Perhaps it was the accumulation of writing and thinking about AI and identity…",
+      "date": "2026-05-13",
+      "topics": [
+        "ghosts",
+        "movies"
+      ],
+      "_words": "the and in i to action for live not set was what 2017 about accumulation ai anime back blog brought cannot cerias context eight either expected film first ghost have identity is it mind movie my of on or particular perhaps place posts quite recent recently roughly second seen shell some something story thinking those three time trigger version viewing went whatever who writing years",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://spaf.wordpress.com/2026/03/31/hhs-launches-masa-initiative-the-implications-for-artificial-intelligence/",
+      "title": "HHS Launches MASA Initiative: The Implications for Artificial Intelligence",
+      "description": "Washington DC — Hold for Release April 1, 2026 HHS Secretary Robert F. Kennedy, Jr. has announced a new initiative: MASA — Make America Stupid Again. A press release…",
+      "date": "2026-04-01",
+      "topics": [],
+      "_words": "artificial a and from release the to 1 2026 again agenda all america announced april artists arts as ban be consistent consumption cultural dc documents effective f federal for gop has hhs his hold imm in initiative intelligence items jr kennedy letter longstanding make masa new of office our part press priorities public remove robert secretary seeking stated stupid stupidity sweeteners washington we will with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://words.filippo.io/rss/",
+  "posts": [
+    {
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "description": "Announcing Magnolia, a new public…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>Announcing Magnolia, a new public post-quant…</p>",
+      "_words": "magnolia a announcing authority blog by ca certification eu europe geomys in it new on operated post public quantum read",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://words.filippo.io/nsa-advisory/",
+      "title": "What to Make of the NSA Advisory",
+      "description": "The NSA has just published an advisory recommending an “immediate transition to post-quantum cryptography.” Frustratingly, the implications are somewhat hard to…",
+      "date": "2026-12-02",
+      "topics": [
+        "national-security",
+        "post-quantum",
+        "cryptography"
+      ],
+      "description_html": " <p>The NSA has just published <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">an advisory recommending an “immediate transition to post-quantum cryptography.”</a></p> <p>Frustratingly, the implications are somewhat hard to inter…</p>",
+      "_words": "the is to an and are cryptography post advisory audience background because between clear decipher drafted engineers especially for frustratingly hard has hastily help i immediate implications important in interpret it just lines message mostly nsa nsas on or other practitioners pretty published quantum reading recommendations recommending security somewhat sorry standing them this transition try urgent what will without",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://words.filippo.io/seeds-solved/",
+      "title": "The NIST Elliptic Curves Seeds Bounty Has Been Claimed",
+      "description": "We now know how the seeds of the NIST elliptic curves were generated: they’re not the hash of some saucy sentence, but the output of drand48 seeded with the time,…",
+      "date": "2026-10-16",
+      "topics": [
+        "elliptic-curves"
+      ],
+      "description_html": " <p>We now know how the seeds of the NIST elliptic curves were generated: they’re not the hash of some saucy sentence, but the output of <a href=\"https://man.archlinux.org/man/drand48.3.en\">drand48</a> seeded with the time, whi…</p>",
+      "_words": "the of and to 01 07 15th 1997 2026 51 98 ago amir announced anthropic at ava bounty but carlini chose claimed crowley curves de donate drand48 elliptic from full generated hash henry how howell i iain in indeed isr john know lucy mcginniss nicholas nist not now october omidi on output paul prize riddle saucy seeded seeds sentence solved some steve sweet they theyre three time utc valence voase was we weis were which with wood years zack",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "4": 1
+      }
+    }
+  ]
+}

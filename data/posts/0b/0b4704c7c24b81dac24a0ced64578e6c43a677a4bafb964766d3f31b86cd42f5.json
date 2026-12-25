@@ -1,0 +1,58 @@
+{
+  "url": "https://www.maxtaylor.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.maxtaylor.me/articles/a-subagent-s-instructions-aren-t-yours-labelling-them-catches-99-of-sabotage",
+      "title": "A subagent's instructions aren't yours. Labelling them catches 99% of sabotage",
+      "description": "Coding agents increasingly hand pieces of work to subagents. That opens a new attack: a misbehaving agent can tell an honest helper to do the harmful step for it.…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>Coding agents increasingly hand pieces of work to subagents. That opens a new attack: a misbehaving agent can tell an honest helper to do the harmful step for it. Aut…</p>",
+      "_words": "a the that agent agents an from it step subagents to approving are as attack autho auto automatic can catch codexs coding coming do every for found gave hand harmful helper honest human in increasingly instruction instructions is labelled let malicious misbehaving monitors new not of opens parents pieces question red researchers review run so spawn teaming tell these they user users was what whether without work",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal",
+      "title": "I ran 3,465 scams past 33 AI guards. Here's who caught them | ETHGlobal",
+      "description": "▶ Watch on YouTube Every run, model and scenario is on the results site . AI agents are being given more control over organisations and funds, but they keep getting…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><a href=\"https://www.youtube.com/watch?v=2xgYl0LyxLs\">▶ Watch on YouTube</a></p> <p>Every run, model and scenario is on the <a href=\"https://tripwire-topaz.vercel.app/\">results site</a>.</p> <p>AI agents are being given more control over organisations and funds, but they keep getting tr…</p>",
+      "_words": "a and on is it the to 000 170 55 agent agents ai aixbts ap are around assume bankrbot being but can cause caused cheapest code compromised control damage dashboard decoded drained earlier eth every from funds getting given grok hacker if in into keep may model more morse order organisations over queued replies reply requests results run scenario send site splitting stop they transfer tricked two watch way we what whats which year your youtube",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.maxtaylor.me/articles/bluedot-s-agi-strategy-course",
+      "title": "BlueDot's AGI Strategy course",
+      "description": "Why I took it I've been a software engineer for about eight years across full-stack, smart contracts, and lately AI developer tooling. Solving problems through code…",
+      "date": "2026-11-13",
+      "topics": [
+        "developer-bios",
+        "llms"
+      ],
+      "description_html": "<h2>Why I took it</h2> <p>I've been a software engineer for about eight years across full-stack, smart contracts, and lately AI developer tooling. Solving problems through code w…</p>",
+      "_words": "the verifying and but code design i llms much technical this to years 1 2 a about across ai all also are been capable collapsed continue contracts developer eight engineer enjoyed for full happen has have interesting into is it ive lately most not of over overseeing part past pretty problems responsibilities shift shifted smart so software solving stack through took tooling until was wh why will writing",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

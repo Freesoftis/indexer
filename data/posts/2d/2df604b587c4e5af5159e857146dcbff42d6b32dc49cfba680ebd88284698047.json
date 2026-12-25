@@ -1,0 +1,55 @@
+{
+  "url": "https://secondsteep.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://secondsteep.bearblog.dev/nichts-besonderes/",
+      "title": "Nichts Besonderes",
+      "description": "Heute habe ich keine großen Ideen, nur Hunger und ein paar Meinungen. Das soll reichen. Nicht jeder Tag braucht eine Pointe und nicht jedes Essen muss etwas…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>Heute habe ich keine großen Ideen, nur Hunger und ein paar Meinungen. Das soll reichen. Nicht jeder Tag braucht eine Pointe und nicht jedes Essen muss etwas beweisen.</p>…",
+      "_words": "und nicht ein eine etwas ich jedes sind auf beeindrucken beispiel beweisen braucht brot da daran das dass diesen einem einfach entschieden er erbsen erbsenaufstrich es essen gen gestrichen gibt großen grun habe hat heute hunger ideen in jeder keine kleine langweilig mal meinungen mit muss nach nichts nur ordentliches paar pointe puriert reichen salz schmeckt sensation sie soll tag unscheinbaren verfeinert weiß wer will zitrone zum",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://secondsteep.bearblog.dev/fascinating-stranger/",
+      "title": "A Fascinating Stranger",
+      "description": "Of all the scenes that stayed with me this week, it was two people and a pot of tea. If this blog had a patron saint, it might be an old, round man with a teapot and…",
+      "date": "2026-12-19",
+      "topics": [
+        "tea"
+      ],
+      "description_html": "<p>Of all the scenes that stayed with me this week, it was two people and a pot of tea.</p> <p>If this blog had a patron saint, it might be an old, round man with a teapot and…</p>",
+      "_words": "a he the it and in of 00 all avatar does offers this with 11 13 15 2026 39 airbender always an at be being blog but character crucially had hard hurry if iroh is issuing last lec listens little man me might new no nobody old opposite patron people pot pours rather round saint scenes season sits stayed story tea teahouse teapot than that toph toughest two was week what wisdom won",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://secondsteep.bearblog.dev/everything-and-nothing/",
+      "title": "Everything and Nothing",
+      "description": "Some days are worth writing about simply because they were good, without any unexpected twists. Today was one of those, so here it is. Work was the kind of good…",
+      "date": "2026-12-17",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>Some days are worth writing about simply because they were good, without any unexpected twists. Today was one of those, so here it is.</p> <p>Work was the kind of good where…</p>",
+      "_words": "the and i of was good how its to worth a about amount any are as back because boilerplate come compliment days decided done evening got here hours in is isnt it ive kind llm look maxed more much my noticing one out part plumbing politely realize same simply so some spent subscription take that they those thousandth time today told tomorrow took tool twists unexpected up were where without work writing you",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

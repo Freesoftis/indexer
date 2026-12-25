@@ -1,0 +1,53 @@
+{
+  "url": "https://www.denizcemonduygu.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "title": "A Brain Tumor Patient’s Journey",
+      "description": "In July 2013, after some simple partial seizures with olfactory auras, I was diagnosed with a brain tumor (a DNET located on my left amygdala) and had it removed…",
+      "date": "2026-12-10",
+      "topics": [
+        "diagnosis",
+        "healthcare"
+      ],
+      "description_html": "<p>In July 2013, after some simple partial seizures with olfactory auras, I was diagnosed with a brain tumor (a DNET located on my left amygdala) and had it removed with…</p>",
+      "_words": "a i the with after and brain for on visualization 1 10 2013 amygdala as auras case correlations designed diagnosed dnet documentation during etc functioned had help imaging in issues it july left levels located m make me medical medicine my myself olfactory operations partial personal regularly removed revealing seizures showing simple some surgery symptoms tests this three titled to tumor updated used was years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.denizcemonduygu.com/2026/12/friends-of-the-open-visualization-academy/",
+      "title": "Friends of the Open Visualization Academy",
+      "description": "I had the honor of joining the Friends of the Open Visualization Academy series. We had a…",
+      "date": "2026-12-03",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p>I had the honor of joining the <a href=\"https://openvisualizationacademy.beehiiv.com/t/friends-of-ova\">Friends of the Open Visualization Academy</a> series. We had a <a href=\"https://openvisualizationacademy.beehiiv.com/p/friends-of-the-open-visualization-academy-deniz-cem-nduygu\">great…</a></p>",
+      "_words": "of the academy friends had open visualization a about alberto and appeared cairo cem chat deniz first great history honor i including joining my on onduygu philosophy post projects series some we weathersquare with",
+      "_counts": {
+        "0": 5,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.denizcemonduygu.com/2025/05/il-nufuslari-1927-2023/",
+      "title": "İl Nüfusları 1927–2023",
+      "description": "Konda ile hazırladığımız Türkiye 101 projesinin ana temalarından biri kentleşme idi. Ben de bu bağlamda küçük boylarda da işleyebilecek bazı coğrafi gösterimler…",
+      "date": "2025-05-21",
+      "topics": [],
+      "description_html": "<p>Konda ile hazırladığımız <a href=\"https://www.denizcemonduygu.com/portfolio/turkiye-101/\">Türkiye 101</a> projesinin ana temalarından biri kentleşme idi. Ben de bu bağlamda küçük boylarda da işleyebilecek bazı coğrafi gösterimler üretm…</p>",
+      "_words": "il konda nufus 101 1927 2023 alanları ana arası baglamda bazı bazında ben bir biri boyama boylarda bu cografi da dagıtılmıs daha de degisimi dusundum ederek eren farklı gorsellestirebilecegimi gosterimler hazırladıgımız icine idi ile isleyebilecek kentlesme koroplet kucuk noktalarla nufuslarını olarak onerdim ozel projesinin pultar renklere sayımı sekilde sezgisel sınırları tablo tarihsel temalarından temsil turkiye uretmeyi ve verilerini yerine yogunluklarındaki yontemi",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    }
+  ]
+}

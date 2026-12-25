@@ -1,0 +1,53 @@
+{
+  "url": "https://ety.onl/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://ety.onl/blog/platinum-lives/",
+      "title": "Platinum lives!",
+      "description": "It's silly to post this 'early' without having written a proper page…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>It's silly to post this 'early' without having written a proper page a…</p>",
+      "_words": "but its my the this we a about and around at details do early finally flag ground having here in is it more page post proper silly site summit tbd to want what without written yet",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://ety.onl/blog/a-week-in/",
+      "title": "A week in...",
+      "description": "Welcome back (you, but also me) If you're one of the like four people that knows this website exists, hey, welcome back! My goal is to wrap up the loose ends with…",
+      "date": "2026-11-20",
+      "topics": [],
+      "description_html": "<h2>Welcome back (you, but also me)</h2> <p>If you're one of the like four people that knows this website exists, hey, welcome back! My goal is to wrap up the loose ends with the…</p>",
+      "_words": "the a and is site that to back goal my of on really this welcome actually alas also an article below but cool day do ends exists fedi fediverse four from games happened hey if instead knows last like link loose me meaningful nothing one original own people person personal play posted publish resonated their today tonight up updates vacation was website week what with wrap you youre",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://ety.onl/blog/hello-new-website/",
+      "title": "Hello, new website!",
+      "description": "A long journey After months years of hemming and hawing, we're finally getting around to [\"re\"]-launching this website! Hard to believe this has been backburnered…",
+      "date": "2026-11-12",
+      "topics": [
+        "personal-websites"
+      ],
+      "description_html": "<h2>A long journey</h2> <p>After months years of hemming and hawing, we're finally getting around to [\"re\"]-launching this website! Hard to believe this has been backburnered sin…</p>",
+      "_words": "the to of a this and before finally get long with after also approaches around backburnered been believe between but considered covid experimented find getting hard has hawing help hemming in include ive journey land launching lay months motivate move myself not now number on part paths project re right since some start taken tim times tool tools was website were writefreely years",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "url": "https://grimgrains.com/links/rss.xml",
+  "posts": [
+    {
+      "link": "https://grimgrains.com/site/curried_lentil_rice_loaf.html",
+      "title": "curried lentil rice loaf",
+      "description": "This is a recipe we developed this summer to cook some of our favorite legumes and grains faster. Grinding brown lentils, chickpeas, buckwheat and rice into flour…",
+      "date": "2026-08-09",
+      "topics": [
+        "baking",
+        "food",
+        "recipes"
+      ],
+      "description_html": " <p>This is a recipe we developed this summer to cook some of our favorite legumes and grains faster. Grinding brown lentils, chickpeas, buckwheat and rice into flour gre…</p>",
+      "_words": "and we the a flour in of to add cook cooking into is our this advance are before brown buckwheat bulk chickpeas chosen cut developed faster favorite fresh grains greatly grind grinding jars keep legumes lentils loaf meals mix mixture on other oven ready recipe reduces result rice savory slices solar some spices summer them throw time top variety vegetables water when which with",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://grimgrains.com/site/soybean_coffee.html",
+      "title": "soybean coffee",
+      "description": "We once had a vegetarian cookbook aboard by Louise Hagler that mentioned coffee made from soybeans, although their recipe was very short and devoid of detail. The…",
+      "date": "2026-06-06",
+      "topics": [
+        "beans",
+        "coffee",
+        "flavours"
+      ],
+      "description_html": " <p>We once had a vegetarian cookbook aboard by Louise Hagler that mentioned coffee made from soybeans, although their recipe was very short and devoid of detail. The aut…</p>",
+      "_words": "a and coffee we as made of soybeans the their was aboard accident after alternative although an authors base beans been by cookbook detail devoid dishes error experimenting finally first for from grew had hagler have it kinako know lot louise make mentioned once ourselves over own pleasant recipe roasted roasting short smells some soy soybean tastes that this time to using variety vegetarian very with year you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://grimgrains.com/site/solar_roasted_kinako.html",
+      "title": "solar roasted kinako",
+      "description": "In the winter aboard Pino we add soymilk to our morning oatmeal so we stay full longer, we don't have a fridge but the area under the sink is cold during that time…",
+      "date": "2026-05-18",
+      "topics": [
+        "dairy",
+        "baking",
+        "oatmeal"
+      ],
+      "description_html": " <p>In the winter aboard <a href=\"https://100r.ca/site/pino.html\">Pino</a> we add soymilk to our morning oatmeal so we stay full longer, we don't have a fridge but the area under the sink is cold during that time of…</p>",
+      "_words": "we the in is it kinako add an flour of soy summer what year a aboard about alternative and area as ate because been both but can cannot cold doesnt dont drink during fridge full golden had have idea its japan keep living longer love milk morning nutty oatmeal often our pino roasted since sink so soybean soymilk stay tasty that this time to under us weve when winter wondering",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

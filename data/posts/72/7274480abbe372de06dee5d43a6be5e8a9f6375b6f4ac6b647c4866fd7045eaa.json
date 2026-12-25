@@ -1,0 +1,57 @@
+{
+  "url": "https://benovermyer.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://benovermyer.com/blog/2026/12/steel-warlord-zerathon/",
+      "title": "Making Steel Warlord Zerathon",
+      "description": "Back in May, when I was trying to decide what to build for textjam , I wrote the following. I was tempted to pursue a bigger project, but given my inexperience in…",
+      "date": "2026-12-17",
+      "topics": [
+        "robotics"
+      ],
+      "description_html": "<p>Back in May, when I was <a href=\"https://benovermyer.com/blog/2026/05/entering-textjam-spring-2026/\">trying to decide what to build for textjam</a>, I wrote the following.</p> <blockquote> <p>I was tempted to pursue a bigger project, but given my inexperience in writ…</p></blockquote>",
+      "_words": "to i a build in was game how it the you 19 3d about ai and anyway back bigger but called could days decide far following for games genesis get giant given help idea im inexperience kicked like making may mechabellum minus30 much my october off on pick probably project pursue robots see something t takes tempted textjam that theres thirty time trying underestimate use well what when would writing wrote youd",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://benovermyer.com/blog/2026/12/microblogging-migration/",
+      "title": "Microblogging Migration",
+      "description": "My Mastodon host, floss.social, is shutting down on April 1 next year (2027). I’ve been there since I migrated away from fosstodon.org after the moderation scandal…",
+      "date": "2026-12-15",
+      "topics": [
+        "social-media",
+        "mastodon"
+      ],
+      "description_html": "<p>My Mastodon host, floss.social, is shutting down on April 1 next year (2027). I’ve been there since I migrated away from fosstodon.org after the moderation scandal th…</p>",
+      "_words": "been a and for i is it ive mastodon my now of on the there 1 2027 after also an anger april at away but by certainly comes constant creativity curiosity deluge down exhausted feed floss fosstodon from general has host in increasingly joined migrated moderation months negativity next opportune org outrage place replaced scandal several shutting since slowly social something surprise that this time was when while year",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://benovermyer.com/blog/2026/11/trying-wow-forever/",
+      "title": "Trying World of Warcraft: Forever",
+      "description": "On November 5, my morning started as it usually does. I rolled out of bed, greeted the cats, and started some coffee brewing. Then, I sat down to play World of…",
+      "date": "2026-11-10",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>On November 5, my morning started as it usually does. I rolled out of bed, greeted the cats, and started some coffee brewing. Then, I sat down to play World of Warcra…</p>",
+      "_words": "of i a an and it my on play started the with 5 air approximately around as at basically beast bed blizzards bow brewing cats character coffee day did does down elemental elf for forever from greeted hes hours hunter is iteration its level long master mmorpg morning newest november out owlbear plane rolled running runs sat shooting skyborne some sorry that then things time to twelve ursera usually warcraft who world writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://handheldhideout.neocities.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://handheldhideout.neocities.org/articles/wild-arms-at-30-the-playstation-rpg-born-in-a-hot-spring.html",
+      "title": "Wild Arms at 30: The PlayStation RPG born in a hot spring",
+      "description": "From Japanese samurai dramas and spaghetti Westerns to an…",
+      "date": "2026-12-20",
+      "topics": [
+        "gaming",
+        "rpg"
+      ],
+      "description_html": "From Japanese samurai dramas and spaghetti Westerns to an exper…",
+      "_words": "an and the battle behind distinctive dramas experimental from japanese most of one original playstations rpgs samurai soundtrack spaghetti story system to unforgettable westerns",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://handheldhideout.neocities.org/articles/before-the-vita-was-a-vita-the-people-behind-sonys-remarkable-handheld.html",
+      "title": "Before the Vita was a Vita: The people behind Sony's remarkable handheld",
+      "description": "Fifteen years after the PlayStation Vita arrived in Japan, the…",
+      "date": "2026-12-19",
+      "topics": [
+        "playstation"
+      ],
+      "description_html": "Fifteen years after the PlayStation Vita arrived in Japan, the de…",
+      "_words": "the a after and arrived brought could designers developers differently engineers fifteen handheld have in it japan life of out playstation story tell that to turned very vita who years",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://handheldhideout.neocities.org/articles/thirty-two-years-ago-fromsoftware-released-its-very-first-video-game.html",
+      "title": "Thirty-Two Years Ago, FromSoftware Released Its Very First Video Game",
+      "description": "Long before Dark Souls, Bloodborne and Elden Ring, a small Japanese…",
+      "date": "2026-12-16",
+      "topics": [
+        "gaming",
+        "playstation"
+      ],
+      "description_html": "Long before Dark Souls, Bloodborne and Elden Ring, a small Japanese busine…",
+      "_words": "a ambitious an and before bloodborne business chance company crawler creating dark dungeon elden establish help identity its japanese long new on playstation ring small software sonys souls that took unusually would",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

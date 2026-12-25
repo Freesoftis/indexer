@@ -1,0 +1,56 @@
+{
+  "url": "https://oedokumaci.com/index.xml",
+  "posts": [
+    {
+      "link": "https://oedokumaci.com/blog/posts/data-pipeline-concepts/",
+      "title": "Every Data Pipeline Concept Explained in 13 Minutes",
+      "description": "We explain every data pipeline concept: cron, DAGs, orchestrators, retries, idempotency, backfills, incremental loads, change data…",
+      "date": "2026-12-13",
+      "topics": [
+        "data-pipelines"
+      ],
+      "description_html": "We explain every data pipeline concept: cron, DAGs, orchestrators, retries, idempotency, backfills, incremental loads, change data…",
+      "_words": "and data the pipeline same we write airflow audit backfills capture change concept concepts cron dags dagster daily elt end every explain idempotency in incremental indexes learning loads machine need new of on orchestrators pipelines prefect publish quality rag retries search streaming taxi tests that training trips yorks",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://oedokumaci.com/blog/posts/gta-6-pc-port/",
+      "title": "How GTA 6 Got Ported to PC Without an Emulator",
+      "description": "Grand Theft Auto VI came out only on consoles, yet a week later, one PC version was reportedly running an early scene at 25 to 30 FPS, without an emulator. We see…",
+      "date": "2026-11-27",
+      "topics": [
+        "emulators",
+        "gta",
+        "retro-gaming"
+      ],
+      "description_html": "Grand Theft Auto VI came out only on consoles, yet a week later, one PC version was reportedly running an early scene at 25 to 30 FPS, without an emulator. We see whe…",
+      "_words": "the and 30 a an came consoles games of pc see we what 25 at auto between changed code copy cpu do each early emulator engine fps frame frames from game gpu grand graphics how in later leading memories natively on one only out own parts per programs rage rebuild reportedly rockstars run running scene second system targets theft then to translate two version versions vi was week where why without yet",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://oedokumaci.com/blog/posts/python-package-managers/",
+      "title": "Every Python Package Manager in 12 Minutes (Use uv or Pixi)",
+      "description": "We explain every Python package manager: conda, pip, pip-tools, Pipenv, Poetry,…",
+      "date": "2026-11-24",
+      "topics": [
+        "python"
+      ],
+      "description_html": "We explain every Python package manager: conda, pip, pip-tools, Pipenv, Poetry, PD…",
+      "_words": "and pip the we a conda converged each end every explain features follow for hatch how mamba manager new on one ones over package pdm pipenv pixi poetry problem project python see solved their to tools use uv which years",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

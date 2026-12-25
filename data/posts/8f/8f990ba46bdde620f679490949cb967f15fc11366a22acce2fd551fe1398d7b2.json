@@ -1,0 +1,57 @@
+{
+  "url": "https://esoterictriangle.neocities.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://esoterictriangle.neocities.org/todays_xkcd/#top",
+      "title": "today's xkcd",
+      "description": "hey!! hey!!!…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>hey!! hey!!! y…</p>",
+      "_words": "hey it read todays xkcd you",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://esoterictriangle.neocities.org/two/#top",
+      "title": "two",
+      "description": "My website turned Two back in September. As time does, moving silently until it Doesn't, I didn't notice 'till November. I thought about leaving it unremarked, but…",
+      "date": "2026-12-14",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>My website turned Two back in September. As time does, moving silently until it Doesn't, I didn't notice 'till November. I thought about leaving it unremarked, but as…</p>",
+      "_words": "the i it and as about leaving my only post two 1 2 ago back been brings but contained content darkest day decided didnt does doesnt existing file git have histories idea in ive joys last made moving near no notice november now of one original other rebirth remark replace second september silently test that thinking this thought till time turned unremarked until upon we website will would year years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://esoterictriangle.neocities.org/desk_ii/#top",
+      "title": "desk II",
+      "description": "This is the context for desk : please go look at it first! I am posting this later to intentionally separate the art from its context. I think a vital part of Art is…",
+      "date": "2026-12-13",
+      "topics": [
+        "desks",
+        "art"
+      ],
+      "description_html": "<p>This is the context for <a href=\"https://esoterictriangle.neocities.org/desk\">desk</a>: please go look at it first! I am posting this later to intentionally separate the art from its context. I think a vital part of Art is w…</p>",
+      "_words": "the context art a is this at desk for get i it of should you 1 am and be but commune communist decided details dont expander experience experienced experiencer first following formerly from go have in intentionally its later look museums one open part piece please post posting religious separate several sufficiently swedish there think to tow until vital when",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

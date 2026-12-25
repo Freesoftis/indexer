@@ -1,0 +1,61 @@
+{
+  "url": "https://phenomist.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://phenomist.wordpress.com/2026/12/14/problem-b-on-leos-birthday-bash/",
+      "title": "Problem B on Leo’s Birthday Bash",
+      "description": "Hunt: Leo’s Birthday Bash Puzzle: Bad Matrix!! Let me get this out of the way – I never really was that good at programming contests. I did them most often in high…",
+      "date": "2026-12-14",
+      "topics": [
+        "programming",
+        "contests",
+        "puzzles"
+      ],
+      "description_html": " <p>Hunt: <a href=\"https://dmoj.ca/contest/leo20\">Leo’s Birthday Bash</a></p> <p>Puzzle: <a href=\"https://dmoj.ca/problem/leo20b\">Bad Matrix!!</a></p> <p>Let me get this out of the way – I never really was that good at programming contests. I did them most often in high sc…</p>",
+      "_words": "i and contests did in never programming the a but it me really that to appreciate at bad bash big birthday camp college demanding do few fiddle for get good here high hobby hunt icpc largely leos let level like made math matrix more most of often out participated puzzle school second technically them there they this took usaco was wasnt way were yeah",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://phenomist.wordpress.com/2025/12/23/solving-a-puzzle-for-fun-and-profit/",
+      "title": "Solving a puzzle for fun and profit*",
+      "description": "* (Fake Manifold money that is) Every year around November or so I come back to Manifold to make my annual trades on the various MIT Mystery Hunt markets. After…",
+      "date": "2025-12-23",
+      "topics": [
+        "markets",
+        "trading",
+        "stock-market"
+      ],
+      "description_html": " <p>* (Fake Manifold money that is)</p> <p>Every year around November or so I come back to Manifold to make my annual trades on the various MIT Mystery Hunt markets. After doing…</p>",
+      "_words": "manifold i my markets so a in make of profit puzzle solve the to will about after an annual around back bens come did doing earlier every fake geographical https hunt identification intriguing is made market material mit money most mystery noticed november on one or picturegame prime puzzly related screenshot section small something that though trades various year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://phenomist.wordpress.com/2025/01/23/2025-mit-mystery-hunt/",
+      "title": "2025 MIT Mystery Hunt",
+      "description": "Another Mystery Hunt, come and gone. For some reason I felt like making a post this year, despite having last done so 7 years ago (incidentally, the last time D&M…",
+      "date": "2025-01-23",
+      "topics": [],
+      "description_html": " <p>Another Mystery Hunt, come and gone. For some reason I felt like making a post this year, despite having last done so 7 years ago (incidentally, the last time D&amp;M wro…</p>",
+      "_words": "in the a with 7 and hunt hunting i last though we 10pm 2018 2022 2025 21st 8ish according ago another been by chart come count d despite done felt for gone had having hunted if incidentally instead like m making mid mystery newly of onsite perhaps picturegame places post published r reason remotely since so some spun team teammate teens them then this time to top up usually were who wrapup wrote year years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

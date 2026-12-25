@@ -1,0 +1,55 @@
+{
+  "url": "https://thesphinxblog.com/feed/",
+  "posts": [
+    {
+      "link": "https://thesphinxblog.com/2026/12/16/one-in-ten/",
+      "title": "One In Ten",
+      "description": "After nearly nine months in the job, I am increasingly conscious that I am playing the journal editor game on easy mode – certainly as far as the Rise of the…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>After nearly nine months in the job, I am increasingly conscious that I am playing the journal editor game on easy mode – certainly as far as the Rise of the Machines…</p>",
+      "_words": "the in of am and as fields i on a absolutely after all are authors being burden by certainly concerned conscious directing driven easy editor far game generated having hears huge increasing increasingly is job journal journals leads least llm machines mode months mor multiple nearly nine not numerous one other peer perhaps pieces places playing produced producing production review rise submissions swamped that this to which who",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://thesphinxblog.com/2026/12/11/my-favouite-mistake/",
+      "title": "My Favouite Mistake",
+      "description": "They don’t make smoking guns like they used to… In this case I think we’re dealing with the faintest hint of a burnt aroma, that might be due to a stray bit of…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "<p>They don’t make smoking guns like they used to… In this case I think we’re dealing with the faintest hint of a burnt aroma, that might be due to a stray bit of debris…</p>",
+      "_words": "a the of be or that to like might they used aroma as been being bit blowing burnt but candle case completely dealing debris decisive dont due especially existence faintest firearm for good guns have hint hole i imaginary in indeed is make may must nothing on one other out pass piec proof rabbit smoking someone something still stove stray suggests taken then theres think this thucydides time were which with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://thesphinxblog.com/2026/11/26/human/",
+      "title": "Human",
+      "description": "I brew my own beer for an assortment of different reasons. I can experiment with different flavours (a habanero and dark chocolate imperial stout is currently…",
+      "date": "2026-11-26",
+      "topics": [
+        "beer"
+      ],
+      "description_html": "<p>I brew my own beer for an assortment of different reasons. I can experiment with different flavours (a habanero and dark chocolate imperial stout is currently maturin…</p>",
+      "_words": "a is and the with beer dark different for i of an aside assortment barrel berliner brew can cards cheaper chocolate commercial craft currently electricity even experiment flavours fresh good habanero hops imperial importantly impossible in it lager locally maturing mild more my near obtain on or own price prices produce reasons rising setting spring stout stuff terrifying than that to tricky vienna weiße woodruff",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

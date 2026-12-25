@@ -1,0 +1,44 @@
+{
+  "url": "https://attacomsian.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://attacomsian.com/blog/vitals-raycast/",
+      "title": "Vitals is now in the Raycast Store",
+      "description": "Vitals' free Raycast extension shows top apps,…",
+      "date": "2026-12-14",
+      "topics": [],
+      "_words": "vitals 17 agents ai and apps built coding command commands dev extension free how i in it limits on plan ports raycast servers shows the top",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://attacomsian.com/blog/startupbase-3/",
+      "title": "StartupBase 3: launch with your AI agent, one fair queue and a new look",
+      "description": "StartupBase 3 lets your AI agent launch your…",
+      "date": "2026-12-14",
+      "topics": [
+        "startups"
+      ],
+      "_words": "your from launch 29 3 a agent ai and fair fixes free in just launches lets one prices product puts queue starts startupbase website",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://attacomsian.com/blog/vitals-1-16/",
+      "title": "Vitals 1.16: see every process and pin the ones you watch",
+      "description": "Vitals 1.16 lists every process on its own row,…",
+      "date": "2026-12-10",
+      "topics": [],
+      "_words": "process 1 14 16 8 99 and any apps every free its january lists not on only or own pins row the to top until update vitals windowserver",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

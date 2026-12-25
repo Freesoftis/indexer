@@ -1,0 +1,56 @@
+{
+  "url": "https://footloosedev.com/feed/",
+  "posts": [
+    {
+      "link": "https://footloosedev.com/how-to-plan-company-trip/",
+      "title": "How to Plan a Company Trip: A Complete Guide to Organising Group Travel",
+      "description": "Having spent a few years working in the corporate sector in Gurgaon, I understand why company trips, team…",
+      "date": "2026-12-17",
+      "topics": [
+        "travel",
+        "india"
+      ],
+      "description_html": "Having spent a few years working in the corporate sector in Gurgaon, I understand why company trips, team outings…",
+      "_words": "in a and business corporate the are can change company do employees environment few for forward further gave gurgaon having himachal hospitality i insight look me my of often outings own pradesh retreats running sector something spent team then to trips understand why wonders working years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://footloosedev.com/how-to-find-cheap-flight-ticket/",
+      "title": "How To Find A Cheap Flight Ticket",
+      "description": "Travelling would be much easier if we could just travel anywhere we wanted by road, and not have to…",
+      "date": "2026-12-16",
+      "topics": [
+        "tickets",
+        "air-travel"
+      ],
+      "description_html": "Travelling would be much easier if we could just travel anywhere we wanted by road, and not have to wor…",
+      "_words": "flight if it tickets travelling we about and anywhere at be budget buying by cheap could difficult easier especially expensive for have i is just like look makes me mean much not one road that the theres thing this to travel travellers wanted way worry would you",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://footloosedev.com/nainital-travel-guide/",
+      "title": "Nainital Travel Guide: Best Places to Visit, Things to Do, Where to Stay & More",
+      "description": "Nainital is one of those Himalayan destinations that hardly needs an introduction. Famous for its beautiful mountain lake, colonial-era…",
+      "date": "2026-12-15",
+      "topics": [
+        "travel",
+        "landscapes",
+        "india"
+      ],
+      "description_html": "Nainital is one of those Himalayan destinations that hardly needs an introduction. Famous for its beautiful mountain lake, colonial-era a…",
+      "_words": "and for himalayan in is nainital of popular uttarakhand among an architecture attracting beautiful been chandigarh charming colonial delhi destinations era famous from generations hardly has hill introduction its kumaon lake located markets mountain needs one particularly region spectacular station that the this those tourists travellers views",
+      "_counts": {
+        "0": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.hermesc.gr/rss/",
+  "posts": [
+    {
+      "link": "https://blog.hermesc.gr/in-space-no-one-can-hear-you-patch/",
+      "title": "In Space, No One Can Hear You Patch",
+      "description": "Pick any SaaS product you admire. Give a decent engineer a coding agent subscription, a free weekend and enough coffee. On Monday there is a clone. It has the login…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Pick any SaaS product you admire. Give a decent engineer a coding agent subscription, a free weekend and enough coffee. On Monday there is a clone. It has the login p…</p>",
+      "_words": "the a it and can free has is was weekend admire agent agents any billing castle clone code coding coffee d dark dashboard december decent do down drawbridge else engineer enough even finding for give governments left login many meanwhile moat mode monday more on original ourselves out page pick product saas say somebody spent subscription tests than there those told two we what which with years you",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.hermesc.gr/i-know-kung-fu-show-me/",
+      "title": "I Know Kung Fu. Show Me.",
+      "description": "There's a scene in The Matrix that every engineer of my generation can quote. Neo gets kung fu uploaded into his skull in ten seconds. He opens his eyes and says, \"I…",
+      "date": "2026-11-24",
+      "topics": [
+        "martial-arts"
+      ],
+      "description_html": "<p>There's a scene in <em>The Matrix</em> that every engineer of my generation can quote. Neo gets kung fu uploaded into his skull in ten seconds. He opens his eyes and says, \"I…</p>",
+      "_words": "a the he fu his in ive kung me of says scene that two about and beats because been beyond blurred but can clap coffee companies details different doesnt engineer every eyes first for friends from generation gets had him i into is know lot matrix morpheus my neo neve opens over person product quote real recently recognition seconds shape show skull stories ten then theres thinking told up uploaded while who",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.hermesc.gr/lgtm-looks-good-to-machines/",
+      "title": "LGTM: Looks Good to Machines",
+      "description": "Looks Good to Me There was a time when LGTM meant something. Someone had opened the diff, scrolled through it, left three comments about naming and one about a…",
+      "date": "2026-11-21",
+      "topics": [
+        "code-review",
+        "code"
+      ],
+      "description_html": "<h2>Looks Good to Me</h2><p>There was a time when LGTM meant something. Someone had opened the diff, scrolled through it, left three comments about naming and one about a missing…</p>",
+      "_words": "a it about and the was we had someone approval at bad between broke but check checkpoint code commas comments complained days diff down for fought good have holy human idea if in last left lgtm looked looks me meant missing naming null on one opened over people production read review scrolled service signature something sunday t tabs taken that there three through time to trailing two waited wars when would",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "7": 2,
+        "9": 1
+      }
+    }
+  ]
+}

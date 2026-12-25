@@ -1,0 +1,58 @@
+{
+  "url": "https://www.timboucher.ca/feed/",
+  "posts": [
+    {
+      "link": "https://www.timboucher.ca/2026/12/viewer-embodiment-in-ai-video/",
+      "title": "Viewer embodiment in AI video",
+      "description": "I’ve been selectively re-reading chapters from Scott McCloud’s Understanding Comics , which still holds up all these years later as a masterpiece. I have too much to…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-art"
+      ],
+      "description_html": " <p>I’ve been selectively re-reading chapters from <a href=\"https://strongsenseofplace.com/books/understanding_comics_mccloud/\">Scott McCloud’s <em>Understanding Comics</em></a>, which still holds up all these years later as a masterpiece. I have too much to s…</p>",
+      "_words": "that i to a about ai as because been but cinema ive of the all an around at call chaining chapters chatbot comics conventional conversation for from going hate have having holds it later least let lets masterpiece mcclouds much nature not notions on only practice pretentious re reading say scott selectively set somewhere sounds stage still suspect system these this too understanding up video which will years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.timboucher.ca/2026/12/what-drives-people-to-confide-in-chatbots/",
+      "title": "What drives people to confide in chatbots?",
+      "description": "This is a good quote that speaks to something I’ve rarely seen addressed in AI safety responses/interventions with AI chatbots: namely, that when the bot reactions…",
+      "date": "2026-12-18",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <p>This is <a href=\"https://bigthinkmedia.substack.com/p/chatbots-arent-just-flattering-us\">a good quote</a> that speaks to something I’ve rarely seen addressed in AI safety responses/interventions with AI chatbots: namely, that when the bot reactions ar…</p>",
+      "_words": "that the to a ai and chatbots is with about accompany addressed are around assume at avoid based be because better bot can case circumstance fac face for given good human in interventions it ive judgment may namely not on or people person problem quote rarely reactions real refuge responses risks safety seek seen set situation social some something speaks talking them they this time up users very well when",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.timboucher.ca/2026/12/binary-141-book-notes/",
+      "title": "“Binary” (#141) – Book Notes",
+      "description": "I finally managed to put the finishing touches on a new Lorecore volume, #141 called Binary . Here’s the cover: I finished this one quite a number of weeks ago,…",
+      "date": "2026-12-15",
+      "topics": [
+        "binary-bits"
+      ],
+      "description_html": " <p>I finally managed to put the finishing touches on a new <a href=\"https://payhip.com/lorecore\">Lorecore</a> volume, <a href=\"https://payhip.com/b/SDNx1\">#141 called <em>Binary</em></a>. Here’s the cover:</p> <p>I finished this one quite a number of weeks ago, right…</p>",
+      "_words": "i the a book this ago and happened of one out that to 141 2 actually after back because been binary called came click cover creates creating dont dumped easily eleventh finally finished finishing go had has have heres in its lorecore managed memory months more much my mythical new number on people pretty put quite review right short since so system term than then though touches volume watch weeks what",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

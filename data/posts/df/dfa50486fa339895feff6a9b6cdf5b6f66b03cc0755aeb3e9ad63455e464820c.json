@@ -1,0 +1,57 @@
+{
+  "url": "https://quirksmode.org/quirksblog/rss.xml",
+  "posts": [
+    {
+      "link": "https://quirksmode.org/quirksblog/2026/1215-web-monetization.html",
+      "title": "Web Monetization",
+      "description": "In 2019 I was introduced to Web Monetization . I was impressed enough to sign up as a developer relations manager with the Interledger Foundation that stewards it,…",
+      "date": "2026-12-15",
+      "topics": [
+        "ecommerce",
+        "the-web"
+      ],
+      "description_html": "<p>In 2019 I was introduced to <a href=\"https://webmonetization.org\">Web Monetization</a>. I was impressed enough to sign up as a developer relations manager with the <a href=\"https://interledger.org\">Interledger Foundation</a> that stewards it, tho…</p>",
+      "_words": "i in that the to monetization web 2019 coil was we what with 2022 2025 a and arti as believe but consume continue developer do enough exact experiment for form foundation if impressed include interledger introduced is it left manager maybe money not of online pay payment process ran real relations remember replicate shape should sign some stewards this though tries up will you",
+      "_counts": {
+        "0": 4,
+        "5": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://quirksmode.org/quirksblog/2026/1214-linkbait.html",
+      "title": "Linkbait 50",
+      "description": "A shorter one this time. But it’s the fiftieth! After sixteen years minus sixteen days . Games / CSS / One Ring edition. Tiled Words , your daily crossword puzzle.…",
+      "date": "2026-12-14",
+      "topics": [
+        "linguistics",
+        "languages"
+      ],
+      "description_html": "<p>A shorter one this time. But it’s the fiftieth! <a href=\"https://quirksmode.org/blog/archives/2010/12/linkbait.html\">After sixteen years minus sixteen days</a>. Games / CSS / One Ring edition.</p> <ul> <li><a href=\"https://tiledwords.com/puzzles/daily\">Tiled Words</a>, your daily crossword puzzle. Some…</li></ul>",
+      "_words": "language the your daily puzzle a much one sixteen too after again american brutal but by cant clues context crossword css cultural days edition extend families family fiftieth find for games i is its knowledge level logic me minus my name need nilo of point puzzles remains ring saharan sam shorter single so some that then this tiled time tree weak what will words years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://quirksmode.org/quirksblog/2026/1210-402.html",
+      "title": "402 Payment Required",
+      "description": "Back in the late nineties, when the web was still new but showing its first signs of vigorous growth, it was decided that all websites should be free. At the time…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>Back in the late nineties, when the web was still new but showing its first signs of vigorous growth, it was decided that all websites should be free. At the time tha…</p>",
+      "_words": "the in of free that a and any because foss i or was web all at back be believe but changed combined decided dollop dont easy f fact feel first growth heavy ideology instead it its lack late made meanwhile methods more new nineties open optimism pa payment prevailing sense should showing signs situation software source start still techno then time to vigorous websites when with",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://netwars.pelicancrossing.net/feed/",
+  "posts": [
+    {
+      "link": "https://netwars.pelicancrossing.net/2026/12/18/pushback/",
+      "title": "Pushback",
+      "description": "There is less alarm than there should be over new US legislation – the Safe and Accountable Federal Evaluations on Artificial Intelligence Act – intended to make AI…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-regulation"
+      ],
+      "description_html": " <p>There is less alarm than there should be over new US legislation – the <a href=\"https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\">Safe and Accountable Federal Evaluations on Artificial Intelligence Act</a> – intended to make AI s…</p>",
+      "_words": "and the ai for on there white a about accountable act addressing advocates alarm argue artificial as based be believes bill both but capture danny defines ecosystem evaluations favors federal frontier growing harm highlights incumbents instead intelligence intended is large legislation less make matthew model new obrien of open opens over prospectively regulatory safe safer should source than to todays uncertainty undermining us way what",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://netwars.pelicancrossing.net/2026/12/11/closing-the-gates/",
+      "title": "Closing the gates",
+      "description": "This week, the UK government announced details of the incoming social media ban. From May 26, 2027, under-16s will be banned from social media, with restrictions for…",
+      "date": "2026-12-11",
+      "topics": [
+        "kids-online-safety",
+        "social-media"
+      ],
+      "description_html": " <p>This week, the UK government announced details of the incoming social media ban. From May 26, 2027, under-16s will be banned from social media, with restrictions for…</p>",
+      "_words": "the media social under 16s and at ban for from to will 150 18s 2027 26 a additions announced apply are as banned bans be becomi but casey dan details discord estimates facebook follow government guardian including incoming instagram may milmo new newton of pinterest platformer platforms quickly reddit reports restrictions snapchat surprise that this tiktok twitch uk week with writes x youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://netwars.pelicancrossing.net/2026/12/04/breaking-crypto/",
+      "title": "Breaking crypto",
+      "description": "For many years I went to the occasional conference on the latest advances toward quantum computing with one question in mind: how far are they away from cracking the…",
+      "date": "2026-12-04",
+      "topics": [
+        "post-quantum",
+        "cryptography"
+      ],
+      "description_html": " <p>For many years I went to the occasional conference on the latest advances toward quantum computing with one question in mind: how far are they away from cracking the…</p>",
+      "_words": "the at i in on to we a ai from now question same those what years advances agree algorithms all answers are as away because call came computing conference cracking cryptographic days end events far for gchq guy heard how kept latest lot many maybe meeting mind never occasional of one quantum rely retired seeking seemed ten they think threat time toward up usually was wed went with",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

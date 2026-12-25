@@ -1,0 +1,60 @@
+{
+  "url": "https://ericheickmeyer.com/feed/",
+  "posts": [
+    {
+      "link": "https://ericheickmeyer.com/2026/12/12/why-i-stepped-down-from-ubuntu/",
+      "title": "Why I Stepped-Down from Ubuntu",
+      "description": "If you send me something hateful or anonymous through either a comment or my contact form, it will be summarily ignored and deleted. I don’t have time to argue with…",
+      "date": "2026-12-12",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": " <p><em>If you send me something hateful or anonymous through either a comment or my contact form, it will be summarily ignored and deleted. I don’t have time to argue with p…</em></p>",
+      "_words": "the i to you and dont have if of or say something that website a all anonymous anything argue at be been cant comment contact deleted despite did down edit edubuntu either form hateful ignored intent issue it just know malicious me might most my nice not out people positive record remained responses send set straight studio summarily take think this through time ubuntu up want whatever whole will with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ericheickmeyer.com/2025/10/09/why-i-wont-be-attending-or-speaking-at-ubuntu-summit-25-10/",
+      "title": "Why I Won’t Be Attending or Speaking at Ubuntu Summit 25.10",
+      "description": "Ubuntu Summit’s decision to go exclusively online, with the exception of those speaking at the Summit in London, UK, is anti-collaborative and turns its back on the…",
+      "date": "2025-10-09",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": " <p>Ubuntu Summit’s decision to go exclusively online, with the exception of those speaking at the Summit in London, UK, is anti-collaborative and turns its back on the v…</p>",
+      "_words": "the ubuntu of summit and community in is it its to 2022 7 anti as at back been collaborative created decision developer developers dust exception exclusively for from go have i im know lead london longer longest make many more no on online people purpose recognize serves speaking stud studio summits tenured than that those turns uk very volunteers was what who with years",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://ericheickmeyer.com/2025/08/19/raspberry-pi-as-a-networked-audio-interface/",
+      "title": "Raspberry Pi as a Networked Audio Interface",
+      "description": "I haven’t posted for quite some time, and a lot has happened. For instance, my wife revived Edubuntu and my work with Ubuntu Studio now spans over 7 years. Recently,…",
+      "date": "2025-08-19",
+      "topics": [
+        "audio",
+        "music-technology",
+        "music-software"
+      ],
+      "description_html": " <p>I haven’t posted for quite some time, and a lot has happened. For instance, my wife revived Edubuntu and my work with Ubuntu Studio now spans over 7 years.</p> <p>Recently,…</p>",
+      "_words": "a the with and became for i is mixer my on this to which work xr18 7 acquiring air announce as at behringer business but controlled controls date edubuntu equipment happened has havent ill im in instance key know later lot make many more new no now of opening over owner people physically posted proud quite recently revived some spans stage stagebox studio style time ubuntu wife working x years",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    }
+  ]
+}

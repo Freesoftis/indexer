@@ -1,0 +1,61 @@
+{
+  "url": "https://www.stephanmiller.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.stephanmiller.com/every-test-passed-a-second-model-found-46-problems-and-claude-agreed-with-43/",
+      "title": "Every Test Passed. A Second Model Found 46 Problems, and Claude Agreed With 43.",
+      "description": "At the end of the last living-plan post I said the skill had one subagent and I left room for more, but didn’t have any plans for them yet. There still isn’t a plan.…",
+      "date": "2026-12-16",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <br> <p>At the end of <a href=\"https://www.stephanmiller.com/two-files-and-a-skill-how-i-plan-ai-coding-projects-without-a-framework/\">the last living-plan post</a> I said the skill had one subagent and I left room for more, but didn’t have any plans for them yet. There still isn’t a plan.…</p>",
+      "_words": "the i and a but deploy for had have it one plan post said two about agent an any at backend built claude days didnt different end files foll gpt green guide harness if implementer in is isnt just last left living looked more newest now of opinion over planned plans read rebuilt reviewer right room running second skill small sol still subagent subagents tests them there this were yet",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://www.stephanmiller.com/model-buzz-roundup-week-of-1209/",
+      "title": "Muse Ember 1.1 Goes Paid Tonight and Still Undercuts GLM",
+      "description": "The second most-used model on OpenRouter this week stops being free tonight. Meta released Muse Ember 1.1 on December 8 as a free route, and in its first week it…",
+      "date": "2026-12-15",
+      "topics": [
+        "meta-ai",
+        "llm-tokens"
+      ],
+      "description_html": " <br> <p>The second most-used model on OpenRouter this week stops being free tonight. Meta released Muse Ember 1.1 on December 8 as a free route, and in its first week it push…</p>",
+      "_words": "on and it the 0 1 a at cheap december flash free million per tokens week 07 1017 11 15 18 2 3 35 41 5 59pm 6 8 analysis artificial as being board cents costing deepseeks eight ember everything except first glm in input its meta mimo model more most muse openrouter output pacific pro pushed released route scores second starts still stops task than thats this tonight trillion two under used v2",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.stephanmiller.com/same-model-18-points-apart-what-an-ai-agent-harness-actually-does-and-when-to-build-your-own/",
+      "title": "Same Model, 18 Points Better: What an AI Agent Harness Actually Does",
+      "description": "Right now there are three agent harnesses doing work on my machine. Claude Code is the orchestrator. It plans, it decides, it reads the diffs. pi runs on DeepSeek…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": " <br> <p>Right now there are three agent harnesses doing work on my machine. Claude Code is the orchestrator. It plans, it decides, it reads the diffs. pi runs on DeepSeek und…</p>",
+      "_words": "the it that work and checks code of on runs through to a agent angle are as boards built care claude decides deepseek developmental diffs doing edit editing even fact files finished gpt grinds harnesses is isnt its jobs machine me mechanical most my now opencode opinion orchestrator pi plans pushed re reads research right second sol some taught there thing three tools typescript underneath were",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

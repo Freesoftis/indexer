@@ -1,0 +1,57 @@
+{
+  "url": "https://jnkr.tech/atom.xml",
+  "posts": [
+    {
+      "link": "https://jnkr.tech/blog/unboxed-multiple-returns",
+      "title": "Multiple Return Values, Without Boxing",
+      "description": "It is sometimes necessary to return multiple values from a function. Some languages do not support this directly and require that developers “box” the multiple…",
+      "date": "2026-12-13",
+      "topics": [
+        "functions",
+        "programming-languages"
+      ],
+      "description_html": "<p>It is sometimes necessary to return multiple values from a function. Some languages do not support this directly and require that developers “box” the multiple values…</p>",
+      "_words": "it this a in multiple post support the values allocated alternative an and applies avoids believe box boxing but by can circumstances class data developers directly do first from function heap highly i is language languages necessary needing nontrivial not optimizations performance require result return shows single situational some sometimes specific structure techn that them to typescript under uses where which while without wrapping",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jnkr.tech/blog/deriving-transducers",
+      "title": "Deriving Transducers",
+      "description": "Rich Hickey introduced transducers to Clojure as a new approach to data transformation pipelines back in 2014. He’s given a couple of presentations on them and has…",
+      "date": "2026-12-09",
+      "topics": [
+        "clojure"
+      ],
+      "description_html": "<p>Rich Hickey introduced transducers to Clojure as a new approach to data transformation pipelines back in 2014. He’s given a couple of presentations on them and has pr…</p>",
+      "_words": "to a the as in and data of reduce them transducers transformation 2014 another approach back be by clojure couple described design destination different from function generalization generalized generalizing given going has hes hickey im introduced iteratively journey lead new on perspective pipelines post presentations presenting pressures primarily refining response rich same this toolkit us will",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jnkr.tech/blog/removing-recursion",
+      "title": "Removing recursion via explicit callstack simulation",
+      "description": "I love recursion. As I’ve blogged about before , recursive implementations are usually the most maintainable way to solve inherently-recursive problems. That said, I…",
+      "date": "2026-03-09",
+      "topics": [
+        "compilers",
+        "callbacks"
+      ],
+      "description_html": "<p>I love recursion. As I’ve <a href=\"https://jnkr.tech/blog/recursive-benefits-recursive\">blogged about before</a>, recursive implementations are usually the most maintainable way to solve inherently-recursive problems. That said, I d…</p>",
+      "_words": "and i recursive a about are code for in love maintainable most my stack the also as before blogged clarity conflict converting do doesnt elegant form gnarled imperative implementations inherently into is it ive js manually node of overflow performance post problems programming recursion safety said solve some sometimes technique that these things this to trading typescript usually way when",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://shoeleatherhistoryproject.com/feed/",
+  "posts": [
+    {
+      "link": "https://shoeleatherhistoryproject.com/2026/06/20/juneteenth-and-mark-twain/",
+      "title": "Juneteenth and Mark Twain",
+      "description": "Nation-building at the point of a Gatling Gun June 19th marks several significant incidents in Connecticut history. First is Juneteenth, an important locus in the…",
+      "date": "2026-06-21",
+      "topics": [
+        "weapons",
+        "american-history"
+      ],
+      "_words": "the a to that hank in june of was years 1865 19 19th abolition african am american an as at attacked back blow building by century co connecticut crowbar date end first fourteen galveston gatling gun hercules history i important incidents is juneteenth known late later liberty locus marks morgan nation on people point powerful proclaimed referring route same sent several significant sixth slaverys texas two with worker",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://shoeleatherhistoryproject.com/2026/03/04/colt-strike-at-40-we-stayed-out-it-wasnt-about-economics-it-was-about-respect/",
+      "title": "Colt Strike at 40: “We stayed out. It wasn’t just about economics, it was about respect.”",
+      "description": "The 1986–1990 Colt Firearms strike in Hartford, Connecticut, was a landmark four-year labor dispute where 1,000+ UAW region 9a, Local 376 members fought for safe…",
+      "date": "2026-03-04",
+      "topics": [
+        "labor-unions"
+      ],
+      "_words": "a in the 1986 1990 and colt for labor of strike workers 000+ 1 22 24 3 376 9a against back better buyout cause com company connecticut considered details dispute duration ending firearms fought four hartford history is it january key landmark local longest march members off one ownership partial pay practices region s safe shoeleatherhistoryproject strikes u uaw unfair victory wages walked was where with work year",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://shoeleatherhistoryproject.com/2026/02/05/might-makes-right-right/",
+      "title": "Might Makes Right. Right?",
+      "description": "Jack Smith, former UConn student and Marine veteran, throws his medals at the U.S. Capitol, 1971 I was a freshman in college when the Vietnam War came home. In 1970…",
+      "date": "2026-02-05",
+      "topics": [
+        "shootings"
+      ],
+      "_words": "the 19 20 a and at in student students vietnam war 1969 1970 1971 allison bushnell came capitol college days dozen eight fire former freshman guardsmen hartford his home i injured jack jeffrey just kent killing krause later lee marine medals mexi miller moratorium national new october of ohio on opened other park protest s sandra scheuer schroeder smith state throws twelve two u uconn university veteran was were when william",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "11": 1
+      }
+    }
+  ]
+}

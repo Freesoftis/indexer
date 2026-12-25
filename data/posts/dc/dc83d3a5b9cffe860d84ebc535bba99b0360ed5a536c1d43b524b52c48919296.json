@@ -1,0 +1,60 @@
+{
+  "url": "https://maninak.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://maninak.com/blog/git-node-in-a-browser-tab/",
+      "title": "I Shoved a Whole P2P Git Node in a Browser Tab. It Fought Back.",
+      "description": "The Grove Build Log, chapter 1. Previously , I explained why I put a whole Radicle node inside a browser tab. This is the chapter where the tab fought back. So…",
+      "date": "2026-11-30",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>The Grove Build Log, chapter 1. <a href=\"https://maninak.com/blog/git-is-distributed-your-project-isnt/\">Previously</a>, I explained why I put a whole Radicle node inside a browser tab. This is the chapter where the tab fought back.</p><p>So here’s a…</p>",
+      "_words": "the a i tab it chapter inside 1 all and anywhere ask at back backend beyond browser build built clones code delta eventually explained fine for fought full git grove heartw help heres is issues just log no node of on open over packfiles patches pointed previously put radicle refs repo repos resolution running signature small so then thing this to url verification way where whole why wire with worked you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://maninak.com/blog/grove-p2p-code-forge-in-a-browser-tab/",
+      "title": "Grove: A P2P Code Forge in a Browser Tab",
+      "description": "A repo's home tells you what you're looking at before you open a single file. Grove 🏡 is a P2P GitHub alternative with the whole backend in your browser’s tab. It…",
+      "date": "2026-11-25",
+      "topics": [
+        "github"
+      ],
+      "description_html": "A repo's home tells you what you're looking at before you open a single file.<p>Grove 🏡 is a P2P GitHub alternative with the whole backend in your browser’s tab. It may…</p>",
+      "_words": "it a the of on be in is now open p2p without you alternative at backend been before browser browsers building code course entirely existing file first for forge gems giant github goes good grove heartwood home ive like looking may nuxt repos running saying shoulders single software source standing tab tells that top typescript very vite vue well what where while whole with working wouldnt your youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://maninak.com/blog/git-is-distributed-your-project-isnt/",
+      "title": "Git Is Distributed. Your Project Isn’t.",
+      "description": "The Grove Build Log, chapter 0: in which I explain what I have gotten myself into. So. You use git. Of course you do, you found your way here, and you strike me as…",
+      "date": "2026-09-23",
+      "topics": [
+        "git",
+        "github"
+      ],
+      "description_html": "<p>The Grove Build Log, chapter 0: in which I explain what I have gotten myself into.</p><p>So. You use git. Of course you do, you found your way here, and you strike me as the…</p>",
+      "_words": "the you every git of a and full i is no so 0 about already as branch build built central chapter clone collaborate commits copy could course distributed do early explain failure famous found gotten grove hackers have here history in into it kernel kind know linus log me myself often one opens person point server single strike then thing thousand tutorial use way what which who with withou works your",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

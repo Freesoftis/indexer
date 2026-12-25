@@ -1,0 +1,63 @@
+{
+  "url": "https://allevato.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://allevato.me/2026/08/01/rome-declaration.html",
+      "title": "The People Who Called for Averting Nuclear War are Calling for AI Slowdown",
+      "description": "tl;dr: A lot of people who care about averting nuclear war got together and wrote an entirely new document, The Rome Declaration , specifically to avert the disaster…",
+      "date": "2026-08-01",
+      "topics": [
+        "ai-risks",
+        "ai-regulation"
+      ],
+      "description_html": "<p>tl;dr: A lot of people who care about averting nuclear war got together and wrote an entirely new document, <a href=\"https://globalnobelassembly.org/rome-declaration\">The Rome Declaration</a>, specifically to avert the disaster s…</p>",
+      "_words": "and the a declaration ai an i nuclear of about anthropic at avert averting believe calls care control coordinated deepseek development disaster document dr draws entirely external for gaining got have improvement internal it line lot more new openai othe over people recursive red responsible rome scenario seeks self signed slowdown specifically that tl to together unmonitored using verification war weapons who wrote",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://allevato.me/2026/04/15/robot-learning-is-a-minefield.html",
+      "title": "The Design Landscape of Robot Learning Is a Minefield",
+      "description": "I spent about a year building the software and hardware for a fully robotic version of the classic wooden Labyrinth game - the one with a marble guided through a…",
+      "date": "2026-04-15",
+      "topics": [
+        "robotics",
+        "reinforcement-learning"
+      ],
+      "description_html": "<p>I spent about a year building the software and hardware for a fully robotic version of the classic wooden Labyrinth game - the one with a marble guided through a tilt…</p>",
+      "_words": "the a and i it game got in labyrinth learning maze of to about an any at building built by classic controlled exercise for from fully goal ground guided hardware have how knobs learn lot marble one patience perseverance pieces play problem reinforcement robot robotic simple simulation software sol solve spent spoilers threw through tilting two up use version was with wooden working year",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://allevato.me/2026/04/07/an-ai-robot-in-my-home.html",
+      "title": "An AI Robot In My Home",
+      "description": "This is Mabu - a robot that sits near my front door, and whose voice and actions are controlled by an AI chatbot. As I mentioned in my other post about fixing up…",
+      "date": "2026-04-07",
+      "topics": [
+        "chatbots",
+        "voice-interfaces",
+        "voice-assistants"
+      ],
+      "description_html": "<p>This is Mabu - a robot that sits near my front door, and whose voice and actions are controlled by an AI chatbot.</p> <p></p> <p>As I mentioned in <a href=\"https://allevato.me/2026/04/03/reviving-a-robot\">my other post</a> about fixing up Mabu…</p>",
+      "_words": "i my and mabu this in robot to a about an by had home it post reaction actions adding ai are as but chatbot concerns controlled created decision done door effectively eventually explores features fixing front gave got have immediate is ive last mentioned near other over own place sits smart speaker that the up various visceral voice week what whose with",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "5": 3,
+        "8": 2,
+        "17": 1
+      }
+    }
+  ]
+}

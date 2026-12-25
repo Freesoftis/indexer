@@ -1,0 +1,56 @@
+{
+  "url": "https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&content=node",
+  "posts": [
+    {
+      "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "description": "The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in…",
+      "date": "2026-12-19",
+      "topics": [
+        "malware",
+        "security"
+      ],
+      "description_html": " <p>The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-link…</p>",
+      "_words": "and as be can industrial it known malware of security systems the turntag used a against all anywhere attacks control controllers controls critical cyberweapon designed digits discovered disrupt dont double dragos enabled firm from have hit ics in indiscriminately iran linked long named newly number on operational ot reached spotted strain strains system technology tenth th they this to us water with year",
+      "_counts": {
+        "0": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+      "title": "British space worms splash down to help long-term space missions",
+      "description": "British space worms have returned to Earth in time for Christmas in the hope that they carry important information about how humans can better cope with long-range…",
+      "date": "2026-12-19",
+      "topics": [
+        "biology"
+      ],
+      "description_html": " <p>British space worms have returned to Earth in time for Christmas in the hope that they carry important information about how humans can better cope with long-range sp…</p>",
+      "_words": "the space in a by for have long of to university with worms about after agency and april been better british c can carry christmas cope designed earth elegans engineering exeter from funding hope how humans important information inhabiting international into is lab last launched led leicester millimeter miniature missions months project range returned seven station study that they time uk un",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+      "title": "Perplexity's new agent collaborates with a medley of models",
+      "description": "AI biz Perplexity has rolled out a coding agent called Perplexity for Engineering, promising the ability to work with multiple models on any machine, from anywhere.…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "ai"
+      ],
+      "description_html": " <p>AI biz Perplexity has rolled out a coding agent called Perplexity for Engineering, promising the ability to work with multiple models on any machine, from anywhere. B…</p>",
+      "_words": "and perplexity the to a ai cli engineering for is machine models on ability across agent anthropics antigravity any anywhere app are as biz but called caveats claude cloud code codex coding competitor connected designated designed devices from googles has linux mac macos multiple openais orchestrate out perplexitys positioned promising rolled run software there tools via w which with work",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

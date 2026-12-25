@@ -1,0 +1,57 @@
+{
+  "url": "https://noteflakes.com/feeds/rss",
+  "posts": [
+    {
+      "link": "https://noteflakes.com/articles/2026-12-07-steadfast-update-3",
+      "title": "Steadfast Update III - It's Coming Together",
+      "description": "Steadfast is a new Ruby project that aims to provide a new way to dynamically generate Ruby code at runtime by synthesizing and manipulating ASTs, as an alternative…",
+      "date": "2026-12-07",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": "<blockquote> <p>Steadfast is a new Ruby project that aims to provide a new way to dynamically generate Ruby code at runtime by synthesizing and manipulating ASTs, as an alternative t…</p></blockquote>",
+      "_words": "ruby a an code steadfast the to and asts dynamically for new of aims alternative api as at be been by calling can common containing eval further generate generated generating has how implementation including is it last made manipulating presented progress project provide quote rewrite rewriting runtime since source string synthesizing technique that tool unquote update used way which with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://noteflakes.com/articles/2026-11-22-steadfast-update-2",
+      "title": "Steadfast Update II - Rewriting ASTs",
+      "description": "Steadfast is a new Ruby project that aims to provide a new way to dynamically generate Ruby code at runtime by synthesizing and manipulating ASTs, as an alternative…",
+      "date": "2026-11-22",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": "<blockquote> <p>Steadfast is a new Ruby project that aims to provide a new way to dynamically generate Ruby code at runtime by synthesizing and manipulating ASTs, as an alternative t…</p></blockquote>",
+      "_words": "the to a as code of ruby source steadfast and asts dynamically new project aims alternative an api at back basic by calling capacity common containing design discussed eval foundations general generate generated i implementing in is its last manipulating my on provide providing runtime string synthesizing technique that turning update using way well with work",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "9": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://noteflakes.com/articles/2026-11-13-steadfast-update-1",
+      "title": "Steadfast Update I - The Baseline",
+      "description": "I’m a big believer in what Rich Hickey calls Hammock-driven development , a bit of tongue-in-cheek term for solving problems by spending a lot of time thinking about…",
+      "date": "2026-11-13",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "<p>I’m a big believer in what Rich Hickey calls <a href=\"https://www.youtube.com/watch?v=f84n5oFoZBc\">Hammock-driven development</a>, a bit of tongue-in-cheek term for solving problems by spending a lot of time <em>thinking</em> about t…</p>",
+      "_words": "a of in the to about and problems time big lot my rich thinking again are believer bit by calls cheek code computer development driven for hammock have hes hickey how i im importance instead is lack life misconception note o out problem really right rushing seen software solving spending taking talks term that them think through tongue type what which with work",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "5": 3,
+        "9": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://tinylifegame.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://tinylifegame.com/posts/progress_report/",
+      "title": "A Lack-of-Progress Report",
+      "description": "Hi everyone! It’s been a few months since the last proper devlog, since I only really create fun write-ups when major updates come out. As you may know from looking…",
+      "date": "2026-12-07",
+      "topics": [
+        "devlogs",
+        "gaming"
+      ],
+      "description_html": "<p>Hi everyone! It’s been a few months since the last proper devlog, since I only really create fun write-ups when major updates come out. As you may know from looking a…</p>",
+      "_words": "i the a to been since still that is its last lot on one you adore and as assure at changelogs close come create dedicated devlog everyone extremely few from fun game get hasnt havent heart hi im intend just know life looking major may months my of only out progress project proper really reason recently sharing th there tiny unfortunately updates ups want when working write",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://tinylifegame.com/posts/0.50.0/",
+      "title": "0.50.0: Gardening, Plants and Many Improvements",
+      "description": "Hi Tiny Life enjoyers! It’s yet again been a little while since the last devlog, and thus, since the last major update to the game. I’d like to apologize for the…",
+      "date": "2026-06-21",
+      "topics": [
+        "gardening",
+        "indie-games"
+      ],
+      "description_html": "<p>Hi Tiny Life enjoyers! It’s yet again been a little while since the last devlog, and thus, since the last major update to the game. I’d like to apologize for the repe…</p>",
+      "_words": "the to a for of 0 and been devlog game have its last life major since this tiny update 50 addition again alongside apologize around but cool cover delays enjoyers features foraging gardening get going hi i id in including introduction is lets like little lot new r really releases releasing repeated system think thus time wait we which while worth yet you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://tinylifegame.com/posts/gender-issue/",
+      "title": "[APRIL FOOLS] Finally Addressing Tiny Life’s Gender Issue",
+      "description": "The month of April has finally arrived, and with the month, the developers’ realization: the developers have been going about inclusivity in Tiny Life all wrong. The…",
+      "date": "2026-04-01",
+      "topics": [
+        "lgbtq+",
+        "gaming"
+      ],
+      "description_html": "<p>The month of April has finally arrived, and with the month, the developers’ realization: the developers have been going about inclusivity in Tiny Life all wrong. The…</p>",
+      "_words": "the developers and has have in many month of queer to a about alienated all amount april arrived because been community create entirely especially everyone features finally folk for foster from game gamers goal going had inclusivity indeed intended is just life over overwhelming p play players positive potential realization requests resulting surely tiny too unable with wrong years",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

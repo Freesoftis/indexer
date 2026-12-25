@@ -1,0 +1,58 @@
+{
+  "url": "https://www.andrewcbancroft.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.andrewcbancroft.com/blog/ai/how-i-learned-to-copy-and-paste/",
+      "title": "How I Learned to Copy and Paste, and Why I Never Do",
+      "description": "It was the mid 1990s and I was about thirteen. These were the days of Netscape Navigator and internet connections that made sound (if you know, you know) and…",
+      "date": "2026-07-22",
+      "topics": [],
+      "description_html": "<p>It was the mid 1990s and I was about thirteen. These were the days of Netscape Navigator and internet connections that made sound (if you know, you know) and delivere…</p>",
+      "_words": "i and the a know to was day had how it like of on pages that were you 1990s about at bit cold connections days decided delivered fan flowin friend hill if internet learn look loved made make me mid molasses navigator nerdy netscape one page side simple slower so something sound star tad than these think thirteen two up us want wanted wars we web who winters would",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.andrewcbancroft.com/blog/musings/download-macos-beta-installer/",
+      "title": "Download macOS Beta Installer",
+      "description": "When you log into the Apple Developer portal, you can easily download a restore image (ipsw file) for beta versions of macOS, but it’s not helpful if you want to…",
+      "date": "2024-06-16",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>When you log into the Apple Developer portal, you can easily download a restore image (ipsw file) for beta versions of macOS, but it’s not helpful if you want to inst…</p>",
+      "_words": "on macos the beta to you a click download for is its mac not step turn updates your 1 2 actual app apple but can developer do easily exactly existing file general helpful heres how if image install installer into intuitive ipsw issue it log more much of only open portal restore separate sequoia settings software that update use useful versions volume want when",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.andrewcbancroft.com/pluralsight/2024-04-08-swiftui-fundamentals/",
+      "title": "SwiftUI Fundamentals",
+      "description": "Developing for iOS is a valuable and in-demand skill, but if you haven’t developed in the Apple world before, it can be surprisingly different. In this course,…",
+      "date": "2024-04-08",
+      "topics": [
+        "swiftui",
+        "ios"
+      ],
+      "description_html": "<p>Developing for iOS is a valuable and in-demand skill, but if you haven’t developed in the Apple world before, it can be surprisingly different.</p> <p>In this course, SwiftU…</p>",
+      "_words": "and swiftui to in the course for fundamentals ios user you youll 15 a adaptive apple applications be before build but can create demand developed developing different establish first foundational get great havent how if inte interfaces is it learn need outline quickly resources running screen see single skill skills surprisingly swift this tools up use using valuable with world xcode",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

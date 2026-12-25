@@ -1,0 +1,53 @@
+{
+  "url": "https://elatov.github.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://elatov.github.io/2026/12/autonomous-sre-email-triage-with-langgraph/",
+      "title": "Autonomous SRE & Email Triage with LangGraph",
+      "description": "In two previous posts, I built an automated Gmail triage and human-in-the-loop learning pipeline using n8n and later re-implemented it natively in Dify . Both…",
+      "date": "2026-12-10",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>In two previous posts, I built an automated Gmail triage and human-in-the-loop learning pipeline using <a href=\"https://elatov.github.io/2026/11/managing-email-with-n8n-workflows/\"><strong>n8n</strong></a> and later re-implemented it natively in <a href=\"https://elatov.github.io/2026/12/ai-workflow-with-dify-and-mcp/\"><strong>Dify</strong></a>. Both worked,…</p>",
+      "_words": "a and in the to i multi when with an automated both built but came case code control diagnostics dify dsl exports first for friction full gmail heavy homelab human implemented it json langgraph later layer learning lightweight limited llm loop n8n natively opaque orchestration over pipeline platform pod posts previous re real replaced run running ser skip solve sre stacks step that triage two use using versus visual worked workflow yaml",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://elatov.github.io/2026/12/ai-workflow-with-dify-and-mcp/",
+      "title": "AI friendly workflows with Dify, Ollama, Qdrant, and MCP on Kubernetes",
+      "description": "In a previous post , I built an automated Gmail triage and human-in-the-loop learning pipeline using n8n , Ollama , Qdrant , and Open WebUI . That setup worked well…",
+      "date": "2026-12-06",
+      "topics": [],
+      "description_html": "<p>In a <a href=\"https://elatov.github.io/2026/11/managing-email-with-n8n-workflows/\">previous post</a>, I built an automated Gmail triage and human-in-the-loop learning pipeline using <strong>n8n</strong>, <strong>Ollama</strong>, <strong>Qdrant</strong>, and <strong>Open WebUI</strong>. That setup worked well for de…</p>",
+      "_words": "a and in the dify human i loop 100 agents ai all alternative an argocd as automated below built but chat declaratively deployed deterministic engine evaluate everything explore for gmail helm home integration is kub kustomize learning live mcp multi n8n ollama on one open orchestration pipeline platform post previous qdrant setup single step that to tool triage ui under unified using via wanted webui well where worked workflow",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://elatov.github.io/2026/11/managing-email-with-n8n-workflows/",
+      "title": "Managing Emails with n8n, Ollama, Open WebUI, and Qdrant",
+      "description": "After experimenting with autonomous MCP agents (like kagent with a Gmail MCP server) running against local LLMs in Ollama , I kept running into the same reliability…",
+      "date": "2026-11-27",
+      "topics": [
+        "email",
+        "mcp"
+      ],
+      "description_html": "<p>After experimenting with autonomous MCP agents (like <code>kagent</code> with a Gmail MCP server) running against local LLMs in <a href=\"https://ollama.com/\">Ollama</a>, I kept running into the same reliability wa…</p>",
+      "_words": "i to local mcp running with 14b 8b a after against agent agents all already and argument asked autonomous can clean creation decided deploy deterministic draft ended experimenting four from generation gmail handle in inbox inside into json kagent kept like llms loop management medium memory models ollama one open or plumbing polling probabilistic reliability run same schemas selection server services small split struggle text the tool using wall when",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://tasker.land/feed/",
+  "posts": [
+    {
+      "link": "https://tasker.land/2026/12/17/purovoku-9/",
+      "title": "Purovoku #9",
+      "description": "An infrequent series sharing links to any articles and videos that may have captured my attention. It has been a while since I’ve done one of these… Let’s see if I…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": " <p><em>An <a href=\"https://tasker.land/category/series/purovoku/\">infrequent series</a> sharing links to any articles and videos that may have captured my attention.</em></p> <p>It has been a while since I’ve done one of these… Let’s see if I ca…</p>",
+      "_words": "a and folk horror of on one second that the to wave an any archetype articles attempts attention ava awakened be been between british builds can captured cinematic corpus dawn devries different distinction done drawing establish films first goddess has have how i if in infrequent it ive keetley keetleys lets links may mustnt my piece remember see series sharing she since slightly suggests than thematic these videos while works",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://tasker.land/2026/12/15/tr-the-wicker-man-2006/",
+      "title": "TR: The Wicker Man (2006)",
+      "description": "Things Resurface is an occasional series in which I write films and TV series from in and around the ‘Folk Horror’ genre. While the spine of this series comes from…",
+      "date": "2026-12-15",
+      "topics": [
+        "movies",
+        "horror"
+      ],
+      "description_html": " <p><em><strong>Things Resurface</strong> is an occasional series in which I write films and TV series from in and around the ‘Folk Horror’ genre. While the spine of this series comes from th…</em></p>",
+      "_words": "the of in series a and as be films folk from horror is this afield all also an around background box cage can cartoonish comes excesses for found further genre haunts here however i it labutes less lurking man neil nicolas occasional one other ours posts remake remembered resurface scene sets severin spine than things tv vehicle venture which while wicker will work write",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://tasker.land/2026/12/10/on-our-temporary-supervisor-by-thomas-ligotti/",
+      "title": "On “Our Temporary Supervisor” by Thomas Ligotti",
+      "description": "Canon Fodder is an occasional series in which I write about classic works of horror fiction. This particular part of the series is devoted to the complete published…",
+      "date": "2026-12-10",
+      "topics": [
+        "horror"
+      ],
+      "description_html": " <p><br><em><strong>Canon Fodder</strong></em> <em>is an occasional series in which I write about classic works of horror fiction. This particular part of the series is devoted to the complete published w…</em></p>",
+      "_words": "the of an i is horror series thomas which works about american be canon classic complete devoted drawing efficiently explores factory fiction fodder happens ideas in into introduced ligotti ligottis managed my occasional on orman otherwise our part particular philosopher presence published quine real slowly suggest supervisor temporary that this through to uncanny van way what when will willard working write",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

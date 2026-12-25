@@ -1,0 +1,23 @@
+{
+  "url": "https://blog.nsrun.io/feed/atom/",
+  "posts": [
+    {
+      "link": "https://blog.nsrun.io/2026/01/15/systemd-vsock-openssh-server/",
+      "title": "Systemd, vsock, & openssh-server",
+      "description": "TL;DR – With systemd v256+, installing openssh-server on a VM automatically creates a socket activated SSH listener on af_vsock :22 in the global network namespace .…",
+      "date": "2026-01-15",
+      "topics": [
+        "ssh",
+        "systemd"
+      ],
+      "_words": "the to a namespace from global in on systemd that use vsock 22 256 activated af also and attention automatically breaks brings can changed channel code containers creates dr hidden hop host installing is isolation it languages listener loopback low malicious most network ope opens openssh or sandboxes server socket ssh straight this tl trivial unprotected usual v256+ visibility vm what when with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

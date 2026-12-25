@@ -1,0 +1,61 @@
+{
+  "url": "https://blog.catbox.moe/rss",
+  "posts": [
+    {
+      "link": "https://blog.catbox.moe/post/821058172332769280",
+      "title": "Removing idle uploads",
+      "description": "Hello again! I am going to keep this update short, but try to justify/give as much background as I can. Beginning July 6th, 2026 and applying retroactively, files…",
+      "date": "2026-07-02",
+      "topics": [
+        "file-uploads",
+        "files"
+      ],
+      "description_html": "<p>Hello again!</p><p>I am going to keep this update short, but try to justify/give as much background as I can. <b>Beginning July 6th, 2026 and applying retroactively, files uplo…</b></p>",
+      "_words": "as to a and catbox i can for has over the this years 11 2 2026 6th accumulated again am anonymously applying background be been beginning but call cruft day download dumping even files from give going ground had have hello hit in introduction july justify keep litterbox little many much not now of only people prior really removed retroactively running short still such that try update uploaded use what will",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.catbox.moe/post/813932072453455872",
+      "title": "Happy 11th Birthday Catbox!",
+      "description": "You know, at this point I should just make the “birthday” of Catbox April 14th. We weathered a lot this year! From getting deplatformed from Patreon, the primary…",
+      "date": "2026-04-15",
+      "topics": [
+        "ai-slop",
+        "cats"
+      ],
+      "description_html": "<p>You know, at this point I should just make the “birthday” of Catbox April 14th.</p><p>We weathered a lot this year! From getting deplatformed from Patreon, the primary sourc…</p>",
+      "_words": "to the of a i slop ai catbox for from lot this was 14th 2 200+ all april at avoid been behind below big birthday bot bots day deplatformed funding gb getting good handle has in is japan just know like make my news on out patreon per point primary rant runnin running second should skip source storage stuff text thats then there though touch uploading us we weathered weeks while would year you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://blog.catbox.moe/post/809324731954266112",
+      "title": "Missing files, blank uploads, “commercial” uploaders, and AI",
+      "description": "Hellooooooo~. It’s been almost 9 months since the last post, and I’m sure the first two items in the title don’t inspire confidence, however the last two don’t…",
+      "date": "2026-02-23",
+      "topics": [
+        "files"
+      ],
+      "description_html": "<p>Hellooooooo~.</p><p>It’s been almost 9 months since the last post, and I’m sure the first two items in the title don’t inspire confidence, however the last two don’t inspire…</p>",
+      "_words": "the to and of 2025 confidence dont due files in inspire it last missing some that two 9 a all almost august been believe between connected drive during end explosive first growth had hard have hellooooooo hold however i im into is items its jumping kind may me months not noticed october or over post put since sure theyre this time title unfortunately uploaded w were you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

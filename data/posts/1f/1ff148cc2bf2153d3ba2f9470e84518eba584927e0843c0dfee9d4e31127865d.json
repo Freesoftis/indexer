@@ -1,0 +1,59 @@
+{
+  "url": "https://codingcat.dev/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://codingcat.dev/post/gemini-decision-2-eap-to-ga-codingcat-dev",
+      "title": "Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev",
+      "description": "On December 11, 2026, I received an invite to Google's Gemini API Early Access Program (EAP) to test gemini-decision-2-eap before public launch. Four days later, on…",
+      "date": "2026-12-17",
+      "topics": [
+        "gemini"
+      ],
+      "description_html": "<p>On December 11, 2026, I received an invite to Google's Gemini API Early Access Program (EAP) to test <code>gemini-decision-2-eap</code> before public launch. Four days later, on D…</p>",
+      "_words": "gemini 2 decision on to cloudflare december eap google head in we 11 15 2026 a access against ai an and api available before benchmark cf clairi codingcat could days decisions devs early existing four generally googles i instead into invite it later launch launched notebook of our production program prompts public received running so straight studio synthetic test toy v1beta wired worker",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://codingcat.dev/post/gpt-6-3-astra-persistent-mode-pricing-security-regression-2026",
+      "title": "GPT-6.3 Astra in Production: 24-Hour Persistent Mode, Same $8/$40 Pricing, and the 29.3% Action-Bias Security Regression",
+      "description": "OpenAI just shipped GPT-6.3 Astra at the exact same $8 input and $40 output per million tokens as GPT-6.2 Astra, 25% faster, with native audio and video…",
+      "date": "2026-12-14",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "<p>OpenAI just shipped GPT-6.3 Astra at the exact same $8 input and $40 output per million tokens as GPT-6.2 Astra, 25% faster, with native audio and video understanding…</p>",
+      "_words": "6 a and astra gpt to 3 for in is model the 11 2 2026 24 25 40 8 actions agent an as at audio before blow buried card catch december destructive exact fall far faster flip grind hours id input just lets massive million mode more native new on openai output past per persistent plus production prom repeated request same shipped single system that there this tokens trigger understanding up video warnings willing with you your",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://codingcat.dev/post/new-gemini-agent-early-access-review-2026",
+      "title": "Inside the New Gemini Agent: Pre-Launch UI Feedback, Pre-Release Testing, and Real Developer Workflows",
+      "description": "Today, Google launched the new Gemini agent experience (@GeminiApp / @googlegemini), and I am excited to share what it is like in practice (#earlyaccess). I was…",
+      "date": "2026-12-14",
+      "topics": [
+        "gemini",
+        "ai-coding",
+        "software-engineering"
+      ],
+      "description_html": "<p>Today, Google launched the new Gemini agent experience (@GeminiApp / @googlegemini), and I am excited to share what it is like in practice (#earlyaccess). I was lucky…</p>",
+      "_words": "to the i early it ui agent and before feedback gemini in my pre release testing was account across am available chance con daily developer earlyaccess enough even ever excited experience from geminiapp give google googlegemini had is landed launched like lucky new once out practice product put review rolled share tab team testers through today what workflows",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

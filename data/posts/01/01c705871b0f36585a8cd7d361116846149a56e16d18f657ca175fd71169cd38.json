@@ -1,0 +1,56 @@
+{
+  "url": "https://sususol.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://sususol.bearblog.dev/am-i-selfish-for-wanting-to-share-my-art/",
+      "title": "am i selfish for wanting to share my art?",
+      "description": "Here's what I mean. Making something (food, art, writing, etc.) is a part of the fun. I go through a figuring-out process. And it's fun. It's fun seeing something…",
+      "date": "2026-12-19",
+      "topics": [
+        "art",
+        "creativity"
+      ],
+      "description_html": " <p>Here's what I mean.</p> <p>Making something (food, art, writing, etc.) is a part of the fun. I go through a figuring-out process. And it's fun. It's fun seeing something com…</p>",
+      "_words": "i a fun my to and is its part seeing someone something the when writing about accept actually am ap art as bake been but come craving creations etc face figuring food fool go grin her heres how important it light like look love making me mean of other others out over process reads see sharing shes sisters starting take talks that them through time together touched treat up what with",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://sususol.bearblog.dev/12-19-26/",
+      "title": "12-19-26",
+      "description": "wha…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <p>what…</p>",
+      "_words": "a life what",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://sususol.bearblog.dev/im-grieving-my-creativity/",
+      "title": "I’m grieving my creativity",
+      "description": "Sitting in my childhood room makes my eyes water. I’m surrounded by my sheet music, my crafts, my pictures, my art supplies. And I remember how happy I was when I…",
+      "date": "2026-11-29",
+      "topics": [
+        "creativity",
+        "personal-websites"
+      ],
+      "description_html": " <p>Sitting in my childhood room makes my eyes water. I’m surrounded by my sheet music, my crafts, my pictures, my art supplies. And I remember how happy I was when I use…</p>",
+      "_words": "my i to the a art made with address and backgrounds boards but by canva capacity child childhood clearer consider craftiness crafts designs even eyes fo from gave happiest happy head how im in infographics issues ive looked lot makes me media music myself of or over pictures playing posts problems remember room sheet sitting social solved supplies surrounded them through used vision was water when wouldnt years zoom",
+      "_counts": {
+        "0": 10,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

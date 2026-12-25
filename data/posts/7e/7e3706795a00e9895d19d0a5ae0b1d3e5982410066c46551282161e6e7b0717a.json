@@ -1,0 +1,61 @@
+{
+  "url": "https://www.johnmaguire.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.johnmaguire.me/blog/ipv6-is-not-insecure-because-it-lacks-nat/",
+      "title": "IPv6 is not insecure because it lacks a NAT",
+      "description": "I recently saw a discussion where someone argued that IPv4 is more secure than IPv6 because \"the NAT-by-default of IPv4 effectively means that I get the benefit of a…",
+      "date": "2026-01-20",
+      "topics": [
+        "ipv6",
+        "ip-addresses"
+      ],
+      "description_html": "<p>I recently saw a discussion where someone argued that IPv4 is more secure than IPv6 because \"the NAT-by-default of IPv4 effectively means that I get the benefit of a…</p>",
+      "_words": "a is that i ipv4 nat of security the address because default actually addresses addressing although an argued became benefit by common conflating conservation deny discussion effectively feature fundamental get here ipv6 isnt issue its means mechanism misconception more necessary network out ran recently saw secure someone strategy than think this translation we where with worth",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "9": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.johnmaguire.me/blog/uncrop-ricoh-gr-iii-photos/",
+      "title": "How to uncrop Ricoh GR III, IIIx, and IV photos",
+      "description": "If you own a Ricoh GR camera then you may know about crop mode—a mode which allows you to treat the built-in lens a bit as though you had three lenses of different…",
+      "date": "2025-02-25",
+      "topics": [
+        "image-processing",
+        "photography"
+      ],
+      "description_html": "<p>If you own a Ricoh GR camera then you may know about crop mode—a mode which allows you to treat the built-in lens a bit as though you had three lenses of different fo…</p>",
+      "_words": "a the you of crop mode to gr in this view about across allows always anyway as be big bit built but by camera can captured could cropping data different entire field fields focal found framing from had help i if image is ive know lengths lens lenses may myself occasionally one own plan possible predefined records recover ricoh s sensors shot than then though three treat two when which wider wishing",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.johnmaguire.me/blog/camera-connection-issues-with-android-vpns/",
+      "title": "Why Android apps can't talk to your camera when you're connected to a VPN",
+      "description": "TL;DR: When connected to a VPN app, such as Nebula, WireGuard, or Tailscale, apps designed to download photos from a camera (or otherwise interact with offline WiFi…",
+      "date": "2025-01-09",
+      "topics": [
+        "vpn",
+        "cameras"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> When connected to a VPN app, such as Nebula, WireGuard, or Tailscale, apps designed to download photos from a camera (or otherwise interact with offline WiFi n…</p>",
+      "_words": "a the to vpn apps from as connected networks on or otherwise when ability access aka android app be camera designed devices disconnect download dr engineer exclude have i interact is may mesh my nebula network offer offline only overlay phone photos software some such tailscale temporarily them those tl typically unable using vpns wifi wireguard with workaround working",
+      "_counts": {
+        "0": 5,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

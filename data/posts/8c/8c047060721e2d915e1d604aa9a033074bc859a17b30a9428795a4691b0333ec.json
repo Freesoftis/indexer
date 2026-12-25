@@ -1,0 +1,58 @@
+{
+  "url": "https://trevorloula.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://trevorloula.com/blog/how-i-code/",
+      "title": "How I Code with AI (December 2026)",
+      "description": "Everyone uses agents differently, and there’s no one right workflow. This is mine, as of December 2026. In The Three Levels of Agentic Coding , I said most…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p></p><p>Everyone uses agents differently, and there’s no one right workflow. This is mine, as of December 2026.</p> <p>In <a href=\"https://trevorloula.com/blog/agentic-coding-levels/\">The Three Levels of Agentic Coding</a>, I said most production…</p>",
+      "_words": "the and as i is review to 2 agents at day level of pr this 2026 agent agentic belongs change code coding december differently everyone focus for goal hand handle hard implementation in levels like looks me mine most much my no off on one opening plans possible post production right said simple software still th their theres they three uses what whats work workflow writes you",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://trevorloula.com/blog/cloud-agents/",
+      "title": "I Moved My Agents to the Cloud",
+      "description": "Claude Code’s cloud sandboxes have completely changed how I build my personal projects. Quick caveat up front: everything here is about personal projects. Work is a…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p></p><p>Claude Code’s cloud sandboxes have completely changed how I build my personal projects. Quick caveat up front: everything here is about personal projects. Work is a v…</p>",
+      "_words": "i a and code is it claude everything how my on personal projects t3 the was work world 10 about agents ago app at be before being budget build built caveat changed cloud codes codex completely conscious did different for front great have here id in locally not of pc plan problem quick ran recommend running same sandboxes still t this to top up used very where would years",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://trevorloula.com/blog/email-abuse/",
+      "title": "Email: A Horribly Abused Communication Tool",
+      "description": "On an average work day, I get around 100 emails to my main inbox. That’s after my rules. I have dozens of rules that sort email into folders, and at least 24 more…",
+      "date": "2026-12-05",
+      "topics": [
+        "email",
+        "spam"
+      ],
+      "description_html": "<p></p><p>On an average work day, I get around 100 emails to my main inbox.</p> <p>That’s <em>after</em> my rules. I have dozens of rules that sort email into folders, and at least 24 more tha…</p>",
+      "_words": "to email of about from i my other people rules that the 10 100 20 24 80 a actual after an and are around as at automated average but come day dozens each emails folders for garbage get got guess have here how humans id inbox into is least left llm main messages more newsletters normal on only or out rest send some sort spam started straight talk technically th thats theyre trash way we whats work written",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

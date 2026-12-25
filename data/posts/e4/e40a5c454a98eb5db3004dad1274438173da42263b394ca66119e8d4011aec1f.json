@@ -1,0 +1,60 @@
+{
+  "url": "https://jerrynsh.com/rss/",
+  "posts": [
+    {
+      "link": "https://jerrynsh.com/ios-27-quietly-broke-dns-level-blocking/",
+      "title": "iOS 27 Quietly Broke DNS Level Blocking",
+      "description": "I finally got my hands on a mini PC. It took a long battle with Amazon (a lost shipment followed by wrong item delivered) and some finally help from my sibling, but…",
+      "date": "2026-12-13",
+      "topics": [
+        "ios",
+        "ad-blocking"
+      ],
+      "description_html": "<p>I finally got my hands on a mini PC. It took a long battle with Amazon (a lost shipment followed by wrong item delivered) and some finally help from my sibling, but i…</p>",
+      "_words": "a it the with and been finally for home i my on one thing up was adguard amazon arrived battle but by data delivered driving everything except exit few followed from got great hands help id item lab long lost me mini missing mobile months node of once other pc piece planning proxmoxve running set setup shipment sibling some ta tailscale that thats things took wall work worked wouldnt wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jerrynsh.com/building-what-michelin-wouldnt-its-awards-history/",
+      "title": "Building What Michelin Wouldn’t: Its Awards History",
+      "description": "A few years back, I decided to gather Michelin restaurant data for fun. Over the years, something unexpected happened. My DMs and inbox started flooding with…",
+      "date": "2025-07-17",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>A few years back, I decided to <a href=\"https://jerrynsh.com/how-i-scraped-michelin-guide-using-golang/\">gather Michelin restaurant data</a> for fun. Over the years, something unexpected happened. My DMs and inbox started flooding with requests…</p>",
+      "_words": "the i my to you can data email michelin no restaurant same years a after always and asking awkward back decided deflection dms do down few flooding for from fun gather get gmail happened have having hey historical inbox into it its kept lost love machine me mi old or over peak project requests response something star started tell thing try turn um unexpected was way wayback when with your z",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jerrynsh.com/how-to-replicate-duckduckgo-bangs-in-firefox/",
+      "title": "How to Replicate DuckDuckGo Bangs in Firefox",
+      "description": "I finally made the switch from Chrome to Firefox (thanks to uBlock Origin drama). If you still get ads when watching YouTube with uBlock Origin , you might have read…",
+      "date": "2025-06-17",
+      "topics": [
+        "browsers",
+        "firefox",
+        "ad-blocking"
+      ],
+      "description_html": "<p>I finally made the switch from Chrome to Firefox (thanks to uBlock Origin drama). If you still get ads when watching YouTube with <a href=\"https://ublockorigin.com/\">uBlock Origin</a>, you might have read t…</p>",
+      "_words": "i ads chrome origin to ublock and finally get have made on still switch that the with you youtube actually bearable been but by disabled drama eventually far fed firefox force forcefully from gmail if ill is its know might news now occasionally read recent so stop thanks things this unskippable w watch watching when where while why will working youtubes",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "19": 1
+      }
+    }
+  ]
+}

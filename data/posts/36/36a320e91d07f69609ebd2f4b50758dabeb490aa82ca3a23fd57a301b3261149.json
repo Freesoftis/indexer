@@ -1,0 +1,47 @@
+{
+  "url": "https://jrients.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://jrients.blogspot.com/2026/11/an-ill-advised-lotfp-class.html",
+      "title": "an ill-advised LotFP class",
+      "description": "The following was thrown together very quickly and with no real forethought for Becami to have fun with in. Thanks to an unfortunate encounter with an inquisitive…",
+      "date": "2026-11-30",
+      "topics": [
+        "vampires"
+      ],
+      "_words": "000 damage 001 2 4 to unarmed with 1 10 20 3 35 an and day of skills the 0 200 201 400 401 5 50 6 7 abuse angel becami best class d3 d4 d6 does encounter following for forethought fun half has have heck his hyper in inquisitive james level no normal now out powers quickly raggi real some special thanks them these thrown together unfortunate vampire very was weapons weird xp",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://jrients.blogspot.com/2025/12/jimbo-update.html",
+      "title": "jimbo update",
+      "description": null,
+      "date": "2025-12-13",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://jrients.blogspot.com/2025/12/zak-update.html",
+      "title": "zak update",
+      "description": "In case you missed it, check out the new article on Zak . Of special interest to me are two items: Smith was never charged with any crime but responded to the…",
+      "date": "2025-12-10",
+      "topics": [
+        "prosecutions",
+        "lawsuits"
+      ],
+      "_words": "in and the a five new of on smith successfully to 2025 allegations any are article as australia but by canada case charged check companys countries crime decision defamation harassment has having interest it items jaw made me missed my nagy never october online out pentagram prevailed repeated responded resulting sm special suing suits switzerland tattooed these those times two us was while who with you zak zealand",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

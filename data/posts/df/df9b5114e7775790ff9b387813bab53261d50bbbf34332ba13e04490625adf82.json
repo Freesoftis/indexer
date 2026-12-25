@@ -1,0 +1,52 @@
+{
+  "url": "https://www.koskila.net/feed",
+  "posts": [
+    {
+      "link": "https://www.koskila.net/running-ram-github-copilot-work-check/",
+      "title": "Running out of RAM when GitHub Copilot is doing your work? Check this first!",
+      "description": "Greetings, my fellow meat proxies! If you've ever found…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "Greetings, my fellow meat proxies! If you've ever found your…",
+      "_words": "your alone computer copilot doing enough ever fellow for formerly found github greetings if is meat my not of out powerful proxies ram running while work you youre youve",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://www.koskila.net/microsoft-foundry-models-with-github-copilot/",
+      "title": "Use Microsoft Foundry Models with GitHub Copilot Chat",
+      "description": "This article explains how to use a model deployed in Microsoft Foundry from VS Code Chat.…",
+      "date": "2026-12-10",
+      "topics": [
+        "ai-coding",
+        "visual-studio-code",
+        "azure"
+      ],
+      "description_html": "This article explains how to use a model deployed in Microsoft Foundry from VS Code Chat. Yo…",
+      "_words": "foundry microsoft the this to a alternative an article azure byok can chat cloud code configure connect deployed directly either explains extension from hosted how in is jan llm local model my or provider setup through toolkit use vs with you",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.koskila.net/logic-apps-posting-mailto-links-teams-easy-fix/",
+      "title": "How to stop Azure Logic Apps from turning your HTTPS link into a mailto link?",
+      "description": "It's December, Mariah Carey is gathering her royalty cheques and I'm here dealing with Logic Apps…",
+      "date": "2026-12-01",
+      "topics": [
+        "email"
+      ],
+      "description_html": "It's December, Mariah Carey is gathering her royalty cheques and I'm here dealing with Logic Apps tur…",
+      "_words": "an and be links mailto that a all apps carey cheques dealing december editor gathering has helpful her here https im inexplicable ingredients into is its logic mariah my one right royalty should something the this to trivial trying turning with workaround yep",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    }
+  ]
+}

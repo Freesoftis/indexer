@@ -1,0 +1,52 @@
+{
+  "url": "https://nesbitt.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+      "title": "This Week in Package Management: 19 December 2026",
+      "description": "This week’s package management news, gathered from the package manager OPML feed collection , my posts and boosts on Mastodon , and anything people sent me. Version…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>This week’s package management news, gathered from the <a href=\"https://github.com/ecosyste-ms/package-managers-opml\">package manager OPML feed collection</a>, my posts and boosts on <a href=\"https://mastodon.social/@andrewnez\">Mastodon</a>, and anything people sent me. Version con…</p>",
+      "_words": "and publishing access bypass control direct in is news package the this to with 2 2027 28 2fa a anything boosts can ci collection directly end every expire february feed forge from gathered granular management manager mastodon me move my new npm on opml people posts publish roundup security sent source such targeting that token tokens trusted version wednesday week weeks when will workflows",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
+      "title": "This Week in Source Control: 16 December 2026",
+      "description": "This week’s version control and forge news, gathered from release feeds for source control clients and forges, the Lobsters vcs tag , Hacker News, and my boosts on…",
+      "date": "2026-12-16",
+      "topics": [
+        "github"
+      ],
+      "description_html": "<p>This week’s version control and forge news, gathered from release feeds for source control clients and forges, the <a href=\"https://lobste.rs/t/vcs\">Lobsters vcs tag</a>, Hacker News, and my boosts on <a href=\"https://mastodon.social/@andrewnez\">Mas…</a></p>",
+      "_words": "and the in news control for management on package release this tree 0 2 31 32 98 also as bit boosts bounds bytes callers checkin clients code entry feeds fixes forge forges from gathered git hacker integer is its lengths list lobsters mastodon more my names notes of or overflow path prevents rc2 roundup saturday security size source stores t tag v2 vcs version walk week weeks which wrapping",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
+      "title": "This Week in Package Management: 12 December 2026",
+      "description": "This week’s package management news, gathered from the package manager OPML feed collection , my posts and boosts on Mastodon , and anything people sent me. Version…",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "<p>This week’s package management news, gathered from the <a href=\"https://github.com/ecosyste-ms/package-managers-opml\">package manager OPML feed collection</a>, my posts and boosts on <a href=\"https://mastodon.social/@andrewnez\">Mastodon</a>, and anything people sent me. Version con…</p>",
+      "_words": "and in 000 a control news package the this 17 3 about anything arbitrary around bits boosts c can collection data day dependents direct disclosed downloaded eight feed forge from gathered indirect is json lead library management manager mastodon me million my of on openai opml orjson people posts python roundup security sent serialising source times to trail unpatched untrusted version vulnerabilities wednesday week weeks with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

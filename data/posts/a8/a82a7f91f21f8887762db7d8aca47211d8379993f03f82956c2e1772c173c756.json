@@ -1,0 +1,56 @@
+{
+  "url": "https://jonplummer.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jonplummer.com/2026/11/27/too-long-didnt-read/",
+      "title": "tl;dr",
+      "description": "Does this sound familiar? I only read the top 60 lines, so I missed that. Agents stop at the top An agent does a partial read of a lengthy file (or really any file)…",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Does this sound familiar?</p> <blockquote> <p>I only read the top 60 lines, so I missed that.</p> </blockquote> <h2>Agents stop at the top</h2> <p>An agent does a partial read of a lengthy file (or really any file) t…</p>",
+      "_words": "read a the to file agent of an does i long or top 60 acts agents all and any as at back be but cap chunk chunks context course familiar get go has if in input is it just lengthy like lines missed nothing often one only output part partial pr really rest save so sometimes sound stop telling that thats then there theres this tool typically unless was what you youd your",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "4": 4,
+        "5": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jonplummer.com/2026/10/28/teaching-a-product-team-to-do-discovery/",
+      "title": "Teaching a product team to do discovery",
+      "description": "Product teams have plenty of customer data within reach. Support tickets show where people get stuck, usability tests show whether a design works, and sales calls…",
+      "date": "2026-10-28",
+      "topics": [
+        "product-management"
+      ],
+      "description_html": "<p>Product teams have plenty of customer data within reach. Support tickets show where people get stuck, usability tests show whether a design works, and sales calls bri…</p>",
+      "_words": "and about customer discovery i it of show teams a already always answers ask asks at back bring building buyers calls cayuse contact data design direct do draws exist features for get have horizon horizons inputs interviews into most not observation on people plenty plus product questions reach sales same split stuck support taught tests that the three tickets usability use well what whats when where whether within works worth",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jonplummer.com/2026/10/09/many-little-diamonds/",
+      "title": "Many little diamonds",
+      "description": "I’ve long felt that the double-diamond design process was poorly explained, and my attempts to explain it to engineering-led organizations were typically met with…",
+      "date": "2026-10-09",
+      "topics": [
+        "gemstones"
+      ],
+      "description_html": "<p>I’ve long felt that the double-diamond design process was poorly explained, and my attempts to explain it to engineering-led organizations were typically met with cri…</p>",
+      "_words": "a design diamond to waterfall with double it process that the was an and any attempts become before big cries easy engineering epithet evaluating explain explained felt for front gating generate has hinged ideas implementation intentioned ive led lock long means met mind my never of on organizations poorly possibilities reminder sequence specifically them two typically up well were",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

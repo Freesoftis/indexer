@@ -1,0 +1,60 @@
+{
+  "url": "https://denisdefreyne.com/feeds/fiction.xml",
+  "posts": [
+    {
+      "link": "https://denisdefreyne.com/fiction/bike/",
+      "title": "Bike",
+      "description": "“I found the perfect bike for you,” a friend once said to me, “but I haven’t stolen it yet.” This was in my student days, and I need to clarify that I keep more…",
+      "date": "2026-12-17",
+      "topics": [
+        "cycling",
+        "tires"
+      ],
+      "description_html": "<p>“I found the perfect bike for you,” a friend once said to me, “but I haven’t stolen it yet.”</p><p>This was in my student days, and I need to clarify that I keep more sophis…</p>",
+      "_words": "i bike to that the this a but days for had in it me my need not of really said was after and at back clarify company condition did found friend friends get give great havent ilk keep least long made moral more new on once perfect plenty procrastination repair shop so sophisticated stolen student then these they tires told up various want yet you",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 3,
+        "6": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://denisdefreyne.com/fiction/the-help/",
+      "title": "The Help",
+      "description": "The old man showed the cleaning lady around the mansion, through all the rooms he wanted her to keep clean. Five bedrooms (all but one unused), two bathrooms, the…",
+      "date": "2026-02-14",
+      "topics": [
+        "housework"
+      ],
+      "description_html": "<p>The old man showed the cleaning lady around the mansion, through all the rooms he wanted her to keep clean. Five bedrooms (all but one unused), two bathrooms, the toi…</p>",
+      "_words": "the and all clean was kitchen man old rooms to which also around bathrooms bed bedrooms breakfast but change cleaning clear dining do five he her keep lady laundry library limits linen made mansion off one only out pantry quite she shed showed strict strictly study supervision take that there this through toilets trash two under unused wanted workshop",
+      "_counts": {
+        "0": 14,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://denisdefreyne.com/fiction/the-gap/",
+      "title": "The Gap",
+      "description": "It started with a tiny crack that crossed the main street of the village, barely perceptible to the naked eye. As it slowly grew wider over time, the inhabitants of…",
+      "date": "2024-10-11",
+      "topics": [
+        "villages"
+      ],
+      "description_html": "<p>It started with a tiny crack that crossed the main street of the village, barely perceptible to the naked eye.</p><p>As it slowly grew wider over time, the inhabitants of th…</p>",
+      "_words": "the it to a gap over and by have long of village whod wider adapted around as barely bike careful carry cars considered continued crack crossed cyclists eye fissure for get go grew grow inhabitants large main more much naked nicknamed not nuisance off people perceptible primarily slowly started step street t taking than that their then time tiny very way with",
+      "_counts": {
+        "0": 11,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

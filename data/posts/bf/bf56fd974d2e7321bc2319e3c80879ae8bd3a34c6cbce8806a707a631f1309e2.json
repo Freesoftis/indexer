@@ -1,0 +1,60 @@
+{
+  "url": "https://mpmilestogo.site/feed.xml",
+  "posts": [
+    {
+      "link": "https://mpmilestogo.site/blog/Cambodia%20slow/",
+      "title": "Cambodia slow",
+      "description": "Part of the endearing things here is how different life can be. Many people get here or really anywhere in Southeast Asia and find the weather is a thing to…",
+      "date": "2026-12-19",
+      "topics": [
+        "thailand",
+        "asian-food"
+      ],
+      "description_html": "<p>Part of the endearing things here is how different life can be. Many people get here or really anywhere in Southeast Asia and find the weather is a thing to acclimate…</p>",
+      "_words": "here a the to things and find food for get how i is on or people really spending 5g 6 acclimate anywhere are asia at basically be can cellular cheaper different eati endearing fresh in its learn least life local lot manage many month much of other others part remember scene seems service so some southeast spend take that there theyre thing unlimited used want weather",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://mpmilestogo.site/blog/Little%20changes%20and%20ideas/",
+      "title": "little changes and ideas",
+      "description": "I’ve wanted to write this thing for a time. Some time before I did. On some blog long gone. It was this almost fictional and somewhat factual thing. I wanted to…",
+      "date": "2026-12-18",
+      "topics": [
+        "writing",
+        "travel"
+      ],
+      "description_html": "<p>I’ve wanted to write this thing for a time. Some time before I did. On some blog long gone. It was this almost fictional and somewhat factual thing. I wanted to write…</p>",
+      "_words": "i some a and for to wanted write back before going it life of spent thing this time 10 2020 about accounting across almost an arriving blog but coffee did down factual fictional friend gone have he his in is its ive leaving long me met mor more mostly never on premise refresh somewhat story take than that the then things times told truth vietnam was wrote years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://mpmilestogo.site/blog/Recollections%20in%202026/",
+      "title": "Recollections in 2026",
+      "description": "This last year has been an interesting one. Some things I had hoped we would do and we never did. Other things we did better and different than what I thought. One…",
+      "date": "2026-12-16",
+      "topics": [
+        "homes"
+      ],
+      "description_html": "<p>This last year has been an interesting one. Some things I had hoped we would do and we never did. Other things we did better and different than what I thought. One th…</p>",
+      "_words": "the we and one been did experience has i in life like living more of that things wat a always an better bo coffee daily damnak different districts do feels for forever give had here hoped house interesting is it ive last live longer never offers opportunities or other people pu reap restaurants river siem some somewhat than thing this thought to unhappy wanted what with would year",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "18": 1
+      }
+    }
+  ]
+}

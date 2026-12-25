@@ -1,0 +1,60 @@
+{
+  "url": "https://www.bookandsword.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.bookandsword.com/2026/11/28/path-dependency-or-national-character/",
+      "title": "Path dependency or national character?",
+      "description": "I. First an executive at what became the titanic corporation CIBC In attempting to speak on the subject of banking in Canada, I cannot avoid comparison with this…",
+      "date": "2026-11-28",
+      "topics": [
+        "canada",
+        "banking"
+      ],
+      "_words": "in the banking i of a are be that to where admitted adopted an and as asserting at attempting avoid became been being canada cannot century changes cibc comparison corporation could country discussed do executive first following for great half has here is it keenly l nature necessary not on our over perhaps points radical speak states subject superiority system systems this titanic understood united what wish with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.bookandsword.com/2026/11/16/excessive-individualism-and-competition/",
+      "title": "Excessive Individualism and Competition",
+      "description": "A rare zamburak in a European collection, now in the Victoria & Albert Museum, London (probably accession number 2667(IS) ). The example in the V&A has a bronze…",
+      "date": "2026-11-16",
+      "topics": [
+        "collecting",
+        "weapons"
+      ],
+      "_words": "the a in at european is 1851 2667 accession albert an approaches arquebus assum barrel barrels bronze century collection commons crystal displayed example exhibition extent first from great gun had has image indian iron its labour layer least like london market military modern most museum now number observer of palace probably rare strikes this to top twenty v victoria was what whereas which wikimedia zamburak",
+      "_counts": {
+        "0": 10,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.bookandsword.com/2026/11/12/unsuccessful-members-of-a-successful-group/",
+      "title": "Unsuccessful Members of a Successful Group?",
+      "description": "Ottoman history (and the history of Islamdom as a whole) is permeated by the notion of decline, whether viewed as a failure to live up to the example of Muhammad or…",
+      "date": "2026-11-12",
+      "topics": [
+        "islam",
+        "spain"
+      ],
+      "_words": "the of as a to and up european failure history in is keep ottomans powers some with 1700s 1800s by decline did europe europeans example group if industrial islamdom live members muhammad northwestern not notion or other ottoman permeated revolution same spanish successful tend treat true unsuccessful viewed we whether whole",
+      "_counts": {
+        "0": 12,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "5": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://albedolab.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.albedoweb.com/fault-testing-four-multi-agent-systems",
+      "title": "Fault-testing four multi-agent systems: three real problems",
+      "description": "All run records, logs and the code to rerun the tests are in the fault-lab repository . The record behind each finding is listed in \"Run records\" at the end. I…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "reliability"
+      ],
+      "description_html": "<blockquote> <p>All run records, logs and the code to rerun the tests are in the <a href=\"https://github.com/albedoweb/fault-lab/tree/harness\">fault-lab repository</a>. The record behind each finding is listed in \"Run records\" at the end.</p> </blockquote> <p>I injecte…</p>",
+      "_words": "the run 3 and in records system to 1 a agent agents ai all are at behind broke but code coding crashes distributed each end ends every failures fault finding found four group hangs has hermes i injected into is it its kanban lab late listed logs messages not of outside popular problem problems process processes record reporte repository rerun runs started status survive systems teams tests that three timeout what worker",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.albedoweb.com/split-one-coding-task-across-1-3-6-12-workers",
+      "title": "What it cost to split one coding task across 1, 3, 6 and 12 workers",
+      "description": "When you give a coding task to a team of agents, you cut it into parts, and each part goes to its own agent session. I call a part a node. Every extra node adds a…",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>When you give a coding task to a team of agents, you cut it into parts, and each part goes to its own agent session. I call a part a node. Every extra node adds a bou…</p>",
+      "_words": "a and the task to cut one that 1 12 3 6 coding i into it its node of on part real session you acceptance adds again agent agents article boundary call code costs each every extra for give goes graph hand has in leads measures models new next nodes own parts read script short team this took what when work worker workers",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "3": 4,
+        "5": 3,
+        "8": 2,
+        "24": 1
+      }
+    },
+    {
+      "link": "https://blog.albedoweb.com/what-it-took-for-five-coding-agents-to-beat-one",
+      "title": "What it took for five coding agents to beat one",
+      "description": "For the past few weeks I have been testing multi-agent setups on real development work. In this round I gave one task from my browser game to three setups: one agent…",
+      "date": "2026-11-22",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>For the past few weeks I have been testing multi-agent setups on real development work. In this round I gave one task from my browser game to three setups: one agent…</p>",
+      "_words": "a agent the agents i on one task alone and each five for is plan setups them to what wrote you all been between browser check coding decides development few from gain game gave have hidden if in judged lead model multi my past ran real round same setup several short six split testing tests that this three time times told version weeks whether work",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "21": 1
+      }
+    }
+  ]
+}

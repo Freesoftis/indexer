@@ -1,0 +1,59 @@
+{
+  "url": "https://www.alisoneroman.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.alisoneroman.com/recipes/split-pea-soup-2/",
+      "title": "Split Pea Soup",
+      "description": "Serves 4 You’ll notice there is a lot of flexibility in this recipe. It's modified from my original split pea soup, which does not call for a ham bone—the idea being…",
+      "date": "2026-12-16",
+      "topics": [
+        "soup",
+        "recipes"
+      ],
+      "description_html": "<h5>Serves 4</h5><p>You’ll notice there is a lot of flexibility in this recipe. It's modified from my original split pea soup, which does not call for a ham bone—the idea being t…</p>",
+      "_words": "and split a pea bone does ham my of something soup the with you 4 add alliums being bits broth brothier but call comforting creamier divine dried flexibility floating for from give i idea if in is its j like lot modified not notice on original peas pork prefer recipe root rutabaga serves side simmered special that there thicker this though throughout vegetables visible when which will youll yours",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.alisoneroman.com/newsletters/ham-party-for-two/",
+      "title": "Ham Party for Two",
+      "description": "Good afternoon, This is the first time in many years that I am not hosting my annual Ham Party. I’m not the best at admitting when I can’t do it all and, generally…",
+      "date": "2026-12-16",
+      "topics": [
+        "parties",
+        "year-in-review"
+      ],
+      "description_html": "<p>Good afternoon,</p><p>This is the first time in many years that I am not hosting my annual Ham Party. I’m not the best at admitting when I can’t do it all and, generally spe…</p>",
+      "_words": "and i my it not that am annual do has im in the this to when year acceptance admitting afternoon all always at be best calendar cant crushed defeat doing dont dramatic enough every favorite first generally good ham hosting impossible is logistically made many me more morning most next packed participate party practicing radical say speaking theres time tradition well will with years",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.alisoneroman.com/recipes/spicy-cioppino-over-pasta/",
+      "title": "Spicy Cioppino over Pasta",
+      "description": "Serves 6-8 This might be the most seafood you ever buy to be consumed at once, and I hope that makes you feel powerful. Even if you’re shy about cooking fish, just…",
+      "date": "2026-12-09",
+      "topics": [
+        "food",
+        "hot-sauce"
+      ],
+      "description_html": "<h5>Serves 6-8</h5><p>This might be the most seafood you ever buy to be consumed at once, and I hope that makes you feel powerful. Even if you’re shy about cooking fish, just kno…</p>",
+      "_words": "to be it you a just seafood that 6 8 about all and any are at beautiful boil bounty buy cioppino consumed cooking could doesnt dont essentially even ever feel fish gathered here holiday hope i if in into isnt know make makes might most need oceanic of once other overcooked pot powerful putting ready real receive result serves shy simmering stew technique than the there this tomato tough whatever which while white wine y youre youve",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

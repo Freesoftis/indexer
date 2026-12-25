@@ -1,0 +1,58 @@
+{
+  "url": "https://coderbyheart.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://coderbyheart.com/software-factory-experiment-with-opengeni-and-melious",
+      "title": "A small software factory with Opengeni and Melious on GitHub Actions",
+      "description": "tl;dr Four review agents check every pull request for the Codefreeze registration, and a separate improvement agent fixes what they find, one commit per finding.…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding",
+        "github-actions",
+        "github"
+      ],
+      "description_html": " <blockquote> <p> <strong>tl;dr</strong> Four review agents check every pull request for the Codefreeze registration, and a separate improvement agent fixes what they find, one commit per finding. Afte…</p></blockquote>",
+      "_words": "the i and checks code judge result review should that to a after agent agents an are attempts become bottleneck build check codefreeze commit dr easy every experimental extend finally find finding fixes for four had has human humans improvement in is llms loop man now october one per pipeline pull registration request separate small something source stops they three time tl wanted what with write wrote",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://coderbyheart.com/let-llms-write-the-code",
+      "title": "Let LLMs write the code, let humans judge the result",
+      "description": "LLMs are now good enough that human source code review has become the bottleneck. In his latest video , Mo Bitar talks about his experience letting Opus 5.5 build a…",
+      "date": "2026-10-03",
+      "topics": [
+        "llms",
+        "ai-coding"
+      ],
+      "description_html": " <p> LLMs are now good enough that human source code review has become the bottleneck. </p> <p> In <a href=\"https://youtu.be/2zLuYU_Ub_0\">his latest video</a>, <a href=\"https://www.youtube.com/@atmoio\">Mo Bitar</a> talks about his experience letting <a href=\"https://www.anthropic.com/claude\">Opus 5.5</a> build a co…</p>",
+      "_words": "a his llms 5 feature few for have months now that the would 0 2zluyu about after ago app are become been bitar bottleneck build classical code com complicated embed engineering enough experience flawlessly good has hours https human in intervention latest letting maybe mo multi not opus possible real review ship source support taken talks team this time to ub user video weeks with without worked www youtube",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://coderbyheart.com/registration-for-codefreeze-2027-is-open",
+      "title": "Registration for Codefreeze 2027 is open",
+      "description": "Sat 9 – Sat 16 January 2027, in Kiilopää, Inari, Finland. Above the Arctic Circle. In January. On purpose. Codefreeze is an unconference, part of the #SoCraTes…",
+      "date": "2026-08-02",
+      "topics": [],
+      "description_html": " <p> Sat 9 – Sat 16 January 2027, in Kiilopää, Inari, Finland. Above the Arctic Circle. In January. On purpose. </p> <p> </p> <p></p> <p> Codefreeze is an unconference, part of the #SoCraTes family…</p>",
+      "_words": "the a january you and every in is of one run sat since 16 20 2015 2017 2024 2027 80 9 about above almost an arctic are around at been board circle codefreeze e else family finland first happening has inari it kiilopaa marketplace morning my nothing on or part people post purpose reflections round session socrates someone structure there to unconference want was we were when where wish would",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

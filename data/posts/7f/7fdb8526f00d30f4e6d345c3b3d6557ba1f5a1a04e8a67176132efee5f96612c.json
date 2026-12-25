@@ -1,0 +1,59 @@
+{
+  "url": "http://hiewandboardgames.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://hiewandboardgames.blogspot.com/2026/12/bohemians.html",
+      "title": "Bohemians",
+      "description": "You are an artist. You want to spend your days making art, finding inspiration, and perfecting your craft. Not…",
+      "date": "2026-12-18",
+      "topics": [
+        "artists",
+        "art"
+      ],
+      "description_html": " You are an artist. You want to spend your days making art, finding inspiration, and perfecting your craft. Not work…",
+      "_words": "you to your are art deck in the a activities an and artist bohemians building but cards craft days eat ends famous find finding game get gigs have inspiration is make making meet need not perfecting personal probably scene so some spend still story thats until various want work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "http://hiewandboardgames.blogspot.com/2026/12/the-gnomes-of-zavandor.html",
+      "title": "The Gnomes of Zavandor",
+      "description": "The Gnomes of Zavandor is a game from 2011. It is a game from a different era, and it feels different. To play it well you need…",
+      "date": "2026-12-17",
+      "topics": [
+        "game-reviews"
+      ],
+      "description_html": " The Gnomes of Zavandor is a game from 2011. It is a game from a different era, and it feels different. To play it well you need to…",
+      "_words": "a to you it need the and different from game is of that well 2011 an apply are deep do economy era feeling feels for gain games general gnomes have how i just learn many means not particularly play playing reasonably recent sense specific tactics they understanding when will works zavandor",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://hiewandboardgames.blogspot.com/2026/12/hollywood-1947.html",
+      "title": "Hollywood 1947",
+      "description": "Hollywood 1947 is a social deduction game set in the early Cold War, shortly after World War 2 ended. You are going to make…",
+      "date": "2026-12-16",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " Hollywood 1947 is a social deduction game set in the early Cold War, shortly after World War 2 ended. You are going to make mo…",
+      "_words": "a are is make movies to four of player war 1947 2 after and cold communist communists deduction early ended every game goal going has he hollywood identity in just most number one patriotic patriots players propaganda rising secret set shortly small social star the their them they want wants world you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

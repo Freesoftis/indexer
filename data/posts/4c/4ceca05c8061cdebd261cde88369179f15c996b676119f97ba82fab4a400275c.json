@@ -1,0 +1,61 @@
+{
+  "url": "https://hackerfactor.com/blog/index.php?/feeds/index.rss2",
+  "posts": [
+    {
+      "link": "https://hackerfactor.com/blog/index.php?/archives/1110-The-Latest-AI-Bogeyman.html",
+      "title": "The Latest AI Bogeyman",
+      "description": "In my previous blog entry, I mentioned some of the companies getting hit by outages. Some, like the FAA outage , Chase bank , Microsoft, and Apple, really appear to…",
+      "date": "2026-12-01",
+      "topics": [
+        "outages",
+        "security",
+        "data-breaches"
+      ],
+      "description_html": " In my <a href=\"https://hackerfactor.com/blog/index.php?/archives/1109-A-November-to-Remember.html\">previous blog</a> entry, I mentioned some of the companies getting hit by outages. Some, like the <a href=\"https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop\">FAA outage</a>, <a href=\"https://www.denver7.com/news/investigations/chase-identifies-cause-of-banking-outage-as-colorado-customers-report-atm-problems\">Chase bank</a>, Microsoft, and Apple, really appear to be…",
+      "_words": "and the to appear attacks be by cyber of some 1password all apple bad bank blog but centric chase coincidental com companies compromised consequences crimes different due enforcement entry example faa financial fincen for from getting hit i in like mentioned microsoft most my network news not on one organization others outage outages previous really reporting s u university unplanned updates us vanderbilt was were while",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://hackerfactor.com/blog/index.php?/archives/1109-A-November-to-Remember.html",
+      "title": "A November to Remember",
+      "description": "This has been quite the November. November 12-13: Microsoft 365 and their cloud services went down globally for about 24 hours. November 13: Anthropic (Claude) had…",
+      "date": "2026-11-20",
+      "topics": [
+        "microsoft-365",
+        "outages"
+      ],
+      "description_html": " This has been quite the November.<br> <ul><li>November 12-13: <a href=\"https://www.theguardian.com/technology/2026/nov/16/microsoft-global-outage-cause\">Microsoft</a> 365 and their cloud services went down globally for about 24 hours. </li> <br> <li>November 13: <a href=\"https://aiweekly.co/alerts/anthropic-logs-login-outage-on-claudeai-and-claude-code\">Anthropic</a> (Claude) had an…</li></ul>",
+      "_words": "november the 13 hours a lasted microsoft of outage that this to 12 24 365 4 about across administration an and anthropic api aviation backlog been busy claude cloud days disruptions down experienced faa federal few for globally ground had has hundreds issued line nationwide over partially parts quite related resolve s services stop t their took u users was went when",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://hackerfactor.com/blog/index.php?/archives/1108-AI-Enabled-Scams.html",
+      "title": "AI-Enabled Scams",
+      "description": "Last month, I attended three different presentations about AI and fraud. (Two online, one in person.) The premise each time was that consumers need to be more alert…",
+      "date": "2026-11-06",
+      "topics": [
+        "scams",
+        "fraud",
+        "ai-security"
+      ],
+      "description_html": " Last month, I attended three different presentations about AI and fraud. (Two online, one in person.) The premise each time was that consumers need to be more alert a…",
+      "_words": "fraud a about ai and be of presentations the advice alert all also anatomy attacks attended blunt coming concerns consumers covered deep different does each emphasis enable energizes existing fakes from holiday however i identifying in it kind last let m made me mistakes month more need new not on one online person premise same scam scams season shopping similar strong that these they this three time to two was",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://arturdryomov.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://arturdryomov.dev/posts/appreciating-backpressure-design/",
+      "title": "Appreciating Backpressure Design",
+      "description": "The best thing I tend to bring from travels is… food. Just can’t imagine a life without empanadas at this point, but without exploring and trying it out, I’m not…",
+      "date": "2026-12-17",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "<p>The best thing I tend to bring from travels is… food. Just can’t imagine a life without <a href=\"https://en.wikipedia.org/wiki/Empanada\">empanadas</a> at this point, but without exploring and trying it out, I’m not sure…</p>",
+      "_words": "the a and are but development from is it its not of without across approaches at best bring bubbles cant countries cross culture debatable different done each ecosystems empanadas established even exploring food good has have heard how i id idea im imagine just knowing life like nuances o on one other out point pollination practices side sometimes sure tend that thing things this to travelling travels trying whether",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://arturdryomov.dev/posts/typography-marks/",
+      "title": "Quotes and Dashes for Typography Novices",
+      "description": "Books are knowledge. Books are fun. Books are also on the decline . Over time, people opening a book might ask where the emojis are and why things look different…",
+      "date": "2026-11-08",
+      "topics": [
+        "emoji",
+        "linguistics"
+      ],
+      "description_html": "<p>Books are knowledge. Books are fun. Books are also <a href=\"https://www.sciencedirect.com/science/article/pii/S2589004225015494\">on the decline</a>. Over time, people opening a book might ask where the emojis are and why things look different overa…</p>",
+      "_words": "are a the and book books look guides on there about ahead also ask at bringing but computer covered decline depending different digital emojis english familiar find fun here im into knowledge language locale locales marks might no of one opening over overall people polish rules russian so some text that these things thinking time to typeset uses what where which why with without",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://arturdryomov.dev/posts/logs-in-parallel-go-tests/",
+      "title": "Logs in Parallel Go Tests and Where to Find Them",
+      "description": "Life is too short to avoid parallel tests. Go doesn’t really have complicated frameworks, implicit state sharing and all the fun little nuggets which can make…",
+      "date": "2026-10-03",
+      "topics": [
+        "logging",
+        "golang"
+      ],
+      "description_html": "<p>Life is too short to avoid parallel tests. Go doesn’t really have complicated frameworks, implicit state sharing and all the fun little nuggets which can make non-fla…</p>",
+      "_words": "the and can is os all complicated life parallel stdout when avoid console do doesnt even execution failing figuring flaky frameworks fun get go goes good harm has have implicit in little log magical make no non nuggets out output package pass really right sharing shines short slog something standard state status stderr streams test tests through to too troublesome unfortunately well which window wrong",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://robotameri.ca/atom/",
+  "posts": [
+    {
+      "link": "https://robotameri.ca/a-quick-trip/",
+      "title": "a quick trip",
+      "description": "tomorrow i will head to mexico city for a week. i have some business to get done there, but i will have plenty of time for photowalks, drinks with friends, and…",
+      "date": "2026-11-19",
+      "topics": [
+        "travel",
+        "mexico"
+      ],
+      "description_html": "<p>tomorrow i will head to mexico city for a week. i have some business to get done there, but i will have plenty of time for photowalks, drinks with friends, and writin…</p>",
+      "_words": "a of i for have to and as city five jacket light mexico pair pairs the week will 12 also am at business but can close cold company day done drinks end evenings fancy friends get head jeans long next nice one overalls packing photowalks plenty retreat shirt shirts sleeve socks some t there thick thicker time tomorrow trip two underwear we with workmans writing",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://robotameri.ca/forty-four/",
+      "title": "forty-four",
+      "description": "forty-four, can't wait for more. i had an eventful youth. i didn't think i would make it through my twenties. i nearly didn't, but the universe had other plans for…",
+      "date": "2026-11-05",
+      "topics": [
+        "wisdom",
+        "aging"
+      ],
+      "description_html": "<p>forty-four, can't wait for more. i had an eventful youth. i didn't think i would make it through my twenties. i nearly didn't, but the universe had other plans for me…</p>",
+      "_words": "i my but for and didnt had have is it me more that the wisdom youth a after an are brought cant class consistently could disagreed driven eventful folk forties forty four in into live longer make maybe mode nearly nihilism no nothing of other penchant plans pushed reality sabotage say self special survival they think through time twenties universe valued wait we when where wish with would year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://robotameri.ca/scrap-language-part-2/",
+      "title": "scrap language part 2",
+      "description": "language has become a collective hallucination in which consumption has become the dominant mode of production. this has rendered language more or less meaningless.…",
+      "date": "2026-10-19",
+      "topics": [
+        "languages",
+        "capitalism"
+      ],
+      "description_html": "<p>language has become a collective hallucination in which consumption has become the dominant mode of production. this has rendered language more or less meaningless.</p> <blockquote> <p>w…</p></blockquote>",
+      "_words": "has become language and less more of we a in speak the advertisement an are baudrillard been by capitalism collective communicate consumption dominant everything fellow hallucination have how information into is jean languages live meaning meaningless mode nearly or our pr production public r relations rendered subsumed there this to victims vitiation where which world",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "12": 1
+      }
+    }
+  ]
+}

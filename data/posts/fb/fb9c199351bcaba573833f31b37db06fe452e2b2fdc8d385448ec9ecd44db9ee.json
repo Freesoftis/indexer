@@ -1,0 +1,62 @@
+{
+  "url": "https://www.raymondcamden.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.raymondcamden.com/2026/12/18/adding-webmcp-to-my-blog-and-testing-napsters-omniagent",
+      "title": "Adding WebMCP to My Blog (and testing Napster's Omniagent)",
+      "description": "WebMCP has been around for a little while now, but I've refrained from playing with it because it suffered from a bit of a chicken and egg problem. First, it was…",
+      "date": "2026-12-18",
+      "topics": [
+        "webmcp"
+      ],
+      "description_html": " <p><a href=\"https://webmcply.com/what-is-webmcp\">WebMCP</a> has been around for a little while now, but I've refrained from playing with it because it suffered from a bit of a chicken and egg problem. First, it was only…</p>",
+      "_words": "a it and is to but chrome from now of this action actually all are around be because been behind bit case chicken coming compelling egg extension first flag for g has im importantly in intro ive little most nice on only outside playing post problem real really refrained see shim still suffered support supported that the then there theres thing type use via was wasnt way ways webmcp what while with wont",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.raymondcamden.com/2026/12/16/geminis-decisions-api-updated",
+      "title": "Gemini's Decisions API Updated",
+      "description": "Last month I shared a quick note, and demo, about Google's new Decisions API: A Quick Demo of Gemini's Decisions API . I won't rehash the content from that post, but…",
+      "date": "2026-12-16",
+      "topics": [
+        "gemini",
+        "apis",
+        "mobile-apps"
+      ],
+      "description_html": " <p>Last month I shared a quick note, and demo, about Google's new Decisions API: <a href=\"https://www.raymondcamden.com/2026/11/14/a-quick-demo-of-geminis-decisions-api\">A Quick Demo of Gemini's Decisions API</a>. I won't rehash the content from that post, but t…</p>",
+      "_words": "a quick and api decisions that the you about answers demo get i input of pass questions to your announ but content data each emphasis for from geminis generate google googles has having is last lets model month new note on post question rehash result set shared specific text this those tldr type wait where without wont yesterday",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "8": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://www.raymondcamden.com/2026/12/13/links-for-you-121326",
+      "title": "Links For You (12/13/26)",
+      "description": "Good morning programs. I speak (um, write) to you today from the lofty position of a person riding high from nine freaking hours of sleep. Sleep has been a struggle…",
+      "date": "2026-12-13",
+      "topics": [
+        "sleep",
+        "mornings"
+      ],
+      "description_html": " <p>Good morning programs. I speak (um, write) to you today from the lofty position of a person riding high from nine freaking hours of sleep. Sleep has been a struggle f…</p>",
+      "_words": "i a sleep and but for from is like now of so the to an at be been bit coast coding could crazy dead deep do exce feel freaking get going good got has hey high holidays hopefully hours im incredibly into ive least life little lofty morning nine not option person position programs relax riding say speak still stressful struggle superhero that thats therapy today tomorrow too um when wish wont write years you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

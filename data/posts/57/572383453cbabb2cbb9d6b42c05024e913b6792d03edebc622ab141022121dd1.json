@@ -1,0 +1,57 @@
+{
+  "url": "https://jonathan.protzenko.fr/feed.xml",
+  "posts": [
+    {
+      "link": "http://jonathan.protzenko.fr/2026/05/05/jxl-rs.html",
+      "title": "A case study with Aeneas and jxl-rs",
+      "description": "Aeneas is a toolchain for verifying Rust programs, relying on a functional translation to Lean. Aeneas is now nearly five years old, and many excellent improvements…",
+      "date": "2026-05-05",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Aeneas is a toolchain for verifying Rust programs, relying on a functional translation to Lean. Aeneas is now nearly five years old, and many excellent improvements h…</p>",
+      "_words": "to a aeneas and blog by improvements is many on relying this aymeric boisseau collaborators colleague days excellent five for fromherz functional given guillaume have highlight ho hoping how i im in landed lean like look luca me my nearly now of old other post problem programs proofs recent recently rust sample showcase son thanks the these think toolchain translation verifying versari with work years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://jonathan.protzenko.fr/2025/10/28/eurydice.html",
+      "title": "Eurydice: a Rust to C compiler (yes)",
+      "description": "Perhaps the greatest surprise of the last two years was, for me, the realization that people not only care about compiling C to Rust (for obvious reasons, such as,…",
+      "date": "2025-10-28",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Perhaps the greatest surprise of the last two years was, for me, the realization that people not only care about compiling C to Rust (for obvious reasons, such as, ah…</p>",
+      "_words": "rust the about to c compiling for of a care i me surprise years adoption ago ahem also as barriers big briefly but by couple greatest in interest is last lets level little making memory more must not obvious only people perhaps progress project realization reasons safety say so somewhat such talk terms that they this today took two wait was what wrote",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "8": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://jonathan.protzenko.fr/2025/04/18/python.html",
+      "title": "15,000 lines of verified cryptography now in Python",
+      "description": "In November 2022, I opened issue 99108 on Python’s GitHub repository, arguing that after a recent CVE in its implementation of SHA3, Python should embrace verified…",
+      "date": "2025-04-18",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>In November 2022, I opened <a href=\"https://github.com/python/cpython/issues/99108\">issue 99108</a> on Python’s GitHub repository, arguing that after a recent CVE in its implementation of SHA3, Python should embrace verified co…</p>",
+      "_words": "of python and in now by for hash is issue its the verified was 2022 99108 a after algorithm all arguing as closed code cryptographic cve default embrace entirely every exposed functionality github hacl hmac i implementation infrastructure last library loss no november on opened provided pythons recent related repository sha3 should single that there this transition transparent users ve week",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://news.mit.edu/rss/research",
+  "posts": [
+    {
+      "link": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+      "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+      "description": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States’ position, navigation, and timing (PNT) needs — think Google…",
+      "date": "2026-12-18",
+      "topics": [
+        "gps",
+        "quantum",
+        "magnetism"
+      ],
+      "description_html": "<p>Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States’ position, navigation, and timing (PNT) needs — think Google map…</p>",
+      "_words": "the and been gps lincoln to 1990s a acknowledge advanc air as at banking control defense diamond electronics even experts fei field for frequency from global gold google has have however inc innovation lab laboratory laboratorys limitations magnetic maps militarys mit move navigation needs new of online or pnt position positioning researchers s sensor since standard states system think timing traffic u unit united with working",
+      "_counts": {
+        "0": 7,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+      "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+      "description": "Preclinical studies of a gene therapy developed in the labs of Robert Desimone and Guoping Feng at MIT’s McGovern Institute for Brain Research have shown promising…",
+      "date": "2026-12-17",
+      "topics": [
+        "genetics",
+        "research-studies",
+        "autism"
+      ],
+      "description_html": "<p>Preclinical studies of a gene therapy developed in the labs of <a href=\"https://mcgovern.mit.edu/profile/robert-desimone/\">Robert Desimone</a> and <a href=\"https://mcgovern.mit.edu/profile/guoping-feng/\">Guoping Feng</a> at MIT’s McGovern Institute for Brain Research have shown promising re…</p>",
+      "_words": "the in of and for have results therapy 9 a access associated at behavior brain clinical cognitive dec desimone developed disorder driving experimental feng function gene guoping humans improvements institute issue journal labs mcdermid mcgovern mits nature neural neurodevelopmental open paved performance phelan preclinical promising reported research robert severe shown social studies syndrome testing way which with",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "description": "Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like a smartphone or health wearable. It needs to…",
+      "date": "2026-12-17",
+      "topics": [
+        "machine-learning",
+        "ai"
+      ],
+      "description_html": "<p>Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like a smartphone or health wearable. It needs to respond…</p>",
+      "_words": "a it to of device efficient have in models on the training an artificial called cloud computing directly do engineers error fine fraction gbs gigabytes health imagine instead intelligence is like likely limited make many memory more needs often only or out para parameter peft power real respond result run smartphone so takes technique that time trying tuning tweaks up used very wearable where with you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

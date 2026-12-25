@@ -1,0 +1,56 @@
+{
+  "url": "https://bernoff.com/feed",
+  "posts": [
+    {
+      "link": "https://bernoff.com/blog/think-about-this-when-you-buy-stuff",
+      "title": "Think about this when you buy stuff",
+      "description": "A bit of wisdom based on 60 years of purchases, both for myself and as gifts. When you buy a big-ticket item or anything with…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>A bit of wisdom based on 60 years of purchases, both for myself and as gifts. When you buy a big-ticket item or anything with…</p>",
+      "_words": "your a buy you and of on this when 60 about after anything appeared applies are as ask based bernoff big bit both car cheap element first for free gadget gifts heater hot house item josh myself new next only or post purchases questions stuff technological the these things think ticket to water wisdom with years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://bernoff.com/blog/the-4-no-ai-tests-your-publisher-will-require",
+      "title": "The 4 “no AI” tests your publisher will require",
+      "description": "I keep getting questions from authors regarding how and when they can use AI in the preparation of their manuscripts and still get…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-coding",
+        "ai-writing",
+        "using-ai"
+      ],
+      "description_html": "<p>I keep getting questions from authors regarding how and when they can use AI in the preparation of their manuscripts and still get publi…</p>",
+      "_words": "ai use can the and for to when you your 4 a an appeared authors bernoff brainstorming checker concerns first from get getting grammar have how i in is it josh keep manuscript manuscripts no of okay on polish post preparation published publisher publishers questions reading regarding require research still tests their they two will",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://bernoff.com/blog/beyond-editorial-skill-synthetic-substacks-spoofing-profs-newsletter-16-december-2026",
+      "title": "Beyond editorial skill; synthetic Substacks; spoofing profs: Newsletter 16 December 2026",
+      "description": "Newsletter 180. The three key characteristics of developmental editors who thrive. Plus, facing up to machine writing, fiction authors dump their publishers, three…",
+      "date": "2026-12-16",
+      "topics": [
+        "publishing"
+      ],
+      "description_html": "<p>Newsletter 180. The three key characteristics of developmental editors who thrive. Plus, facing up to machine writing, fiction authors dump their publishers, three p…</p>",
+      "_words": "three to and editing editors newsletter of skill the 16 180 2026 appeared authors bernoff beyond books characteristics december developmental disasters dump editorial facing fiction first follow for gloriously great im josh key machine my need not on others people plus post profs projects publishers qualities read respect some spoofing substacks synthetic talking their thrive trust up went were who writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "url": "https://magnusross.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://magnusross.github.io/posts/acequia/",
+      "title": "At the acequia",
+      "description": "A view over Los Molinos, with surrounding desert. The acequia brings water to the village and the water brings life. 1 This simple relationship explains the survival…",
+      "date": "2026-12-14",
+      "topics": [
+        "travel",
+        "deserts"
+      ],
+      "description_html": " <p>A view over Los Molinos, with surrounding desert.</p> <p>The acequia brings water to the village and the water brings life.<a href=\"https://magnusross.github.io/posts/acequia/#fn:1\">1</a> This simple relationship explains the survival o…</p>",
+      "_words": "the of a in los molinos about brings is only to village water with 1 2 25 acequia aguas almeria an and arid as climate days de desert drive dry enough europe explains extremely few for hours i last life live lucky magical member month northeast one over place project regions relationship rio semi simple situated southern spain sunseed surrounding survival this view was",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://magnusross.github.io/posts/world-cup-puzzle/",
+      "title": "A World Cup conundrum",
+      "description": "My friends and I were discussing England’s world cup fortunes at lunch the other day, and there was a strong feeling that our boys would have no chance against…",
+      "date": "2026-07-14",
+      "topics": [
+        "world-cup",
+        "markets"
+      ],
+      "description_html": "<p>My friends and I were discussing England’s world cup fortunes at lunch the other day, and there was a strong feeling that our boys would have no chance against France…</p>",
+      "_words": "the i a and that feeling final not there this to you after against are asked at being boys but chance check claude confirmed could course cup day discussing end englands existing fa following for fortunes france friends from had have in is it lunch market markets my myself no note odds of other our out piece present problem should since so strong teams together trying up wanted was were world would yet",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://magnusross.github.io/posts/reflecting-to-optimise/",
+      "title": "Reflecting to optimise",
+      "description": "This is nothing to be proud of, but I have never really studied optimisation in depth. Oh sure, I know my Adam from my AdaGrad and I even used L-BFGS one time, but…",
+      "date": "2026-06-26",
+      "topics": [
+        "optimization"
+      ],
+      "description_html": "<p>This is nothing to be proud of, but I have never really studied optimisation in depth. Oh sure, I know my Adam from my AdaGrad and I even used L-BFGS one time, but wh…</p>",
+      "_words": "i l a for in my to about and bit but functions of adagrad adam be bfgs constrained continuous convergence convex depth descent do dual even everything fashioned from glaze gradient have head infty is it know learn lot means need never nothing oh old one optimisation optimising over people proud really reason seemed some spaces start studied sure talking tend that the think this time used w whatever when why",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

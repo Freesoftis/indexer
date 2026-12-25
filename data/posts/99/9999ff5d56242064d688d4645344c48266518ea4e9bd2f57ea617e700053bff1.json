@@ -1,0 +1,50 @@
+{
+  "url": "https://wp.pureprogrammer.org/feed/",
+  "posts": [
+    {
+      "link": "https://wp.pureprogrammer.org/2026/12/19/python-chatbot/",
+      "title": "Python Chatbot",
+      "description": "An tutorial on how to write a…",
+      "date": "2026-12-19",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "<p>An tutorial on how to write a simple…</p>",
+      "_words": "chatbot on a ai an appeared first how post programmer pure python simple the to tutorial write",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://wp.pureprogrammer.org/2026/12/19/art-of-prompting/",
+      "title": "Art of Prompting",
+      "description": "An tutorial on effective prompting…",
+      "date": "2026-12-19",
+      "topics": [
+        "prompt-engineering"
+      ],
+      "description_html": "<p>An tutorial on effective prompting tec…</p>",
+      "_words": "on prompting an appeared art effective first for llms of post programmer pure techniques the tutorial",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://wp.pureprogrammer.org/2026/12/19/setting-up-ollama/",
+      "title": "Setting up Ollama",
+      "description": "An tutorial on setting up Ollama to do…",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>An tutorial on setting up Ollama to do…</p>",
+      "_words": "ollama on setting up an appeared do first inference local post programmer pure the to tutorial",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

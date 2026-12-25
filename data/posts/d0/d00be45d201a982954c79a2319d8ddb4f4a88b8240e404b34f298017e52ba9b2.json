@@ -1,0 +1,58 @@
+{
+  "url": "https://www.binwang.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.binwang.me/2026-11-26-OpenGarden-A-Tool-to-Open-Walled-Garden.html",
+      "title": "OpenGarden: A Tool to Open Walled Garden",
+      "description": "OpenGarden source code is on Github . The Walled Garden The Internet used to be open. Users contributed content to online platforms and were able to access it freely…",
+      "date": "2026-11-26",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": "<p><em>OpenGarden source code is on <a href=\"https://github.com/wb14123/opengarden\">Github</a></em>.</p> <h2>The Walled Garden</h2> <p>The Internet used to be open. Users contributed content to online platforms and were able to access it freely w…</p>",
+      "_words": "the to and like platforms access at in many not open were able against algorithm any anymore api app are back be beginning clients closed code content contributed different enforce even fight freely garden github internet is it its logging login mercy of on online opengarden party reddit source started third this tiktok twitter used users walled way with without you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.binwang.me/2026-11-01-Migrate-Off-Proton-Mail.html",
+      "title": "Migrate Off Proton Mail",
+      "description": "Proton Mail Ignores Security A few days ago, there was a report from 404 Media about some internal drama at Proton . Proton’s main product is Proton Mail, an email…",
+      "date": "2026-11-01",
+      "topics": [
+        "proton-mail"
+      ],
+      "description_html": "<h2>Proton Mail Ignores Security</h2> <p>A few days ago, there was a <a href=\"https://www.404media.co/protons-ceo-cancels-ai-re-interviews/\">report from 404 Media</a> about some internal drama at <a href=\"https://proton.me/\">Proton</a>. Proton’s main product is Proton Mail, an email ser…</p>",
+      "_words": "the and proton to a about ai an is mail protons report security some that usage 404 ago all at bar before behaviours ceo code days dont drama email employees engineer enough few fire from hard have he ignores insulting internal interview like main media meet ones other point privacy product properly pushed re says selling service so test their there time wanted wants was who whose",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.binwang.me/2026-09-13-Remove-Microphone-from-MOVA-P10-Pro-Ultra-Gen-2.html",
+      "title": "Remove Microphone from MOVA P10 Pro Ultra Gen 2",
+      "description": "Recently I’ve bought a cleaning robot, MOVA P10 Pro Ultra Gen 2. At first, I wanted to buy a cleaning robot that supports Valetudo , an open source firmware, so that…",
+      "date": "2026-09-13",
+      "topics": [
+        "microphones",
+        "robotics",
+        "cameras"
+      ],
+      "description_html": "<p>Recently I’ve bought a cleaning robot, MOVA P10 Pro Ultra Gen 2. At first, I wanted to buy a cleaning robot that supports <a href=\"https://valetudo.cloud/\">Valetudo</a>, an open source firmware, so that t…</p>",
+      "_words": "a i that 2 and bought cleaning doesnt floor gen is it mova p10 pro robot so the to ultra valetudo with acceptable afte an at but buy by camera come concern convenience firmware first for however its ive know laser less let lidar map mapping multi navigation not off one only open privacy really recently source support supported supports there think this trade wanted yet",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "22": 1
+      }
+    }
+  ]
+}

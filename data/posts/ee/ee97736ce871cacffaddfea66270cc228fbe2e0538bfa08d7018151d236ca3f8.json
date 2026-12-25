@@ -1,0 +1,61 @@
+{
+  "url": "https://insideorchard.com/essays?format=rss",
+  "posts": [
+    {
+      "link": "https://insideorchard.com/essays/why-anthropic-is-winning",
+      "title": "Why Anthropic Is “Winning”",
+      "description": "Back in January, we framed 2026 as the year of the AI IPO. SpaceX, Anthropic, and OpenAI were in a race with each other to see who could reach an IPO first. The…",
+      "date": "2026-12-11",
+      "topics": [
+        "claude",
+        "ai-risks"
+      ],
+      "description_html": "<p>Back in January, we framed 2026 as the year of the AI IPO. SpaceX, Anthropic, and OpenAI were in a race with each other to see who could reach an IPO first. The order…</p>",
+      "_words": "the of a in ipo anthropic as ai and race successful three to we 2026 about ago also an back became branding companies could decline each first framed have having how ipos january key market materialized mattered notching number odds openai order other product reach second see set some spacex talked terms this volatile was weeks were who wins with within would year",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://insideorchard.com/essays/ai-manias-first-phase-is-over",
+      "title": "AI Mania’s First Phase Is Over",
+      "description": "It’s been an awful past few months for AI mania. In dissecting what happened and how things unraveled, it’s evident that a combination of capital market excesses,…",
+      "date": "2026-11-23",
+      "topics": [
+        "ai-hype",
+        "ai-business"
+      ],
+      "description_html": "<p>It’s been an awful past few months for AI mania. In dissecting what happened and how things unraveled, it’s evident that a combination of capital market excesses, geo…</p>",
+      "_words": "ai and its an been first for manias past phase tech the a awful big boon buildout business by capex capital chain combination corresponding defined difficult dissecting ended evident excesses few fissures geopolitical had happened have how in just manageme mania market months of on people product see shortcomings spending such summer supply taken that their things this to toll unprecedented unraveled was what with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://insideorchard.com/essays/why-a-spacex-and-tesla-merger-is-likely",
+      "title": "Why a SpaceX and Tesla Merger Is Likely",
+      "description": "Two weeks ago during SpaceX’s second earnings call as a public company, Elon Musk was asked about a SpaceX and Tesla merger. For someone not known to shy away from…",
+      "date": "2026-11-08",
+      "topics": [
+        "elon-musk"
+      ],
+      "description_html": "<p>Two weeks ago during SpaceX’s second earnings call as a public company, Elon Musk was asked about a SpaceX and Tesla merger. For someone not known to shy away from bo…</p>",
+      "_words": "a merger musk to and as spacex tesla the about ago asked away be bold both call cant cold committees company described did didnt during earnings elon exploratory far for formed from have however idea inevitable instead investigate known not on opportunity predictions public say second shy so some someone spacexs spoke talk that throw two up use volumes was water weeks went what while",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "9": 1
+      }
+    }
+  ]
+}

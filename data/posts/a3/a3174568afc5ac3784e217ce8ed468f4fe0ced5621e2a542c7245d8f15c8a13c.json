@@ -1,0 +1,60 @@
+{
+  "url": "https://www.dewanahmed.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.dewanahmed.com/regulated-on-prem-aws-private-link/",
+      "title": "Private AWS Links Are Not On-Prem",
+      "description": "Engineers hear “private AWS link” (Direct Connect, VPN, or PrivateLink) and make a familiar leap: if packets stay off the public internet, AWS must be “inside the…",
+      "date": "2026-12-18",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>Engineers hear “private AWS link” (Direct Connect, VPN, or PrivateLink) and make a familiar leap: if packets stay off the public internet, AWS must be “inside the net…</p>",
+      "_words": "a private aws the and ciso if is regulated apply asks audit be boundary connect control controls deployed different direct end engineer engineers even familiar fde forward hardware hear how inside internet its leap link make must network not off on or other over own packets party plane post privatelink public question scope shows stay still third this transport trust vpn whose wire with you youre",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.dewanahmed.com/coding-agents-software-factory/",
+      "title": "Coding Agents Are a Software Factory Problem",
+      "description": "Field Notes from an Agent Builder · Part 4 of 5 Agents Are Loops: What I Look for in an Agent Framework MCP Won the Tool Layer. Now Design Your Tools Like an API A2A…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": " <p><strong>Field Notes from an Agent Builder</strong> · Part 4 of 5</p> <ol> <li><a href=\"https://www.dewanahmed.com/agents-are-loops/\">Agents Are Loops: What I Look for in an Agent Framework</a></li> <li><a href=\"https://www.dewanahmed.com/mcp-tool-design/\">MCP Won the Tool Layer. Now Design Your Tools Like an API</a></li> <li><a href=\"https://www.dewanahmed.com/a2a-boundaries/\">A2A…</a></li></ol>",
+      "_words": "are agent agents an for a coding not of the them 4 5 a2a and api boundaries builder building coming crossing design every factory field framework from handing here i in into is layer like look loops mcp model most my new notes now off out part permission problem pull requests reviewing sandboxes session software soon subagent tasks th their this time tool tools using went what why won working year you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.dewanahmed.com/a2a-boundaries/",
+      "title": "A2A Is for Crossing Boundaries, Not for Every Subagent",
+      "description": "Field Notes from an Agent Builder · Part 3 of 5 Agents Are Loops: What I Look for in an Agent Framework MCP Won the Tool Layer. Now Design Your Tools Like an API A2A…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": " <p><strong>Field Notes from an Agent Builder</strong> · Part 3 of 5</p> <ol> <li><a href=\"https://www.dewanahmed.com/agents-are-loops/\">Agents Are Loops: What I Look for in an Agent Framework</a></li> <li><a href=\"https://www.dewanahmed.com/mcp-tool-design/\">MCP Won the Tool Layer. Now Design Your Tools Like an API</a></li> <li><strong>A2A…</strong></li></ol>",
+      "_words": "the are agents an for from agent field is layer notes of part tools 3 5 a a2a and api boundaries builder building call coding coming crossing design each every factory framework here i in it itself like look loop loops mcp model my new not now one permission problem runs sandbox sandboxes series small software soon stack subagent takes they this to tool what with won you your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

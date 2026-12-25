@@ -1,0 +1,59 @@
+{
+  "url": "https://bewarethespaceman.com/feed/",
+  "posts": [
+    {
+      "link": "https://bewarethespaceman.com/timewarped-posts/chapter-iv-where/",
+      "title": "Chapter IV: Where?",
+      "description": "New Year’s Eve was different to all the other nights of Christmas because of a persistent feeling of being out of place. My…",
+      "date": "2026-12-18",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "<p>New Year’s Eve was different to all the other nights of Christmas because of a persistent feeling of being out of place. My mother…</p>",
+      "_words": "of the to a her scottish sense adults all also amongst and anymore because being brought but childhood christmas different door eve experiencing feeling half hogmanay homes in is it just lingering mother my new nights other our out persistent place relatives relieve same source spent that their this traditions was wasnt which years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://bewarethespaceman.com/off-world-posts/the-old-tech-knock/",
+      "title": "The Old Tech Knock",
+      "description": "You may remember that car boot meltdown a few months ago? To cut you a long story short, I found out first-hand that old tech…",
+      "date": "2026-12-17",
+      "topics": [
+        "streaming-services",
+        "hard-drives"
+      ],
+      "description_html": "<p>You may remember that car boot meltdown a few months ago? To cut you a long story short, I found out first-hand that old tech doesn’…</p>",
+      "_words": "a that you do few i out tech the to about ago all always and are be boot buttons can car cut doesnt drive easy expect finding first found hand it just like long may mega meltdown misbehaves modern months my not old older on options point quite remember short should source story streaming subtitle talking times turned were what with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://bewarethespaceman.com/retro-reaction-posts/insert-coin/",
+      "title": "Christmas Future: Insert Coin",
+      "description": "One of my favourite Christmas memories was heading downstairs early and opening the game I knew Santa was bringing. This year it…",
+      "date": "2026-12-15",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "<p>One of my favourite Christmas memories was heading downstairs early and opening the game I knew Santa was bringing. This year it wa…</p>",
+      "_words": "the a was and for game i it its one back because before book bringing but christmas downstairs early easily favourite few gift heading highly holds hours house is jungle knew master masterpiece me memories my no of on opening place played regarded santa sega source special system that this took up upstairs well went woke year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

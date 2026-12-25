@@ -1,0 +1,58 @@
+{
+  "url": "https://freshworktree.com/rss/",
+  "posts": [
+    {
+      "link": "https://freshworktree.com/an-interview-with-jonathan-chan/",
+      "title": "An Interview with Jonathan Chan",
+      "description": "Preamble: Welcome back to the blog interview series where I interview leading practitioners and talk shop about their AI coding experiences and workflows 👾 If you’re…",
+      "date": "2026-11-30",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p><em>Preamble: Welcome back to the blog interview series where I interview leading practitioners and talk shop about their AI coding experiences and workflows 👾</em></p><p><em>If you’re a…</em></p>",
+      "_words": "and ai interview the for jonathan out to with you a about an at back be blog builder can chan check coding connect courses do earn engineer experiences first his how i if ill introduction involved is it joining jonath kick leading like linkedin living never newsletter off on or please practitioners preamble question reach series shop sleeps talk thanks their tom welcome where which workflows would youre",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://freshworktree.com/plan-mode-is-dead/",
+      "title": "Plan mode is dead?",
+      "description": "Forward Recently Claude Code and others have released a series of guides recommending their users to shift from structured plan mode to setting verifiable goals and…",
+      "date": "2026-10-30",
+      "topics": [
+        "planning",
+        "building-with-ai"
+      ],
+      "description_html": "<h2>Forward</h2><p>Recently Claude Code and others have released a series of guides recommending their users to shift from structured plan mode to setting verifiable goals and al…</p>",
+      "_words": "to the have of a ai allowing and by its mode on plan users ampcode are automatically awa built claude code directly do dont find forward from further goal goals guides in industry is issues know leaders many method others own people pr promoting recently recommending reflected released representatives said series setting shift structured submit tech their they this thought use verifiable way which with x",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://freshworktree.com/run-qwen-flash-next-q4-on-a-mac-mini-430-tks-read-in-29-tks-decode/",
+      "title": "Run Qwen Flash Next Q4 on a Mac Mini (430 tks read in / 29 tks decode)",
+      "description": "Forward This article is a technical write up of how to run Qwen Flash Next (QFN) Q4, a 125b parameter leading open weight model, on a Mac Mini M5 64GB. This has…",
+      "date": "2026-10-05",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<h2>Forward</h2><p>This article is a technical write up of how to run Qwen Flash Next (QFN) Q4, a 125b parameter leading open weight model, on a Mac Mini M5 64GB.</p><p>This has become…</p>",
+      "_words": "a of to and as efficiency model open the this use weight 125b 64gb advances approach article attention b become c carous disk due experts flash forward from gains gram has how hybrid i in including increasing is itself leading linear lookup m5 mac made major means mini models multiple my n next novel on only option parameter q4 qfn quality qwen read recent run ssd streaming such table technical up viable why write",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    }
+  ]
+}

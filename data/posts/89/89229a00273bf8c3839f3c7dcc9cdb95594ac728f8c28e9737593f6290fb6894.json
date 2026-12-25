@@ -1,0 +1,57 @@
+{
+  "url": "https://jakubnowosad.com/posts.xml",
+  "posts": [
+    {
+      "link": "https://jakubnowosad.com/posts/2026-12-13-msca-bp4/",
+      "title": "Wrapping up the PRISM project: what I learned about evaluating spatial machine learning",
+      "description": "This post wraps up my MSCA fellowship at the University of Münster (which ended on 13 August 2026) and gives updates on related work. It is the fourth 1 and…",
+      "date": "2026-12-13",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": " <p>This post wraps up my MSCA fellowship at the University of Münster (which ended on 13 August 2026) and gives updates on related work. It is the fourth1 and final(-ish…</p>",
+      "_words": "the in 2026 and machine of spatial at learning mid on prism 1 13 2 a august challenges core covering december ended erdkunde examines february fellowship final fourth from gives is ish issues it june msca munster my paper post project published related reproducibility that this time to topic uncertainty university up update updates validation various was we which work wraps",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "7": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jakubnowosad.com/posts/2026-12-06-predictiondomain-bp1/",
+      "title": "A prediction-domain adaptive approach to spatial machine learning model evaluation",
+      "description": "Spatial machine learning is used to predict phenomena at locations where we do not have observations. It uses information about the phenomenon at observed locations…",
+      "date": "2026-12-06",
+      "topics": [
+        "machine-learning",
+        "maps"
+      ],
+      "description_html": " <p>Spatial machine learning is used to predict phenomena at locations where we do not have observations. It uses information about the phenomenon at observed locations (…</p>",
+      "_words": "and at locations spatial the to between is learning machine outcome prediction relationships used a about be can continuous create do focus for goal have here i including information it its m make new not observations observed on or our patterns phenomena phenomenon predict predictions predictors purposes understanding uses variable variables various we where",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://jakubnowosad.com/posts/2026-09-08-erdkunde/",
+      "title": "Navigating Challenges in Spatial Machine Learning",
+      "description": "Spatial machine learning has become a standard tool for producing environmental and geographic prediction maps. It is now relatively (technically) easy to combine…",
+      "date": "2026-09-08",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": " <p>Spatial machine learning has become a standard tool for producing environmental and geographic prediction maps. It is now relatively (technically) easy to combine fie…</p>",
+      "_words": "and is learning machine a in spatial the algorithms become challenges climate combine easy environmental field fit for geographic harder has it layers map maps model navigating now observations or other our paper prediction predictor producing question relatively reliable remote reproducibil reproducible resulting sensing standard strong technically terrain to tool transferable uncertainty validation whether with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

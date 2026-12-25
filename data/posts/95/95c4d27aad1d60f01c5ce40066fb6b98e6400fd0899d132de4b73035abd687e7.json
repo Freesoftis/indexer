@@ -1,0 +1,59 @@
+{
+  "url": "https://p.xuv.be/feed",
+  "posts": [
+    {
+      "link": "https://p.xuv.be/you-are-the-algorithm",
+      "title": "You are the algorithm",
+      "description": "On the Social Web (also known as The Fediverse or Mastodon), the saying goes that “you are the algorithm”, usually to mean that, because the software that connects…",
+      "date": "2026-05-29",
+      "topics": [
+        "social-media"
+      ],
+      "description_html": " <p>On the Social Web (also known as The Fediverse or Mastodon), the saying goes that “you are the algorithm”, usually to mean that, because the software that connects yo…</p>",
+      "_words": "the you that or to an mastodon on social web your account active algorithm also any are as because but come connects contributions create differently empty fediverse followers get goes gotosocial helps information is its ive known like mean not other peertube people phrase platform posts profiling propagate quite recently saying share software this understand usually when will with",
+      "_counts": {
+        "0": 6,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://p.xuv.be/apple-never-really-lets-go-their-machines",
+      "title": "Apple never really lets go their machines",
+      "description": "There is a weird thing with Apple computers. They retain the possibility to be formatted back to their construction settings. Which means MacOS is more like a…",
+      "date": "2026-05-17",
+      "topics": [
+        "apple",
+        "mac",
+        "macbooks"
+      ],
+      "description_html": " <p>There is a weird thing with Apple computers. They retain the possibility to be formatted back to their construction settings. Which means MacOS is more like a firmwar…</p>",
+      "_words": "a it the my to an apple back from i is its of when with 16 2017 aluminum be because bought case chip come company computer computers construction corner dent did dropped employer end event family firmware first flo for formatted handy has hit in inch intel life like macbook macos me means more on one os possibility pro reached recent retain screen settings than their there they thing unfortunate weird which",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://p.xuv.be/genericide",
+      "title": "Genericide",
+      "description": "“genericide”, when a brand name acquires substantial market dominance or mind share, becoming so widely used for similar products or services that it is no longer…",
+      "date": "2026-03-04",
+      "topics": [
+        "branding",
+        "spelling"
+      ],
+      "description_html": " <blockquote> <p>“genericide”, when a brand name acquires substantial market dominance or mind share, becoming so widely used for similar products or services that it is no longer ass…</p></blockquote>",
+      "_words": "a and genericide have i it of or so that the trademark wikipedia acquires all are aspirin associated become becoming bic brand bubble common dominance e en for g generic https is language learned linoleum list longer love many market mind name no org owner per products services share should similar sopalin substantial there thermos these thinking today trademarks used we when widely wiki with word words wrap you",
+      "_counts": {
+        "0": 2,
+        "13": 1
+      }
+    }
+  ]
+}

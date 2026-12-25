@@ -1,0 +1,57 @@
+{
+  "url": "https://dalelane.co.uk/blog/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://dalelane.co.uk/blog/?p=6218",
+      "title": "2026 in writing (WordPress)",
+      "description": "Looking back over what I’ve put on dalelane.co.uk this year. This time last year, I wrote that I wanted to write a little more than the twenty-six posts I wrote in…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>Looking back over what I’ve put on <a href=\"https://dalelane.co.uk/blog\">dalelane.co.uk</a> this year.</p> <p>This time last year, I wrote that <a href=\"https://dalelane.co.uk/blog/?p=5735\">I wanted to write a little more than the twenty-six posts I wrote in 20…</a></p>",
+      "_words": "i a machine for in kids learning looking new posts this twenty wrote year 2025 2026 about and at back cant co dalelane distracted eight exporting got have importing it ive keeper last learni little logs managed more nice nine of on over project projects put run secret server six student than that the things through time to uk wanted we were what why worksheet write",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://dalelane.co.uk/blog/?p=6214",
+      "title": "2026 in puzzles (Wordle)",
+      "description": "A gaming-related end of year recap – from NY Times. nytimes.com/yearingames has a nice summary of the year’s puzzle activity. I play a few of their games, but Wordle…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>A gaming-related end of year recap – from NY Times.</p> <p><a href=\"https://nytimes.com/yearingames\">nytimes.com/yearingames</a> has a nice summary of the year’s puzzle activity. I play a few of their games, but Wordle…</p>",
+      "_words": "i of a my the and but day end every play wordle activity are as brushing com common didnt different do dream early few first from games gaming get has here in is it like long me morning most much nice normally ny nytimes one only pretty puzzle recap related score sometimes started starting stats summary take teeth that their thing think thinking times tired to try up while word words year yearingames years",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://dalelane.co.uk/blog/?p=6208",
+      "title": "2026 in music (Spotify)",
+      "description": "It’s December, so Spotify Wrapped is back again. What does Spotify think I’ve been listening to this year? As always, Spotify has a super granular approach to…",
+      "date": "2026-12-13",
+      "topics": [
+        "music",
+        "spotify",
+        "albums"
+      ],
+      "description_html": "<p>It’s December, so <a href=\"https://spotify.com/wrapped/\">Spotify Wrapped</a> is back again.</p> <p>What does Spotify think I’ve been listening to this year?</p> <p><br> <br> </p> <p>As always, Spotify has a super granular approach to genres.…</p>",
+      "_words": "year spotify this to listening they a always genres i last so the 24 306 again age and approach as back been come data december decided describe does even got gotten granular had has id included insulting is it its ive listened me more much of older place quite said super think told unnecessarily unusual up was ways weird what with wrapped",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

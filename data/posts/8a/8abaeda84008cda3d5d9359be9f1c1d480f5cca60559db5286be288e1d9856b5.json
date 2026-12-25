@@ -1,0 +1,56 @@
+{
+  "url": "https://www.dwarmstrong.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.dwarmstrong.org/free-in-space-4/",
+      "title": "FREE iN SPACE No. 4",
+      "description": "PHASMA is an open-source two-CubeSat mission tasked with RF spectrum monitoring to identify interference sources and help track orbital objects, and last month…",
+      "date": "2026-12-19",
+      "topics": [
+        "satellites"
+      ],
+      "description_html": "<p><strong>PHASMA</strong> is an open-source two-CubeSat mission tasked with RF spectrum monitoring to identify interference sources and help track orbital objects, and last month marked…</p>",
+      "_words": "and a https libre mission of phasma space the www an analysis anniversary are by com communications constellation copernicus cubesat developed ebziocoyodanjwusxjjv ephemerista first foundation guided help identify in interference is its last list marked monitoring month objects open orbit orbital playlist plczryl9qmzis projects rf satellite satellites sentinels simulator source sources spectrum tasked to tour track two with youtube",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.dwarmstrong.org/openbox-netbsd/",
+      "title": "Openbox on NetBSD",
+      "description": "For the past few months I’ve been exploring the use of NetBSD as a desktop OS. If the X sets are chosen during install, NetBSD includes an X server and the…",
+      "date": "2026-12-15",
+      "topics": [
+        "bsd",
+        "gui"
+      ],
+      "description_html": "<p>For the past few months I’ve been exploring the use of NetBSD as a desktop OS. If the X sets are chosen during install, NetBSD includes an X server and the lightweigh…</p>",
+      "_words": "the a for its an and are desktop is ive manager netbsd of openbox to window x another applicable as bare base been below bones but chosen crafting ctwm details during equally excellent exploring few foundation had however i if includes install integrated into it just lightweight like long months most os past server sets setting soft spot start system that there up use very way with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.dwarmstrong.org/netbsd-after/",
+      "title": "NetBSD: After First Boot",
+      "description": "After the first boot of my NetBSD installation , these are some extra steps I like to make right away to get a system off to a good start! Package management Run…",
+      "date": "2026-12-14",
+      "topics": [
+        "bsd",
+        "linux"
+      ],
+      "description_html": "<p>After the first boot of my <a href=\"https://www.dwarmstrong.org/netbsd-encrypt-install/\">NetBSD installation</a>, these are some extra steps I like to make right away to get a system off to a good start!</p> <ul> <li><a href=\"https://www.dwarmstrong.org/netbsd-after/#package-management\">Package management</a></li> <li><a href=\"https://www.dwarmstrong.org/netbsd-after/#run-commands-as-root\">Run comma…</a></li></ul>",
+      "_words": "a console management package the to for root accelerate adjust after alias are area as at away backup between boot brightness check clear commands create custom details differences different encryption extra first font get good i installation is keyboard keys l like logout mail make microcode my netbsd of off one packages prompt repeat right run some speed ssh start steps system these updates use vulnerable where",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "8": 1
+      }
+    }
+  ]
+}

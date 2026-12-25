@@ -1,0 +1,57 @@
+{
+  "url": "https://www.michaellongin.com/articles-1?format=rss",
+  "posts": [
+    {
+      "link": "https://www.michaellongin.com/articles-1/the-saas-security-paradox-in-the-age-of-ai",
+      "title": "The SaaS Security Paradox in the Age of AI",
+      "description": "Over the course of my career, I've spent more time than I'd care to admit waiting for software vendors to resolve issues. It's one of the more frustrating aspects of…",
+      "date": "2026-12-15",
+      "topics": [
+        "saas",
+        "software-engineering"
+      ],
+      "description_html": "<p>Over the course of my career, I've spent more time than I'd care to admit waiting for software vendors to resolve issues. It's one of the more frustrating aspects of…</p>",
+      "_words": "to the of engineers for more organization a ability access admit an and arrangement aspects can care career complex course do elses engineering finish frustrating have historically id incredibly is issues its ive leading most my one over problems productive relatively resolve resources software solve someone sometimes spent talented technical than that their thing time tolerable vendors wait waiting was work yet you your",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.michaellongin.com/articles-1/overemployment-is-the-next-workplace-arms-race-and-nobody-will-win",
+      "title": "Overemployment Is the Next Workplace Arms Race — And Nobody Will Win",
+      "description": "Spend a little time on r/Overemployed , a Reddit community dedicated to working multiple jobs simultaneously, and you'll start looking at some of the more mundane…",
+      "date": "2026-12-01",
+      "topics": [
+        "work",
+        "work-life-balance"
+      ],
+      "description_html": "<p>Spend a little time on <a href=\"https://www.reddit.com/r/overemployed/\">r/Overemployed</a>, a Reddit community dedicated to working multiple jobs simultaneously, and you'll start looking at some of the more mundane aspe…</p>",
+      "_words": "a on and little looking of the who about all another aspects at be being bothers calls cameras can community company considered conversati coworker days dedicated differently during few first flags for in insists job jobs manager me meeting meetings more multiple mundane office or overemployed r reading red reddit requires scheduling simultaneously some spend start that these time to week what when without workday working you youll your",
+      "_counts": {
+        "0": 9,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.michaellongin.com/articles-1/ai-is-turning-vibe-coding-into-the-newest-form-of-micromanagement",
+      "title": "AI Is Turning Vibe Coding Into the Newest Form of Micromanagement",
+      "description": "There's a debate in software engineering that refuses to die: Should engineering managers still write code? Every few years, the question resurfaces, usually…",
+      "date": "2026-10-28",
+      "topics": [],
+      "description_html": "<p>There's a debate in software engineering that refuses to die: Should engineering managers still write code? Every few years, the question resurfaces, usually accompan…</p>",
+      "_words": "the engineering a of software still that to who about accompanied and are argue arguments believe best by can close code coding credibility debate development die engineers eventually every familiar few in lead leaders loses maintaining manager managers others question realities refuses respect resurfaces roll should slee some staying stops technical their theres they those touch up usually with work write years",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

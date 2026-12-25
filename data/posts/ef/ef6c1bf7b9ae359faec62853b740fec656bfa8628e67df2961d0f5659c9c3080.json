@@ -1,0 +1,49 @@
+{
+  "url": "https://gloomydazeart.neocities.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.gloomydaze.art/",
+      "title": "IMPORTANT!! Follow my relocated RSS!",
+      "description": "Since I won't be updating on…",
+      "date": "2026-12-18",
+      "topics": [
+        "rss"
+      ],
+      "description_html": " Since I won't be updating on Neocities…",
+      "_words": "on anymore art be gloomydaze i linked my neocities new please rss since subscribe the to updating url wont",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://gloomydazeart.neocities.org/",
+      "title": "Many updates!!",
+      "description": "I'm very happy to announce that I've added a lot of new things on the site!! - Added chat box -…",
+      "date": "2026-12-07",
+      "topics": [
+        "site-updates"
+      ],
+      "description_html": " I'm very happy to announce that I've added a lot of new things on the site!! <br> - Added chat box <br> - A…",
+      "_words": "added page of on the a and announce artists bird box chat collections commission favorite fear funny happy hunger im info ive kind looking lot mascot my new now shrine site that things to very web whos wishlist worked",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://gloomydazeart.neocities.org/?z=/links-out",
+      "title": "New site button",
+      "description": "I've made a new button…",
+      "date": "2026-08-07",
+      "topics": [],
+      "description_html": " I've made a new button fo…",
+      "_words": "a all button for happy im ive made new quite site thats the which with",
+      "_counts": {
+        "0": 1
+      }
+    }
+  ]
+}

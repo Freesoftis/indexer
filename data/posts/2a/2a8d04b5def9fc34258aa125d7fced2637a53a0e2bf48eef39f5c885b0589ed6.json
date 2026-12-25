@@ -1,0 +1,60 @@
+{
+  "url": "https://www.usebox.net/jjm/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://www.usebox.net/jjm/blog/programming-in-scheme/",
+      "title": "Programming in Scheme",
+      "description": "My quest for a modern language for my personal projects (that aren’t targeting 8-bit systems, that is), that compiles to native code and perhaps follows the…",
+      "date": "2026-12-18",
+      "topics": [
+        "programming-languages",
+        "haskell"
+      ],
+      "description_html": "<p>My quest for a modern language for my personal projects (that aren’t targeting 8-bit systems, that is), that compiles to native code and perhaps follows the functiona…</p>",
+      "_words": "i and for a haskell my that to but is then tried 8 arent as better bit bloated by code compared compilation compiles distracted e emacs enjoyed felt few first follows functional go got it language like liked long modern moving native now ocaml ocamls one other paradigm perhaps personal programming projects quest quite realised reason slow some systems targeting the things times use years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.usebox.net/jjm/blog/you-need-account-for-that/",
+      "title": "You need account for that!",
+      "description": "I have mentioned here a few times the problems that “AI crawlers” are causing to a lot of open source projects. For example in Creepy crawlies or the problem of the…",
+      "date": "2026-11-13",
+      "topics": [
+        "ai-search",
+        "open-source-ai"
+      ],
+      "description_html": "<p>I have mentioned here a few times the problems that “AI crawlers” are causing to a lot of open source projects. For example in <a href=\"https://www.usebox.net/jjm/blog/creepy-crawlies/\">Creepy crawlies</a> or <a href=\"https://www.usebox.net/jjm/blog/the-problem-of-the-llm-crawlers/\">the problem of the L…</a></p>",
+      "_words": "the of my to a ai crawlers for i in is or all already and are attract because call causing changes clicks crawlies creepy crop current designed engines example few frustration git had have here hosting how humble if it just llm llms lot make making mentioned open own part people plus problem problems projects proliferation repos search self solution source struggling that things times websites were what worse",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.usebox.net/jjm/blog/outpost-released/",
+      "title": "Outpost released!",
+      "description": "I have released Outpost for the ZX Spectrum 48k! I started working on this game in April 2021 or, at least, that was my first commit in the repo. It is likely that I…",
+      "date": "2026-10-25",
+      "topics": [
+        "zx-spectrum"
+      ],
+      "description_html": "<p>I have released <a href=\"https://www.usebox.net/jjm/outpost/\">Outpost</a> for the ZX Spectrum 48k!</p> <p>I started working on this game in April 2021 or, at least, that was my first commit in the repo. It is likely that I…</p>",
+      "_words": "i and that the a for in is it learning my on spectrum started when working zx 128k 2021 2026 48k all april at before bit bootstrapping brick commit end first from game graveyard happened have ideas least library likely lot made not of or outpost own released repo required requires rick routines scratch shift so some sometimes sprite stuff this using was what writing wrote you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

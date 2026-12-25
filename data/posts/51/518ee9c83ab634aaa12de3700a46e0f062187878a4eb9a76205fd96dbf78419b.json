@@ -1,0 +1,52 @@
+{
+  "url": "https://mahaloz.re/feed.xml",
+  "posts": [
+    {
+      "link": "https://mahaloz.re/2026/09/28/hack-race.html",
+      "title": "Hackwrights and the Race to the Fastest AI Hackers",
+      "description": "AI Racing Last weekend, a lightweight harness I made around Codex finished 3rd in Flare-On 13 , one of the hardest CTFs in reverse engineering. I had only one goal…",
+      "date": "2026-09-28",
+      "topics": [
+        "ai"
+      ],
+      "_words": "and i of the a ai faster in my one to tools 13 3rd alternatives analyzed around build codex core could ctfs data decisive decompiler easier eke engineering finished flare goal had hardest harness help it kuna last lighter lightweight like made making me model on only optimize optimized other out own peoples racing regardless replacing reverse setups skills some something than that theory this victory was weekend while with",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mahaloz.re/2026/06/10/hexrays-feature.html",
+      "title": "LLMs Have Reshaped How We Think About Decompilation and Collaboration",
+      "description": "Note: This post is a copy of a think piece written for Hex-Rays and originally published there:…",
+      "date": "2026-06-10",
+      "topics": [
+        "llm-inference"
+      ],
+      "_words": "a i for the and hex is of playing rays think this 40 about add ago am at because blog but collaboration com con copy ctf decompilation def event few hacker hacking have here how https it llms me my nonetheless note olympics originally piece point post posterity published qualification quals ranks reshaped saved say shellphish shifting showed something team there times to up was washed we weekends with written",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mahaloz.re/dec-progress-2024",
+      "title": "Decompiling 2024: A Year of Resurgence in Decompilation Research",
+      "description": "Looking Back on 2024 Last year, I kicked off 2024 by paying tribute to the last 30 years of decompilation research , where I summarized work in control flow…",
+      "date": "2025-01-29",
+      "topics": [
+        "llm-inference"
+      ],
+      "_words": "2024 a decompilation it the by feels i in is last of on to 2025 30 alone along as at back but cifuentes come control cristina do dr featured field fields flow growing growth has instead kicked like looking off only panel paying pioneer post rapidly reco renowned research right scope similar small still structuring summarized talk this though tighter tour tribute where work world year years",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

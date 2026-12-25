@@ -1,0 +1,53 @@
+{
+  "url": "https://readerunner.wordpress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://readerunner.wordpress.com/2024/04/08/penrosekitedart-user-guides/",
+      "title": "PenroseKiteDart User Guide",
+      "description": "Introduction (Updated June 2026 for PenroseKiteDart version 1.10) PenroseKiteDart is a Haskell package with tools to experiment with finite tilings of Penrose’s…",
+      "date": "2026-10-16",
+      "topics": [
+        "geometry"
+      ],
+      "_words": "for tilings as package the to a and drawing finite graphs haskell penrosekitedart this tools with 1 10 2026 darts describing design diagrams document experiment huggett i introduces introduction is it june kites like of penroses planar providing reperesent stephen suggesting summarises tgraphs thank tile updated use uses version way well would",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://readerunner.wordpress.com/2023/09/12/graphs-kites-and-darts-and-theorems/",
+      "title": "Graphs, Kites and Darts – and Theorems",
+      "description": "(This is a revised version Oct 2026 with corrections for lemma 1 and proof of lemma 3). We continue our exploration of properties of Penrose’s aperiodic tilings with…",
+      "date": "2026-10-13",
+      "topics": [
+        "math-proofs",
+        "geometry"
+      ],
+      "_words": "and a of we with composition haskell is lemma operations properties some this 1 2026 3 along aperiodic blog compose concerning continue corrections darts decomp diagrams discovered discuss exploration for force have in including index interesting inverse kites not oct on our penroses problems proof proofs quick recap revised s simple tgraph the theorem tilings to using version",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://readerunner.wordpress.com/2021/09/13/diagrams-for-penrose-tiles/",
+      "title": "Diagrams for Penrose Tiles",
+      "description": "Figure: leftFilledSun6 Update June 2026 This blog is about drawing finite regions of the infinite non-periodic tessellations of Roger Penrose’s kite and dart tiles.…",
+      "date": "2026-06-30",
+      "topics": [
+        "geometry"
+      ],
+      "_words": "a and it of blog developments haskell is the this to 2026 about as at available be before can collaboration compatible complete dart developing drawing end figure file finite first hackage have i infinite info introduction june keep kite later leftfilledsun6 literate longer made more no non now on package part penrosekitedart penroses periodic regions roger seen small tessellations tiles update updates was wi with written",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

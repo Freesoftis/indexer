@@ -1,0 +1,60 @@
+{
+  "url": "https://jducoeur.dreamwidth.org/data/atom",
+  "posts": [
+    {
+      "link": "https://jducoeur.dreamwidth.org/1683489.html",
+      "title": "Wonderful when things click right",
+      "description": "On the \"yay, so let's diarize!\" front: Tuesday was the monthly Baronial dance practice. (Which is now billed as \"Gender-free Renaissance Dance\" to the public, to be…",
+      "date": "2026-12-17",
+      "topics": [
+        "dance"
+      ],
+      "description_html": "<p>On the \"yay, so let's diarize!\" front: Tuesday was the monthly Baronial dance practice. (Which is now billed as \"Gender-free Renaissance Dance\" to the public, to be f…</p>",
+      "_words": "the to dance of a couple folks is this we again and appreciate as baronial be been billed but clicked communities diarize felt first for four free friendly front gender great had i including it ive lets like local mix month monthly new nicely now on other past population possibly practice public really regulars renaissance running so some tend that time tuesday was which who whom yay years younger",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://jducoeur.dreamwidth.org/1683232.html",
+      "title": "Trust Architecture Outline (long)",
+      "description": "Sooo, today's XKCD (Internet Friends) was kind of a gut-punch -- a powerful statement of \"this has gone off the rails\". (It's a long cartoon, but well worth…",
+      "date": "2026-12-17",
+      "topics": [
+        "security",
+        "trust"
+      ],
+      "description_html": "<p>Sooo, <a href=\"https://xkcd.com/3338/\">today's XKCD (Internet Friends)</a> was kind of a gut-punch -- a powerful statement of \"this has gone off the rails\". (It's a long cartoon, but well worth reading.)</p>…",
+      "_words": "the a of and about but i is off statement that this 90s actually ago any before brush by cartoon distracted down excited friends further getting gone got gut has idea in internet introduction it its job kind long make many months my need new outlining posting powerful punch rails reading real sat sixteen sooo started super than thing to todays trust upshot us was we web well were worth xkcd",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://jducoeur.dreamwidth.org/1683079.html",
+      "title": "Personal Capabilities, Well-being, and Patience in the Age of AI",
+      "description": "Here are some interesting survey results that Anthropic put out recently . It looks at peoples' well-being, specifically in the context of capabilities (what you…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-and-jobs",
+        "ai"
+      ],
+      "description_html": "<p>Here are some <a href=\"https://www.anthropic.com/research/wellbeing-ai-use\">interesting survey results that Anthropic put out recently</a>. It looks at peoples' well-being, specifically in the context of capabilities (what you feel…</p>",
+      "_words": "of in that to you a about and but context feel it the what with ai al all always anthropic are as ask at be being both can capabilities choose data do get grain here how important interesting is its knowledge llm looks me missed needs out people peoples point put recently relationships reminds results salt seems self some specifically still survey surveys taken terribly themselves usage useful well",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

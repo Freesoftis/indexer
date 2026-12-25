@@ -1,0 +1,50 @@
+{
+  "url": "https://home.alles-tools.com/blog/feed",
+  "posts": [
+    {
+      "link": "https://home.alles-tools.com/blog/details/llm-driven",
+      "title": "My experience dealing with LLM driven security scans",
+      "description": "I just wrapped up listening to this wonderful talk…",
+      "date": "2026-12-19",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "I just wrapped up listening to this wonderful talk…",
+      "_words": "i this to about and by got greg have holup just kernel kh listening matter realized recipes say talk then things too up wonderful wrapped",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://home.alles-tools.com/blog/details/talk-plumbum-python-shell-scripting",
+      "title": "Talk: Shell scripting with Python with Plumbum",
+      "description": "Yes, you can do shell scripting with…",
+      "date": "2026-12-06",
+      "topics": [
+        "python"
+      ],
+      "description_html": "Yes, you can do shell scripting with p…",
+      "_words": "a python about are can do gave here i in meetup scripting shell slides small talk the this with yes you",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://home.alles-tools.com/blog/details/setting-up-llamacpp-mac",
+      "title": "Setting up llama-cpp in Mac Studio",
+      "description": "With the raising cost in cloud AI…",
+      "date": "2026-07-05",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "With the raising cost in cloud AI inferenc…",
+      "_words": "have i the with access ai at been cloud cost exploring in inference local mac models raising studio to work",
+      "_counts": {
+        "0": 2,
+        "4": 1
+      }
+    }
+  ]
+}

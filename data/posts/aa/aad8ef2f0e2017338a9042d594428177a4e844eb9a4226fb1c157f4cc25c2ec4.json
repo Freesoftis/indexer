@@ -1,0 +1,62 @@
+{
+  "url": "https://www.anup.io/rss/",
+  "posts": [
+    {
+      "link": "https://www.anup.io/fast-and-efficient-llm-inference-part-ii/",
+      "title": "Fast and efficient LLM inference - Part II",
+      "description": "Part one was about model optimisation (making the model itself smaller via quantisation). A smaller model still has to be served to a large number of people at once,…",
+      "date": "2026-12-11",
+      "topics": [
+        "llms",
+        "gpu"
+      ],
+      "description_html": "<p><a href=\"https://www.anup.io/fast-and-efficient-llm-inference-part-i/\">Part one</a> was about model optimisation (making the model itself smaller via quantisation). A smaller model still has to be served to a large number of people at once,…</p>",
+      "_words": "the model of a and be gpu it optimisation part runs smaller to you about alone alter are at aware batching break busy cac continuous covers down either half has how idle inference is itself just keeps kv large leave making memory number once one or out pagedattention people quantisation served server should sitting still stops techniques thats there things this three usually via was where",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.anup.io/til-the-seven-virtues-of-informing/",
+      "title": "TIL: The seven virtues of informing",
+      "description": "In The Seven Virtues of Informing , Ben Pace describes each of us as a node in a graph. The question is whether information leaves you cleaner than it arrived. I…",
+      "date": "2026-12-09",
+      "topics": [
+        "information"
+      ],
+      "description_html": "<p>In <a href=\"https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing?ref=anup.io\">The Seven Virtues of Informing</a>, Ben Pace describes each of us as a node in a graph. The question is whether information leaves you cleaner than it arrived.</p><p>I like t…</p>",
+      "_words": "it a you of the in on seven something virtues what and arrived as bar before ben breaks check claim cleaner concluded describes each engineering enjoy explaining go graph ground he hygiene i information informing into investigating is leaves like makes node not observed only pace package pass passing people piece quality question say so test than that to tru understand us valuable whether with work",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.anup.io/fast-and-efficient-llm-inference-part-i/",
+      "title": "Fast and efficient LLM inference - Part I",
+      "description": "Models have grown far faster than the GPUs that run them. The original Transformer in 2017 had around 50 million parameters. The biggest models today have hundreds…",
+      "date": "2026-12-08",
+      "topics": [
+        "gpu",
+        "llms",
+        "transformers"
+      ],
+      "description_html": "<p>Models have grown far faster than the GPUs that run them. The original Transformer in 2017 had around 50 million parameters. The biggest models today have hundreds of…</p>",
+      "_words": "the of a are for gpu gpus have in memory models more that ways 2017 50 across and around as available biggest billions but consumes course each extra far faster gap grown had has hundreds increased larger less long machines million model much near nowhere number often original over parameters pay period power prompts requires responses run same several slower than them there theres to today transformer two you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "14": 1
+      }
+    }
+  ]
+}

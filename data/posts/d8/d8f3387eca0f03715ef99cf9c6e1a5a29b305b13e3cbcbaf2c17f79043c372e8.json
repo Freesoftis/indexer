@@ -1,0 +1,60 @@
+{
+  "url": "http://mangelmaxime.fr/feed.xml",
+  "posts": [
+    {
+      "link": "https://mangelmaxime.fr/blog/2026/dotnet-tool-startup/",
+      "title": "From 170 ms to 11 ms: chasing the startup time of a .NET tool",
+      "description": "Lately, I have been taking the time to work on a new library to build CLIs with great UX (User Experience). More on it in a future post. To try it, I decided to port…",
+      "date": "2026-12-10",
+      "topics": [
+        "dotnet",
+        "command-line"
+      ],
+      "description_html": "<p>Lately, I have been taking the time to work on a new library to build CLIs with great UX (User Experience). More on it in a future post.</p> <p>To try it, I decided to port <a href=\"https://github.com/easybuild-org/EasyBuild.ShipIt\">…</a></p>",
+      "_words": "to i it a as the with fast for on post shipit that tool and aot been build clis commands compiled completion decided discovered doing dotnet enough even experience feels future great have in instantaneous introduction lately library local make might more my native needed net new not options port possible projects release run so standard start taking time try user ux way when while work",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://mangelmaxime.fr/blog/2026/releasing-with-easybuild-shipit/",
+      "title": "EasyBuild.ShipIt: versions and changelogs from your commits",
+      "description": "EasyBuild.ShipIt turns your commit history into versions, changelogs and release pull requests. It is a .NET tool. For each project, it computes the next version…",
+      "date": "2026-12-10",
+      "topics": [
+        "git",
+        "version-control"
+      ],
+      "description_html": "<p>EasyBuild.ShipIt turns your commit history into versions, changelogs and release pull requests.</p> <p>It is a .NET tool. For each project, it computes the next version from…</p>",
+      "_words": "changelog shipit the a dotnet it pull your and dry easybuild for init release request run tool changelogs commit commits computes creates each entry from history install into is md merge minimal net next opens packages project publishes requests shi shows terminal that try turns version versions what when workflow writes you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://mangelmaxime.fr/blog/2026/fable-repl-5/",
+      "title": "Fable REPL 5, a full rewrite",
+      "description": "Fable compiles F# to JavaScript and other languages, and the Fable REPL lets you try it in your browser, with nothing to install. I had wanted to rework the REPL for…",
+      "date": "2026-12-04",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Fable compiles F# to JavaScript and other languages, and the <a href=\"https://fable.io/repl/\">Fable REPL</a> lets you try it in your browser, with nothing to install.</p> <p>I had wanted to rework the REPL for…</p>",
+      "_words": "the to fable a and it also could for repl used was with an browser build code compiles deal editor examples external f# from good had i in install javascript languages lets libraries library limited load long longer monaco my no nothing opportunity other outdated pain previous reactive rework ripple show studio system t that this time try ui use version visual wanted we which you your",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

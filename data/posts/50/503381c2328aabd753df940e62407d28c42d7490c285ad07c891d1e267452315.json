@@ -1,0 +1,44 @@
+{
+  "url": "https://petervandijck.com/feed",
+  "posts": [
+    {
+      "link": "https://petervandijck.com/post/usg8a-xws3r",
+      "title": "Introducing Laravel Sheets",
+      "description": "Today I am releasing the first beta of Laravel Sheets: Laravel, reimagined in idiomatic Google Sheets. It has routing, controllers, models, Blade views, Artisan and…",
+      "date": "2026-12-03",
+      "topics": [
+        "laravel",
+        "spreadsheets",
+        "programming"
+      ],
+      "description_html": "<p>Today I am releasing the first beta of Laravel Sheets: Laravel, reimagined in idiomatic Google Sheets. It has routing, controllers, models, Blade views, Artisan and a…</p>",
+      "_words": "laravel the and for it of sheets a go in is all am an anything are artisan beta blade both controllers day does equals first formulas google group has i idiomatic largest later lets models neither ones passing people programmers programs reimagined releasing routing rust shipped sign speed start suite test this through today types views want week who whose with world",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://petervandijck.com/post/ClassifyingPeople",
+      "title": "Classifying People",
+      "description": null,
+      "date": "2026-11-25",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://petervandijck.com/post/UtlSvBakgFin",
+      "title": "Utl Sv Bakg Fin",
+      "description": null,
+      "date": "2026-11-25",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    }
+  ]
+}

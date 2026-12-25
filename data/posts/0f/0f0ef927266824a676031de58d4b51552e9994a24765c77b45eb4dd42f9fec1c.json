@@ -1,0 +1,23 @@
+{
+  "url": "https://blog.zombienw.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.zombienw.com/blog/single-use-software",
+      "title": "Single-Use Software",
+      "description": "In May of 2023, I was watching a softball game in a small town where everyone else knew each other. I was having fun, but couldn’t match player names to faces…",
+      "date": "2026-11-02",
+      "topics": [
+        "software"
+      ],
+      "description_html": "In May of 2023, I was watching a softball game in a small town where everyone else knew each other. I was having fun, but couldn’t match player names to faces whatsoe…",
+      "_words": "a i the to was and app in make names were where 2023 about an applications ar but chatgpt consciousness couldnt daydreaming desire dork each else entering everyone exist faces fun game glasses having heads imagined it just knew like match may me means niche of other over player players public small smart softball struck such tasteful their then though town tracked traditional trivial via watching whatsoever wouldnt",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    }
+  ]
+}

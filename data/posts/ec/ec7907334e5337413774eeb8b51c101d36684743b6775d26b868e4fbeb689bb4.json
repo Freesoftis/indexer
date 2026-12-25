@@ -1,0 +1,59 @@
+{
+  "url": "https://www.jamesleighton.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.jamesleighton.com/2026/12/thoughts-on-game-key-cards/",
+      "title": "Thoughts on Game Key Cards",
+      "description": "Some vocal people online are unhappy about Game Key Cards on the Switch 2, and I think they're fine. I own one myself, Dragon Quest VII Reimagined, and I'm not…",
+      "date": "2026-12-18",
+      "topics": [
+        "gaming",
+        "nintendo-switch"
+      ],
+      "description_html": "<p>Some vocal people online are unhappy about Game Key Cards on the Switch 2, and I think they're fine. I own one myself, Dragon Quest VII Reimagined, and I'm not bother…</p>",
+      "_words": "the a game and it card for i in is key physical that to you youve 2 about are bothered by cards cartridge complaint console contain d doesnt download dragon fine fuss has if im internet just licence missed myself not on one online only over own paid people play product put quest really reimagined some stay switch thats then theyre think unhappy vii vocal want whenever",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.jamesleighton.com/2026/12/national-trust-membership/",
+      "title": "Saving £933 With One Weird Trick (It's a National Trust Membership)",
+      "description": "A quick disclosure: the numbers come from my Time Tracker where I log every National Trust visit we make. I asked Claude to pull these totals together which I have…",
+      "date": "2026-12-16",
+      "topics": [
+        "savings"
+      ],
+      "description_html": "<p><em>A quick disclosure: the numbers come from my <a href=\"https://www.jamesleighton.com/2026/11/everything-everywhere-all-tracked/\">Time Tracker</a> where I log every National Trust visit we make. I asked Claude to pull these totals together which I have us…</em></p>",
+      "_words": "the a and i is to it national trust which about all anything asked be been checked claude come comfortable disclosure doing draft easy edited enough every figures for from garden gets grey has have house isnt ive leave less log make membership my myself never numbers of out outside post pull quick round sofa that these this time together totals tracker trick us used visit we weeks weird what where words would year",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.jamesleighton.com/week-notes/2026/50/",
+      "title": "Week Notes - 2026-50",
+      "description": "Collage of cover art. TV: The Dyers' Caravan Park, VisionQuest, Pole to Pole and Strictly Come Dancing. Film: The Muppet Christmas Carol. Games: Super Mario RPG,…",
+      "date": "2026-12-14",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <a href=\"https://www.jamesleighton.com/img/tuv1FpjDm4-1080.png\"></a> Collage of cover art. TV: The Dyers' Caravan Park, VisionQuest, Pole to Pole and Strictly Come Dancing. Film: The Muppet Christmas Carol. Games: Super Mario RPG, Kirb…",
+      "_words": "and my of the ive pole time to youtube 2020 250 3 ace are around art attorney back been blood books caravan carol channels christmas collage come cover dancing dream dyers film games google history hours importing in it kirby land mario muppet nightmare on out over park phoenix picross rites rpg s+ sort strictly super takeout thief this top tracker trilogy turns tv via visionquest watch watched week working wright years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

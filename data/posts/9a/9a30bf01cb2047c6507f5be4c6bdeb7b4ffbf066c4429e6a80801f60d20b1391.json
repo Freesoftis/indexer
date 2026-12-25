@@ -1,0 +1,48 @@
+{
+  "url": "https://lawzava.com/index.xml",
+  "posts": [
+    {
+      "link": "https://lawzava.com/blog/2026-12-17-cross-vendor-adversarial-code-review/",
+      "title": "Don't Let One Model Grade Its Own Diff Alone",
+      "description": "In-code cues cut GPT-4o judge accuracy up to 26.7pp…",
+      "date": "2026-12-17",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "In-code cues cut GPT-4o judge accuracy up to 26.7pp i…",
+      "_words": "in 2026 26 4o 7pp a accuracy analogy and are by code cues cut eacl gates gpt hedging judge pr rationale review second stripping testable to up vendor with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://lawzava.com/blog/2026-12-14-coding-agent-skill-pack-ab-evals/",
+      "title": "Both tests passed",
+      "description": "I marked a coding agent down for not…",
+      "date": "2026-12-14",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "I marked a coding agent down for not…",
+      "_words": "a i agent coding correction down for last marked me mine not owe report telling test the to was wrong you",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://lawzava.com/blog/2026-12-10-a-human-in-the-loop-is-not-a-human-reviewer/",
+      "title": "A Human in the Loop Is Not a Human Reviewer",
+      "description": "California&rsquo;s ADMT rules apply from January 1, 2027. A…",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "California&amp;rsquo;s ADMT rules apply from January 1, 2027. A…",
+      "_words": "rsquo s 1 2027 a admt against apply approves california check conditions count decision each from january may model not only output reviewer rules the three who workflow",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

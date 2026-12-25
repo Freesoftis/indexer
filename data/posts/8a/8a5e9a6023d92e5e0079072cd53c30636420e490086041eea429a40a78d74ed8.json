@@ -1,0 +1,56 @@
+{
+  "url": "https://jochum.dev/en/index.xml",
+  "posts": [
+    {
+      "link": "https://jochum.dev/en/society/20261219-knowledge-is-not-experience/",
+      "title": "Knowledge Is Not Experience",
+      "description": "Right up front, so nobody thinks someone is preaching down from a mountaintop here: this text, too, grew out of a back-and-forth with an artificial intelligence.…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>Right up front, so nobody thinks someone is preaching down from a mountaintop here: this text, too, grew out of a back-and-forth with an artificial intelligence.…</p>",
+      "_words": "a this an and are do down i in machine of than to with write you about ai artificial at back because beings better cannot even explicitly forth from front grew guy here human intelligence is it more mountaintop nobody out own part peer planned plenty post preaching replace right simply sitting smile so someone support text that the therapy there things thinks told too up we welcome when why your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jochum.dev/en/tech/20261215-gitchain-signed-commits-need-verification/",
+      "title": "gitchain: Signed Commits Are Decoration Unless Something Verifies Them",
+      "description": "Git has signed commits. What it does not have is a signer set that travels with history. The core idea is simple: putting public keys…",
+      "date": "2026-12-14",
+      "topics": [
+        "git",
+        "credentials"
+      ],
+      "description_html": "<p>Git has signed commits. What it does not have is a signer set that travels with history.</p> <p>The core idea is simple: <strong>putting public keys in…</strong></p>",
+      "_words": "a the is commits git repository set that advance allowed alone an back behind changes clone core defines does external file for forge from future has have history idea in inside instead it itself keys keyserver lets not of offline or public putting rules sign signed signer simple to tomorrows travels trusting us verifiable what who with your",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://jochum.dev/en/spirituality/20261212-why-god-matters-in-my-life/",
+      "title": "Why God Matters in My Life",
+      "description": "I did not start this text with a plan. I started it with a sentence my heart has known longer than my head: Peace. First with…",
+      "date": "2026-12-11",
+      "topics": [
+        "religion"
+      ],
+      "description_html": "<p>I did not start this text with a plan. I started it with a sentence my heart has known longer than my head:</p> <p>Peace. First with mys…</p>",
+      "_words": "with the a i my that god has it one sentence then and another arises at because beneath carries control did do everything first for head heart hold holds immediately known longer myself neighbor not peace person plan question stands start started step text than this time to what world",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    }
+  ]
+}

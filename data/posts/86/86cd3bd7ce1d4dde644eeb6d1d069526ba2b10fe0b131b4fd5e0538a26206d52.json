@@ -1,0 +1,58 @@
+{
+  "url": "https://loureviews.blog/feed/",
+  "posts": [
+    {
+      "link": "https://loureviews.blog/2026/12/19/theatre-review-the-two-character-play-at-drayton-arms-theatre/",
+      "title": "Theatre review: The Two-Character Play at Drayton Arms Theatre",
+      "description": "A South Asian reimagining of Tennessee Williams’s The Two-Character Play returns to London on 8 January 2027. Set in an intimate, mystical space, it follows…",
+      "date": "2026-12-19",
+      "topics": [
+        "theatre"
+      ],
+      "description_html": "<p>A South Asian reimagining of Tennessee Williams’s The Two-Character Play returns to London on 8 January 2027. Set in an intimate, mystical space, it follows traumatiz…</p>",
+      "_words": "the and character in on play theatre two williamss 2027 8 a ambiguity an appeared arms asian at blurring courageous displacement drayton ethereal experimental exploring fantasy first follows health intimate is it january london loureviews mental migration mystical of performances post production reality reimagining repeated retaining returns review set siblings south space strange tennessee to trapped traumatized while",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://loureviews.blog/2026/12/19/concert-review-a-winters-tale-a-solstice-journey-at-kings-place/",
+      "title": "Concert review: A Winter’s Tale: A Solstice Journey at Kings Place",
+      "description": "A Winter’s Tale: A Solstice Journey combines seasonal poetry and prose read by Emilia Fox and Anton Lesser with reflective music performed by the London Virtuosi…",
+      "date": "2026-12-19",
+      "topics": [
+        "concerts",
+        "winter",
+        "classical-music"
+      ],
+      "description_html": "<p>A Winter’s Tale: A Solstice Journey combines seasonal poetry and prose read by Emilia Fox and Anton Lesser with reflective music performed by the London Virtuosi Ense…</p>",
+      "_words": "a the and by journey solstice tale winters aavik alternative an anton appeared at awarded awkward christian christmas combines concept concert diverting emilia ensemble especially first fox hans have impress kings lesser london loureviews music musicians on overlong performed place poetry post power prose read readings reflective review runtime seasonal stars though three transitions violinist virtuosi weaken with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://loureviews.blog/2026/12/18/ballet-review-the-nutcracker-by-english-national-ballet/",
+      "title": "Ballet review: The Nutcracker by English National Ballet",
+      "description": "English National Ballet’s The Nutcracker at London Coliseum is a sumptuous, festive production filled with charm, spectacle, and diversity. Aaron S. Watkin and…",
+      "date": "2026-12-18",
+      "topics": [
+        "classical-music"
+      ],
+      "description_html": "<p>English National Ballet’s The Nutcracker at London Coliseum is a sumptuous, festive production filled with charm, spectacle, and diversity. Aaron S. Watkin and Ariell…</p>",
+      "_words": "the and ballet english national nutcracker production a aaron accompaniment appeared arielle at ballets by charm choreography coliseum designs diversity earn enchanting familiar festive filled first five illusions imaginative inclusive is l lavish london magical on performances post receives refresh review s score smith spectacle standout stars story strong sumptuous tchaikovskys this through treats watkin while with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    }
+  ]
+}

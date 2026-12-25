@@ -1,0 +1,59 @@
+{
+  "url": "https://preterhuman.net/blog/feed/",
+  "posts": [
+    {
+      "link": "https://preterhuman.net/blog/implementing-dark-mode-on-higher-intellect/",
+      "title": "Implementing Dark Mode on Higher Intellect",
+      "description": "As part of our 2026 update to preterhuman.net infrastructure, we are implementing a redesign of numerous parts of the Higher Intellect network including all of our…",
+      "date": "2026-02-26",
+      "topics": [
+        "dark-mode",
+        "colors"
+      ],
+      "description_html": "<p>As part of our 2026 update to preterhuman.net infrastructure, we are implementing a redesign of numerous parts of the Higher Intellect network including all of our wi…</p>",
+      "_words": "of a our to as higher the we wiki are deployments intellect update 2026 across all an and available believe color colors core currently dark darker design ease eye help implementing including infrastructure intel is majority mode net network now numerous out palette part parts preterhuman provide pushing rather redesign set site strain such this users utilize vintage would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "4": 3,
+        "9": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://preterhuman.net/blog/rolling-out-mediawiki-1-44-0-on-higher-intellect/",
+      "title": "Rolling Out MediaWiki 1.44.0 on Higher Intellect",
+      "description": "While we usually wait until all necessary skins and extensions are updated to be fully compatible with each new major stable MediaWiki version, we’re doing an…",
+      "date": "2025-07-04",
+      "topics": [
+        "wikis"
+      ],
+      "description_html": "<p>While we usually wait until all necessary skins and extensions are updated to be fully compatible with each new major stable MediaWiki version, we’re doing an expedit…</p>",
+      "_words": "the mediawiki to 0 1 44 being for opensearch a across action all allow an and are as be cirrussearch cluster compatible deployed doing each elasticsearch existing expedited extension extensions four from fully in infrastructure is major migration necessary net new newly of on order out over performed preterhuman requires roll run skins soft stable support this until updated usually version via wait we were while wikis with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://preterhuman.net/blog/structure-and-sorting-in-the-higher-intellect-library/",
+      "title": "Structure and Sorting in the Higher Intellect Library",
+      "description": "Higher Intellect began with one vision in mind: the preservation of knowledge being housed within a freely accessible digital library. While our earlier days…",
+      "date": "2025-06-12",
+      "topics": [
+        "sorting"
+      ],
+      "description_html": "<p>Higher Intellect began with one vision in mind: the preservation of knowledge being housed within a freely accessible digital library. While our earlier days accompli…</p>",
+      "_words": "the of content our to a based higher in methods on with within accessibility accessible accomplished achieve allowing attain attributes basic been began being beyond days degree desire digital documents earlier evolution for freely functionality greater has housed intellect it knowledge library line locate mind nature one preservation primary some sort sorting strive subject users vision we while",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

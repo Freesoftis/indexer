@@ -1,0 +1,58 @@
+{
+  "url": "https://data-marc.com/feed/",
+  "posts": [
+    {
+      "link": "https://data-marc.com/2026/10/27/can-you-trust-your-fabric-data-agent-programmatically-testing-accuracy-and-determinism/",
+      "title": "Can You Trust Your Fabric Data Agent? Programmatically Testing Accuracy and Determinism",
+      "description": "Over the past year, I’ve written quite a bit about Fabric Data Agents. From configuring them and preparing Semantic Models for AI, all the way to deploying Data…",
+      "date": "2026-10-27",
+      "topics": [
+        "ai-agents"
+      ],
+      "_words": "data the agent agents you a and to about actually ai all another answer becomes beyond bit but can configuring continues course deploying do enter experimentation fabric for from how ive know manually models moving of once open over past perfectly preparing prompt question quickly quite relevant response return right sdk semantic start that them using validate way whether works written year your",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://data-marc.com/2026/06/23/rethinking-fabric-data-agent-deployment-using-the-data-agent-sdk/",
+      "title": "Rethinking Fabric Data Agent Deployment Using the Data Agent SDK",
+      "description": "Over the past year, I’ve frequently blogged about Fabric Data Agents. Alongside myself, many other community members have been sharing their experiences and best…",
+      "date": "2026-06-23",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "_words": "data agents of and become deployment is one the a about agent alongside as been best between blogged building but community consistently development discussed experiences fabric frequently get grade have however i important increasingly it ive lifecycle management many members most moving myself other out over part past practices production rarely see sharing solutions test their there thing to topic year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://data-marc.com/2026/05/29/why-semantic-models-behave-differently-in-fabric-data-agents/",
+      "title": "Why Semantic Models Behave Differently in Fabric Data Agents",
+      "description": "By now, we’ve all heard something about Fabric Data Agents, or maybe under their previous name: AI Skills. The promise is compelling. Ask questions in natural…",
+      "date": "2026-05-29",
+      "topics": [
+        "semantic-web",
+        "data-platforms",
+        "textiles"
+      ],
+      "_words": "data fabric agents is in inside microsoft or that the your about ai all and answers ask by can compelling connect directly everything from get heard interesting into language linked lives makes maybe name natural nearly now of particularly previous promise questions range shortcuts sits skills something sources supported their through to today under weve what whether wide",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://discursiveanomalies.com/feed/",
+  "posts": [
+    {
+      "link": "https://discursiveanomalies.com/2026/12/19/to-whom-it-may-concern/",
+      "title": "To whom it may concern",
+      "description": "Back in my wild youth, I perused the library. As one does when perusing, I took the biggest book I could find to see what was in it (and if I could hold it,…",
+      "date": "2026-12-19",
+      "topics": [
+        "books",
+        "book-reviews"
+      ],
+      "description_html": " <p>Back in my wild youth, I perused the library. As one does when perusing, I took the biggest book I could find to see what was in it (and if I could hold it, physicall…</p>",
+      "_words": "i the it and could in to a as at book end of perusing was absolutely an back big biggest but columned conceivably criticism does double fell find font for from hold honor how if instead library literary massive method mood my nortons one opening opted page paper person perused physically rando read see seeing small thin thousand time tome took tried true two what when wild with youth",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://discursiveanomalies.com/2026/12/09/the-most-bare-bones-marxist-analysis-of-chatbots-you-are-ever-gonna-find/",
+      "title": "The most bare-bones Marxist analysis of chatbots you are ever gonna find",
+      "description": "A key insight about Capital (book) is that its subject matter is capital. This might seem a trivial observation – a book being about the thing it is called – but as…",
+      "date": "2026-12-09",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": " <p>A key insight about Capital (book) is that its subject matter is capital. This might seem a trivial observation – a book being about the thing it is called – but as i…</p>",
+      "_words": "is a the capital of about being book in it money observation often pipe able although and as avoid bankers but by called case confusion contents fact have insight its just key lot makes matter might most not one profound reading relation seem show simplest situation so social sometimes subject table that thing this to trivial up use you",
+      "_counts": {
+        "0": 9,
+        "1": 7,
+        "2": 6,
+        "3": 5,
+        "4": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://discursiveanomalies.com/2026/04/15/a-sociologists-take-on-the-artemis-moon-round-trip/",
+      "title": "A sociologist’s take on the Artemis moon round-trip",
+      "description": "The project of modernity had one overarching value above all others: progress. Unlike ancient religious values, this one was realized and made manifest at remarkable…",
+      "date": "2026-04-15",
+      "topics": [
+        "modernity",
+        "moon-missions"
+      ],
+      "description_html": " <p>The project of modernity had one overarching value above all others: progress. Unlike ancient religious values, this one was realized and made manifest at remarkable…</p>",
+      "_words": "and of one the at progress was were above all ancient any better buildings categories chemistry combined completely constructed deliverable disease disparate experience faster from had higher history in into lived living made magnificent manifest marketing mer modernity no others overarching package phrase point prediction project realized realms religious remarkable removed speed than this through unlike value values whole widely",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

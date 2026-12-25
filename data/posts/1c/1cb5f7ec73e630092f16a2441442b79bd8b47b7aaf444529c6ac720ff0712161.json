@@ -1,0 +1,51 @@
+{
+  "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+  "posts": [
+    {
+      "link": "https://elpais.com/deportes/futbol/2026-12-19/fc-barcelona-real-sociedad-en-directo-el-partido-de-laliga-en-vivo.html",
+      "title": "FC Barcelona - Real Sociedad en directo, el partido de LaLiga en vivo | El Barça derrota a la Real Sociedad para despedir el año en el Camp Nou",
+      "description": "El Barcelona derrota a la Real Sociedad en el último partido del año gracias a un doblete de Raphinha y un gol de Cancelo. Los azulgrana comenzaron de manera…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>El Barcelona derrota a la Real Sociedad en el último partido del año gracias a un doblete de Raphinha y un gol de Cancelo. Los azulgrana comenzaron de manera avasalla…</p>",
+      "_words": "el un de y a anoto azulgrana cancelo despues la los partido raphinha 30 ano anotar apenas avasalladora barcelona buen comenzaron con contrarrestar cuando cuatro del derrota doblete dominio en garcia gol gracias habian hizo impidieron intentaron joan les livakovic manera minutos pasado pero primero pues que real reanudacion se segundo segundos sociedad tanto ter toparon tras ultimo visitantes",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://elpais.com/us/2026-12-19/melania-trump-niega-que-los-archivos-de-epstein-tengan-informacion-vergonzosa-sobre-ella.html",
+      "title": "Melania Trump niega que los archivos de Epstein tengan información “vergonzosa” sobre ella",
+      "description": "La primera dama de Estados Unidos, Melania Trump, negó este sábado que los archivos del pederasta Jeffrey…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>La primera dama de Estados Unidos, Melania Trump, negó este sábado que <a href=\"https://elpais.com/us/2026-12-18/documentos-del-fbi-y-el-contenido-de-entrevistas-clave-los-secretos-que-todavia-esconden-los-papeles-de-epstein.html\">los archivos</a> del pederasta Jeffrey…</p>",
+      "_words": "la que trump a alega archivos buscaba como congresista contengan dama de del donald el ella epstein esa estados este informacion jeffrey ley leyendo los melania nego obliga pederasta por presidente primera razon republicano revelarlos sabado sea seguir sobre un unidos vergonzosa vetar y",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
+      "title": "Manifestaciones dispersas y más de 600 detenidos en la jornada “de insurrección” en Francia",
+      "description": "Francia temía hoy una réplica del pasado 17 de octubre , la jornada de violencia y disturbios en medio de la movilización estudiantil que acabó con más de mil…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>Francia temía hoy una <a href=\"https://elpais.com/internacional/2026-10-18/francia-prende-fuego-al-macronismo.html\">réplica del pasado 17 de octubre</a>, la jornada de violencia y disturbios en medio de la movilización estudiantil que acabó con más de mil detenido…</p>",
+      "_words": "de y con el en la 000 a comercios detenidos habia jornada las que 17 3 662 70 acabo agentes amplio asaltar asi calles caos casi del dispositivo disturbios drones este estudiantil francia gobierno ha helicopteros hoy llamamientos manifestarse mas medio mil movilizacion octubre pasado pero policial previsto provocar redes replica sabado saldado saqueo se sociales tambien temia un una unos violencia",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

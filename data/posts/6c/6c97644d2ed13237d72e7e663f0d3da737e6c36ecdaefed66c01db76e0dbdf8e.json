@@ -1,0 +1,54 @@
+{
+  "url": "https://aytartana.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://aytartana.wordpress.com/2025/12/30/%e2%9c%a8-2025-developer-advocate-adventure-%f0%9f%9a%80%f0%9f%92%96/",
+      "title": "✨ 2025 Developer Advocate Adventure! 🚀💖",
+      "description": "Oh my gosh, what a year! 2025 flew by in a whirlwind of code, coffee, and incredible community vibes. I’ve been absolutely everywhere , spreading developer joy,…",
+      "date": "2025-12-30",
+      "topics": [],
+      "_words": "a of the year and country in incredible this to was 2025 absolutely across ai all amazing at basically been by charts code coffee community connect developer developers energy everywhere flew from globe gosh his hold hopping i ive jet journey joy knowledge lets living my off oh onto out passports peek security setting sparkly spreading stage stomping suitcase take tips total vibes what whirlwind with you your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://aytartana.wordpress.com/2025/04/28/ai-test-generation-a-devs-guide-without-shooting-yourself-in-the-foot/",
+      "title": "AI Test Generation: A Dev’s Guide Without Shooting Yourself in the Foot",
+      "description": "So, AI Can Write Tests Now? Cool, But… AI assisted coding tools are everywhere now, helping with autocomplete, suggesting fixes, and sometimes writing surprisingly…",
+      "date": "2025-04-28",
+      "topics": [
+        "ai-coding",
+        "testing"
+      ],
+      "_words": "ai and tests to a now of the an appealing are assisted autocomplete automatically better blocks bump but can code coding cool coverage crank definitely e2e etc everywhere fast feedback fixes from generate generative grind help helping hot ideas integration is it large like maybe numbers out save so some sometimes sounds suggesting surprisingly t testing those tools topic track unit up us using want who with wouldnt write writing",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://aytartana.wordpress.com/2024/12/11/2024-developer-advocacy-summary/",
+      "title": "2024 Developer Advocacy summary",
+      "description": "It’s that moment of the year when it’s important to make a review of what has been this 2024 for me. It started full of energy, continuing in a great company doing a…",
+      "date": "2024-12-11",
+      "topics": [
+        "year-in-review",
+        "conference-talks",
+        "conferences"
+      ],
+      "_words": "a of conferences in ive to and at been i its lot people team the with 12 2024 able al all be booth cities colleagues company connecting continuing do doing during energy events for full great has important it job learned lots love lovely make me meetups met moment months my on or review several speak started summary thank that these this trips visit want what when year",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

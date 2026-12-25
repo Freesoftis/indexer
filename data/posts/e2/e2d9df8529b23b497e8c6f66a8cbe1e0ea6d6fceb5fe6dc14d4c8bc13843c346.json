@@ -1,0 +1,55 @@
+{
+  "url": "https://www.benashby.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.benashby.com/gstreamer-live-pipeline-start-order-race/",
+      "title": "A GStreamer source that pushes into a READY element stops for good, silently",
+      "description": "When you add a branch to a running GStreamer pipeline, a source that pushes its first buffer into a downstream element that is still in READY gets GST_FLOW_FLUSHING…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>When you add a branch to a running GStreamer pipeline, a source that pushes its first buffer into a downstream element that is still in READY gets <code>GST_FLOW_FLUSHING</code> b…</p>",
+      "_words": "a in its and gstreamer no task that to 0 2 5 80 add am audio back before branch buffer building bus cpu data decodebin3 downstream element engine error ever failed file first flow flows flushing for gets good gst i inside into is load ms of onnx paused pauses pausing pipeline playback pushes reached reaches ready real running runs runtime rust showed source start still streaming test the time trace under uridecodeb wavparse when you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.benashby.com/streaming-stt-gpu-batching-onnxruntime/",
+      "title": "Batching a streaming speech recognizer on one GPU: 7 streams to 64 on a T4",
+      "description": "With ONNX Runtime 1.24.4's CUDA provider , giving every audio stream its own session costs about 2.1 GiB of GPU memory per stream for the fp16 encoder of a 0.6B…",
+      "date": "2026-12-19",
+      "topics": [
+        "ram",
+        "performance"
+      ],
+      "description_html": "<p>With <a href=\"https://www.benashby.com/glossary/onnx/\">ONNX Runtime</a> 1.24.4's <a href=\"https://www.benashby.com/glossary/execution-provider/\">CUDA provider</a>, giving every audio stream its own session costs about 2.1 GiB of GPU memory per stream for the <a href=\"https://www.benashby.com/glossary/float-precision/\">fp16</a> <a href=\"https://www.benashby.com/glossary/encoder-decoder/\">encoder</a> of a <a href=\"https://www.benashby.com/glossary/model-parameters/\">0.6B</a> <a href=\"https://www.benashby.com/glossary/transducer/\">stream…</a></p>",
+      "_words": "the of and ms stream 1 a at encoder gb gib memory streaming 0 16 160 2 24 25 32 34 4s 64 69 6b 80 8th about an audio batch between carries chunks copy costs cuda every fixed for fp16 giving gpu h100 held i in its lag model most nemotron nvidias one onnx out own p95 per provider ran real running runs runtime session sessions shapes sharing speech still t4 tesla transducer was weights while with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.benashby.com/onnxruntime-amx-int8-two-threads/",
+      "title": "ONNX Runtime 1.24.4 mis-decodes an int8 model on AMX Xeons, only at two threads",
+      "description": "On Intel Xeons with AMX (Sapphire Rapids and Emerald Rapids), ONNX Runtime 1.24.4 decodes a dynamically quantised int8 streaming speech-to-text model wrongly when…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>On Intel Xeons with <a href=\"https://www.benashby.com/glossary/amx-vnni/\">AMX</a> (Sapphire Rapids and Emerald Rapids), <a href=\"https://www.benashby.com/glossary/onnx/\">ONNX Runtime</a> 1.24.4 decodes a <a href=\"https://www.benashby.com/glossary/dynamic-quantization/\">dynamically quantised</a> <a href=\"https://www.benashby.com/glossary/quantization/\">int8</a> streaming speech-to-text model wrongly when the…</p>",
+      "_words": "the threads 1 at on two a amx and is model onnx or rapids runtime same with 0 19 24 25 4 6 66 70 8 9 about both corpus cpu decodes dynamically emerald error exactly file fix four generations has in int8 intel intra makes masked off one op output over quantised rate sapphire session shipped slower speech streaming text that three times to when word wrong wrongly xeons",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

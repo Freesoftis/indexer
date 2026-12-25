@@ -1,0 +1,58 @@
+{
+  "url": "https://sleeplessbeastie.eu/index.xml",
+  "posts": [
+    {
+      "link": "https://sleeplessbeastie.eu/2026/12/15/how-to-create-packages-mirror/",
+      "title": "How to create packages mirror",
+      "description": "Create a local Debian Trixie packages mirror using ftpsync to reduce bandwidth usage, speed up package installation, and provide offline access to packages. Note…",
+      "date": "2026-12-15",
+      "topics": [
+        "debian",
+        "package-managers",
+        "packaging"
+      ],
+      "description_html": "<p>Create a local Debian Trixie packages mirror using <em>ftpsync</em> to reduce bandwidth usage, speed up package installation, and provide offline access to packages.</p> Note that…",
+      "_words": "debian to and trixie ftpsync hit http package packages update 1 2 a access all an apt archive bandwidth be but configuration create deb english entire exclude filter including index inrelease installation just limit local mirror mirrored mirrors not note offline older only org polish provide reduce releases secu speed sudo suites that the this translations unstable up usage uses using will",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://sleeplessbeastie.eu/2026/12/08/how-to-fix-the-pycharm-suid-sandbox-helper-error-on-linux/",
+      "title": "How to fix the PyCharm SUID sandbox helper error on Linux",
+      "description": "Fix the PyCharm SUID sandbox helper error on Linux. Try to execute PyCharm. $ bin/pycharm.sh CompileCommand: exclude…",
+      "date": "2026-12-08",
+      "topics": [
+        "security-vulnerabilities",
+        "bugs"
+      ],
+      "description_html": "<p>Fix the PyCharm SUID sandbox helper error on Linux.</p> <p>Try to execute PyCharm.</p> <pre>$ bin/pycharm.sh \n</pre> <pre>CompileCommand: exclude com/intellij/openapi/vfs/impl/FilePartNodeRoot.tr…</pre>",
+      "_words": "c light pycharm 05 12 2026 21 55 com exclude i warn 1028 1489 388 57 58 927 a actiongroup actionstub be bin bool class compilecommand componentstoreimpl createdirectoryproject duplicated error execute filepartnoderoot fix group helper id impl intellij jetbrains linux new newpro o old on openapi python registered sandbox scheme sh should suid tag the to triedescend true try using vfs welcomescreen",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://sleeplessbeastie.eu/2026/12/01/how-to-interactively-execute-command-output-line-by-line/",
+      "title": "How to interactively execute command output line by line",
+      "description": "Use a shell script to generate commands and confirm each one before executing it. Generate commands using a shell script. I am using shell script that will output…",
+      "date": "2026-12-01",
+      "topics": [
+        "command-line",
+        "file-paths"
+      ],
+      "description_html": "<p>Use a shell script to generate commands and confirm each one before executing it.</p> <p>Generate commands using a shell script.</p> I am using shell script that will output com…",
+      "_words": "2026 a it line read script shell to and before commands confirm content draft each executing generate hg md move posts scripts sh using 09 15 1779027833 after am blog changelog command do echo execute how i inspect is longer mv n needed no one output p package post prepare that use while will y",
+      "_counts": {
+        "0": 3,
+        "8": 2,
+        "24": 1
+      }
+    }
+  ]
+}

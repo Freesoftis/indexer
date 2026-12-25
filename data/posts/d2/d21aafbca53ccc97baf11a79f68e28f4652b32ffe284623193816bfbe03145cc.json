@@ -1,0 +1,61 @@
+{
+  "url": "https://anncooperwrites.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://anncooperwrites.com/blog/impostor-syndrome",
+      "title": "Assessing Impostor Syndrome",
+      "description": "Artist: Carleton E. Watkins (American, 1829–1916). Mirror Lake, Yosemite . ca. 1872, printed ca. 1876. Open: The Metropolitan Museum of Art. Artstor.…",
+      "date": "2026-12-15",
+      "topics": [
+        "imposter-syndrome",
+        "art"
+      ],
+      "description_html": " <a href=\"https://jstor.org/stable/community.16000283\"> </a> <p>Artist: Carleton E. Watkins (American, 1829–1916). <em>Mirror Lake, Yosemite</em>. ca. 1872, printed ca. 1876. Open: The Metropolitan Museum of Art. Artstor. <a href=\"https://jstor.org/stable/community.16000283\">https://jstor.org…</a></p>",
+      "_words": "a to i of the ca feel impostor syndrome think we were 16000283 1829 1872 1876 1916 about american art artist artstor at bad but can carleton community dont e expected https its jstor lake level like mean meet metropolitan mirror museum necessarily not open org people perform printed range signal sometimes stable sure talk term that thats thing things use version want watkins where whole yosemite",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://anncooperwrites.com/blog/inktober-drawing",
+      "title": "Inktober Drawings and Short Story Collections",
+      "description": "Gangly © 2026 by Ann Cooper The Crobbler, Little Mr. Muffintoast, Chucks, and Diaper Toddler Jake Parker started Inktober in 2009. It’s a daily drawing challenge…",
+      "date": "2026-11-30",
+      "topics": [
+        "ink",
+        "drawing",
+        "illustration"
+      ],
+      "description_html": " <p>Gangly © 2026 by <a href=\"https://anncooperwrites.com/about\">Ann Cooper</a></p><p>The Crobbler, Little Mr. Muffintoast, Chucks, and Diaper Toddler</p> <p>Jake Parker started <a href=\"https://inktober.com/\">Inktober</a> in 2009. It’s a daily drawing challenge that…</p>",
+      "_words": "i the a and didnt drawings id in inktober its october of prompts share 2009 2026 also ann based because before by challenge chucks cooper crobbler daily diaper done drawing easier follow for gangly give handful it jake little made make month mr muffintoast never on only other parker participants people posting runs so started that their them thought through toddler try were what where work",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://anncooperwrites.com/blog/volvelle",
+      "title": "Volvelle-Powered Blog Browsing",
+      "description": "London: Thos. Lloyd, 1844. Geography: Two Rotating Discs (Volvelles) Showing the Times at Different Places Compared to London, and the Constellations Visible in the…",
+      "date": "2026-11-16",
+      "topics": [
+        "blogging",
+        "geography"
+      ],
+      "description_html": " <a href=\"https://jstor.org/stable/community.24856941\"> </a> <p>London: Thos. Lloyd, 1844. <em>Geography: Two Rotating Discs (Volvelles) Showing the Times at Different Places Compared to London, and the Constellations Visible in the S…</em></p>",
+      "_words": "and a the to an at blog different london new of ring times with 1844 24856941 browsing card collection community compared constellations dates details dimensions discs divided fixed geography giving https in inner interact into is its jstor lloyd mountains on org outer places rivers rotating seasons showing sky spin stable their there thos two use visible volvelle volvelles way wellcome",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

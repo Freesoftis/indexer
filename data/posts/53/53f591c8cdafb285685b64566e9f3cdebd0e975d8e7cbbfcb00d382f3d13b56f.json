@@ -1,0 +1,56 @@
+{
+  "url": "https://blog.jasonsamuels.net/rss",
+  "posts": [
+    {
+      "link": "https://blog.jasonsamuels.net/post/833120119391649792",
+      "title": "Vibe coded replacement for the Dataprep.ai Python library",
+      "description": "I’m sharing a Python script that replaces Dataprep cleaning functions that I’ve incorporated in Power Query data transformation jobs for the past few years. It’s…",
+      "date": "2026-11-12",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<p>I’m sharing a Python script that replaces Dataprep cleaning functions that I’ve incorporated in Power Query data transformation jobs for the past few years. It’s call…</p>",
+      "_words": "cleaning contact in that and data im of py script the a about addition addresses al blogging by called cc charge cleans commons creative dataprep download email few for free functions here i incorporated is it its ive jobs licensing my names nerdy no numbers past phone power provided python query replaces sa sharing some this to tools transformation under up use warranty whatsoever with work years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://blog.jasonsamuels.net/post/830025105216241664",
+      "title": "What I learned in Claude Academy about using AI well",
+      "description": "I’ve spent the past few weeks working through courses in Claude Academy , Anthropic’s free online learning platform. It’s unlike any other technical documentation…",
+      "date": "2026-10-09",
+      "topics": [
+        "ai-in-education",
+        "using-ai",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p>I’ve spent the past few weeks working through courses in <a href=\"https://academy.claude.com/\">Claude Academy</a>, Anthropic’s free online learning platform. It’s unlike any other technical documentation I’ve…</p>",
+      "_words": "and in ive courses is post this about academy ai an anthropics any as been blog but claude clear colleagues communication competencies consumed conversations core critical dist documentation drawing extension few for free helpful how important it its learning llm mechanics my of on online other our past platform secondary skills spent technical that the these thinking through to understanding unlike use using we weeks well with work working",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://blog.jasonsamuels.net/post/828588119954800640",
+      "title": "Super groovy vibe coded Power Query tricks for data conversion",
+      "description": "2026 has been my year with Claude. I’m increasingly leveraging the generative AI tool in multiple aspects of my work, including to help solve complex data modeling…",
+      "date": "2026-09-23",
+      "topics": [
+        "vibe-coding"
+      ],
+      "description_html": "<p>2026 has been my year with Claude. I’m increasingly leveraging the generative AI tool in multiple aspects of my work, including to help solve complex data modeling ch…</p>",
+      "_words": "the to a data from help legacy my neon system with 2026 ai and aspects assistance been both challenges claude client coding com complex constituent contracted conversion crm efficiently for generative has helped im in including incorporating increasingly information its leveraging long media modeling moving multiple of on organization project public shepherd small solve some strange their tool trip vibe was we were work year",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

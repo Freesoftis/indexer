@@ -1,0 +1,57 @@
+{
+  "url": "https://blog.zgp.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.zgp.org/beware-of-the-leopard/",
+      "title": "beware of the leopard",
+      "description": "Previously: No GPC for you (squeak!) But look, you found the notice, didn’t you? Yes, said Arthur, yes I did. It was on display in the bottom of a locked filing…",
+      "date": "2026-12-15",
+      "topics": [
+        "privacy",
+        "mac"
+      ],
+      "description_html": "<p><strong>Previously:</strong> <a href=\"https://blog.zgp.org/no-gpc-for-you-squeak/\">No GPC for you (squeak!)</a></p> <blockquote> But look, you found the notice, didn’t you?<br> Yes, said Arthur, yes I did. It was on display in the bottom of a locked filing cabin…</blockquote>",
+      "_words": "the a on it to yes you in of 1 2027 adams and apple arthur beware bottom but cabinet california comes control did didnt display disused door douglas effect filing find for found galaxy global gpc guide has heres hitchhikers how i implemented into january lavatory leopard little locked look made mandate no notice now previously privacy safa said saying sign squeak stuck they tricky turn was which with",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://blog.zgp.org/more-on-that-upcoming-funding-round-for-the-web/",
+      "title": "more on that upcoming funding round for the web",
+      "description": "Previously: your server will be right with you Ricky Sutton covers Bernanke and the trick Google never wanted revealed . Yes, they got away with it for quite a…",
+      "date": "2026-12-14",
+      "topics": [
+        "financial-losses",
+        "google"
+      ],
+      "description_html": "<p><strong>Previously:</strong> <a href=\"https://blog.zgp.org/your-server-will-be-right-with-you/\">your server will be right with you</a></p> <p>Ricky Sutton covers <a href=\"https://rickysutton.substack.com/p/bernanke-and-the-trick-google-never\">Bernanke and the trick Google never wanted revealed</a>. Yes, they got away with it for quite a while.…</p>",
+      "_words": "they a and 3x lost publishers sutton the us with 1 4 7 986 action ad antitrust are away back be bernanke billion business can cash class coming conduct covers fat for google googles got in it law never now of over payout previously prove publishing quite recover revealed ricky right say seeking server some stacks tech that thats there think to trick under want wanted web what while wider will writes yes you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://blog.zgp.org/mlp-2026-12-08/",
+      "title": "Links for 8 December 2026",
+      "description": "Media helped create the crisis it finds itself in by Michał “rysiek” Woźniak. Media organizations have materially helped create the crisis they currently find…",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": "<p><a href=\"https://rys.io/en/184.html\">Media helped create the crisis it finds itself in</a> by Michał “rysiek” Woźniak. Media organizations have materially helped create the crisis they currently find themsel…</p>",
+      "_words": "and in by the create crisis helped media a about ai amy are audience being companies currently data defence defending door dynamics features find finds for from google have investing it its itself materially michał naive nyc of off opens organizations platforms power private products russian rysiek schools search sector services shut stand strategy taking target tech themselves they to uk uncritical under we wozniak zimmer",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

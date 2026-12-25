@@ -1,0 +1,56 @@
+{
+  "url": "https://www.computerchronicles.blog/rss/",
+  "posts": [
+    {
+      "link": "https://www.computerchronicles.blog/computer-chronicles-revisited-ceases-publication/",
+      "title": "Computer Chronicles Revisited Ceases Publication",
+      "description": "Computer Chronicles Revisited has ceased publication effective immediately. As the year comes to a close, I took a hard look at my business plan and determined it…",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "<p><em>Computer Chronicles Revisited </em>has ceased publication effective immediately. As the year comes to a close, I took a hard look at my business plan and determined it mad…</p>",
+      "_words": "to i of the a chronicles computer project revisited 2027 and appreciate as at business ceased chose close comes continue course determined effective enough financial format forward full hard has have imagined immediately in issued it look made make moving my newsletter no or paying personal plan print publication purchase r re sense simply subscribers subscriptions there this those took viable werent while who year you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.computerchronicles.blog/141/",
+      "title": "Computer Chronicles Revisited 141",
+      "description": "The December 2026 issue of Computer Chronicles Revisited reviews a December 1989 episode on \"Megahertz Mania.\" With the release of a 33 MHz Intel i386DX…",
+      "date": "2026-12-04",
+      "topics": [
+        "computer-history",
+        "computers"
+      ],
+      "description_html": "<p>The December 2026 issue of <em>Computer Chronicles Revisited</em> reviews a December 1989 episode on \"Megahertz Mania.\" With the release of a 33 MHz Intel i386DX microprocesso…</p>",
+      "_words": "of a the 1989 computer december issue on to vendors 2026 33 386 alternate and at based below business can chronicles class clinging co complete corporation cumulus customers download earlier episode focuses hauppauge i386dx in intel island link long mania megahertz mhz microprocessor months n newsletter number offered ohio older pcs pdf release reviews revisited still their this those two upgrades with works y you",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.computerchronicles.blog/transcript-ashton-tate-and-the-fate-of-dbase/",
+      "title": "Transcript — Ashton-Tate and the Fate of dBASE",
+      "description": "Editor's note: In July 2023, I published an episode of Chronicles Revisited Podcast on the history of Ashton-Tate and its signature database manager, dBASE . Below…",
+      "date": "2026-11-20",
+      "topics": [
+        "podcasts",
+        "databases"
+      ],
+      "description_html": "<p><em>Editor's note: In July 2023, I published an episode of </em><a href=\"https://www.computerchronicles.blog/podcast/chronicles-revisited-podcast-009/\">Chronicles Revisited Podcast</a> <em>on the history of Ashton-Tate and its signature database manager, </em>dBASE<em>. Below is…</em></p>",
+      "_words": "the and chronicles i of on podcast revisited episode in that 1983 2002 2023 a aired an ashton below between blog computer database dbase edited editors featured focus for history im individual introduction is its july lightly m manager my note oliva pbs people products published recording reviews s script series signature storie tate this to version welcome which write",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "8": 2,
+        "11": 1
+      }
+    }
+  ]
+}

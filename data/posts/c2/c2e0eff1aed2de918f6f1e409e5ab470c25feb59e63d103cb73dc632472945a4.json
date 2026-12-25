@@ -1,0 +1,63 @@
+{
+  "url": "https://www.vcpreneur.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.vcpreneur.com/blog/nine-years-later-37-cents-on-the-dollar",
+      "title": "Nine Years Later, 37 Cents on the Dollar",
+      "description": "Imagine you committed $1 million to a venture capital fund back in 2017. Over the next few years, the fund called the full amount. It’s now December 2026, and the…",
+      "date": "2026-12-17",
+      "topics": [
+        "investing",
+        "startup-funding",
+        "funding"
+      ],
+      "description_html": "<p>Imagine you committed $1 million to a venture capital fund back in 2017. Over the next few years, the fund called the full amount. It’s now December 2026, and the sam…</p>",
+      "_words": "the to fund you 1 and another first from like million team 000 2017 2026 370 a add amount back backed called capital come committed companies december distributions few full happy hoping imagine in invest investment is its make next now of on over proceeds raising received same second several that they theyve up use venture were when with years youd your youre youve",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "2": 4,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.vcpreneur.com/blog/when-the-checkout-button-acquires-the-store",
+      "title": "When the Checkout Button Acquires the Store",
+      "description": "If you had asked me a year ago who might acquire a Saudi startup that sells used cars online, I would probably have started with the big car dealers in the region. I…",
+      "date": "2026-12-17",
+      "topics": [
+        "payments"
+      ],
+      "description_html": "<p>If you had asked me a year ago who might acquire a Saudi startup that sells used cars online, I would probably have started with the big car dealers in the region. I…</p>",
+      "_words": "a i the have car if in might of that with would acquire added ago allowed and announced asked at bank big buy carly cars checkout couple creative customers dealers december doubt earlier eligible feeling had installments last looking marketplaces me on online options own page particularly partnership payment probably region regional saudi sells started startup startups tamara thi thought to used were who year you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.vcpreneur.com/blog/claude-does-the-building-review-and-coordination-are-still-on-me",
+      "title": "Claude Does the Building. Review and Coordination Are Still on Me.",
+      "description": "I'm a VC who writes code. At Sadu Capital, I build our internal tools. On the side, I built and now run nmbr AI , a communications app, on my own. In both places,…",
+      "date": "2026-12-10",
+      "topics": [
+        "claude",
+        "ai-coding"
+      ],
+      "description_html": "<p>I'm a VC who writes code. At Sadu Capital, I build our internal tools. On the side, I built and now run <a href=\"https://nmbr.ai/ar/\"><strong><u>nmbr AI</u></strong></a>, a communications app, on my own. In both places, Clau…</p>",
+      "_words": "i and the a in my of on at claude code it most run this to way working ai an app as back behind both build built can capital carta coming communications conversation does from go happy idea im internal is keep learned left love nmbr now one our own parts phone places process quite r replit sadu shell side single tools trying two typing use vc was who workspace writes",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "18": 1
+      }
+    }
+  ]
+}

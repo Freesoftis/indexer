@@ -1,0 +1,58 @@
+{
+  "url": "https://treejadey.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://jadey.net/posts/optimised-java-version/",
+      "title": "Using Java 25 to make Minecraft run just a bit faster",
+      "description": "Since versions of 1.20.5 and higher, Minecraft started to require Java 21. After Minecraft v26.1, the Java requirement got boosted to Java 25. Java 25 has added some…",
+      "date": "2026-07-17",
+      "topics": [
+        "java",
+        "gaming"
+      ],
+      "description_html": "<p>Since versions of 1.20.5 and higher, Minecraft started to require Java 21. After Minecraft v26.1, the Java requirement got boosted to Java 25.</p> <p>Java 25 has added some…</p>",
+      "_words": "java of the xx 1 25 a arguments command it line minecraft to 20 21 5 about added advantage after and are bit boosted can course different does enables experimental game got has heres higher how im in is make newer require requirement run since smoother some started take talking technical terms that them unlockexperimentalvmoptions usecompactobjectheaders usezgc v26 version versions what which you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jadey.net/posts/distro-yapping/",
+      "title": "That is not a Linux distro. It is a config.",
+      "description": "Ubuntu and Debian are distros. Fedora Atomic and Bazzite are distros. Arch is a distro, CachyOS is a distro. But they're not the same. Ubuntu has a similar workflow…",
+      "date": "2025-09-25",
+      "topics": [
+        "linux",
+        "arch-linux",
+        "fedora"
+      ],
+      "description_html": "<p>Ubuntu and Debian are distros.</p> <p>Fedora Atomic and Bazzite are distros.</p> <p>Arch is a distro, CachyOS is a distro.</p> <p>But they're not the same.</p> <p>Ubuntu has a similar workflow t…</p>",
+      "_words": "and the bazzite same a atomic but fedora is not theyre are debian distro distros has to ubuntu about always apt arch at be between both cachyos compatible difference different even example for have it just kinds manager of package settings similar software supposed time well what whats with workflow",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "11": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://jadey.net/posts/sharex-cqp/",
+      "title": "Constant quantization (CQP) in ShareX",
+      "description": "TL;DR Enable custom commands and replace the normal CBR bitrate setting, which is like: -b:v 6000k With: -rc constqp - cq 24 -rc constqp enables CQP -cq 24 sets the…",
+      "date": "2024-12-06",
+      "topics": [],
+      "description_html": "<h1><a href=\"https://jadey.net/posts/sharex-cqp/#tl-dr\">TL;DR</a></h1> <p>Enable custom commands and replace the normal CBR bitrate setting, which is like:</p> <pre><code>-b:v 6000k</code></pre> <p>With:</p> <pre><code>-rc constqp -cq 24</code></pre> <ul> <li><code>-rc constqp</code> enables CQP</li> <li><code>-cq 24</code> sets the qu…</li></ul>",
+      "_words": "the 24 a bitrate cqp is of which and constqp cq fan im or quality quantization rc setting to 6000k an b basically big bigger cbr commands constant custom dr each enable enables even exactly file for high i increases like love maintain normal parameter recordings reduces replace second sets similar sizes small story tl v variable vide video why with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "8": 2,
+        "19": 1
+      }
+    }
+  ]
+}

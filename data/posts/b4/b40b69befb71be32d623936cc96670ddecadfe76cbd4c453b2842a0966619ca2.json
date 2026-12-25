@@ -1,0 +1,63 @@
+{
+  "url": "https://pauldix.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://pauldix.com/elements-of-a-software-factory",
+      "title": "Elements of a Software Factory",
+      "description": "There’s been a lot of chatter recently about if software factories are a thing, if the term even means anything, and if they’ll continue to exist as a concept or…",
+      "date": "2026-12-15",
+      "topics": [
+        "software-factories",
+        "industry"
+      ],
+      "description_html": "<p>There’s been a lot of chatter recently about if software factories are a thing, if the term even means anything, and if they’ll continue to exist as a concept or just…</p>",
+      "_words": "a and the if that to about concept exist get i is just of or thing think anything architecture are argue as been but by chatter coming common components continue do even evolve factories factory going harness im into itll like lot means model not other over really recently refined set software some something subsumed t term theres theyll two use want we what whether will word year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://pauldix.com/reflections-on-uneven-ai-dispersion",
+      "title": "Reflections on uneven AI dispersion",
+      "description": "I was on vacation last week in São Tomé and Príncipe, a small two island nation off the western coast of Central Africa. I usually take vacations to somewhere remote…",
+      "date": "2026-12-02",
+      "topics": [
+        "singularity",
+        "ai-and-math",
+        "riemann-hypothesis"
+      ],
+      "description_html": "<p>I was on vacation last week in São Tomé and Príncipe, a small two island nation off the western coast of Central Africa. I usually take vacations to somewhere remote…</p>",
+      "_words": "the was and i of a in math week 4 9 about africa after ai another are breakthrough but central coast could different driven exploding firmly grh hypothesis internet into island it last like meanwhile nation news now off on one part place principe remote riemann sao seemed singularity small somewhere specifically take thanksgiving that this time to tome two usually vacation vacations vnp vp we western what with ω",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://pauldix.com/i-built-an-email-service",
+      "title": "I built an email service, or, why the bar for software is going up",
+      "description": "I recently put this site up and wanted the ability to let people subscribe to getting an email notification for when I write something new. This would be an email…",
+      "date": "2026-11-15",
+      "topics": [
+        "email",
+        "notifications"
+      ],
+      "description_html": "<p>I recently put this site up and wanted the ability to let people subscribe to getting an email notification for when I write something new. This would be an email bla…</p>",
+      "_words": "to this a i that an and email for month one site the up wanted 20 ability after approximately at be blast both cloudflare difficult failed feels four from get getting going happened have hiccups let list new notification of out people pick price put recently recommended service set shockingly small some someone something subscribe those thread time times very was wasnt when which would write",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "url": "https://blog.manganin.dev/rss/",
+  "posts": [
+    {
+      "link": "https://blog.manganin.dev/blog/reinventing-issue-tracking/",
+      "title": "Reinventing issue tracking: Local-first and Git-native",
+      "description": "A core ingredient of collaboration is a shared issue tracking environment. When I went to design issue tracking for Manganin, I already had some requirements in…",
+      "date": "2026-09-15",
+      "topics": [
+        "git",
+        "version-control"
+      ],
+      "description_html": "<p>A core ingredient of collaboration is a shared issue tracking environment. When I went to design issue tracking for Manganin, I already had some requirements in mind.</p>…",
+      "_words": "a the in of to be but for git i is issue issues it tool tracking against already and backing bolting choice class collaboration core data database design environment fighting had ingredient intr introduces isnt lock manage manganin method mind not obvious on playing postgres powerful requirements shared should some standard stored strengths that vendor versioning way went when whole would",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://blog.manganin.dev/blog/tools-matter/",
+      "title": "Manganin: tools matter",
+      "description": "Manganin is a Git forge written in Zig . It's a reimagining of what modern source code management could be if we compromise on nothing. It is named after an alloy of…",
+      "date": "2026-07-25",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": "<p><a href=\"https://codeberg.org/Loweg/manganin\">Manganin</a> is a <a href=\"https://en.wikipedia.org/wiki/Forge_(software)\">Git forge</a> written in <a href=\"https://ziglang.org/\">Zig</a>. It's a reimagining of what modern source code management could be if we compromise on nothing. It is named after an alloy of m…</p>",
+      "_words": "in of a is code its on source the with after alloy an and are be burned changes compromise constant copper correlated could effort electrical ever forge getting git how if invested it lines maintainers making management manganese manganin modern more much named necessarily not nothing now number open or out pr quality quite reimagining remains resistivity runs t temperature than that tree trust vouch was we what world written zig",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

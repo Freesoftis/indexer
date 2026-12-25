@@ -1,0 +1,60 @@
+{
+  "url": "https://admcpr.com/rss/",
+  "posts": [
+    {
+      "link": "https://admcpr.com/fresher-lemonade-cli-tips-and-tricks/",
+      "title": "Fresher Lemonade: CLI tips and tricks",
+      "description": "I've written before about getting started using Lemonade for local AI with VSCode and OpenClaw . Today I want to run through the CLI commands I use to get the most…",
+      "date": "2026-10-16",
+      "topics": [
+        "using-ai",
+        "command-line"
+      ],
+      "description_html": "<p>I've written before about getting started using <a href=\"https://lemonade-server.ai/?ref=admcpr.com\">Lemonade</a> for local AI with <a href=\"https://admcpr.com/easy-local-copilot-with-vs-code-and-lemonade/\">VSCode</a> and <a href=\"https://admcpr.com/local-agents-with-lemonade-and-openclaw/\">OpenClaw</a>. Today I want to run through the CLI commands I use to get the most out…</p>",
+      "_words": "the lemonade list to with a all and can cli custom i install models of on today using you about ai approved at available before beginning benchmarking browse but commands cpp for from get getting installing ive lets llama local more most my openclaw out run see so start started that them through use versions vscode want we website were whats written",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://admcpr.com/easy-local-copilot-with-vs-code-and-lemonade/",
+      "title": "Easy local Copilot with VS Code and Lemonade",
+      "description": "Not so long ago I wrote a guide on how to get GitHub Copilot running with a local model in Visual Studio Code. Since then Copilot subscriptions have got much more…",
+      "date": "2026-09-07",
+      "topics": [
+        "ai-coding",
+        "hardware-hacking"
+      ],
+      "description_html": "<p>Not so long ago I wrote a guide on how to get GitHub Copilot running with a local model in Visual Studio Code. Since then Copilot subscriptions have got much more exp…</p>",
+      "_words": "a and copilot got its local much of 16gb an guide have if more ram running so with 12gb ago at code computer easier expensive for get getting github go has here how i in least like long mac macos model models modern need not on operating or pc powerful relatively seems since studio stuff subscriptions system then time to up updated visual vram w we wrote youll",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "8": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://admcpr.com/local-agents-with-lemonade-and-openclaw/",
+      "title": "Local Agents with Lemonade and OpenClaw",
+      "description": "I've written before about running GitHub Copilot coding assistant with local models on Windows and Linux . Autonomous agents let us take a step up from working on a…",
+      "date": "2026-07-20",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>I've written before about running GitHub Copilot coding assistant with local models on <a href=\"https://admcpr.com/local-github-copilot-with-lemonade-server-on-windows/\">Windows</a> and <a href=\"https://admcpr.com/local-github-copilot-with-lemonade-server-on-linux/\">Linux</a>. </p><p>Autonomous agents let us take a step up from working on a ta…</p>",
+      "_words": "to on or a agents copilot keep of one the with you your about agent allowing an and assistant autonomous before but can chatgpt claude cloud coding collaborate collaboration costs data do down else everything finding for from github hell hosted if in ive just let linux local locally many models more options other out private run running something step take task tasks up us use want we what while windows working written",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "13": 1
+      }
+    }
+  ]
+}

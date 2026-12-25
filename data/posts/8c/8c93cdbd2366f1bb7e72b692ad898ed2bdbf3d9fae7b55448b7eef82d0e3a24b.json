@@ -1,0 +1,58 @@
+{
+  "url": "https://rolisz.ro/rss/",
+  "posts": [
+    {
+      "link": "https://rolisz.ro/2026/it-was-nice-talking-to-me/",
+      "title": "It was nice talking to me",
+      "description": "LLMs are good at predicting the next word. But are they good at predicting my next word? To explore this, I built \"rolisz_bot\", where I finetuned open weight models…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-writing",
+        "llms"
+      ],
+      "description_html": "<p>LLMs are good at predicting the next word. But are they good at predicting <strong>my</strong> next word?</p><p>To explore this, I built \"rolisz_bot\", where I finetuned open weight models on…</p>",
+      "_words": "i the and are my next a at but conversations good of on predicting word 12 180k about across all bot built claude codex coding dataset done english experiment explore finetuned from generated hungarian languages llms messages models mostly neon open paragraphs regularly reviews rolisz romanian some speak subset take that there they this three to was weight were whatsapp where with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://rolisz.ro/2026/marginalia-comments-on-the-sides/",
+      "title": "Marginalia: comments on the sides",
+      "description": "Last month at the Lightning Hackathon at the Oradea Fortress (which was really cool, you should come next time !), I made a little thing: Marginalia , a tool to help…",
+      "date": "2026-11-17",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>Last month at the Lightning Hackathon at the Oradea Fortress (which was really cool, you should come <a href=\"https://www.makeitinoradea.ro/events/lightning-hackathon-2?ref=rolisz.ro\">next time</a>!), I made a little thing: <a href=\"https://marginalia.rolisz.ro/?ref=rolisz.ro\">Marginalia</a>, a tool to help ed…</p>",
+      "_words": "the a but to you ai at help marginalia tool writing your and angle as being better come cool daimons dont each edit feedback fortress gi give gives hackathon human i in interested it keeping keeps last lightning likes little llms look made make month next nobodytm notes of or oradea over read really should side slop so specific they thing this time various voice was what which while with wrote",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://rolisz.ro/2026/it-took-me-4-months-to-build-a-todo-app-with-ai/",
+      "title": "It Took Me 4 Months to Build a Todo App With AI",
+      "description": "With everyone doing agentic coding now, you see all kinds of fancy setups, with all kinds of complex skills, then loop engineering, Gas Town, \"dark software…",
+      "date": "2026-11-03",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>With everyone doing agentic coding now, you see all kinds of fancy setups, with all kinds of complex skills, then loop engineering, Gas Town, \"dark software factories…</p>",
+      "_words": "of the all at coding give i kinds then with a about actually advanced agentic ai and any are ask assisted beginning but comes complex couple dark do doing engineering everyone factories fairly fancy finished for gas hours humans in input involved is iv later loop me my not now out part people process product see setup setups since skills software some sometimes stuff supposedly that they town trainings vanilla where you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

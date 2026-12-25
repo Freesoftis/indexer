@@ -1,0 +1,54 @@
+{
+  "url": "https://florisdh.nl/index.xml",
+  "posts": [
+    {
+      "link": "https://florisdenhengst.github.io/posts/2026/",
+      "title": "2026",
+      "description": "My academic year 2026 New job Assistant professor at Human Movement Sciences, Vrije Universiteit Amsterdam , since 1 November 2026 Award Marco Ramoni Best Paper…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<h1>My academic year 2026</h1> <h2>New job</h2> <ul> <li><a href=\"https://florisdh.nl/posts/assistant_prof/\">Assistant professor</a> at <a href=\"https://vu.nl/en/about-vu/faculties/faculty-of-behavioural-and-movement-sciences/more-about/research-human-movement-sciences\">Human Movement Sciences, Vrije Universiteit Amsterdam</a>, since 1 November 2026</li> </ul> <h2>Award</h2> <ul> <li><a href=\"https://aime26.aimedicine.info/awards/\">Marco Ramoni Best Paper Award</a>…</li></ul>",
+      "_words": "2026 addressing aime and at award data for in incomplete life of prediction quality survival 1 5 a academic amsterdam assistant best cancer case classification conformal hierarchical human interpret job marco movement my neurips new november page pancreatic paper papers professor project quantile ramoni regression sciences since study symbolic the tmlr universiteit vrije year",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://florisdenhengst.github.io/posts/hierarchical-conformal-classification/",
+      "title": "Hierarchical Conformal Classification",
+      "description": "Our paper on providing reliable neuro-symbolic classification by combining search and learning based on conformal prediction has been accepted at NeurIPS 2026 . I…",
+      "date": "2026-11-10",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>Our paper on providing reliable neuro-symbolic classification by combining search and learning based on conformal prediction has been accepted at <a href=\"https://neurips.cc/virtual/2026/loc/paris/poster/150172\">NeurIPS 2026</a>. I will…</p>",
+      "_words": "the neurips 2026 and has in learning of on to academic accepted accompanying are artificial at based be been by can classification combining computational conferences conformal dedicated edition find for gr groundbreaking here i intelligence is it machine neuro neuroscience not one our paper paris poster prediction premier presented presenting providing reliable research search speed symbolic those up webpage will worlds you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://florisdenhengst.github.io/posts/assistant_prof/",
+      "title": "Assistant Professor Human Movement Sciences",
+      "description": "As of now I am part of the department of Human Movement Sciences at Vrije Universiteit Amsterdam I am happy to support this department with respect to data science…",
+      "date": "2026-11-01",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "description_html": "<p>As of now I am part of the department of <a href=\"https://vu.nl/en/about-vu/faculties/faculty-of-behavioural-and-movement-sciences/more-about/research-human-movement-sciences\">Human Movement Sciences</a> at Vrije Universiteit Amsterdam</p> <p>I am happy to support this department with respect to data science an…</p>",
+      "_words": "to and human i in of a am centric department sports this which with additionally ai amsterdam application applications as at continue data develop dive domain exciting focus for grounded happy has health highly hope into is its me movement new now on part physical prevention reality rehabilitation reinforcemen research respect science sciences strong support the ultimately universiteit vrije",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    }
+  ]
+}

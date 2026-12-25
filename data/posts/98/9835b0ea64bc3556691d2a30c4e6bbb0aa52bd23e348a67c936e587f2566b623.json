@@ -1,0 +1,22 @@
+{
+  "url": "https://mildlyverbose.mataroa.blog/rss/",
+  "posts": [
+    {
+      "link": "https://mildlyverbose.mataroa.blog/blog/come-one-come-all-to-the-spectacular-corporate-ai-circus/",
+      "title": "Come One Come All to the Spectacular Corporate AI Circus",
+      "description": "It began innocently enough. Over the past two years I’ve observed my company discover AI. Or rather, discover the performance of AI adoption. C-suite started paying…",
+      "date": "2026-03-05",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>It began innocently enough.</p> <p>Over the past two years I’ve observed my company discover AI. Or rather, discover the <em>performance</em> of AI adoption. </p> <p>C-suite started paying l…</p>",
+      "_words": "ai the of began c discover enough it to a adoption all an as assertions circulating commissioned company corporate department develop did driven fomo form global grandiose hands hype impending in initiative innocently innovation ive lip meetings my observed officially or over past paying performance procuring promises rather rippled service so soon started suite suites swelled they through tools two years zeitgeist",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    }
+  ]
+}

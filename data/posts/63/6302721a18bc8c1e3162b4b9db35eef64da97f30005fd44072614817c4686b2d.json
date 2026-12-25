@@ -1,0 +1,61 @@
+{
+  "url": "https://www.artlapinsch.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.artlapinsch.com/trademark/",
+      "title": "How to File an EU Trademark with Claude",
+      "description": "In 2015, a hidden trademark killed our startup's name before we'd even launched it. My co-founders and I were brainstorming a name for our baby - a recruitment…",
+      "date": "2026-04-13",
+      "topics": [
+        "startups"
+      ],
+      "description_html": "<p>In 2015, a hidden trademark killed our startup's name before we'd even launched it. </p><p>My co-founders and I were brainstorming a name for our baby - <a href=\"https://www.artlapinsch.com/remote-lessons/\">a recruitment market…</a></p>",
+      "_words": "a our and name in it recruitment startup the to trademark us we 2015 an arrived at baby base before brainstorming by co counsel database even explanatory find for found founders helped hidden i issue jobs killed launched legal ling local marketing mascot my office patent platform possible product pto ran scout scoutling searched self signify since sp startups suffix they users wed were",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.artlapinsch.com/ai-slop/",
+      "title": "Help! AI Thinks I'm AI.",
+      "description": "Yesterday, while in bed with my laptop on my belly, I browsed HackerNews. One post caught my attention: LLM Writing Tropes.md 👀 I write online. I hate AI slop. TELL.…",
+      "date": "2026-03-09",
+      "topics": [
+        "ai-writing",
+        "ai-slop",
+        "llms"
+      ],
+      "description_html": "<p>Yesterday, while in bed with my laptop on my belly, I browsed HackerNews.</p><p>One post caught my attention: <a href=\"https://news.ycombinator.com/item?id=47291513&amp;ref=artlapinsch.com\"><strong>LLM Writing Tropes.md</strong></a> 👀<br>I write online. I hate AI slop. TELL. ME…</p>",
+      "_words": "i my the a llm file like markdown that thats tropes write ai an and attention avoid bed belly browsed can caught choices collection cool created creator didnt e hackernews hate himsel in laptop md me minute more of on one online post process quite robotic site slop so someone something sound sounding stylistic tell this thought to use visited wait went while with wow writing yesterday you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.artlapinsch.com/beer/",
+      "title": "What Becoming a Beer Sommelier Has Taught Me About Everything (Part 1)",
+      "description": "In 2022, I traveled to Bavaria to become a certified Beer Sommelier 🍺 This is my story of the Why, How, and What of this ridiculous journey. Impressions from the…",
+      "date": "2025-07-16",
+      "topics": [
+        "beer"
+      ],
+      "description_html": "<p>In 2022, I traveled to Bavaria to become a certified Beer Sommelier 🍺</p><p>This is my story of the Why, How, and What of this ridiculous journey.</p><p>Impressions from the Beer S…</p>",
+      "_words": "of to a beer and brewing my sommelier the this 1 2 20 2022 3 4 5 6 80 almost aroma bavaria bavarian become bigol birds bottom cellar certified co2 dishe due explainer eye food from hops how i impressions in is journey left most napkin on one our out pairing passed poisoning practically preparation ridiculous right samples story tanks theoretically top training traveled us view what where why",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://chromic.org/index.xml",
+  "posts": [
+    {
+      "link": "https://chromic.org/blog/jftui-alpine325-libmpv/",
+      "title": "jftui on Alpine Linux 3.25",
+      "description": "Update : I found the \"delete permanently\" option in Gitlab so I clicked that, then re-forked the \"aports\" repo. I had tried to `git pull` from upstream into a local…",
+      "date": "2026-12-06",
+      "topics": [
+        "git",
+        "gitlab"
+      ],
+      "description_html": " <u>Update</u>: I found the \"delete permanently\" option in Gitlab so I clicked that, then re-forked the \"aports\" repo. I had tried to `git pull` from upstream into a local co…",
+      "_words": "my the 2 i to update but found jftui was 25 3 5 6 a about after against alpine and aports been clicked compiled complaining copy delete fatal for fork forked from git gitlab had has in into it its just late launch libmpv liking linux local long merge merged needs option package permanently pkgrel please program pull re recompile repo request so taking that then too tried upgrading upstream version wouldnt",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://chromic.org/blog/qutebrowser-alpine325-wayland/",
+      "title": "qutebrowser with wayland on Alpine Linux 3.25",
+      "description": "After upgrading to Alpine Linux 3.25, my qutebrowser failed to…",
+      "date": "2026-12-05",
+      "topics": [
+        "wayland"
+      ],
+      "description_html": " <p>After upgrading to Alpine Linux 3.25, my <a href=\"https://qutebrowser.org/\">qutebrowser</a> failed to launch…</p>",
+      "_words": "the by to 25 3 after alpine could email failed find fixed i in installing issue launch linux my not package platform plugin qt qt6 qtwayland qutebrowser reply upgrading wayland with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://chromic.org/blog/ghoti-stu/",
+      "title": "Ghoti Stu",
+      "description": "I didn’t think I would write about gas stations more than once when wrote that first post . This will be the third time now. Unlike the first two , however, this one…",
+      "date": "2026-11-15",
+      "topics": [
+        "buttons",
+        "pumps"
+      ],
+      "description_html": " <p>I didn’t think I would write about gas stations more than once when wrote that <a href=\"https://chromic.org/blog/advertising-causes/\">first post</a>. This will be the third time now.</p> <p>Unlike the first <a href=\"https://chromic.org/blog/beaf-stu/\">two</a>, however, this one is…</p>",
+      "_words": "the i a first gas in noticed one other than they this to about absence and be buttons by changed closer cynic didnt dont enshittified even for go had however im is large me mole more mostly nearby no now of often once ones physical positive post pumps reason station stations stopped that their them thing think third time two unlike usually was way whack what when will wondered would write wrote",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

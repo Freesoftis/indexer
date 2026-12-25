@@ -1,0 +1,54 @@
+{
+  "url": "https://www.amyworrall.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.amyworrall.com/blog/building-mac-app-help-books",
+      "title": "Building Mac app Help Books.",
+      "description": "For all my Mac apps of any notable complexity, I like to include a comprehensive (hand-written!) user manual. See the Octavo user manual and McKinley user manual for…",
+      "date": "2026-10-16",
+      "topics": [
+        "mac",
+        "documentation"
+      ],
+      "_words": "the for help app manual user a and as documentation i in is on see these all also any apple apples apps at authoring available book books complexity comprehensive days examples from hand if include like look mac macos making mckinley menu my notable octavo of old open openable page pretty relevant such that tips to url website written you youll",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.amyworrall.com/blog/previewing-sf-symbols-with-apples-own-renderer",
+      "title": "Previewing SF Symbols with Apple's own renderer",
+      "description": "McKinley, the SF Symbols editor I've been building, has a preview panel. Its job is specifically to show you how Apple's rendering engine will display your symbol.…",
+      "date": "2026-08-03",
+      "topics": [
+        "rendering"
+      ],
+      "_words": "a apples has its rendering sf symbol symbols the to will your adjustments amount and apis applies back be been behind building canvas changes display does editor engine from hierarchical how important interpolates is it ive job ladders masters mckinley mckinleys my nine o opacity optical own panel preview renderer resolves show size so some specifically sure surprising their three user uses way weights with work you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.amyworrall.com/blog/automating-mac-app-screenshots",
+      "title": "Automating Mac app screenshots",
+      "description": "I’ve had a few people asking me how I automate taking screenshots of my Mac app for imposing PDFs, Octavo (now live on the Mac app store!). So I thought I’d write a…",
+      "date": "2026-02-27",
+      "topics": [
+        "screenshots"
+      ],
+      "_words": "app the a applicationdidfinishlaunching few for i its mac on screenshots so taking anotification appdelegate argument asking automate be behaviour best can checks configures func had helpful how id if imposing in it itself ive knows launch live me mode my not now octavo of pdfs people screenshot screenshotmodecontroller store swift things thought up via write youre",
+      "_counts": {
+        "0": 5,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

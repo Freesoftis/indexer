@@ -1,0 +1,51 @@
+{
+  "url": "https://www.leonarddavid.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.LeonardDavid.com/innovative-breakthrough-space-ideas-announced/",
+      "title": "Innovative, Breakthrough Space Ideas Announced",
+      "description": "What does a protective therapy for deep space astronauts, hopping robots, a Moon-based optical Imaging Interferometer,…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<a href=\"https://www.LeonardDavid.com/innovative-breakthrough-space-ideas-announced/\"></a>What does a protective therapy for deep space astronauts, hopping robots, a Moon-based optical Imaging Interferometer, a…",
+      "_words": "of a and for life advanced agnostic an are astronauts awardees backed based by common concepts continued creative deep detect does eleven finder forms future have hopping ideas imaging in innovative interferometer mars moon nasas niac novel on optical part program protective robots space support therapy they to unfamiliar what",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.LeonardDavid.com/earth-music-theater-spotlights-flight-path-panorama/",
+      "title": "Earth Music Theater Spotlights Flight Path Panorama",
+      "description": "Jessica Meir is a free-floating astronaut photographer. Thanks to Meir, the rich colors viewed along the International…",
+      "date": "2026-12-18",
+      "topics": [
+        "music",
+        "musicians"
+      ],
+      "description_html": "<a href=\"https://www.LeonardDavid.com/earth-music-theater-spotlights-flight-path-panorama/\"></a>Jessica Meir is a free-floating astronaut photographer. Thanks to Meir, the rich colors viewed along the International Spac…",
+      "_words": "the to meir space was a aboard africa along as astronaut astronauts colors composed earth equilibrio flight floating free from himself imagined in international is jessica mario mongolia music musician of orbit path photographer quiroga quirogas recorded recording rich scenery serene set station thanks viewed were",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.LeonardDavid.com/spacex-details-starship-flight-16-objectives-projected-launch-date-december-20/",
+      "title": "SpaceX Details Starship Flight 16 Objectives – Projected Launch Date December 20",
+      "description": "The SpaceX Starship is being prepared for Flight 16, launching as soon as Sunday, December 20, pending…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<a href=\"https://www.LeonardDavid.com/spacex-details-starship-flight-16-objectives-projected-launch-date-december-20/\"></a>The SpaceX Starship is being prepared for Flight 16, launching as soon as Sunday, December 20, pending regulatory…",
+      "_words": "launch 20 and as attempts december on the we 00 16 21 22 3 4 75 approval are at before being central currently down flight for is january launching m minute open p pending prepared regulatory resume soon spacex stand starship sunday targeting texas time will window would",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    }
+  ]
+}

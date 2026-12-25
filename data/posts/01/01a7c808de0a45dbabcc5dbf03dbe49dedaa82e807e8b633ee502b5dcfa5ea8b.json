@@ -1,0 +1,56 @@
+{
+  "url": "https://anguscheng.com/index.xml",
+  "posts": [
+    {
+      "link": "https://anguscheng.com/post/i-walked-to-tai-koo-shing/",
+      "title": "I walked to Tai Koo Shing",
+      "description": "Two days ago I walked…",
+      "date": "2026-12-15",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "<p>Two days ago I walked fro…</p>",
+      "_words": "tai ago days from hang hello house i in koo my road shing to two walked",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://anguscheng.com/post/2026-10-08-my-app-ideas-volume-3/",
+      "title": "My App Ideas Volume 3",
+      "description": "HugoHost.com Most of the blogs I run are Hugo blogs. I like the speed they load at. However I do not like writing blogs in…",
+      "date": "2026-10-08",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<h3>HugoHost.com</h3> <p>Most of the blogs I run are Hugo blogs. I like the speed they load at. However I do not like writing blogs in m…</p>",
+      "_words": "i blogs like a and at hugo id the writing already an app are better blog can cantonese cantoread choose com do exist get github help however hugohost in interface is load login markdown may me most much my not of posts rather reading repos run speed then they this to use web website what where with write",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://anguscheng.com/post/2026-09-29-my-app-ideas-volume-2/",
+      "title": "My App Ideas Volume 2",
+      "description": "FFmpeg + LLM FFmpeg is an really useful command line tool. Sadly it’s hard to remember all the commands. As a user I’d rather type in what I want, and then get an…",
+      "date": "2026-09-29",
+      "topics": [
+        "videos",
+        "web-video"
+      ],
+      "description_html": "<h3>FFmpeg + LLM</h3> <p>FFmpeg is an really useful command line tool. Sadly it’s hard to remember all the commands. As a user I’d rather type in what I want, and then get an LLM…</p>",
+      "_words": "to this a i the an as command ffmpeg in its llm run then type 45 480p all and be browser but can commands correct could degrees did difficulties doing easier figure get grayscale great hard have id if into is it itd join just like line local lot now of offline out ran rather really remember resize rotate sadly these things think together tool try useful user users video videos want what",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

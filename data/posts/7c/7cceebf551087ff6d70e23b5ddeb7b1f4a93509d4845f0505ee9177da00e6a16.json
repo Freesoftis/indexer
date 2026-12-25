@@ -1,0 +1,61 @@
+{
+  "url": "https://www.tunbury.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.tunbury.org/2026/12/14/week-50/",
+      "title": "Notes from week 50",
+      "description": "This week, the Macs moved to Cambridge, and day10 ’s base images now refresh daily rather than weekly. The other day10 work was mostly finishing the base-package…",
+      "date": "2026-12-14",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>This week, the Macs moved to Cambridge, and <code>day10</code>’s base images now refresh daily rather than weekly. The other <code>day10</code> work was mostly finishing the base-package compa…</p>",
+      "_words": "the a now to and base cambridge day10 have in macs on out than 04 26 been cae centre comparison core daily data dns doom doris finishing four fun hardcaml has images includes its kernel location mac minis mostly move moved moving names need new newer of old other own package post rather refresh risc runs s side since temporary their they this turned ubuntu under v was week weekly which work written",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.tunbury.org/2026/12/10/hardcaml-rv32im/",
+      "title": "Doom on an RV32IM core in Hardcaml",
+      "description": "After ZINC , the Nexys A7 was still on my desk, so I tried something frivolous. The ZINC core runs at 50 MHz, roughly a 486-class clock, and Doom was playable on a…",
+      "date": "2026-12-10",
+      "topics": [
+        "risc-v",
+        "fpgas"
+      ],
+      "description_html": "<p>After <a href=\"https://www.tunbury.org/2026/12/02/zinc-fpga/\">ZINC</a>, the Nexys A7 was still on my desk, so I tried something frivolous. The ZINC core runs at 50 MHz, roughly a 486-class clock, and Doom was playable on a 486…</p>",
+      "_words": "the and a doom in on was zinc 486 core hardcaml is so 50 a7 after at bridge built caches class clock controller cores could ddr2 desk doing doomgeneric dooms fork fpga frivolous gpl ground had i id interest it loader mhz my nexys only ozkl playable portable released reusing risc roughly run runs soft something source still that tried trodden uart under v well what written",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "8": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.tunbury.org/2026/12/07/week-49/",
+      "title": "Notes from week 49",
+      "description": "Most of this week was day10 again, checking results that differed from OBuilder’s for reasons unrelated to the package. The ocaml.org crawler fix was merged and…",
+      "date": "2026-12-07",
+      "topics": [
+        "ocaml",
+        "bugs"
+      ],
+      "description_html": "<p>Most of this week was <code>day10</code> again, checking results that differed from OBuilder’s for reasons unrelated to the package. The ocaml.org crawler fix was merged and deplo…</p>",
+      "_words": "the ocaml day10 failed 0 4 and obuilders of package was were 12 14 2 27 32 5 72 a again against as base because bit checking conf crawler deployed differed errors fix for from genuine gtk3 images jobs macos merged mkdir most needing nightly on org owebview playbooks problems reached reasons results some stale such sys tests that there this to unrelated upstream variety we week wide with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

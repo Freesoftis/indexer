@@ -1,0 +1,61 @@
+{
+  "url": "https://alphasec.io/rss/",
+  "posts": [
+    {
+      "link": "https://alphasec.io/self-host-paseo-hub-on-railway-to-run-coding-agents/",
+      "title": "Self-Host Paseo Hub on Railway to Run Coding Agents",
+      "description": "Paseo is an open-source app for running coding agents like Claude Code, Codex and OpenCode on your own machines. Once you run more than one agent, you end up…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p><a href=\"https://paseo.sh/?ref=alphasec.io\">Paseo</a> is an open-source app for running coding agents like Claude Code, Codex and OpenCode on your own machines. Once you run more than one agent, you end up juggling…</p>",
+      "_words": "and on paseo you your a agent an coding hub in is one them agents all app assign automation away claude clis code codex comment desk desktop end for from github issue its juggling laptop layer like linear lose machines mention more of once open opencode or own phone place puts run running separate slack source starts step terminals than ticket track up web when worktrees",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://alphasec.io/ai-pentesting-agents-in-the-wild-what-my-honeypot-saw/",
+      "title": "AI Pentesting Agents in the Wild: What My Honeypot Saw",
+      "description": "In late October 2026, the Google Threat Intelligence Group (GTIG) and Mandiant published ARTEX and Friends: Enter Agentic Offensive Frameworks . It documents…",
+      "date": "2026-12-08",
+      "topics": [
+        "security",
+        "ai-security"
+      ],
+      "description_html": "<p>In late October 2026, the Google Threat Intelligence Group (GTIG) and Mandiant published <a href=\"https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks?ref=alphasec.io\"><em>ARTEX and Friends: Enter Agentic Offensive Frameworks</em></a>. It documents multiple…</p>",
+      "_words": "and the agentic artex frameworks open threat 2026 a about abusing actors actually at cairn chain compares curious differently do documents enter exploitation friends google group gtig hexstrike hit how in intelligence internet it late like live machine made mandiant me multiple october offensive on once pentagi pentesting published reconnaissance report source speed target their these they together tools traffic what which",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://alphasec.io/addressing-cloud-security-risks-part-5-sensitive-data-disclosure/",
+      "title": "Cloud Security Risks: Part 5 - Sensitive Data Disclosure",
+      "description": "Each of the other four risks can end in sensitive data disclosure. A misconfigured bucket, a stolen credential or an over-granted permission does the most damage…",
+      "date": "2026-12-07",
+      "topics": [
+        "startups",
+        "data-privacy",
+        "cloud"
+      ],
+      "description_html": "<p>Each of the other four risks can end in sensitive data disclosure. A misconfigured bucket, a stolen credential or an over-granted permission does the most damage when…</p>",
+      "_words": "the a of risks startups cloud data it most or security than they this 5 an and bucket can collect credential customer damage disclosure does each early end exposes final five following for four granted in information into is ive keep longer misconfigured more need often on other over part permission personal pra realise records run secrets seen sensitive series stage stolen to top when",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "14": 1
+      }
+    }
+  ]
+}

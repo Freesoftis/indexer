@@ -1,0 +1,54 @@
+{
+  "url": "https://rdmsr.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://gregoire.dev/writing/lockdep/",
+      "title": "Deadlock Detection Made Easy",
+      "description": "Introduction I recently implemented a deadlock detection algorithm in zag which turned out quite simple, and I thought I would describe it here. While deadlocks are…",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": "<h2>Introduction</h2> <p>I recently implemented a deadlock detection algorithm in <a href=\"https://gregoire.dev/zag\">zag</a> which turned out quite simple, and I thought I would describe it here. While deadlocks are f…</p>",
+      "_words": "are a and i in goal lock of the there to where algorithm asynchronous avoid by care cases classes code could cycles deadlock deadlocks defined describe detect detection easy especially events fairly following for fundamentally graph held here implemented introduction is it kernel layers locks many nodes often orderings our out quite recently simple statically take taking that thought turned unaccounted which while would zag",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://gregoire.dev/writing/gus/",
+      "title": "FreeBSD GUS",
+      "description": "Introduction FreeBSD has a pretty neat safe memory reclamation scheme (something akin to RCU), that's also been adopted by XNU that hasn't really been…",
+      "date": "2026-10-02",
+      "topics": [
+        "concurrency",
+        "fault-tolerance"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>FreeBSD has a pretty neat safe memory reclamation scheme (something akin to RCU), that's also been adopted by XNU that hasn't really been well-documented…</p>",
+      "_words": "been memory of reclamation safe a about and data free it lock structures the to adopted akin all also are bread butter by code comments documented freebsd has hasnt i in interesting introduction is modern neat notably operating outside pretty problem rcu really scalability scheme shows smr something systems that thats thought up well what when with working wouldve write xnu",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://gregoire.dev/writing/zig-traits/",
+      "title": "Poor man's traits in Zig",
+      "description": "Zig is a pretty nice programming language, but it unfortunately does not support compiler-enforced interfaces or traits. Instead, the language relies on duck typing…",
+      "date": "2026-09-09",
+      "topics": [
+        "zig",
+        "type-systems"
+      ],
+      "description_html": "<p>Zig is a pretty nice programming language, but it unfortunately does not support compiler-enforced interfaces or traits. Instead, the language relies on duck typing t…</p>",
+      "_words": "type a and i is it language on t the to traits zig assert asserts but by code compile compiler const declared does duck easy enforced evaluation fields fn generic given implement includes instead interface interfaces luckily mans matches methods nice not operate or poor pretty programming pub public quite reflection relies schema so static support supports that this ti time types typing unfortunately void",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "13": 1
+      }
+    }
+  ]
+}

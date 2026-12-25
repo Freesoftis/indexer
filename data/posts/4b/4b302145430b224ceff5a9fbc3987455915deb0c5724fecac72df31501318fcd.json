@@ -1,0 +1,58 @@
+{
+  "url": "https://itsabout.ai/feed/",
+  "posts": [
+    {
+      "link": "https://itsabout.ai/the-ai-factories-enterprises-need-are-not-gigawatt-campuses/",
+      "title": "The AI factories enterprises need are not gigawatt campuses",
+      "description": "The race to build gigawatt-scale AI campuses is real, and necessary for some workloads. However, recent developments across the AI infrastructure market are exposing…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-infrastructure",
+        "ai-business"
+      ],
+      "description_html": " <p><em>The race to build gigawatt-scale AI campuses is real, and necessary for some workloads. However, recent developments across the AI infrastructure market are exposing…</em></p>",
+      "_words": "the ai infrastructure is and for of that to a across ahead are automatically build building by campuses capacity capital close concentration customer data demand developments distributed enterprises expansion exposing factory gigawatt governed however hyperscalers important intensive many market necessary need next not organisations race real recent risks scale serves smaller some step thei their workloads",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://itsabout.ai/autism-ai-and-the-workplace-why-different-minds-belong-in-the-field/",
+      "title": "Autism, AI and the workplace: why different minds belong in the field",
+      "description": "In September 2025, I was diagnosed with Autism Spectrum Disorder (ASD). I had already completed my Master’s degree. My dissertation looked at how artificial…",
+      "date": "2026-10-26",
+      "topics": [
+        "autism"
+      ],
+      "description_html": " <p>In September 2025, I was diagnosed with Autism Spectrum Disorder (ASD). I had already completed my Master’s degree. My dissertation looked at how artificial intellige…</p>",
+      "_words": "i my a autism to already and asd diagnosed had how in that the was 2025 ai artificial at barrier be before by career closely completed connected continue could degree diagnosis disorder dissertation established for intelligence is life looked masters me need new not of on own part reminder september so spectrum studies subject success support take technology therapy time understood were with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://itsabout.ai/why-smaller-ai-factories-matter-for-the-future-of-sovereign-ai/",
+      "title": "Why Smaller AI Factories Matter for the Future of Sovereign AI",
+      "description": "Much of the discussion around AI infrastructure is currently focused on scale. New projects are increasingly being discussed in hundreds of megawatts, with some…",
+      "date": "2026-10-10",
+      "topics": [
+        "ai-business",
+        "ai-infrastructure"
+      ],
+      "description_html": " <p>Much of the discussion around AI infrastructure is currently focused on scale. New projects are increasingly being discussed in hundreds of megawatts, with some propo…</p>",
+      "_words": "of ai and are in increasingly this a advantages amounts around being campuses can capable compute concentrating currently discussed discussion does economic enormous extending focused for foundation gigawatt good gpus however hundreds infrastructure into is locations m megawatts models much necessarily new not number on operational projects proposed provide reasons requires scale significant small some territory the there thousands training with",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

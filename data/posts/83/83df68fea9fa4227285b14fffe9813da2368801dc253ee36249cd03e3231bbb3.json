@@ -1,0 +1,51 @@
+{
+  "url": "https://alexisgallagher.com/rss",
+  "posts": [
+    {
+      "link": "https://alexisgallagher.com/posts/2026/local-chat-on-the-dgx-spark/",
+      "title": "Local models for robot chat on a DGX Spark",
+      "description": "Running a chatbot entirely locally is tough. Running one that inhabits a…",
+      "date": "2026-12-17",
+      "topics": [
+        "chatbots",
+        "apache-spark"
+      ],
+      "description_html": "Running a chatbot entirely locally is tough. Running one that inhabits a…",
+      "_words": "a is running an and best chatbot conversation dgx entirely for i in inhabits local locally models nvidia on one participates real robot see spark sparky test that three to tough tougher which works world",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://alexisgallagher.com/posts/2026/building-a-sparky-with-sparky-for-company/",
+      "title": "Building a Sparky, with Sparky for company",
+      "description": "I built another Reachy Mini…",
+      "date": "2026-12-09",
+      "topics": [
+        "robotics"
+      ],
+      "description_html": "I built another Reachy Mini whil…",
+      "_words": "the another built company i kept me meet mini morning next reachy robots sparky two while",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://alexisgallagher.com/posts/2026/sparky-operator-panel/",
+      "title": "Redesigning Sparky’s operator panel with Isaac Flath (part 1 of 2)",
+      "description": "In the first of two dev streams,…",
+      "date": "2026-12-03",
+      "topics": [
+        "apache-spark"
+      ],
+      "description_html": "In the first of two dev streams, Is…",
+      "_words": "and i the app at configure debug dev first flath in isaac look of sparky streams to two use web",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

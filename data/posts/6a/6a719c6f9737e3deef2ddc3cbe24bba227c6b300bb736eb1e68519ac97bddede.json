@@ -1,0 +1,60 @@
+{
+  "url": "https://moinfra.me/posts.xml",
+  "posts": [
+    {
+      "link": "https://moinfra.me/posts/kirby-konf-2026",
+      "title": "That was the Kirby Konf 2026",
+      "description": "This year, the first Kirby Konf finally happened. After it was canceled during the pandemic, I was more than happy the conference finally came to life. The Kirby…",
+      "date": "2026-10-15",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": " <p>This year, the first Kirby Konf finally happened. After it was canceled during the pandemic, I was more than happy the conference finally came to life.</p> <p>The Kirby Team…</p>",
+      "_words": "the for was conference finally first it kirby konf of this to a after airport arrive aswell away came canceled center chose city did digital during easily easy far frankfurt german germany great guests gutenberg happened happy hub i in international is life mainz more most nearly not pandemic place pretty reach smaller so suited team than that too venue very visitors well with year",
+      "_counts": {
+        "0": 10,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://moinfra.me/posts/kirby-loupe-fulltext-search-with-php-only",
+      "title": "Kirby Loupe: Fulltext search with php only",
+      "description": "Kirby ships with a search method built in, and that can get you surprisingly far. But once you have a lot of pages and content, you might want something with a…",
+      "date": "2026-06-13",
+      "topics": [
+        "search"
+      ],
+      "description_html": " <p>Kirby ships with a <a href=\"https://getkirby.com/docs/cookbook/collections/search\">search method</a> built in, and that can get you surprisingly far. But once you have a lot of pages and content, you might want something with a proper…</p>",
+      "_words": "a and you the kirby search in is loupe that with ability algolia another are built but can comes content exactly far feeling for fuzzy get googling have index lightweight lot love managing meilisearch method might moment moving not of once or pages part plugin proper running separate server service ships signing something start suddenly surprisingly this to up usually want we where yet",
+      "_counts": {
+        "0": 5,
+        "3": 4,
+        "4": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://moinfra.me/posts/quicklinks-in-the-panel",
+      "title": "Quicklinks in the panel",
+      "description": "Have you ever missed a menu field in the Panel? I don't mean a full menu builder, just a simple list of pages for quick navigation. In theory there's the Pages…",
+      "date": "2026-05-24",
+      "topics": [
+        "links",
+        "menu-bars"
+      ],
+      "description_html": " <p>Have you ever missed a menu field in the Panel? I don't mean a full menu builder, just a simple list of pages for quick navigation. In theory there's the Pages Sectio…</p>",
+      "_words": "a the field pages for that you but in just menu of panel to want and any be before behaves builder building can co current dont down edit ever explicitly fits follow full has have i it like list locked logic manual mean missed navigation normal order our own quick quicklinks section selection simple so some sometimes theory there theres today touch ui until we were",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    }
+  ]
+}

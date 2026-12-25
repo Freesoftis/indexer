@@ -1,0 +1,55 @@
+{
+  "url": "https://www.llrx.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.llrx.com/2026/12/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them/",
+      "title": "AI cyberattacks have quickly become the norm – how they work and what can be done about them",
+      "description": "Professor of computer science Ahmed M. Hamza discusses how automated AI…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "Professor of computer science <strong>Ahmed M. Hamza</strong> discusses how automated AI a…",
+      "_words": "ahmed ai and attacks automated computer computing critical discusses everyone for hamza have how huge implications in infrastructure landscape m national of operates professor science security technological the today",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://www.llrx.com/2026/12/ai-in-finance-and-banking-december-15-2026/",
+      "title": "AI in Finance and Banking, December 15, 2026",
+      "description": "This twice-monthly column by Sabrina I. Pacifici highlights news, government documents, NGO and IGO papers, conferences, industry white papers and reports, academic…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": "This twice-monthly column by <strong>Sabrina I. Pacifici</strong> highlights news, government documents, NGO and IGO papers, conferences, industry white papers and reports, academic p…",
+      "_words": "and impact papers ais banking finance highlights in the this to 2026 2027 academic actions adoption ai bank by capital central cfos column conferences deloitte documents fast financial finds from global government i igo industry markets monthly news ngo on outlo paced pacifici post related report reports risks sabrina sectors services seven show speeches struggle survey twice white",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.llrx.com/2026/12/pete-recommends-weekly-highlights-on-cyber-security-issues-december-12-2026/",
+      "title": "Pete Recommends – Weekly highlights on cyber security issues, December 12, 2026",
+      "description": "Privacy and cybersecurity issues impact every aspect of our lives – home, work, travel, education, finance, health and medical records – to name but a few. On a…",
+      "date": "2026-12-12",
+      "topics": [
+        "security",
+        "privacy"
+      ],
+      "description_html": "Privacy and cybersecurity issues impact every aspect of our lives – home, work, travel, education, finance, health and medical records – to name but a few. On a weekl…",
+      "_words": "and our a every highlights of on privacy to agent ai an articles aspect awareness basis but complex compromise cybersecurity diminish education few finance five focus follow from health home impact increasingly information is issues lives medical move name often online passports pete ranging records security situational soon technology that the this travel used ways week weekly weiss wide will without work world your",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

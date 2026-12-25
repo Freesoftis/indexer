@@ -1,0 +1,58 @@
+{
+  "url": "https://www.mark-samples.com/learn?format=rss",
+  "posts": [
+    {
+      "link": "https://www.mark-samples.com/learn/severe-constraints",
+      "title": "Set Severe Constraints",
+      "description": "Olivia Rodrigo, “serena joy” release Invigorate your creativity by adding a severe constraint. When you have complete creative freedom, it's easy to feel frozen.…",
+      "date": "2026-09-22",
+      "topics": [
+        "creativity",
+        "art"
+      ],
+      "description_html": " <p>Olivia Rodrigo, “serena joy” release</p> <h3><em>Invigorate your creativity by adding a severe constraint.</em></h3><p>When you have complete creative freedom, it's easy to feel frozen. When…</p>",
+      "_words": "a creativity you freedom have he of the to when absence adding ago always art as because but by came can complete compose constraint couldnt creative easy end enemy feeds feel filmmaker frozen frustrated in infinite invigorate is it its joy like limitation limitations me none not often olivia on options orson practice pursuing release rodrigo said seems serena severe spur student thats true up welles years your",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.mark-samples.com/learn/lift-heavy-thoughts",
+      "title": "Lift Heavy Thoughts",
+      "description": "You’ve probably heard by now that we’re all getting dumber. Our ability to focus is slipping away. We hear in the news that the IQ of young people today is lower…",
+      "date": "2026-03-31",
+      "topics": [
+        "ai-hype"
+      ],
+      "description_html": "<p>You’ve probably heard by now that we’re all getting dumber.</p><p>Our ability to focus is slipping away. We hear in the news that the IQ of young people today is <a href=\"https://www.sciencedirect.com/science/article/pii/S0160289623000156\">​lower than…</a></p>",
+      "_words": "the our away is of all in iq like that to ability ai are arms auto autopilot been bent boring brace by decline destruction documented dumber e focus force get getting has hear heard heat laborious life line lower news now offload only onslaught open parents people petrova phones probably slipping sucking sucks sun than their thoughts today waiting wall we were will with worse young your yourself youve",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.mark-samples.com/learn/mole",
+      "title": "The Reason You Haven’t Broken Through Isn’t About Talent",
+      "description": "Most musicians spend their careers working hard inside a world defined by the people closest to them: their teachers, their peers, their local scene. That world sets…",
+      "date": "2026-03-24",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p><em>Most musicians spend their careers working hard inside a world defined by the people closest to them: their teachers, their peers, their local scene. That world sets…</em></p>",
+      "_words": "the their they a ceiling is that above and for it who world about ask because break by careers changes chasing closest defined differently do everything fable hard have inside living local mistake moments most musician musicians never ones out peers people question scene seek seen sets sky someone something spend teachers them then this those through to watch working",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

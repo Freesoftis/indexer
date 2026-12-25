@@ -1,0 +1,53 @@
+{
+  "url": "https://thesun.ng/feed/",
+  "posts": [
+    {
+      "link": "https://thesun.ng/nnpc-and-neitis-audit-report/",
+      "title": "NNPC and NEITI’s audit report",
+      "description": "Nigeria’s 2024 Oil and Gas Industry Audit Report, released recently by Nigeria Extractive Industries Transparency Initiative (NEITI), flagged a hefty $3.67 billion…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><strong>Nigeria’s</strong><strong> 2024 Oil and Gas Industry Audit Report, released recently by Nigeria Extractive Industries Transparency Initiative (NEITI), flagged a hefty $3.67 billion in…</strong></p>",
+      "_words": "the in report a its neiti oil revenue to 2024 26 3 33trillion 6 67 9 95 according account and audit audited barrels billion by cent company crude d declared dividend extractive flagged gaps gas has hefty how industries industry initiative jump limited losses million n4 national nigeria nigerian nigerias nnpcl over per petrolatum questions raised recently released reportedly serious settled transparency unreconciled unresolved",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://thesun.ng/valuejet-marks-new-chapter-in-growth-with-boeing-fleet-iata-membership/",
+      "title": "ValueJet marks new chapter in growth with Boeing Fleet, IATA membership",
+      "description": "The addition brings the airline’s Boeing 737NG fleet to three aircraft, strengthening its capacity for domestic and regional operations. The milestone also coincides…",
+      "date": "2026-12-19",
+      "topics": [
+        "air-travel"
+      ],
+      "description_html": "<ul> <li><em>The addition brings the airline’s Boeing 737NG fleet to three aircraft, strengthening its capacity for domestic and regional operations. The milestone also coincides…</em></li></ul>",
+      "_words": "the 737ng aircraft boeing its fleet operations three to 18 2026 addition additional additions air airlines also an and association at bring brings capacity certificate coincides completed december domestic event expansion for friday has iata in international into lagos membership milestone of on planned presentation regional streng strengthening transport two valuejet valuejets welcoming with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://thesun.ng/fidelity-bank-restores-electricity-to-abia-charity-home-after-18-years-of-being-in-darkness/",
+      "title": "Fidelity Bank restores electricity to Abia Charity Home after 18 years of being in darkness",
+      "description": "From Okey Sampson, Umuahia Fidelity Bank Plc has provided solar powered electricity to So-Said Charity Home, Ubakala, Umuahia, Abia State thereby restoring light to…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>From Okey Sampson, Umuahia</p> <p><strong>Fidelity Bank Plc has provided solar powered electricity to So-Said Charity Home, Ubakala, Umuahia, Abia State thereby restoring light to t…</strong></p>",
+      "_words": "the to of and bank fidelity home umuahia 18 abia after banks being charity commissioning commitment contributions control creating daniel darkness divisional during electricity from has head impact in inmates internal light lives making meaningful more mr okey okorie opportunities plc positively powered project provided reaffirmed restoring said sampson so society solar speaking state stren thereby towards ubakala years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

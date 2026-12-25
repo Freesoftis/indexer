@@ -1,0 +1,59 @@
+{
+  "url": "https://still.visualmode.dev/blogmarks.atom",
+  "posts": [
+    {
+      "link": "https://still.visualmode.dev/blogmarks/380",
+      "title": "Taking over Android photo frames",
+      "description": "https://github.com/wesbos/photo-frame-dashboard I was listening to the latest episode of Machine Gods in which Kevin and Casey exchange AI-assisted holiday gifts…",
+      "date": "2026-12-19",
+      "topics": [
+        "photo-storage"
+      ],
+      "description_html": "<p><a href=\"https://github.com/wesbos/photo-frame-dashboard\">https://github.com/wesbos/photo-frame-dashboard</a></p> <p>I was listening to <a href=\"https://www.youtube.com/watch?v=PWby9B3AV7c\">the latest episode of Machine Gods</a> in which Kevin and Casey exchange AI-assisted holiday gifts with…</p>",
+      "_words": "and frame of photo the to casey dashboard he i kevin this was with 80 a ai an another assisted based bo by caseys certain com custom digital doing episode except exchange fairly gift gifts github gods holiday https im in it its kevins latest life listening machine mentioned off one open really replaced repo rooted same software someones sort source struck tailored that thing wes wesbos which",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://still.visualmode.dev/blogmarks/379",
+      "title": "1Password links November security breach to fake job interview",
+      "description": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/ 1Password \"got done\" (as they say on the Risky…",
+      "date": "2026-12-19",
+      "topics": [
+        "data-breaches",
+        "hacker-culture",
+        "security"
+      ],
+      "description_html": "<p><a href=\"https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/\">https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</a></p> <p>1Password \"got done\" (as they say on the <a href=\"https://risky.biz/\">Risky Business…</a></p>",
+      "_words": "a the 1password challenge code interview on security to acto and as bleepingcomputer breach business by candidate coding com convince device done download during exploitation fake got https include increasingly indicates infiltration investigation job links live malicious news november occurred our personal podcast prevalent repository risky run say scripts setup technical that they threat where which while www you",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://still.visualmode.dev/blogmarks/378",
+      "title": "Job stability isn’t career stability",
+      "description": "https://cate.blog/2026/12/15/job-stability-isnt-career-stability/ Job stability is keeping the job you have. Career stability is building the longer-term options…",
+      "date": "2026-12-15",
+      "topics": [
+        "labor-market",
+        "client-work",
+        "careers"
+      ],
+      "description_html": "<p><a href=\"https://cate.blog/2026/12/15/job-stability-isnt-career-stability/\">https://cate.blog/2026/12/15/job-stability-isnt-career-stability/</a></p> <blockquote> <p>Job stability is keeping the job you have. Career stability is building the longer-term options avai…</p></blockquote>",
+      "_words": "stability the i job career have with in is of that to you 12 15 2026 a alignment and are as available blog building can cate client clients could different do fortunate goals however https im imagine industry insomuch isnt keeping longer my now one options other protecting right risks set sometimes stable stay such term things think those times upheaval we",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "13": 1
+      }
+    }
+  ]
+}

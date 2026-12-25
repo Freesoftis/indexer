@@ -1,0 +1,54 @@
+{
+  "url": "https://azhdarchid.com/feed/",
+  "posts": [
+    {
+      "link": "https://azhdarchid.com/letterboxd/you-can-see-everything/",
+      "title": "A ★★★★★ review of You Can See Everything",
+      "description": "The joke is, of course, that you can't. One of the most unique Objects I've ever seen in a theater. Such a uniquely constructed thing. It's a stunt, like very…",
+      "date": "2026-11-27",
+      "topics": [],
+      "description_html": "<p>The joke is, of course, that you can't.</p> <p>One of the most unique Objects I've ever seen in a theater. Such a uniquely constructed thing. It's a stunt, like very clearly…</p>",
+      "_words": "a like the in of box hours i into locked one stunt that 24 3 4 4dx almost appalling be but cant clearly closeups constructed course demonic do ever felt fielders for going indesc is its ive joke letterbox looking magician most movie nathan objects on or pores seen should spending such suchlike sucked thats theater these they thing three to tv unique uniquely version very was you youre",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://azhdarchid.com/letterboxd/primetime/",
+      "title": "A ★★★★★ review of Primetime",
+      "description": "Like if Nightcrawler was 24 Hour Party People. Absolutely one of the most captivating, insane things I've ever seen. You think you're about to sit down to watch…",
+      "date": "2026-11-20",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p>Like if Nightcrawler was 24 Hour Party People. Absolutely one of the most captivating, insane things I've ever seen. You think you're about to sit down to watch R-Pat…</p>",
+      "_words": "a is of absolutely freak no on people there to you 24 about and any anywhere are as being captivating category center complete detaching down ever everyone five for frame from hour hyperreality if in insane island ive like little most movie nightcrawler normalcy off one own party pat play r realize recognizable reference seen simply sit slowly soon sort that the their then these things think this tv very was watch world youre",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://azhdarchid.com/notes/waymo-safety-2026-11-18/",
+      "title": "On Waymos and their safety record",
+      "description": "Laura Michet writes: Long-term, there is little incentive for self-driving car companies to prioritize the safety of road users like cyclists. They can eat any…",
+      "date": "2026-11-18",
+      "topics": [
+        "driving"
+      ],
+      "description_html": "<p>Laura Michet writes:</p> <blockquote> <p>Long-term, there is little incentive for self-driving car companies to prioritize the safety of road users like cyclists. They can eat any amount…</p></blockquote>",
+      "_words": "of driving is road the to a amount any can i laura long self term they this users allow automatic bear becoming benefit between blog bring car companies company cyclists eat fine for greater imbalance incentive influence it kind legal like little michet michets not oppose payments power prioritize safety simply tech than there think threat user vehicles why wise writes",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    }
+  ]
+}

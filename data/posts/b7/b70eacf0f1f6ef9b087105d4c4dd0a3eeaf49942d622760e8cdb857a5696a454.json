@@ -1,0 +1,62 @@
+{
+  "url": "https://dashaun.com/index.xml",
+  "posts": [
+    {
+      "link": "https://dashaun.com/posts/starting-a-software-factory-slsa-l3/",
+      "title": "SLSA Build Level 3 for a Spring Boot Software Factory",
+      "description": "The short version: I’m building a Spring Boot and Cloud Foundry software factory behind dashaun.cloud , and I wanted the supply-chain pieces working before I start…",
+      "date": "2026-12-19",
+      "topics": [
+        "packaging",
+        "spring-boot"
+      ],
+      "description_html": "<p><strong>The short version:</strong> I’m building a Spring Boot and Cloud Foundry software factory behind <a href=\"https://dashaun.cloud\">dashaun.cloud</a>, and I wanted the supply-chain pieces working before I start cra…</p>",
+      "_words": "the cloud and dashaun build github i in 3 a any apps before behind boot building builds bundle carry central chain checksums cranking cyclonedx every executable factory files foundry go homelab im jars level maven my ne now one only organization out pieces privately provenance public releases repo reusable sbom short sigstore slsa software spring start supply through to version vex wanted workflow working",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://dashaun.com/posts/mulesoft-to-spring-boot-openrewrite/",
+      "title": "MuleSoft to Spring Boot with OpenRewrite, and When to Stop",
+      "description": "The short version: mule-to-spring-recipes is a set of OpenRewrite recipes that turns a MuleSoft Mule 4 HTTP application into a Spring Boot 4 application built on the…",
+      "date": "2026-12-17",
+      "topics": [
+        "spring-boot",
+        "testing"
+      ],
+      "description_html": "<p><strong>The short version:</strong> <a href=\"https://github.com/dashaun/mule-to-spring-recipes\">mule-to-spring-recipes</a> is a set of OpenRewrite recipes that turns a MuleSoft Mule 4 HTTP application into a Spring Boot 4 application built on the…</p>",
+      "_words": "a the mule spring 4 application recipes and boot both built continuous is mulesoft that about against been city contract conversation could customer dsl during example for have http i in integration into jar java lake migrated migration of on openrewrite pass remediation runtime salt set short small springone tests to tour turns version with",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://dashaun.com/posts/agentgateway-one-endpoint-every-agent/",
+      "title": "One Endpoint for Every Agent: Why I Put agentgateway in Front of My Homelab Models",
+      "description": "I get a new model to try out almost every week. Since the middle of November, seven models have landed in my homelab, running on four different machines. Some of…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>I get a new model to try out almost every week. Since the middle of November, seven models have landed in my homelab, running on four different machines. Some of them…</p>",
+      "_words": "a of agents i my ai and by every in model new some spring the them time to agent all almost also are between binary coding compiled devrel devrelbot different experiments few four get graalvm have help homelab landed lot machines me middle models more native november ollama on open out run running served set seven show since switch tau terminal that try vllm webui week with work",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

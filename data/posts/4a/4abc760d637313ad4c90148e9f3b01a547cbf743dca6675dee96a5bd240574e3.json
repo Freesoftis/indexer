@@ -1,0 +1,54 @@
+{
+  "url": "https://www.triple-aye.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.triple-aye.com/2026-12-03-Vinegar-Strokes.html",
+      "title": "Vinegar Strokes",
+      "description": "I am very, very, very close to the end of Eggnob. The last biome was done last week, so all that's left, content-wise, is three or four levels, and the completion…",
+      "date": "2026-12-03",
+      "topics": [],
+      "description_html": "<p>I am very, very, very close to the end of Eggnob. The last biome was done last week, so all that's left, content-wise, is three or four levels, and the completion seq…</p>",
+      "_words": "the and of very bugs i last post so stupid a achievement adding after all always am biome but checking close completion content couple done effects eggnob eh500s end for four icons im in is its knocking left levels liked lots main menu missing new obviously or out polish prevaricating process quite sequence smoothing some sound stack stage thats then theres three to transitions umming up was week wise",
+      "_counts": {
+        "0": 7,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.triple-aye.com/2026-11-18-Hardening-The-Shell.html",
+      "title": "Hardening The Shell",
+      "description": "Don't get me wrong, I'm not massively worried about anyone cloning Eggnob -- it's a stupid joke, made to make me and a few chums on Mastodon giggle -- but... We do…",
+      "date": "2026-11-18",
+      "topics": [
+        "unix-shell"
+      ],
+      "description_html": "<p>Don't get me wrong, I'm not massively worried about anyone cloning Eggnob -- it's a stupid joke, made to make me and a few chums on Mastodon giggle -- but... We do li…</p>",
+      "_words": "a the an and as data file in its level me to with 2026 about all anyone assembly assets audio been but can chums claude cloning do dont eggnob eggnobs everythings few get giggle goes graphi graphics ida if im it joke language live lot made make massively mastodon mcp not now old on open or packing pak paths pro read run saying shipping source stupid uncompressed up we were whole without worried wrong you zip",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.triple-aye.com/2026-11-06-Eggnob-On-Steam.html",
+      "title": "Eggnob On Steam",
+      "description": "Well, Valve bounced the Eggnob page because of my \"comedy\" reviews, which was a simple enough fix, meaning Eggnob is now officially on Steam! Flex those fingers,…",
+      "date": "2026-11-06",
+      "topics": [
+        "steam",
+        "web-performance"
+      ],
+      "description_html": "<p>Well, Valve bounced the Eggnob page because of my \"comedy\" reviews, which was a simple enough fix, meaning Eggnob is now officially on Steam!</p> <p>Flex those fingers, read…</p>",
+      "_words": "a the eggnob its of to web which always and ass because been bounced browser busy but comedy demo demos disappointing down dumb easy enough fingers fix flex frame games greatly here i if improved in instead into is it little meaning mode my now officially on out pacing page perf performance put reader reviews sdl simple slip steam t that those trivially turns using valve vsync waits was well where wise wishlist youre",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}

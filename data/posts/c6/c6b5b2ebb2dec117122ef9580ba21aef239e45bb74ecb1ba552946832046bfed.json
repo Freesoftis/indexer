@@ -1,0 +1,57 @@
+{
+  "url": "https://douwe.com/blog/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://douwe.com/blog/2026/1120/",
+      "title": "A new era of amateur science",
+      "description": "I was watching Back to the Future the other night -- it still holds up! I noticed that Michael J. Fox is pretty short and wondered if that could be because he…",
+      "date": "2026-11-20",
+      "topics": [],
+      "description_html": "<p>I was watching <em>Back to the Future</em> the other night -- it still holds up! I noticed that Michael J. Fox is pretty short and wondered if that could be because he started…</p>",
+      "_words": "short to year a old that 10 and be fox i so the up 15 8 actor adults also an are as at average back because child children could easier first future got grow handle he his holds if in is it j leo looking makes me michael night noticed older olds on other out picking play playing presumably pretty professional promising role seemed sense started still ten those turns was watching wondered young",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://douwe.com/blog/2026/1030/",
+      "title": "Agentic State Machines",
+      "description": "Cross-posted from the goose blog . A goose walking from a tangled agent loop into an orderly sequence of machines goose launched a long time ago. Dog years have…",
+      "date": "2026-10-30",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><em>Cross-posted from the <a href=\"https://goose-docs.ai/blog/2026/09/16/agentic-state-machines/\">goose blog</a>.</em></p> <p> </p>A goose walking from a tangled agent loop into an orderly sequence of machines <p></p> <p><a href=\"https://github.com/aaif-goose/goose/blob/dd126afa6c73fe01ad4991a6b45a6d027cb02b29/README.md\">goose launched</a> a long time ago. Dog years have nothin…</p>",
+      "_words": "the a goose agent an command from into model what years agentic ago ai all and back behind bit blog by control conversation cross decides do dog general give goes happen happens have if initial interesting it launched llm long loop machines next nothing of on orderly our out over posted predates result runs sequence session shell t tangled things thought time to turns walking was writes you",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://douwe.com/blog/2026/0630/",
+      "title": "World66.ai and the open travel guide",
+      "description": "Eight years after World66 went dark, we are bringing it back as World66.ai : a free travel guide where AI is used to maintain the commons, not strip-mine it. The…",
+      "date": "2026-06-30",
+      "topics": [
+        "ai",
+        "ai-and-the-web"
+      ],
+      "description_html": "<p>Eight years after <a href=\"https://nl.wikipedia.org/wiki/World66\">World66</a> went dark, we are bringing it back as <a href=\"https://world66.ai/\">World66.ai</a>: a free travel guide where AI is used to maintain the commons, not strip-mine it. The <a href=\"https://github.com/DOsinga/world66\">code…</a></p>",
+      "_words": "the is it to ai travel a and are commons free not world66 ads after agent always an anyone as back bet bringing bury by can code contribute copy dark does eight from get guide guides has help if infinite learned links maintain mine no of one open opening or paid pull putting rebuild request shape should simple slop source strip text there under used we web went where work years",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://medium.com/feed/@tspann",
+  "posts": [
+    {
+      "link": "https://medium.com/@tspann/all-data-and-ai-weekly-262-14-december-2026-466fa08d81ed?source=rss-13e1ea7cf9ee------2",
+      "title": "All Data and AI Weekly #262–14 December 2026",
+      "description": "A big week after AWS re:Invent. This issue: Cortex Sense in public preview, composable semantic views, AI mode for sensitive data classification GA, automatic…",
+      "date": "2026-12-15",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>A big week after AWS re:Invent. This issue: Cortex Sense in public preview, composable semantic views, AI mode for sensitive data classification GA, automatic cluster…</p>",
+      "_words": "and for a ai big clustering cortex ga snowflake after an automatic aws benchmark cardputers cheapest classification comes composable connectivity control cookbooks cost crts data demo embedding fie ghostbusters highlight hightstown in invent issue key led makers matrices mcp ml mode new of optima out per pile preview private public re room selection semantic sense sensitive streamlit task the this two uis views week where with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://medium.com/@tspann/all-data-and-ai-weekly-261-07-december-2026-b45ec3d2f2d8?source=rss-13e1ea7cf9ee------2",
+      "title": "All Data and AI Weekly #261–07 December 2026",
+      "description": "AI, Data, Agentic AI, Cortex Code, NiFi, Iceberg, Polaris, Streamlit, Python, Java, SQL, MCP, LLM, RAG, Cortex AI, AIFN, Search, Unstructured Data Recovering from…",
+      "date": "2026-12-07",
+      "topics": [
+        "ai",
+        "using-ai"
+      ],
+      "description_html": "<p>AI, Data, Agentic AI, Cortex Code, NiFi, Iceberg, Polaris, Streamlit, Python, Java, SQL, MCP, LLM, RAG, Cortex AI, AIFN, Search, Unstructured Data</p><p>Recovering from Dece…</p>",
+      "_words": "ai cortex nifi 13 2 apache 0 a agentic code data in new streamlit with agents aifn and app automl brand decembers decision first from functions human iceberg incident issue java llm loop mcp migration ml model multi no player polaris python rag real recovering release response runtime search snowflake sql structured studio the this to unstructured week world",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://medium.com/@tspann/all-data-and-ai-weekly-260-30-november-2026-913de7b6806c?source=rss-13e1ea7cf9ee------2",
+      "title": "All Data and AI Weekly #260–30 November 2026",
+      "description": "AI, Data, Agentic AI, Cortex Code, NiFi, Iceberg, Polaris, Streamlit, Python, Java, SQL, MCP, LLM, RAG, Cortex AI, AIFN, Search, Unstructured Data Cleaning up after…",
+      "date": "2026-11-30",
+      "topics": [
+        "using-ai",
+        "ai"
+      ],
+      "description_html": "<p>AI, Data, Agentic AI, Cortex Code, NiFi, Iceberg, Polaris, Streamlit, Python, Java, SQL, MCP, LLM, RAG, Cortex AI, AIFN, Search, Unstructured Data</p><p>Cleaning up after tu…</p>",
+      "_words": "ai cortex function studio 2026 and code data in 11 16 a after agentic aifn available benchmarking cleaning cli com cor custom day describe docs en engineering for ga generally handles https iceberg is it java language llm mcp model natural nifi notes now or other polaris prompt python rag release search selection snowflake snowsight sql streamlit turkey unstructured up you",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

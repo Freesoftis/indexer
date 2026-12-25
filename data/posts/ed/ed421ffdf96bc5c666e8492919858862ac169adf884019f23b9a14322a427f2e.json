@@ -1,0 +1,62 @@
+{
+  "url": "https://basic.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://basic.bearblog.dev/cliamp-is-my-new-find-for-music/",
+      "title": "CLIAMP is my new find for music",
+      "description": "One good thing that came from test driving Omarchy Linux awhile ago, was coming across this music service. It is called CLIAMP , a command line terminal music player…",
+      "date": "2026-12-11",
+      "topics": [
+        "music",
+        "vibe-coding"
+      ],
+      "description_html": "<p></p> <p>One good thing that came from test driving Omarchy Linux awhile ago, was coming across this music service. It is called <a href=\"https://www.cliamp.stream/\">CLIAMP</a>, a command line terminal music player f…</p>",
+      "_words": "i a was ai as called cliamp for good is it music omarchy os that vibe across agent ago assume awhile browser came coded coder coming command couldnt developer distributions driving even expected from get happy hardware im including knew learn line linux my not of on one or other part platforms player service several so terminal test the thing this though to traditional w wasnt web whatever working your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://basic.bearblog.dev/why-i-stopped-upgrading/",
+      "title": "Why I stopped upgrading",
+      "description": "This video came up in my feed that lead me to another video. The topic is about not upgrading every year and stop purchasing new items until it breaks or wears out.…",
+      "date": "2026-12-06",
+      "topics": [
+        "budgeting",
+        "making-money"
+      ],
+      "description_html": "<p>This video came up in my feed that lead me to another video. The topic is about not upgrading every year and stop purchasing new items until it breaks or wears out.</p> <p>T…</p>",
+      "_words": "and a i the for in it life me money my of purchasing then this upgrading video was with you about another as been better breaks came car career continues cycle every family feed from got grow growth hard has house is items ive lead lesson loop making many more need new not or out part person stop struggled stuck taught that things thought to topic until up wears year years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "20": 1
+      }
+    },
+    {
+      "link": "https://basic.bearblog.dev/my-pebble-watch-is-alive/",
+      "title": "My Pebble watch is alive",
+      "description": "This evening I starting reading a blog post about a Pebble watch. It got me thinking about my original Pebble in the drawer. I thought to myself, why not give it a…",
+      "date": "2026-12-03",
+      "topics": [
+        "watches",
+        "battery-life"
+      ],
+      "description_html": "<p><br> This evening I starting reading a blog post about a Pebble watch. It got me thinking about my original Pebble in the drawer. I thought to myself, why not give it a sh…</p>",
+      "_words": "a i it the and this to watch about got in is pebble so 2013 at back battery because blog boot cable can charge charges charging cyborg day did drawer enough evening firstly for from give guy hope into laptop last least like little long look loop me my myself not old original plugged post reading sat search shot starting stuck there thinking thought very was wear while why with",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "14": 1
+      }
+    }
+  ]
+}

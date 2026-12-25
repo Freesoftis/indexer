@@ -1,0 +1,55 @@
+{
+  "url": "https://www.floguo.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://floguo.com/notes/robert-kegan",
+      "title": "Robert Kegan on Adult Development",
+      "description": "Robert Kegan studies how our ways of making sense of experience can change throughout adulthood . According to Kegan , development can change the assumptions through…",
+      "date": "2026-12-13",
+      "topics": [
+        "software-engineering"
+      ],
+      "description_html": "<p><a href=\"https://www.gse.harvard.edu/directory/faculty/robert-kegan\">Robert Kegan</a> studies how <a href=\"https://www.gse.harvard.edu/directory/faculty/robert-kegan\">our ways of making sense of experience can change throughout adulthood</a>. According to <a href=\"https://www.gse.harvard.edu/directory/faculty/robert-kegan\">Kegan</a>, development can change the assumptions through wh…</p>",
+      "_words": "and it can kegan we change development object of our something subject that to when a according adulthood after assumptions b back becomes calls cant consider core even examine experience grown how ideas identified in involves making on other ourselves people reflect relationship robert sense shift so step studies the through throughout understand up ways were weve which with",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://floguo.com/notes/mihaly-csikszentmihalyi-flow",
+      "title": "Mihaly Csikszentmihalyi on Flow",
+      "description": "Flow is complete involvement in an activity that is rewarding in itself . Csikszentmihalyi ’s question is about the quality of experience: what makes doing something…",
+      "date": "2026-12-12",
+      "topics": [
+        "personal-development"
+      ],
+      "description_html": "<p>Flow is <a href=\"https://academic.oup.com/book/53957/chapter-abstract/422198947\">complete involvement in an activity that is rewarding in itself</a>. <a href=\"https://www.cgu.edu/people/mihaly-csikszentmihalyi/\">Csikszentmihalyi</a>’s question is about the quality of experience: what makes doing something ab…</p>",
+      "_words": "is and experience conditions doing flow in the a about absorbing absorption acti activity an apart are can challenges clear complete core csikszentmihalyi demanding difficult distinct effort effortless even eventual feedback feel from goals help ideas immediate involvement its itself make makes matched of perceived possible product quality question rewarding s skills something support that these timely to what worth",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://floguo.com/notes/simone-weil-attention",
+      "title": "Simone Weil on Attention",
+      "description": "For Weil , attention involves suspending the rush to impose an answer , making thought available to receive its object truthfully. Her account connects study,…",
+      "date": "2026-12-12",
+      "topics": [
+        "attention"
+      ],
+      "description_html": "<p>For <a href=\"https://plato.stanford.edu/entries/simone-weil/\">Weil</a>, attention involves <a href=\"https://consortium.kepler.education/wp-content/uploads/2021/11/Right-Use-of-School-Studies-Simone-Weil.pdf\">suspending the rush to impose an answer</a>, making thought available to receive its object truthfully. Her account connects study, prayer, a…</p>",
+      "_words": "attention the a an answer can involves it of or study to account act and available capacity connects core distinguishes does educate even for forced from geometry her ideas impose its love making muscular neighbour not object ones openness patient prayer pro problem rather reach receive receptivity requires rush she solution strain student suspending than this thought train translation truthfully weil when will",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "12": 1
+      }
+    }
+  ]
+}

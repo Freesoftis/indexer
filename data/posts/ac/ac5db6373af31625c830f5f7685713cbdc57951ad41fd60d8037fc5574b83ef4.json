@@ -1,0 +1,60 @@
+{
+  "url": "http://feeds.feedburner.com/igoro",
+  "posts": [
+    {
+      "link": "https://igoro.com/archive/bug-fixing-software-factory/",
+      "title": "Why bug fixing is the least important part of a bug-fixing software factory",
+      "description": "In my previous post , I talked about software factories, but there is much more to cover. Let’s talk about bug-fixing software factories. As a real-world example,…",
+      "date": "2026-09-10",
+      "topics": [
+        "bugs",
+        "software-factories",
+        "software"
+      ],
+      "description_html": " <p>In my <a href=\"https://igoro.com/archive/software-factories/\">previous post</a>, I talked about software factories, but there is much more to cover.</p> <p>Let’s talk about bug-fixing software factories. As a real-world example, let’…</p>",
+      "_words": "the to about software as cloudflares factories factory fixing focus i in is lets more on there 200 30 a according account astro astros at bring bug bugs built but cover describes detail down es example framework from github helped issues it least much my new number of one open post previous real something stack story talk talked than want web world",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://igoro.com/archive/software-factories/",
+      "title": "Software Factories in September 2026",
+      "description": "In August, LaunchDarkly, Cloudflare, Vercel, and Uber each published a detailed account of a software factory they built. Let’s see how software factories work today…",
+      "date": "2026-09-02",
+      "topics": [
+        "software-factories"
+      ],
+      "description_html": " <p>In August, LaunchDarkly, Cloudflare, Vercel, and Uber each published a detailed account of a software factory they built. Let’s see how software factories work today…</p>",
+      "_words": "a and my software been factories the to today about account always approach at august branch built caches close cloudflare coding current detailed each factory have how i im in its last launchdarkly lead lets lists may most note of on personal popular post posts prediction processor published reed related see since skip solomon they time topic twelve uber vercel was whatever where wo work working writing years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://igoro.com/archive/how-raid-6-dual-parity-calculation-works/",
+      "title": "How RAID-6 dual parity calculation works",
+      "description": "Parity protection is a common technique for reliable data storage on mediums that may fail (HDDs, SSDs, storage servers, etc.) Calculation of parity uses tools from…",
+      "date": "2014-09-29",
+      "topics": [
+        "data-storage",
+        "parsing"
+      ],
+      "description_html": "<p>Parity protection is a common technique for reliable data storage on mediums that may fail (HDDs, SSDs, storage servers, etc.) Calculation of parity uses tools from a…</p>",
+      "_words": "parity the in of a calculation case dual for is single storage algebra all an article as common computer data details diving engineers etc example fail from have hdds high how interesting into lets level like mathematical may mediums on particular protection reliable servers simple ssds start technique that this to tools understanding uses very ways who with without works would",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

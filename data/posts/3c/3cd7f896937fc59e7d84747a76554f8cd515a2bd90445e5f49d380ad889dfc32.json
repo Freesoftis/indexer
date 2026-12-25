@@ -1,0 +1,63 @@
+{
+  "url": "https://jperez.ca/blog/rss/",
+  "posts": [
+    {
+      "link": "https://jperez.ca/blog/the-photographs-we-can-never-take-again/",
+      "title": "The Photographs We Can Never Take Again",
+      "description": "There are photographs I wish I could take again. Not because I missed focus, messed up the exposure, or could have composed them better. Although I've done plenty of…",
+      "date": "2026-12-05",
+      "topics": [
+        "photography",
+        "memories",
+        "photo-management"
+      ],
+      "description_html": "<p>There are photographs I wish I could take again.</p><p>Not because I missed focus, messed up the exposure, or could have composed them better. Although I've done plenty of t…</p>",
+      "_words": "i the them a and because could of photographs again although are be became better but canada choosing composed done elsewhere emotional exposure felt finished focus from have hong images it ive japan kong korea like memories messed miss missed not or person personal photobook plenty putting recently reliving revisiting sequencing south surprisingly taiwan take thailand that there to together took up what who wish years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://jperez.ca/blog/a-photograph-for-everyone-is-a-photograph-for-no-one/",
+      "title": "A Photograph for Everyone Is a Photograph for No One",
+      "description": "A photograph made to please everyone usually ends up saying nothing at all. Not because everyone has bad taste and you have perfect taste. But because the moment you…",
+      "date": "2026-11-01",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "<p>A photograph made to please everyone usually ends up saying nothing at all.</p><p>Not because everyone has bad taste and you have perfect taste.</p><p>But because the moment you st…</p>",
+      "_words": "you the everyone to too a and asking because have photograph taste what all anything at bad but composition compromises copy difficult endlessly ends eventually familiar has instagram location made make moment not nothing on paste perfect personal please remove safe same say saying see start stop strange subject th touristy understand up usually want wants work",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://jperez.ca/blog/dont-ask-for-camera-settings-ask-for-understanding/",
+      "title": "Don’t Ask for Camera Settings. Ask for Understanding.",
+      "description": "Do you want to understand photography? Or do you just want my settings? People love asking for camera settings. Best settings for street photography. Best settings…",
+      "date": "2026-10-03",
+      "topics": [
+        "cameras",
+        "photography",
+        "configuration"
+      ],
+      "description_html": "<p>Do you want to understand photography? Or do you just want my settings?</p><p>People love asking for camera settings.</p><ul> <li>Best settings for street photography.</li> <li>Best settings for…</li></ul>",
+      "_words": "best settings you do for photography to is it just me no the there want what answer are arrived asking at autofocus but camera can combination dial even fujifilm give have how i in innocent learn love magic means menu mode my night not often or people practical question really recipe so sounds street tell th that this understand",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    }
+  ]
+}

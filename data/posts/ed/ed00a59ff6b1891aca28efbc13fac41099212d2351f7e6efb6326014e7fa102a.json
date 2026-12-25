@@ -1,0 +1,31 @@
+{
+  "url": "https://blog.nisanshrestha.com/atom/",
+  "posts": [
+    {
+      "link": "https://blog.nisanshrestha.com/attention-paradox/",
+      "title": "Attention Paradox",
+      "description": "Do you ever catch yourself closing Instagram or TikTok, only to reopen the exact same app a few seconds later? If you do, you’re not…",
+      "date": null,
+      "_words": "every the of to you and do 1 2 a age ai all alone app back capitalizes catch click closing defining endless ever exact few five hyper if in instagram interaction is it its keep later maximized media not on one only or personalization phenomena reel reeling reopen same scrolling seconds social sound tiktok with youre yourself",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://blog.nisanshrestha.com/looking-ahead-to-2026/",
+      "title": "Looking Ahead to 2026",
+      "description": "As I head into 2026 having finished my OMSCS degree, there is a void left to keep myself mentally occupied after work. Through all…",
+      "date": null,
+      "_words": "to a and my the all be me through up 2026 active after as content continue course deadlines degree endless exists expand fill find finished free given had having head i into is itll keep knowledge left longer mentally myself nighters no occupied of omscs program purpose still structure there time void way weekends which with work",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "5": 2,
+        "10": 1
+      }
+    }
+  ]
+}

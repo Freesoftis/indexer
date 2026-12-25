@@ -1,0 +1,52 @@
+{
+  "url": "https://danott.website/feed.xml",
+  "posts": [
+    {
+      "link": "https://danott.website/2026/12-19-1724/",
+      "title": null,
+      "description": "A frozen sunset Lines…",
+      "date": "2026-12-19",
+      "topics": [
+        "sunsets"
+      ],
+      "description_html": "<p></p> <p>A frozen sunset<br> Lines…</p>",
+      "_words": "a and frozen joy lines my peace permission skies sunset with without",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://danott.website/2026/12-17-0812/",
+      "title": null,
+      "description": "In saunas sitting…",
+      "date": "2026-12-17",
+      "topics": [
+        "sweat-and-saunas"
+      ],
+      "description_html": "<p></p> <p>In saunas sitting<br> Z…</p>",
+      "_words": "details in notifications saunas sitting sweat the to zero",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://danott.website/2026/d629f004/",
+      "title": "Software factories should have a low output volume",
+      "description": "there is an exception for megaproject rewrites or some types of greenfield work. You probably want a high volume of code for those, at least initially. However, most…",
+      "date": "2026-12-14",
+      "topics": [
+        "software-factories",
+        "software"
+      ],
+      "description_html": " <blockquote> <p>there is an exception for megaproject rewrites or some types of greenfield work. You probably want a high volume of code for those, at least initially. However, most…</p></blockquote>",
+      "_words": "of is to for it software work a at have the an be big careful catastrophic code companies dollars exception factories fantastically going greenfield high however if initially least megaproject millions mistake more most occasionally on or probably projects rewrites right some spend stewardship successful target tech that there those tokens types useful valuable vol volume want way were while would you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "11": 1
+      }
+    }
+  ]
+}

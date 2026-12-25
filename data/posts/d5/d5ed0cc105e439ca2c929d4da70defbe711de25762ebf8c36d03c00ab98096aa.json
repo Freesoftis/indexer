@@ -1,0 +1,61 @@
+{
+  "url": "http://johnemcintyre.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://johnemcintyre.blogspot.com/2026/12/eh-could-be-worse.html",
+      "title": "Eh, could be worse",
+      "description": "In July I presumed upon your attention to write about the state of my health , which was not encouraging. Today brings an update. First, the removal of my prostate…",
+      "date": "2026-12-08",
+      "topics": [
+        "health",
+        "headaches"
+      ],
+      "description_html": "<p> In July I presumed upon your attention to write about<a href=\"https://johnemcintyre.blogspot.com/2026/07/in-which-our-hero-comes-to-feel-his-age.html\"> the state of my health</a>, which was not encouraging. Today brings an update. </p><p>First, the removal of my prostate ear…</p>",
+      "_words": "the of in my an a about and as at attention brings cancer chapter closed couple daniel diagnosed disorders dissipated dr early eliminated encouraging first from gold group health hopkins i inflamed intense is its johns july june months nerve neuro no not over presumed problem prostate psa r removal return safely showed span state subsequent tests that to today trace update upon vertigo vestibular visual was which write year your",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "4": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "http://johnemcintyre.blogspot.com/2026/11/take-that.html",
+      "title": "Take that!",
+      "description": "In part of the small change of copy editing, I regularly insert that when the writer has omitted it, or worse, when the editor has deleted it. There are people who…",
+      "date": "2026-11-21",
+      "topics": [
+        "grammar"
+      ],
+      "description_html": "<p>In part of the small change of copy editing, I regularly insert <i>that</i> when the writer has omitted it, or worse, when the editor has deleted it. There are people who wi…</p>",
+      "_words": "you it the when and been do dont drinking had has he i need of one said she that advise after am are can change clauses copy day deleted dependent editing editor have here if in independent insert not omit omitted or part people pronoun regularly relative safely saw short since small sundown tell there to two typically use we who will worse writer",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "http://johnemcintyre.blogspot.com/2026/10/the-time-to-rhyme.html",
+      "title": "The time to rhyme",
+      "description": "I am no poet or lyricist, but a humble drudge whose beat is nonfiction prose. But I have a reader of these posts, Jeremy Desmon, a New York musical theater lyricist,…",
+      "date": "2026-10-31",
+      "topics": [
+        "rhyme",
+        "poetry"
+      ],
+      "description_html": "<p> I am no poet or lyricist, but a humble drudge whose beat is nonfiction prose. But I have a reader of these posts, Jeremy Desmon, a New York musical theater lyricist,…</p>",
+      "_words": "i a and in but have is it lyricist no of rhymes tried am any at beat desmon dictionary drudge english erupted gray his humble interest jeremy lists look musical new nonfiction offers online or orange perfect poet possibilities posts predictably prose reader rhyme rhymehamster rhyming screen slant so syllables that the theater there these told took true varying was whether who whose with wonders would york",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

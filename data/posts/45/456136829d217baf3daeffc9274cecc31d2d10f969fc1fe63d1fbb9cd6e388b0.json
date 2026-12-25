@@ -1,0 +1,58 @@
+{
+  "url": "https://corti.com/rss/",
+  "posts": [
+    {
+      "link": "https://corti.com/ohmail-on-omarchy-mac-os-and-ios-self-hosted-keyboard-first-mail-for-all-my-mailboxes-with-ai-email-sorting/",
+      "title": "ohmail on Omarchy, Mac OS and iOS: self-hosted, keyboard-first mail for all my mailboxes with AI email sorting",
+      "description": "I recently moved all my email to a self-hosted ohmail server. Two things made me switch: it handles several mail accounts in one place, and its desktop client looks…",
+      "date": "2026-12-13",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>I recently moved all my email to a self-hosted <a href=\"https://github.com/trafficflowhq/ohmail?ref=corti.com\">ohmail</a> server. Two things made me switch: it handles several mail accounts in one place, and its desktop client looks l…</p>",
+      "_words": "how it ohmail a and is the client email mail mailboxes on server to works accounts all already an belongs covers desktop fast fit handles host hosted i in its keys like looks made make me moved multiple my news not of ohbox omarchy one organizer place post receipts recently self several sits split style switch that things this together top two vim what why you yourself",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://corti.com/nemesiis-what-it-does-and-how-to-counter-it/",
+      "title": "NemesIIS: what it does and how to counter it",
+      "description": "NemesIIS (CVE-2026-142748) lets an unauthenticated attacker run code on an IIS server with a single web request, and it has been exploited at scale since December 9,…",
+      "date": "2026-12-10",
+      "topics": [
+        "security",
+        "software-patches"
+      ],
+      "description_html": "<p>NemesIIS (CVE-2026-142748) lets an unauthenticated attacker run code on an IIS server with a single web request, and it has been exploited at scale since December 9,…</p>",
+      "_words": "the a and 2026 an code in net on run stolen web 142748 9 all asp at attacker attackers been but can closes compromise covers cve december detection do does exploited flaw framework happening has hole iis injection it keys lets machine microsoft nemesiis not order patched patching post queries request respond scale secrets server shells since single survive ten this to today unauthenticated undo update what whats with you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://corti.com/neuralese-when-ai-agents-stop-thinking-in-words/",
+      "title": "Neuralese: When AI Agents Stop Thinking in Words",
+      "description": "Neuralese is real in research and partly real in one frontier model, but the headline claim of this week, that deployed agents already talk to each other in it, was…",
+      "date": "2026-12-09",
+      "topics": [
+        "llms",
+        "ai-risks"
+      ],
+      "description_html": "<p>Neuralese is real in research and partly real in one frontier model, but the headline claim of this week, that deployed agents already talk to each other in it, was p…</p>",
+      "_words": "in the is 8 ai december on published real that to 2026 65 a agents already and are brad but cant claim deployed each english even evidence finding from frontier getting happened harder headline it microsoft model models monitor more neuralese of one opens other page paper partly post premise president quieter research safety sl smith solid still talk they this together wait was week what while white with without write",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

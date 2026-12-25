@@ -1,0 +1,61 @@
+{
+  "url": "https://www.killermoviereviews.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.killermoviereviews.com/movie/dune-part-three/",
+      "title": "DUNE: PART THREE",
+      "description": "And so with DUNE 3 we come to the end of Paul Atreides’s story and a solemn and sanctimonious piece of work it is to send us off. Between the grandiose spectacle of…",
+      "date": "2026-12-16",
+      "topics": [
+        "dune",
+        "movies"
+      ],
+      "description_html": "<p>And so with DUNE 3 we come to the end of Paul Atreides’s story and a solemn and sanctimonious piece of work it is to send us off. Between the grandiose spectacle of b…</p>",
+      "_words": "and of the to a in little up 3 actors any anyone atreidess audience battle between beyond bombast boned close come deal declaim denis dune end expects exposition extreme far films first from futurism grandiose great has his intelligible interiors is it make monumental not off offers on paul piece retro return s sanctimonious send sequences so solemn spectacle story this too two us vacuous villeneuve we who with work writ",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.killermoviereviews.com/movie/hunger-games-sunrise-on-the-reaping/",
+      "title": "HUNGER GAMES: SUNRISE ON THE REAPING",
+      "description": "There is is something positive to be said about a film that is so bad that it is good. While there is nothing in the way of cinematic greatness to be distracting,…",
+      "date": "2026-11-29",
+      "topics": [
+        "hunger-games",
+        "movies"
+      ],
+      "description_html": "<p>There is is something positive to be said about a film that is so bad that it is good. While there is nothing in the way of cinematic greatness to be distracting, the…</p>",
+      "_words": "the is that be you a film give i in to it not of there way about always as bad can cant chooses cinematic coming commits distracting do element enormously entertaining flies games go good greatness hunger lady lonely most nothing off on positive rails reaping said see should showgirls so something sunrise surprise underrated ways while willfully wrong",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "11": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.killermoviereviews.com/movie/ebenezer/",
+      "title": "EBENEZER",
+      "description": "Ti West, he of the lurid, blood-soaked X, PEARL, and MAXXINE, has gifted us one of the best holiday presents that I can think of, and one I didn’t think was…",
+      "date": "2026-11-12",
+      "topics": [
+        "christmas"
+      ],
+      "description_html": "<p>Ti West, he of the lurid, blood-soaked X, PEARL, and MAXXINE, has gifted us one of the best holiday presents that I can think of, and one I didn’t think was possible.…</p>",
+      "_words": "of the a it with and as can he i if one story think to us 19th allows are best blood carol century christmas comes didnt early ebenezer england even experience first for from gifted has holiday in is known life like lurid maxxine me memory new not passages pearl possible presents recite result reworked seeing set sly soaked still t that ti time variation vitality was we well west whole x you",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

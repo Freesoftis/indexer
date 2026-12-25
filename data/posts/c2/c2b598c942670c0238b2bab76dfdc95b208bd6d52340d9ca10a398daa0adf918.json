@@ -1,0 +1,57 @@
+{
+  "url": "https://robert.winter.ink/rss/",
+  "posts": [
+    {
+      "link": "https://robert.winter.ink/the-helm-has-to-be-built/",
+      "title": "The Helm Has to Be Built",
+      "description": "The issue Organisations are managing the risks of AI by adding a person at the end of each process to approve the machine’s work. That adds a layer of protection,…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<b><strong>The issue</strong></b> Organisations are managing the risks of AI by adding a person at the end of each process to approve the machine’s work. That adds a layer of protection, but…",
+      "_words": "the a to and it of person checks do is layer with work add adding adds ai along an approval approve are at attention but by cheap closely counting deliberate each easy end fades give hole holes in issue large layers looking machines make managing only organisations persists process protection real report risks shrinking skill soon start step stop stops that what who why write yet",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://robert.winter.ink/the-fallback-on-paper/",
+      "title": "The Fallback on Paper",
+      "description": "The issue When an AI-dependent process stops, the loss is set less by the outage than by how much of the work people can still do by hand, and many organisations can…",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-and-jobs"
+      ],
+      "description_html": "<b><strong>The issue</strong></b> When an AI-dependent process stops, the loss is set less by the outage than by how much of the work people can still do by hand, and many organisations can…",
+      "_words": "the by it and do on can is people than what work ai an annual capability continuity count current day decays dependent document exercise fallback finished hand how issue less little loss manual many much now of organisations outage paper persists plan process prove rather real relies run running set skill stays still stops t tests to unused upon very when while who why with would",
+      "_counts": {
+        "0": 12,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://robert.winter.ink/ontology-again-old-word-new-job/",
+      "title": "Ontology Again: Old Word, New Job",
+      "description": "SAP, Microsoft, Amazon, and Databricks now sell 'ontology' to keep AI agents…",
+      "date": "2026-12-07",
+      "topics": [
+        "semantic-web"
+      ],
+      "description_html": "SAP, Microsoft, Amazon, and Databricks now sell 'ontology' to keep AI agents from…",
+      "_words": "the a agents ai amazon and answer better business databricks definition direct each far finds for from in it its keep lies microsoft misreading most no now ontology people plain retrieved sap sell so test text than to value who yet",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

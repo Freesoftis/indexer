@@ -1,0 +1,53 @@
+{
+  "url": "https://www.sciencedaily.com/rss/all.xml",
+  "posts": [
+    {
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "description": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite…",
+      "date": "2026-12-19",
+      "topics": [
+        "bees"
+      ],
+      "description_html": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threa…",
+      "_words": "a that the from honeybees parasite to acids and at bees can cause colonies could damages deadly defense discovered fluid fungal gut have help in inside male natural nosema of out prevent produce protect protective researchers riverside scientists seminal spread starve surprising their threatening uc uncovered worldwide",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "description": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million…",
+      "_words": "the california million of years 12 30 80 accelerating across additional advanced ago away baja by computer forces formation from generated gulf have helped interacting japan mainland may mexico near nearly ocean pacific potentially powerful reveal simulations stress subduction tear tectonic that to two vast zones",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+      "title": "Scientists reveal the hidden cost of losing weight too quickly",
+      "description": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted…",
+      "date": "2026-12-18",
+      "topics": [
+        "weight-loss",
+        "body-fat",
+        "protein"
+      ],
+      "description_html": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for…",
+      "_words": "more a and could diet loss than weight accounted affect calorie compared compromising discovered early fat following for function in just losing mean men moderate muscle of organs physical potentially proportion protein quickly researchers restricted sacrificing severely skeletal strength that the this too twice unwanted vital with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    }
+  ]
+}

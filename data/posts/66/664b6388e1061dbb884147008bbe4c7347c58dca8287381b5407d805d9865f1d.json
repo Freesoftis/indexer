@@ -1,0 +1,47 @@
+{
+  "url": "https://blog.micr.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.micr.dev/blog/websearch-bench",
+      "title": "I tested the best agentic web search tools in the market",
+      "description": "Which web search tool gives…",
+      "date": "2026-08-12",
+      "topics": [
+        "search",
+        "ai-agents"
+      ],
+      "description_html": "Which web search tool gives ag…",
+      "_words": "agents answers benchmark best gives i it made my out own search test the to tool web which",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://blog.micr.dev/blog/i-made-my-first-benchmark",
+      "title": "I made my first benchmark",
+      "description": "Evaluating Ollama model quota…",
+      "date": "2026-07-24",
+      "topics": [],
+      "description_html": "Evaluating Ollama model quota…",
+      "_words": "after ai changed consumption evaluating glm limits model ollama plan quota unexpectedly z",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://blog.micr.dev/blog/code-review-tools",
+      "title": "Are Code Review tools just snake oil?",
+      "description": "After a bad first impression and some…",
+      "date": "2026-07-17",
+      "topics": [
+        "code-review"
+      ],
+      "description_html": "After a bad first impression and some ske…",
+      "_words": "the a after and bad first hype i if impression in justified most ones order popular see skepticism some tested to was",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

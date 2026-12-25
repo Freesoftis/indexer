@@ -1,0 +1,63 @@
+{
+  "url": "http://theotherside.timsbrannan.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://theotherside.timsbrannan.com/2026/12/throwback-thursday-what-was-your-first.html",
+      "title": "Throwback Thursday: What Was Your First Computer?",
+      "description": "I am in the process of rebuilding a few retro-computers. The new job is making this very slow going. I am rebuilding a TRS-80 Color Computer 2 for my friend and…",
+      "date": "2026-12-17",
+      "topics": [
+        "computer-memories",
+        "hardware",
+        "computers"
+      ],
+      "description_html": "<p> I am in the process of rebuilding a few retro-computers. The new job is making this very slow going.</p><p>I am rebuilding a TRS-80 Color Computer 2 for my friend and NIGHT…</p>",
+      "_words": "the i is a am for of rebuilding using and been board computer going had pi this trs 2 8 80 also an author both but co coco2 cocos color computers different esp32 few friend fun in instead into jason job lives making me most my myself new night on our process raspberry redoing retro shift slow smaller started them time very vey we wiring",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "3": 4,
+        "4": 3,
+        "9": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://theotherside.timsbrannan.com/2026/12/mapping-blogosphere-2026-other-side-of.html",
+      "title": "Mapping the Blogosphere 2026: The Other Side of the Network",
+      "description": "Around this time last year, I was looking at Elmcat's rather fascinating project, Mapping the Blogosphere. It appealed to me both as a long-time RPG blogger and as…",
+      "date": "2026-12-16",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<p> Around this time last year, I was looking at Elmcat's rather fascinating project, <a href=\"https://graph.elmc.at/\">Mapping the Blogosphere.</a> It appealed to me both as a long-time RPG blogger and as so…</p>",
+      "_words": "a and i the as at data in me this time year algorithm am analysis appealed are around back because betweenness blogger blogosphere both but centrality core curriculum day decomposition developing different elmcats fascinating for interest is it job k know last long looking louvain mapping modularity my new not of only pagerank professional project rather research rpg science small someone terms to university was way with working",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://theotherside.timsbrannan.com/2026/12/working-night-shift-ghosts-of-albion.html",
+      "title": "Working the NIGHT SHIFT: Ghosts of Albion",
+      "description": "I have spent a lot of time in this series discussing the television shows, movies, and other RPGs that influenced the development of NIGHT SHIFT: Veterans of the…",
+      "date": "2026-12-15",
+      "topics": [
+        "rpg",
+        "fantasy",
+        "gaming"
+      ],
+      "description_html": "<p>I have spent a lot of time in this series discussing the television shows, movies, and other RPGs that influenced the development of NIGHT SHIFT: Veterans of the Supe…</p>",
+      "_words": "of a the i in that albion also and game ghosts have influenced it lot magic to 19th about all amber as benson but century christopher created designer development discussing early golden gothic had happen horror is me movies night one other profoundly rpgs series set shift shows spent supernatural tale talk television this time today veterans victorian want wars written",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://iampaulbrown.com/rss",
+  "posts": [
+    {
+      "link": "https://iampaulbrown.com/post/836348798237278208",
+      "title": "The Next Generation of Digital Health Companies Will Look Very Different",
+      "description": "I think we are entering a fundamentally different era of digital health entrepreneurship. The economics of building software are changing, the expectations of…",
+      "date": "2026-12-18",
+      "topics": [
+        "healthcare",
+        "digital-life",
+        "software"
+      ],
+      "description_html": "<p>I think we are entering a fundamentally different era of digital health entrepreneurship. The economics of building software are changing, the expectations of healthc…</p>",
+      "_words": "a of are the digital health and building that assembling assumptions becoming capital changing companies company decade developing different economics entering entrepreneurship era evolving expectations for fundamentally gradually have healthcare i identifying less many meant much organisations over past period problem product raising relevant shaped software substantial team technology think w we",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://iampaulbrown.com/post/828718427910914048",
+      "title": "Experience Density: A Different Way to Think About Team Quality on Large Digital Programmes",
+      "description": "Large digital programmes are often described in terms of headcount: 80 people on the programme, 15 engineers in a workstream, six architects across the portfolio or…",
+      "date": "2026-09-25",
+      "topics": [
+        "teams",
+        "leadership"
+      ],
+      "description_html": "<p>Large digital programmes are often described in terms of headcount: 80 people on the programme, 15 engineers in a workstream, six architects across the portfolio or a…</p>",
+      "_words": "the of to a about concentration easy experience headcount in it or people quality team useful 15 20 80 across and another architects are be before begin but can density described digital engineers exp is large little might more next often on phase portfolio procure programme programmes relatively relevant required says six terms think understand way within workstream",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://iampaulbrown.com/post/821117481935618048",
+      "title": "From Digital Projects to Digital Capability: What the NHS Needs Next",
+      "description": "For many years, digital transformation in the NHS has often been framed around projects. A new system. A new portal. A new app. A new integration. A new programme…",
+      "date": "2026-07-03",
+      "topics": [
+        "digital-policy",
+        "healthcare"
+      ],
+      "description_html": "<p>For many years, digital transformation in the NHS has often been framed around projects.</p><p>A new system. A new portal. A new app. A new integration. A new programme with…</p>",
+      "_words": "a new to from the and nhs projects action analogue app around been budget but community create d date defined delivered delivery digital end expected focus for framed get give has help hospital if in integration intention investment is it little make many matter milestone move now of often organisations portal programme shift structure system target them they transformation very with without would years",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "3": 3,
+        "5": 2,
+        "8": 1
+      }
+    }
+  ]
+}

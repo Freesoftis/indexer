@@ -1,0 +1,53 @@
+{
+  "url": "https://bartoszmilewski.com/feed/",
+  "posts": [
+    {
+      "link": "https://bartoszmilewski.com/2026/12/06/optoids/",
+      "title": "Optoids",
+      "description": "Previously: Twisted Optics. There are several algebraic entities that can be represented by categories with a single-object. In…",
+      "date": "2026-12-06",
+      "topics": [],
+      "description_html": "Previously: Twisted Optics. There are several algebraic entities that can be represented by categories with a single-object. In…",
+      "_words": "a object single be can category in representing with algebraic all and any are as by categories composition entities equivalent group groupoid identity is monoid morphism morphisms multiplication of optics particular previously represented seen several similarly that the there to twisted unit which",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://bartoszmilewski.com/2026/11/10/twisted-optics/",
+      "title": "Twisted Optics",
+      "description": "Previously: Tannakian Reconstruction in a Yoneda Equipment. A general optic can be defined as a set of…",
+      "date": "2026-11-10",
+      "topics": [
+        "optics"
+      ],
+      "description_html": "Previously: Tannakian Reconstruction in a Yoneda Equipment. A general optic can be defined as a set of bidirection…",
+      "_words": "a two as be by monoidal of actegories action actions and are bidirectional buit can category defined different each equipment from general hom in interpreted is it its may optic own previously product reconstruction represented set sets tannakian the transformations triangles with yoneda",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://bartoszmilewski.com/2026/09/21/tannakian-reconstruction-in-a-yoneda-equipment/",
+      "title": "Tannakian Reconstruction in a Yoneda Equipment",
+      "description": "Previously: Yoneda Lemma in Haskell. The reason I bored you with the Yoneda equipment was to eventually double back to…",
+      "date": "2026-09-21",
+      "topics": [
+        "topology"
+      ],
+      "description_html": "Previously: Yoneda Lemma in Haskell. The reason I bored you with the Yoneda equipment was to eventually double back to Ta…",
+      "_words": "the a in previously reconstruction set tannakian to we yoneda back between bored category double end equipment eventually fiber from functors goes haskell have here hom i learned lemma lets natural nutshell of over presheaf reason reconstruct that transformations us was with you",
+      "_counts": {
+        "0": 5,
+        "1": 2,
+        "10": 1
+      }
+    }
+  ]
+}

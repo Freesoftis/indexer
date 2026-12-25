@@ -1,0 +1,51 @@
+{
+  "url": "https://waylandz.com/rss/",
+  "posts": [
+    {
+      "link": "https://waylandz.com/blog/par-is-open/",
+      "title": "Par Is Open: AI Memory That Shows Its Sources",
+      "description": "Par is now open for anyone to try. On 72 questions in three languages it got 71…",
+      "date": "2026-12-15",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "Par is now open for anyone to try. On 72 questions in three languages it got 71 right,…",
+      "_words": "it and how in on to try 50 71 72 a already answer answered anyone assistant compares declined does every for got had is languages median ms no now of open par question questions record right that the three use what with you",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://waylandz.com/blog/small-quant-fund-data-broker-api-cost/",
+      "title": "What Market Data and a Broker API Cost a Small Quant Fund (December 2026 Prices)",
+      "description": "Monthly cost of market data and broker APIs for a small US equities quant setup,…",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "Monthly cost of market data and broker APIs for a small US equities quant setup, fr…",
+      "_words": "a about and data prices 150 700 apis are because broker cheap company cost costs daily equities for from individuals licensed live many market month monthly of only person plans plus published quant setup small to us",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://waylandz.com/blog/building-par-long-term-memory/",
+      "title": "Building Par: Long-Term Memory You Can Reason With",
+      "description": "A withdrawn release approval and a train ticket submitted…",
+      "date": "2026-12-06",
+      "topics": [
+        "memories"
+      ],
+      "description_html": "A withdrawn release approval and a train ticket submitted we…",
+      "_words": "a and against ai an answer approval can change from i its later memory record release show sources submitted survives that ticket train verify want weeks what withdrawn you",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

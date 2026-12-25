@@ -1,0 +1,57 @@
+{
+  "url": "https://www.realtech-vr.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.realtech-vr.com/understanding-perspective-projection-variants-0%e2%86%921-1%e2%86%920-reversed-z-and-infinite-depth-why-modern-engines-should-care/",
+      "title": "Understanding Perspective Projection Variants: 0→1, 1→0 (Reversed-Z), and Infinite Depth – Why Modern Engines Should Care",
+      "description": "In a previous article, we explored the differences in coordinate systems across graphics APIs like Metal, Direct3D, OpenGL, and Vulkan. This follow-up dives deeper…",
+      "date": "2026-05-12",
+      "topics": [
+        "3d-vision",
+        "vulkan"
+      ],
+      "description_html": "<p>In a previous article, we explored the differences in coordinate systems across graphics APIs like Metal, Direct3D, OpenGL, and Vulkan. This follow-up dives deeper in…</p>",
+      "_words": "and depth in a conventions direct3d mapping metal the across api apis article buffer but compatibility coordinate coordinates cross deeper device differences dives engines explored follow graphics impact into like ndc normalized numerical often opengl overlooked perspective precision previous profoundly projection quality related shadow space stability systems targeting these this to topic up view vulka vulkan we z",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.realtech-vr.com/dxglwrap-revival-restoring-a-directx-8-to-opengl-wrapper/",
+      "title": "DXGLWrap Revival: Restoring a DirectX 8 to OpenGL Wrapper",
+      "description": "In 2002, I was experimenting with something that, at the time, felt both ambitious and slightly unconventional: translating Direct3D 8 calls into OpenGL. The idea…",
+      "date": "2026-04-20",
+      "topics": [
+        "graphics-programming"
+      ],
+      "description_html": "<p>In 2002, I was experimenting with something that, at the time, felt both ambitious and slightly unconventional: translating Direct3D 8 calls into OpenGL. The idea bec…</p>",
+      "_words": "the was a and on that to 2002 8 ambitious an api apis at back became both bridge calls competing concept defining designed developer direct3d dxglwrap even experimental experimenting featured felt for got graphics i idea in interview into it largely led lightweight moment niche opengl osnews project slashdot slightly some something still then time translating translation two unconventional une unexpected visibility with wrapper young",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://www.realtech-vr.com/a-small-resurrection-story-bringing-glview-back-to-windows-nt-4-0-glview-2-60-lts/",
+      "title": "A Small Resurrection Story: Bringing GLview Back to Windows NT 4.0 – GLview 2.60 LTS",
+      "description": "In the world of software development, some projects refuse to fade away completely. That’s exactly what happened with GLview 2.60 LTS , a long-term support…",
+      "date": "2026-01-03",
+      "topics": [
+        "graphics-programming"
+      ],
+      "description_html": " <p>In the world of software development, some projects refuse to fade away completely. That’s exactly what happened with <strong>GLview 2.60 LTS</strong>, a long-term support re-release…</p>",
+      "_words": "the of a and for in opengl with 0 2 4 60 an ancient any archives at away began classic code completely development era even exactly existed extensions fade fixed form function glview happened i journey long lost lts nt one original projects re refuse release request revival simple software some source sources still support sure targeted term th thats this through to tool unexpected usable user version viewer wasnt what windows world",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "8": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://rimusz.net/rss/",
+  "posts": [
+    {
+      "link": "https://rimusz.net/what-a-32-gb-m6-mini-actually-runs-before-i-buy-one/",
+      "title": "What a 32 GB M6 Mini Actually Runs Before I Buy One",
+      "description": "In January I plan to replace my old M1 MacBook Pro with a Mac mini M6: 32 GB of memory, 1 TB disk. I'd been looking at a MINISFORUM UM890 Pro mini PC for iOS…",
+      "date": "2026-12-17",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>In January I plan to replace my old M1 MacBook Pro with a Mac mini M6: 32 GB of memory, 1 TB disk. I'd been looking at a MINISFORUM UM890 Pro mini PC for iOS simulato…</p>",
+      "_words": "a and mac mini on i in m6 pro the with 1 32 32gb 35b 4 5 6 60 93 a3b android at b been benchmark benchmarked bought chinese cpp disk emulator ended exactly for from gb havent hit id instead ios is it january jeremycmorgan leaning llama local looking m1 macbook machine memory miles990 minisforum models my of old pc per plan posted qwen3 readme replace second simulator splash tb testing that then to tokens towards um890 up yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://rimusz.net/atr-how-i-finally-got-my-coding-agents-working-while-i-sleep/",
+      "title": "atr: How I Finally Got My Coding Agents Working While I Sleep",
+      "description": "I pay for Grok Build, Claude Code, Codex and Cursor. Good tools, all of them. But for a long time something bugged me about it. Most of the time they just sat there.…",
+      "date": "2026-10-15",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>I pay for Grok Build, Claude Code, Codex and Cursor. Good tools, all of them. But for a long time something bugged me about it.</p> <p>Most of the time they just sat there.</p> <p>…</p>",
+      "_words": "i and it of the a for time all at hand most one that them they when about again bigger bugged build but by claude code codex cursor did didnt driving feel goes good grok had halfway hit im its job just keyboard limit long me morning next only pay paying pick prompt right sat so something sometimes stopped task there through to tools unused up was weekly worked would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://rimusz.net/three-typesafe-agent-habits-that-fit-a-mac-mini-shop/",
+      "title": "Three TypeSafe agent habits that fit a Mac Mini shop",
+      "description": "Diogo Almeida ( @CompleteSkeptic / TypeSafe) posted notes on TypeSafe × coding agents . Worth reading as architecture notes, not a product pitch. I run local agents…",
+      "date": "2026-09-21",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Diogo Almeida (<a href=\"https://x.com/CompleteSkeptic?ref=rimusz.net\">@CompleteSkeptic</a> / TypeSafe) posted <a href=\"https://docs.google.com/document/d/1G61uUB0FifUnmmrPzFQojZ3KpczYKmXGpgEXDJ2l_Zg/edit?ref=rimusz.net\">notes on TypeSafe × coding agents</a>. Worth reading as architecture notes, not a product pitch.</p><p>I run local agents on a…</p>",
+      "_words": "a agents notes on diogo gets load md mini not that the typesafe 1 almeida and architecture as by cleanly coding completeskeptic condition conditional dump every floor footguns from frontend gotchas guide habit his i in its ke local map matter onto patterns pieces pitch posted product reading run same shop sometimes spark style subdirectory they this three turn wants when whole worth",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "url": "https://github.com/whatwg/infra/commits/main.atom",
+  "posts": [
+    {
+      "link": "https://github.com/whatwg/infra/commit/600f9a6d8167115b125447d394a3bb0f9181e864",
+      "title": "Add an optional parameter table form for algorithm declarations",
+      "description": "Add an optional parameter table form for algorithm declarations Standards can…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": " <pre>Add an optional parameter table form for algorithm declarations\n\nStandards can…</pre>",
+      "_words": "a an can optional parameters table add algorithm algorithms and are be column declarations default distinguishes easier for form in list many parameter read required standards there to when which",
+      "_counts": {
+        "0": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://github.com/whatwg/infra/commit/97b4ba6546056420de009ff83c3f88b527057f2b",
+      "title": "Editorial: account for ties in the sort definitions",
+      "description": "Editorial:…",
+      "date": "2026-12-17",
+      "topics": [
+        "sorting"
+      ],
+      "description_html": " <pre>Editorial: accoun…</pre>",
+      "_words": "account definitions editorial for in sort the ties",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://github.com/whatwg/infra/commit/b6a08016aa27752242af41585a59c61736dabe5b",
+      "title": "Put parameter names before their types",
+      "description": "Put parameter names before their types Algorithm declarations now list each parameter's name before its type, which goes in parentheses: \"given bytes (a byte…",
+      "date": "2026-12-07",
+      "topics": [
+        "programming-languages",
+        "nullability",
+        "type-systems"
+      ],
+      "description_html": " <pre>Put parameter names before their types\n\nAlgorithm declarations now list each parameter's name before its type,\nwhich goes in parentheses: \"given bytes (a byte sequence…</pre>",
+      "_words": "a type parameter algorithm before byte bytes default each given makes names optional parameters sequence the value which also alternatives an and are as clear declarations easy ends even find follows goes has in instead introd is it its keeps list name now of or parentheses put saying several their this to types when where with without",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "18": 1
+      }
+    }
+  ]
+}

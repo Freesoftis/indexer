@@ -1,0 +1,60 @@
+{
+  "url": "https://ithoughthecamewithyou.com/syndication.axd",
+  "posts": [
+    {
+      "link": "https://ithoughthecamewithyou.com/post/catfoodshapefile-301?utm_source=ithcwy&utm_medium=RSS&utm_campaign=fromrss",
+      "title": "Catfood.Shapefile 3.0.1",
+      "description": "I just released Catfood.Shapefile 3.0.1 on NuGet (source on GitHub ). Many thanks to security researcher kta1kri who alerted me to some issues with the library.…",
+      "date": "2026-12-13",
+      "topics": [
+        "software-libraries",
+        "bugs",
+        "software-releases"
+      ],
+      "description_html": "<p>I just released Catfood.Shapefile 3.0.1 on <a href=\"https://www.nuget.org/packages/Catfood.Shapefile/\">NuGet</a> (source on <a href=\"https://github.com/abfo/shapefile\">GitHub</a>).</p> <p>Many thanks to security researcher <a href=\"https://github.com/kta1kri\">kta1kri</a> who alerted me to some issues with the library. Malfor…</p>",
+      "_words": "and of could issues on to with 0 1 3 alerted allocations also applications been catfood cause causing corruption crashing data denial excessive failures files fixed geometry github have i index indexes insufficient integer just kta1kri lengths library malformed many me memory new nuget or overflows parsing part potentially record released researcher security service shapefile shapefiles silent some source thanks the these trigger unit validation who",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://ithoughthecamewithyou.com/post/fortune-cookies-for-android-get-a-joke-or-quote-around-8-am-daily?utm_source=ithcwy&utm_medium=RSS&utm_campaign=fromrss",
+      "title": "Fortune Cookies for Android: get a Joke or Quote around 8 a.m. Daily",
+      "description": "Fortune is an Android app that dispenses a joke, quote or other useless nugget around 8 a.m. every day. Download Fortune If that's not enough you can run the app and…",
+      "date": "2026-11-15",
+      "topics": [
+        "apps",
+        "android",
+        "cookies"
+      ],
+      "description_html": "<p><a href=\"https://ithoughthecamewithyou.com/image.axd?picture=Fortune-Cookies-for-Android-2.webp\"></a></p> <p>Fortune is an Android app that dispenses a joke, quote or other useless nugget around 8 a.m. every day.</p> <p><a href=\"https://play.google.com/store/apps/details?id=net.catfood.fortune\">Download Fortune</a></p> <p>If that's not enough you can run the app and…</p>",
+      "_words": "fortune the a can or you and app cookie day included of run to 000 1979 50 8 almost an android another are around at been button century configured content copy current disable dispenses download enable enough every files fortunes from get has hit if is joke log m not nugget often on one other over part per providing quote settings share since that thats unix useless various well",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://ithoughthecamewithyou.com/post/catfood-earth-500?utm_source=ithcwy&utm_medium=RSS&utm_campaign=fromrss",
+      "title": "Catfood Earth 5.00",
+      "description": "Catfood Earth 5.00 adds global weather radar, a new cloud layer option, and better support for multi-monitor systems. In addition to the new features Catfood Earth…",
+      "date": "2026-11-15",
+      "topics": [
+        "software-updates",
+        "weather"
+      ],
+      "description_html": "<p><a href=\"https://ithoughthecamewithyou.com/image.axd?picture=Global-Weather-Radar-in-Catfood-Earth-500-2.webp\"></a></p> <p>Catfood Earth 5.00 adds global weather radar, a new cloud layer option, and better support for multi-monitor systems.</p> <p>In addition to the new features Catfood Earth 5.…</p>",
+      "_words": "00 5 catfood earth in the apps be for microsoft new or settings store will 4 41 a addition adds and any automa before better by cloud delivered directly distributed features from future global have here if install installed is layer monitor multi now option please preserved previous radar release searching support systems through to uninstall updates upgrading weather windows you your",
+      "_counts": {
+        "0": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://reviewsien.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://reviewsien.wordpress.com/2026/12/19/charlie-wilsons-war/",
+      "title": "Charlie Wilson’s War",
+      "description": "Charlie Wilson’s War (2007) is a dramatisation of how the Congressman Charlie Wilson and Gust Avrokatos funded the mujahideen. The film was directed by Mike…",
+      "date": "2026-12-19",
+      "topics": [
+        "movies",
+        "war",
+        "movie-reviews"
+      ],
+      "description_html": " <p>Charlie Wilson’s War (2007) is a dramatisation of how the Congressman Charlie Wilson and Gust Avrokatos funded the mujahideen. The film was directed by Mike Nichols…</p>",
+      "_words": "and charlie is a film the as avrokatos gust hanks hoffman it seymour war wilson wilsons 2007 also always amusing an by congressman directed dramatisation enjoy excellent executed few for fun funded great how its ive julia matter mike mujahideen nichols of phillip really roberts serious stars subject surprisingly times tom very was watched well",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://reviewsien.wordpress.com/2026/12/13/you-can-see-everything/",
+      "title": "You Can See Everything",
+      "description": "You Can See Everything (2026) is a directory about Elizabeth Holmes and her partner Billy Evans. Holmes was one of the founders of Theranos, a start up that was at…",
+      "date": "2026-12-13",
+      "topics": [
+        "movies"
+      ],
+      "description_html": " <p>You Can See Everything (2026) is a directory about Elizabeth Holmes and her partner Billy Evans. Holmes was one of the founders of Theranos, a start up that was at on…</p>",
+      "_words": "was the and holmes how of a at can documentary one see she to you 2026 about before billions billy but by compared deceptio deluded delusion directory elizabeth energy evans everything fielder film focuses founder founders fraudulent her is lance made mainly misleading much nather on oppenheim partner point prison shortly shot start that theranos up valued went",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "4": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://reviewsien.wordpress.com/2026/12/12/on-the-calculation-of-volume-v/",
+      "title": "On the Calculation of Volume V",
+      "description": "On the Calculation of Volume V (2026) by Solvej Balle continues the story of Tara, who is living in a recurring November 18. The book…",
+      "date": "2026-12-12",
+      "topics": [
+        "books"
+      ],
+      "description_html": " <p>On the Calculation of Volume V (2026) by Solvej Balle continues the story of Tara, who is living in a recurring November 18. The book was…</p>",
+      "_words": "the a is recurring by in of perhaps that this 18 2026 also and balle bit book but calculation continues day deliberate far feel felt finishes gone hersi however ill ive jennifer keep living long make november on one reader reading russel saga should smith solvej something story tara tooth translated until v volume was who",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    }
+  ]
+}

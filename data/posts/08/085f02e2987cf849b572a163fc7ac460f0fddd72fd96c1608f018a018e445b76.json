@@ -1,0 +1,57 @@
+{
+  "url": "http://www.socialpsychology.org/headlines.rss",
+  "posts": [
+    {
+      "link": "http://www.socialpsychology.org/client/redirect.php?from=rss_feed&id=193367&url=https://www.yahoo.com/news/world/articles/eu-fines-tiktok-1-9-111209652.html",
+      "title": "European Union Fines TikTok $2 Billion for \"Harmful Impact\" on Users",
+      "description": "Source: Yahoo News - Top Headlines The European Union hit TikTok on Thursday with a record fine of $2 billion for failing to protect users, especially children,…",
+      "date": "2026-12-17",
+      "topics": [
+        "tiktok"
+      ],
+      "description_html": "<p>Source: <a href=\"http://www.news.yahoo.com/\">Yahoo News - Top Headlines</a></p>The European Union hit TikTok on Thursday with a record fine of $2 billion for failing to protect users, especially children, f…",
+      "_words": "the a addictive design from it of tiktok to 2 also and appeal as at billion brussels called changes children chinese decision disabling endless especially european face failing features fine fines for further harmful headlines hit impact including its minors news night on or ordered owned platform platforms preventing protect record said scrolling source such that thursday top union users using what with would yahoo",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "http://www.socialpsychology.org/client/redirect.php?from=rss_feed&id=193359&url=https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "title": "U.N. Urges Enforceable Global Rules As AI Can Cover Its Own Tracks",
+      "description": "Source: United Nations News Tech companies and governments have a duty to listen and respond to public protests and lawsuits regarding AI, said U.N. human…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-regulation",
+        "ai-risks"
+      ],
+      "description_html": "<p>Source: <a href=\"https://news.un.org/\">United Nations News</a></p>Tech companies and governments have a duty to listen and respond to public protests and lawsuits regarding AI, said U.N. human rig…",
+      "_words": "and a its to ai he human in of rights acknowledged also artificial at be but can capable catastrophic chief companies covering developed duty evade evidence for force forum geneva goals good governments have if intelligence lawsuits line listen mounting n nations news on own protests public pursuing regarding respond risks said source tech that tracks turk u united volker warned was wednesday with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "http://www.socialpsychology.org/client/redirect.php?from=rss_feed&id=193357&url=https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+      "title": "Meta Planned to Scan and Destroy Books to Train AI, Documents Show",
+      "description": "Source: The Guardian Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems,…",
+      "date": "2026-12-16",
+      "topics": [
+        "books"
+      ],
+      "description_html": "<p>Source: <a href=\"http://www.guardian.co.uk/\">The Guardian</a></p>Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, accord…",
+      "_words": "to the a books and as be in its of project 20 according allegedly artificial authors brought by can codenamed company copies cuts destroyed digitize documents drew fed guardian intelligence lawsuit many meta million millions off pages physical planned plans printed process publishers scan set so source spine spines strip systems that their them through train under unsealed up vellum were",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

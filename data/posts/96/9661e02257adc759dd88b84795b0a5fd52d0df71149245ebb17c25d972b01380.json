@@ -1,0 +1,60 @@
+{
+  "url": "https://wassimulator.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://wassimulator.com/blog/city-of-embers",
+      "title": "City of Embers",
+      "description": "Open the embedded media Wassim Alhajomar · City of Embers Verse 1 Glide through the waves with the winds of the ocean Rise through the graves to the call of the sun…",
+      "date": "2026-10-29",
+      "topics": [],
+      "description_html": "<p><a href=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1323618682&amp;color=%23ff0010&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false\">Open the embedded media</a></p> <p><a href=\"https://soundcloud.com/wassimulator\">Wassim Alhajomar</a> · <a href=\"https://soundcloud.com/wassimulator/city-of-embers\">City of Embers</a></p> <h4>Verse 1</h4> <p>Glide through the waves<br> with the winds of the ocean<br> Rise through the graves<br> to the call of the sun<br> t…</p>",
+      "_words": "the of with through 1 and lands seas strand sun verse waves winds 2 a after alhajomar bleeding blood burning call calls chorus city dust embedded embers engulfing fallen flee free glide graves hand heed media night o ocean on open rage renegades rides rise rising run sand sands seething take tides to tracing wassim",
+      "_counts": {
+        "0": 21,
+        "1": 9,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://wassimulator.com/blog/sulla-the-great",
+      "title": "Sulla The Great",
+      "description": "Explanation and references below the lyrics. Open the embedded media Wassim Alhajomar · Sulla the Great Verse 1 At a young Vesuvius the death of thousands: twenty…",
+      "date": "2026-10-29",
+      "topics": [
+        "rome"
+      ],
+      "description_html": "<p><em>Explanation and references below the lyrics.</em></p> <p><a href=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1268859496&amp;color=%23ff0010&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false\">Open the embedded media</a></p> <p><a href=\"https://soundcloud.com/wassimulator\">Wassim Alhajomar</a> · <a href=\"https://soundcloud.com/wassimulator/sulla-the-great\">Sulla the Great</a></p> <h4>Verse 1</h4> <p>At a young Vesuvius<br> the death of thousands: twenty<br> Thr…</p>",
+      "_words": "the to and 1 a all home on verse 2 alhajomar are as ascends at ba be below but by called came chorus crawl crown cry days death dictator electing embedded explanation fields forum god gone great hailed he him imperator in legions loud lyrics media of one open plenty references remain romans rome saving seeds senate sown sulla taking tell thickets thousands through twenty upon vain vesuvius wassim young",
+      "_counts": {
+        "0": 13,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "title": "Programming Vehicles in Games",
+      "description": "From my talk at the Better Software Conference on July the 13th, 2025. Watch the video of the talk here: Table of Contents The special case of cars Chasing the Feel:…",
+      "date": "2026-10-29",
+      "topics": [
+        "cars",
+        "game-development",
+        "car-handling"
+      ],
+      "description_html": "<p>From my talk at the <a href=\"https://bettersoftwareconference.com/\">Better Software Conference</a> on July the 13th, 2025.</p> <p>Watch the video of the talk here:</p> <h3>Table of Contents</h3> <ul> <li> <p><a href=\"https://wassimulator.com/blog/programming-vehicles-in-games#introduction\">The special case of cars</a></p> <ul> <li><a href=\"https://wassimulator.com/blog/programming-vehicles-in-games#av_racer\">Chasing the Feel:…</a></li></ul></li></ul>",
+      "_words": "the of tire and engine equation forces from lateral longitudinal model slip talk to 13th 2025 a angle at av better c cars case chasing code combining conceptual conference contents curve driven drivetrain engines feel gearbox here implementing iterative july my on path racer ratio simulation software special table vehicle video watch wheels",
+      "_counts": {
+        "0": 16,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

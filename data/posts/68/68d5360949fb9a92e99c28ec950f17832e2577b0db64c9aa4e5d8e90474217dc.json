@@ -1,0 +1,51 @@
+{
+  "url": "https://wislawjournal.com/feed/",
+  "posts": [
+    {
+      "link": "https://wislawjournal.com/2026/12/18/lawsuit-challenges-wisconsin-rapids-denial-of-data-center-permits/",
+      "title": "Lawsuit challenges denial of data center permits",
+      "description": "DC Rapids LLC filed a lawsuit seeking reversal of Wisconsin Rapids Planning Commission and…",
+      "date": "2026-12-18",
+      "topics": [
+        "lawsuits",
+        "data-centers"
+      ],
+      "description_html": "<p>DC Rapids LLC filed a lawsuit seeking reversal of Wisconsin Rapids Planning Commission and Com…</p>",
+      "_words": "of and lawsuit permits rapids wisconsin a appeared center challenges commission common conditional council data dc denial denials filed first journal law legal llc news on plan planning post resources reversal seeking site the use wi",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://wislawjournal.com/2026/12/18/milwaukee-considers-650k-settlement-over-911-call-failures-in-elderly-woman-attack/",
+      "title": "City considers $650K settlement in botched 911 calls, attack on elderly woman",
+      "description": "The city of Milwaukee proposes a $650,000 settlement after botched 911 calls delayed help…",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>The city of Milwaukee proposes a $650,000 settlement after botched 911 calls delayed help for…</p>",
+      "_words": "911 a attack botched calls city on settlement the 000 650 650k 99 after appeared considers delayed elderly first for help in journal law legal milwaukee news of old post proposes resources victim wi wisconsin woman year",
+      "_counts": {
+        "0": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://wislawjournal.com/2026/12/17/brendan-dassey-commutation-hearing-reviewed-by-wisconsin-governors-advisory-board/",
+      "title": "Brendan Dassey commutation hearing reviewed by governor’s advisory board",
+      "description": "Brendan Dassey's juvenile life sentence commutation was reviewed by Wisconsin's Commutation Advisory…",
+      "date": "2026-12-17",
+      "topics": [
+        "court-cases"
+      ],
+      "description_html": "<p>Brendan Dassey's juvenile life sentence commutation was reviewed by Wisconsin's Commutation Advisory B…</p>",
+      "_words": "commutation advisory board brendan by reviewed appeared dassey dasseys first governors hearing impact journal juvenile law legal life news on opposing post release resources sentence statements the victim was wi wisconsin wisconsins with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    }
+  ]
+}

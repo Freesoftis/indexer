@@ -1,0 +1,58 @@
+{
+  "url": "https://avery.is-a.dev/feed.xml",
+  "posts": [
+    {
+      "link": "http://avery.is-a.dev/blog/2026-12-11-on-sunsetting-the-axeon-network/",
+      "title": "On sunsetting the Axeon Network",
+      "description": "In this article... Backstory Standing out Later years Present-day What is happening? I thought I'd talk in a longer-form blog post format regarding the future of the…",
+      "date": "2026-12-11",
+      "topics": [
+        "discord"
+      ],
+      "description_html": "<b>In this article...</b><ol><li><a href=\"http://avery.is-a.dev/blog/2026-12-11-on-sunsetting-the-axeon-network/#backstory\">Backstory</a><ol><li><a href=\"http://avery.is-a.dev/blog/2026-12-11-on-sunsetting-the-axeon-network/#standing-out\">Standing out</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-12-11-on-sunsetting-the-axeon-network/#later-years\">Later years</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-12-11-on-sunsetting-the-axeon-network/#present-day\">Present-day</a></li></ol></li><li><a href=\"http://avery.is-a.dev/blog/2026-12-11-on-sunsetting-the-axeon-network/#what-is-happening\">What is happening?</a></li></ol><p>I thought I'd talk in a longer-form blog post format regarding the future of the Axeon…</p>",
+      "_words": "the as axeon network on a backstory december discord in is longer server with 11 2017 2026 28 along an and aqua article blog closing community day dr explanation for form format future happening history i id initially know known later launched of officially out please post present read regarding some standing talk this thought tl to today version what which why years you",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "http://avery.is-a.dev/blog/2026-12-01-i-have-daily-driven-linux-for-3-years/",
+      "title": "I have daily driven Linux for (almost) 3 years",
+      "description": "In this article... OS #1: Kubuntu 22.04 OS #2: Debian 12 OS #3: Arch Linux Conclusion Back in February 2024 I made the switch from Windows to Linux on my main PC.…",
+      "date": "2026-12-01",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<b>In this article...</b><ol><li><a href=\"http://avery.is-a.dev/blog/2026-12-01-i-have-daily-driven-linux-for-3-years/#os-1-kubuntu-2204\">OS #1: Kubuntu 22.04</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-12-01-i-have-daily-driven-linux-for-3-years/#os-2-debian-12\">OS #2: Debian 12</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-12-01-i-have-daily-driven-linux-for-3-years/#os-3-arch-linux\">OS #3: Arch Linux</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-12-01-i-have-daily-driven-linux-for-3-years/#conclusion\">Conclusion</a></li></ol><p><strong>Back in February 2024 I made the switch from Windows to Linux on my main PC.</strong> Not beca…</p>",
+      "_words": "i a and linux my os the in it main of on pc to was windows with 04 1 11th 12 2 2024 22 256gb 3 4gb amount an anything arch article at back because begins but conclusion core debian february fed fediverse for from gen give goal good had i3 intel kde kubuntu like made not now nvme or people places plasma processor ram really saw so ssd storage switch t this time too try up use wanted whopping",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "7": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/",
+      "title": "Growing a YouTube channel",
+      "description": "In this article... Growing the Lynxmic channel Solarix 2018-19, first year of actual growth What went wrong Lynxmic 2023-24 What I learned The \"Triuosfjd\" case A new…",
+      "date": "2026-03-05",
+      "topics": [
+        "youtube"
+      ],
+      "description_html": "<b>In this article...</b><ol><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#growing-the-lynxmic-channel\">Growing the Lynxmic channel</a><ol><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#solarix-2018-19-first-year-of-actual-growth\">Solarix 2018-19, first year of actual growth</a><ol><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#what-went-wrong\">What went wrong</a></li></ol></li><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#lynxmic-2023-24\">Lynxmic 2023-24</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#what-i-learned\">What I learned</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#the-triuosfjd-case\">The \"Triuosfjd\" case</a></li></ol></li><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#a-new-start\">A new start</a></li><li><a href=\"http://avery.is-a.dev/blog/2026-03-05-growing-youtube-channel/#conclusion\">Co…</a></li></ol>",
+      "_words": "the a lynxmic in new what 19 2018 2026 added case i ive section solarix subsection to triuosfjd update went wrong 05 11 14 2023 24 30 accumulated actual article been channel conclusion content creation decade experience first for growing growth learned of over since small so some space start sub this thus was year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "21": 1
+      }
+    }
+  ]
+}

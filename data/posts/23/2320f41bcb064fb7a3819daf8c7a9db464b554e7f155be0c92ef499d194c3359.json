@@ -1,0 +1,57 @@
+{
+  "url": "https://flashdba.com/feed/",
+  "posts": [
+    {
+      "link": "https://flashdba.com/2026/11/16/gartner-analyst-your-next-database-user-wont-be-a-person/",
+      "title": "Gartner Analyst: “Your Next Database User Won’t Be a Person”",
+      "description": "Last week Gartner published its 2026 Magic Quadrant for Cloud Operational Database Management Systems. The research sits behind Gartner’s client wall, so I won’t be…",
+      "date": "2026-11-16",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>Last week Gartner published its 2026 Magic Quadrant for Cloud Operational Database Management Systems. The research sits behind Gartner’s client wall, so I won’t be d…</p>",
+      "_words": "is that the its operational users where 10 100 2026 agents ai and are author be becoming behind by can client cloud database databases discussing for gartner gartners generate he human i interactions interests landed last lead linkedin magic management masud me miraz more of on out posted premise primary public published quadrant research s says series shift sits so stood summary systems than they this times to wall week what who wont",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://flashdba.com/2026/07/13/introducing-the-hyperscaler-gtm-playbook/",
+      "title": "Introducing the Hyperscaler GTM Playbook",
+      "description": "For most of the last decade this blog has been about enterprise data infrastructure under pressure. This is a departure – though less of one than it first appears.…",
+      "date": "2026-07-13",
+      "topics": [
+        "cloud",
+        "data-platforms",
+        "enterprise-it"
+      ],
+      "description_html": " <p>For most of the last decade this blog has been about enterprise data infrastructure under pressure. This is a departure – though less of one than it first appears. Th…</p>",
+      "_words": "the and of is it this a about across actually all alliance appears been blog bought building cloud co could data decade departure during enterprise enterprises exist explaining find first for gets has how hyperscalers i im infrastructure ive kept last less line long marketplace messy most motions never on one pressure publishing reality run same sell six sold something technology than though three through to today under wanted years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://flashdba.com/2026/06/15/something-new-has-to-sit-between-agents-and-databases/",
+      "title": "Something New Has to Sit Between Agents and Databases",
+      "description": "For nineteen articles this series set out to do one thing and refuse another. It described, as precisely as the evidence allowed, what enterprise architecture had…",
+      "date": "2026-06-15",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>For nineteen articles <a href=\"https://flashdba.com/databases-in-the-age-of-ai/\">this series</a> set out to do one thing and refuse another. It described, as precisely as the evidence allowed, what enterprise architecture had qui…</p>",
+      "_words": "the is a and as been diagnosis enterprise had it that to what allowed another anyone archi architecture article articles because before circling complete depending described designed do evidence finished for guess having in named nineteen now of on one only out precisely prescribe previous properties proposed quietly record refuse refused relied sequence series set solution systems them thing this upon without",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "13": 1
+      }
+    }
+  ]
+}

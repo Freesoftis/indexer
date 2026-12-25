@@ -1,0 +1,57 @@
+{
+  "url": "https://www.majorcadailybulletin.com/feed.rss",
+  "posts": [
+    {
+      "link": "https://www.majorcadailybulletin.com/news/local/2026/12/19/148467/what-has-happened-bernat-friend-fears-the-worst-for-man-missing-mallorca.html",
+      "title": "What has happened to Bernat? Friend fears the worst for man missing in Mallorca",
+      "description": "Bernat R.R., a 58-year-old resident of Lloret de Vistalegre, has been missing since last Sunday, which was the last time his family had contact with him. Concern…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><strong>Bernat R.R., a 58-year-old resident of Lloret de Vistalegre, has been missing since last Sunday,</strong> which was the last time his family had contact with him. Concern aros…</p>",
+      "_words": "his a and missing of the was also been car last r to 58 active arose bernat bleach bottle brother called civil concern contact de discovered failed family finding for found guardia had has have having he him home investigators isnt lloret made monday officers old on phone police resident show signs since struggle sunday there they ties time up vistalegre went were when which with work year zip",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.majorcadailybulletin.com/weather/weather/2026/12/19/148465/mallorca-weather-for-sunday-december-more-warnings-for-high-winds.html",
+      "title": "Mallorca weather for Sunday, December 20 - More warnings for high winds",
+      "description": "Sunny and cloudy spells on Sunday. There may be some rain accompanied by thunderstorms in the early hours and then again in the evening. Very windy at times,…",
+      "date": "2026-12-19",
+      "topics": [
+        "weather"
+      ],
+      "description_html": "<p>Sunny and cloudy spells on Sunday. There may be some rain accompanied by thunderstorms in the early hours and then again in the evening. Very windy at times, especial…</p>",
+      "_words": "the for and are from in on to 6pm alerts all be coasts except midnight there yellow 11am 120 90 accompanied activated again alert amber an areas at by cloudy due early east especially evening gusts h high hours is km later mallorca may of peaks place rain some spells sunday sunny then these thunderstorms times tramuntana until up very wa where winds windy",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.majorcadailybulletin.com/news/local/2026/12/19/148463/mallorca-double-down-battle-against-illegal-tourism.html",
+      "title": "Mallorca to double down on battle against illegal tourism",
+      "description": "The Council of Mallorca’s Department of Tourism will have a budget of 23.4 million euros in 2027, 13.4 per cent more than this year, with the fight against illegal…",
+      "date": "2026-12-19",
+      "topics": [
+        "budgeting",
+        "travel"
+      ],
+      "description_html": "<p>The Council of Mallorca’s Department of Tourism will have a budget of 23.4 million euros in 2027, 13.4 per cent more than this year, with the <strong>fight</strong> against illegal to…</p>",
+      "_words": "the of tourism will 4 department euros in its million tax to 1 13 2027 23 7 a across against allocate and areas as budget cent combat continue council enable fight focus for from have illegal institution intelligence islands it levels main mallorcas more municipalities per practice sector staffing strengthening support sustainable than this tourist unauthorised various which with year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

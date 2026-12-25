@@ -1,0 +1,55 @@
+{
+  "url": "https://poetsandquants.com/feed/",
+  "posts": [
+    {
+      "link": "https://poetsandquants.com/2026/12/19/mba-news-roundup-nyu-stern-lands-30-million-gift-for-new-facilities/?pq-category=mba-news",
+      "title": "MBA News Roundup: NYU Stern Lands $30-Million Gift For New Facilities",
+      "description": "NYU Stern’s building, the Henry Kaufman Management Center. Stern School of Business: “NYU Stern School of Business today announced that alumnus Charles C.Y. Chen…",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>NYU Stern’s building, the Henry Kaufman Management Center.</p> <p><strong>Stern School of Business:</strong> “NYU Stern School of Business today announced that alumnus Charles C.Y. Chen (MBA…</p>",
+      "_words": "the of a and business chen gift nyu school schools stern 30 91 alumnus ambi an announced as at board building c center chairman charles chens commitment executive eyon facility first for foundation fourth greenwich group has henry holding in inaugural kaufman landmark made major management marks mba member million new one partner philanthropic planned sterns street that today toward village west y yung",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://poetsandquants.com/2026/12/18/5-questions-with-harvard-business-school-admissions-director-rupal-gadhia/?pq-category=admissions&pq-category-2=business-school-news",
+      "title": "5 Questions With: Harvard Business School Admissions Director Rupal Gadhia",
+      "description": "Rupal Gadhia: “AI is transforming business today. Ten years from now, leaders will face challenges we cannot yet predict. An HBS MBA prepares you not just for what…",
+      "date": "2026-12-19",
+      "topics": [
+        "university-degrees",
+        "education"
+      ],
+      "description_html": "<p>Rupal Gadhia: “AI is transforming business today. Ten years from now, leaders will face challenges we cannot yet predict. An HBS MBA prepares you not just for what co…</p>",
+      "_words": "business about and comes for gadhia is mba rupal school that what 1 adm admissions after ai alumni an assume at because biggest broadly but cannot challenges communications director education face five from harvard have hbs just leaders managing marketing misconception more next not now of or predict prepares prospective questions some students ten the today transforming we whatever will with years yet you your",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://poetsandquants.com/2026/12/17/bain-study-reveals-the-skills-employers-want-in-an-ai-enabled-workforce/?pq-category=ai&pq-category-2=news",
+      "title": "Bain Study Reveals The Skills Employers Want In An AI-Enabled Workforce",
+      "description": "Knowing how to use artificial intelligence might help you land your next job. Knowing when not to use it – and having the expertise to recognize when it gets…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-and-jobs",
+        "ai-business"
+      ],
+      "description_html": "<p></p> <p>Knowing how to use artificial intelligence might help you land your next job. Knowing when not to use it – and having the expertise to recognize when it gets somethin…</p>",
+      "_words": "to the and how it knowing next use when your a ai are artificial at bain be business company considering degree development education employers executive expertise findin for from gets getting having help important in increasingly intelligence investments job land looking looks measuring might new not on or promotion recognize reorganizing research rethinking returns something talent their those through upskill will work wrong you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

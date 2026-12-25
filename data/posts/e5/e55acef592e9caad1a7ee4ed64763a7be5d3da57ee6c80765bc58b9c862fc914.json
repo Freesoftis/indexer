@@ -1,0 +1,62 @@
+{
+  "url": "https://www.findinggravity.net/rss/",
+  "posts": [
+    {
+      "link": "https://www.findinggravity.net/apple-newsmax-and-the-big-lie/",
+      "title": "Apple, Newsmax, and the Big Lie",
+      "description": "Apple has entered into a new “commercial partnership” with Newsmax, the Trump-aligned far-right propaganda factory that had to pay $67 million after a judge ruled it…",
+      "date": "2026-12-03",
+      "topics": [
+        "apple",
+        "siri"
+      ],
+      "description_html": "<p>Apple has entered into a new “commercial partnership” with Newsmax, the Trump-aligned far-right propaganda factory that had to pay <a href=\"https://www.pbs.org/newshour/politics/newsmax-to-pay-67m-in-defamation-case-over-false-2020-election-claims?ref=findinggravity.net\">$67 million</a> after a judge ruled it…</p>",
+      "_words": "to a apple the content had news newsmax partnership that will 1 2020 67 according after ai aligned and as big commercial company defamed deliver donald efforts election entered equipment factory far feed giants has help information into it its judge lie million new of part pay presidential propaganda right ruled seek siri stolen support tech trump trumps under use users voting was which who with within",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.findinggravity.net/the-gops-election-lies-have-already-begun-their-actions-give-them-away/",
+      "title": "The GOP’s election lies have already begun. Their actions give them away.",
+      "description": "The last decade has made clear that you’re going to hear a lot of lies from Donald Trump and the Republicans about the results of this year’s midterm elections over…",
+      "date": "2026-11-02",
+      "topics": [
+        "elections",
+        "lying",
+        "us-politics"
+      ],
+      "description_html": "<p>The last decade has made clear that you’re going to hear a lot of lies from Donald Trump and the Republicans about the results of this year’s midterm elections over t…</p>",
+      "_words": "the they and elections in of a lies this to will about against alter americans attempt beyond claim clear clearly control counts days decade did donald even few fraudulently from go going has hear is last lie lost lot made mechanics mere midterm might most next over places republicans results so that them trump underlying verbal vote voted votes weeks which who won years youre",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "2": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.findinggravity.net/the-new-york-times-offers-a-dishonest-defense-of-its-efforts-to-invent-a-democratic-scandal/",
+      "title": "The New York Times offers a dishonest defense of its efforts to invent a Democratic scandal",
+      "description": "A New York Times editor and reporter have offered a deeply disingenuous defense of the newspaper’s wall-to-wall efforts to invent a Democratic scandal in the Alaska…",
+      "date": "2026-11-01",
+      "topics": [
+        "journalism"
+      ],
+      "description_html": "<p>A <em>New York Times</em> editor and reporter have offered a deeply disingenuous defense of the newspaper’s wall-to-wall efforts to invent a Democratic scandal in the Alaska S…</p>",
+      "_words": "the a of in alaska and coverage deeply new published times to wall york about all another article as at audio consisted critique dans days defense democratic disingenuous dispatches dozen editor efforts even for friday has have i invent just lengthy matter misleading newsletter newspapers offered on paper print race reporter scandal senate sullivan that three time video yet",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

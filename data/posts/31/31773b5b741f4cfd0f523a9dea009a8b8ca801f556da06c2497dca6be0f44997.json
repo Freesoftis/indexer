@@ -1,0 +1,58 @@
+{
+  "url": "https://www.helenmin.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://www.helenmin.com/blog/software-is-becoming-more-honest",
+      "title": "Software isn’t dying, but it is becoming more honest",
+      "description": "Have you heard? \"SaaS is dead.\" A lot of these essays come from the investors who, to be fair, benefited most from the SaaS explosion over the last 15 years. But…",
+      "date": "2026-03-04",
+      "topics": [
+        "saas",
+        "software",
+        "software-industry"
+      ],
+      "description_html": "<p>Have you heard? \"SaaS is dead.\" A lot of these essays come from the investors who, to be fair, benefited most from the SaaS explosion over the last 15 years. But whil…</p>",
+      "_words": "the saas but is a from its of thing to 15 actually agree anywhere arent at based be believe benefited billing business come conflate core date dead essays evolving expiration explosion fair finally fixed going good have heard i investors isnt it ive last lot model most often over reaching s same side software started subscription subscriptions that thats these they underneath we while who with years you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.helenmin.com/blog/developer-marketing-in-the-age-of-ai",
+      "title": "Developer Marketing in the Age of AI",
+      "description": "Five years ago, I wrote about how to build a developer brand . The advice was simple: be a great developer, hire great developers, and engage 24/7 with developers…",
+      "date": "2025-10-22",
+      "topics": [
+        "ai-coding",
+        "ai-business"
+      ],
+      "description_html": "<p>Five years ago, I wrote about <a href=\"https://www.helenmin.com/blog/marketing-to-developers\">how to build a developer brand</a>. The advice was simple: be a great developer, hire great developers, and engage 24/7 with developers usin…</p>",
+      "_words": "developer developers great to a and at changed day i 2020 24 7 about advice ago ai all around asked be because big brand build compres engage every everything five friend happened has hasnt have help hes hire his how is it job leads matt me my palmer post pretty product relations replit simple since some spends talking that the things this today update using was whats who with wrote years your",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.helenmin.com/blog/help-people-help-you",
+      "title": "How to ask someone in your network to help you get your dream job",
+      "description": "One of my best friends is the head of recruiting for a hot startup in San Francisco. She and I often swap stories about the best and most egregious emails we get…",
+      "date": "2025-10-04",
+      "topics": [],
+      "description_html": "<p>One of my best friends is the head of recruiting for a hot startup in San Francisco. She and I often swap stories about the best and most egregious emails we get from…</p>",
+      "_words": "people and the best to about help in of our want a at barely characteristics companies consistently current dont egregious emails even figuring for found francisco friends from generally get head hot how however i is job know most my network often one opportunities or other out previous readin recruiting requests same san share she speaking spend startup stories swap that they time we weve worst",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

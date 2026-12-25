@@ -1,0 +1,55 @@
+{
+  "url": "https://codemonkey.studio/rss.xml",
+  "posts": [
+    {
+      "link": "https://codemonkey.studio/articles/if-ai-writes-99-of-the-code-what-the-hell-am-i-getting-paid-for",
+      "title": "If AI Writes 99% of the Code, What the Hell Am I Getting Paid For?",
+      "description": "In 2019, the company I primarily work for decided to move away from ColdFusion. The thinking at the time was, more or less, \"We'll rebuild it in .NET in about a…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding",
+        "ai-business"
+      ],
+      "description_html": "<p>In 2019, the company I primarily work for decided to move away from ColdFusion. The thinking at the time was, more or less, \"We'll rebuild it in .NET in about a year.…</p>",
+      "_words": "the coldfusion in time a about application from it its now to 2019 2026 and at away company decided detail does dont dramatically everything feature first for get has have i just less more move net not of or over parity primarily rebuild rewrite small someone still switched there theres thinking this took transiti underestimated understanding was we well weve what without work year",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://codemonkey.studio/articles/building-a-coldfusion-cruft-scanner/building-a-coldfusion-cruft-scanner-it-hasnt-run-since-when",
+      "title": "It Hasn’t Run Since When?",
+      "description": "“When did somebody last use the old registration form?” The membership secretary at the Alder Cove Museum of Natural History has just asked a better question than…",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>“When did somebody last use the old registration form?”</p><p>The membership secretary at the Alder Cove Museum of Natural History has just asked a better question than the…</p>",
+      "_words": "the a i in last old registration to 2014 alder and answering anybodys article asked at be better button can cfm column could cove damn date did directory form give goes handy has have her history just know listing membership modified museum natural next of one pressed put question renew report respectable right secretary she show somebody spent than that there thing title use wants when where whether wr",
+      "_counts": {
+        "0": 9,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://codemonkey.studio/articles/building-a-coldfusion-cruft-scanner/building-a-coldfusion-cruft-scanner-who-still-calls-this-thing",
+      "title": "Who Still Calls This Thing?",
+      "description": "\"Which registration form do you use?\" \"The one under Renew.\" That's a perfectly good answer from the person who works the front desk at the Alder Cove Museum of…",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p>\"Which registration form do you use?\"</p><p>\"The one under Renew.\"</p><p>That's a perfectly good answer from the person who works the front desk at the Alder Cove Museum of Natural…</p>",
+      "_words": "the a registration which and cfm forms museum one who you 2 256 about alder answer asked at button can cove desk digest do eat expired filename form found from front good happens has her history in membership natural of old part perfectly person press printer question receipt renew same settled sha she tell templates that thats to two under use we what when will with works youre",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "11": 1
+      }
+    }
+  ]
+}

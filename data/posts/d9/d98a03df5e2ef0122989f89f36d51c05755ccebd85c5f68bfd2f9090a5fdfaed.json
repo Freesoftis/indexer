@@ -1,0 +1,61 @@
+{
+  "url": "https://www.afp548.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.afp548.com/2026/12/18/welcome-to-the-ram-crisis-when-memory-pressure-cancels-tonights-macos-update/",
+      "title": "Welcome to the RAM Crisis: when memory pressure cancels tonight’s macOS update",
+      "description": "TL;DR The install-tonight arm lives only in softwareupdated’s memory. If that process ends before the night, the arm goes with it. macOS ends it on purpose. Its…",
+      "date": "2026-12-18",
+      "topics": [
+        "mac",
+        "unix-processes",
+        "memory-management"
+      ],
+      "description_html": "<p><strong>TL;DR</strong></p> <ul> <li><strong>The install-tonight arm lives only in softwareupdated’s memory.</strong> If that process ends before the night, the arm goes with it.</li> <li><strong>macOS ends it on purpose.</strong> Its launc…</li></ul>",
+      "_words": "it the memory and arm ends idle its macos night on pressure that 11 14 16 a all an armed as been before browser command control counts daemons do dozen dr exit few fixes gb goes if in install into is job keeps kernel kills lasts launchd lives memorystatus normal one only opts pr pressured process purpose root since softwareupdated softwareupdateds syscall tabs tl tonight under way will with",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.afp548.com/2026/11/15/glitch-disarms-mac-fleet-when-last-nights-macos-auto-update-didnt-happen/",
+      "title": "Glitch Disarms Mac Fleet: when last night’s macOS auto-update didn’t happen",
+      "description": "Update, November 16: Apple fixed 17.171.47.23 . Since about 21:05 UTC on November 16, every Mac and iOS model gets the update brain from it again. The macOS bug this…",
+      "date": "2026-11-15",
+      "topics": [
+        "software-updates",
+        "bugs"
+      ],
+      "description_html": "<p><strong>Update, November 16:</strong> Apple fixed <code>17.171.47.23</code>. Since about 21:05 UTC on November 16, every Mac and iOS model gets the update brain from it again. The macOS bug this p…</p>",
+      "_words": "a the update 16 about and from install it macos november 05 17 171 21 23 47 again an any apple as brain bug changed check connection date di disarms doesnt dr drops empty error every failed fails fixed for gets hasnt ios is list mac model on overnight post publishes queue reason refused scan scheduled server since softwareupdated this timeout tl to tonight tonights treats up utc when youre",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.afp548.com/2026/11/13/the-morning-after-autoinstallproductkeys-waking-up-to-the-same-macos-a-field-guide/",
+      "title": "The Morning After AutoInstallProductKeys: Waking Up to the Same macOS, a Field Guide",
+      "description": "TL;DR macOS’s cleanup for a removed software update declaration has never worked. It leaves ManagedProductMarketingVersion behind, and from then on every scan asks…",
+      "date": "2026-11-13",
+      "topics": [
+        "software-updates",
+        "mac"
+      ],
+      "description_html": "<p><strong>TL;DR</strong></p> <ul> <li><strong>macOS’s cleanup for a removed software update declaration has never worked.</strong> It leaves <code>ManagedProductMarketingVersion</code> behind, and from then on every scan asks Ap…</li></ul>",
+      "_words": "and it a declaration for the from in is mac about apple as asks away behind cleanup delete dont download downloading dr every fine has hasnt installed isnt leaves logged macoss managedproductmarketingversion months never newer nothing old on place please remove removed retargeting root scan software someones still taking that then three tl update usually version while worked write yet yourself",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "10": 1
+      }
+    }
+  ]
+}

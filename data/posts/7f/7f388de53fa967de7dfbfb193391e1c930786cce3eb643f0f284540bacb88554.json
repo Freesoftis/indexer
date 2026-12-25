@@ -1,0 +1,55 @@
+{
+  "url": "https://blog.caseyhandmer.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/",
+      "title": "AI Doomer arguments are surprisingly unpersuasive, given that persuasion is a skill that can be learned",
+      "description": "This will probably be a fun blog post of me whining about what the person on the TV said, but more broadly I've noticed an explosion of cult-like Doomer rhetoric on…",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-risks"
+      ],
+      "description_html": "<p>This will probably be a fun blog post of me whining about what the person on the TV said, but more broadly I've noticed an explosion of cult-like Doomer rhetoric on A…</p>",
+      "_words": "and of on the analogies are arguments better convincing even find first i or that their this a about ai an be blog broadly but chosen cult dont doomer explosion fun implied irrelevant ive like me models more narrative not noticed often person personally post principles probably rely rhetoric said say second steelman thinking those tv very weak what when whining will with worl you",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://blog.caseyhandmer.com/2026/12/10/i-found-dozens-of-re-used-images-in-alzheimers-papers/",
+      "title": "I found dozens of re-used images in Alzheimer's papers",
+      "description": "While I'm working mostly on a thorough audit of the astrophysics literature , I decided to point my science error discovery engine at another field, and picked…",
+      "date": "2026-12-10",
+      "topics": [
+        "dementia-and-aging",
+        "photo-management",
+        "research-studies"
+      ],
+      "description_html": "<p>While I'm working mostly on a thorough audit of the <a href=\"https://science.caseyhandmer.com/physics/\">astrophysics literature</a>, I decided to point my science error discovery engine at another field, and picked Alzheim…</p>",
+      "_words": "of and i the discovery error research to 100 17 200 90 a additional after already alzheimers another astrophysics at audit be burning by cited comparing corrections decided engine existing field found fraud groups high im image in less literature most mostly my o obvious odds on or picked point pretty quite rates recycling retractions scandal science sloppiness than thorough thought tokens top while working would wracked",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://blog.caseyhandmer.com/2026/11/25/spacex-is-not-a-monopoly-tech-incumbents-obviously-lack-urgency-and-other-harsh-truths/",
+      "title": "SpaceX is not a monopoly, tech incumbents obviously lack urgency, and other Harsh Truths",
+      "description": "I thought you might want something fun to talk about over the Thanksgiving table, in addition to Terraform's recent production of fuel from sunlight and air, of…",
+      "date": "2026-11-26",
+      "topics": [],
+      "description_html": "<p>I thought you might want something fun to talk about over the Thanksgiving table, in addition to Terraform's <a href=\"https://blog.terraformindustries.com/2026/11/24/terraform-industries-activates-muroc-desert-test-site/\">recent production of fuel from</a> sunlight and air, of cours…</p>",
+      "_words": "the to of that a from harsh i in post posts recent this about addition air an and are around cheap combines compared course delicate draft expansion folder for forbidden fuel fun has illuminate incum is it might more my no offends out over phrase pointed potential presage production promises rockets something sunlight table talk terraforms than thanksgiving thought truth truths two want way will with x you",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "13": 1
+      }
+    }
+  ]
+}

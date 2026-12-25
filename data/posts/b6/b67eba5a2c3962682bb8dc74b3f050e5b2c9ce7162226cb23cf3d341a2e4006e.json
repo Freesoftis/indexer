@@ -1,0 +1,40 @@
+{
+  "url": "https://iscinumpy.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://iscinumpy.dev/post/cpp-26/",
+      "title": "C++26",
+      "description": "C++26 is done (technically complete March 2026, publication expected later this year), so let’s explore the new features in C++, from a data science point of view.…",
+      "date": "2026-08-03",
+      "topics": [
+        "c++"
+      ],
+      "description_html": " <p>C++26 is done (technically complete March 2026, publication expected later this year), so let’s explore the new features in C++, from a data science point of view. Th…</p>",
+      "_words": "c++ the reflection biggest feature have in is macros of one this 11 2026 26 a also and be but c# compiled complete d data done ever expected explore fact features first from full hacks has its itself languages later lets mainstream march means might new not now or point publication re release rust science since single so static syntactic technically to true understands view without year zig",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://iscinumpy.dev/page/presentations/2026-07-17-scipy-cibuildwheel/",
+      "title": "Tools plenary: cibuildwheel",
+      "description": null,
+      "date": "2026-07-17",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    },
+    {
+      "link": "https://iscinumpy.dev/page/presentations/2026-07-17-scipy-scikit-build/",
+      "title": "Tools plenary: scikit-build",
+      "description": null,
+      "date": "2026-07-17",
+      "topics": [],
+      "_words": "",
+      "_counts": {}
+    }
+  ]
+}

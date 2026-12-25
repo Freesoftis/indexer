@@ -1,0 +1,62 @@
+{
+  "url": "https://yetanothermathblog.com/feed/",
+  "posts": [
+    {
+      "link": "https://yetanothermathblog.com/2026/12/18/the-square-that-makes-ai-expensive/",
+      "title": "The Little Green Square That Makes AI Expensive (Clocks, Graphs, and Pebbles, Part 3)",
+      "description": "Clocks, Graphs, and Pebbles: The Mathematics of AI Memory, Part 3 of 12 What you’ll discover: Why doubling the number of tokens can nearly quadruple the number of…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-business",
+        "ai-and-math"
+      ],
+      "description_html": " <p><em>Clocks, Graphs, and Pebbles: The Mathematics of AI Memory, Part 3 of 12</em></p> <p><strong>What you’ll discover:</strong> Why doubling the number of tokens can nearly quadruple the number of com…</p>",
+      "_words": "the of and a ai can growth input number quantity tokens use youll 1 12 3 ada addition algebra an attention causal clocks comparisons discover division double doubles doubling earlier from graphs grows information itself know like linear little makes math mathematics memory multiplication nearly part pebbles quadratic quadruple size square three to token what why words",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://yetanothermathblog.com/2026/12/17/sylver-coinage-revisited/",
+      "title": "Sylver coinage, revisited",
+      "description": "In 2017 I wrote a short post, Simple unsolved math problem, 8 , about a game called Sylver coinage. The problem is still unsolved, but a surprising amount has…",
+      "date": "2026-12-17",
+      "topics": [
+        "coins",
+        "solvers"
+      ],
+      "description_html": " <p>In 2017 I wrote a short post, <a href=\"https://yetanothermathblog.com/2017/08/12/simple-unsolved-math-problem-8/\">Simple unsolved math problem, 8</a>, about a game called Sylver coinage. The problem is still unsolved, but a surprising amount has happened…</p>",
+      "_words": "the a it of and is post some ai i in problem this unsolved with wrote 2017 2026 8 about aided amount an at but called chatgpt checked claude coinage directions draft edited end facts first for game gemini happened has have help how math much note on projects r revised short simple since still students suggested surprising sylver systems then update was written",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://yetanothermathblog.com/2026/12/13/retracting-and-repairing-a-1998-paper-on-metaplectic-hecke-algebras/",
+      "title": "Retracting and Repairing a 1998 Paper on Metaplectic Hecke Algebras",
+      "description": "AI-assisted me in drafting this blog. One of the unexpected gifts of retirement—combined with having frontier AI models on hand as tireless, unsparing referees—is…",
+      "date": "2026-12-13",
+      "topics": [
+        "algebra",
+        "math-proofs"
+      ],
+      "description_html": " <p>AI-assisted me in drafting this blog.<br><br>One of the unexpected gifts of retirement—combined with having frontier AI models on hand as tireless, unsparing referees—is the…</p>",
+      "_words": "the of to ai and on 1998 adic algebras am an as assisted back blog chance claim combined corrected cover drafting editors every expanded frontier gifts go hand having hecke i in is journal main manuscript mathematical mathematics me metaplectic models my needed new old one p paper papers posting record referees retirement retract set step straight stress test this through tireless today unexpected unsparing where with writing york",
+      "_counts": {
+        "0": 7,
+        "1": 6,
+        "2": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://annycedavis.com/feed",
+  "posts": [
+    {
+      "link": "https://annycedavis.com/2026/09/tokens-rule-everything-around-me.html",
+      "title": "Tokens Rule Everything Around Me",
+      "description": "If you grew up listening to 90s hip hop, you probably already know where the title came…",
+      "date": "2026-09-09",
+      "topics": [
+        "money",
+        "llm-tokens",
+        "hip-hop"
+      ],
+      "description_html": "If you grew up listening to 90s hip hop, you probably already know where the title came from…",
+      "_words": "to a dolla i the you 80s 90s ago already aside baby bill came days few found from get going grew have here heres hip hop if know led listening lot me money more out paying probably proud start that this title up was what where yall",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://annycedavis.com/2026/08/annual-planning-and-budgeting-need-to-die.html",
+      "title": "Annual Planning and Budgeting Need to Die",
+      "description": "It’s August. It’s also budget and roadmap season. I’ve already been planning for next year for a couple of months. You…",
+      "date": "2026-08-27",
+      "topics": [
+        "budgeting"
+      ],
+      "description_html": "It’s August. It’s also budget and roadmap season. I’ve already been planning for next year for a couple of months. You…",
+      "_words": "and for in its ive make of planning a about already also august been budget budgets build cant conversations couple debate decisions forecast headcount large leaders like months most negotiate next organizations plenty priorities reasonable roadmap roadmaps season spent this time to try up we year you",
+      "_counts": {
+        "0": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://annycedavis.com/2026/06/invisible-signals-why-smart-engineers-still-get-overlooked.html",
+      "title": "Invisible Signals: Why Smart Engineers Still Get Overlooked",
+      "description": "A few months ago, a friend asked me to review her résumé. She had submitted more than 300 job…",
+      "date": "2026-06-18",
+      "topics": [],
+      "description_html": "A few months ago, a friend asked me to review her résumé. She had submitted more than 300 job applica…",
+      "_words": "she a and getting her me the to 300 ago any applications asked at barely capable chance engineer exactly few friend had highly hire i id job jump kind knew months more of responses resume review shes so submitted than thoughtful told was wasnt when work",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "8": 1
+      }
+    }
+  ]
+}

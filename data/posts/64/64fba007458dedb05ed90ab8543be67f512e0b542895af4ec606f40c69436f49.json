@@ -1,0 +1,44 @@
+{
+  "url": "https://log.jnsmr.ch/feed.xml",
+  "posts": [
+    {
+      "link": "https://log.jnsmr.ch/post/2026-11-23-inspector/",
+      "title": "Inspecting Stuff",
+      "description": "Ever since expanding my homelab , software and hardware faults seemed to occur more often. It is really no wonder, as the expected…",
+      "date": null,
+      "_words": "to faults i the as is machines me more occur of a also am and arise at became can constantly correlated directly do ever expanding expected glance hardware homelab important it knowing motivated my no not number often on other problems promise really seemed since software stuff tending this value w whether which wonder",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://log.jnsmr.ch/post/2026-03-27-wake-on-gpio/",
+      "title": "Wake-on-GPIO",
+      "description": "Alternative title: How to spend an afternoon at Bastli. Wake-on-LAN has a few issues that I personally don’t like. The primary thing…",
+      "date": null,
+      "_words": "the to that be dont i is like on a addition afternoon alternative an and at basically bastli bothers down draw few has how in interface issues it lan leads mainboard me needs network not os pc personally power primary quite relies server shut shutdown some spend supposed thing this title unnecessary wake way while wol works",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://log.jnsmr.ch/post/2025-12-07-advent-of-controlled-media-usage/",
+      "title": "Advent of Controlled Media Usage",
+      "description": "One blogpost ago, I wrote about Stuff I’ve spent entirely too much time on . That title was of course in jest, as I think I’ve…",
+      "date": null,
+      "_words": "a of time i on spent that also and ive makes things about actually ago amount are as bit blogpost certain course dns entirely given have however id in is it jest lot more much my one quite reasonable say secure setup simpler somewhat stuff there think title too vpn was waste where wrote yes",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "12": 1
+      }
+    }
+  ]
+}

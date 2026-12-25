@@ -1,0 +1,55 @@
+{
+  "url": "https://mehl.mx/index.xml",
+  "posts": [
+    {
+      "link": "https://mehl.mx/blog/2026/software-lieferketten-bei-der-deutschen-bahn/",
+      "title": "Software-Lieferketten bei der Deutschen Bahn",
+      "description": "Ich wurde mal wieder von Ralf Hersel zum “Captain it’s Wednesday” Podcast von GNU/Linux.ch eingeladen, um über Software-Lieferketten bei der Deutschen Bahn zu…",
+      "date": "2026-03-25",
+      "topics": [],
+      "description_html": "<p>Ich wurde mal wieder von Ralf Hersel zum “Captain it’s Wednesday” Podcast von GNU/Linux.ch eingeladen, um über Software-Lieferketten bei der Deutschen Bahn zu spreche…</p>",
+      "_words": "der bei ich software und von habe ist lieferketten mal ralf sie uber angefangen anlass auf backstage bahn captain ch chancen db denen deutschen die eine einem eingeladen fosdem foss ganz gesprochen gnu großen herausforderungen hersel in its jungsten lieferkette linux meine mit podcast sieht sprechen uberhaupt um vorne vortrage waren warum was wednesday wichtig wie wieder wurde zu zum",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://mehl.mx/blog/2026/getting-real-with-the-supply-chain-from-sbom-data-to-action/",
+      "title": "Getting Real with the Supply Chain: From SBOM Data to Action",
+      "description": "At DB, we handle 100,000+ SBOMs per day. For our small, virtual Open Source Program Office (OSPO), the challenge is not to get lost in the data, but to cut through…",
+      "date": "2026-03-17",
+      "topics": [
+        "supply-chains",
+        "databases"
+      ],
+      "description_html": "<p>At DB, we handle 100,000+ SBOMs per day. For our small, virtual Open Source Program Office (OSPO), the challenge is not to get lost in the data, but to cut through th…</p>",
+      "_words": "the and we at challenge data i in my ospo this to 000+ 100 action backstage berlin but by colleague conference cornelius cut day db dbs earlier explained focused for fosdem foss gather generate get handle here how identify insights inspired is jungle lost not office on open our partly per presented program real risks sbom sboms schumacher small source take talk talks there through together virtual was where with",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://mehl.mx/blog/2026/deutsche-bahns-approach-to-large-scale-sbom-collection-and-use/",
+      "title": "Deutsche Bahn's Approach to Large-Scale SBOM Collection and Use",
+      "description": "At FOSDEM 2026, I presented Deutsche Bahn’s journey from operational need to concrete implementation of large-scale SBOM collection and use. The scale is staggering:…",
+      "date": "2026-02-01",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>At FOSDEM 2026, I presented Deutsche Bahn’s journey from operational need to concrete implementation of large-scale SBOM collection and use. The scale is staggering:…</p>",
+      "_words": "we and from to 000+ need scale software the 000 100 2026 500 7 across applications approximately at bahns build buy chain collection compon components concrete covering deutsche diverse exact expected focused fosdem how i implementation in is it journey know large moved of on open operate operational our ourselves presented real sbom sboms source sourcing staggering streams supply talk that time understanding use what which",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "9": 1
+      }
+    }
+  ]
+}

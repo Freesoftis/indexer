@@ -1,0 +1,58 @@
+{
+  "url": "https://michaels.blog/rss/",
+  "posts": [
+    {
+      "link": "https://michaels.blog/the-agent-economy-2/",
+      "title": "The Agent Economy",
+      "description": "Part 6 of 6 — The Corvue Thesis Series The final installment. Subscribe or follow on LinkedIn to hear what comes next. ← Part 5: The Memory Problem The Agent Economy…",
+      "date": "2026-05-19",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p><em>Part 6 of 6 — The Corvue Thesis Series</em><br> <em>The final installment. <a href=\"https://michaels.blog/\">Subscribe</a> or <a href=\"https://www.linkedin.com/in/michaelbhalvorsen/?ref=michaels.blog\">follow on LinkedIn</a> to hear what comes next.</em><br> <em>← <a href=\"https://michaels.blog/the-agent-economy-2/%5BPART-5-URL%5D\">Part 5: The Memory Problem</a></em></p> <h1>The Agent Economy</h1> <h3>…</h3>",
+      "_words": "the i of 6 a agents part to 15 47 5 7 agent at back been blog by changes coffee comes coming coordination corvue devop economics economy everything final follow four from had halvorsen happened hear installment keep last linkedin memory messages michael michaels my next none on or person problem running series session slept something subscribe telegram that them there thesis together tuesday up waiting were what when while woke work",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://michaels.blog/the-memory-problem-2/",
+      "title": "The Memory Problem",
+      "description": "Part 5 of 6 — The Corvue Thesis Series New installments every Tuesday. Subscribe below or follow on LinkedIn to get the next one. ← Part 4: The Protocol Layer The…",
+      "date": "2026-05-12",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p><em>Part 5 of 6 — The Corvue Thesis Series</em><br> <em>New installments every Tuesday. Subscribe below or <a href=\"https://www.linkedin.com/in/michaelbhalvorsen/?ref=michaels.blog\">follow on LinkedIn</a> to get the next one.</em><br> <em>← <a href=\"https://michaels.blog/the-memory-problem-2/%5BPART-4-URL%5D\">Part 4: The Protocol Layer</a></em></p> <h1>The Mem…</h1>",
+      "_words": "the a ai and next of part production reason write 4 5 6 agent agents ask below blog by can code cognitive comes company contracts corvue dissonance does every follow from get halvorsen installments kind layer legal linkedin memory michael michaels modern new on one or papers particular problem protocol quality research rust series session subscribe synthesize t that then theres thesis through to tuesday watching what your",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://michaels.blog/the-protocol-layer-2/",
+      "title": "The Protocol Layer",
+      "description": "Part 4 of 6 — The Corvue Thesis Series New installments every Tuesday. Subscribe below or follow on LinkedIn to get the next one. ← Part 3: The Agent That Disagrees…",
+      "date": "2026-05-05",
+      "topics": [
+        "ai-agents",
+        "protocols",
+        "ai-coding"
+      ],
+      "description_html": " <p><em>Part 4 of 6 — The Corvue Thesis Series</em><br> <em>New installments every Tuesday. Subscribe below or <a href=\"https://www.linkedin.com/in/michaelbhalvorsen/?ref=michaels.blog\">follow on LinkedIn</a> to get the next one.</em><br> <em>← <a href=\"https://michaels.blog/the-protocol-layer-2/%5BPART-3-URL%5D\">Part 3: The Agent That Disagrees W…</a></em></p>",
+      "_words": "the a agent i it on part that to you 3 4 6 access afternoon ago an and be below blog by colleague corvue disagrees document ever every few file flight follow for generic get halvorsen handed installments into isnt its just layer like linkedin md michael michaels might model months most my new next of one or prompt protocol series soul subscribe thesis tuesday turns use valuable was while with write youll your",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "10": 1
+      }
+    }
+  ]
+}

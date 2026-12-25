@@ -1,0 +1,52 @@
+{
+  "url": "https://chentiangemalc.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://chentiangemalc.wordpress.com/2026/02/06/replicating-classic-notepad-on-windows-11-using-powershell-and-inline-c/",
+      "title": "Replicating Classic Notepad On Windows 11 Using PowerShell and Inline C#",
+      "description": "Maybe on Windows 11 you are having issues like Notepad won’t launch This is how you can replicate a classic style notepad as a PowerShell script, which you can then…",
+      "date": "2026-02-06",
+      "topics": [],
+      "_words": "notepad on utf you 8 a can detection encoding github like ps1 11 16 add and ansi are as auto ba be blob bom chentiangemalc classic com crlf desired editor eol features having how https inlinenotepad is issues launch le lf master maybe modify open powershell powershellscripts preservation replicate script selection source status style then this to which windows winforms with wont your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://chentiangemalc.wordpress.com/2025/09/25/parsing-variable-argument-functions-in-windbg-va_list/",
+      "title": "Parsing Variable Argument Functions In WinDbg (va_list)",
+      "description": "It can be useful to dump the complete string of printf or similar style variable argument functions in WinDbg. Here is a JavaScript function to use with WinDbg which…",
+      "date": "2025-09-25",
+      "topics": [
+        "print-statements"
+      ],
+      "_words": "the to with be bit processes string windbg work 0 32 64 a argument at c can complete currently d dump every extensively following function functions further here i if implemented in is it ive javascript literal may modification moment need not note null of only or percent pointer printf prints required s should sign signed similar so some style support tested this use used useful variable variation which would",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://chentiangemalc.wordpress.com/2024/05/11/automatically-attach-api-monitor-to-new-processes/",
+      "title": "Automatically Attach API Monitor to New Processes",
+      "description": "Generally, my go-to debugging technique is Time Travel Tracing (TTD.exe). However, without full Symbols for Windows, some types of analysis can be a little tedious…",
+      "date": "2024-05-11",
+      "topics": [
+        "monitoring",
+        "debugging",
+        "apis"
+      ],
+      "_words": "to a api is can dump in parameters some the time with addition although analysis be been breakpoint breakpoints call commands creating debugging defini especially etc exe extremely fantastic for full generally go hand has have however it little many monitor my nice not of on performance scripts simple slow so symbols technique tedious till tool tracing travel ttd types updated use very while windows without xml you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

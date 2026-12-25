@@ -1,0 +1,58 @@
+{
+  "url": "https://mattlemmone.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://mattlemmone.com/notes/now-playing-11-02-26/",
+      "title": "now playing",
+      "description": "Last week, I finished reading the Ryuichi Sakamoto biography mentioned in a recent post, which inspired me to dive into Progressive Pop, Baroque Pop, and Techno…",
+      "date": "2026-11-05",
+      "topics": [
+        "music",
+        "genres"
+      ],
+      "description_html": "<p>Last week, I finished reading the Ryuichi Sakamoto biography mentioned in a recent post, which inspired me to dive into Progressive Pop, Baroque Pop, and Techno kayou…</p>",
+      "_words": "a i and of the to more pop sakamoto that 70s 80s actively already alumnus am around artists as baroque biography bit digging dive era even exit few finished genres had heard hosono in inspired into ive japanese junko kayou last list listened lot makes man me mentioned never not post progressive queuing reading ready recent ryuichi simple spent still takahashi techno three time touring week which yagami yet ymo yukihiro",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://mattlemmone.com/notes/now-playing-10-26-26/",
+      "title": "now playing",
+      "description": "Upon noticing the unholy amount of yen I'm spending on coffee lately, I've decided to spend more time working at home, back in my little tea den. With more anecdotal…",
+      "date": "2026-10-26",
+      "topics": [
+        "coffee",
+        "music"
+      ],
+      "description_html": "<p>Upon noticing the unholy amount of yen I'm spending on coffee lately, I've decided to spend more time working at home, back in my little tea den. With more anecdotal…</p>",
+      "_words": "the in ive more of time a coffee instead less my on tea than to 7 albums amount anecdotal are at back button by cafes claim cleaner days decided den drinking energy ever evidence focused full here home i im last lately liked listening little mash means mish noticing out saved shazam singles so songs spamming spend spending spewing stand that this unholy upon week with working yen yields",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://mattlemmone.com/notes/now-2026-10-19/",
+      "title": "now",
+      "description": "Haven’t written one of these in a while! I dropped the habit of writing now pages, but I thought it could be nice to share what I’ve been up to, especially if it…",
+      "date": "2026-10-19",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>Haven’t written one of these in a while! I dropped the habit of writing <code>now</code> pages, but I thought it could be nice to share what I’ve been up to, especially if it lead…</p>",
+      "_words": "it i to writing a and been im in ive lately me nice of the what whether accountable across also any are area be but by chats clarify could deep doing down dropped emerging energy especially going habit havent helps if interests is keeps last leads line many my now one online or pages particular posting share shared some spreading that themes there these this thought up week while written",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "17": 1
+      }
+    }
+  ]
+}

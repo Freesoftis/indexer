@@ -1,0 +1,40 @@
+{
+  "url": "https://joshuagrady.blog/posts_feed",
+  "posts": [
+    {
+      "link": "https://joshuagrady.blog/posts/hardening-chrome-on-a-mac",
+      "title": "Hardening Chrome on a Mac",
+      "description": "Lately, I’ve been enjoying the peace of mind from using Vanadium on my phone, the default browser included with GrapheneOS . A hardened version of Chromium feels…",
+      "date": "2026-02-08",
+      "topics": [
+        "browsers",
+        "chrome",
+        "mac"
+      ],
+      "_words": "the to i a at because been for im like my of on using vanadium able and any best browser browsing buy cant chromium compromise default dont enjoying equivalent feels find from grapheneos great hanging hardened hardware havent in included internet ive just lately linux mac mind moment new not now peace phone point right something thankfu this time trivalent unfortunately use version want which with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://joshuagrady.blog/posts/hosting-my-own-music-library-in-the-cloud",
+      "title": "Hosting My Own Music Library in the Cloud",
+      "description": "For several years now, I’ve been pretty dissatisfied with all music streaming services I’ve tried for one reason or another. This has resulted in many attempts to…",
+      "date": "2026-02-01",
+      "topics": [
+        "music"
+      ],
+      "_words": "for ive that with a but i in library me music my services streaming all and another are attempts away been best cloud control create dissatisfied dont few files finally flac has here highlights hosted lossless lots many navidrome now of on one or own pay pikapods pretty pushed reason reasons resulted settled several solution suck the they think this to tried ultimately using via why works years",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "4": 2,
+        "14": 1
+      }
+    }
+  ]
+}

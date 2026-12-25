@@ -1,0 +1,50 @@
+{
+  "url": "https://gordonbeeming.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://gordonbeeming.com/blog/2026-12-10/this-week-in-developer-tech-w10",
+      "title": "This Week in Developer Tech · W10",
+      "description": "Claude Code dropped over 80% of its system prompt and added a harness audit, the Workload…",
+      "date": "2026-12-10",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "Claude Code dropped over 80% of its system prompt and added a harness audit, the Workload Authorization…",
+      "_words": "and a its 2027 80 added agent anthropics audit authorization beta chrome claude cloudflare code credential cryptography dates dropped each from gives grant harness in is lived of over prompt provider renderer rewrote ruby rust set shopify short storefront system terraform the to workload",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://gordonbeeming.com/blog/2026-12-03/this-week-in-developer-tech-w09",
+      "title": "This Week in Developer Tech · W09",
+      "description": "Claude's 5-minute prompt-cache expiry and what it costs coding agents, Anthropic's lattice papers and…",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "Claude's 5-minute prompt-cache expiry and what it costs coding agents, Anthropic's lattice papers and the…",
+      "_words": "and a agents minute 5 advisory anthropics cache ci claudes cli coding costs docker expiry face flaw for gguf google how hugging it keeps keys lattice leaked mcp moab models monorepo nsas on or papers poisoned post prompt provider quantum rule sandboxes that the under what workspaces",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "4": 1
+      }
+    },
+    {
+      "link": "https://gordonbeeming.com/blog/2026-11-26/this-week-in-developer-tech-w08",
+      "title": "This Week in Developer Tech · W08",
+      "description": "How Netflix's Commerce team reworked development for coding agents, the 1Password incident…",
+      "date": "2026-11-25",
+      "topics": [],
+      "description_html": "How Netflix's Commerce team reworked development for coding agents, the 1Password incident t…",
+      "_words": "the 0 1password 2 abandoned account agents an and anthropics anticsrf api coding commerce copilot development employees for from github how idunno in incident library messages microsoft move netflixs python rce reworked rust sdk started team that to unpatched with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://gallon.me/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://gallon.me/i-believe-everything-my-agents-tell-me",
+      "title": "I Believe Everything My Agents Tell Me",
+      "description": "The Three-Level Review That Makes That Safe This talk was presented at AI Engineer New York 2026 . You can watch the talk here . Watch I Believe Everything My Agents…",
+      "date": "2026-10-13",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<h2>The Three-Level Review That Makes That Safe</h2> <p>This talk was presented at <a href=\"https://ai.engineer/nyc/2026\">AI Engineer New York 2026</a>. You can watch the talk <a href=\"https://www.youtube.com/watch?v=dYh7TQkuYFE\">here</a>.</p> Watch I Believe Everything My Agents Te…",
+      "_words": "my the 2026 agents ai and engineer i new talk york at believe everything it me review tell that this watch a about age all are both can companion does from get here how if is its jobs level makes method of on person piece presented run safe things those three through time to true two walks was wrong yet you youre",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "11": 2,
+        "21": 1
+      }
+    },
+    {
+      "link": "https://gallon.me/letting-codex-agents-commit-making-git-writable-in-the-workspace-write-sandbox",
+      "title": "Letting Codex Agents Commit: Making .git Writable in the workspace-write Sandbox",
+      "description": "Codex CLI's workspace-write sandbox lets the agent edit anything in your repo -- except commit. Every git commit dies with: fatal: Unable to create…",
+      "date": "2026-07-22",
+      "topics": [
+        "git",
+        "credentials"
+      ],
+      "description_html": "<p>Codex CLI's <code>workspace-write</code> sandbox lets the agent edit anything in your repo -- except commit. Every <code>git commit</code> dies with:</p> <pre><code>fatal: Unable to create '/path/to/repo/.gi…</code></pre>",
+      "_words": "the git read sandbox a agent codex commit is on only repo to writable write your agents and anything applies as bubblewrap clis codexs create deliberate dies edit every except executes fatal file hook hooks in index let lets linux lock mounts next outside path plant plus rationale re roots security sound system t that then this top unable with workspace would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://gallon.me/the-dark-arts-of-web-automation",
+      "title": "The Dark Arts of Web Automation",
+      "description": "Teaching AI Agents to Use Websites Just Like Humans This talk was originally given at AI Engineer World's Fair . You can watch it on YouTube here. The Dark Arts of…",
+      "date": "2026-07-16",
+      "topics": [
+        "ai-and-the-web",
+        "ai-agents"
+      ],
+      "description_html": "<h2>Teaching AI Agents to Use Websites Just Like Humans</h2> <p>This talk was originally given at <a href=\"https://ai.engineer/worldsfair/2026\">AI Engineer World's Fair</a>. You can watch it on YouTube here.</p> The Dark Arts of Web…",
+      "_words": "to a ai for the at ban bit engineer fair just lawyer like of talk this was worlds you 2 2026 about account agents and arts automation back background can come dark figure getting given here heres humans i im in it little my need ominous on openai originally ready right so something sounds teach teaching threat threatened use watch web websites well work youll youtube",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

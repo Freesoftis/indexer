@@ -1,0 +1,59 @@
+{
+  "url": "https://foley.works/index.xml",
+  "posts": [
+    {
+      "link": "https://foley.works/graphene-os/",
+      "title": "Graphene OS",
+      "description": "Goodbye Adroid OS, Hello Graphene OS! You might be wondering why that image is so poor. The reason is because the picture was taken from my smashed up Pixel 3a. It…",
+      "date": "2026-12-17",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<h2>Goodbye Adroid OS, Hello Graphene OS!</h2> <p>You might be wondering why that image is so poor. The reason is because the picture was taken from my smashed up Pixel 3a. It ha…</p>",
+      "_words": "a and is os the focused from privacy security 3a adroid android anyway app as be because bit compatibility developed development exploit good goodbye graphene grapheneos had hello heres image improvements including it its might mitigati mobile my non of on open picture pixel poor profit project reason research run sandboxing smashed so source substantial taken technology that their to up was website why with wondering you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://foley.works/codepen-on-hugo/",
+      "title": "Adding Codepen Pens to Hugo Posts",
+      "description": "Codepen on Hugo!⬇️ See the Pen VwRvzmK by ( @yelof ) on CodePen . When I was building my Genuary post , I was poked around for a solution to…",
+      "date": "2026-11-10",
+      "topics": [
+        "hugo",
+        "snippets"
+      ],
+      "description_html": "<h2>Codepen on Hugo!⬇️</h2> <p> See the Pen <a href=\"https://codepen.io/yelof/pen/VwRvzmK\">VwRvzmK</a> by (<a href=\"https://codepen.io/yelof\">@yelof</a>) on <a href=\"https://codepen.io\">CodePen</a>. </p> <p>When I was building my <a href=\"https://foley.works/genuary-2023/\">Genuary post</a>, I was poked around for a solution to embeddi…</p>",
+      "_words": "on i the a codepen for solution to alex but my post search some was all an around because building by codeblocks credit embedding figured first follow found from genuary guy had here hugo id largely learn luck no of overview pen pens poked reason see share shortcode this up vwrvzmk wanted when yelof",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://foley.works/stop-shopping/",
+      "title": "Stop Shopping",
+      "description": "I learned of Reverend Billy and the Church of Stop Shopping on my second trip to Burning Man (wow, was it really 2003?), and I instantly knew that this was the only…",
+      "date": "2026-10-31",
+      "topics": [
+        "churches"
+      ],
+      "description_html": "<p></p> <p>I learned of <a href=\"https://revbilly.com\">Reverend Billy and the Church of Stop Shopping</a> on my second trip to Burning Man (wow, was it really 2003?), and I instantly knew that this was the only c…</p>",
+      "_words": "i of the and that this a billy by is learned me reverend shopping stop was 2003 about album blume burning choir church co congregation danny embed fetching first for from fun heres his in instantly it keeps knew lear liminal man mastered mixed my note on only particular produced project realized really sample second side some star sun their to trip warm which who work wow",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://blackdemographics.com/feed/",
+  "posts": [
+    {
+      "link": "https://blackdemographics.com/black-homicide-deaths-fell-41-from-2021-to-2025-why-can-social-media-give-the-opposite-impression/",
+      "title": "Black Homicide Deaths Fell 41% From 2021 to 2025. Why Can Social Media Give the Opposite Impression?",
+      "description": "In 2021, 14,313 non-Hispanic Black Americans died by homicide. By 2025, the provisional count had fallen to 8,514. That is 5,799 fewer Black homicide victims in one…",
+      "date": "2026-12-10",
+      "topics": [
+        "crime-statistics",
+        "death-tolls",
+        "social-media"
+      ],
+      "description_html": " <p>In 2021, 14,313 non-Hispanic Black Americans died by homicide. By 2025, the provisional count had fallen to 8,514. That is <strong>5,799 fewer Black homicide victims in one y…</strong></p>",
+      "_words": "a the black in 2021 americans and by count homicide to year 14 2025 313 5 514 799 8 among appeal blackdemographics cdc chart com compared crime decline died every face fallen familys fell fewer following for gives gov groups had have hispanic is largest media name neighbor non noticed on one percentage provisional readers reason saw share social someone that three victims with witnesses wonder would",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://blackdemographics.com/black-wealth-fell-25-but-the-gap-goes-beyond-the-latest-drop/",
+      "title": "Black Wealth Fell 25%, but the Gap Goes Beyond the Latest Drop",
+      "description": "Black median family wealth fell about 25% between 2022 and 2025, after inflation. That decline deserves attention. But the charts show a larger problem: a wide…",
+      "date": "2026-10-19",
+      "topics": [
+        "income-and-wealth"
+      ],
+      "description_html": " <a href=\"https://blackdemographics.com/wp-content/uploads/2026/10/Black-Wealth-1989-to-2025.png\"></a> <p>Black median family wealth fell about 25% between 2022 and 2025, after inflation. That decline deserves attention. But the charts show a larger problem: a wide racial…</p>",
+      "_words": "median the and black for 2025 a about families family net that wealth white 100 2022 25 332 36 600 79 800 after age at attention between but charts compared decades decline deserves every federal federalreserve fell figures gap gov group has hispanic in inflation larger lasted nine problem published put racial remains reserves show shown times was wide with within worth",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blackdemographics.com/black-metro-housing-comparisons-atlanta-washington-dallas-and-houston/",
+      "title": "Black Metro Housing Comparisons: Atlanta, Washington, Dallas and Houston",
+      "description": "What do income, homeownership, home values and housing costs tell us about the economic position of Black households in four of the nation’s largest Black…",
+      "date": "2026-08-10",
+      "topics": [
+        "housing",
+        "housing-market"
+      ],
+      "description_html": " <p><strong>What do income, homeownership, home values and housing costs tell us about the economic position of Black households in four of the nation’s largest Black metropolita…</strong></p>",
+      "_words": "the black can home of and but higher homeownership households housing income lower values what about accessible advantage answer are areas come costs depends do economic for four greater household in incomes it largest make may measure metropolitan more nations offset on opportunities position power prices provide purchasing some strongest tell that us where with you",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

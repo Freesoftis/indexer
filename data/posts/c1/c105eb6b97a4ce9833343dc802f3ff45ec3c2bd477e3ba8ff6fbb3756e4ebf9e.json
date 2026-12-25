@@ -1,0 +1,59 @@
+{
+  "url": "https://www.projectwallace.com/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.projectwallace.com/blog/using-grid-lanes?utm_source=rss",
+      "title": "Progressively enhanced data-dense layout with grid-lanes",
+      "description": "CSS Day 2026 was again full of excellent talks and Patrick Brosset ’s talk about grid-lanes was no exception. He gave plenty of examples of how grid-lanes can…",
+      "date": "2026-06-13",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p>CSS Day 2026 was again full of excellent talks and <a href=\"https://patrickbrosset.com/\">Patrick Brosset</a>’s talk about <code>grid-lanes</code> was no exception. He gave plenty of examples of how grid-lanes can enhance…</p>",
+      "_words": "of css was a about grid information is lanes more page space that to 2026 again analyzer and be because brosset but can case day dense dozens dynamic enhance examples excellent exception fitting full gave gives hard he how i imp in interfaces it layout like lot metrics missing newspaper no one optimizing our patrick playful plenty practical really s so take talk talks tends up use vertical very you your",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.projectwallace.com/blog/introducing-the-css-selection?utm_source=rss",
+      "title": "Announcing The CSS Selection",
+      "description": "After weeks of scraping and analyzing more than 100,000 websites I’m happy to announce: The CSS Selection 2026 ! This is the biggest ever attempt (as far as I know)…",
+      "date": "2026-02-06",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p>After weeks of scraping and analyzing more than 100,000 websites I’m happy to announce: <a href=\"https://www.projectwallace.com/the-css-selection/2026\">The CSS Selection 2026</a>! This is the biggest ever attempt (as far as I know) to…</p>",
+      "_words": "the and css is it of almanac as features from i more on than that this to web 000 100 2026 a after also although analyzing announce anti article at attempt because biggest conclusions draw even ever far giant happy high highlights hope im insane its just know level look metrics new obvious outliers patterns scraping selection shoulders some stands top usage websites weeks whose",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "6": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://www.projectwallace.com/blog/how-to-calculate-css-code-coverage-with-playwright?utm_source=rss",
+      "title": "How to calculate CSS code coverage with @playwright/test",
+      "description": "One of the most common questions around analyzing CSS quality is how to detect unused CSS. Shipping unused CSS to the browser is a waste so we want to avoid it! This…",
+      "date": "2025-10-31",
+      "topics": [
+        "testing",
+        "css"
+      ],
+      "description_html": "<p>One of the most common questions around analyzing CSS quality is how to detect unused CSS. Shipping unused CSS to the browser is a waste so we want to avoid it! This…</p>",
+      "_words": "css playwright tests to coverage of the writing a analyzing browser collect how is unused with and around avoid bonus code common contents data detect for from headless help in it linting most one our post quality questions run shipping shows so start table test this want waste we website",
+      "_counts": {
+        "0": 6,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "8": 2,
+        "16": 1
+      }
+    }
+  ]
+}

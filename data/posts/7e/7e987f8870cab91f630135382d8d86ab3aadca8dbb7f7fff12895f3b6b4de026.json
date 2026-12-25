@@ -1,0 +1,54 @@
+{
+  "url": "https://refarmer.ca/feed/",
+  "posts": [
+    {
+      "link": "https://refarmer.ca/2026/12/18/a-short-visit-and-a-generous-donation/",
+      "title": "A short visit, and a generous donation",
+      "description": "Today was my day to visit my mother in the nursing home. I timed it so that she would be able to finish her…",
+      "date": "2026-12-19",
+      "topics": [
+        "travel"
+      ],
+      "description_html": "Today was my day to visit my mother in the nursing home. I timed it so that she would be able to finish her l…",
+      "_words": "a to visit and her i it my out the there able as be before continue day donation finish generous good got home in know like lunch mother nursing odd pretty reading she short so some started suddenly that things timed today tzar wanting was were when which worked would",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://refarmer.ca/2026/12/17/small-things-getting-done/",
+      "title": "Small things getting done",
+      "description": "Today was a day of getting small things done. First thing, of course, was to feed the outside cats. The…",
+      "date": "2026-12-18",
+      "topics": [
+        "cats"
+      ],
+      "description_html": "Today was a day of getting small things done. First thing, of course, was to feed the outside cats. The…",
+      "_words": "the i of done getting her she small things to was a allowed am cats close continue convinced course day feed first for get had has know litter lost more most never one outside reading see sprout sure there thing times today too us were while",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://refarmer.ca/2026/12/16/catio-relocation-finally-done/",
+      "title": "Catio relocation finally done",
+      "description": "We’ve got ourselves a much nicer day today. The high is expected to be -1C/30F, but we had already warmed…",
+      "date": "2026-12-16",
+      "topics": [
+        "weather"
+      ],
+      "description_html": "We’ve got ourselves a much nicer day today. The high is expected to be -1C/30F, but we had already warmed u…",
+      "_words": "the to catio finally i 1c 27f 30f 3c a already be beside but by cats closer continue day done expected feed from got had headed high house is it move much nice nicer ourselves out outside reading relocation shrine so stayed time today up warmed was we weve yard",
+      "_counts": {
+        "0": 6,
+        "2": 2,
+        "5": 1
+      }
+    }
+  ]
+}

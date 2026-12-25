@@ -1,0 +1,56 @@
+{
+  "url": "https://dotnetperls.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.dotnetperls.com/2026_12_19_qwen-4-35b-code-review",
+      "title": "Qwen 4 35B and Code Review",
+      "description": "One problem with working alone is that finding a reviewer for your code is difficult. You are left never being sure whether you introduced some obvious (or not…",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>One problem with <b>working alone</b> is that finding a <b>reviewer</b> for your code is difficult. You are left never being sure whether you introduced some obvious (or not obviou…</p>",
+      "_words": "a code i is reviewer the with you change like model not obvious problem that your 35b 4 agentic alone always an and are being bug but can cannot coding did difficult everything finding for found have having help in introduced issue it just left llm made myself never of often one or ot overlooked qwen so some sometimes sort spots sure test tests this using whether working",
+      "_counts": {
+        "0": 3,
+        "8": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.dotnetperls.com/2026_12_18_recursive-self-improvement",
+      "title": "Recursive Self-Improvement",
+      "description": "A lot of the hype around AI comes down to the concept of recursive self-improvement . Microsoft, Google, OpenAI and Anthropic have all stated that they are getting…",
+      "date": "2026-12-18",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>A lot of the hype around AI comes down to the concept of <b>recursive self-improvement</b>. Microsoft, Google, OpenAI and Anthropic have all stated that they are getting clo…</p>",
+      "_words": "and ai i the to can improvement of recursive rsi self 4 a achieving all anthropic any are around better bugs close code comes concept could cpp design development dont down fix getting google happen have hype improvements in intuitively is llama lot make mean microsoft models not openai pretty process qwen reason repeats replace rust see stated that their themselves they this versions well where why with write",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.dotnetperls.com/2026_12_17_switched-ladybird-browser",
+      "title": "Switched to Ladybird Browser",
+      "description": "Yesterday I upgraded to the latest Ladybird alpha and decided it was ready for me to switch to it. Ladybird is an open-source browser similar in functionality to…",
+      "date": "2026-12-17",
+      "topics": [
+        "browsers",
+        "nvidia"
+      ],
+      "description_html": "<p>Yesterday I upgraded to the latest <b>Ladybird alpha</b> and decided it was ready for me to switch to it. Ladybird is an <b>open-source browser</b> similar in functionality to Chro…</p>",
+      "_words": "i ladybird to it the and brave browser for gpu in my on was with a alpha also an any be better boost case chrome comparable compatible decided did found functionality gives had has highly is latest linux me nice not nvidia open per previously ready reasons seems similar sites source speed switch that ubuntu unknown upgraded using version visit well which work works yesterday",
+      "_counts": {
+        "0": 5,
+        "3": 3,
+        "5": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://boundingintocomics.com/feed",
+  "posts": [
+    {
+      "link": "https://boundingintocomics.com/movies/movie-news/the-fellowship-of-the-ring-turns-25-weinstein-threatened-to-replace-peter-jackson-with-tarantino",
+      "title": "The Fellowship of the Ring Turns 25: Weinstein Threatened to Replace Peter Jackson With Tarantino",
+      "description": "Peter Jackson’s career pivot from the ultra-gory, splatter-horror fest seen in Bad Taste and Braindead (retitled Dead Alive in the US) to making a surprisingly human…",
+      "date": "2026-12-19",
+      "topics": [
+        "actors",
+        "jrr-tolkien"
+      ],
+      "description_html": "<p>Peter Jackson’s career pivot from the ultra-gory, splatter-horror fest seen in <em>Bad Taste</em> and <em>Braindead</em> (retitled <em>Dead Alive</em> in the US) to making a surprisingly human…</p>",
+      "_words": "the in a career new 281 alive and backed bad before braindead cinema comedy creatures crime dead different drama exploring famously fest filmmakers frighteners from gambled genres gory grounded heavenly horror human into jacksons kate launched life line major making maverick milli of peter pivot proved retitled seen splatter studio supernatural surprisingly taste then to transitioning true ultra unknown us versatility which why winslet yet zealand",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://boundingintocomics.com/movies/movie-news/ed-harris-nearly-drowned-filming-james-camerons-the-abyss-and-crew-called-it-the-abuse",
+      "title": "Ed Harris nearly drowned filming James Cameron’s The Abyss, and crew called it ‘The Abuse’",
+      "description": "If one word could perfectly sum up James Cameron’s filmmaking style, it would be “ ambitious .” Before he became enamored with the alien jungles of Pandora, you…",
+      "date": "2026-12-19",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p>If one word could perfectly sum up James Cameron’s filmmaking style, it would be “<em>ambitious</em>.” Before he became enamored with the alien jungles of Pandora, you never k…</p>",
+      "_words": "the and abyss camerons from his is of to with 1989s a alien ambitious be became before being blend both cameron could deepest discussed enamored expect exploration far fascination film filmmaking gave he him if it its james jungles knew known landmark most movie never next one opportunity pandora passions perfect perfectly seas still style sum technical this though trenches triump up was well what word would you",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://boundingintocomics.com/movies/movie-news/platoon-at-40-charlie-sheens-helicopter-scare-a-brutal-shoot-and-a-best-picture-win",
+      "title": "Platoon at 40: Charlie Sheen’s helicopter scare, a brutal shoot and a Best Picture win",
+      "description": "The late 1970s through the 1980s marked the golden era of Vietnam War movies, often resulting in critically acclaimed and even Oscar-winning efforts. Notable movies…",
+      "date": "2026-12-19",
+      "topics": [
+        "movies"
+      ],
+      "description_html": "<p>The late 1970s through the 1980s marked the golden era of Vietnam War movies, often resulting in critically acclaimed and even Oscar-winning efforts. Notable movies l…</p>",
+      "_words": "the and movies of vietnam war 19 1970s 1980s 40th 89 acclaimed anniversary apocalypse as best celebrates combat coming critically december deer dominated efforts era even ever genre glorification golden home hunter in its late like made marked notable now often on one oscar over platoon prioritized psychological realism regarded resulting rotten th that then there through tomatoes visceral warfare was which widely winning",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "6": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://kcsrk.info/atom.xml",
+  "posts": [
+    {
+      "link": "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/",
+      "title": "The Unreasonable Effectiveness of Vibeproving for Bug Finding",
+      "description": "We all wish our software did not have bugs. All programming languages make it easier to write buggy code than correct code, but C and C++ are especially good at the…",
+      "date": "2026-12-02",
+      "topics": [
+        "bugs",
+        "ocaml",
+        "vibe-coding"
+      ],
+      "description_html": "<p>We all wish our software did not have bugs. All programming languages make it easier to write buggy code than correct code, but C and C++ are especially good at the f…</p>",
+      "_words": "and c the to all code good have i is multi ocaml of programming threaded a adding alas are at begins buggy bugs but by c++ contributed correct crashes debugging did dumpster easier especially fire former fun gdb it languages make memory more much multicore my not on our parallel part rr runs runtime shared software spent support than that this we where which wish with world write youth",
+      "_counts": {
+        "0": 4,
+        "4": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://kcsrk.info/ocaml/teaching/nptel/llm/2026/09/26/textbooks-that-run/",
+      "title": "Textbooks that run",
+      "description": "This is a written version of my talk at IndiaFOSS 6.0 in Bengaluru on 26 September 2026. The slides are available as a PDF and a Keynote file . I want to tell you…",
+      "date": "2026-09-26",
+      "topics": [
+        "online-learning",
+        "lectures",
+        "courses"
+      ],
+      "description_html": "<p>This is a written version of my talk at IndiaFOSS 6.0 in Bengaluru on 26 September 2026. The slides are available as <a href=\"https://kcsrk.info/slides/OCaml_NPTEL_IndiaFOSS_2026.pdf\">a PDF</a> and <a href=\"https://kcsrk.info/slides/OCaml_NPTEL_IndiaFOSS_2026.key\">a Keynote file</a>.</p> <a href=\"https://kcsrk.info/assets/indiafoss-2026/title.jpg\"> </a> <p>I want to tell you the…</p>",
+      "_words": "the a with for in is and book i my nptel of students to 0 1 2026 227 26 6 are as at available bengaluru browser can change course courses enrolled examples execute file first functional indiafoss install it keynote nothing ocaml on online page pdf platform programming right run runs september slides story talk tell them this those underway unfamiliar version want written wrote you",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://kcsrk.info/ocaml/oxcaml/teaching/nptel/llm/2026/06/13/an-oxcaml-book-that-runs/",
+      "title": "An O(x)Caml book that runs",
+      "description": "I am building a course, “Functional Programming with OCaml”, for the NPTEL MOOC platform: twelve modules of recorded lectures. The course book is not a PDF and not a…",
+      "date": "2026-06-13",
+      "topics": [
+        "ocaml"
+      ],
+      "description_html": "<p>I am building a course, “Functional Programming with OCaml”, for the <a href=\"https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_cs90\">NPTEL</a> MOOC platform: twelve modules of recorded lectures. The <a href=\"https://fplaunchpad.org/ocaml_nptel\">course book</a> is not a PDF and not a…</p>",
+      "_words": "a the is it with and i book code course modules not ocaml of runs that website about am an behind browser building built caml copy cross elsewhere few first for from functional half help how in installed into last lectures listings lot mooc no nothing nptel o one oxcaml pdf platform post programming recorded server this twelve way where why wrote x you your",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "5": 3,
+        "7": 2,
+        "17": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://hypertexthero.com/index.xml",
+  "posts": [
+    {
+      "link": "https://hypertexthero.com/linked/2026/12/17/internet-friends/",
+      "title": "Internet friends",
+      "description": "Writing is communication. It’s a way to sync up your brain with someone else’s. Sending someone AI output doesn’t do that……",
+      "date": "2026-12-17",
+      "topics": [
+        "writing",
+        "ai-writing"
+      ],
+      "description_html": "Writing is communication. It’s a way to sync up your brain with someone else’s. Sending someone AI output doesn’t do that… Writi…",
+      "_words": "a your it you ai is its just me someone text thoughts to writing and assign because bot brain bunch communication do doesnt elses for from had help less makes name not of output produce reading receipt sending sign sync that there theyre understand up valuable way when with wont work",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://hypertexthero.com/linked/2026/12/17/the-kogui-people-s-perspective-on-ai/",
+      "title": "The Kogui people’s perspective on “AI”",
+      "description": "In our experience there are things that can only be known by living them, observing them across generations, and remaining in relationship with…",
+      "date": "2026-12-17",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "In our experience there are things that can only be known by living them, observing them across generations, and remaining in relationship with…",
+      "_words": "in each not that them and be because can experience gathered has is it no of a across are authority been but by competence data everything form function generations holds information its known lineage living missing observing one only our own place quantity relationship remaining reproduces the there things us with yet",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://hypertexthero.com/linked/2026/12/11/the-battlemonk/",
+      "title": "The Battlemonk",
+      "description": "An Arma Reforger PvE livestream containing chatter and…",
+      "date": "2026-12-11",
+      "topics": [
+        "wargames"
+      ],
+      "description_html": "An Arma Reforger PvE livestream containing chatter and li…",
+      "_words": "it live reforger ai amusing an and arma article better chatter containing do improvisation livestream make more music no note pve rewrite self the to",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

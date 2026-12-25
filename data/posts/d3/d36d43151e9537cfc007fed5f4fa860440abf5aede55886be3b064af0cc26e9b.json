@@ -1,0 +1,62 @@
+{
+  "url": "https://thomas-wiegold.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://thomas-wiegold.com/blog/ai-driven-cyber-attacks-australia/",
+      "title": "AI-Driven Cyber Attacks in Australia: How to Stay Safe",
+      "description": "I build AI agents for a living. Most days that means getting language models to do useful, boring things like reading invoices and sorting support tickets. So I…",
+      "date": "2026-12-13",
+      "topics": [
+        "security",
+        "ai-security",
+        "ai-risks"
+      ],
+      "description_html": "<p>I build AI agents for a living. Most days that means getting language models to do useful, boring things like reading invoices and sorting support tickets. So I didn'…</p>",
+      "_words": "a the to ai and days december i of that week 2026 25 agents all australia australian boring build bunnings by contributing count cyber didnt disclosed do expect first for getting happened in incident inside invoices is language like list living made me means minister models more most nab news organisations post prime rattle reading rise says single so sorting support ten than then things tickets upguards useful woolworths",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://thomas-wiegold.com/blog/qwen-4-max-review/",
+      "title": "Qwen 4 Max review: 3 coding tests vs Opus 5.5",
+      "description": "Qwen is probably the most important model family for AI you run on your own hardware. I said that in my last Qwen review , and it's the reason I pay attention every…",
+      "date": "2026-11-27",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Qwen is probably the most important model family for AI you run on your own hardware. I said that in <a href=\"https://thomas-wiegold.com/blog/qwen-3-8-27b-best-local-llm/\">my last Qwen review</a>, and it's the reason I pay attention every ti…</p>",
+      "_words": "the qwen max model 4 a and i its no on review 16 2026 ai alibaba all api are as at attention available awkward big closed download every face family flagship flagships for generally h hardware heres hugging important in interesting is isnt last less local most my new november of officially only own part pay probably qwen4 reason repo run said ships so that this time version weight went you your",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://thomas-wiegold.com/blog/claude-message-threads/",
+      "title": "Claude message threads: faster TTFT, same token bill",
+      "description": "Here's something I never thought much about until Anthropic put a number on it. In a long agent session, every request ships the entire conversation back to the API,…",
+      "date": "2026-11-06",
+      "topics": [
+        "llm-tokens",
+        "messaging",
+        "backend-performance"
+      ],
+      "description_html": "<p>Here's something I never thought much about until Anthropic put a number on it. In a long agent session, every request ships the entire conversation back to the API,…</p>",
+      "_words": "the on a api every about agent anthropic back conversation in it its kb long message request threads 1 2 2026 8 800 and beta claude conversations e entire few file for got heres i including into keeps median messages minutes much never november number public put read result says session ships side so something thought to tool until was went with your",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "18": 1
+      }
+    }
+  ]
+}

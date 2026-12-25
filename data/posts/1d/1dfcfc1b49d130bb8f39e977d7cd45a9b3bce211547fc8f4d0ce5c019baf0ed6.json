@@ -1,0 +1,48 @@
+{
+  "url": "https://briandrum.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://briandrum.net/journal/2026-03-17-farewell-lucy/",
+      "title": "Farewell, Lucy",
+      "description": "Lucy (2011) Lucy was rescued When Jaclyn and I were married in 2009 I promised her we could get a dog. So when we returned from our honeymoon she started combing…",
+      "date": "2026-03-17",
+      "topics": [],
+      "description_html": " <a href=\"https://briandrum.net/images/2026-03-17-farewell-lucy-1.jpeg\"> </a> Lucy (2011) <h2>Lucy was rescued</h2> <p>When Jaclyn and I were married in 2009 I promised her we could get a dog. So when we returned from our honeymoon she started combing onli…</p>",
+      "_words": "we and a had her adoption get i lucy on so the to when 2009 2011 angels anyone at available avenue be before berta but chance chicago combing could couple day dog down early el else event for found from home honeymoon in jaclyn listings married michigan no of online our paws promised realized rescued returned sh she snagged soon started tails their then through took wait was way weeks were who with would",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://briandrum.net/notes/nick-cave-on-hope/",
+      "title": "Nick Cave On Hope",
+      "description": "Hopefulness Is…",
+      "date": "2024-08-16",
+      "topics": [
+        "optimism"
+      ],
+      "description_html": "<p>Hopefulness Is t…</p>",
+      "_words": "emotion hopefulness is kottke the via warrior",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://briandrum.net/notes/ill-communication/",
+      "title": "Ill Communication",
+      "description": "Beastie Boys Ill Communication…",
+      "date": "2024-07-31",
+      "topics": [],
+      "description_html": "Beastie Boys Ill Communication…",
+      "_words": "freak 180g 30th anniversary beastie boys communication ill lp makin slipcase the with",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

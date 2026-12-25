@@ -1,0 +1,59 @@
+{
+  "url": "https://www.insidenu.com/rss/index.xml",
+  "posts": [
+    {
+      "link": "https://www.insidenu.com/northwestern-mens-basketball/76507/three-keys-for-northwestern-mens-basketball-against-oklahoma-state",
+      "title": "Three keys for Northwestern men’s basketball against Oklahoma State",
+      "description": "Northwestern (6-6, 0-2 B1G) heads on the road to take on Oklahoma State (9-3, 0-0 Big 12) five days before Christmas. The Wildcats, coming off a concerning…",
+      "date": "2026-12-19",
+      "topics": [
+        "college-sports",
+        "sports"
+      ],
+      "description_html": " <p>Northwestern (6-6, 0-2 B1G) heads on the road to take on Oklahoma State (9-3, 0-0 Big 12) five days before Christmas. The Wildcats, coming off a concerning performanc…</p>",
+      "_words": "the 0 a to 6 against and before on win 12 2 3 9 attention b1g big cats christmas coming concerning conference convincing crocker days first five golden gophers heads high in its jaylen johnson major mercyhurst minnesota non nonetheless northwestern of off oklahoma one opportunity penultimate performance presents resulted road saturday season seek sharpen state take team that their this turning undivided up welcoming wildcats",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.insidenu.com/northwestern-womens-basketball/76503/the-berube-blueprint-nine-wins-and-counting",
+      "title": "The Berube Blueprint: Nine wins and counting",
+      "description": "Jasmyn Cooper-Derba didn’t need much time to turn a Friday afternoon game on its head. At halftime, George Washington led Northwestern 36-35 after a slow second…",
+      "date": "2026-12-19",
+      "topics": [
+        "sports",
+        "college-sports"
+      ],
+      "description_html": " <p>Jasmyn Cooper-Derba didn’t need much time to turn a Friday afternoon game on its head. </p> <p>At halftime, George Washington led Northwestern 36-35 after a slow second quart…</p>",
+      "_words": "a the at three cooper in lily on quarter third to with 15 3 35 36 47 49 after afternoon and arena buckets built buzzer by capped carmody closing derba derbas didnt five friday from game george halftime head hot its itself jasmyn jumpers lead led left long minutes much need northwestern nu off out period pic pointers run ryan second slow steadied streak thanks that time turn two washington welsh wildcats",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.insidenu.com/northwestern-football/76484/breaking-northwestern-announces-resignings-of-four-all-big-ten-mentions",
+      "title": "BREAKING: Northwestern re-signs four more All-Big Ten mentions",
+      "description": "BLOOMINGTON, IN - SEPTEMBER 25: Northwestern Wildcats WR Griffin Wilde (17) celebrates a touchdown during a college football game between the Northwestern Wildcats…",
+      "date": "2026-12-18",
+      "topics": [
+        "college-sports",
+        "american-football",
+        "sports-drafts"
+      ],
+      "description_html": " BLOOMINGTON, IN - SEPTEMBER 25: Northwestern Wildcats WR Griffin Wilde (17) celebrates a touchdown during a college football game between the Northwestern Wildcats an…",
+      "_words": "in northwestern 25 a and bloomington getty griffin icon images september sportswire the via wildcats wilde 17 2026 according at back between black by caleb celebrates college defensive during football game has hoosiers indiana jac james kicker kilbane komolafe lineman memorial michael on photo re receiver running signed stadium to touchdown university wide wr",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "16": 1
+      }
+    }
+  ]
+}

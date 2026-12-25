@@ -1,0 +1,62 @@
+{
+  "url": "https://aicode.danvoronov.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://aicode.danvoronov.com/2026-12/18_12-15/",
+      "title": "2026-12-18 12:15",
+      "description": "Great models at the end of the year: GPT-6.3 Astra, an updated DeepSeek Flash, unexpected Mistral 5 Flash and Nano GPT-6.3 Astra — feels like GPT-7…",
+      "date": "2026-12-18",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "<p>Great models at the end of the year: GPT-6.3 Astra, an updated DeepSeek Flash, unexpected Mistral 5 Flash and Nano</p> <p><strong>GPT-6.3 Astra — feels like GPT-7</strong><br><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">https://openai.com/…</a></p>",
+      "_words": "the 6 gpt 3 astra and end flash it openai to 11 2 5 7 a after all almost an are at better big can code com conventions cycles december deepseek do engineering feels great hand holds https index introducing is leap like long lukewarmly mistral models nano now of on project properly received released reviews rewrites sees this through tra unanimous unexpected updated way what year you",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "3": 4,
+        "5": 3,
+        "6": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://aicode.danvoronov.com/2026-12/17_17-18/",
+      "title": "2026-12-17 17:18",
+      "description": "Under the name Fusion, different companies have made three quite different products. OpenRouter Fusion - a council of models…",
+      "date": "2026-12-17",
+      "topics": [
+        "fusion-and-plasma",
+        "ai"
+      ],
+      "description_html": "<p>Under the name Fusion, different companies have made three quite different products.</p> <p><strong>OpenRouter Fusion - a council of models</strong><br><a href=\"https://www.digitalapplied.com/blog/openrouter-fusion-multi-model-ai-responses-guide\">https://www.digitalapplied.com/blog/openro…</a></p>",
+      "_words": "fusion openrouter the in a ai blog different https model models 2026 access and announcements answer answers api beats com common companies compares contradictions council digitalapplied finds frontier ground guide have here it june made multi name of opened parallel products question quite responses same separate several spring started testing three under via www",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "4": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://aicode.danvoronov.com/2026-12/9_16-01/",
+      "title": "2026-12-09 16:01",
+      "description": "An agent can write code faster than a human can review it. But green tests do not yet mean it did exactly what was needed. Anthropic: a launch skill…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>An agent can write code faster than a human can review it. But green tests do not yet mean it did exactly what was needed.</p> <p><strong>Anthropic: a launch skill</strong><br><a href=\"https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/\">https://claude.dev…</a></p>",
+      "_words": "the a agent and claude code can do human it launch skill team to verification verify about after an anthropic asks attempts blog but calls changed checks describe dev did exactly fails faster green how https if in mean momentic needed not program real review run scenario separate still stops tests than they thinks this three was what write yet",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    }
+  ]
+}

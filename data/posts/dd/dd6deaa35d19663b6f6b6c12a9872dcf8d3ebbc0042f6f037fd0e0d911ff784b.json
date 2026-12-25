@@ -1,0 +1,62 @@
+{
+  "url": "https://www.righto.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "description": "Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-generation weaver, Schultz…",
+      "date": "2026-12-19",
+      "topics": [
+        "textiles"
+      ],
+      "description_html": "<p>Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-generation weaver, Schultz start…</p>",
+      "_words": "a navajo of schultz she weaving as by in traditional was weaver weavings 1994 arizona child chip chips commissioned considered designs dine fourth generation growing has inspired intel is loom made make makes marilou more often on pentium processor reservation silicon since started stunning technology the then to trailblazer up upright uses variety well when who",
+      "_counts": {
+        "0": 8,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "title": "Inside the Intel 8087 chip: logarithm algorithms",
+      "description": "In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other systems. The 8087 was…",
+      "date": "2026-12-13",
+      "topics": [
+        "math",
+        "cpus",
+        "floating-point"
+      ],
+      "description_html": "<p>In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other systems. The 8087 was highl…</p>",
+      "_words": "the 8087 a and floating instructions is it logarithm of point that 1 100 1980 2 8086 all applications as be because by cad cant chip complicated computed coprocessor desirable difficulty factor for function highly ibm in intel introduced its microprocessor most numerical operations other partner pc powered provides slowest so sped spreadsheets such systems to transcendental two up was wi",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "4": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "http://www.righto.com/2026/11/signetics-st680a-dtl-nand.html",
+      "title": "Reverse engineering a vintage diode-transistor logic chip",
+      "description": "Going through a collection of old parts, CuriousMarc encountered some ICs that he couldn't identify. He opened up one of these ICs, and I studied it under the…",
+      "date": "2026-11-15",
+      "topics": [
+        "semiconductors",
+        "reverse-engineering",
+        "hardware"
+      ],
+      "description_html": "<p>Going through a collection of old parts, CuriousMarc encountered some ICs that he couldn't identify. He opened up one of these ICs, and I studied it under the microsc…</p>",
+      "_words": "the of a chip i that and diode he ics in it logic old some this transistor 1 1965 600 after article be chips circuitry collection couldnt curiousmarc determined discuss dtl encountered engineering fashioned four from gates going how identify implemented member microscope nand one opened out parts reverse series signetics st680a studied these through to turned under up using was",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "17": 1
+      }
+    }
+  ]
+}

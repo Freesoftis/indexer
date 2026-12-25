@@ -1,0 +1,52 @@
+{
+  "url": "https://www.sitepoint.com/sitepoint.rss",
+  "posts": [
+    {
+      "link": "https://www.sitepoint.com/gemini-4-neon-pricing-limits-when-to-choose/?utm_source=rss",
+      "title": "Gemini 4 Neon Pricing, Context Limits and Model Choice",
+      "description": "Check current Gemini 4 Neon API pricing, thinking-token charges, context and…",
+      "date": "2026-12-11",
+      "topics": [
+        "gemini"
+      ],
+      "description_html": " <a href=\"https://www.sitepoint.com/gemini-4-neon-pricing-limits-when-to-choose/?utm_source=rss\"> </a> <p>Check current Gemini 4 Neon API pricing, thinking-token charges, context and outpu…</p>",
+      "_words": "and 4 context gemini limits neon pricing to use a api benchmark caching charges check choice continue current decide implicit it model on output reading sitepoint small thinking token when",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.sitepoint.com/google-antigravity-agent-first-development-explained/?utm_source=rss",
+      "title": "Google Antigravity: How Agent-First Development Works",
+      "description": "Learn how Google Antigravity fits into a development workflow: choose the…",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": " <a href=\"https://www.sitepoint.com/google-antigravity-agent-first-development-explained/?utm_source=rss\"> </a> <p>Learn how Google Antigravity fits into a development workflow: choose the desktop…</p>",
+      "_words": "antigravity development google how the a agent and app approving assign before bounded choose cli continue desktop diff first fits ide into learn on or reading sitepoint verify work workflow works",
+      "_counts": {
+        "0": 2,
+        "5": 1
+      }
+    },
+    {
+      "link": "https://www.sitepoint.com/migrate-gemini-cli-to-antigravity-cli/?utm_source=rss",
+      "title": "Migrate from Gemini CLI to Antigravity CLI",
+      "description": "Move from Gemini CLI to Antigravity CLI. Import extensions as plugins, move…",
+      "date": "2026-12-11",
+      "topics": [
+        "migrations"
+      ],
+      "description_html": " <a href=\"https://www.sitepoint.com/migrate-gemini-cli-to-antigravity-cli/?utm_source=rss\"> </a> <p>Move from Gemini CLI to Antigravity CLI. Import extensions as plugins, move work…</p>",
+      "_words": "cli antigravity from gemini move to workspace a and as configuration continue extensions import in mcp migrate migration on plugins reading sitepoint skills test the update verify",
+      "_counts": {
+        "0": 4,
+        "1": 2,
+        "7": 1
+      }
+    }
+  ]
+}

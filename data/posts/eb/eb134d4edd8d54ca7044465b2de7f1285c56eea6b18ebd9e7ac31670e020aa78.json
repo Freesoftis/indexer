@@ -1,0 +1,58 @@
+{
+  "url": "https://www.yubico.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.yubico.com/blog/cybersecurity-trends-digital-trust/",
+      "title": "The next era of digital trust: What 2026 taught us and what 2027 will demand",
+      "description": "2026 has been a year of significant challenges for the industry, but it has also created the urgency needed to make real progress in strengthening cybersecurity…",
+      "date": "2026-12-17",
+      "topics": [
+        "security",
+        "post-quantum"
+      ],
+      "description_html": " <p></p> <p>2026 has been a year of significant challenges for the industry, but it has also created the urgency needed to make real progress in strengthening cybersecurity globa…</p>",
+      "_words": "the has to ai and cybersecurity for make quantum 2026 a also around as at battleground been begin boardrooms but challenges changing computing continues conversation created enterprises globally headlines identity immediately in industry inside is it its made needed nis now of on phishing plan powered primary progress real risk same significant something strengthening teams time tracked urgency with working year years",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.yubico.com/blog/yubination-2026-partner-insights/",
+      "title": "YubiNation 2026: Partner insights on identity security",
+      "description": "Last month at YubiNation 2026, Yubico’s inaugural user conference, customers and partners came together from around the industry to discuss the biggest trends today…",
+      "date": "2026-12-10",
+      "topics": [
+        "post-quantum"
+      ],
+      "description_html": " <p></p> <p>Last month at YubiNation 2026, Yubico’s inaugural user conference, customers and partners came together from around the industry to discuss the biggest trends today i…</p>",
+      "_words": "the and to partners together yubination 2026 account across address ai around at authentication biggest came can challenges conference cryptography customers discuss encapsulating explored fo for from how identity inaugural including industry last month oversight phishing post pqc preparation quantum reason recovery resistant services sessions started technologies their these today trends user verification was why work yubicos",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "3": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://www.yubico.com/blog/phishing-resistant-mfa-ibm-yubico/",
+      "title": "The evolving landscape of digital trust: How IBM and Yubico are delivering phishing-resistant MFA at scale",
+      "description": "Co-authored by Sheryl Chamberlain, SVP Partnership Strategy and Alliances at Yubico, and Steve Corragio, Senior Partner, Financial Services Cybersecurity at IBM…",
+      "date": "2026-12-07",
+      "topics": [
+        "phishing",
+        "security",
+        "authentication"
+      ],
+      "description_html": " <p></p> <p><em>Co-authored by Sheryl Chamberlain, SVP Partnership Strategy and Alliances at Yubico, and Steve Corragio, Senior Partner, Financial Services Cybersecurity at IBM Consu…</em></p>",
+      "_words": "and at authentication cybersecurity in time adversary ai aitm alliances are attackers authored by bypass chamberlain co consulting controls corragio driven engineering environment facing factor financial hijacking ibm increasingly legacy leverage like methods mfa middle multi one partner partnership passcode phishing pressure real senior services sheryl sms social steve strategy svp the to todays token traditional unprecedented yubico",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "6": 1
+      }
+    }
+  ]
+}

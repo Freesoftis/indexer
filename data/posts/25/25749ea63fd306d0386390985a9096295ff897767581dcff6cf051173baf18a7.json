@@ -1,0 +1,53 @@
+{
+  "url": "https://flaviocopes.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://flaviocopes.com/feeling-productive/",
+      "title": "AI made it very easy to feel productive",
+      "description": "I can keep several coding agents busy all…",
+      "date": "2026-12-19",
+      "topics": [
+        "using-ai",
+        "ai-coding"
+      ],
+      "description_html": "I can keep several coding agents busy all da…",
+      "_words": "i actually agents all and anything busy can coding commits day do dozens end forward how if keep know moved of several up with",
+      "_counts": {
+        "0": 3,
+        "1": 1
+      }
+    },
+    {
+      "link": "https://flaviocopes.com/mac-vs-cloud/",
+      "title": "A deep dive into where to run your coding agents",
+      "description": "Should you buy a Mac mini or Mac Studio, keep using your…",
+      "date": "2026-12-19",
+      "topics": [
+        "mac",
+        "ai-coding"
+      ],
+      "description_html": "Should you buy a Mac mini or Mac Studio, keep using your M…",
+      "_words": "mac or a amp and bug buy claude code codex each fix followed hours i keep macbook mini priced send setup should studio the through to using work you your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://flaviocopes.com/linux-command-awk/",
+      "title": "Linux commands: awk",
+      "description": "How to use the awk command on Linux and macOS…",
+      "date": "2026-12-19",
+      "topics": [
+        "command-line-tools"
+      ],
+      "description_html": "How to use the awk command on Linux and macOS…",
+      "_words": "a and to arrays awk column columns command filter find header how linux macos on print rows skip sum the top totals use with",
+      "_counts": {
+        "0": 2,
+        "3": 1
+      }
+    }
+  ]
+}

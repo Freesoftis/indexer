@@ -1,0 +1,52 @@
+{
+  "url": "https://garden.azl.au/index.xml",
+  "posts": [
+    {
+      "link": "https://garden.azl.au/computational-neuroscience/notes-on-the-sparse-frontier-sparse-attention-trade-offs-in",
+      "title": "Notes on \"The Sparse Frontier: Sparse attention trade-offs in transformer LLMs\"",
+      "description": "The self-attention mechanism was…",
+      "date": "2026-12-19",
+      "topics": [
+        "transformers",
+        "attention"
+      ],
+      "description_html": " The self-attention mechanism was…",
+      "_words": "the to ability attention context handle key long mechanism processing self unlocking was",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://garden.azl.au/ai/attention-is-all-you-need-didn-t-invent-attention",
+      "title": "Attention is all you need didn't invent attention",
+      "description": "Attention was already…",
+      "date": "2026-12-06",
+      "topics": [
+        "attention",
+        "llm-tokens"
+      ],
+      "description_html": " Attention was already a…",
+      "_words": "already an attention between existing info of sharing tokens was way",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://garden.azl.au/ai/local-models/quantisation-and-verifying-weights",
+      "title": "Quantisation and Verifying Weights",
+      "description": "What quantisation does to a model's…",
+      "date": "2026-10-26",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " What quantisation does to a model's num…",
+      "_words": "a against and can check does downloaded far how i models numbers original quant quantisation the to weights what",
+      "_counts": {
+        "0": 2,
+        "1": 1
+      }
+    }
+  ]
+}

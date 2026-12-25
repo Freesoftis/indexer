@@ -1,0 +1,54 @@
+{
+  "url": "https://www.devleader.ca/feed.rss",
+  "posts": [
+    {
+      "link": "https://www.devleader.ca/2026/12/12/do-personal-projects-still-matter-dev-leader-weekly-169",
+      "title": "Do Personal Projects Still Matter? - Dev Leader Weekly 169",
+      "description": "Personal projects can demonstrate curiosity and…",
+      "date": "2026-12-12",
+      "topics": [
+        "side-projects"
+      ],
+      "description_html": "<p>Personal projects can demonstrate curiosity and impa…</p>",
+      "_words": "and projects an balance but can cannot curiosity demonstrate experience guarantee heres how id impact interview networking personal they",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://www.devleader.ca/2026/12/12/weekly-recap-ai-code-testing-personal-projects-and-engineering-careers-dec-2026",
+      "title": "Weekly Recap: AI Code Testing, Personal Projects, and Engineering Careers [Dec 2026]",
+      "description": "This week covers testing AI-written code, the role of personal projects, and finding…",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-and-jobs",
+        "ai-coding"
+      ],
+      "description_html": "<p>This week covers testing AI-written code, the role of personal projects, and finding fulfil…</p>",
+      "_words": "and of the a about account admitting ai as changes code conversations covers engineering finding firsthand fulfillment microsoft mistakes navigating november outage outlook personal plus projects role software testing this toxic week workplaces written",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1
+      }
+    },
+    {
+      "link": "https://www.devleader.ca/2026/12/05/when-ai-takes-away-the-part-you-loved-dev-leader-weekly-168",
+      "title": "When AI Takes Away The Part You Loved - Dev Leader Weekly 168",
+      "description": "AI making software engineering less enjoyable? I share how to…",
+      "date": "2026-12-05",
+      "topics": [
+        "using-ai",
+        "ai-coding",
+        "ai-and-jobs"
+      ],
+      "description_html": "<p>AI making software engineering less enjoyable? I share how to i…</p>",
+      "_words": "a ai actually and career change different engineering enjoyable experiment for how i identify less love making role rushing share software the think through to with without work you",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "https://appleinsider.com/rss/news/",
+  "posts": [
+    {
+      "link": "https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss",
+      "title": "AirPods Max 2 return to record-low $399 during Amazon's last-minute sale",
+      "description": "AirPods Max 2 are back down to the lowest price on record at $399 in Amazon's bid for your last-minute holiday business. Plus grab AirPods earbud deals…",
+      "date": "2026-12-19",
+      "topics": [
+        "headphones"
+      ],
+      "description_html": "AirPods Max 2 are back down to the lowest price on record at $399 in Amazon's bid for your last-minute holiday business. Plus grab AirPods earbud deals from…",
+      "_words": "airpods on 2 max for 150 399 are at holiday last lowest minute price record the 89 a amazon amazons and apple appleinsider back bid business buy continue credit currently cyber deals discuss down earbud forums from gift giving grab image in just marks matches monday of off our plus pricing reading return save to which your",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://appleinsider.com/articles/26/12/19/get-into-mac-gaming-with-these-massive-holiday-discounts?utm_source=rss",
+      "title": "Get into Mac gaming with these massive holiday discounts",
+      "description": "Entertain yourself during your holiday downtime and recharge your social battery with these steep game discounts on the Mac App Store . Civilization VI The holidays…",
+      "date": "2026-12-19",
+      "topics": [
+        "holidays",
+        "gaming"
+      ],
+      "description_html": "Entertain yourself during your holiday downtime and recharge your social battery with these steep game discounts on the Mac <a href=\"https://appleinsider.com/inside/app-store\">App Store</a>.<br><br><br>Civilization VI<br>The holidays are…",
+      "_words": "a the to time you and app are do for game holiday just mac store that your at away battery be bit but can civilization days difficult discounts downtime during else entertain everyone f family from get giving great head holidays if in is little lost manage need new of on one onto opportunity recharge sales social socializing sometimes steep supposedly these vi way with youll yourself",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://appleinsider.com/articles/26/12/18/apple-carplay-users-can-now-put-grok-bot-to-work?utm_source=rss",
+      "title": "Apple CarPlay users can now put Grok Bot to work",
+      "description": "Drivers can now hand off work to AI agents directly from their dashboards with the arrival of Grok Bot on Apple CarPlay . Apple CarPlay Grok Bot announced CarPlay…",
+      "date": "2026-12-18",
+      "topics": [
+        "apple",
+        "using-ai"
+      ],
+      "description_html": "Drivers can now hand off work to AI agents directly from their dashboards with the arrival of Grok Bot on Apple <a href=\"https://appleinsider.com/inside/carplay\">CarPlay</a>.<br><br>Apple CarPlay<br>Grok Bot announced CarPlay suppor…",
+      "_words": "grok bot carplay the agents ai app apple can drivers from in of on through 0 1 18 26 32 4 a accompanied an and announced arrival august available by chatbot dashboards december demonstration directly emails hand has introduced ios is its later may need now off or post separate short since sort standard store support supported their to version video which with work x",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 2,
+        "15": 1
+      }
+    }
+  ]
+}

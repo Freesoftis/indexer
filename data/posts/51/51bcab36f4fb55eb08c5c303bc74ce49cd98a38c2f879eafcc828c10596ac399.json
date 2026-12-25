@@ -1,0 +1,56 @@
+{
+  "url": "https://tomasmcguinness.com/feed/",
+  "posts": [
+    {
+      "link": "https://tomasmcguinness.com/2026/12/17/my-heat-pump-monitoring/",
+      "title": "My Heat Pump – Monitoring",
+      "description": "With my heat pump installed and the cold weather approaching, I turned my attention to how I…",
+      "date": "2026-12-17",
+      "topics": [
+        "home-heating"
+      ],
+      "description_html": "With my heat pump installed and the cold weather approaching, I turned my attention to how I would…",
+      "_words": "and my the i from heat how pump to with approaching at attention cold devices energy esp32 gather heating home house im in information installed itself look matter monitor on post prices this turned unit using weather would",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "4": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://tomasmcguinness.com/2026/12/02/blinking-an-led-on-the-frdm-i-mx-91-dev-kit-from-nxp/",
+      "title": "Blinking an LED on the FRDM i.MX 91 Dev kit from NXP",
+      "description": "As I continue my embedded programming journey, I’ve taken the next leap, from tiny microcontrollers like…",
+      "date": "2026-12-02",
+      "topics": [
+        "hardware-hacking"
+      ],
+      "description_html": "As I continue my embedded programming journey, I’ve taken the next leap, from tiny microcontrollers like t…",
+      "_words": "i the embedded from in ive nxp was 91 as attended aware back berlin board chosen connected continue development devices esp32 event first for home journey leap like linux lucky made microcontrollers mx my next october of programming taken this tiny to when",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://tomasmcguinness.com/2026/10/02/esp32-modbus-adapter-solax-x1/",
+      "title": "ESP32 ModBus Adapter + Solax X1",
+      "description": "In this post, we’re going to connect my ESP32 ModBus Adapter directly to my Solax X1 Inverter,…",
+      "date": "2026-10-02",
+      "topics": [
+        "esp32",
+        "networking"
+      ],
+      "description_html": "In this post, we’re going to connect my ESP32 ModBus Adapter directly to my Solax X1 Inverter, so…",
+      "_words": "i my to and in it matter modbus over post solax a adapter by can connect continue data directly esp32 expose exposed from get going however inverter previous real really so tcp that this time using wanted well were worked x1",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "11": 1
+      }
+    }
+  ]
+}

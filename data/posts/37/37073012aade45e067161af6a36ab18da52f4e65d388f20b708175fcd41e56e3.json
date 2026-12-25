@@ -1,0 +1,60 @@
+{
+  "url": "https://movq.de/blog/feeds/en.atom",
+  "posts": [
+    {
+      "link": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "title": "Advent of NT 4",
+      "description": "Advent of NT 4 Needless to say: This blog post contains spoilers. In previous years of Advent of Code: 2021: First year I participated. Rust, Python, C. 2022: Rust…",
+      "date": "2026-12-12",
+      "topics": [
+        "rust",
+        "java",
+        "advent-of-code"
+      ],
+      "description_html": " <h1>Advent of NT 4</h1> <p><em>Needless to say: This blog post contains spoilers.</em></p> <p><a href=\"https://movq.de/blog/postings/2026-12-12/0/desk.webp\"></a></p> <p>In previous years of <a href=\"https://adventofcode.com/\">Advent of Code</a>:</p> <ul> <li>2021: First year I participated. Rust, Python, C.</li> <li>2022: Rust on…</li></ul>",
+      "_words": "of on 1 4 2 advent c for i im java my nt python rust the this year 133 16 1997 2021 2022 2023 2024 2025 3 5 6 64 a bit blog code contains continuing currently days doing dos early event first from giving going has in it linux mb mode more needless once only os participated pentium post previous ram real retro say some spoilers suse theme to tradition warp which windows years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "4": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://movq.de/blog/postings/2026-10-31/0/POSTING-en.html",
+      "title": "Novellas with groff",
+      "description": "Novellas with groff I recently finished my second “novella”. Don’t even think about it: I won’t publish this. Nor send it to you privately, which is mostly the same…",
+      "date": "2026-10-31",
+      "topics": [
+        "short-stories",
+        "books",
+        "writing"
+      ],
+      "description_html": " <h1>Novellas with groff</h1> <p>I recently finished my second “novella”.</p> <p><a href=\"https://movq.de/blog/postings/2026-10-31/0/pdfinfo-wc.png\"></a></p> <p>Don’t even think about it: I won’t publish this. Nor send it to you privately, which is mostly the same a…</p>",
+      "_words": "the it a i is one second about and bit first long novella pages this too with words 120 15k 40k 50 a5 absurd all apparently as at barely being both definition done dont even feels finished fit groff have in mostly my nor novellas of pretty privately publish publishing recently roughly s same send short story surreal that think tiny to which wont you",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://movq.de/blog/postings/2026-10-08/0/POSTING-en.html",
+      "title": "Basics of the 8-PINSKI.COM demo",
+      "description": "Basics of the 8-PINSKI.COM demo This is an analysis/explanation of some basics aspects of the 8-pinski demo. There are probably other or better explanations, but…",
+      "date": "2026-10-08",
+      "topics": [],
+      "description_html": " <h1>Basics of the <code>8-PINSKI.COM</code> demo</h1> <p>This is an analysis/explanation of <em>some</em> basics aspects of the <a href=\"https://www.pouet.net/prod.php?which=107055\">8-pinski</a> demo. There are probably other or better explanations, but that…</p>",
+      "_words": "i the and of to 8 an basics can demo explanations for myself other pinski thats almost analysis are as aspects besides better brain but com corrections days dig edits explanation find food give ill interesting is it like links look maybe me more nothing once or out please point probably problem provide solve some that therapy there theres these think this through try updates want",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

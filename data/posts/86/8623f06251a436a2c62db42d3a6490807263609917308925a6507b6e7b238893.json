@@ -1,0 +1,58 @@
+{
+  "url": "https://www.poberezkin.com/feed.rss",
+  "posts": [
+    {
+      "link": "https://www.poberezkin.com/posts/2026-10-20-can-ai-agents-give-us-the-internet-back.html",
+      "title": "Can AI Agents Give Us the Internet Back?",
+      "description": "Posted on October 20, 2026 by Evgeny Poberezkin Tags: ai , internet They can – but not on the networks most people use. Internet: a market that nobody owned When the…",
+      "date": "2026-10-20",
+      "topics": [
+        "ai-search"
+      ],
+      "description_html": " Posted on October 20, 2026 by Evgeny Poberezkin Tags: <a href=\"https://www.poberezkin.com/tags/ai.html\">ai</a>, <a href=\"https://www.poberezkin.com/tags/internet.html\">internet</a> <p>They can – but not on the networks most people use.</p> <h2>Internet: a market that nobody owned</h2> <p>When the i…</p>",
+      "_words": "and it on in internet the to catalogs could not people up were 1 1992 1993 2 20 2026 a ai all allowed anybody as began big build but by can cern code commerce congress curated education evgeny found gave how keep lost manually market most networks nobody october only opened owned poberezkin posted publish read research rights services tags tech th that they use we webs when",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://www.poberezkin.com/posts/2026-02-07-the-future-of-software-engineering.html",
+      "title": "The Future of Software Engineering",
+      "description": "Posted on February 7, 2026 by Evgeny Poberezkin Tags: ai , coding Can LLMs independently engineer software systems? Not yet – and the gap is not where most people…",
+      "date": "2026-02-07",
+      "topics": [
+        "software-industry",
+        "llms"
+      ],
+      "description_html": " Posted on February 7, 2026 by Evgeny Poberezkin Tags: <a href=\"https://www.poberezkin.com/tags/ai.html\">ai</a>, <a href=\"https://www.poberezkin.com/tags/coding.html\">coding</a> <p>Can LLMs independently engineer software systems? Not yet – and the gap is not where most people thin…</p>",
+      "_words": "and specifications to ai can code engineering is lead not the 2026 7 are artificial build by coding deciding deployment derivations engineer everything evgeny february for functors future gap in independently intellect it llms most on operations other people poberezkin posted problems requirements software solve str systems tags technical test than these think what where which whom yet",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.poberezkin.com/posts/2025-08-12-mls-the-naked-king-of-end-to-end-encryption.html",
+      "title": "MLS: The Naked King of End-to-End Encryption",
+      "description": "Posted on August 12, 2025 by Evgeny Poberezkin Tags: security , internet This essay is purposefully provocative. It has no intention to offend anybody. I appreciate…",
+      "date": "2025-08-12",
+      "topics": [
+        "cryptography",
+        "security"
+      ],
+      "description_html": " Posted on August 12, 2025 by Evgeny Poberezkin Tags: <a href=\"https://www.poberezkin.com/tags/security.html\">security</a>, <a href=\"https://www.poberezkin.com/tags/internet.html\">internet</a> <p>This essay is purposefully provocative. It has no intention to offend anybody. I appreciate th…</p>",
+      "_words": "by is of technology the a and it many mls security that value 12 2025 anybody appreciate august belief but comes designing determined effectively essay evgeny fervent for from hard has have how i implementing intention internet invested layer messaging much necessary no nor not offend on people poberezkin posted problems provocative purposefully solving supports tags them this to very was who worked",
+      "_counts": {
+        "0": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

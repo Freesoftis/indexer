@@ -1,0 +1,54 @@
+{
+  "url": "https://www.blackmoreops.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.blackmoreops.com/bare-metal-llm-assembly-os-qwen3/",
+      "title": "Forget Linux, This 24 KB Bare Metal LLM OS Runs AI Faster",
+      "description": "llm.asm boots Qwen3-0.6B as a bare metal LLM in a 24 KB assembly OS with no Linux or…",
+      "date": "2026-11-26",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<a href=\"https://www.blackmoreops.com/bare-metal-llm-assembly-os-qwen3/\"></a><p>llm.asm boots Qwen3-0.6B as a bare metal LLM in a 24 KB assembly OS with no Linux or…</p>",
+      "_words": "llm 24 a bare faster kb linux metal on os 0 54 6b ai amd an and appeared as asm assembly blackmore boots cpp cpu decodes epyc first forget in libc llama no ops or post qwen3 runs than the this to up with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.blackmoreops.com/claude-pro-usage-hermes-agent/",
+      "title": "Claude Pro Usage Cut 63% per Opus Call With Hermes Agent",
+      "description": "After a full week on two Hermes Agent changes, each Claude Opus call uses 63% less…",
+      "date": "2026-11-12",
+      "topics": [
+        "llms",
+        "claude"
+      ],
+      "description_html": "<a href=\"https://www.blackmoreops.com/claude-pro-usage-hermes-agent/\"></a><p>After a full week on two Hermes Agent changes, each Claude Opus call uses 63% less qu…</p>",
+      "_words": "claude the 63 agent call hermes of on opus pro week 62 a after appeared blackmore changes cut each first full instead less limit ops out per post quota running two usage used uses with",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "11": 1
+      }
+    },
+    {
+      "link": "https://www.blackmoreops.com/how-to-install-ollama-on-a-different-drive-in-windows/",
+      "title": "Install Ollama on a Different Drive in Windows",
+      "description": "Install Ollama on a different drive in Windows without re-downloading your models.…",
+      "date": "2026-11-06",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<a href=\"https://www.blackmoreops.com/how-to-install-ollama-on-a-different-drive-in-windows/\"></a><p>Install Ollama on a different drive in Windows without re-downloading your models.…</p>",
+      "_words": "ollama on a different drive in install models the windows appeared blackmore check downloading first it model move ops post re robocopy set store then with without worked your",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "10": 1
+      }
+    }
+  ]
+}

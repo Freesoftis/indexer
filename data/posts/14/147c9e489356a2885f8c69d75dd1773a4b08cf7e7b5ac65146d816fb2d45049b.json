@@ -1,0 +1,52 @@
+{
+  "url": "https://freakonometrics.hypotheses.org/feed",
+  "posts": [
+    {
+      "link": "https://freakonometrics.hypotheses.org/92273",
+      "title": "Fairness Where It Matters: Rethinking Algorithmic Fairness in Regression",
+      "description": "I am delighted that our paper, Localized Distributional Fairness for Regression , co-authored with Christophe Denis, Romuald Elie, Mohamed Hebiri and François Hu,…",
+      "date": "2026-12-18",
+      "topics": [
+        "fairness",
+        "machine-learning"
+      ],
+      "description_html": "<p>I am delighted that our paper, <a href=\"https://arxiv.org/abs/2603.25224\"><em>Localized Distributional Fairness for Regression</em></a>, co-authored with Christophe Denis, Romuald Elie, Mohamed Hebiri and François Hu, has…</p>",
+      "_words": "a and at for in paper the to 2027 aaai accepted additional am an artificial authored be been christophe co conference conferences delighted denis distributional does elie excited fairness february francois has hebiri here home hu i intelligence international is it leading localized mean mohamed montreal next numerical of on one our place prediction question reason regression revisit right romuald seemingly simple take that there this we what will with",
+      "_counts": {
+        "0": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://freakonometrics.hypotheses.org/92245",
+      "title": "11ᵉ édition de la conférence Green Finance Research Advances (GFRA)",
+      "description": "Hier, Raphaël Dalbarade a présenté “ Pricing and Effective Withdrawal in Climate-Exposed Household Insurance in…",
+      "date": "2026-12-09",
+      "topics": [],
+      "description_html": "<p>Hier, Raphaël Dalbarade a présenté “<a href=\"https://freakonometrics.hypotheses.org/gameequilibredynamic\">Pricing and Effective Withdrawal in Climate-Exposed Household Insurance in Fran…</a></p>",
+      "_words": "de la a finance france in linstitut research 11e advances agreement and bachelier banque climate commons conference dalbarade durable edition effective et exposed fondation gfra green hier household insurance louis organisee par parc paris presente pricing raphael withdrawal",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://freakonometrics.hypotheses.org/92193",
+      "title": "配色事典, dictionary of color combinations",
+      "description": "In 1933, artist and color researcher Sanzo Wada published 配色総鑑 (Haishoku Soukan), a comprehensive guide to color harmony from the Taisho and early Showa eras.…",
+      "date": "2026-12-05",
+      "topics": [
+        "colors"
+      ],
+      "description_html": "In 1933, artist and color researcher Sanzo Wada published 配色総鑑 (Haishoku Soukan), a comprehensive guide to color harmony from the Taisho and early Showa eras. Seigens…",
+      "_words": "color in 348 a and are combinations here plotsanzowada the to 1 12 120 121 1933 2010 2026 240 8 all artist as comprehensive converted dictionary digital early english eras every files freakonometrics from guide haishoku harmony https hypotheses later nc ncol of org palettes published reissued researcher sanzo sanzowada seigensha showa soukan source taisho this txt values wada with work 配色総鑑",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "11": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://blog.technopathy.club/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.technopathy.club/open-source-is-drowning-in-ai-pull-requests-coordination-fixes-it",
+      "title": "Open source is drowning in AI pull requests. Coordination fixes it.",
+      "description": "You open GitHub in the morning and there are 40 new pull requests. Most of them were written by an AI agent. None of them is malicious. None of them talked to the…",
+      "date": "2026-12-11",
+      "topics": [
+        "open-source-ai",
+        "open-source"
+      ],
+      "description_html": "<p>You open GitHub in the morning and there are 40 new pull requests. Most of them were written by an AI agent. None of them is malicious. None of them talked to the oth…</p>",
+      "_words": "the ai and are in is of them you an morning none one open 2026 40 a agent also another bug by different file first fix github had if it know maintain maintainers malicious microsoft most new nobody not others pkgs problem problems project pull reacting reactions reasonable requests rewrites same solve source talked there this three to touches two uncoordinated ways were winget written",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "9": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://blog.technopathy.club/maity-is-not-a-new-github",
+      "title": "Maity is not a new GitHub",
+      "description": "\"So I have to move my repo?\" That's the first question I get when I show someone a fleet of coding agents working on one project. Fair question. Nobody wants another…",
+      "date": "2026-12-09",
+      "topics": [
+        "github",
+        "git",
+        "github-actions"
+      ],
+      "description_html": "<p>\"So I have to move my repo?\" That's the first question I get when I show someone a fleet of coding agents working on one project. Fair question. Nobody wants another…</p>",
+      "_words": "on your code github i one the agents and have keep of pull question requests stays to you a above actions already another answer as branches can ci coding every everything fair first fleet get history it layer maity move my no nobody open place project read real repo repository running short show sits so someone thats their them wants what when working",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "7": 2,
+        "18": 1
+      }
+    },
+    {
+      "link": "https://blog.technopathy.club/the-real-numbers-coding-agent-fleet",
+      "title": "The real numbers: what running a coding-agent fleet actually costs",
+      "description": "\"Agent fleets are chaos, and the token bill explodes.\" If you have thought about letting more than one coding agent work on your project, you have probably thought…",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>\"Agent fleets are chaos, and the token bill explodes.\" If you have thought about letting more than one coding agent work on your project, you have probably thought th…</p>",
+      "_words": "the coding have of on one 48 a agent agents and are days fleet from numbers project thought vendors with work you 21 about after antigravity as been bill chaos claude codex different explodes fleets grok here i if letting more october open others probably real repo repository running s same several since source than this today token too your",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "6": 2,
+        "22": 1
+      }
+    }
+  ]
+}

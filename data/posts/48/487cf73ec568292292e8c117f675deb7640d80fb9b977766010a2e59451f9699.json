@@ -1,0 +1,51 @@
+{
+  "url": "https://actsofvolition.com/feed/",
+  "posts": [
+    {
+      "link": "https://actsofvolition.com/2026/12/asshole-in-the-machine/",
+      "title": "Asshole in the machine",
+      "description": "Remember that behind every hack associated with…",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-security"
+      ],
+      "description_html": "Remember that behind every hack associated with A…",
+      "_words": "ai that an asking asshole associated at behind do every for hack is least lives makes now other peoples remember something to with worse",
+      "_counts": {
+        "0": 2,
+        "2": 1
+      }
+    },
+    {
+      "link": "https://actsofvolition.com/2026/12/digital-muster-station/",
+      "title": "Digital muster station",
+      "description": "With the Canadian Government advising citizens to prepare for a “digital disruption” , it’s a good time…",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": " <p>With the Canadian Government advising citizens to <a href=\"https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist\">prepare for a “digital disruption”</a>, it’s a good time to…</p>",
+      "_words": "the to a digital family in of our 6 advising an baby canadian citizens disruption event for good government gp grand is its long mcquaid meet meltdown music on online own piano plan prepare reviews revisit roland safe section stay store time website with",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://actsofvolition.com/2026/12/televise-kids-sports/",
+      "title": "Televise kids’ sports",
+      "description": "If we televised (streamed?) a kids’ soccer or hockey tournament the way we do pro sports, it would be an…",
+      "date": "2026-12-09",
+      "topics": [
+        "sports"
+      ],
+      "description_html": " <p>If we televised (streamed?) a kids’ soccer or hockey tournament the way we do pro sports, it would be an insta…</p>",
+      "_words": "i want be game instant player the we would a about ads all an any background but do everythings gambling hit hockey if interviews it its kids of or post pre press pro replays shows soccer sports streamed talking televised tournament two us way weeks with within",
+      "_counts": {
+        "0": 4,
+        "2": 2,
+        "9": 1
+      }
+    }
+  ]
+}

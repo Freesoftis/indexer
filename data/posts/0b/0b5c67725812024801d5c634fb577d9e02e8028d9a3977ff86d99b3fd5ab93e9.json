@@ -1,0 +1,57 @@
+{
+  "url": "https://singhajit.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://singhajit.com/dev-weekly/2026/dec-14-20/azure-outage-node-json-parse-kubernetes-138/",
+      "title": "Dev Weekly Dec 14-20, 2026: Azure Outage, Node.js JSON.parse RCE, Kubernetes 1.38",
+      "description": "Azure storage and Microsoft 365 failed for parts of Monday, Node.js 26 patched a critical JSON.parse bug, Kubernetes 1.38 made pod-level resources stable, and…",
+      "date": "2026-12-20",
+      "topics": [
+        "azure",
+        "microsoft-365"
+      ],
+      "description_html": " Azure storage and Microsoft 365 failed for parts of Monday, Node.js 26 patched a critical JSON.parse bug, Kubernetes 1.38 made pod-level resources stable, and attacke…",
+      "_words": "a and monday that bug in on started storage 1 26 365 38 after agent an attackers azure back ci cloud coming critical dns dropping each europe evening failed failing for from had internal js json julia kubernetes level lookups machine made microsoft microsofts morning mostly node of once over parse parts patched pod redis resources rough scan secrets security servers stable still sunday the took tripped was watches were west",
+      "_counts": {
+        "0": 3,
+        "4": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://singhajit.com/graph-databases-explained/",
+      "title": "Graph Databases Explained: Neo4j, Cypher, and When to Use Them",
+      "description": "How nodes, relationships, and index-free adjacency make multi-hop queries fast, and when a graph database beats SQL - Picture a…",
+      "date": "2026-12-17",
+      "topics": [
+        "graphs"
+      ],
+      "description_html": " How nodes, relationships, and index-free adjacency make multi-hop queries fast, and when a graph database beats SQL - Picture a fraud…",
+      "_words": "a and different of phone that account accounts adjacency also an analyst appears at banned beats but company database each email fast four fraud free graph harmless hop how index last looks make month multi name nodes number numbers on one opened payments picture queries relationships share sql them this those two was week were when with",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://singhajit.com/dev-weekly/2026/dec-7-13/aspnet-rce-purl-ruby-41-gpt-63-astra/",
+      "title": "Dev Weekly Dec 7-13, 2026: ASP.NET RCE, GPT-6.3 Astra, Nano Banana 3, Gemini Transcribe",
+      "description": "Attackers are exploiting a critical ASP.NET bug, OpenAI ships GPT-6.3 Astra, Google releases Nano Banana 3 and Gemini Transcribe, Ecma standardizes package…",
+      "date": "2026-12-13",
+      "topics": [
+        "security",
+        "bugs"
+      ],
+      "description_html": " Attackers are exploiting a critical ASP.NET bug, OpenAI ships GPT-6.3 Astra, Google releases Nano Banana 3 and Gemini Transcribe, Ecma standardizes package URLs…",
+      "_words": "a and bug net on 3 asp december it that the 1 11 4 6 8 already apps are astra attack attackers automated banana by code collection could critical ecma exploiting fixed framework garbage gemini google got gpt iis in its lets microsoft nano not openai own package patch per previews ractor releases ruby run said second servers ships standardizes stranger tools transcribe urls using wait was were windows",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "5": 2,
+        "11": 1
+      }
+    }
+  ]
+}

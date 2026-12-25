@@ -1,0 +1,63 @@
+{
+  "url": "https://bolesblogs.com/feed/",
+  "posts": [
+    {
+      "link": "https://bolesblogs.com/2026/12/19/a-human-of-record-rutgers-ai-and-the-duties-behind-an-instructors-name/",
+      "title": "A Human of Record: Rutgers, AI, and the Duties Behind an Instructor’s Name",
+      "description": "On April 30, 2026, Rutgers AAUP-AFT put eight words into its proposed Education Technology article: “All courses must be taught by human instructors.” The sentence…",
+      "date": "2026-12-19",
+      "topics": [
+        "academia",
+        "education",
+        "courses"
+      ],
+      "description_html": "<p>On April 30, 2026, <a href=\"https://bolesblogs.com/2026/05/21/the-senator-who-used-to-be-cory-booker/\">Rutgers</a> AAUP-AFT put eight words into its proposed <em>Education Technology</em> article: “All courses must be taught by human instructors.” The sentence di…</p>",
+      "_words": "the a and human its taught 000 2026 30 5 aaup addressed aft all also april article awards be but by clear collects course courses credit define demand did education eight enforcement fa for full have instructors intellectual into job more must not on page privacy procurement property proposal proposed protection put represents rutgers sentence should six teacher technology than time tuition union unit university use voluntary was which words",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "6": 1
+      }
+    },
+    {
+      "link": "https://bolesblogs.com/2026/12/18/ribbon-and-key-typewriters-theatrical-labor-and-the-afterlife-of-a-fifth-avenue-showroom/",
+      "title": "Ribbon and Key: Typewriters, Theatrical Labor, and the Afterlife of a Fifth Avenue Showroom",
+      "description": "A repair can begin with a platen knob. A customer brings in a machine that has spent years in a closet, or one that worked faithfully until a single letter began to…",
+      "date": "2026-12-18",
+      "topics": [
+        "repair",
+        "typing"
+      ],
+      "description_html": "<p>A repair can begin with a platen knob. A customer brings in a machine that has spent years in a closet, or one that worked faithfully until a single letter began to f…</p>",
+      "_words": "a the repair customer in is that 17th 45 accepted an and any appointment approves are at began begin brings business can cash closet co cost customers deducted diagnosis diagnostic drop during faithfully falter fee first from gramercy has hours interested knob letter machine machines of offs on one or platen posted services shop single spent street subsequently task to typewriter until vintage west with without worked years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 3,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "link": "https://bolesblogs.com/2026/12/17/silent-is-a-hearing-word/",
+      "title": "Silent Is a Hearing Word",
+      "description": "At a Deaf event a long time ago, I said a Silent Dinner had the wrong name. Silent does not mean Deaf, and it does not describe Deaf culture. Someone strongly…",
+      "date": "2026-12-17",
+      "topics": [
+        "silence",
+        "hearing-loss",
+        "loudness"
+      ],
+      "description_html": "<p>At a Deaf event a long time ago, I said a Silent Dinner had the wrong name. Silent does not mean Deaf, and it does not describe Deaf culture. Someone strongly signed,…</p>",
+      "_words": "not a deaf the i and are at does had hearing is it people quiet signed silent was we ago another because belong called can culture describe dinner event face for getting inside laughed live long look loud me mean missing misunderstanding name nope normal real redder room said see silence simply so someone something sound strongly support then time us wrong",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "5": 2,
+        "19": 1
+      }
+    }
+  ]
+}

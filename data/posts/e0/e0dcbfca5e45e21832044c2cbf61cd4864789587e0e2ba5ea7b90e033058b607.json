@@ -1,0 +1,54 @@
+{
+  "url": "https://www.alexanderchukovski.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.alexanderchukovski.com/webinar-hr-tech-2027-predictions-with-lou-goodman-maggie-miller-and-bill-fischer/",
+      "title": "Webinar: HR Tech 2027 Predictions with Lou Goodman, Maggie Miller and Bill Fischer",
+      "description": "Last December, Oras and I hosted our 2026 HR Tech Predictions webinar and over 250 people joined. A few days later I published my own predictions for 2026 and…",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<p>Last December, Oras and I hosted our <a href=\"https://www.alexanderchukovski.com/next-webinar-2026-hr-tech-predictions/\">2026 HR Tech Predictions webinar</a> and over 250 people joined. A few days later I published <a href=\"https://www.alexanderchukovski.com/my-hr-tech-predictions-for-2026/\">my own predictions for 2026</a> and promise…</p>",
+      "_words": "2026 and december to hr i in last online people predictions tech the thursday 00 17 2027 250 3 a actually are back cet check days few fluff for free got hosted hosting hour how its joined lab later many my no of on one oras our over own pay pm promised published recruiting run see t talk things three time up vendor we webinar well who with wrong year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "4": 3,
+        "6": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://www.alexanderchukovski.com/webinar-when-is-vibe-coding-safe-in-recruiting/",
+      "title": "Webinar: When is vibe coding safe in Recruiting?",
+      "description": "Today, vibe coding is everywhere in recruiting: hiring agents, job boards, ATS add-ons, AI interviewers, and the CV scorer a frustrated recruiter built on a Sunday…",
+      "date": "2026-12-01",
+      "topics": [
+        "vibe-coding",
+        "recruiting"
+      ],
+      "description_html": "<p>Today, vibe coding is everywhere in recruiting: hiring agents, job boards, ATS add-ons, AI interviewers, and the CV scorer a frustrated recruiter built on a Sunday af…</p>",
+      "_words": "and a afternoon ai applications in is job no recruiting add agents an are ats been boards broken building built can cheaper claude codex coding cv day demo every everywhere flooding for frustrated generated get go has hiring internal interviewers it lovable mailboxes never of on one ons or per recruiter recruiters requires scorer software sunday takes technica the then thousands through today use vibe we with working",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.alexanderchukovski.com/google-quietly-removed-the-indexing-api-approval-process-what-does-it-mean-for-job-boards/",
+      "title": "Google Quietly Removed the Indexing API Approval Process. What Does It Mean for Job Boards?",
+      "description": "Google updated its Indexing API documentation today, October 16, and the change is small on the page but is it big for job boards? The quickstart used to have four…",
+      "date": "2026-10-16",
+      "topics": [],
+      "description_html": "<p>Google updated its Indexing API documentation today, October 16, and the change is small on the page but is it big for job boards? </p><p>The quickstart used to have four st…</p>",
+      "_words": "the and api indexing is step 16 approval before has it job no now october on page quickstart steps three to 2 2024 2026 a all at big board boards but change decided documentation for four gets google have its missing new one quota recommendation request same september since sitemap small that today upd updated use used whether",
+      "_counts": {
+        "0": 8,
+        "1": 3,
+        "6": 2,
+        "21": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "url": "https://emailkarma.net/feed/",
+  "posts": [
+    {
+      "link": "https://emailkarma.net/why-spf-dkim-pass-dmarc-fails/",
+      "title": "Why Passing SPF and DKIM Doesn’t Mean You’re Passing DMARC",
+      "description": "Your email passes SPF and DKIM, but your DMARC reports show authentication failures. How can a message pass both authentication checks and still fail DMARC? The…",
+      "date": "2026-12-14",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>Your email passes SPF and DKIM, but your DMARC reports show authentication failures. How can a message pass both authentication checks and still fail DMARC? The answe…</p>",
+      "_words": "and authentication dmarc alignment can dkim email failures how passing spf the your a answer appeared both but called checks doesnt emailkarma esps fail first help identifier is mean message multiple on or particularly party pass passes platforms post providers reports sending service show something still third troubleshoot understanding when why with working works you youre",
+      "_counts": {
+        "0": 3,
+        "3": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://emailkarma.net/two-casl-compliance-cases-700000-in-payments/",
+      "title": "Two CASL Compliance Cases, $700,000 in Payments",
+      "description": "Two recent CRTC enforcement actions provide another reminder that CASL compliance does not end when someone clicks an unsubscribe link. On October…",
+      "date": "2026-10-05",
+      "topics": [
+        "lawsuits",
+        "payments"
+      ],
+      "description_html": "<p>Two recent CRTC enforcement actions provide another reminder that CASL compliance does not end when someone clicks an unsubscribe link. On October…</p>",
+      "_words": "two 000 an canada casl compliance crtc entered into on that the 1 2026 500 700 a actions another appeared as business cases clicks company corp does doing earlier emailkarma end enforcement first hut in included indeed less link monetary months not october payment payments ph pizza post provide recent reminder someone than undertaking unsubscribe when with",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://emailkarma.net/aprf-a-new-look-at-email-performance/",
+      "title": "APRF: A New Look at Email Performance",
+      "description": "Email senders have access to plenty of information about what happens while email is being delivered. Authentication results tell us whether SPF, DKIM,…",
+      "date": "2026-10-01",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>Email senders have access to plenty of information about what happens while email is being delivered. Authentication results tell us whether SPF, DKIM,…</p>",
+      "_words": "a email happens messages what while about accepts access after and another appeared aprf at authentication be being bounce can complaint delivered dkim dmarc emailkarma explain feedback first have however important information is look loops mailbox message new of on performance plenty post provide provider rejected reputation results senders signal some spf tell the to us were whether why worked",
+      "_counts": {
+        "0": 3,
+        "2": 2,
+        "6": 1
+      }
+    }
+  ]
+}

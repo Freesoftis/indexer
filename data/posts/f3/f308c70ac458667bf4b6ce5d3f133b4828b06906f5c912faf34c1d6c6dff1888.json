@@ -1,0 +1,61 @@
+{
+  "url": "https://noplatform.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://noplatform.wordpress.com/2026/12/18/what-frame-generation-is-actually-good-for/",
+      "title": "What Frame Generation is Actually Good For",
+      "description": "Frame generation has been controversial ever since Nvidia first revealed it. I don’t think it’s totally useless, I’ve found one specific use case for it, but it…",
+      "date": "2026-12-19",
+      "topics": [
+        "frame-rate",
+        "nvidia"
+      ],
+      "description_html": " <p>Frame generation has been controversial ever since Nvidia first revealed it. I don’t think it’s totally useless, I’ve found one specific use case for it, but it proba…</p>",
+      "_words": "it but dont for frame frames real that they advanced ai all an and any are been case change consoles controversial doesnt ever experts eyes first form found future games gen generated generation has i if interpolation its ive just like look make maybe me most much next now nvidia of one people perfor playing pretty probably really replace revealed right see sense since specific technology the think to totally tv use useless warn well",
+      "_counts": {
+        "0": 3,
+        "1": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://noplatform.wordpress.com/2026/12/11/so-whats-next-after-gta-vi-anyway/",
+      "title": "So What’s Next After GTA VI Anyway?",
+      "description": "I guess the annual December game trailer reel has become this industry’s sign that it’s time to start looking ahead to the next year. I’ve still played almost none…",
+      "date": "2026-12-12",
+      "topics": [
+        "gaming",
+        "gta"
+      ],
+      "description_html": " <p>I guess the annual December game trailer reel has become this industry’s sign that it’s time to start looking ahead to the next year. I’ve still played almost none of…</p>",
+      "_words": "the that of games i take this to 2025 2026 2027 a ahead almost already and annual anybody anymore are as be become biggest but couple day december did dont explained finish for from game guess has id im in industrys interested it its ive last list looking mostly next none not on one ones played playing predictably probably reading really reel set should sign so start still time trailer treadmill year years",
+      "_counts": {
+        "0": 6,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "5": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://noplatform.wordpress.com/2026/12/04/to-find-out-whats-good-on-steam-get-off-steam/",
+      "title": "To Find out What’s Good on Steam, Get off Steam",
+      "description": "Honestly, I didn’t even notice Steam had an AI slop problem until everybody started talking about it after they canceled the February Next Fest . Just browsing Steam…",
+      "date": "2026-12-05",
+      "topics": [
+        "steam",
+        "gaming"
+      ],
+      "description_html": " <p>Honestly, I didn’t even notice Steam had an AI slop problem until everybody started talking about it after <a href=\"https://store.steampowered.com/news/group/4145017/view/696530069632320391?l=english\">they canceled the February Next Fest</a>. Just browsing Steam i…</p>",
+      "_words": "i the steam a about ai but find it just most out people problem abo after an any arent ban blanket browsing buy canceled coming days didnt discoverability even everybody february fest games had have honestly how im in including is isnt look next not notice of on plugged probably proposed queue real really slop so solutions started sure talking there they through to understand until usually whats",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    }
+  ]
+}

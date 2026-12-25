@@ -1,0 +1,59 @@
+{
+  "url": "https://benjaminhollon.com/feed/",
+  "posts": [
+    {
+      "link": "https://benjaminhollon.com/weeknotes/2026-W50/",
+      "title": "Weeknotes: W50, 2026",
+      "description": "Highlight of the week: I have new cute colored hair ties and they make me so happy! hair tie report These are the colors I wore on each day of the week. monday:…",
+      "date": "2026-12-14",
+      "topics": [
+        "colors",
+        "git"
+      ],
+      "description_html": "<p><strong>Highlight of the week:</strong> I have new cute colored hair ties and they make me so happy!</p> <h2>hair tie report</h2> <p>These are the colors I wore on each day of the week.</p> <ul> <li>monday: purpl…</li></ul>",
+      "_words": "i the of a and hair have may my not or orange purple week are as be cgit code colored colors considering cute day decided did each friday gitolite green happy havent highlight host im in it make me monday new on one part picture pink recurring report saturday segment self seriously setting so source stagit sunday these they things this thursday tie ties to tuesday up way wednesday weeknotes wore yellow",
+      "_counts": {
+        "0": 5,
+        "2": 3,
+        "3": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://benjaminhollon.com/weeknotes/2026-W49/",
+      "title": "Weeknotes: W49, 2026",
+      "description": "The keen-eyed among you may have noticed that the week notes here have skipped from Week 15 to Week 49. Things have been… not the greatest, here at Amin HQ, but I do…",
+      "date": "2026-12-09",
+      "topics": [
+        "weeknotes"
+      ],
+      "description_html": "<p>The keen-eyed among you may have noticed that the week notes here have skipped from Week 15 to Week 49. Things have been… not the greatest, here at Amin HQ, but I do…</p>",
+      "_words": "i week have a the things to be but do gotten here little may notes of think this you 15 49 all alone amin among at back been better broader catch did disappointing eyed from greatest havent hq installment intimidating into is keen missed not noticed now on overall part particular piece single skipped than that thats they those trying up weeks why will write",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "19": 1
+      }
+    },
+    {
+      "link": "https://benjaminhollon.com/recipes/falafel/",
+      "title": "Falafel",
+      "description": "Here is my own recipe for falafel, a fried chickpea dish that can be a light snack or part of a meal. While falafel would typically be deep fried, I find that…",
+      "date": "2026-10-07",
+      "topics": [
+        "recipes"
+      ],
+      "description_html": "<p>Here is my own recipe for falafel, a fried chickpea dish that can be a light snack or part of a meal. While falafel would typically be deep fried, I find that process…</p>",
+      "_words": "a and is i recipe be entirely falafel fried it its not on that this to authentic bit but by can chickpea clean consider cur deep developed dish do easy experimented find for fourth from have here in iteration light meal messy my myself note of or own pain part people perfected probably process quick ready scratch settled share snack so solution typically up very was while with would yet",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "5": 2,
+        "16": 1
+      }
+    }
+  ]
+}

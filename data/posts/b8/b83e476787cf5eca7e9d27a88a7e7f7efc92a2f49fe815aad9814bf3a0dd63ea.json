@@ -1,0 +1,56 @@
+{
+  "url": "https://what.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://what.bearblog.dev/im-supreme-not-like-a-leader-like-a-taco-bell-taco/",
+      "title": "i'm supreme. not like a leader, like a taco bell taco.",
+      "description": "that…",
+      "date": "2026-12-18",
+      "topics": [
+        "mexican-food",
+        "twitter"
+      ],
+      "description_html": "<p>that'…</p>",
+      "_words": "thats the tweet",
+      "_counts": {
+        "0": 1
+      }
+    },
+    {
+      "link": "https://what.bearblog.dev/reblog-how-to-read-sixteen-books-at-once-at-all-times/",
+      "title": "reblog: How To Read Sixteen Books at Once (At All Times)",
+      "description": "Jo Walton (author of sixteen books) on her reading process (of sixteen books) I love fiddly little processes breakdowns and this one is…",
+      "date": "2026-12-17",
+      "topics": [
+        "reading",
+        "books"
+      ],
+      "description_html": "<p><a href=\"https://reactormag.com/how-to-read-sixteen-books-at-once-at-all-times/\">Jo Walton (author of sixteen books) on her reading process (of sixteen books)</a><br> I love fiddly little processes breakdowns and this one is wonderfu…</p>",
+      "_words": "books i of read reading so this and fiddly is many process sixteen a articles at author breakdowns but can definitely delightful especially few give her if incorporate into it jo just like little love may maybe my on once one own parts processes readers remix something system to walton wonderfully writer you",
+      "_counts": {
+        "0": 4,
+        "3": 3,
+        "7": 2,
+        "13": 1
+      }
+    },
+    {
+      "link": "https://what.bearblog.dev/an-idea-all-theatre-is-local/",
+      "title": "an idea: \"all theatre is local\"",
+      "description": "I was chilling today with a theatre professional with some years on me while in between show-tasks, and I got to talk with him about season planning and directing…",
+      "date": "2026-11-21",
+      "topics": [
+        "theatre"
+      ],
+      "description_html": "<p>I was chilling today with a theatre professional with some years on me while in between show-tasks, and I got to talk with him about season planning and directing and…</p>",
+      "_words": "in he i theatre was a and with as him this to about agr all an around being between bit but chilling concentrated context directing glad going got hands has head im impressed industry instinctually is local masters me more multiple my negative net nyc of on other planning professional said season show some talk tasks that the things think today turn undergrad upon very when while y years",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "5": 3,
+        "8": 2,
+        "12": 1
+      }
+    }
+  ]
+}

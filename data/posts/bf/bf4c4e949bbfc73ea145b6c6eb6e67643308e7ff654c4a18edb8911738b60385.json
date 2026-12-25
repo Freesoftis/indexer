@@ -1,0 +1,59 @@
+{
+  "url": "https://jorianwoltjer.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/the-x3-daily",
+      "title": "The x3 Daily",
+      "description": "This was a \"leet\" challenge getting only 1 single solve near the end of the CTF by 🧙 ♂️ Alemmi . It was part of the yearly x3 CTF 2026 which was a ton of fun to help…",
+      "date": "2026-12-13",
+      "topics": [
+        "ctf"
+      ],
+      "description_html": "<p>This was a \"leet\" challenge getting only 1 single solve near the end of the CTF by <a href=\"https://x.com/Alemmi_\">🧙‍♂️ Alemmi</a>. It was part of the yearly <a href=\"https://x3c.tf/archive/2026/\">x3 CTF 2026</a> which was a ton of fun to help w…</p>",
+      "_words": "the a of ctf to was and challenge challenges end fun get in that this tricks 1 2026 alemmi all attempt been but by chal code entirety few flag following for getting have help i intended into involves it iteration laying leet list lot managed my near one only part piece players right see simple single solve todo ton took which while with x3 yearly your",
+      "_counts": {
+        "0": 8,
+        "1": 6,
+        "3": 3,
+        "6": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/tier-list",
+      "title": "Tier List",
+      "description": "I had the idea of this challenge from a pentest 2 years ago. It's about an n/0day in the GridJS library. But before we get to that, let's start with the challenge.…",
+      "date": "2026-12-13",
+      "topics": [
+        "json"
+      ],
+      "description_html": "<p>I had the idea of <a href=\"https://github.com/JorianWoltjer/challenges/tree/main/x3ctf-2026/tier-list\">this challenge</a> from a pentest 2 years ago. It's about an n/0day in the <a href=\"https://gridjs.io/\">GridJS</a> library. But before we get to that, let's start with the challenge.</p> <h2><a href=\"https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/tier-list#the-challenge\">Th…</a></h2>",
+      "_words": "the data challenge rows 2 a const get gridjs items json rank to with 0 0day 6 about ago an and as before but code fill from had i idea imports in it its javascript latest lets library location looks map n new of parameter parse pentest query quite reads search simple source start that this urlsearchparams version we years",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "4": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://jorianwoltjer.com/blog/p/ctf/lakectf-quals-2026/archive",
+      "title": "archive",
+      "description": "The application archives a submitted URL by passing it to wget : Python url = request . form [ ' url ' ] directory = session [ ' directory ' ] result = subprocess .…",
+      "date": "2026-12-11",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p><a href=\"https://github.com/JorianWoltjer/challenges/tree/main/lakectf-quals-2026/archive/src\">The application</a> archives a submitted URL by passing it to <code>wget</code>:</p> Python<i></i><pre><code>url = request.form['url']\ndirectory = session['directory']\n\nresult = subprocess.run(['wget', url]…</code></pre>",
+      "_words": "wget url directory is the a an argument help run shell subprocess to after all application archives as at because by cwd find first form gnu however injection input interpreted it list look no option options our page passing python receives request result session should so starting still submitted there useful value we wg with",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "5": 2,
+        "13": 1
+      }
+    }
+  ]
+}

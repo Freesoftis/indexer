@@ -1,0 +1,66 @@
+{
+  "url": "https://liorpachter.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://liorpachter.wordpress.com/2026/12/10/epimap-correction/",
+      "title": "Correction of a correction of a paper",
+      "description": "An AI post-correction review of the EpiMap paper (Boix et al., Nature 2021) and of the Author Correction published in 2025. The PDF version of this report is…",
+      "date": "2026-12-10",
+      "topics": [
+        "mistakes",
+        "ai-coding",
+        "bugs"
+      ],
+      "description_html": " <p><em>An AI post-correction review of the EpiMap paper (Boix et al., Nature 2021) and of the Author Correction published in 2025. The PDF version of this report is attached…</em></p>",
+      "_words": "the of and review a ai correction in is paper post this to was 2021 2025 adafdr al an asked at attached author boix changed check code compare corrected describes deseq2 edger end epimap et examples first for here i nature notice original overv pdf publication published report second series third using version versions what whether",
+      "_counts": {
+        "0": 10,
+        "1": 8,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "7": 2,
+        "14": 1
+      }
+    },
+    {
+      "link": "https://liorpachter.wordpress.com/2026/12/09/adafdr-review/",
+      "title": "AdaFDR does not control FDR and can decrease power to zero",
+      "description": "An AI post-publication review of AdaFDR, from its published theorem to the released software. The PDF version of this report is attached at the end. This is the…",
+      "date": "2026-12-09",
+      "topics": [
+        "ai-coding",
+        "ai"
+      ],
+      "description_html": " <p><em>An AI post-publication review of AdaFDR, from its published theorem to the released software. The PDF version of this report is attached at the end. This is the secon…</em></p>",
+      "_words": "the and of review a ai to adafdr for in is paper released software this adaptive an approach asked at attached by check code covariate deseq2 edger end examples fast fei first from i its james martin mathematics multi overview pdf post powerful publication published report second series statistics theorem using version was xia zhang zou",
+      "_counts": {
+        "0": 9,
+        "1": 5,
+        "4": 3,
+        "7": 2,
+        "15": 1
+      }
+    },
+    {
+      "link": "https://liorpachter.wordpress.com/2026/12/06/bugs-and-not-bugs-in-deseq2-and-edger/",
+      "title": "Bugs and not bugs in DESeq2 and edgeR",
+      "description": "An AI source-code review of the current development versions of DESeq2 and edgeR. The PDF version of this report, with all tables and figures, is attached at the…",
+      "date": "2026-12-06",
+      "topics": [
+        "bugs",
+        "genomics"
+      ],
+      "description_html": " <p><em>An AI source-code review of the current development versions of DESeq2 and edgeR. The PDF version of this report, with all tables and figures, is attached at the end.</em></p>…",
+      "_words": "the of and in ai code i is post report this was all an at attached be biology by capabilities carefully claude critically current deseq2 development edger end entirety evaluating examples figures first for generating illustrate intentionally it its methods only p pdf played posting prompting reading review role some source statistical such tables that three to used version versions will with written",
+      "_counts": {
+        "0": 8,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "12": 1
+      }
+    }
+  ]
+}

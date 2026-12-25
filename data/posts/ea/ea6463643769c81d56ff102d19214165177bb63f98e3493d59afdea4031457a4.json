@@ -1,0 +1,56 @@
+{
+  "url": "https://www.mahdiyusuf.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.mahdiyusuf.com/looping-casino/",
+      "title": "Looping Casino",
+      "description": "I've been watching the agent-pilled crowd for a while now. Every few months there's a new thing that's finally going to change everything, and right now it's…",
+      "date": "2026-06-21",
+      "topics": [
+        "ai-agents",
+        "feedback-loops"
+      ],
+      "description_html": "<p>I've been watching the agent-pilled crowd for a while now. Every few months there's a new thing that's finally going to change everything, and right now it's autonomo…</p>",
+      "_words": "the a are for is it ive loops now to agent ai and autonomous been change coding conclusions crowd drawing emerge every everything exactly exploratory few finally first from genuinely give goal going idea in its large let model months new not people pilled proble research right run scale seriously situations software spent systems taking thats theres these thing time two underlying useful wait watching while with working worth",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "3": 2,
+        "10": 1
+      }
+    },
+    {
+      "link": "https://www.mahdiyusuf.com/known-rot-problem/",
+      "title": "Known Rot Problem",
+      "description": "Leave a room unattended long enough and it doesn't stay neutral. It deteriorates. Dust settles. A single plant – given enough time and no one to prune it – will…",
+      "date": "2026-04-28",
+      "topics": [],
+      "description_html": "<p>Leave a room unattended long enough and it doesn't stay neutral. It deteriorates. Dust settles. A single plant – given enough time and no one to prune it – will overt…</p>",
+      "_words": "it to a and enough not ones the we about all any anyone apply at clearly companies defects deteriorates doesnt dont dust dystopian entirely every given had has hidden in investigation ive just kind leave long look looking neutral no obvious one organization overtake physical plant prune requiring room rot series settles single space spaces stay subtle television this three time unattended understand visible wee where will worked youre",
+      "_counts": {
+        "0": 4,
+        "1": 3,
+        "2": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "https://www.mahdiyusuf.com/the-speed-tax/",
+      "title": "The Speed Tax",
+      "description": "Every security breach I've watched unfold in the last eighteen months has had the same shape. A feature shipped fast. A review that was cursory, or skipped. A…",
+      "date": "2026-04-20",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Every security breach I've watched unfold in the last eighteen months has had the same shape. A feature shipped fast. A review that was cursory, or skipped. A vulnera…</p>",
+      "_words": "a the that was or breach has have in ahead already backdoor because built convinced cursory data eighteen engineer every exfiltrate fa fast feature had happens installs is it ive last literally longer manager months other ourselves over product production real review same security shape shipped should sitting skipped so some speed sprints team than this three to tool unfold vulnerability watched way we zealous",
+      "_counts": {
+        "0": 5,
+        "2": 4,
+        "4": 3,
+        "5": 2,
+        "9": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "url": "http://thebrainfever.com/atom/",
+  "posts": [
+    {
+      "link": "http://thebrainfever.com/fj/the-product-name-punch-up-big-board",
+      "title": "The Product Name Punch-Up Big Board",
+      "description": "So anyway, surely you’ve noticed that marketers tend to add extra words and terms to their product names to punch them up a little. A product that was once titled…",
+      "date": "2026-09-10",
+      "topics": [
+        "products",
+        "branding"
+      ],
+      "description_html": "<p>So anyway, surely you’ve noticed that marketers tend to add extra words and terms to their product names to punch them up a little. A product that was once titled “Un…</p>",
+      "_words": "to unit a is it of and called kind product that the there theyre think trade words actually add anything anyway be can come days decorative describe dont extra for i in international isnt its just little marketers max modifiers names noticed odd once or plus punch reg revised so some surely tend terms their them then these thing this titled ultra up was youve",
+      "_counts": {
+        "0": 4,
+        "2": 3,
+        "6": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "http://thebrainfever.com/apple/apple-s-fall-2017-event-playing-it-out",
+      "title": "Apple 's Fall 2017 Event: Playing it Out",
+      "description": "It’s here, Applegeddon 2017, the annual Fall blow-out of products. This year we expect to see Apple take another swing at the Apple Watch, the next generation of the…",
+      "date": "2017-09-10",
+      "topics": [
+        "apple",
+        "iphone"
+      ],
+      "description_html": "<p>It’s here, Applegeddon 2017, the annual Fall blow-out of products. This year we expect to see Apple take another swing at the Apple Watch, the next generation of the…</p>",
+      "_words": "the apple and its next of to iphone products 11 2017 also an annual another ap applegeddon are as at blow bump component easy existing expect fall fun gen generation hardware have here homepod industry ios is iterations known leaks longer lost making memories much no on our out predict predictions refreshed remarkably see some swing take thanks this tv upgrades watch we within wonder year",
+      "_counts": {
+        "0": 7,
+        "1": 4,
+        "2": 3,
+        "7": 2,
+        "9": 1
+      }
+    },
+    {
+      "link": "http://thebrainfever.com/apple/thank-you-and-shut-up",
+      "title": "Thank You and Shut Up",
+      "description": "Hi Apple. Hey, thanks for that announcement on the Mac’s future plans. I know it really helps a lot of people out, including me. I might also add: shut up. You…",
+      "date": "2017-04-07",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>Hi Apple. Hey, thanks for that announcement on the Mac’s future plans. I know it really helps a lot of people out, including me. I might also add: shut up.</p> <p>You painte…</p>",
+      "_words": "the it on about i people a articles mac of some to were writing you add also and announcement appear apple be been breath com corner end entire even folks for future get had hear helps hey hi including internet into know line lot macs me might mumbling neglecting out painted plans product really shut so starting thanks that thebrainfever their ugly under up was y yourself",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "3": 3,
+        "6": 2,
+        "15": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://www.gapp.in/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.gapp.in/blog/advent-of-code-2026/",
+      "title": "Advent of Code 2026",
+      "description": "This year I am going to try Advent of Code using Python. After AI, I no longer am interested in learning new languages. Previously I learned Dart (for Flutter),…",
+      "date": "2026-12-01",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>This year I am going to try <a href=\"https://adventofcode.com/2026\">Advent of Code</a> using Python. After AI, I no longer am interested in learning new languages. Previously I learned Dart (for Flutter), Javas…</p>",
+      "_words": "i of to ai and code for the advent am in language learning new no solving with a about after an any back but clojure course dart deeply easy elegant elegantly even finding flutter get going interested is javascript just languages learned longer much not now plan previously problem progblem purpose puzzles python so solution thinking this try use using want writing year",
+      "_counts": {
+        "0": 5,
+        "1": 4,
+        "3": 3,
+        "8": 2,
+        "17": 1
+      }
+    },
+    {
+      "link": "https://www.gapp.in/blog/a-chess-app-that-actually-works/",
+      "title": "A chess app that actually works",
+      "description": "I started playing Chess when I was 6 or 7 years old. But mostly it was with my brother or the chess game on my DOS machine. But I wasn’t very good at it. I never…",
+      "date": "2026-11-20",
+      "topics": [
+        "chess",
+        "gaming"
+      ],
+      "description_html": "<p>I started playing Chess when I was 6 or 7 years old. But mostly it was with my brother or the chess game on my DOS machine. But I wasn’t very good at it. I never lear…</p>",
+      "_words": "i and on chess it my was at but good mostly or school the to very 4pm 4th 6 7 a any back beach board brother by calculate daily days didnt dos from game get go got had have high in intuition learned like lot machine nagar never of old p part pattern played playing poor really relied ritual road seaward snacks some started strategy tactics theory valmiki wasnt when with years",
+      "_counts": {
+        "0": 7,
+        "1": 5,
+        "2": 4,
+        "3": 3,
+        "7": 2,
+        "16": 1
+      }
+    },
+    {
+      "link": "https://www.gapp.in/blog/all-in-poker-app/",
+      "title": "All-In Poker App",
+      "description": "It is true that poker solvers are there and those are very good. But if you want to make an app within 20mb, then you can’t fit in a poker solver (probably will…",
+      "date": "2026-11-15",
+      "topics": [
+        "card-games"
+      ],
+      "description_html": "<p>It is true that poker solvers are there and those are very good. But if you want to make an app within 20mb, then you can’t fit in a poker solver (probably will bloat…</p>",
+      "_words": "the a and app are of poker that bots have on there to version you 20mb 3 against also an applied based bloat built but cant check didnt few first fit for gbs good gto guess hand i if improved in is it just kind level make memory more multiple my papers players probablity probably random range second solver solvers some than then this those true very want weights will with within",
+      "_counts": {
+        "0": 5,
+        "1": 3,
+        "8": 2,
+        "15": 1
+      }
+    }
+  ]
+}

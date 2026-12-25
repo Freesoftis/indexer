@@ -1,0 +1,59 @@
+{
+  "url": "https://www.bits-not-atoms.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.bits-not-atoms.com/you-say-you-want-an-sdlc-revolution/",
+      "title": "You Say You Want an SDLC Revolution?",
+      "description": "Over the summer, I’ve had the opportunity to reimagine product development processes with “agentic engineering”—using agents for coding, requirements, testing, and…",
+      "date": "2026-08-31",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>Over the summer, I’ve had the opportunity to reimagine product development processes with “agentic engineering”—using agents for coding, requirements, testing, and de…</p>",
+      "_words": "the a and development for of over processes abo agentic agents agile ago ai all assisted but by change changed coding complete copilot decade design earlier embrace engineering frameworks full github had has hopeful in isnt ive like not online opportunity produce product prose radically reimagine remaking represented requirements since so software stack step summer team testing this to tools using way we web which with",
+      "_counts": {
+        "0": 6,
+        "1": 3,
+        "3": 2,
+        "8": 1
+      }
+    },
+    {
+      "link": "https://www.bits-not-atoms.com/30-years-of-quake/",
+      "title": "30 Years of Quake",
+      "description": "This summer is the 30th anniversary of Id Software's ground-breaking 3D shooter Quake . I didn't realize it was the 30th anniversary, but I knew reflexively it came…",
+      "date": "2026-07-07",
+      "topics": [
+        "gaming",
+        "retro-gaming"
+      ],
+      "description_html": "<p>This summer is the 30th anniversary of Id Software's ground-breaking 3D shooter <em>Quake</em>. I didn't realize it was the 30th anniversary, but I knew reflexively it came ou…</p>",
+      "_words": "the it i my summer was 30th anniversary of this through very 3d a about all and at because breaking building but came capable creative d desk didnt entirely first ground higher id in indoors is isnt knew labs levels low out pc persona playing quake realize reflexively resolution reznors score shooter softwares speakers spent that then thumped trent vitamin way while why working year",
+      "_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "6": 2,
+        "12": 1
+      }
+    },
+    {
+      "link": "https://www.bits-not-atoms.com/throughput-scales-taste-doesnt/",
+      "title": "Throughput Scales...Taste Doesn't",
+      "description": "\"We could just make something up in our bedrooms and thousands of people would buy it.\" — Philip and Andrew Oliver (The Oliver Twins) about video game development…",
+      "date": "2026-06-24",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<blockquote><em>\"We could just make something up in our bedrooms and thousands of people would buy it.\"</em></blockquote><p>— Philip and Andrew Oliver (The Oliver Twins) about video game development for…</p>",
+      "_words": "and the in to a about oliver release 1980s 1997 almost andrew base bazaar be bedrooms beta bl build buy cathedral characterized co could customers developer development early enough eric essay every fix for game given his how it just large listen make movement obvious of often open our pcs people philip problem quickly raymond s someone something source tester thousands twins up video we will would your",
+      "_counts": {
+        "0": 6,
+        "2": 3,
+        "4": 2,
+        "8": 1
+      }
+    }
+  ]
+}
